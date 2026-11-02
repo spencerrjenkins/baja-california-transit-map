@@ -45,10 +45,12 @@ def stage():
         source=ROOT/"research/through_services"/name
         if source.exists():shutil.copyfile(source,OUT/"audits"/name)
     if (ROOT/"research/through_services/PASSENGER_SCENARIOS.json").exists():
+        refreshed=ROOT/"research/expansion_south/audit_expansion_scenarios.py"
+        if refreshed.exists():subprocess.run([sys.executable,str(refreshed)],check=True,capture_output=True)
         subprocess.run([sys.executable,str(ROOT/"scripts/audit_local_scenarios.py")],check=True,capture_output=True)
-    for part in ["municipal_gis","local_networks","through_services"]:
+    for part in ["municipal_gis","local_networks","through_services","expansion_core","expansion_tijuana","expansion_intercity","expansion_south"]:
         folder=OUT/"research/checkpoints"/part;folder.mkdir(parents=True,exist_ok=True)
-        for filename in ["bundle.json","RESEARCH_SUMMARY.md","VALIDATION_SUMMARY.json","validation.json","crs_validation.json","core_review.json","FEED_RIGHTS.md"]:
+        for filename in ["bundle.json","RESEARCH_SUMMARY.md","VALIDATION_SUMMARY.json","validation.json","crs_validation.json","core_review.json","FEED_RIGHTS.md","CHECKPOINT.md","enruta_summary.json","odm_summary.json","summary.json","ensenada_stop_alignment.json","independent_alignment_review.json","alignment_updates.json","osm_extract_manifest.json","expanded_scenarios.json","expanded_scenarios.md","INDEPENDENT_REVIEW.md"]:
             source=ROOT/"research"/part/filename
             if source.exists():shutil.copyfile(source,folder/filename)
         for source in (ROOT/"research"/part).glob("*.py"):shutil.copyfile(source,folder/source.name)
@@ -64,7 +66,7 @@ def package():
     excluded={"Baja_California_Transporte_Publico.zip","checksums.sha256","release_manifest.json"}
     files=sorted(p for p in OUT.rglob("*") if p.is_file() and p.name not in excluded and "__pycache__" not in p.parts and p.name!=".DS_Store")
     manifest=[dict(path=str(p.relative_to(OUT)),bytes=p.stat().st_size,sha256=hashlib.sha256(p.read_bytes()).hexdigest()) for p in files]
-    (OUT/"release_manifest.json").write_text(json.dumps(dict(cutoff="2026-11-01",exhaustive=False,files=manifest),ensure_ascii=False,indent=2),encoding="utf-8")
+    (OUT/"release_manifest.json").write_text(json.dumps(dict(cutoff="2026-11-02",exhaustive=False,files=manifest),ensure_ascii=False,indent=2),encoding="utf-8")
     (OUT/"checksums.sha256").write_text("\n".join(f"{r['sha256']}  {r['path']}" for r in manifest)+"\n",encoding="utf-8")
     files.extend([OUT/"release_manifest.json",OUT/"checksums.sha256"])
     target=OUT/"Baja_California_Transporte_Publico.zip"

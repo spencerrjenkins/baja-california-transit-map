@@ -191,6 +191,36 @@
       "geometry_bulk_source": "https://download.geofabrik.de/north-america/mexico.html",
       "notes": "Exact relation membership and source way coordinates from the public Mexico OSM snapshot. Relation edit dates are2014/2021 and are not evidence of current operation. A bus tag alone does not prove unrestricted public access.",
       "sha256": "6d98dd498cd88fe6403d5c22b9818fd51498bedfa45ce8bb8f8aae9f12f51c52"
+    },
+    {
+      "id": "tjx_src_osm_fragment_2255713",
+      "url": "https://www.openstreetmap.org/relation/2255713",
+      "title": "OSM partial bus relation — Valle Dorado",
+      "retrieved_at": "2026-11-02",
+      "publication_date": null,
+      "evidence_type": "community_transport_relation",
+      "status": "opened_full_content",
+      "rights": "© OpenStreetMap contributors, ODbL1.0; https://www.openstreetmap.org/copyright . Source-specific attribution and database licence conditions retained.",
+      "source_osm_last_modified": "2021-05-18T22:22:25Z",
+      "source_osm_version": 4,
+      "geometry_snapshot": "2026-10-31T21:23:06Z",
+      "notes": "A short set of relation-member ways is not a complete current operating route. Retained as a discovery lead, without another route family or guessed missing geometry.",
+      "sha256": "ccd11d86b6c34fd4a6c3506fea3c769a0d7f90cf70c51b05cffcc10ae4e012eb"
+    },
+    {
+      "id": "tjx_src_osm_fragment_16929761",
+      "url": "https://www.openstreetmap.org/relation/16929761",
+      "title": "OSM partial bus relation — unnamed Tijuana fragment",
+      "retrieved_at": "2026-11-02",
+      "publication_date": null,
+      "evidence_type": "community_transport_relation",
+      "status": "opened_full_content",
+      "rights": "© OpenStreetMap contributors, ODbL1.0; https://www.openstreetmap.org/copyright . Source-specific attribution and database licence conditions retained.",
+      "source_osm_last_modified": "2024-02-14T07:12:52Z",
+      "source_osm_version": 2,
+      "geometry_snapshot": "2026-10-31T21:23:06Z",
+      "notes": "A short set of relation-member ways is not a complete current operating route. Retained as a discovery lead, without another route family or guessed missing geometry.",
+      "sha256": "b5de3ed174b90f277e898d034f244b38f8c62780ddbf63ddb8b92112834fdfe5"
     }
   ],
   "operators": [
@@ -62432,6 +62462,16 @@
       "action": "Seek a current public operator timetable, fare/boarding notice or local authority roster. Keep both source geometries in the uncertain layer; exclude the employee contract from public schedules and fares. Do not claim two confirmed public bus services."
     },
     {
+      "id": "tjx_gap_natura_night_base_alignment",
+      "scope": "tj_tbdncen / pasajero_stop_968",
+      "status": "conditional_boarding_location_unresolved",
+      "source_ids": [
+        "src_pasajero_tbdncen"
+      ],
+      "missing": "BaseCentroNatura point is348.5m from the source trace. The description reports a base relocation after21:00, but does not establish which mapped point or unrecorded route variant corresponds to that condition.",
+      "action": "Keep the exact point and trace separately; verify the time-dependent boarding base and path. Do not snap the point or imply the vehicle passes it in all time periods."
+    },
+    {
       "id": "tjx_gap_stop_alignment",
       "scope": "Tijuana public catalog boarding/landmark associations",
       "status": "unresolved",
@@ -113805,6 +113845,404 @@
         "tjx_src_violeta_map"
       ],
       "notes": "Same author as Pasajero, not an independent corroboration. Exact factual coordinates retained."
+    },
+    {
+      "id": "tjx_osm_fragment_record_2255713",
+      "canonical_route_id": null,
+      "candidate_route_id": "mg_route_rutas_masivo26_17",
+      "source_route_id": "2255713",
+      "source_name": "Valle Dorado",
+      "source_geometry": {
+        "type": "MultiLineString",
+        "coordinates": [
+          [
+            [
+              -115.4525713,
+              32.6572198
+            ],
+            [
+              -115.4524282,
+              32.6572367
+            ]
+          ],
+          [
+            [
+              -115.4524282,
+              32.6572367
+            ],
+            [
+              -115.4523314,
+              32.657245
+            ],
+            [
+              -115.4520815,
+              32.6572663
+            ],
+            [
+              -115.4513729,
+              32.6573216
+            ],
+            [
+              -115.4507155,
+              32.6573716
+            ],
+            [
+              -115.4506365,
+              32.6573773
+            ],
+            [
+              -115.4499633,
+              32.6574279
+            ],
+            [
+              -115.4495391,
+              32.6574583
+            ],
+            [
+              -115.4494296,
+              32.6574662
+            ],
+            [
+              -115.4477826,
+              32.6575844
+            ]
+          ],
+          [
+            [
+              -115.4477826,
+              32.6575844
+            ],
+            [
+              -115.4474901,
+              32.6576165
+            ],
+            [
+              -115.4466306,
+              32.6576804
+            ],
+            [
+              -115.4463369,
+              32.6576973
+            ],
+            [
+              -115.4454886,
+              32.6577465
+            ]
+          ],
+          [
+            [
+              -115.4454886,
+              32.6577465
+            ],
+            [
+              -115.4454088,
+              32.6577514
+            ],
+            [
+              -115.4446577,
+              32.6577972
+            ],
+            [
+              -115.4442288,
+              32.6578233
+            ],
+            [
+              -115.4434298,
+              32.657872
+            ],
+            [
+              -115.4431464,
+              32.6578915
+            ],
+            [
+              -115.4427236,
+              32.657913
+            ]
+          ],
+          [
+            [
+              -115.4427236,
+              32.657913
+            ],
+            [
+              -115.4420958,
+              32.6579449
+            ],
+            [
+              -115.4417469,
+              32.6579643
+            ],
+            [
+              -115.4395328,
+              32.6580784
+            ],
+            [
+              -115.4393162,
+              32.6580888
+            ],
+            [
+              -115.4391209,
+              32.6580982
+            ],
+            [
+              -115.4385803,
+              32.6581242
+            ],
+            [
+              -115.4373956,
+              32.6581808
+            ],
+            [
+              -115.4353585,
+              32.6582538
+            ],
+            [
+              -115.4352118,
+              32.6582591
+            ],
+            [
+              -115.4350278,
+              32.6582689
+            ],
+            [
+              -115.4330921,
+              32.6583725
+            ],
+            [
+              -115.4323894,
+              32.65842
+            ],
+            [
+              -115.4309511,
+              32.6584873
+            ],
+            [
+              -115.4288054,
+              32.6585818
+            ],
+            [
+              -115.4266916,
+              32.6586762
+            ],
+            [
+              -115.4264866,
+              32.6586861
+            ],
+            [
+              -115.4263799,
+              32.658691
+            ],
+            [
+              -115.4261627,
+              32.6587011
+            ],
+            [
+              -115.4245783,
+              32.6587746
+            ],
+            [
+              -115.4245152,
+              32.6587778
+            ],
+            [
+              -115.4243022,
+              32.6587862
+            ],
+            [
+              -115.4236934,
+              32.6588104
+            ],
+            [
+              -115.4235565,
+              32.6588158
+            ],
+            [
+              -115.4234554,
+              32.6588198
+            ],
+            [
+              -115.4231889,
+              32.6588294
+            ],
+            [
+              -115.4231256,
+              32.6588319
+            ],
+            [
+              -115.4229879,
+              32.6588384
+            ],
+            [
+              -115.4228385,
+              32.658845
+            ],
+            [
+              -115.4225793,
+              32.6588566
+            ],
+            [
+              -115.4225139,
+              32.6588595
+            ],
+            [
+              -115.421371,
+              32.6589358
+            ],
+            [
+              -115.4210627,
+              32.6589512
+            ],
+            [
+              -115.4206221,
+              32.6589598
+            ],
+            [
+              -115.4205504,
+              32.6589682
+            ],
+            [
+              -115.4204529,
+              32.6590168
+            ],
+            [
+              -115.4203566,
+              32.6590872
+            ]
+          ]
+        ]
+      },
+      "source_ids": [
+        "tjx_src_osm_fragment_2255713"
+      ],
+      "source_member_way_ids": [
+        789353599,
+        788699327,
+        788699326,
+        944454780,
+        30614611
+      ],
+      "notes": "ValleDorado in Mexicali is a possible match to the longer official RinconesPuebla–Palaco–ElCondor–ValleDorado–Centro family; identity is not established from a short named road segment alone."
+    },
+    {
+      "id": "tjx_osm_fragment_record_16929761",
+      "canonical_route_id": null,
+      "candidate_route_id": null,
+      "source_route_id": "16929761",
+      "source_name": "unnamed bus relation",
+      "source_geometry": {
+        "type": "MultiLineString",
+        "coordinates": [
+          [
+            [
+              -116.9887874,
+              32.5090238
+            ],
+            [
+              -116.9888836,
+              32.509028
+            ],
+            [
+              -116.989084,
+              32.509038
+            ],
+            [
+              -116.9891828,
+              32.5090428
+            ],
+            [
+              -116.989584,
+              32.5090621
+            ],
+            [
+              -116.9897714,
+              32.5090703
+            ],
+            [
+              -116.9899742,
+              32.5090787
+            ]
+          ],
+          [
+            [
+              -116.9899742,
+              32.5090787
+            ],
+            [
+              -116.9902219,
+              32.5090889
+            ]
+          ],
+          [
+            [
+              -116.9902219,
+              32.5090889
+            ],
+            [
+              -116.9902803,
+              32.5090913
+            ],
+            [
+              -116.990303,
+              32.5090922
+            ],
+            [
+              -116.990373,
+              32.5090936
+            ],
+            [
+              -116.9904576,
+              32.5090971
+            ]
+          ],
+          [
+            [
+              -116.9904576,
+              32.5090971
+            ],
+            [
+              -116.9905889,
+              32.5091043
+            ]
+          ],
+          [
+            [
+              -116.9905889,
+              32.5091043
+            ],
+            [
+              -116.9907334,
+              32.509112
+            ],
+            [
+              -116.9908088,
+              32.5091162
+            ],
+            [
+              -116.9910413,
+              32.5091312
+            ],
+            [
+              -116.9913531,
+              32.5091504
+            ],
+            [
+              -116.9913985,
+              32.5091514
+            ]
+          ]
+        ]
+      },
+      "source_ids": [
+        "tjx_src_osm_fragment_16929761"
+      ],
+      "source_member_way_ids": [
+        1236493636,
+        1250200343,
+        1250200344,
+        1250200345,
+        1250200342
+      ],
+      "notes": "Unnamed Tijuana bus-tagged road fragment. Operator, endpoints, full geometry and public-service identity are unestablished; no invented route family."
     }
   ],
   "inventory_leads": [
@@ -115873,6 +116311,28 @@
       "source_locator": "PDFp25/section8 Transporte",
       "missing": "Current carrier, vehicle type, booking/public-access conditions, airport/town boarding positions, timetable and fares. Relationship to OSM Pueblo–Morro bus relation is unverified.",
       "notes": "Do not invent airport pickup coordinates, a terminal bus turn, a fixed route or on-demand operating model from this brief historical statement."
+    },
+    {
+      "id": "tjx_osm_fragment_lead_2255713",
+      "name": "Valle Dorado — incomplete OSM relation",
+      "municipality": "Mexicali",
+      "status": "source_fragment_identity_unresolved",
+      "candidate_route_id": "mg_route_rutas_masivo26_17",
+      "source_ids": [
+        "tjx_src_osm_fragment_2255713"
+      ],
+      "missing": "Full service identity, operator, endpoints and current operation. Short source fragments are retained separately and are not counted as additional mapped route families."
+    },
+    {
+      "id": "tjx_osm_fragment_lead_16929761",
+      "name": "Unnamed Tijuana bus relation — incomplete OSM relation",
+      "municipality": "Tijuana",
+      "status": "source_fragment_identity_unresolved",
+      "candidate_route_id": null,
+      "source_ids": [
+        "tjx_src_osm_fragment_16929761"
+      ],
+      "missing": "Full service identity, operator, endpoints and current operation. Short source fragments are retained separately and are not counted as additional mapped route families."
     }
   ],
   "updates": {
@@ -334312,6 +334772,11 @@
           }
         ],
         "notes": "Catalog may mix a formal stop, street segment, locality and landmark; individual boarding status unverified. The author Violeta map supplies a matching coordinate for the same named SITT intersection/boarding position within1m. Its exact source point is retained in source_location_variants. No street-side merge based only on proximity was used."
+      },
+      {
+        "id": "pasajero_stop_968",
+        "spatial_quality_flag": "348.5m_from_all_linked_source_paths",
+        "notes": "Catalog may mix a formal stop, street segment, locality and landmark; individual boarding status unverified. The route description reports a change of Centro base after21:00. This published point lies348.5m from all linked source traces. Which daytime/night base this point represents is unverified; confirm the boarding location by time. No connector or walking path is invented."
       }
     ]
   },

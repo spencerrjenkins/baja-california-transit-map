@@ -1,6 +1,6 @@
 # Baja California passenger transport evidence inventory
 
-**Research cutoff:** November 1, 2026, in America/Los_Angeles. **Target service window:** November 1–28, 2026, inclusive. **Seasonal research horizon:** November 1, 2027. **Expanded research revision:** November 2, 2026; the original service window is retained.
+**Research cutoff:** November 2, 2026, in America/Los_Angeles (initial research November 1). **Original service audit window retained for this revision:** November 1–28, 2026, inclusive. **Seasonal research horizon:** November 1, 2027. **Expanded research revision:** November 2, 2026; the original service window is retained.
 
 This delivery contains **{route_inventory_records} route inventory records assembled from public sources**. It is non-exhaustive. These records include historical services, source-specific variants, unresolved operator identities and services whose current operation has not been confirmed. They are not a count of distinct active route families. The statewide denominator is unknown; the dated report of 534 routes is a discovery benchmark, not a completeness denominator.
 

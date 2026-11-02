@@ -12,8 +12,8 @@ class H(osmium.SimpleHandler):
   if t.get('highway') not in ROAD or (t.get('access') in ['private','no'] and t.get('bus') not in ['yes','designated']):return
   try:
    x,y=w.nodes[0].lon,w.nodes[0].lat
-   near=any(abs(y-b)<.05 and abs(x-a)*math.cos(math.radians(y))<.05 for a,b in centers)
-   inland=-103.6<x<-100.7 and 19.3<y<20.6
+   near=any(abs(y-b)<.015 and abs(x-a)*math.cos(math.radians(y))<.015 for a,b in centers)
+   inland=-103.6<x<-100.7 and 19.3<y<20.6 and t.get('highway') not in ['residential','unclassified','living_street','service']
    if not(near or inland):return
    cs=[[n.lon,n.lat] for n in w.nodes]
    if len(cs)>1:self.rows.append(dict(type='Feature',id=w.id,geometry=dict(type='LineString',coordinates=cs),properties=dict(osm_way_id=w.id,node_ids=[n.ref for n in w.nodes],in_intercity_city_detail=True,**t)))

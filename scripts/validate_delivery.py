@@ -28,6 +28,10 @@ from datetime import date, datetime, timedelta, timezone
 from pathlib import Path, PurePosixPath
 from zoneinfo import ZoneInfo, ZoneInfoNotFoundError
 
+# Source-preserving long route coordinates and factual JSON arrays legitimately
+# exceed the csv module's 128 KiB default. Keep a finite 64 MiB field ceiling.
+csv.field_size_limit(64 * 1024 * 1024)
+
 from lxml import etree
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -39,7 +43,7 @@ SCHEMAS = {
     "xAL.xsd": "https://docs.oasis-open.org/election/external/xAL.xsd",
 }
 CLOCK_FIELDS = {"departure_time", "arrival_time", "first_departure", "last_departure", "start_time", "end_time"}
-DATE_FIELDS = {"start_date", "end_date", "date", "service_date", "effective_date", "valid_from", "valid_until", "retrieved_at", "publication_date", "verification_date"}
+DATE_FIELDS = {"start_date", "end_date", "date", "service_date", "departure_date", "arrival_date", "effective_date", "valid_from", "valid_until", "retrieved_at", "publication_date", "verification_date"}
 TABLE_ALIASES = {"route": "routes", "pattern": "route_patterns", "route_pattern": "route_patterns", "stop": "stops", "operator": "operators", "source": "sources", "fare": "fares", "crossing": "crossings", "schedule": "departures_or_frequency_bands", "travel_time": "travel_time_estimates"}
 
 
@@ -223,12 +227,27 @@ def canonical_checks(data, audit):
     timed = defaultdict(list)
     for row in rows(data, "stop_times"):
         if row.get("departure_time"):
-            timed[row.get("pattern_id")].append(row)
-    for pattern, records in timed.items():
+            # Many dated journeys legitimately share a direction pattern.
+            # Comparing timepoints from different runs invents regressions.
+            timed[(row.get("pattern_id"), row.get("journey_id") or row.get("trip_id"))].append(row)
+    cross_zone_order_skips=0
+    for (pattern, journey), records in timed.items():
         ordered = sorted(records, key=lambda r: r.get("stop_sequence", r.get("sequence", 0)) or 0)
         for a, b in zip(ordered, ordered[1:]):
             try:
-                regresses = clock_seconds(b["departure_time"]) < clock_seconds(a["departure_time"])
+                if a.get("timezone") and b.get("timezone") and a["timezone"]!=b["timezone"]:
+                    # Geographic zones do not prove a seller's display-clock
+                    # convention. Cross-zone elapsed checks need explicit basis.
+                    cross_zone_order_skips+=1
+                    continue
+                ad=a.get("departure_date") or a.get("service_date")
+                bd=b.get("departure_date") or b.get("service_date")
+                a_seconds=clock_seconds(a["departure_time"])
+                b_seconds=clock_seconds(b["departure_time"])
+                if ad and bd:
+                    a_seconds+=date.fromisoformat(ad).toordinal()*86400
+                    b_seconds+=date.fromisoformat(bd).toordinal()*86400
+                regresses = b_seconds < a_seconds
             except ValueError:
                 continue
             if regresses:
@@ -237,7 +256,8 @@ def canonical_checks(data, audit):
                 if conflict:
                     audit.warn("acknowledged_time_regression", "Source timepoint regression is explicitly flagged; retained as uncertain evidence.", pattern_id=pattern, from_id=a["id"], to_id=b["id"])
                 else:
-                    audit.error("unflagged_time_regression", "Timepoint goes backwards without a conflict flag or extended-hour correction.", pattern_id=pattern, from_id=a["id"], to_id=b["id"])
+                    audit.error("unflagged_time_regression", "Timepoint goes backwards within the same source journey without a conflict flag or explicit date/extended-hour correction.", pattern_id=pattern, journey_id=journey, from_id=a["id"], to_id=b["id"])
+    audit.check("journey_timepoint_order", "pass" if not any(e["code"]=="unflagged_time_regression" for e in audit.errors) else "fail", journey_groups=len(timed), cross_zone_comparisons_not_assumed=cross_zone_order_skips, method="Group by pattern and journey/trip ID; use explicit dates when present; no assumed overnight rollover or seller clock-zone conversion.")
     dated_elapsed_checked = 0
     elapsed_skips = Counter()
     for row in rows(data, "departures_or_frequency_bands"):
@@ -634,6 +654,22 @@ def self_test():
         canonical_checks(changed, audit)
         codes = sorted({row["code"] for row in audit.errors})
         tests.append(dict(name=name, passed=expected in codes, expected_error=expected, detected_errors=codes))
+    def point(id,journey,sequence,clock,day=None):
+        return dict(id=id,journey_id=journey,pattern_id="test_pattern",stop_id="test_stop",stop_sequence=sequence,departure_time=clock,departure_date=day,timezone="America/Tijuana",source_ids=["test_source"])
+    cases=[
+        ("separate_journeys_sharing_one_pattern",[
+            point("a1","a",1,"08:00:00"),point("a2","a",2,"09:00:00"),
+            point("b1","b",1,"07:00:00"),point("b2","b",2,"08:00:00")],False),
+        ("explicit_next_day_timepoints",[
+            point("a1","a",1,"23:50:00","2026-11-03"),point("a2","a",2,"00:20:00","2026-11-04")],False),
+        ("real_same_journey_dated_regression",[
+            point("a1","a",1,"08:00:00","2026-11-03"),point("a2","a",2,"07:50:00","2026-11-03")],True),
+    ]
+    for name,timepoints,expect_regression in cases:
+        changed=copy.deepcopy(original);changed["stop_times"]=timepoints
+        audit=Audit();canonical_checks(changed,audit)
+        detected=any(e["code"]=="unflagged_time_regression" for e in audit.errors)
+        tests.append(dict(name=name,passed=detected==expect_regression,expected_regression=expect_regression,detected_errors=[e["code"] for e in audit.errors]))
     result = dict(status="passed" if all(t["passed"] for t in tests) else "failed", tests=tests, delivered_data_modified=False)
     print(json.dumps(result, indent=2))
     return result["status"] != "passed"

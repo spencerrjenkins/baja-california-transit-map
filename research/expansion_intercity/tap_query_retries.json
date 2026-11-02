@@ -1,0 +1,131 @@
+[
+  {
+    "query_id": "ei_tap_query_2b313fca47645fd5",
+    "failed_attempt": {
+      "id": "ei_tap_query_2b313fca47645fd5",
+      "origin_code": "UPN",
+      "destination_code": "TIJ",
+      "origin": "Uruapan Michoacan",
+      "destination": "Tijuana B.c.",
+      "service_date": "2026-11-08",
+      "public_frontend": "https://tap.com.mx/",
+      "public_query_endpoint": "https://venta.odm.com.mx/odm/PASO1/RecuperaCorridas.aspx",
+      "request_start_utc": "2026-11-02T16:10:34.773827+00:00",
+      "retrieved_at": "2026-11-02",
+      "evidence_type": "dated_booking_query",
+      "outcome": "search_error_not_operating_status",
+      "error": "HTTPSConnectionPool(host='venta.odm.com.mx', port=443): Read timed out. (read timeout=35)",
+      "request_end_utc": "2026-11-02T16:11:09.782432+00:00"
+    },
+    "retry_attempt": {
+      "id": "ei_tap_query_2b313fca47645fd5",
+      "origin_code": "UPN",
+      "destination_code": "TIJ",
+      "origin": "Uruapan Michoacan",
+      "destination": "Tijuana B.c.",
+      "service_date": "2026-11-08",
+      "public_frontend": "https://tap.com.mx/",
+      "public_query_endpoint": "https://venta.odm.com.mx/odm/PASO1/RecuperaCorridas.aspx",
+      "request_start_utc": "2026-11-02T21:27:28.781110+00:00",
+      "retrieved_at": "2026-11-02",
+      "evidence_type": "dated_booking_query",
+      "initial_status": 200,
+      "session_status": 200,
+      "results_status": 200,
+      "result_file": "tap_query_2b313fca47645fd5_results.json",
+      "trip_count": 1,
+      "raw_row_count": 1,
+      "actual_operator_names": [
+        "OMNIBUS DE MEXICO, SA DE CV"
+      ],
+      "outcome": "dated_schedule_price_offers_returned_seat_availability_not_verified",
+      "request_end_utc": "2026-11-02T21:27:35.253127+00:00"
+    }
+  },
+  {
+    "query_id": "ei_tap_query_4a42c2c9a9ebbb0d",
+    "failed_attempt": {
+      "id": "ei_tap_query_4a42c2c9a9ebbb0d",
+      "origin_code": "GD1",
+      "destination_code": "TIJ",
+      "origin": "Guadalajara Mod. 1 1/2",
+      "destination": "Tijuana B.c.",
+      "service_date": "2026-11-16",
+      "public_frontend": "https://tap.com.mx/",
+      "public_query_endpoint": "https://venta.odm.com.mx/odm/PASO1/RecuperaCorridas.aspx",
+      "request_start_utc": "2026-11-02T16:18:58.678268+00:00",
+      "retrieved_at": "2026-11-02",
+      "evidence_type": "dated_booking_query",
+      "outcome": "search_error_not_operating_status",
+      "error": "HTTPSConnectionPool(host='venta.odm.com.mx', port=443): Read timed out. (read timeout=35)",
+      "request_end_utc": "2026-11-02T16:19:34.023294+00:00"
+    },
+    "retry_attempt": {
+      "id": "ei_tap_query_4a42c2c9a9ebbb0d",
+      "origin_code": "GD1",
+      "destination_code": "TIJ",
+      "origin": "Guadalajara Mod. 1 1/2",
+      "destination": "Tijuana B.c.",
+      "service_date": "2026-11-16",
+      "public_frontend": "https://tap.com.mx/",
+      "public_query_endpoint": "https://venta.odm.com.mx/odm/PASO1/RecuperaCorridas.aspx",
+      "request_start_utc": "2026-11-02T21:27:28.781587+00:00",
+      "retrieved_at": "2026-11-02",
+      "evidence_type": "dated_booking_query",
+      "initial_status": 200,
+      "session_status": 200,
+      "results_status": 200,
+      "result_file": "tap_query_4a42c2c9a9ebbb0d_results.json",
+      "trip_count": 7,
+      "raw_row_count": 7,
+      "actual_operator_names": [
+        "OMNIBUS DE MEXICO, SA DE CV"
+      ],
+      "outcome": "dated_schedule_price_offers_returned_seat_availability_not_verified",
+      "request_end_utc": "2026-11-02T21:27:36.551095+00:00"
+    }
+  },
+  {
+    "query_id": "ei_tap_query_bd372382f0ff9f0d",
+    "failed_attempt": {
+      "id": "ei_tap_query_bd372382f0ff9f0d",
+      "origin_code": "CEN",
+      "destination_code": "TIJ",
+      "origin": "Cd. Obregon Sonora",
+      "destination": "Tijuana B.c.",
+      "service_date": "2026-11-16",
+      "public_frontend": "https://tap.com.mx/",
+      "public_query_endpoint": "https://venta.odm.com.mx/odm/PASO1/RecuperaCorridas.aspx",
+      "request_start_utc": "2026-11-02T16:18:23.388690+00:00",
+      "retrieved_at": "2026-11-02",
+      "evidence_type": "dated_booking_query",
+      "outcome": "search_error_not_operating_status",
+      "error": "HTTPSConnectionPool(host='venta.odm.com.mx', port=443): Read timed out. (read timeout=35)",
+      "request_end_utc": "2026-11-02T16:18:58.422553+00:00"
+    },
+    "retry_attempt": {
+      "id": "ei_tap_query_bd372382f0ff9f0d",
+      "origin_code": "CEN",
+      "destination_code": "TIJ",
+      "origin": "Cd. Obregon Sonora",
+      "destination": "Tijuana B.c.",
+      "service_date": "2026-11-16",
+      "public_frontend": "https://tap.com.mx/",
+      "public_query_endpoint": "https://venta.odm.com.mx/odm/PASO1/RecuperaCorridas.aspx",
+      "request_start_utc": "2026-11-02T21:27:28.781672+00:00",
+      "retrieved_at": "2026-11-02",
+      "evidence_type": "dated_booking_query",
+      "initial_status": 200,
+      "session_status": 200,
+      "results_status": 200,
+      "result_file": "tap_query_bd372382f0ff9f0d_results.json",
+      "trip_count": 10,
+      "raw_row_count": 10,
+      "actual_operator_names": [
+        "OMNIBUS DE MEXICO, SA DE CV"
+      ],
+      "outcome": "dated_schedule_price_offers_returned_seat_availability_not_verified",
+      "request_end_utc": "2026-11-02T21:27:36.836997+00:00"
+    }
+  }
+]

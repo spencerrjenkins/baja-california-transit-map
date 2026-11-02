@@ -1,0 +1,325 @@
+[
+  {
+    "view": "tijuana_city",
+    "ordinal": 0,
+    "captured_at": "2026-11-02T12:51:35.804359-08:00",
+    "artifact_sha256": "fd4af889b7fc4908ece0d2b31f4cf670003d3d87f543e48ea8c8f550ebcbd9f6",
+    "requested_camera": {
+      "latitude": 32.49,
+      "longitude": -116.95,
+      "distance": 33000,
+      "tilt": 0,
+      "azimuth": 0
+    },
+    "actual_camera": "latitude:32.48999999915, longitude:-116.94999999476, distance:3.30000373539611E+4, tilt:0.0, azimuth:2.81477021948978E-9",
+    "streaming_progress": "100",
+    "screenshot": "view_00_tijuana_city.png",
+    "visual_review": "pending human/model inspection; capture alone is not approval"
+  },
+  {
+    "view": "tijuana_east",
+    "ordinal": 1,
+    "captured_at": "2026-11-02T12:51:41.043387-08:00",
+    "artifact_sha256": "fd4af889b7fc4908ece0d2b31f4cf670003d3d87f543e48ea8c8f550ebcbd9f6",
+    "requested_camera": {
+      "latitude": 32.47,
+      "longitude": -116.83,
+      "distance": 12000,
+      "tilt": 0,
+      "azimuth": 0
+    },
+    "actual_camera": "latitude:32.469999999022, longitude:-116.829999997832, distance:1.20000027501438E+4, tilt:0.0, azimuth:1.1639017217988E-9",
+    "streaming_progress": "72",
+    "screenshot": "view_01_tijuana_east.png",
+    "visual_review": "pending human/model inspection; capture alone is not approval"
+  },
+  {
+    "view": "san_ysidro",
+    "ordinal": 2,
+    "captured_at": "2026-11-02T12:51:46.023480-08:00",
+    "artifact_sha256": "fd4af889b7fc4908ece0d2b31f4cf670003d3d87f543e48ea8c8f550ebcbd9f6",
+    "requested_camera": {
+      "latitude": 32.541,
+      "longitude": -117.029,
+      "distance": 2200,
+      "tilt": 0,
+      "azimuth": 0
+    },
+    "actual_camera": "latitude:32.541000000398, longitude:-117.029000001724, distance:2200.000308009374, tilt:0.0, azimuth:-9.27196891017585E-10",
+    "streaming_progress": "60",
+    "screenshot": "view_02_san_ysidro.png",
+    "visual_review": "pending human/model inspection; capture alone is not approval"
+  },
+  {
+    "view": "tijuana_airport_cbx",
+    "ordinal": 3,
+    "captured_at": "2026-11-02T12:51:51.129775-08:00",
+    "artifact_sha256": "fd4af889b7fc4908ece0d2b31f4cf670003d3d87f543e48ea8c8f550ebcbd9f6",
+    "requested_camera": {
+      "latitude": 32.546,
+      "longitude": -116.976,
+      "distance": 3800,
+      "tilt": 0,
+      "azimuth": 0
+    },
+    "actual_camera": "latitude:32.545999998664, longitude:-116.976000001627, distance:3793.304576180349, tilt:0.0, azimuth:-8.7507237062042E-10",
+    "streaming_progress": "84",
+    "screenshot": "view_03_tijuana_airport_cbx.png",
+    "visual_review": "pending human/model inspection; capture alone is not approval"
+  },
+  {
+    "view": "ensenada_city",
+    "ordinal": 4,
+    "captured_at": "2026-11-02T12:51:56.274935-08:00",
+    "artifact_sha256": "fd4af889b7fc4908ece0d2b31f4cf670003d3d87f543e48ea8c8f550ebcbd9f6",
+    "requested_camera": {
+      "latitude": 31.86,
+      "longitude": -116.6,
+      "distance": 18000,
+      "tilt": 0,
+      "azimuth": 0
+    },
+    "actual_camera": "latitude:31.860000001821, longitude:-116.600000000521, distance:1.80000338952758E+4, tilt:0.0, azimuth:-2.75159327157453E-10",
+    "streaming_progress": "94",
+    "screenshot": "view_04_ensenada_city.png",
+    "visual_review": "pending human/model inspection; capture alone is not approval"
+  },
+  {
+    "view": "ensenada_maneadero",
+    "ordinal": 5,
+    "captured_at": "2026-11-02T12:52:01.231484-08:00",
+    "artifact_sha256": "fd4af889b7fc4908ece0d2b31f4cf670003d3d87f543e48ea8c8f550ebcbd9f6",
+    "requested_camera": {
+      "latitude": 31.75,
+      "longitude": -116.58,
+      "distance": 18000,
+      "tilt": 0,
+      "azimuth": 0
+    },
+    "actual_camera": "latitude:31.750000005461, longitude:-116.5799999968, distance:1.80000348567412E+4, tilt:0.0, azimuth:1.68392241221809E-9",
+    "streaming_progress": "94",
+    "screenshot": "view_05_ensenada_maneadero.png",
+    "visual_review": "pending human/model inspection; capture alone is not approval"
+  },
+  {
+    "view": "rosarito",
+    "ordinal": 6,
+    "captured_at": "2026-11-02T12:52:06.190201-08:00",
+    "artifact_sha256": "fd4af889b7fc4908ece0d2b31f4cf670003d3d87f543e48ea8c8f550ebcbd9f6",
+    "requested_camera": {
+      "latitude": 32.345,
+      "longitude": -117.045,
+      "distance": 14000,
+      "tilt": 0,
+      "azimuth": 0
+    },
+    "actual_camera": "latitude:32.344999994263, longitude:-117.044999998614, distance:1.40000060587983E+4, tilt:0.0, azimuth:7.41640150346322E-10",
+    "streaming_progress": "100",
+    "screenshot": "view_06_rosarito.png",
+    "visual_review": "pending human/model inspection; capture alone is not approval"
+  },
+  {
+    "view": "tecate",
+    "ordinal": 7,
+    "captured_at": "2026-11-02T12:52:11.160852-08:00",
+    "artifact_sha256": "fd4af889b7fc4908ece0d2b31f4cf670003d3d87f543e48ea8c8f550ebcbd9f6",
+    "requested_camera": {
+      "latitude": 32.568,
+      "longitude": -116.63,
+      "distance": 10000,
+      "tilt": 0,
+      "azimuth": 0
+    },
+    "actual_camera": "latitude:32.568000003499, longitude:-116.630000016495, distance:1.000000195811E+4, tilt:0.0, azimuth:-8.8792053931166E-9",
+    "streaming_progress": "100",
+    "screenshot": "view_07_tecate.png",
+    "visual_review": "pending human/model inspection; capture alone is not approval"
+  },
+  {
+    "view": "hongo_rumorosa",
+    "ordinal": 8,
+    "captured_at": "2026-11-02T12:55:07.193507-08:00",
+    "artifact_sha256": "fd4af889b7fc4908ece0d2b31f4cf670003d3d87f543e48ea8c8f550ebcbd9f6",
+    "requested_camera": {
+      "latitude": 32.5,
+      "longitude": -116.24,
+      "distance": 52000,
+      "tilt": 0,
+      "azimuth": 0
+    },
+    "actual_camera": "latitude:32.499999864458, longitude:-116.240000608221, distance:5.20000665142097E+4, tilt:0.0, azimuth:-3.26796813987078E-7",
+    "streaming_progress": "90",
+    "screenshot": "view_08_hongo_rumorosa.png",
+    "visual_review": "pending human/model inspection; capture alone is not approval"
+  },
+  {
+    "view": "mexicali",
+    "ordinal": 9,
+    "captured_at": "2026-11-02T12:55:12.575447-08:00",
+    "artifact_sha256": "fd4af889b7fc4908ece0d2b31f4cf670003d3d87f543e48ea8c8f550ebcbd9f6",
+    "requested_camera": {
+      "latitude": 32.6,
+      "longitude": -115.45,
+      "distance": 30000,
+      "tilt": 0,
+      "azimuth": 0
+    },
+    "actual_camera": "latitude:32.600000002037, longitude:-115.449999991936, distance:3.0000146258654E+4, tilt:0.0, azimuth:4.34446117409434E-9",
+    "streaming_progress": "84",
+    "screenshot": "view_09_mexicali.png",
+    "visual_review": "pending human/model inspection; capture alone is not approval"
+  },
+  {
+    "view": "mexicali_valley",
+    "ordinal": 10,
+    "captured_at": "2026-11-02T12:55:17.636412-08:00",
+    "artifact_sha256": "fd4af889b7fc4908ece0d2b31f4cf670003d3d87f543e48ea8c8f550ebcbd9f6",
+    "requested_camera": {
+      "latitude": 32.35,
+      "longitude": -115.15,
+      "distance": 65000,
+      "tilt": 0,
+      "azimuth": 0
+    },
+    "actual_camera": "latitude:32.349999990433, longitude:-115.150000094066, distance:6.50005112869429E+4, tilt:0.0, azimuth:-5.0333612076849E-8",
+    "streaming_progress": "91",
+    "screenshot": "view_10_mexicali_valley.png",
+    "visual_review": "pending human/model inspection; capture alone is not approval"
+  },
+  {
+    "view": "algodones_andrade",
+    "ordinal": 11,
+    "captured_at": "2026-11-02T12:55:22.629603-08:00",
+    "artifact_sha256": "fd4af889b7fc4908ece0d2b31f4cf670003d3d87f543e48ea8c8f550ebcbd9f6",
+    "requested_camera": {
+      "latitude": 32.719,
+      "longitude": -114.732,
+      "distance": 2500,
+      "tilt": 0,
+      "azimuth": 0
+    },
+    "actual_camera": "latitude:32.719000001783, longitude:-114.731999999973, distance:2500.001378737514, tilt:0.0, azimuth:1.43617946641485E-11",
+    "streaming_progress": "83",
+    "screenshot": "view_11_algodones_andrade.png",
+    "visual_review": "pending human/model inspection; capture alone is not approval"
+  },
+  {
+    "view": "slrc_sonora",
+    "ordinal": 12,
+    "captured_at": "2026-11-02T12:55:27.598424-08:00",
+    "artifact_sha256": "fd4af889b7fc4908ece0d2b31f4cf670003d3d87f543e48ea8c8f550ebcbd9f6",
+    "requested_camera": {
+      "latitude": 32.47,
+      "longitude": -114.78,
+      "distance": 21000,
+      "tilt": 0,
+      "azimuth": 0
+    },
+    "actual_camera": "latitude:32.470000026147, longitude:-114.779999953674, distance:2.10000488030407E+4, tilt:0.0, azimuth:2.48706192691292E-8",
+    "streaming_progress": "91",
+    "screenshot": "view_12_slrc_sonora.png",
+    "visual_review": "pending human/model inspection; capture alone is not approval"
+  },
+  {
+    "view": "san_felipe",
+    "ordinal": 13,
+    "captured_at": "2026-11-02T12:55:32.605216-08:00",
+    "artifact_sha256": "fd4af889b7fc4908ece0d2b31f4cf670003d3d87f543e48ea8c8f550ebcbd9f6",
+    "requested_camera": {
+      "latitude": 31.02,
+      "longitude": -114.85,
+      "distance": 22000,
+      "tilt": 0,
+      "azimuth": 0
+    },
+    "actual_camera": "latitude:31.020000031316, longitude:-114.849999941326, distance:2.20000182795629E+4, tilt:0.0, azimuth:3.02370562734714E-8",
+    "streaming_progress": "95",
+    "screenshot": "view_13_san_felipe.png",
+    "visual_review": "pending human/model inspection; capture alone is not approval"
+  },
+  {
+    "view": "san_quintin",
+    "ordinal": 14,
+    "captured_at": "2026-11-02T12:55:37.606700-08:00",
+    "artifact_sha256": "fd4af889b7fc4908ece0d2b31f4cf670003d3d87f543e48ea8c8f550ebcbd9f6",
+    "requested_camera": {
+      "latitude": 30.55,
+      "longitude": -115.94,
+      "distance": 55000,
+      "tilt": 0,
+      "azimuth": 0
+    },
+    "actual_camera": "latitude:30.550000075579, longitude:-115.940000034504, distance:5.50005595443519E+4, tilt:0.0, azimuth:-1.75380301523546E-8",
+    "streaming_progress": "87",
+    "screenshot": "view_14_san_quintin.png",
+    "visual_review": "pending human/model inspection; capture alone is not approval"
+  },
+  {
+    "view": "el_rosario",
+    "ordinal": 15,
+    "captured_at": "2026-11-02T12:55:42.653487-08:00",
+    "artifact_sha256": "fd4af889b7fc4908ece0d2b31f4cf670003d3d87f543e48ea8c8f550ebcbd9f6",
+    "requested_camera": {
+      "latitude": 30.05,
+      "longitude": -115.5,
+      "distance": 70000,
+      "tilt": 0,
+      "azimuth": 0
+    },
+    "actual_camera": "latitude:30.049999812695, longitude:-115.500000145754, distance:7.00005083207458E+4, tilt:0.0, azimuth:-7.29869489970068E-8",
+    "streaming_progress": "99",
+    "screenshot": "view_15_el_rosario.png",
+    "visual_review": "pending human/model inspection; capture alone is not approval"
+  },
+  {
+    "view": "cedros",
+    "ordinal": 16,
+    "captured_at": "2026-11-02T12:58:12.836261-08:00",
+    "artifact_sha256": "fd4af889b7fc4908ece0d2b31f4cf670003d3d87f543e48ea8c8f550ebcbd9f6",
+    "requested_camera": {
+      "latitude": 28.13,
+      "longitude": -115.23,
+      "distance": 65000,
+      "tilt": 0,
+      "azimuth": 0
+    },
+    "actual_camera": "latitude:28.129999382096, longitude:-115.230000858459, distance:6.50000480608664E+4, tilt:0.0, azimuth:-4.04740891225914E-7",
+    "streaming_progress": "100",
+    "screenshot": "view_16_cedros.png",
+    "visual_review": "pending human/model inspection; capture alone is not approval"
+  },
+  {
+    "view": "transpeninsular",
+    "ordinal": 17,
+    "captured_at": "2026-11-02T12:58:18.038817-08:00",
+    "artifact_sha256": "fd4af889b7fc4908ece0d2b31f4cf670003d3d87f543e48ea8c8f550ebcbd9f6",
+    "requested_camera": {
+      "latitude": 27.0,
+      "longitude": -113.0,
+      "distance": 800000,
+      "tilt": 0,
+      "azimuth": 0
+    },
+    "actual_camera": "latitude:27.000001556868, longitude:-112.999999139011, distance:8.00095526331627E+5, tilt:0.0, azimuth:3.90880633458654E-7",
+    "streaming_progress": "77",
+    "screenshot": "view_17_transpeninsular.png",
+    "visual_review": "pending human/model inspection; capture alone is not approval"
+  },
+  {
+    "view": "mainland_continuations",
+    "ordinal": 18,
+    "captured_at": "2026-11-02T12:58:23.123627-08:00",
+    "artifact_sha256": "fd4af889b7fc4908ece0d2b31f4cf670003d3d87f543e48ea8c8f550ebcbd9f6",
+    "requested_camera": {
+      "latitude": 27.0,
+      "longitude": -108.0,
+      "distance": 1700000,
+      "tilt": 0,
+      "azimuth": 0
+    },
+    "actual_camera": "latitude:26.999997777123, longitude:-107.999999456703, distance:1.70020674666798E+6, tilt:0.0, azimuth:2.46651551186512E-7",
+    "streaming_progress": "66",
+    "screenshot": "view_18_mainland_continuations.png",
+    "visual_review": "pending human/model inspection; capture alone is not approval"
+  }
+]

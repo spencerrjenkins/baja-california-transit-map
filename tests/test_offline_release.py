@@ -33,6 +33,13 @@ def run(archive):
         environment=dict(os.environ,HTTPS_PROXY="http://127.0.0.1:9",HTTP_PROXY="http://127.0.0.1:9",ALL_PROXY="http://127.0.0.1:9",NO_PROXY="")
         # Block Python socket connections as well as proxy-mediated requests.
         wrapper="import runpy,sys,socket; socket.socket.connect=lambda *args,**kwargs: (_ for _ in ()).throw(RuntimeError('Network disabled for offline rebuild')); sys.argv=sys.argv[1:]; runpy.run_path(sys.argv[0],run_name='__main__')"
+        # Reconcile the packaged immutable base bundles plus explicit expansion
+        # patches before export; this must reproduce the supplied canonical file.
+        expected_canonical=digest(release/"data/canonical.json")
+        assembled=subprocess.run([sys.executable,"-c",wrapper,str(release/"scripts/assemble.py")],cwd=release,env=environment,text=True,capture_output=True,timeout=120)
+        if assembled.returncode:raise RuntimeError(assembled.stdout+assembled.stderr)
+        if digest(release/"data/canonical.json")!=expected_canonical:raise AssertionError("Packaged checkpoints do not reproduce canonical data")
+        report["checks"].append(dict(command="assemble.py",exit_code=0,canonical_sha256_matches=True))
         commands=[
             [sys.executable,"-c",wrapper,str(release/"scripts/build.py"),"--output",str(rebuilt)],
             [sys.executable,"-c",wrapper,str(release/"scripts/validate_delivery.py"),"--canonical",str(release/"data/canonical.json"),"--output",str(rebuilt),"--schema-dir",str(release/"research/schema")],

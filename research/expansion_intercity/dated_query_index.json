@@ -77,17 +77,22 @@
     "destination_slug": "culiacan",
     "requested_service_date": "2026-11-07",
     "service_date": "2026-11-07",
-    "status": "query_failed_or_city_unavailable_not_operating_status",
-    "available_journey_offer_count": 0,
-    "retrieved_at": "2026-11-01",
-    "request_start_utc": "2026-11-02T04:32:37.071880+00:00",
-    "request_end_utc": "2026-11-02T04:32:37.350975+00:00",
+    "status": "available_journeys_returned",
+    "available_journey_offer_count": 20,
+    "retrieved_at": "2026-11-02",
+    "request_start_utc": "2026-11-02T21:28:13.707554+00:00",
+    "request_end_utc": "2026-11-02T21:28:15.238322+00:00",
     "url": "https://viaje.reservamos.mx/search/mexicali/culiacan/07-nov-26/p/A1/departures",
     "source_ids": [
       "ei_reservamos_public_queries"
     ],
-    "line_ids": [],
-    "response_sha256": null,
+    "line_ids": [
+      "acn-gran-clase",
+      "tufesa-plus",
+      "tufesa-titanium",
+      "tufesa-titanum-doble-piso"
+    ],
+    "response_sha256": "71990d5914518815153d3e832ec5f0b6100e3415453c16c0a320f329d4a99a76",
     "reason": "Exact dated anonymous search. Empty means unavailable through this seller at this instant, not cancelled/no service. A bookable city pair does not prove full through-run endpoints."
   },
   {
@@ -99,17 +104,22 @@
     "destination_slug": "mexicali",
     "requested_service_date": "2026-11-08",
     "service_date": "2026-11-08",
-    "status": "query_failed_or_city_unavailable_not_operating_status",
-    "available_journey_offer_count": 0,
-    "retrieved_at": "2026-11-01",
-    "request_start_utc": "2026-11-02T04:32:37.552351+00:00",
-    "request_end_utc": "2026-11-02T04:32:37.799056+00:00",
+    "status": "available_journeys_returned",
+    "available_journey_offer_count": 17,
+    "retrieved_at": "2026-11-02",
+    "request_start_utc": "2026-11-02T21:28:17.245410+00:00",
+    "request_end_utc": "2026-11-02T21:28:20.079938+00:00",
     "url": "https://viaje.reservamos.mx/search/culiacan/mexicali/08-nov-26/p/A1/departures",
     "source_ids": [
       "ei_reservamos_public_queries"
     ],
-    "line_ids": [],
-    "response_sha256": null,
+    "line_ids": [
+      "acn-gran-clase",
+      "tufesa-plus",
+      "tufesa-titanium",
+      "tufesa-titanum-doble-piso"
+    ],
+    "response_sha256": "361fe5cbb072b9d19c20df1a5bb2aef3dfd5a2126b81a00e150909c1610e714b",
     "reason": "Exact dated anonymous search. Empty means unavailable through this seller at this instant, not cancelled/no service. A bookable city pair does not prove full through-run endpoints."
   },
   {
@@ -414,17 +424,21 @@
     "destination_slug": "hermosillo",
     "requested_service_date": "2026-11-02",
     "service_date": "2026-11-02",
-    "status": "query_failed_or_city_unavailable_not_operating_status",
-    "available_journey_offer_count": 0,
-    "retrieved_at": "2026-11-01",
-    "request_start_utc": "2026-11-02T04:32:37.804887+00:00",
-    "request_end_utc": "2026-11-02T04:32:38.130228+00:00",
+    "status": "available_journeys_returned",
+    "available_journey_offer_count": 8,
+    "retrieved_at": "2026-11-02",
+    "request_start_utc": "2026-11-02T21:28:22.094641+00:00",
+    "request_end_utc": "2026-11-02T21:28:23.531192+00:00",
     "url": "https://viaje.reservamos.mx/search/mexicali/hermosillo/02-nov-26/p/A1/departures",
     "source_ids": [
       "ei_reservamos_public_queries"
     ],
-    "line_ids": [],
-    "response_sha256": null,
+    "line_ids": [
+      "tufesa-plus",
+      "tufesa-titanium",
+      "tufesa-titanum-doble-piso"
+    ],
+    "response_sha256": "a49e0fc80ae739bf0e679b3ad89061bebec1b66438305fce32d5c0ecb46af443",
     "reason": "Exact dated anonymous search. Empty means unavailable through this seller at this instant, not cancelled/no service. A bookable city pair does not prove full through-run endpoints."
   },
   {
@@ -639,17 +653,17 @@
     "destination_slug": "mexicali",
     "requested_service_date": "2026-11-09",
     "service_date": "2026-11-09",
-    "status": "query_failed_or_city_unavailable_not_operating_status",
+    "status": "no_available_online_journeys_not_proof_no_service",
     "available_journey_offer_count": 0,
     "retrieved_at": "2026-11-02",
-    "request_start_utc": "2026-11-02T15:34:41.328913+00:00",
-    "request_end_utc": "2026-11-02T15:34:41.632055+00:00",
+    "request_start_utc": "2026-11-02T21:28:25.545635+00:00",
+    "request_end_utc": "2026-11-02T21:28:30.745661+00:00",
     "url": "https://viaje.reservamos.mx/search/san-felipe/mexicali/09-nov-26/p/A1/departures",
     "source_ids": [
       "ei_reservamos_public_queries"
     ],
     "line_ids": [],
-    "response_sha256": null,
+    "response_sha256": "e85639e3fb842a33a8e2f46bf2bbf6258d9e637ad9a96987f673eccaaca71c6b",
     "reason": "Exact dated anonymous search. Empty means unavailable through this seller at this instant, not cancelled/no service. A bookable city pair does not prove full through-run endpoints."
   },
   {
@@ -714,17 +728,17 @@
     "destination_slug": "hermosillo",
     "requested_service_date": "2026-11-09",
     "service_date": "2026-11-09",
-    "status": "query_failed_or_city_unavailable_not_operating_status",
+    "status": "no_available_online_journeys_not_proof_no_service",
     "available_journey_offer_count": 0,
-    "retrieved_at": "2026-11-01",
-    "request_start_utc": "2026-11-02T04:32:38.103219+00:00",
-    "request_end_utc": "2026-11-02T04:32:38.459925+00:00",
+    "retrieved_at": "2026-11-02",
+    "request_start_utc": "2026-11-02T21:28:32.764798+00:00",
+    "request_end_utc": "2026-11-02T21:28:38.333061+00:00",
     "url": "https://viaje.reservamos.mx/search/mexicali/hermosillo/09-nov-26/p/A1/departures",
     "source_ids": [
       "ei_reservamos_public_queries"
     ],
     "line_ids": [],
-    "response_sha256": null,
+    "response_sha256": "a27c9eea475fb5188ca5462bf19c60fb2fa64b48ce9dd78c9ffde2443bac102e",
     "reason": "Exact dated anonymous search. Empty means unavailable through this seller at this instant, not cancelled/no service. A bookable city pair does not prove full through-run endpoints."
   },
   {
@@ -836,17 +850,22 @@
     "destination_slug": "culiacan",
     "requested_service_date": "2026-11-09",
     "service_date": "2026-11-09",
-    "status": "query_failed_or_city_unavailable_not_operating_status",
-    "available_journey_offer_count": 0,
-    "retrieved_at": "2026-11-01",
-    "request_start_utc": "2026-11-02T04:32:37.304346+00:00",
-    "request_end_utc": "2026-11-02T04:32:37.548274+00:00",
+    "status": "available_journeys_returned",
+    "available_journey_offer_count": 20,
+    "retrieved_at": "2026-11-02",
+    "request_start_utc": "2026-11-02T21:28:40.347323+00:00",
+    "request_end_utc": "2026-11-02T21:28:42.761569+00:00",
     "url": "https://viaje.reservamos.mx/search/mexicali/culiacan/09-nov-26/p/A1/departures",
     "source_ids": [
       "ei_reservamos_public_queries"
     ],
-    "line_ids": [],
-    "response_sha256": null,
+    "line_ids": [
+      "acn-gran-clase",
+      "tufesa-plus",
+      "tufesa-titanium",
+      "tufesa-titanum-doble-piso"
+    ],
+    "response_sha256": "5646c860b04ecf9f2daf6c068944d87918dd7c26ba2bbf197021500301689346",
     "reason": "Exact dated anonymous search. Empty means unavailable through this seller at this instant, not cancelled/no service. A bookable city pair does not prove full through-run endpoints."
   },
   {
@@ -907,17 +926,21 @@
     "destination_slug": "hermosillo",
     "requested_service_date": "2026-11-08",
     "service_date": "2026-11-08",
-    "status": "query_failed_or_city_unavailable_not_operating_status",
-    "available_journey_offer_count": 0,
-    "retrieved_at": "2026-11-01",
-    "request_start_utc": "2026-11-02T04:32:37.872454+00:00",
-    "request_end_utc": "2026-11-02T04:32:38.152276+00:00",
+    "status": "available_journeys_returned",
+    "available_journey_offer_count": 22,
+    "retrieved_at": "2026-11-02",
+    "request_start_utc": "2026-11-02T21:28:44.774910+00:00",
+    "request_end_utc": "2026-11-02T21:28:47.655872+00:00",
     "url": "https://viaje.reservamos.mx/search/mexicali/hermosillo/08-nov-26/p/A1/departures",
     "source_ids": [
       "ei_reservamos_public_queries"
     ],
-    "line_ids": [],
-    "response_sha256": null,
+    "line_ids": [
+      "tufesa-plus",
+      "tufesa-titanium",
+      "tufesa-titanum-doble-piso"
+    ],
+    "response_sha256": "4a525afbb3317416ac9e440efdcc2af064637dc9f6b754a50638385a07b02cf6",
     "reason": "Exact dated anonymous search. Empty means unavailable through this seller at this instant, not cancelled/no service. A bookable city pair does not prove full through-run endpoints."
   },
   {
@@ -978,17 +1001,17 @@
     "destination_slug": "mexicali",
     "requested_service_date": "2026-11-16",
     "service_date": "2026-11-16",
-    "status": "query_failed_or_city_unavailable_not_operating_status",
+    "status": "no_available_online_journeys_not_proof_no_service",
     "available_journey_offer_count": 0,
     "retrieved_at": "2026-11-02",
-    "request_start_utc": "2026-11-02T15:34:41.633786+00:00",
-    "request_end_utc": "2026-11-02T15:34:41.974256+00:00",
+    "request_start_utc": "2026-11-02T21:28:49.671339+00:00",
+    "request_end_utc": "2026-11-02T21:28:54.753111+00:00",
     "url": "https://viaje.reservamos.mx/search/san-felipe/mexicali/16-nov-26/p/A1/departures",
     "source_ids": [
       "ei_reservamos_public_queries"
     ],
     "line_ids": [],
-    "response_sha256": null,
+    "response_sha256": "f611e3ca9b6a5309ed6f1d19dda5f8cffcefac323021286d4442f46e385cd94b",
     "reason": "Exact dated anonymous search. Empty means unavailable through this seller at this instant, not cancelled/no service. A bookable city pair does not prove full through-run endpoints."
   },
   {
@@ -1022,17 +1045,17 @@
     "destination_slug": "ensenada",
     "requested_service_date": "2026-11-09",
     "service_date": "2026-11-09",
-    "status": "query_failed_or_city_unavailable_not_operating_status",
+    "status": "no_available_online_journeys_not_proof_no_service",
     "available_journey_offer_count": 0,
     "retrieved_at": "2026-11-02",
-    "request_start_utc": "2026-11-02T15:34:38.903826+00:00",
-    "request_end_utc": "2026-11-02T15:34:39.283471+00:00",
+    "request_start_utc": "2026-11-02T21:28:56.768526+00:00",
+    "request_end_utc": "2026-11-02T21:29:01.739707+00:00",
     "url": "https://viaje.reservamos.mx/search/guerrero-negro/ensenada/09-nov-26/p/A1/departures",
     "source_ids": [
       "ei_reservamos_public_queries"
     ],
     "line_ids": [],
-    "response_sha256": null,
+    "response_sha256": "960393a08543a194e16c55ba2787d5e0c1e35bbdda850eabea555082fa7e76be",
     "reason": "Exact dated anonymous search. Empty means unavailable through this seller at this instant, not cancelled/no service. A bookable city pair does not prove full through-run endpoints."
   },
   {
@@ -1070,17 +1093,17 @@
     "destination_slug": "mexicali",
     "requested_service_date": "2026-11-07",
     "service_date": "2026-11-07",
-    "status": "query_failed_or_city_unavailable_not_operating_status",
+    "status": "no_available_online_journeys_not_proof_no_service",
     "available_journey_offer_count": 0,
     "retrieved_at": "2026-11-02",
-    "request_start_utc": "2026-11-02T15:34:40.850892+00:00",
-    "request_end_utc": "2026-11-02T15:34:41.076233+00:00",
+    "request_start_utc": "2026-11-02T21:29:03.750815+00:00",
+    "request_end_utc": "2026-11-02T21:29:08.583098+00:00",
     "url": "https://viaje.reservamos.mx/search/san-felipe/mexicali/07-nov-26/p/A1/departures",
     "source_ids": [
       "ei_reservamos_public_queries"
     ],
     "line_ids": [],
-    "response_sha256": null,
+    "response_sha256": "5eba7de9caa57447e97ac0b539ae24ec0f1c02f96e17ebddc6ec07421ec61d48",
     "reason": "Exact dated anonymous search. Empty means unavailable through this seller at this instant, not cancelled/no service. A bookable city pair does not prove full through-run endpoints."
   },
   {
@@ -1136,17 +1159,21 @@
     "destination_slug": "hermosillo",
     "requested_service_date": "2026-11-07",
     "service_date": "2026-11-07",
-    "status": "query_failed_or_city_unavailable_not_operating_status",
-    "available_journey_offer_count": 0,
-    "retrieved_at": "2026-11-01",
-    "request_start_utc": "2026-11-02T04:32:37.805152+00:00",
-    "request_end_utc": "2026-11-02T04:32:38.099724+00:00",
+    "status": "available_journeys_returned",
+    "available_journey_offer_count": 22,
+    "retrieved_at": "2026-11-02",
+    "request_start_utc": "2026-11-02T21:29:10.596622+00:00",
+    "request_end_utc": "2026-11-02T21:29:13.151155+00:00",
     "url": "https://viaje.reservamos.mx/search/mexicali/hermosillo/07-nov-26/p/A1/departures",
     "source_ids": [
       "ei_reservamos_public_queries"
     ],
-    "line_ids": [],
-    "response_sha256": null,
+    "line_ids": [
+      "tufesa-plus",
+      "tufesa-titanium",
+      "tufesa-titanum-doble-piso"
+    ],
+    "response_sha256": "df8a751ad4e10714dd78666f2ada20a5e72d9fc17a476a5a500df59805763eca",
     "reason": "Exact dated anonymous search. Empty means unavailable through this seller at this instant, not cancelled/no service. A bookable city pair does not prove full through-run endpoints."
   },
   {
@@ -1357,17 +1384,22 @@
     "destination_slug": "mexicali",
     "requested_service_date": "2026-11-08",
     "service_date": "2026-11-08",
-    "status": "query_failed_or_city_unavailable_not_operating_status",
-    "available_journey_offer_count": 0,
-    "retrieved_at": "2026-11-01",
-    "request_start_utc": "2026-11-02T04:32:36.592301+00:00",
-    "request_end_utc": "2026-11-02T04:32:36.949564+00:00",
+    "status": "available_journeys_returned",
+    "available_journey_offer_count": 7,
+    "retrieved_at": "2026-11-02",
+    "request_start_utc": "2026-11-02T21:29:15.168372+00:00",
+    "request_end_utc": "2026-11-02T21:29:16.901954+00:00",
     "url": "https://viaje.reservamos.mx/search/guasave/mexicali/08-nov-26/p/A1/departures",
     "source_ids": [
       "ei_reservamos_public_queries"
     ],
-    "line_ids": [],
-    "response_sha256": null,
+    "line_ids": [
+      "acn-gran-clase",
+      "tufesa-plus",
+      "tufesa-titanium",
+      "tufesa-titanum-doble-piso"
+    ],
+    "response_sha256": "a44429265cfe3404c8f0cb9c447315b3bc69e43bb525c1e13f668117bdf6212f",
     "reason": "Exact dated anonymous search. Empty means unavailable through this seller at this instant, not cancelled/no service. A bookable city pair does not prove full through-run endpoints."
   },
   {
@@ -1379,17 +1411,21 @@
     "destination_slug": "mexicali",
     "requested_service_date": "2026-11-07",
     "service_date": "2026-11-07",
-    "status": "query_failed_or_city_unavailable_not_operating_status",
-    "available_journey_offer_count": 0,
-    "retrieved_at": "2026-11-01",
-    "request_start_utc": "2026-11-02T04:32:38.156884+00:00",
-    "request_end_utc": "2026-11-02T04:32:38.595387+00:00",
+    "status": "available_journeys_returned",
+    "available_journey_offer_count": 12,
+    "retrieved_at": "2026-11-02",
+    "request_start_utc": "2026-11-02T21:29:18.915873+00:00",
+    "request_end_utc": "2026-11-02T21:29:20.177370+00:00",
     "url": "https://viaje.reservamos.mx/search/hermosillo/mexicali/07-nov-26/p/A1/departures",
     "source_ids": [
       "ei_reservamos_public_queries"
     ],
-    "line_ids": [],
-    "response_sha256": null,
+    "line_ids": [
+      "tufesa-plus",
+      "tufesa-titanium",
+      "tufesa-titanum-doble-piso"
+    ],
+    "response_sha256": "6cfb4d4ba417bf0765c08c9f40411266c507b8e8d1612bcf25eea4ca7050503d",
     "reason": "Exact dated anonymous search. Empty means unavailable through this seller at this instant, not cancelled/no service. A bookable city pair does not prove full through-run endpoints."
   },
   {
@@ -1574,17 +1610,22 @@
     "destination_slug": "mexicali",
     "requested_service_date": "2026-11-09",
     "service_date": "2026-11-09",
-    "status": "query_failed_or_city_unavailable_not_operating_status",
-    "available_journey_offer_count": 0,
-    "retrieved_at": "2026-11-01",
-    "request_start_utc": "2026-11-02T04:32:36.931949+00:00",
-    "request_end_utc": "2026-11-02T04:32:37.243177+00:00",
+    "status": "available_journeys_returned",
+    "available_journey_offer_count": 13,
+    "retrieved_at": "2026-11-02",
+    "request_start_utc": "2026-11-02T21:29:22.194945+00:00",
+    "request_end_utc": "2026-11-02T21:29:24.861057+00:00",
     "url": "https://viaje.reservamos.mx/search/guasave/mexicali/09-nov-26/p/A1/departures",
     "source_ids": [
       "ei_reservamos_public_queries"
     ],
-    "line_ids": [],
-    "response_sha256": null,
+    "line_ids": [
+      "acn-gran-clase",
+      "tufesa-plus",
+      "tufesa-titanium",
+      "tufesa-titanum-doble-piso"
+    ],
+    "response_sha256": "9857133fa8f329ce7328dc8dd863f041a177a331cc9dc82d2791574ab0f459c2",
     "reason": "Exact dated anonymous search. Empty means unavailable through this seller at this instant, not cancelled/no service. A bookable city pair does not prove full through-run endpoints."
   },
   {
@@ -1795,17 +1836,17 @@
     "destination_slug": "san-felipe",
     "requested_service_date": "2026-11-16",
     "service_date": "2026-11-16",
-    "status": "query_failed_or_city_unavailable_not_operating_status",
+    "status": "no_available_online_journeys_not_proof_no_service",
     "available_journey_offer_count": 0,
     "retrieved_at": "2026-11-02",
-    "request_start_utc": "2026-11-02T15:34:40.171160+00:00",
-    "request_end_utc": "2026-11-02T15:34:40.574930+00:00",
+    "request_start_utc": "2026-11-02T21:29:26.873003+00:00",
+    "request_end_utc": "2026-11-02T21:29:32.304923+00:00",
     "url": "https://viaje.reservamos.mx/search/mexicali/san-felipe/16-nov-26/p/A1/departures",
     "source_ids": [
       "ei_reservamos_public_queries"
     ],
     "line_ids": [],
-    "response_sha256": null,
+    "response_sha256": "f8f89c7eb1f61671bdddf70a44e2a4a030fc3c4bcdfc50ec0d7ff5e80a3c7ba4",
     "reason": "Exact dated anonymous search. Empty means unavailable through this seller at this instant, not cancelled/no service. A bookable city pair does not prove full through-run endpoints."
   },
   {
@@ -1916,17 +1957,17 @@
     "destination_slug": "san-felipe",
     "requested_service_date": "2026-11-07",
     "service_date": "2026-11-07",
-    "status": "query_failed_or_city_unavailable_not_operating_status",
+    "status": "no_available_online_journeys_not_proof_no_service",
     "available_journey_offer_count": 0,
     "retrieved_at": "2026-11-02",
-    "request_start_utc": "2026-11-02T15:34:39.285118+00:00",
-    "request_end_utc": "2026-11-02T15:34:39.559452+00:00",
+    "request_start_utc": "2026-11-02T21:29:34.317921+00:00",
+    "request_end_utc": "2026-11-02T21:29:39.393110+00:00",
     "url": "https://viaje.reservamos.mx/search/mexicali/san-felipe/07-nov-26/p/A1/departures",
     "source_ids": [
       "ei_reservamos_public_queries"
     ],
     "line_ids": [],
-    "response_sha256": null,
+    "response_sha256": "a11329fba17747ea88cc2fad837b07991138444c588e4b8a08cfe7f61eace6ce",
     "reason": "Exact dated anonymous search. Empty means unavailable through this seller at this instant, not cancelled/no service. A bookable city pair does not prove full through-run endpoints."
   },
   {
@@ -2379,17 +2420,22 @@
     "destination_slug": "guasave",
     "requested_service_date": "2026-11-09",
     "service_date": "2026-11-09",
-    "status": "query_failed_or_city_unavailable_not_operating_status",
-    "available_journey_offer_count": 0,
-    "retrieved_at": "2026-11-01",
-    "request_start_utc": "2026-11-02T04:32:35.446940+00:00",
-    "request_end_utc": "2026-11-02T04:32:35.766861+00:00",
+    "status": "available_journeys_returned",
+    "available_journey_offer_count": 18,
+    "retrieved_at": "2026-11-02",
+    "request_start_utc": "2026-11-02T21:29:41.410796+00:00",
+    "request_end_utc": "2026-11-02T21:29:43.892298+00:00",
     "url": "https://viaje.reservamos.mx/search/mexicali/guasave/09-nov-26/p/A1/departures",
     "source_ids": [
       "ei_reservamos_public_queries"
     ],
-    "line_ids": [],
-    "response_sha256": null,
+    "line_ids": [
+      "acn-gran-clase",
+      "tufesa-plus",
+      "tufesa-titanium",
+      "tufesa-titanum-doble-piso"
+    ],
+    "response_sha256": "08845a42422c390bbd120ef84ad613c1475b448f75f0d2a14feaf1fc15996d26",
     "reason": "Exact dated anonymous search. Empty means unavailable through this seller at this instant, not cancelled/no service. A bookable city pair does not prove full through-run endpoints."
   },
   {
@@ -2576,17 +2622,19 @@
     "destination_slug": "mexicali",
     "requested_service_date": "2026-11-07",
     "service_date": "2026-11-07",
-    "status": "query_failed_or_city_unavailable_not_operating_status",
-    "available_journey_offer_count": 0,
-    "retrieved_at": "2026-11-01",
-    "request_start_utc": "2026-11-02T04:32:37.521729+00:00",
-    "request_end_utc": "2026-11-02T04:32:37.798885+00:00",
+    "status": "available_journeys_returned",
+    "available_journey_offer_count": 1,
+    "retrieved_at": "2026-11-02",
+    "request_start_utc": "2026-11-02T21:29:45.911422+00:00",
+    "request_end_utc": "2026-11-02T21:29:47.008330+00:00",
     "url": "https://viaje.reservamos.mx/search/culiacan/mexicali/07-nov-26/p/A1/departures",
     "source_ids": [
       "ei_reservamos_public_queries"
     ],
-    "line_ids": [],
-    "response_sha256": null,
+    "line_ids": [
+      "acn-gran-clase"
+    ],
+    "response_sha256": "89c443bd7065be6fc82c721043f455e4a0ed7d74098c7b8beacd587f90eb7ec3",
     "reason": "Exact dated anonymous search. Empty means unavailable through this seller at this instant, not cancelled/no service. A bookable city pair does not prove full through-run endpoints."
   },
   {
@@ -2723,17 +2771,17 @@
     "destination_slug": "san-felipe",
     "requested_service_date": "2026-11-09",
     "service_date": "2026-11-09",
-    "status": "query_failed_or_city_unavailable_not_operating_status",
+    "status": "no_available_online_journeys_not_proof_no_service",
     "available_journey_offer_count": 0,
     "retrieved_at": "2026-11-02",
-    "request_start_utc": "2026-11-02T15:34:39.864908+00:00",
-    "request_end_utc": "2026-11-02T15:34:40.170125+00:00",
+    "request_start_utc": "2026-11-02T21:29:49.025929+00:00",
+    "request_end_utc": "2026-11-02T21:29:54.065646+00:00",
     "url": "https://viaje.reservamos.mx/search/mexicali/san-felipe/09-nov-26/p/A1/departures",
     "source_ids": [
       "ei_reservamos_public_queries"
     ],
     "line_ids": [],
-    "response_sha256": null,
+    "response_sha256": "f302792b0063b8046a0f1a74b4f3c4d61eb3a6f88aeda10207879de1a39a125b",
     "reason": "Exact dated anonymous search. Empty means unavailable through this seller at this instant, not cancelled/no service. A bookable city pair does not prove full through-run endpoints."
   },
   {
@@ -2771,17 +2819,19 @@
     "destination_slug": "culiacan",
     "requested_service_date": "2026-11-02",
     "service_date": "2026-11-02",
-    "status": "query_failed_or_city_unavailable_not_operating_status",
-    "available_journey_offer_count": 0,
-    "retrieved_at": "2026-11-01",
-    "request_start_utc": "2026-11-02T04:32:36.955249+00:00",
-    "request_end_utc": "2026-11-02T04:32:37.296055+00:00",
+    "status": "available_journeys_returned",
+    "available_journey_offer_count": 2,
+    "retrieved_at": "2026-11-02",
+    "request_start_utc": "2026-11-02T21:29:56.077664+00:00",
+    "request_end_utc": "2026-11-02T21:29:57.452922+00:00",
     "url": "https://viaje.reservamos.mx/search/mexicali/culiacan/02-nov-26/p/A1/departures",
     "source_ids": [
       "ei_reservamos_public_queries"
     ],
-    "line_ids": [],
-    "response_sha256": null,
+    "line_ids": [
+      "tufesa-plus"
+    ],
+    "response_sha256": "a813c1b2300f6c3b4f99258f01d6add83f09dee2ba5a33bfefe8ff8e93af1516",
     "reason": "Exact dated anonymous search. Empty means unavailable through this seller at this instant, not cancelled/no service. A bookable city pair does not prove full through-run endpoints."
   },
   {
@@ -3036,17 +3086,20 @@
     "destination_slug": "mexicali",
     "requested_service_date": "2026-11-02",
     "service_date": "2026-11-02",
-    "status": "query_failed_or_city_unavailable_not_operating_status",
-    "available_journey_offer_count": 0,
-    "retrieved_at": "2026-11-01",
-    "request_start_utc": "2026-11-02T04:32:35.773560+00:00",
-    "request_end_utc": "2026-11-02T04:32:36.176929+00:00",
+    "status": "available_journeys_returned",
+    "available_journey_offer_count": 4,
+    "retrieved_at": "2026-11-02",
+    "request_start_utc": "2026-11-02T21:29:59.467236+00:00",
+    "request_end_utc": "2026-11-02T21:30:00.812368+00:00",
     "url": "https://viaje.reservamos.mx/search/guasave/mexicali/02-nov-26/p/A1/departures",
     "source_ids": [
       "ei_reservamos_public_queries"
     ],
-    "line_ids": [],
-    "response_sha256": null,
+    "line_ids": [
+      "tufesa-plus",
+      "tufesa-titanium"
+    ],
+    "response_sha256": "5b1c19a9592703016d78e6be2006dd3c8feed959b39a6c4dcc08f03caeb9b1f0",
     "reason": "Exact dated anonymous search. Empty means unavailable through this seller at this instant, not cancelled/no service. A bookable city pair does not prove full through-run endpoints."
   },
   {
@@ -3854,17 +3907,17 @@
     "destination_slug": "san-felipe",
     "requested_service_date": "2026-11-08",
     "service_date": "2026-11-08",
-    "status": "query_failed_or_city_unavailable_not_operating_status",
+    "status": "no_available_online_journeys_not_proof_no_service",
     "available_journey_offer_count": 0,
     "retrieved_at": "2026-11-02",
-    "request_start_utc": "2026-11-02T15:34:39.560594+00:00",
-    "request_end_utc": "2026-11-02T15:34:39.863984+00:00",
+    "request_start_utc": "2026-11-02T21:30:02.827825+00:00",
+    "request_end_utc": "2026-11-02T21:30:07.979692+00:00",
     "url": "https://viaje.reservamos.mx/search/mexicali/san-felipe/08-nov-26/p/A1/departures",
     "source_ids": [
       "ei_reservamos_public_queries"
     ],
     "line_ids": [],
-    "response_sha256": null,
+    "response_sha256": "a884b24fb870cd2fcefef6d7b1a8ebb49273e202135aed92c224f000c1a44763",
     "reason": "Exact dated anonymous search. Empty means unavailable through this seller at this instant, not cancelled/no service. A bookable city pair does not prove full through-run endpoints."
   },
   {
@@ -4069,17 +4122,17 @@
     "destination_slug": "mexicali",
     "requested_service_date": "2026-11-08",
     "service_date": "2026-11-08",
-    "status": "query_failed_or_city_unavailable_not_operating_status",
+    "status": "no_available_online_journeys_not_proof_no_service",
     "available_journey_offer_count": 0,
     "retrieved_at": "2026-11-02",
-    "request_start_utc": "2026-11-02T15:34:41.078150+00:00",
-    "request_end_utc": "2026-11-02T15:34:41.327785+00:00",
+    "request_start_utc": "2026-11-02T21:30:09.994593+00:00",
+    "request_end_utc": "2026-11-02T21:30:15.395681+00:00",
     "url": "https://viaje.reservamos.mx/search/san-felipe/mexicali/08-nov-26/p/A1/departures",
     "source_ids": [
       "ei_reservamos_public_queries"
     ],
     "line_ids": [],
-    "response_sha256": null,
+    "response_sha256": "1136305be5685c13997db7395758974fc59186b45898d5a39ee06de2f8ad0137",
     "reason": "Exact dated anonymous search. Empty means unavailable through this seller at this instant, not cancelled/no service. A bookable city pair does not prove full through-run endpoints."
   },
   {
@@ -4091,17 +4144,21 @@
     "destination_slug": "mexicali",
     "requested_service_date": "2026-11-09",
     "service_date": "2026-11-09",
-    "status": "query_failed_or_city_unavailable_not_operating_status",
-    "available_journey_offer_count": 0,
-    "retrieved_at": "2026-11-01",
-    "request_start_utc": "2026-11-02T04:32:38.501552+00:00",
-    "request_end_utc": "2026-11-02T04:32:38.955287+00:00",
+    "status": "available_journeys_returned",
+    "available_journey_offer_count": 24,
+    "retrieved_at": "2026-11-02",
+    "request_start_utc": "2026-11-02T21:30:17.407525+00:00",
+    "request_end_utc": "2026-11-02T21:30:19.297709+00:00",
     "url": "https://viaje.reservamos.mx/search/hermosillo/mexicali/09-nov-26/p/A1/departures",
     "source_ids": [
       "ei_reservamos_public_queries"
     ],
-    "line_ids": [],
-    "response_sha256": null,
+    "line_ids": [
+      "tufesa-plus",
+      "tufesa-titanium",
+      "tufesa-titanum-doble-piso"
+    ],
+    "response_sha256": "31501d525a2f5ad4fc058bb86a31e113b56843dacb95c93e81c001b55eb1557f",
     "reason": "Exact dated anonymous search. Empty means unavailable through this seller at this instant, not cancelled/no service. A bookable city pair does not prove full through-run endpoints."
   },
   {
@@ -4240,17 +4297,22 @@
     "destination_slug": "mexicali",
     "requested_service_date": "2026-11-07",
     "service_date": "2026-11-07",
-    "status": "query_failed_or_city_unavailable_not_operating_status",
-    "available_journey_offer_count": 0,
-    "retrieved_at": "2026-11-01",
-    "request_start_utc": "2026-11-02T04:32:36.184520+00:00",
-    "request_end_utc": "2026-11-02T04:32:36.587188+00:00",
+    "status": "available_journeys_returned",
+    "available_journey_offer_count": 13,
+    "retrieved_at": "2026-11-02",
+    "request_start_utc": "2026-11-02T21:30:21.311272+00:00",
+    "request_end_utc": "2026-11-02T21:30:24.136830+00:00",
     "url": "https://viaje.reservamos.mx/search/guasave/mexicali/07-nov-26/p/A1/departures",
     "source_ids": [
       "ei_reservamos_public_queries"
     ],
-    "line_ids": [],
-    "response_sha256": null,
+    "line_ids": [
+      "acn-gran-clase",
+      "tufesa-plus",
+      "tufesa-titanium",
+      "tufesa-titanum-doble-piso"
+    ],
+    "response_sha256": "e55c9d65ef29d7538ef1b6a4d06d67dae1b57a03a5aad44f299e5aabdef86e28",
     "reason": "Exact dated anonymous search. Empty means unavailable through this seller at this instant, not cancelled/no service. A bookable city pair does not prove full through-run endpoints."
   },
   {
@@ -4534,17 +4596,17 @@
     "destination_slug": "mexicali",
     "requested_service_date": "2026-11-03",
     "service_date": "2026-11-03",
-    "status": "query_failed_or_city_unavailable_not_operating_status",
+    "status": "no_available_online_journeys_not_proof_no_service",
     "available_journey_offer_count": 0,
     "retrieved_at": "2026-11-02",
-    "request_start_utc": "2026-11-02T15:34:40.575928+00:00",
-    "request_end_utc": "2026-11-02T15:34:40.849741+00:00",
+    "request_start_utc": "2026-11-02T21:30:26.148794+00:00",
+    "request_end_utc": "2026-11-02T21:30:31.277105+00:00",
     "url": "https://viaje.reservamos.mx/search/san-felipe/mexicali/03-nov-26/p/A1/departures",
     "source_ids": [
       "ei_reservamos_public_queries"
     ],
     "line_ids": [],
-    "response_sha256": null,
+    "response_sha256": "b8ba5a584a1e808b9867b1254cdd4014efde930ecdbf33388e27bfff228273d0",
     "reason": "Exact dated anonymous search. Empty means unavailable through this seller at this instant, not cancelled/no service. A bookable city pair does not prove full through-run endpoints."
   },
   {
@@ -4727,17 +4789,21 @@
     "destination_slug": "mexicali",
     "requested_service_date": "2026-11-08",
     "service_date": "2026-11-08",
-    "status": "query_failed_or_city_unavailable_not_operating_status",
-    "available_journey_offer_count": 0,
-    "retrieved_at": "2026-11-01",
-    "request_start_utc": "2026-11-02T04:32:38.463070+00:00",
-    "request_end_utc": "2026-11-02T04:32:38.910587+00:00",
+    "status": "available_journeys_returned",
+    "available_journey_offer_count": 12,
+    "retrieved_at": "2026-11-02",
+    "request_start_utc": "2026-11-02T21:30:33.292257+00:00",
+    "request_end_utc": "2026-11-02T21:30:35.028024+00:00",
     "url": "https://viaje.reservamos.mx/search/hermosillo/mexicali/08-nov-26/p/A1/departures",
     "source_ids": [
       "ei_reservamos_public_queries"
     ],
-    "line_ids": [],
-    "response_sha256": null,
+    "line_ids": [
+      "tufesa-plus",
+      "tufesa-titanium",
+      "tufesa-titanum-doble-piso"
+    ],
+    "response_sha256": "afd9a2c49a5b29995c5b8e8323a76ac23aed32a09544c324e087e63e78ce0dca",
     "reason": "Exact dated anonymous search. Empty means unavailable through this seller at this instant, not cancelled/no service. A bookable city pair does not prove full through-run endpoints."
   },
   {
@@ -5001,17 +5067,22 @@
     "destination_slug": "culiacan",
     "requested_service_date": "2026-11-08",
     "service_date": "2026-11-08",
-    "status": "query_failed_or_city_unavailable_not_operating_status",
-    "available_journey_offer_count": 0,
-    "retrieved_at": "2026-11-01",
-    "request_start_utc": "2026-11-02T04:32:37.249153+00:00",
-    "request_end_utc": "2026-11-02T04:32:37.516457+00:00",
+    "status": "available_journeys_returned",
+    "available_journey_offer_count": 20,
+    "retrieved_at": "2026-11-02",
+    "request_start_utc": "2026-11-02T21:30:37.037282+00:00",
+    "request_end_utc": "2026-11-02T21:30:38.661573+00:00",
     "url": "https://viaje.reservamos.mx/search/mexicali/culiacan/08-nov-26/p/A1/departures",
     "source_ids": [
       "ei_reservamos_public_queries"
     ],
-    "line_ids": [],
-    "response_sha256": null,
+    "line_ids": [
+      "acn-gran-clase",
+      "tufesa-plus",
+      "tufesa-titanium",
+      "tufesa-titanum-doble-piso"
+    ],
+    "response_sha256": "12a072d219413086e3c0e1839c82900606d22908cf126bbbcfe6800ca5f506d4",
     "reason": "Exact dated anonymous search. Empty means unavailable through this seller at this instant, not cancelled/no service. A bookable city pair does not prove full through-run endpoints."
   },
   {
@@ -5341,17 +5412,20 @@
     "destination_slug": "mexicali",
     "requested_service_date": "2026-11-02",
     "service_date": "2026-11-02",
-    "status": "query_failed_or_city_unavailable_not_operating_status",
-    "available_journey_offer_count": 0,
-    "retrieved_at": "2026-11-01",
-    "request_start_utc": "2026-11-02T04:32:37.355475+00:00",
-    "request_end_utc": "2026-11-02T04:32:37.603790+00:00",
+    "status": "available_journeys_returned",
+    "available_journey_offer_count": 4,
+    "retrieved_at": "2026-11-02",
+    "request_start_utc": "2026-11-02T21:30:40.680965+00:00",
+    "request_end_utc": "2026-11-02T21:30:42.138387+00:00",
     "url": "https://viaje.reservamos.mx/search/culiacan/mexicali/02-nov-26/p/A1/departures",
     "source_ids": [
       "ei_reservamos_public_queries"
     ],
-    "line_ids": [],
-    "response_sha256": null,
+    "line_ids": [
+      "tufesa-plus",
+      "tufesa-titanium"
+    ],
+    "response_sha256": "c8e0bb983c0d735e39930d17e44d954eed558f82cc1178f8ef30afc3f7c4bafc",
     "reason": "Exact dated anonymous search. Empty means unavailable through this seller at this instant, not cancelled/no service. A bookable city pair does not prove full through-run endpoints."
   },
   {
@@ -5415,17 +5489,20 @@
     "destination_slug": "mexicali",
     "requested_service_date": "2026-11-02",
     "service_date": "2026-11-02",
-    "status": "query_failed_or_city_unavailable_not_operating_status",
-    "available_journey_offer_count": 0,
-    "retrieved_at": "2026-11-01",
-    "request_start_utc": "2026-11-02T04:32:38.135504+00:00",
-    "request_end_utc": "2026-11-02T04:32:38.498396+00:00",
+    "status": "available_journeys_returned",
+    "available_journey_offer_count": 4,
+    "retrieved_at": "2026-11-02",
+    "request_start_utc": "2026-11-02T21:30:44.159149+00:00",
+    "request_end_utc": "2026-11-02T21:30:45.313897+00:00",
     "url": "https://viaje.reservamos.mx/search/hermosillo/mexicali/02-nov-26/p/A1/departures",
     "source_ids": [
       "ei_reservamos_public_queries"
     ],
-    "line_ids": [],
-    "response_sha256": null,
+    "line_ids": [
+      "tufesa-plus",
+      "tufesa-titanum-doble-piso"
+    ],
+    "response_sha256": "d20c011fcd66538be15f165df032751287a5373f16176c7cc31e3f815dbb6f9e",
     "reason": "Exact dated anonymous search. Empty means unavailable through this seller at this instant, not cancelled/no service. A bookable city pair does not prove full through-run endpoints."
   },
   {
@@ -5592,17 +5669,22 @@
     "destination_slug": "mexicali",
     "requested_service_date": "2026-11-09",
     "service_date": "2026-11-09",
-    "status": "query_failed_or_city_unavailable_not_operating_status",
-    "available_journey_offer_count": 0,
-    "retrieved_at": "2026-11-01",
-    "request_start_utc": "2026-11-02T04:32:37.607913+00:00",
-    "request_end_utc": "2026-11-02T04:32:37.868255+00:00",
+    "status": "available_journeys_returned",
+    "available_journey_offer_count": 17,
+    "retrieved_at": "2026-11-02",
+    "request_start_utc": "2026-11-02T21:30:47.332481+00:00",
+    "request_end_utc": "2026-11-02T21:30:50.171672+00:00",
     "url": "https://viaje.reservamos.mx/search/culiacan/mexicali/09-nov-26/p/A1/departures",
     "source_ids": [
       "ei_reservamos_public_queries"
     ],
-    "line_ids": [],
-    "response_sha256": null,
+    "line_ids": [
+      "acn-gran-clase",
+      "tufesa-plus",
+      "tufesa-titanium",
+      "tufesa-titanum-doble-piso"
+    ],
+    "response_sha256": "f77e986aa323a8044d5c44fa99f9fd21852b9b1500e8ee262a156303a8731b1e",
     "reason": "Exact dated anonymous search. Empty means unavailable through this seller at this instant, not cancelled/no service. A bookable city pair does not prove full through-run endpoints."
   }
 ]

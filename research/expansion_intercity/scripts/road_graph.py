@@ -11,10 +11,10 @@ def metres(a,b):
  x=(a[0]-b[0])*math.cos(math.radians((a[1]+b[1])/2));y=a[1]-b[1];return math.hypot(x,y)*111195
 class Roads:
  def __init__(self):
-  print('Loading exact OSM reference ways',flush=True);fs=json.load(open(ROOT/'research/expansion_core/roads_mexico.geojson'))['features'];self.ways={}
+  print('Loading exact OSM reference ways',flush=True);fs=json.load(open(ROOT/'research/expansion_core/roads_mexico.geojson'))['features'];extra=P/'intercity_city_roads.geojson';fs+=json.load(open(extra))['features'] if extra.exists() else [];self.ways={}
   for f in fs:
    p=f['properties'];pts=f['geometry']['coordinates'];x,y=pts[0][:2];h=p.get('highway','')
-   if -117.6<x<-98 and 19<y<33.1 and (h in ['motorway','trunk','primary','motorway_link','trunk_link','primary_link'] or (x<-112 and h in ['secondary','tertiary','secondary_link','tertiary_link'])):self.ways[p['osm_way_id']]=f
+   if p.get('in_intercity_city_detail') or (-117.6<x<-98 and 19<y<33.1 and (h in ['motorway','trunk','primary','motorway_link','trunk_link','primary_link'] or (x<-112 and h in ['secondary','tertiary','secondary_link','tertiary_link']))):self.ways[p['osm_way_id']]=f
   del fs;freq=collections.Counter(n for f in self.ways.values() for n in f['properties']['node_ids']);self.g=nx.DiGraph();self.coords={};self.edges={}
   for wid,f in self.ways.items():
    p=f['properties'];ns=p['node_ids'];ps=f['geometry']['coordinates'];cuts=[0]+[i for i in range(1,len(ns)-1) if freq[ns[i]]>1]+[len(ns)-1]

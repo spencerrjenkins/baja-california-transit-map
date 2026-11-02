@@ -1,0 +1,984 @@
+{
+  "updates": {
+    "stops": [
+      {
+        "id": "core_comunder_stop_169536862629400",
+        "notes": "Coordinates supplied by operator; street side/platform not independently surveyed. Spatial alignment review, November 2, 2026: this published point is 117.16 m from core_comunder_19_vespertino (point source IDs: core_comunder_json; path source IDs: core_comunder_json). Coordinates and linework remain exactly as sourced. The offset is a geometric distance, not a verified walking connection. Exact boarding entrance, street side and any omitted route detail require confirmation; the offset does not by itself identify which source is wrong.",
+        "spatial_alignment_review_note": "Spatial alignment review, November 2, 2026: this published point is 117.16 m from core_comunder_19_vespertino (point source IDs: core_comunder_json; path source IDs: core_comunder_json). Coordinates and linework remain exactly as sourced. The offset is a geometric distance, not a verified walking connection. Exact boarding entrance, street side and any omitted route detail require confirmation; the offset does not by itself identify which source is wrong.",
+        "source_path_alignment_observations": [
+          {
+            "pattern_id": "core_comunder_19_vespertino",
+            "stop_id": "core_comunder_stop_169536862629400",
+            "stop_name": "EJIDO HECHICERA",
+            "source_point_coordinates": [
+              -115.141598,
+              32.551402
+            ],
+            "nearest_source_path_distance_m": 117.16,
+            "point_source_ids": [
+              "core_comunder_json"
+            ],
+            "path_source_ids": [
+              "core_comunder_json"
+            ],
+            "checked_at": "2026-11-02",
+            "method": "Nearest-point distance after WGS84 to EPSG32611 projection; geometric offset only, not walking distance/time.",
+            "interpretation": "Source point and path retained. Exact boarding entrance/street side or omitted path detail requires confirmation; distance alone does not establish which source is wrong."
+          }
+        ]
+      },
+      {
+        "id": "core_comunder_stop_5acaed182855aea",
+        "notes": "Coordinates supplied by operator; street side/platform not independently surveyed. Spatial alignment review, November 2, 2026: this published point is 116.15 m from core_comunder_19_vespertino (point source IDs: core_comunder_json; path source IDs: core_comunder_json). Coordinates and linework remain exactly as sourced. The offset is a geometric distance, not a verified walking connection. Exact boarding entrance, street side and any omitted route detail require confirmation; the offset does not by itself identify which source is wrong.",
+        "spatial_alignment_review_note": "Spatial alignment review, November 2, 2026: this published point is 116.15 m from core_comunder_19_vespertino (point source IDs: core_comunder_json; path source IDs: core_comunder_json). Coordinates and linework remain exactly as sourced. The offset is a geometric distance, not a verified walking connection. Exact boarding entrance, street side and any omitted route detail require confirmation; the offset does not by itself identify which source is wrong.",
+        "source_path_alignment_observations": [
+          {
+            "pattern_id": "core_comunder_19_vespertino",
+            "stop_id": "core_comunder_stop_5acaed182855aea",
+            "stop_name": "EJIDO POLVORA",
+            "source_point_coordinates": [
+              -115.194179,
+              32.55174
+            ],
+            "nearest_source_path_distance_m": 116.15,
+            "point_source_ids": [
+              "core_comunder_json"
+            ],
+            "path_source_ids": [
+              "core_comunder_json"
+            ],
+            "checked_at": "2026-11-02",
+            "method": "Nearest-point distance after WGS84 to EPSG32611 projection; geometric offset only, not walking distance/time.",
+            "interpretation": "Source point and path retained. Exact boarding entrance/street side or omitted path detail requires confirmation; distance alone does not establish which source is wrong."
+          }
+        ]
+      },
+      {
+        "id": "core_comunder_stop_61b5b1246c0ba10",
+        "notes": "Coordinates supplied by operator; street side/platform not independently surveyed. Spatial alignment review, November 2, 2026: this published point is 166.30 m from core_comunder_36_matutino (point source IDs: core_comunder_json; path source IDs: core_comunder_json). Coordinates and linework remain exactly as sourced. The offset is a geometric distance, not a verified walking connection. Exact boarding entrance, street side and any omitted route detail require confirmation; the offset does not by itself identify which source is wrong.",
+        "spatial_alignment_review_note": "Spatial alignment review, November 2, 2026: this published point is 166.30 m from core_comunder_36_matutino (point source IDs: core_comunder_json; path source IDs: core_comunder_json). Coordinates and linework remain exactly as sourced. The offset is a geometric distance, not a verified walking connection. Exact boarding entrance, street side and any omitted route detail require confirmation; the offset does not by itself identify which source is wrong.",
+        "source_path_alignment_observations": [
+          {
+            "pattern_id": "core_comunder_36_matutino",
+            "stop_id": "core_comunder_stop_61b5b1246c0ba10",
+            "stop_name": "PLAZA NUEVO MEXICALI",
+            "source_point_coordinates": [
+              -115.38389512080221,
+              32.614074013785476
+            ],
+            "nearest_source_path_distance_m": 166.3,
+            "point_source_ids": [
+              "core_comunder_json"
+            ],
+            "path_source_ids": [
+              "core_comunder_json"
+            ],
+            "checked_at": "2026-11-02",
+            "method": "Nearest-point distance after WGS84 to EPSG32611 projection; geometric offset only, not walking distance/time.",
+            "interpretation": "Source point and path retained. Exact boarding entrance/street side or omitted path detail requires confirmation; distance alone does not establish which source is wrong."
+          }
+        ]
+      },
+      {
+        "id": "core_comunder_stop_625441c12713125",
+        "notes": "Coordinates supplied by operator; street side/platform not independently surveyed. Spatial alignment review, November 2, 2026: this published point is 103.15 m from core_comunder_36_matutino (point source IDs: core_comunder_json; path source IDs: core_comunder_json). Coordinates and linework remain exactly as sourced. The offset is a geometric distance, not a verified walking connection. Exact boarding entrance, street side and any omitted route detail require confirmation; the offset does not by itself identify which source is wrong.",
+        "spatial_alignment_review_note": "Spatial alignment review, November 2, 2026: this published point is 103.15 m from core_comunder_36_matutino (point source IDs: core_comunder_json; path source IDs: core_comunder_json). Coordinates and linework remain exactly as sourced. The offset is a geometric distance, not a verified walking connection. Exact boarding entrance, street side and any omitted route detail require confirmation; the offset does not by itself identify which source is wrong.",
+        "source_path_alignment_observations": [
+          {
+            "pattern_id": "core_comunder_36_matutino",
+            "stop_id": "core_comunder_stop_625441c12713125",
+            "stop_name": "PLAZA SENDERO",
+            "source_point_coordinates": [
+              -115.35640461903016,
+              32.59182911745243
+            ],
+            "nearest_source_path_distance_m": 103.15,
+            "point_source_ids": [
+              "core_comunder_json"
+            ],
+            "path_source_ids": [
+              "core_comunder_json"
+            ],
+            "checked_at": "2026-11-02",
+            "method": "Nearest-point distance after WGS84 to EPSG32611 projection; geometric offset only, not walking distance/time.",
+            "interpretation": "Source point and path retained. Exact boarding entrance/street side or omitted path detail requires confirmation; distance alone does not establish which source is wrong."
+          }
+        ]
+      },
+      {
+        "id": "core_comunder_stop_7e19d45d430acd1",
+        "notes": "Coordinates supplied by operator; street side/platform not independently surveyed. Spatial alignment review, November 2, 2026: this published point is 142.85 m from core_comunder_35_matutino (point source IDs: core_comunder_json; path source IDs: core_comunder_json). Coordinates and linework remain exactly as sourced. The offset is a geometric distance, not a verified walking connection. Exact boarding entrance, street side and any omitted route detail require confirmation; the offset does not by itself identify which source is wrong.",
+        "spatial_alignment_review_note": "Spatial alignment review, November 2, 2026: this published point is 142.85 m from core_comunder_35_matutino (point source IDs: core_comunder_json; path source IDs: core_comunder_json). Coordinates and linework remain exactly as sourced. The offset is a geometric distance, not a verified walking connection. Exact boarding entrance, street side and any omitted route detail require confirmation; the offset does not by itself identify which source is wrong.",
+        "source_path_alignment_observations": [
+          {
+            "pattern_id": "core_comunder_35_matutino",
+            "stop_id": "core_comunder_stop_7e19d45d430acd1",
+            "stop_name": "Bodega Aurrera Frontera (INICIO)",
+            "source_point_coordinates": [
+              -115.53205,
+              32.6594
+            ],
+            "nearest_source_path_distance_m": 142.85,
+            "point_source_ids": [
+              "core_comunder_json"
+            ],
+            "path_source_ids": [
+              "core_comunder_json"
+            ],
+            "checked_at": "2026-11-02",
+            "method": "Nearest-point distance after WGS84 to EPSG32611 projection; geometric offset only, not walking distance/time.",
+            "interpretation": "Source point and path retained. Exact boarding entrance/street side or omitted path detail requires confirmation; distance alone does not establish which source is wrong."
+          }
+        ]
+      },
+      {
+        "id": "core_comunder_stop_81730fe88370866",
+        "notes": "Coordinates supplied by operator; street side/platform not independently surveyed. Spatial alignment review, November 2, 2026: this published point is 154.98 m from core_comunder_43_matutino (point source IDs: core_comunder_json; path source IDs: core_comunder_json). Coordinates and linework remain exactly as sourced. The offset is a geometric distance, not a verified walking connection. Exact boarding entrance, street side and any omitted route detail require confirmation; the offset does not by itself identify which source is wrong.",
+        "spatial_alignment_review_note": "Spatial alignment review, November 2, 2026: this published point is 154.98 m from core_comunder_43_matutino (point source IDs: core_comunder_json; path source IDs: core_comunder_json). Coordinates and linework remain exactly as sourced. The offset is a geometric distance, not a verified walking connection. Exact boarding entrance, street side and any omitted route detail require confirmation; the offset does not by itself identify which source is wrong.",
+        "source_path_alignment_observations": [
+          {
+            "pattern_id": "core_comunder_43_matutino",
+            "stop_id": "core_comunder_stop_81730fe88370866",
+            "stop_name": "12. Concluye CBTA 307",
+            "source_point_coordinates": [
+              -116.06803,
+              30.82937
+            ],
+            "nearest_source_path_distance_m": 154.98,
+            "point_source_ids": [
+              "core_comunder_json"
+            ],
+            "path_source_ids": [
+              "core_comunder_json"
+            ],
+            "checked_at": "2026-11-02",
+            "method": "Nearest-point distance after WGS84 to EPSG32611 projection; geometric offset only, not walking distance/time.",
+            "interpretation": "Source point and path retained. Exact boarding entrance/street side or omitted path detail requires confirmation; distance alone does not establish which source is wrong."
+          }
+        ]
+      },
+      {
+        "id": "core_comunder_stop_892f0dfb77aff99",
+        "notes": "Coordinates supplied by operator; street side/platform not independently surveyed. Spatial alignment review, November 2, 2026: this published point is 154.98 m from core_comunder_42_matutino (point source IDs: core_comunder_json; path source IDs: core_comunder_json). Coordinates and linework remain exactly as sourced. The offset is a geometric distance, not a verified walking connection. Exact boarding entrance, street side and any omitted route detail require confirmation; the offset does not by itself identify which source is wrong.",
+        "spatial_alignment_review_note": "Spatial alignment review, November 2, 2026: this published point is 154.98 m from core_comunder_42_matutino (point source IDs: core_comunder_json; path source IDs: core_comunder_json). Coordinates and linework remain exactly as sourced. The offset is a geometric distance, not a verified walking connection. Exact boarding entrance, street side and any omitted route detail require confirmation; the offset does not by itself identify which source is wrong.",
+        "source_path_alignment_observations": [
+          {
+            "pattern_id": "core_comunder_42_matutino",
+            "stop_id": "core_comunder_stop_892f0dfb77aff99",
+            "stop_name": "4. Descenso CBTA 307",
+            "source_point_coordinates": [
+              -116.06803,
+              30.82937
+            ],
+            "nearest_source_path_distance_m": 154.98,
+            "point_source_ids": [
+              "core_comunder_json"
+            ],
+            "path_source_ids": [
+              "core_comunder_json"
+            ],
+            "checked_at": "2026-11-02",
+            "method": "Nearest-point distance after WGS84 to EPSG32611 projection; geometric offset only, not walking distance/time.",
+            "interpretation": "Source point and path retained. Exact boarding entrance/street side or omitted path detail requires confirmation; distance alone does not establish which source is wrong."
+          }
+        ]
+      },
+      {
+        "id": "core_comunder_stop_a0d0cc3926f7d1b",
+        "notes": "Coordinates supplied by operator; street side/platform not independently surveyed. Spatial alignment review, November 2, 2026: this published point is 378.45 m from core_comunder_41_nocturno (point source IDs: core_comunder_json; path source IDs: core_comunder_json). Coordinates and linework remain exactly as sourced. The offset is a geometric distance, not a verified walking connection. Exact boarding entrance, street side and any omitted route detail require confirmation; the offset does not by itself identify which source is wrong.",
+        "spatial_alignment_review_note": "Spatial alignment review, November 2, 2026: this published point is 378.45 m from core_comunder_41_nocturno (point source IDs: core_comunder_json; path source IDs: core_comunder_json). Coordinates and linework remain exactly as sourced. The offset is a geometric distance, not a verified walking connection. Exact boarding entrance, street side and any omitted route detail require confirmation; the offset does not by itself identify which source is wrong.",
+        "source_path_alignment_observations": [
+          {
+            "pattern_id": "core_comunder_41_nocturno",
+            "stop_id": "core_comunder_stop_a0d0cc3926f7d1b",
+            "stop_name": "TECNOLOGICO DE ENSENADA",
+            "source_point_coordinates": [
+              -116.591953,
+              31.8066227
+            ],
+            "nearest_source_path_distance_m": 378.45,
+            "point_source_ids": [
+              "core_comunder_json"
+            ],
+            "path_source_ids": [
+              "core_comunder_json"
+            ],
+            "checked_at": "2026-11-02",
+            "method": "Nearest-point distance after WGS84 to EPSG32611 projection; geometric offset only, not walking distance/time.",
+            "interpretation": "Source point and path retained. Exact boarding entrance/street side or omitted path detail requires confirmation; distance alone does not establish which source is wrong."
+          }
+        ]
+      },
+      {
+        "id": "core_comunder_stop_d25e89c4af113d1",
+        "notes": "Coordinates supplied by operator; street side/platform not independently surveyed. Spatial alignment review, November 2, 2026: this published point is 123.08 m from core_comunder_35_matutino (point source IDs: core_comunder_json; path source IDs: core_comunder_json). Coordinates and linework remain exactly as sourced. The offset is a geometric distance, not a verified walking connection. Exact boarding entrance, street side and any omitted route detail require confirmation; the offset does not by itself identify which source is wrong.",
+        "spatial_alignment_review_note": "Spatial alignment review, November 2, 2026: this published point is 123.08 m from core_comunder_35_matutino (point source IDs: core_comunder_json; path source IDs: core_comunder_json). Coordinates and linework remain exactly as sourced. The offset is a geometric distance, not a verified walking connection. Exact boarding entrance, street side and any omitted route detail require confirmation; the offset does not by itself identify which source is wrong.",
+        "source_path_alignment_observations": [
+          {
+            "pattern_id": "core_comunder_35_matutino",
+            "stop_id": "core_comunder_stop_d25e89c4af113d1",
+            "stop_name": "Macro plaza del Valle 6. Villa Nova (transbordo Ruta Violeta)",
+            "source_point_coordinates": [
+              -115.50091381,
+              32.6226775
+            ],
+            "nearest_source_path_distance_m": 123.08,
+            "point_source_ids": [
+              "core_comunder_json"
+            ],
+            "path_source_ids": [
+              "core_comunder_json"
+            ],
+            "checked_at": "2026-11-02",
+            "method": "Nearest-point distance after WGS84 to EPSG32611 projection; geometric offset only, not walking distance/time.",
+            "interpretation": "Source point and path retained. Exact boarding entrance/street side or omitted path detail requires confirmation; distance alone does not establish which source is wrong."
+          }
+        ]
+      },
+      {
+        "id": "core_comunder_stop_eb13fd95e2fe50e",
+        "notes": "Coordinates supplied by operator; street side/platform not independently surveyed. Spatial alignment review, November 2, 2026: this published point is 110.42 m from core_comunder_41_nocturno (point source IDs: core_comunder_json; path source IDs: core_comunder_json). Coordinates and linework remain exactly as sourced. The offset is a geometric distance, not a verified walking connection. Exact boarding entrance, street side and any omitted route detail require confirmation; the offset does not by itself identify which source is wrong.",
+        "spatial_alignment_review_note": "Spatial alignment review, November 2, 2026: this published point is 110.42 m from core_comunder_41_nocturno (point source IDs: core_comunder_json; path source IDs: core_comunder_json). Coordinates and linework remain exactly as sourced. The offset is a geometric distance, not a verified walking connection. Exact boarding entrance, street side and any omitted route detail require confirmation; the offset does not by itself identify which source is wrong.",
+        "source_path_alignment_observations": [
+          {
+            "pattern_id": "core_comunder_41_nocturno",
+            "stop_id": "core_comunder_stop_eb13fd95e2fe50e",
+            "stop_name": "UNID ENSENADA",
+            "source_point_coordinates": [
+              -116.6143553,
+              31.8512291
+            ],
+            "nearest_source_path_distance_m": 110.42,
+            "point_source_ids": [
+              "core_comunder_json"
+            ],
+            "path_source_ids": [
+              "core_comunder_json"
+            ],
+            "checked_at": "2026-11-02",
+            "method": "Nearest-point distance after WGS84 to EPSG32611 projection; geometric offset only, not walking distance/time.",
+            "interpretation": "Source point and path retained. Exact boarding entrance/street side or omitted path detail requires confirmation; distance alone does not establish which source is wrong."
+          }
+        ]
+      },
+      {
+        "id": "mg_stop_transporte_25_184",
+        "notes": "2025 infrastructure location; does not establish current public service, exact entrance, bay, pedestrian path or terminal opening hours. Spatial alignment review, November 2, 2026: this published point is 139.03 m from mg_route_rutas_taxi26_5_published (point source IDs: mg_src_transporte_25; path source IDs: mg_src_rutas_taxi26). Coordinates and linework remain exactly as sourced. The offset is a geometric distance, not a verified walking connection. Exact boarding entrance, street side and any omitted route detail require confirmation; the offset does not by itself identify which source is wrong.",
+        "spatial_alignment_review_note": "Spatial alignment review, November 2, 2026: this published point is 139.03 m from mg_route_rutas_taxi26_5_published (point source IDs: mg_src_transporte_25; path source IDs: mg_src_rutas_taxi26). Coordinates and linework remain exactly as sourced. The offset is a geometric distance, not a verified walking connection. Exact boarding entrance, street side and any omitted route detail require confirmation; the offset does not by itself identify which source is wrong.",
+        "source_path_alignment_observations": [
+          {
+            "pattern_id": "mg_route_rutas_taxi26_5_published",
+            "stop_id": "mg_stop_transporte_25_184",
+            "stop_name": "RUTA 1: FRANJA ROJA (INFONAVIT)",
+            "source_point_coordinates": [
+              -115.4936746,
+              32.6645665
+            ],
+            "nearest_source_path_distance_m": 139.03,
+            "point_source_ids": [
+              "mg_src_transporte_25"
+            ],
+            "path_source_ids": [
+              "mg_src_rutas_taxi26"
+            ],
+            "checked_at": "2026-11-02",
+            "method": "Nearest-point distance after WGS84 to EPSG32611 projection; geometric offset only, not walking distance/time.",
+            "interpretation": "Source point and path retained. Exact boarding entrance/street side or omitted path detail requires confirmation; distance alone does not establish which source is wrong."
+          }
+        ]
+      },
+      {
+        "id": "mg_stop_transporte_25_185",
+        "notes": "2025 infrastructure location; does not establish current public service, exact entrance, bay, pedestrian path or terminal opening hours. Spatial alignment review, November 2, 2026: this published point is 136.21 m from mg_route_rutas_taxi26_6_published (point source IDs: mg_src_transporte_25; path source IDs: mg_src_rutas_taxi26). Coordinates and linework remain exactly as sourced. The offset is a geometric distance, not a verified walking connection. Exact boarding entrance, street side and any omitted route detail require confirmation; the offset does not by itself identify which source is wrong.",
+        "spatial_alignment_review_note": "Spatial alignment review, November 2, 2026: this published point is 136.21 m from mg_route_rutas_taxi26_6_published (point source IDs: mg_src_transporte_25; path source IDs: mg_src_rutas_taxi26). Coordinates and linework remain exactly as sourced. The offset is a geometric distance, not a verified walking connection. Exact boarding entrance, street side and any omitted route detail require confirmation; the offset does not by itself identify which source is wrong.",
+        "source_path_alignment_observations": [
+          {
+            "pattern_id": "mg_route_rutas_taxi26_6_published",
+            "stop_id": "mg_stop_transporte_25_185",
+            "stop_name": "RUTA 2: FRANJA VERDE (PROHOGAR)",
+            "source_point_coordinates": [
+              -115.49391726,
+              32.66437315
+            ],
+            "nearest_source_path_distance_m": 136.21,
+            "point_source_ids": [
+              "mg_src_transporte_25"
+            ],
+            "path_source_ids": [
+              "mg_src_rutas_taxi26"
+            ],
+            "checked_at": "2026-11-02",
+            "method": "Nearest-point distance after WGS84 to EPSG32611 projection; geometric offset only, not walking distance/time.",
+            "interpretation": "Source point and path retained. Exact boarding entrance/street side or omitted path detail requires confirmation; distance alone does not establish which source is wrong."
+          }
+        ]
+      },
+      {
+        "id": "mg_stop_transporte_25_186",
+        "notes": "2025 infrastructure location; does not establish current public service, exact entrance, bay, pedestrian path or terminal opening hours. Spatial alignment review, November 2, 2026: this published point is 146.57 m from mg_route_rutas_taxi26_7_published (point source IDs: mg_src_transporte_25; path source IDs: mg_src_rutas_taxi26). Coordinates and linework remain exactly as sourced. The offset is a geometric distance, not a verified walking connection. Exact boarding entrance, street side and any omitted route detail require confirmation; the offset does not by itself identify which source is wrong.",
+        "spatial_alignment_review_note": "Spatial alignment review, November 2, 2026: this published point is 146.57 m from mg_route_rutas_taxi26_7_published (point source IDs: mg_src_transporte_25; path source IDs: mg_src_rutas_taxi26). Coordinates and linework remain exactly as sourced. The offset is a geometric distance, not a verified walking connection. Exact boarding entrance, street side and any omitted route detail require confirmation; the offset does not by itself identify which source is wrong.",
+        "source_path_alignment_observations": [
+          {
+            "pattern_id": "mg_route_rutas_taxi26_7_published",
+            "stop_id": "mg_stop_transporte_25_186",
+            "stop_name": "RUTA 3: FRANJA AMARILLA (SANCHEZ TABOADA)",
+            "source_point_coordinates": [
+              -115.49445322,
+              32.66272673
+            ],
+            "nearest_source_path_distance_m": 146.57,
+            "point_source_ids": [
+              "mg_src_transporte_25"
+            ],
+            "path_source_ids": [
+              "mg_src_rutas_taxi26"
+            ],
+            "checked_at": "2026-11-02",
+            "method": "Nearest-point distance after WGS84 to EPSG32611 projection; geometric offset only, not walking distance/time.",
+            "interpretation": "Source point and path retained. Exact boarding entrance/street side or omitted path detail requires confirmation; distance alone does not establish which source is wrong."
+          }
+        ]
+      },
+      {
+        "id": "mg_stop_transporte_25_187",
+        "notes": "2025 infrastructure location; does not establish current public service, exact entrance, bay, pedestrian path or terminal opening hours. Spatial alignment review, November 2, 2026: this published point is 161.23 m from mg_route_rutas_taxi26_8_published (point source IDs: mg_src_transporte_25; path source IDs: mg_src_rutas_taxi26). Coordinates and linework remain exactly as sourced. The offset is a geometric distance, not a verified walking connection. Exact boarding entrance, street side and any omitted route detail require confirmation; the offset does not by itself identify which source is wrong.",
+        "spatial_alignment_review_note": "Spatial alignment review, November 2, 2026: this published point is 161.23 m from mg_route_rutas_taxi26_8_published (point source IDs: mg_src_transporte_25; path source IDs: mg_src_rutas_taxi26). Coordinates and linework remain exactly as sourced. The offset is a geometric distance, not a verified walking connection. Exact boarding entrance, street side and any omitted route detail require confirmation; the offset does not by itself identify which source is wrong.",
+        "source_path_alignment_observations": [
+          {
+            "pattern_id": "mg_route_rutas_taxi26_8_published",
+            "stop_id": "mg_stop_transporte_25_187",
+            "stop_name": "RUTA 4: FRANJA AZUL (CONSTITUCION)",
+            "source_point_coordinates": [
+              -115.49469125,
+              32.66272785
+            ],
+            "nearest_source_path_distance_m": 161.23,
+            "point_source_ids": [
+              "mg_src_transporte_25"
+            ],
+            "path_source_ids": [
+              "mg_src_rutas_taxi26"
+            ],
+            "checked_at": "2026-11-02",
+            "method": "Nearest-point distance after WGS84 to EPSG32611 projection; geometric offset only, not walking distance/time.",
+            "interpretation": "Source point and path retained. Exact boarding entrance/street side or omitted path detail requires confirmation; distance alone does not establish which source is wrong."
+          }
+        ]
+      },
+      {
+        "id": "mg_stop_transporte_25_188",
+        "notes": "2025 infrastructure location; does not establish current public service, exact entrance, bay, pedestrian path or terminal opening hours. Spatial alignment review, November 2, 2026: this published point is 107.60 m from mg_route_rutas_taxi26_9_published (point source IDs: mg_src_transporte_25; path source IDs: mg_src_rutas_taxi26). Coordinates and linework remain exactly as sourced. The offset is a geometric distance, not a verified walking connection. Exact boarding entrance, street side and any omitted route detail require confirmation; the offset does not by itself identify which source is wrong.",
+        "spatial_alignment_review_note": "Spatial alignment review, November 2, 2026: this published point is 107.60 m from mg_route_rutas_taxi26_9_published (point source IDs: mg_src_transporte_25; path source IDs: mg_src_rutas_taxi26). Coordinates and linework remain exactly as sourced. The offset is a geometric distance, not a verified walking connection. Exact boarding entrance, street side and any omitted route detail require confirmation; the offset does not by itself identify which source is wrong.",
+        "source_path_alignment_observations": [
+          {
+            "pattern_id": "mg_route_rutas_taxi26_9_published",
+            "stop_id": "mg_stop_transporte_25_188",
+            "stop_name": "RUTA 6: FRANJA LILA-GRIS (EL CONDOR)",
+            "source_point_coordinates": [
+              -115.49379478,
+              32.66439123
+            ],
+            "nearest_source_path_distance_m": 107.6,
+            "point_source_ids": [
+              "mg_src_transporte_25"
+            ],
+            "path_source_ids": [
+              "mg_src_rutas_taxi26"
+            ],
+            "checked_at": "2026-11-02",
+            "method": "Nearest-point distance after WGS84 to EPSG32611 projection; geometric offset only, not walking distance/time.",
+            "interpretation": "Source point and path retained. Exact boarding entrance/street side or omitted path detail requires confirmation; distance alone does not establish which source is wrong."
+          }
+        ]
+      },
+      {
+        "id": "mg_stop_transporte_25_192",
+        "notes": "2025 infrastructure location; does not establish current public service, exact entrance, bay, pedestrian path or terminal opening hours. Spatial alignment review, November 2, 2026: this published point is 164.18 m from mg_route_rutas_taxi26_14_published (point source IDs: mg_src_transporte_25; path source IDs: mg_src_rutas_taxi26). Coordinates and linework remain exactly as sourced. The offset is a geometric distance, not a verified walking connection. Exact boarding entrance, street side and any omitted route detail require confirmation; the offset does not by itself identify which source is wrong.",
+        "spatial_alignment_review_note": "Spatial alignment review, November 2, 2026: this published point is 164.18 m from mg_route_rutas_taxi26_14_published (point source IDs: mg_src_transporte_25; path source IDs: mg_src_rutas_taxi26). Coordinates and linework remain exactly as sourced. The offset is a geometric distance, not a verified walking connection. Exact boarding entrance, street side and any omitted route detail require confirmation; the offset does not by itself identify which source is wrong.",
+        "source_path_alignment_observations": [
+          {
+            "pattern_id": "mg_route_rutas_taxi26_14_published",
+            "stop_id": "mg_stop_transporte_25_192",
+            "stop_name": "RUTA 19: FRANJA CAFE-NARANJA (COLOSIO)",
+            "source_point_coordinates": [
+              -115.49440824,
+              32.662908
+            ],
+            "nearest_source_path_distance_m": 164.18,
+            "point_source_ids": [
+              "mg_src_transporte_25"
+            ],
+            "path_source_ids": [
+              "mg_src_rutas_taxi26"
+            ],
+            "checked_at": "2026-11-02",
+            "method": "Nearest-point distance after WGS84 to EPSG32611 projection; geometric offset only, not walking distance/time.",
+            "interpretation": "Source point and path retained. Exact boarding entrance/street side or omitted path detail requires confirmation; distance alone does not establish which source is wrong."
+          }
+        ]
+      },
+      {
+        "id": "pasajero_stop_968",
+        "notes": "Catalog may mix a formal stop, street segment, locality and landmark; individual boarding status unverified. Spatial alignment review, November 2, 2026: this published point is 348.49 m from tj_tbdncen_catalog_pattern (point source IDs: src_pasajero_tbdncen; path source IDs: src_pasajero_tbdncen). Coordinates and linework remain exactly as sourced. The offset is a geometric distance, not a verified walking connection. Exact boarding entrance, street side and any omitted route detail require confirmation; the offset does not by itself identify which source is wrong.",
+        "spatial_alignment_review_note": "Spatial alignment review, November 2, 2026: this published point is 348.49 m from tj_tbdncen_catalog_pattern (point source IDs: src_pasajero_tbdncen; path source IDs: src_pasajero_tbdncen). Coordinates and linework remain exactly as sourced. The offset is a geometric distance, not a verified walking connection. Exact boarding entrance, street side and any omitted route detail require confirmation; the offset does not by itself identify which source is wrong.",
+        "source_path_alignment_observations": [
+          {
+            "pattern_id": "tj_tbdncen_catalog_pattern",
+            "stop_id": "pasajero_stop_968",
+            "stop_name": "Base Centro (Natura) - Blanco franja Dorada y Negra",
+            "source_point_coordinates": [
+              -117.0342036,
+              32.5320509
+            ],
+            "nearest_source_path_distance_m": 348.49,
+            "point_source_ids": [
+              "src_pasajero_tbdncen"
+            ],
+            "path_source_ids": [
+              "src_pasajero_tbdncen"
+            ],
+            "checked_at": "2026-11-02",
+            "method": "Nearest-point distance after WGS84 to EPSG32611 projection; geometric offset only, not walking distance/time.",
+            "interpretation": "Source point and path retained. Exact boarding entrance/street side or omitted path detail requires confirmation; distance alone does not establish which source is wrong."
+          }
+        ]
+      },
+      {
+        "id": "sitt_station_28",
+        "notes": "Official diagram name/sequence. OSM location does not certify station is presently usable. No freeway walking connection inferred. Spatial alignment review, November 2, 2026: this published point is 142.08 m from sitt_t101_source_loop (point source IDs: src_sitt_diagram, src_osm_rel_8903261, src_osm_rel_8903260; path source IDs: src_sitt_diagram, src_osm_rel_8903261). Coordinates and linework remain exactly as sourced. The offset is a geometric distance, not a verified walking connection. Exact boarding entrance, street side and any omitted route detail require confirmation; the offset does not by itself identify which source is wrong.",
+        "spatial_alignment_review_note": "Spatial alignment review, November 2, 2026: this published point is 142.08 m from sitt_t101_source_loop (point source IDs: src_sitt_diagram, src_osm_rel_8903261, src_osm_rel_8903260; path source IDs: src_sitt_diagram, src_osm_rel_8903261). Coordinates and linework remain exactly as sourced. The offset is a geometric distance, not a verified walking connection. Exact boarding entrance, street side and any omitted route detail require confirmation; the offset does not by itself identify which source is wrong.",
+        "source_path_alignment_observations": [
+          {
+            "pattern_id": "sitt_t101_source_loop",
+            "stop_id": "sitt_station_28",
+            "stop_name": "Negrete",
+            "source_point_coordinates": [
+              -117.032442,
+              32.5271609
+            ],
+            "nearest_source_path_distance_m": 142.08,
+            "point_source_ids": [
+              "src_sitt_diagram",
+              "src_osm_rel_8903261",
+              "src_osm_rel_8903260"
+            ],
+            "path_source_ids": [
+              "src_sitt_diagram",
+              "src_osm_rel_8903261"
+            ],
+            "checked_at": "2026-11-02",
+            "method": "Nearest-point distance after WGS84 to EPSG32611 projection; geometric offset only, not walking distance/time.",
+            "interpretation": "Source point and path retained. Exact boarding entrance/street side or omitted path detail requires confirmation; distance alone does not establish which source is wrong."
+          }
+        ]
+      },
+      {
+        "id": "sitt_station_30",
+        "notes": "Official diagram name/sequence. OSM location does not certify station is presently usable. No freeway walking connection inferred. Spatial alignment review, November 2, 2026: this published point is 144.31 m from sitt_t101_source_loop (point source IDs: src_sitt_diagram, src_osm_rel_8903261, src_osm_rel_8903260; path source IDs: src_sitt_diagram, src_osm_rel_8903261). Coordinates and linework remain exactly as sourced. The offset is a geometric distance, not a verified walking connection. Exact boarding entrance, street side and any omitted route detail require confirmation; the offset does not by itself identify which source is wrong.",
+        "spatial_alignment_review_note": "Spatial alignment review, November 2, 2026: this published point is 144.31 m from sitt_t101_source_loop (point source IDs: src_sitt_diagram, src_osm_rel_8903261, src_osm_rel_8903260; path source IDs: src_sitt_diagram, src_osm_rel_8903261). Coordinates and linework remain exactly as sourced. The offset is a geometric distance, not a verified walking connection. Exact boarding entrance, street side and any omitted route detail require confirmation; the offset does not by itself identify which source is wrong.",
+        "source_path_alignment_observations": [
+          {
+            "pattern_id": "sitt_t101_source_loop",
+            "stop_id": "sitt_station_30",
+            "stop_name": "Quintana Roo",
+            "source_point_coordinates": [
+              -117.029317,
+              32.5274368
+            ],
+            "nearest_source_path_distance_m": 144.31,
+            "point_source_ids": [
+              "src_sitt_diagram",
+              "src_osm_rel_8903261",
+              "src_osm_rel_8903260"
+            ],
+            "path_source_ids": [
+              "src_sitt_diagram",
+              "src_osm_rel_8903261"
+            ],
+            "checked_at": "2026-11-02",
+            "method": "Nearest-point distance after WGS84 to EPSG32611 projection; geometric offset only, not walking distance/time.",
+            "interpretation": "Source point and path retained. Exact boarding entrance/street side or omitted path detail requires confirmation; distance alone does not establish which source is wrong."
+          }
+        ]
+      }
+    ],
+    "patterns": [
+      {
+        "id": "core_comunder_19_vespertino",
+        "notes": "Source pattern orientation retained. Time-of-day label is not an inferred return direction. Spatial alignment review, November 2, 2026: linked source points with an offset above 100 m from this path are EJIDO HECHICERA [core_comunder_stop_169536862629400]: 117.16 m (point source IDs: core_comunder_json); EJIDO POLVORA [core_comunder_stop_5acaed182855aea]: 116.15 m (point source IDs: core_comunder_json). Path source IDs: core_comunder_json. Published point coordinates and this source line are retained. These offsets do not represent verified walking paths or transfer times. Check exact boarding locations and any omitted path detail; no automatic snapping or connecting line has been applied.",
+        "spatial_alignment_review_note": "Spatial alignment review, November 2, 2026: linked source points with an offset above 100 m from this path are EJIDO HECHICERA [core_comunder_stop_169536862629400]: 117.16 m (point source IDs: core_comunder_json); EJIDO POLVORA [core_comunder_stop_5acaed182855aea]: 116.15 m (point source IDs: core_comunder_json). Path source IDs: core_comunder_json. Published point coordinates and this source line are retained. These offsets do not represent verified walking paths or transfer times. Check exact boarding locations and any omitted path detail; no automatic snapping or connecting line has been applied.",
+        "source_stop_alignment_observations": [
+          {
+            "pattern_id": "core_comunder_19_vespertino",
+            "stop_id": "core_comunder_stop_169536862629400",
+            "stop_name": "EJIDO HECHICERA",
+            "source_point_coordinates": [
+              -115.141598,
+              32.551402
+            ],
+            "nearest_source_path_distance_m": 117.16,
+            "point_source_ids": [
+              "core_comunder_json"
+            ],
+            "path_source_ids": [
+              "core_comunder_json"
+            ],
+            "checked_at": "2026-11-02",
+            "method": "Nearest-point distance after WGS84 to EPSG32611 projection; geometric offset only, not walking distance/time.",
+            "interpretation": "Source point and path retained. Exact boarding entrance/street side or omitted path detail requires confirmation; distance alone does not establish which source is wrong."
+          },
+          {
+            "pattern_id": "core_comunder_19_vespertino",
+            "stop_id": "core_comunder_stop_5acaed182855aea",
+            "stop_name": "EJIDO POLVORA",
+            "source_point_coordinates": [
+              -115.194179,
+              32.55174
+            ],
+            "nearest_source_path_distance_m": 116.15,
+            "point_source_ids": [
+              "core_comunder_json"
+            ],
+            "path_source_ids": [
+              "core_comunder_json"
+            ],
+            "checked_at": "2026-11-02",
+            "method": "Nearest-point distance after WGS84 to EPSG32611 projection; geometric offset only, not walking distance/time.",
+            "interpretation": "Source point and path retained. Exact boarding entrance/street side or omitted path detail requires confirmation; distance alone does not establish which source is wrong."
+          }
+        ]
+      },
+      {
+        "id": "core_comunder_35_matutino",
+        "notes": "Source pattern orientation retained. Time-of-day label is not an inferred return direction. Spatial alignment review, November 2, 2026: linked source points with an offset above 100 m from this path are Bodega Aurrera Frontera (INICIO) [core_comunder_stop_7e19d45d430acd1]: 142.85 m (point source IDs: core_comunder_json); Macro plaza del Valle 6. Villa Nova (transbordo Ruta Violeta) [core_comunder_stop_d25e89c4af113d1]: 123.08 m (point source IDs: core_comunder_json). Path source IDs: core_comunder_json. Published point coordinates and this source line are retained. These offsets do not represent verified walking paths or transfer times. Check exact boarding locations and any omitted path detail; no automatic snapping or connecting line has been applied.",
+        "spatial_alignment_review_note": "Spatial alignment review, November 2, 2026: linked source points with an offset above 100 m from this path are Bodega Aurrera Frontera (INICIO) [core_comunder_stop_7e19d45d430acd1]: 142.85 m (point source IDs: core_comunder_json); Macro plaza del Valle 6. Villa Nova (transbordo Ruta Violeta) [core_comunder_stop_d25e89c4af113d1]: 123.08 m (point source IDs: core_comunder_json). Path source IDs: core_comunder_json. Published point coordinates and this source line are retained. These offsets do not represent verified walking paths or transfer times. Check exact boarding locations and any omitted path detail; no automatic snapping or connecting line has been applied.",
+        "source_stop_alignment_observations": [
+          {
+            "pattern_id": "core_comunder_35_matutino",
+            "stop_id": "core_comunder_stop_7e19d45d430acd1",
+            "stop_name": "Bodega Aurrera Frontera (INICIO)",
+            "source_point_coordinates": [
+              -115.53205,
+              32.6594
+            ],
+            "nearest_source_path_distance_m": 142.85,
+            "point_source_ids": [
+              "core_comunder_json"
+            ],
+            "path_source_ids": [
+              "core_comunder_json"
+            ],
+            "checked_at": "2026-11-02",
+            "method": "Nearest-point distance after WGS84 to EPSG32611 projection; geometric offset only, not walking distance/time.",
+            "interpretation": "Source point and path retained. Exact boarding entrance/street side or omitted path detail requires confirmation; distance alone does not establish which source is wrong."
+          },
+          {
+            "pattern_id": "core_comunder_35_matutino",
+            "stop_id": "core_comunder_stop_d25e89c4af113d1",
+            "stop_name": "Macro plaza del Valle 6. Villa Nova (transbordo Ruta Violeta)",
+            "source_point_coordinates": [
+              -115.50091381,
+              32.6226775
+            ],
+            "nearest_source_path_distance_m": 123.08,
+            "point_source_ids": [
+              "core_comunder_json"
+            ],
+            "path_source_ids": [
+              "core_comunder_json"
+            ],
+            "checked_at": "2026-11-02",
+            "method": "Nearest-point distance after WGS84 to EPSG32611 projection; geometric offset only, not walking distance/time.",
+            "interpretation": "Source point and path retained. Exact boarding entrance/street side or omitted path detail requires confirmation; distance alone does not establish which source is wrong."
+          }
+        ]
+      },
+      {
+        "id": "core_comunder_36_matutino",
+        "notes": "Source pattern orientation retained. Time-of-day label is not an inferred return direction. Spatial alignment review, November 2, 2026: linked source points with an offset above 100 m from this path are PLAZA NUEVO MEXICALI [core_comunder_stop_61b5b1246c0ba10]: 166.30 m (point source IDs: core_comunder_json); PLAZA SENDERO [core_comunder_stop_625441c12713125]: 103.15 m (point source IDs: core_comunder_json). Path source IDs: core_comunder_json. Published point coordinates and this source line are retained. These offsets do not represent verified walking paths or transfer times. Check exact boarding locations and any omitted path detail; no automatic snapping or connecting line has been applied.",
+        "spatial_alignment_review_note": "Spatial alignment review, November 2, 2026: linked source points with an offset above 100 m from this path are PLAZA NUEVO MEXICALI [core_comunder_stop_61b5b1246c0ba10]: 166.30 m (point source IDs: core_comunder_json); PLAZA SENDERO [core_comunder_stop_625441c12713125]: 103.15 m (point source IDs: core_comunder_json). Path source IDs: core_comunder_json. Published point coordinates and this source line are retained. These offsets do not represent verified walking paths or transfer times. Check exact boarding locations and any omitted path detail; no automatic snapping or connecting line has been applied.",
+        "source_stop_alignment_observations": [
+          {
+            "pattern_id": "core_comunder_36_matutino",
+            "stop_id": "core_comunder_stop_61b5b1246c0ba10",
+            "stop_name": "PLAZA NUEVO MEXICALI",
+            "source_point_coordinates": [
+              -115.38389512080221,
+              32.614074013785476
+            ],
+            "nearest_source_path_distance_m": 166.3,
+            "point_source_ids": [
+              "core_comunder_json"
+            ],
+            "path_source_ids": [
+              "core_comunder_json"
+            ],
+            "checked_at": "2026-11-02",
+            "method": "Nearest-point distance after WGS84 to EPSG32611 projection; geometric offset only, not walking distance/time.",
+            "interpretation": "Source point and path retained. Exact boarding entrance/street side or omitted path detail requires confirmation; distance alone does not establish which source is wrong."
+          },
+          {
+            "pattern_id": "core_comunder_36_matutino",
+            "stop_id": "core_comunder_stop_625441c12713125",
+            "stop_name": "PLAZA SENDERO",
+            "source_point_coordinates": [
+              -115.35640461903016,
+              32.59182911745243
+            ],
+            "nearest_source_path_distance_m": 103.15,
+            "point_source_ids": [
+              "core_comunder_json"
+            ],
+            "path_source_ids": [
+              "core_comunder_json"
+            ],
+            "checked_at": "2026-11-02",
+            "method": "Nearest-point distance after WGS84 to EPSG32611 projection; geometric offset only, not walking distance/time.",
+            "interpretation": "Source point and path retained. Exact boarding entrance/street side or omitted path detail requires confirmation; distance alone does not establish which source is wrong."
+          }
+        ]
+      },
+      {
+        "id": "core_comunder_41_nocturno",
+        "notes": "Source pattern orientation retained. Time-of-day label is not an inferred return direction. Spatial alignment review, November 2, 2026: linked source points with an offset above 100 m from this path are TECNOLOGICO DE ENSENADA [core_comunder_stop_a0d0cc3926f7d1b]: 378.45 m (point source IDs: core_comunder_json); UNID ENSENADA [core_comunder_stop_eb13fd95e2fe50e]: 110.42 m (point source IDs: core_comunder_json). Path source IDs: core_comunder_json. Published point coordinates and this source line are retained. These offsets do not represent verified walking paths or transfer times. Check exact boarding locations and any omitted path detail; no automatic snapping or connecting line has been applied.",
+        "spatial_alignment_review_note": "Spatial alignment review, November 2, 2026: linked source points with an offset above 100 m from this path are TECNOLOGICO DE ENSENADA [core_comunder_stop_a0d0cc3926f7d1b]: 378.45 m (point source IDs: core_comunder_json); UNID ENSENADA [core_comunder_stop_eb13fd95e2fe50e]: 110.42 m (point source IDs: core_comunder_json). Path source IDs: core_comunder_json. Published point coordinates and this source line are retained. These offsets do not represent verified walking paths or transfer times. Check exact boarding locations and any omitted path detail; no automatic snapping or connecting line has been applied.",
+        "source_stop_alignment_observations": [
+          {
+            "pattern_id": "core_comunder_41_nocturno",
+            "stop_id": "core_comunder_stop_a0d0cc3926f7d1b",
+            "stop_name": "TECNOLOGICO DE ENSENADA",
+            "source_point_coordinates": [
+              -116.591953,
+              31.8066227
+            ],
+            "nearest_source_path_distance_m": 378.45,
+            "point_source_ids": [
+              "core_comunder_json"
+            ],
+            "path_source_ids": [
+              "core_comunder_json"
+            ],
+            "checked_at": "2026-11-02",
+            "method": "Nearest-point distance after WGS84 to EPSG32611 projection; geometric offset only, not walking distance/time.",
+            "interpretation": "Source point and path retained. Exact boarding entrance/street side or omitted path detail requires confirmation; distance alone does not establish which source is wrong."
+          },
+          {
+            "pattern_id": "core_comunder_41_nocturno",
+            "stop_id": "core_comunder_stop_eb13fd95e2fe50e",
+            "stop_name": "UNID ENSENADA",
+            "source_point_coordinates": [
+              -116.6143553,
+              31.8512291
+            ],
+            "nearest_source_path_distance_m": 110.42,
+            "point_source_ids": [
+              "core_comunder_json"
+            ],
+            "path_source_ids": [
+              "core_comunder_json"
+            ],
+            "checked_at": "2026-11-02",
+            "method": "Nearest-point distance after WGS84 to EPSG32611 projection; geometric offset only, not walking distance/time.",
+            "interpretation": "Source point and path retained. Exact boarding entrance/street side or omitted path detail requires confirmation; distance alone does not establish which source is wrong."
+          }
+        ]
+      },
+      {
+        "id": "core_comunder_42_matutino",
+        "notes": "Source pattern orientation retained. Time-of-day label is not an inferred return direction. Spatial alignment review, November 2, 2026: linked source points with an offset above 100 m from this path are 4. Descenso CBTA 307 [core_comunder_stop_892f0dfb77aff99]: 154.98 m (point source IDs: core_comunder_json). Path source IDs: core_comunder_json. Published point coordinates and this source line are retained. These offsets do not represent verified walking paths or transfer times. Check exact boarding locations and any omitted path detail; no automatic snapping or connecting line has been applied.",
+        "spatial_alignment_review_note": "Spatial alignment review, November 2, 2026: linked source points with an offset above 100 m from this path are 4. Descenso CBTA 307 [core_comunder_stop_892f0dfb77aff99]: 154.98 m (point source IDs: core_comunder_json). Path source IDs: core_comunder_json. Published point coordinates and this source line are retained. These offsets do not represent verified walking paths or transfer times. Check exact boarding locations and any omitted path detail; no automatic snapping or connecting line has been applied.",
+        "source_stop_alignment_observations": [
+          {
+            "pattern_id": "core_comunder_42_matutino",
+            "stop_id": "core_comunder_stop_892f0dfb77aff99",
+            "stop_name": "4. Descenso CBTA 307",
+            "source_point_coordinates": [
+              -116.06803,
+              30.82937
+            ],
+            "nearest_source_path_distance_m": 154.98,
+            "point_source_ids": [
+              "core_comunder_json"
+            ],
+            "path_source_ids": [
+              "core_comunder_json"
+            ],
+            "checked_at": "2026-11-02",
+            "method": "Nearest-point distance after WGS84 to EPSG32611 projection; geometric offset only, not walking distance/time.",
+            "interpretation": "Source point and path retained. Exact boarding entrance/street side or omitted path detail requires confirmation; distance alone does not establish which source is wrong."
+          }
+        ]
+      },
+      {
+        "id": "core_comunder_43_matutino",
+        "notes": "Source pattern orientation retained. Time-of-day label is not an inferred return direction. Spatial alignment review, November 2, 2026: linked source points with an offset above 100 m from this path are 12. Concluye CBTA 307 [core_comunder_stop_81730fe88370866]: 154.98 m (point source IDs: core_comunder_json). Path source IDs: core_comunder_json. Published point coordinates and this source line are retained. These offsets do not represent verified walking paths or transfer times. Check exact boarding locations and any omitted path detail; no automatic snapping or connecting line has been applied.",
+        "spatial_alignment_review_note": "Spatial alignment review, November 2, 2026: linked source points with an offset above 100 m from this path are 12. Concluye CBTA 307 [core_comunder_stop_81730fe88370866]: 154.98 m (point source IDs: core_comunder_json). Path source IDs: core_comunder_json. Published point coordinates and this source line are retained. These offsets do not represent verified walking paths or transfer times. Check exact boarding locations and any omitted path detail; no automatic snapping or connecting line has been applied.",
+        "source_stop_alignment_observations": [
+          {
+            "pattern_id": "core_comunder_43_matutino",
+            "stop_id": "core_comunder_stop_81730fe88370866",
+            "stop_name": "12. Concluye CBTA 307",
+            "source_point_coordinates": [
+              -116.06803,
+              30.82937
+            ],
+            "nearest_source_path_distance_m": 154.98,
+            "point_source_ids": [
+              "core_comunder_json"
+            ],
+            "path_source_ids": [
+              "core_comunder_json"
+            ],
+            "checked_at": "2026-11-02",
+            "method": "Nearest-point distance after WGS84 to EPSG32611 projection; geometric offset only, not walking distance/time.",
+            "interpretation": "Source point and path retained. Exact boarding entrance/street side or omitted path detail requires confirmation; distance alone does not establish which source is wrong."
+          }
+        ]
+      },
+      {
+        "id": "mg_route_rutas_taxi26_14_published",
+        "notes": "Coordinates returned by official WFS in WGS84. Full source line retained without simplification. This is a roster trace without a direction-specific stop inventory. Spatial alignment review, November 2, 2026: linked source points with an offset above 100 m from this path are RUTA 19: FRANJA CAFE-NARANJA (COLOSIO) [mg_stop_transporte_25_192]: 164.18 m (point source IDs: mg_src_transporte_25). Path source IDs: mg_src_rutas_taxi26. Published point coordinates and this source line are retained. These offsets do not represent verified walking paths or transfer times. Check exact boarding locations and any omitted path detail; no automatic snapping or connecting line has been applied.",
+        "spatial_alignment_review_note": "Spatial alignment review, November 2, 2026: linked source points with an offset above 100 m from this path are RUTA 19: FRANJA CAFE-NARANJA (COLOSIO) [mg_stop_transporte_25_192]: 164.18 m (point source IDs: mg_src_transporte_25). Path source IDs: mg_src_rutas_taxi26. Published point coordinates and this source line are retained. These offsets do not represent verified walking paths or transfer times. Check exact boarding locations and any omitted path detail; no automatic snapping or connecting line has been applied.",
+        "source_stop_alignment_observations": [
+          {
+            "pattern_id": "mg_route_rutas_taxi26_14_published",
+            "stop_id": "mg_stop_transporte_25_192",
+            "stop_name": "RUTA 19: FRANJA CAFE-NARANJA (COLOSIO)",
+            "source_point_coordinates": [
+              -115.49440824,
+              32.662908
+            ],
+            "nearest_source_path_distance_m": 164.18,
+            "point_source_ids": [
+              "mg_src_transporte_25"
+            ],
+            "path_source_ids": [
+              "mg_src_rutas_taxi26"
+            ],
+            "checked_at": "2026-11-02",
+            "method": "Nearest-point distance after WGS84 to EPSG32611 projection; geometric offset only, not walking distance/time.",
+            "interpretation": "Source point and path retained. Exact boarding entrance/street side or omitted path detail requires confirmation; distance alone does not establish which source is wrong."
+          }
+        ]
+      },
+      {
+        "id": "mg_route_rutas_taxi26_5_published",
+        "notes": "Coordinates returned by official WFS in WGS84. Full source line retained without simplification. This is a roster trace without a direction-specific stop inventory. Spatial alignment review, November 2, 2026: linked source points with an offset above 100 m from this path are RUTA 1: FRANJA ROJA (INFONAVIT) [mg_stop_transporte_25_184]: 139.03 m (point source IDs: mg_src_transporte_25). Path source IDs: mg_src_rutas_taxi26. Published point coordinates and this source line are retained. These offsets do not represent verified walking paths or transfer times. Check exact boarding locations and any omitted path detail; no automatic snapping or connecting line has been applied.",
+        "spatial_alignment_review_note": "Spatial alignment review, November 2, 2026: linked source points with an offset above 100 m from this path are RUTA 1: FRANJA ROJA (INFONAVIT) [mg_stop_transporte_25_184]: 139.03 m (point source IDs: mg_src_transporte_25). Path source IDs: mg_src_rutas_taxi26. Published point coordinates and this source line are retained. These offsets do not represent verified walking paths or transfer times. Check exact boarding locations and any omitted path detail; no automatic snapping or connecting line has been applied.",
+        "source_stop_alignment_observations": [
+          {
+            "pattern_id": "mg_route_rutas_taxi26_5_published",
+            "stop_id": "mg_stop_transporte_25_184",
+            "stop_name": "RUTA 1: FRANJA ROJA (INFONAVIT)",
+            "source_point_coordinates": [
+              -115.4936746,
+              32.6645665
+            ],
+            "nearest_source_path_distance_m": 139.03,
+            "point_source_ids": [
+              "mg_src_transporte_25"
+            ],
+            "path_source_ids": [
+              "mg_src_rutas_taxi26"
+            ],
+            "checked_at": "2026-11-02",
+            "method": "Nearest-point distance after WGS84 to EPSG32611 projection; geometric offset only, not walking distance/time.",
+            "interpretation": "Source point and path retained. Exact boarding entrance/street side or omitted path detail requires confirmation; distance alone does not establish which source is wrong."
+          }
+        ]
+      },
+      {
+        "id": "mg_route_rutas_taxi26_6_published",
+        "notes": "Coordinates returned by official WFS in WGS84. Full source line retained without simplification. This is a roster trace without a direction-specific stop inventory. Spatial alignment review, November 2, 2026: linked source points with an offset above 100 m from this path are RUTA 2: FRANJA VERDE (PROHOGAR) [mg_stop_transporte_25_185]: 136.21 m (point source IDs: mg_src_transporte_25). Path source IDs: mg_src_rutas_taxi26. Published point coordinates and this source line are retained. These offsets do not represent verified walking paths or transfer times. Check exact boarding locations and any omitted path detail; no automatic snapping or connecting line has been applied.",
+        "spatial_alignment_review_note": "Spatial alignment review, November 2, 2026: linked source points with an offset above 100 m from this path are RUTA 2: FRANJA VERDE (PROHOGAR) [mg_stop_transporte_25_185]: 136.21 m (point source IDs: mg_src_transporte_25). Path source IDs: mg_src_rutas_taxi26. Published point coordinates and this source line are retained. These offsets do not represent verified walking paths or transfer times. Check exact boarding locations and any omitted path detail; no automatic snapping or connecting line has been applied.",
+        "source_stop_alignment_observations": [
+          {
+            "pattern_id": "mg_route_rutas_taxi26_6_published",
+            "stop_id": "mg_stop_transporte_25_185",
+            "stop_name": "RUTA 2: FRANJA VERDE (PROHOGAR)",
+            "source_point_coordinates": [
+              -115.49391726,
+              32.66437315
+            ],
+            "nearest_source_path_distance_m": 136.21,
+            "point_source_ids": [
+              "mg_src_transporte_25"
+            ],
+            "path_source_ids": [
+              "mg_src_rutas_taxi26"
+            ],
+            "checked_at": "2026-11-02",
+            "method": "Nearest-point distance after WGS84 to EPSG32611 projection; geometric offset only, not walking distance/time.",
+            "interpretation": "Source point and path retained. Exact boarding entrance/street side or omitted path detail requires confirmation; distance alone does not establish which source is wrong."
+          }
+        ]
+      },
+      {
+        "id": "mg_route_rutas_taxi26_7_published",
+        "notes": "Coordinates returned by official WFS in WGS84. Full source line retained without simplification. This is a roster trace without a direction-specific stop inventory. Spatial alignment review, November 2, 2026: linked source points with an offset above 100 m from this path are RUTA 3: FRANJA AMARILLA (SANCHEZ TABOADA) [mg_stop_transporte_25_186]: 146.57 m (point source IDs: mg_src_transporte_25). Path source IDs: mg_src_rutas_taxi26. Published point coordinates and this source line are retained. These offsets do not represent verified walking paths or transfer times. Check exact boarding locations and any omitted path detail; no automatic snapping or connecting line has been applied.",
+        "spatial_alignment_review_note": "Spatial alignment review, November 2, 2026: linked source points with an offset above 100 m from this path are RUTA 3: FRANJA AMARILLA (SANCHEZ TABOADA) [mg_stop_transporte_25_186]: 146.57 m (point source IDs: mg_src_transporte_25). Path source IDs: mg_src_rutas_taxi26. Published point coordinates and this source line are retained. These offsets do not represent verified walking paths or transfer times. Check exact boarding locations and any omitted path detail; no automatic snapping or connecting line has been applied.",
+        "source_stop_alignment_observations": [
+          {
+            "pattern_id": "mg_route_rutas_taxi26_7_published",
+            "stop_id": "mg_stop_transporte_25_186",
+            "stop_name": "RUTA 3: FRANJA AMARILLA (SANCHEZ TABOADA)",
+            "source_point_coordinates": [
+              -115.49445322,
+              32.66272673
+            ],
+            "nearest_source_path_distance_m": 146.57,
+            "point_source_ids": [
+              "mg_src_transporte_25"
+            ],
+            "path_source_ids": [
+              "mg_src_rutas_taxi26"
+            ],
+            "checked_at": "2026-11-02",
+            "method": "Nearest-point distance after WGS84 to EPSG32611 projection; geometric offset only, not walking distance/time.",
+            "interpretation": "Source point and path retained. Exact boarding entrance/street side or omitted path detail requires confirmation; distance alone does not establish which source is wrong."
+          }
+        ]
+      },
+      {
+        "id": "mg_route_rutas_taxi26_8_published",
+        "notes": "Coordinates returned by official WFS in WGS84. Full source line retained without simplification. This is a roster trace without a direction-specific stop inventory. Spatial alignment review, November 2, 2026: linked source points with an offset above 100 m from this path are RUTA 4: FRANJA AZUL (CONSTITUCION) [mg_stop_transporte_25_187]: 161.23 m (point source IDs: mg_src_transporte_25). Path source IDs: mg_src_rutas_taxi26. Published point coordinates and this source line are retained. These offsets do not represent verified walking paths or transfer times. Check exact boarding locations and any omitted path detail; no automatic snapping or connecting line has been applied.",
+        "spatial_alignment_review_note": "Spatial alignment review, November 2, 2026: linked source points with an offset above 100 m from this path are RUTA 4: FRANJA AZUL (CONSTITUCION) [mg_stop_transporte_25_187]: 161.23 m (point source IDs: mg_src_transporte_25). Path source IDs: mg_src_rutas_taxi26. Published point coordinates and this source line are retained. These offsets do not represent verified walking paths or transfer times. Check exact boarding locations and any omitted path detail; no automatic snapping or connecting line has been applied.",
+        "source_stop_alignment_observations": [
+          {
+            "pattern_id": "mg_route_rutas_taxi26_8_published",
+            "stop_id": "mg_stop_transporte_25_187",
+            "stop_name": "RUTA 4: FRANJA AZUL (CONSTITUCION)",
+            "source_point_coordinates": [
+              -115.49469125,
+              32.66272785
+            ],
+            "nearest_source_path_distance_m": 161.23,
+            "point_source_ids": [
+              "mg_src_transporte_25"
+            ],
+            "path_source_ids": [
+              "mg_src_rutas_taxi26"
+            ],
+            "checked_at": "2026-11-02",
+            "method": "Nearest-point distance after WGS84 to EPSG32611 projection; geometric offset only, not walking distance/time.",
+            "interpretation": "Source point and path retained. Exact boarding entrance/street side or omitted path detail requires confirmation; distance alone does not establish which source is wrong."
+          }
+        ]
+      },
+      {
+        "id": "mg_route_rutas_taxi26_9_published",
+        "notes": "Coordinates returned by official WFS in WGS84. Full source line retained without simplification. This is a roster trace without a direction-specific stop inventory. Spatial alignment review, November 2, 2026: linked source points with an offset above 100 m from this path are RUTA 6: FRANJA LILA-GRIS (EL CONDOR) [mg_stop_transporte_25_188]: 107.60 m (point source IDs: mg_src_transporte_25). Path source IDs: mg_src_rutas_taxi26. Published point coordinates and this source line are retained. These offsets do not represent verified walking paths or transfer times. Check exact boarding locations and any omitted path detail; no automatic snapping or connecting line has been applied.",
+        "spatial_alignment_review_note": "Spatial alignment review, November 2, 2026: linked source points with an offset above 100 m from this path are RUTA 6: FRANJA LILA-GRIS (EL CONDOR) [mg_stop_transporte_25_188]: 107.60 m (point source IDs: mg_src_transporte_25). Path source IDs: mg_src_rutas_taxi26. Published point coordinates and this source line are retained. These offsets do not represent verified walking paths or transfer times. Check exact boarding locations and any omitted path detail; no automatic snapping or connecting line has been applied.",
+        "source_stop_alignment_observations": [
+          {
+            "pattern_id": "mg_route_rutas_taxi26_9_published",
+            "stop_id": "mg_stop_transporte_25_188",
+            "stop_name": "RUTA 6: FRANJA LILA-GRIS (EL CONDOR)",
+            "source_point_coordinates": [
+              -115.49379478,
+              32.66439123
+            ],
+            "nearest_source_path_distance_m": 107.6,
+            "point_source_ids": [
+              "mg_src_transporte_25"
+            ],
+            "path_source_ids": [
+              "mg_src_rutas_taxi26"
+            ],
+            "checked_at": "2026-11-02",
+            "method": "Nearest-point distance after WGS84 to EPSG32611 projection; geometric offset only, not walking distance/time.",
+            "interpretation": "Source point and path retained. Exact boarding entrance/street side or omitted path detail requires confirmation; distance alone does not establish which source is wrong."
+          }
+        ]
+      },
+      {
+        "id": "sitt_t101_source_loop",
+        "notes": "OSM route ways preserved without interpolating gaps. The official diagram supplies station order; OSM relation stop-member order is unreliable and is not used as timetable sequence. Full loop, not one-way distance. Spatial alignment review, November 2, 2026: linked source points with an offset above 100 m from this path are Negrete [sitt_station_28]: 142.08 m (point source IDs: src_sitt_diagram, src_osm_rel_8903261, src_osm_rel_8903260); Quintana Roo [sitt_station_30]: 144.31 m (point source IDs: src_sitt_diagram, src_osm_rel_8903261, src_osm_rel_8903260). Path source IDs: src_sitt_diagram, src_osm_rel_8903261. Published point coordinates and this source line are retained. These offsets do not represent verified walking paths or transfer times. Check exact boarding locations and any omitted path detail; no automatic snapping or connecting line has been applied.",
+        "spatial_alignment_review_note": "Spatial alignment review, November 2, 2026: linked source points with an offset above 100 m from this path are Negrete [sitt_station_28]: 142.08 m (point source IDs: src_sitt_diagram, src_osm_rel_8903261, src_osm_rel_8903260); Quintana Roo [sitt_station_30]: 144.31 m (point source IDs: src_sitt_diagram, src_osm_rel_8903261, src_osm_rel_8903260). Path source IDs: src_sitt_diagram, src_osm_rel_8903261. Published point coordinates and this source line are retained. These offsets do not represent verified walking paths or transfer times. Check exact boarding locations and any omitted path detail; no automatic snapping or connecting line has been applied.",
+        "source_stop_alignment_observations": [
+          {
+            "pattern_id": "sitt_t101_source_loop",
+            "stop_id": "sitt_station_28",
+            "stop_name": "Negrete",
+            "source_point_coordinates": [
+              -117.032442,
+              32.5271609
+            ],
+            "nearest_source_path_distance_m": 142.08,
+            "point_source_ids": [
+              "src_sitt_diagram",
+              "src_osm_rel_8903261",
+              "src_osm_rel_8903260"
+            ],
+            "path_source_ids": [
+              "src_sitt_diagram",
+              "src_osm_rel_8903261"
+            ],
+            "checked_at": "2026-11-02",
+            "method": "Nearest-point distance after WGS84 to EPSG32611 projection; geometric offset only, not walking distance/time.",
+            "interpretation": "Source point and path retained. Exact boarding entrance/street side or omitted path detail requires confirmation; distance alone does not establish which source is wrong."
+          },
+          {
+            "pattern_id": "sitt_t101_source_loop",
+            "stop_id": "sitt_station_30",
+            "stop_name": "Quintana Roo",
+            "source_point_coordinates": [
+              -117.029317,
+              32.5274368
+            ],
+            "nearest_source_path_distance_m": 144.31,
+            "point_source_ids": [
+              "src_sitt_diagram",
+              "src_osm_rel_8903261",
+              "src_osm_rel_8903260"
+            ],
+            "path_source_ids": [
+              "src_sitt_diagram",
+              "src_osm_rel_8903261"
+            ],
+            "checked_at": "2026-11-02",
+            "method": "Nearest-point distance after WGS84 to EPSG32611 projection; geometric offset only, not walking distance/time.",
+            "interpretation": "Source point and path retained. Exact boarding entrance/street side or omitted path detail requires confirmation; distance alone does not establish which source is wrong."
+          }
+        ]
+      },
+      {
+        "id": "tj_tbdncen_catalog_pattern",
+        "notes": "Exact published route coordinates, without smoothing or invented return geometry. A near-closed trace may include both directions or a circuit; coordinate order does not independently prove an operating direction. Catalog stop order is retained separately and may require boarding-side verification. Spatial alignment review, November 2, 2026: linked source points with an offset above 100 m from this path are Base Centro (Natura) - Blanco franja Dorada y Negra [pasajero_stop_968]: 348.49 m (point source IDs: src_pasajero_tbdncen). Path source IDs: src_pasajero_tbdncen. Published point coordinates and this source line are retained. These offsets do not represent verified walking paths or transfer times. Check exact boarding locations and any omitted path detail; no automatic snapping or connecting line has been applied.",
+        "spatial_alignment_review_note": "Spatial alignment review, November 2, 2026: linked source points with an offset above 100 m from this path are Base Centro (Natura) - Blanco franja Dorada y Negra [pasajero_stop_968]: 348.49 m (point source IDs: src_pasajero_tbdncen). Path source IDs: src_pasajero_tbdncen. Published point coordinates and this source line are retained. These offsets do not represent verified walking paths or transfer times. Check exact boarding locations and any omitted path detail; no automatic snapping or connecting line has been applied.",
+        "source_stop_alignment_observations": [
+          {
+            "pattern_id": "tj_tbdncen_catalog_pattern",
+            "stop_id": "pasajero_stop_968",
+            "stop_name": "Base Centro (Natura) - Blanco franja Dorada y Negra",
+            "source_point_coordinates": [
+              -117.0342036,
+              32.5320509
+            ],
+            "nearest_source_path_distance_m": 348.49,
+            "point_source_ids": [
+              "src_pasajero_tbdncen"
+            ],
+            "path_source_ids": [
+              "src_pasajero_tbdncen"
+            ],
+            "checked_at": "2026-11-02",
+            "method": "Nearest-point distance after WGS84 to EPSG32611 projection; geometric offset only, not walking distance/time.",
+            "interpretation": "Source point and path retained. Exact boarding entrance/street side or omitted path detail requires confirmation; distance alone does not establish which source is wrong."
+          }
+        ]
+      }
+    ]
+  },
+  "metadata": {
+    "checked_at": "2026-11-02",
+    "scope": "19 reviewed source point/path associations; notes-only amendments",
+    "observation_count": 19,
+    "stop_patch_count": 19,
+    "pattern_patch_count": 14,
+    "review_source": "independent_alignment_review.json",
+    "canonical_input_sha256": "794ce41231ccab9bdf8c75523d6e91944689daa21d0e5ad381e06e18f004327d",
+    "idempotence": "Same observations replace this review note via spatial_alignment_review_note; substantive preexisting notes preserved.",
+    "no_geometry_or_status_changes": true
+  }
+}

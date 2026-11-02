@@ -1,0 +1,2373 @@
+{
+  "metadata": {
+    "cutoff": "2026-11-02",
+    "test_service_date": "2026-11-03",
+    "canonical_input": "data/canonical.json",
+    "canonical_sha256": "cfd59ab9af479954aa8d1061277b612b0c4dc5f74121f50c977f98b5d94abbfb",
+    "baseline_input": "research/through_services/PASSENGER_SCENARIOS.json",
+    "scenario_count": 11,
+    "method": "Read-only source-question audit. Exact canonical route/pattern/stop/schedule/fare IDs and dated full-segment matches; no routing, guessed walks, vehicle observation, holds or bookings. Re-run after assembling additional ClickBus/operator facts.",
+    "reference_validation_errors": [],
+    "dated_scenarios": 6,
+    "dated_examples": 11,
+    "scenario_merge_key": "id; same-ID refreshed rows supersede stale prose, baseline file remains unchanged"
+  },
+  "scenarios": [
+    {
+      "id": "scenario_ensenada_restored_boarding_line",
+      "name": "Ensenada: find Popular Juarez boarding points and their restored route line",
+      "route_ids": [
+        "mg_route_ens_popular_juarez"
+      ],
+      "pattern_ids": [
+        "mg_route_ens_popular_juarez_catalog"
+      ],
+      "stop_ids": [
+        "mg_ens_point_c96fc173cbbd",
+        "mg_ens_point_b699fce2fee5",
+        "mg_ens_point_ae739c6dcac2"
+      ],
+      "schedule_ids": [
+        "mg_route_ens_popular_juarez_catalog_frequency"
+      ],
+      "fare_ids": [
+        "mg_route_ens_popular_juarez_fare_adult",
+        "mg_route_ens_popular_juarez_fare_student"
+      ],
+      "boarding": "The source path is now present with 544 exact catalog coordinates. Popular Juarez — inicio/fin de recorrido (catálogo) [mg_ens_point_c96fc173cbbd]; located independent_catalog_point_unverified. Popular Juarez — punto 22 [mg_ens_point_b699fce2fee5]; located independent_catalog_point_unverified. Popular Juarez — inicio/fin de recorrido (catálogo) [mg_ens_point_ae739c6dcac2]; located independent_catalog_point_unverified. A mapped office/facility point does not establish a boarding entrance, bay, accessible path or legal walk. Catalog markers describe mapped boarding/end locations; they are not independently verified physical stations. The 772-association Ensenada audit found 770 within 30 m and 2 within 78 m, without moving source points.",
+      "direction": "Published source stop order is retained, but the path can combine directions or a circuit. Do not interpret the point sequence or reverse one polyline as a verified directional trip.",
+      "timing": "Undated catalog frequency record: first 05:00, last 21:40, reported 14-minute frequency. Weekday/weekend/holiday applicability and direction are unknown; no clock-face departures are invented for 2026-11-03.",
+      "cost": "Undated source quotes adult MXN 15.50 and student MXN 7.75; current validity, concession proof and payment method unverified.",
+      "transfers": "No transfer, legal walking link or minimum connection time is established from source point proximity.",
+      "eligibility_and_access": "Ordinary public category; exact curb, boarding sign and vehicle/stop wheelchair access unknown.",
+      "unknowns": [
+        "Current service-date applicability and operating reliability",
+        "Direction-specific boarding side and whether source endpoints are actual terminals",
+        "Current payment/concession rules and accessibility"
+      ],
+      "finding": "The prior orphan-marker presentation is corrected: this catalog has both line and associated points. These geographic facts do not establish a travel-ready dated itinerary.",
+      "cutoff": "2026-11-02",
+      "test_service_date": "2026-11-03",
+      "status": "partial",
+      "end_to_end_trip_ready": false,
+      "crossing_ids": [],
+      "examples": [],
+      "calendar_ids": [],
+      "selected_actual_service_dates": [],
+      "source_ids": [
+        "mg_src_rutea_popular_juarez",
+        "sx_src_ensenada_concession2018"
+      ],
+      "sources": [
+        {
+          "id": "mg_src_rutea_popular_juarez",
+          "title": "RuteaMX Popular Juarez",
+          "url": "https://ruteamx.app/rutas/popular-juarez",
+          "retrieved_at": "2026-11-01",
+          "publication_date": null
+        },
+        {
+          "id": "sx_src_ensenada_concession2018",
+          "title": "XXII Ayuntamiento Ensenada: 2018 transport concession renewal, full named urban itineraries",
+          "url": "http://transparencia.ensenada.gob.mx/doc/file25488s226d87.pdf",
+          "retrieved_at": "2026-11-02",
+          "publication_date": null
+        }
+      ],
+      "geometry_evidence": [
+        {
+          "pattern_id": "mg_route_ens_popular_juarez_catalog",
+          "geometry_available": true,
+          "geometry_class": "source_vector",
+          "geometry_extent": null,
+          "service_status": "published_catalog_operational_status_unverified",
+          "default_visibility": null
+        }
+      ],
+      "boarding_location_evidence": [
+        {
+          "stop_id": "mg_ens_point_c96fc173cbbd",
+          "name": "Popular Juarez — inicio/fin de recorrido (catálogo)",
+          "located": true,
+          "location_precision": "independent_catalog_point_unverified",
+          "stop_type": "route_endpoint"
+        },
+        {
+          "stop_id": "mg_ens_point_b699fce2fee5",
+          "name": "Popular Juarez — punto 22",
+          "located": true,
+          "location_precision": "independent_catalog_point_unverified",
+          "stop_type": "mapped_boarding_point"
+        },
+        {
+          "stop_id": "mg_ens_point_ae739c6dcac2",
+          "name": "Popular Juarez — inicio/fin de recorrido (catálogo)",
+          "located": true,
+          "location_precision": "independent_catalog_point_unverified",
+          "stop_type": "route_endpoint"
+        }
+      ],
+      "refreshes_baseline_id": null
+    },
+    {
+      "id": "scenario_urban_peripheral",
+      "name": "Tijuana periphery: 5 y 10 → Natura por Pinos",
+      "route_ids": [
+        "tj_anb5pn"
+      ],
+      "pattern_ids": [
+        "tj_anb5pn_catalog_pattern",
+        "enruta_pattern_c2f83929-d5fb-4e72-9640-1636c0ed5cf9"
+      ],
+      "stop_ids": [
+        "pasajero_stop_475",
+        "pasajero_stop_47",
+        "pasajero_stop_542"
+      ],
+      "fare_ids": [
+        "enruta_fare_c2f83929-d5fb-4e72-9640-1636c0ed5cf9_normal_price",
+        "enruta_fare_c2f83929-d5fb-4e72-9640-1636c0ed5cf9_preferential_price"
+      ],
+      "boarding": "The restored Pasajero line gives the named 5 y 10–Natura por Pinos corridor and orange/white bus livery. The linked 5 y 10, Clínica 27 and Natura landmark records are retained; their coordinates/curb positions remain unlocated rather than invented.",
+      "direction": "Pasajero supplies the named outward corridor; a separate Tijuana en Ruta trace is supplemental and starts off. Coordinate order alone does not verify reverse divergence or terminal street sides.",
+      "timing": "No defensible dated departures, headway bands or running time are stored for this route. A path is not a timetable.",
+      "cost": "Supplemental Tijuana en Ruta source quotes adult MXN 17 and preferential MXN 8. These belong to that community source/pattern; effective date, exact segment, eligibility and payment are unverified and are not promoted to an official Pasajero/operator fare.",
+      "transfers": "No guaranteed interchange or walking connection from another 5 y 10 service is supplied.",
+      "eligibility_and_access": "Reported ordinary public bus corridor; operator corporate identity and vehicle/stop wheelchair access unresolved.",
+      "unknowns": [
+        "Current operating calendar and direction-specific boarding points",
+        "Exact current operator and terminal frontage",
+        "Current fare applicability, payment and concession proof",
+        "Running time, night/weekend differences and accessibility"
+      ],
+      "cutoff": "2026-11-02",
+      "test_service_date": "2026-11-03",
+      "status": "partial",
+      "end_to_end_trip_ready": false,
+      "crossing_ids": [],
+      "examples": [],
+      "schedule_ids": [],
+      "calendar_ids": [],
+      "selected_actual_service_dates": [],
+      "source_ids": [
+        "src_pasajero_anb5pn",
+        "enruta_source_c2f83929-d5fb-4e72-9640-1636c0ed5cf9",
+        "src_pasajero_agact",
+        "src_pasajero_anb5ke",
+        "src_pasajero_anb5va",
+        "src_pasajero_anclp",
+        "src_pasajero_aunn5hx",
+        "src_pasajero_avccca",
+        "src_pasajero_avcccb",
+        "src_pasajero_avccmo",
+        "src_pasajero_avcit",
+        "src_pasajero_avclp",
+        "src_pasajero_avlit",
+        "src_pasajero_ccr5al",
+        "src_pasajero_ccr5an",
+        "src_pasajero_ccr5cc",
+        "src_pasajero_ccr5el",
+        "src_pasajero_ccr5om",
+        "src_pasajero_ccr5sf",
+        "src_pasajero_ccr5tv",
+        "src_pasajero_ccr5vb",
+        "src_pasajero_ccr5vv",
+        "src_pasajero_tabfr5l",
+        "src_pasajero_tbd5ma",
+        "src_pasajero_tbd5na",
+        "src_pasajero_tbd5oo",
+        "src_pasajero_tbfaacs",
+        "src_pasajero_tbfr5n",
+        "src_pasajero_tbnn5ha",
+        "src_pasajero_tbnn5hx",
+        "src_pasajero_tbnn5na",
+        "src_pasajero_tbnn5sf",
+        "src_pasajero_tbnn5vs",
+        "src_pasajero_tboa5pl",
+        "src_pasajero_tbv5c",
+        "src_pasajero_tcg5jd",
+        "src_pasajero_tcg5na",
+        "src_pasajero_tcg5ni",
+        "src_pasajero_tn5na",
+        "src_pasajero_tnclp",
+        "src_pasajero_tnr5c",
+        "src_pasajero_tnr5l",
+        "src_pasajero_tnrcd",
+        "src_pasajero_tvc5vs",
+        "src_pasajero_tvccpr",
+        "src_pasajero_tvfb5r1",
+        "src_pasajero_ccrcpr",
+        "src_pasajero_taacni1",
+        "src_pasajero_tafbsvu",
+        "src_pasajero_tvbclv",
+        "src_pasajero_tbdncan",
+        "src_pasajero_tbdncen"
+      ],
+      "sources": [
+        {
+          "id": "src_pasajero_anb5pn",
+          "title": "5 y 10 - Natura por Pinos | Pasajero",
+          "url": "https://www.pasajeroapp.com/rutas/ANB5PN",
+          "retrieved_at": "2026-11-01",
+          "publication_date": null
+        },
+        {
+          "id": "enruta_source_c2f83929-d5fb-4e72-9640-1636c0ed5cf9",
+          "title": "Tijuana en Ruta — CALFIA 5y10 - Natura",
+          "url": "https://tijuanaenruta.com/es/rutas/calfia-5y10-natura-c2f83929-d5fb-4e72-9640-1636c0ed5cf9",
+          "retrieved_at": "2026-11-02",
+          "publication_date": null
+        },
+        {
+          "id": "src_pasajero_agact",
+          "title": "El Centro - Tecate por Carretera Libre (Suburbaja) | Pasajero",
+          "url": "https://www.pasajeroapp.com/rutas/AGACT",
+          "retrieved_at": "2026-11-01",
+          "publication_date": null
+        },
+        {
+          "id": "src_pasajero_anb5ke",
+          "title": "5 y 10 - Homex (Ke Casas) por Pacifico | Pasajero",
+          "url": "https://www.pasajeroapp.com/rutas/ANB5KE",
+          "retrieved_at": "2026-11-01",
+          "publication_date": null
+        },
+        {
+          "id": "src_pasajero_anb5va",
+          "title": "5 y 10 - Villa del Alamo | Pasajero",
+          "url": "https://www.pasajeroapp.com/rutas/ANB5VA",
+          "retrieved_at": "2026-11-01",
+          "publication_date": null
+        },
+        {
+          "id": "src_pasajero_anclp",
+          "title": "El Centro - La Presa | Pasajero",
+          "url": "https://www.pasajeroapp.com/rutas/ANCLP",
+          "retrieved_at": "2026-11-01",
+          "publication_date": null
+        },
+        {
+          "id": "src_pasajero_aunn5hx",
+          "title": "5 y 10 - Homex (Ke Casas) por Pacifico | Pasajero",
+          "url": "https://www.pasajeroapp.com/rutas/AUNN5HX",
+          "retrieved_at": "2026-11-01",
+          "publication_date": null
+        },
+        {
+          "id": "src_pasajero_avccca",
+          "title": "El Centro - Camino Verde / La Cañada | Pasajero",
+          "url": "https://www.pasajeroapp.com/rutas/AVCCCA",
+          "retrieved_at": "2026-11-01",
+          "publication_date": null
+        },
+        {
+          "id": "src_pasajero_avcccb",
+          "title": "El Centro - Casas Beta | Pasajero",
+          "url": "https://www.pasajeroapp.com/rutas/AVCCCB",
+          "retrieved_at": "2026-11-01",
+          "publication_date": null
+        },
+        {
+          "id": "src_pasajero_avccmo",
+          "title": "El Centro - La Morita | Pasajero",
+          "url": "https://www.pasajeroapp.com/rutas/AVCCMO",
+          "retrieved_at": "2026-11-01",
+          "publication_date": null
+        },
+        {
+          "id": "src_pasajero_avcit",
+          "title": "El Centro - UABC Otay / ITT Tomas Aquino | Pasajero",
+          "url": "https://www.pasajeroapp.com/rutas/AVCIT",
+          "retrieved_at": "2026-11-01",
+          "publication_date": "2026-10-30"
+        },
+        {
+          "id": "src_pasajero_avclp",
+          "title": "El Centro - La Presa | Pasajero",
+          "url": "https://www.pasajeroapp.com/rutas/AVCLP",
+          "retrieved_at": "2026-11-01",
+          "publication_date": "2026-10-30"
+        },
+        {
+          "id": "src_pasajero_avlit",
+          "title": "La Presa - UABC Otay / ITT Tomas Aquino | Pasajero",
+          "url": "https://www.pasajeroapp.com/rutas/AVLIT",
+          "retrieved_at": "2026-11-01",
+          "publication_date": null
+        },
+        {
+          "id": "src_pasajero_ccr5al",
+          "title": "5 y 10 - Altiplano | Pasajero",
+          "url": "https://www.pasajeroapp.com/rutas/CCR5AL",
+          "retrieved_at": "2026-11-01",
+          "publication_date": null
+        },
+        {
+          "id": "src_pasajero_ccr5an",
+          "title": "5 y 10 - El Florido por el Cucapah | Pasajero",
+          "url": "https://www.pasajeroapp.com/rutas/CCR5AN",
+          "retrieved_at": "2026-11-01",
+          "publication_date": null
+        },
+        {
+          "id": "src_pasajero_ccr5cc",
+          "title": "5 y 10 - Azteca / Cerro Colorado | Pasajero",
+          "url": "https://www.pasajeroapp.com/rutas/CCR5CC",
+          "retrieved_at": "2026-11-01",
+          "publication_date": null
+        },
+        {
+          "id": "src_pasajero_ccr5el",
+          "title": "5 y 10 - El Lago | Pasajero",
+          "url": "https://www.pasajeroapp.com/rutas/CCR5EL",
+          "retrieved_at": "2026-11-01",
+          "publication_date": null
+        },
+        {
+          "id": "src_pasajero_ccr5om",
+          "title": "5 y 10 - El Murua / Otay Módulos (Este) | Pasajero",
+          "url": "https://www.pasajeroapp.com/rutas/CCR5OM",
+          "retrieved_at": "2026-11-01",
+          "publication_date": null
+        },
+        {
+          "id": "src_pasajero_ccr5sf",
+          "title": "5 y 10 - El Pípila / Real de San Francisco | Pasajero",
+          "url": "https://www.pasajeroapp.com/rutas/CCR5SF",
+          "retrieved_at": "2026-11-01",
+          "publication_date": null
+        },
+        {
+          "id": "src_pasajero_ccr5tv",
+          "title": "5 y 10 - Terrazas del Valle | Pasajero",
+          "url": "https://www.pasajeroapp.com/rutas/CCR5TV",
+          "retrieved_at": "2026-11-01",
+          "publication_date": null
+        },
+        {
+          "id": "src_pasajero_ccr5vb",
+          "title": "5 y 10 - Villas de BC | Pasajero",
+          "url": "https://www.pasajeroapp.com/rutas/CCR5VB",
+          "retrieved_at": "2026-11-01",
+          "publication_date": null
+        },
+        {
+          "id": "src_pasajero_ccr5vv",
+          "title": "5 y 10 - Valle Verde | Pasajero",
+          "url": "https://www.pasajeroapp.com/rutas/CCR5VV",
+          "retrieved_at": "2026-11-01",
+          "publication_date": null
+        },
+        {
+          "id": "src_pasajero_tabfr5l",
+          "title": "5 y 10 - Camino Verde / La Cañada | Pasajero",
+          "url": "https://www.pasajeroapp.com/rutas/TABFR5L",
+          "retrieved_at": "2026-11-01",
+          "publication_date": null
+        },
+        {
+          "id": "src_pasajero_tbd5ma",
+          "title": "5 y 10 - Otay Módulos (Este) / 10 de Mayo | Pasajero",
+          "url": "https://www.pasajeroapp.com/rutas/TBD5MA",
+          "retrieved_at": "2026-11-01",
+          "publication_date": null
+        },
+        {
+          "id": "src_pasajero_tbd5na",
+          "title": "5 y 10 - Otay Módulos (Este) / Nido de las Águilas | Pasajero",
+          "url": "https://www.pasajeroapp.com/rutas/TBD5NA",
+          "retrieved_at": "2026-11-01",
+          "publication_date": null
+        },
+        {
+          "id": "src_pasajero_tbd5oo",
+          "title": "5 y 10 - UABC Otay (Oeste) / ITT Tomas Aquino | Pasajero",
+          "url": "https://www.pasajeroapp.com/rutas/TBD5OO",
+          "retrieved_at": "2026-11-01",
+          "publication_date": null
+        },
+        {
+          "id": "src_pasajero_tbfaacs",
+          "title": "Carrusel - El Soler | Pasajero",
+          "url": "https://www.pasajeroapp.com/rutas/TBFAACS",
+          "retrieved_at": "2026-11-01",
+          "publication_date": null
+        },
+        {
+          "id": "src_pasajero_tbfr5n",
+          "title": "5 y 10 - Fracc. El Niño / Margaritas | Pasajero",
+          "url": "https://www.pasajeroapp.com/rutas/TBFR5N",
+          "retrieved_at": "2026-11-01",
+          "publication_date": null
+        },
+        {
+          "id": "src_pasajero_tbnn5ha",
+          "title": "5 y 10 - Hacienda Agua Caliente / La Remosa | Pasajero",
+          "url": "https://www.pasajeroapp.com/rutas/TBNN5HA",
+          "retrieved_at": "2026-11-01",
+          "publication_date": null
+        },
+        {
+          "id": "src_pasajero_tbnn5hx",
+          "title": "5 y 10 - Homex (Ke Casas) por Pinos | Pasajero",
+          "url": "https://www.pasajeroapp.com/rutas/TBNN5HX",
+          "retrieved_at": "2026-11-01",
+          "publication_date": null
+        },
+        {
+          "id": "src_pasajero_tbnn5na",
+          "title": "5 y 10 - Natura por Insurgentes | Pasajero",
+          "url": "https://www.pasajeroapp.com/rutas/TBNN5NA",
+          "retrieved_at": "2026-11-01",
+          "publication_date": null
+        },
+        {
+          "id": "src_pasajero_tbnn5sf",
+          "title": "5 y 10 - Santa Fe | Pasajero",
+          "url": "https://www.pasajeroapp.com/rutas/TBNN5SF",
+          "retrieved_at": "2026-11-01",
+          "publication_date": null
+        },
+        {
+          "id": "src_pasajero_tbnn5vs",
+          "title": "5 y 10 - Valle de San Pedro | Pasajero",
+          "url": "https://www.pasajeroapp.com/rutas/TBNN5VS",
+          "retrieved_at": "2026-11-01",
+          "publication_date": null
+        },
+        {
+          "id": "src_pasajero_tboa5pl",
+          "title": "5 y 10 - Playas de Tijuana | Pasajero",
+          "url": "https://www.pasajeroapp.com/rutas/TBOA5PL",
+          "retrieved_at": "2026-11-01",
+          "publication_date": null
+        },
+        {
+          "id": "src_pasajero_tbv5c",
+          "title": "5 y 10 - Las Cumbres / Salvatierra | Pasajero",
+          "url": "https://www.pasajeroapp.com/rutas/TBV5C",
+          "retrieved_at": "2026-11-01",
+          "publication_date": null
+        },
+        {
+          "id": "src_pasajero_tcg5jd",
+          "title": "5 y 10 - Porticos del Lago / Jardin Dorado | Pasajero",
+          "url": "https://www.pasajeroapp.com/rutas/TCG5JD",
+          "retrieved_at": "2026-11-01",
+          "publication_date": null
+        },
+        {
+          "id": "src_pasajero_tcg5na",
+          "title": "5 y 10 - Natura | Pasajero",
+          "url": "https://www.pasajeroapp.com/rutas/TCG5NA",
+          "retrieved_at": "2026-11-01",
+          "publication_date": null
+        },
+        {
+          "id": "src_pasajero_tcg5ni",
+          "title": "5 y 10 - Fracc. El Nino / Margaritas | Pasajero",
+          "url": "https://www.pasajeroapp.com/rutas/TCG5NI",
+          "retrieved_at": "2026-11-01",
+          "publication_date": null
+        },
+        {
+          "id": "src_pasajero_tn5na",
+          "title": "5 y 10 - Natura por Insurgentes | Pasajero",
+          "url": "https://www.pasajeroapp.com/rutas/TN5NA",
+          "retrieved_at": "2026-11-01",
+          "publication_date": null
+        },
+        {
+          "id": "src_pasajero_tnclp",
+          "title": "El Centro - Pinos | Pasajero",
+          "url": "https://www.pasajeroapp.com/rutas/TNCLP",
+          "retrieved_at": "2026-11-01",
+          "publication_date": null
+        },
+        {
+          "id": "src_pasajero_tnr5c",
+          "title": "5 y 10 - Colinas de la Presa | Pasajero",
+          "url": "https://www.pasajeroapp.com/rutas/TNR5C",
+          "retrieved_at": "2026-11-01",
+          "publication_date": null
+        },
+        {
+          "id": "src_pasajero_tnr5l",
+          "title": "5 y 10 - Refugio / Laurel 2 por La Presa | Pasajero",
+          "url": "https://www.pasajeroapp.com/rutas/TNR5L",
+          "retrieved_at": "2026-11-01",
+          "publication_date": null
+        },
+        {
+          "id": "src_pasajero_tnrcd",
+          "title": "El Centro - Durango / 5 y 10 | Pasajero",
+          "url": "https://www.pasajeroapp.com/rutas/TNRCD",
+          "retrieved_at": "2026-11-01",
+          "publication_date": null
+        },
+        {
+          "id": "src_pasajero_tvc5vs",
+          "title": "5 y 10 - Valle del Sol | Pasajero",
+          "url": "https://www.pasajeroapp.com/rutas/TVC5VS",
+          "retrieved_at": "2026-11-01",
+          "publication_date": null
+        },
+        {
+          "id": "src_pasajero_tvccpr",
+          "title": "El Centro - Presidentes | Pasajero",
+          "url": "https://www.pasajeroapp.com/rutas/TVCCPR",
+          "retrieved_at": "2026-11-01",
+          "publication_date": null
+        },
+        {
+          "id": "src_pasajero_tvfb5r1",
+          "title": "5 y 10 - Rosarito | Pasajero",
+          "url": "https://www.pasajeroapp.com/rutas/TVFB5R1",
+          "retrieved_at": "2026-11-01",
+          "publication_date": null
+        },
+        {
+          "id": "src_pasajero_ccrcpr",
+          "title": "Clinica 27 - Presidentes | Pasajero",
+          "url": "https://www.pasajeroapp.com/rutas/CCRCPR",
+          "retrieved_at": "2026-11-01",
+          "publication_date": null
+        },
+        {
+          "id": "src_pasajero_taacni1",
+          "title": "Carrusel - Fracc. El Niño (Por Los Pinos) | Pasajero",
+          "url": "https://www.pasajeroapp.com/rutas/TAACNI1",
+          "retrieved_at": "2026-11-01",
+          "publication_date": null
+        },
+        {
+          "id": "src_pasajero_tafbsvu",
+          "title": "Siglo XXI - Villa Urrutia | Pasajero",
+          "url": "https://www.pasajeroapp.com/rutas/TAFBSVU",
+          "retrieved_at": "2026-11-01",
+          "publication_date": null
+        },
+        {
+          "id": "src_pasajero_tvbclv",
+          "title": "El Centro - Lomas Verdes | Pasajero",
+          "url": "https://www.pasajeroapp.com/rutas/TVBCLV",
+          "retrieved_at": "2026-11-01",
+          "publication_date": null
+        },
+        {
+          "id": "src_pasajero_tbdncan",
+          "title": "Carrusel - Natura | Pasajero",
+          "url": "https://www.pasajeroapp.com/rutas/TBDNCAN",
+          "retrieved_at": "2026-11-01",
+          "publication_date": null
+        },
+        {
+          "id": "src_pasajero_tbdncen",
+          "title": "El Centro - Natura | Pasajero",
+          "url": "https://www.pasajeroapp.com/rutas/TBDNCEN",
+          "retrieved_at": "2026-11-01",
+          "publication_date": null
+        }
+      ],
+      "geometry_evidence": [
+        {
+          "pattern_id": "tj_anb5pn_catalog_pattern",
+          "geometry_available": true,
+          "geometry_class": "source_vector",
+          "geometry_extent": "complete published LineString; do not assume a reverse-direction service",
+          "service_status": "reported_current_unconfirmed",
+          "default_visibility": null
+        },
+        {
+          "pattern_id": "enruta_pattern_c2f83929-d5fb-4e72-9640-1636c0ed5cf9",
+          "geometry_available": true,
+          "geometry_class": "source_vector",
+          "geometry_extent": null,
+          "service_status": "published_catalog_operational_status_unverified",
+          "default_visibility": false
+        }
+      ],
+      "boarding_location_evidence": [
+        {
+          "stop_id": "pasajero_stop_475",
+          "name": "5 y 10",
+          "located": false,
+          "location_precision": "unlocated",
+          "stop_type": "named_boarding_or_landmark_unclassified"
+        },
+        {
+          "stop_id": "pasajero_stop_47",
+          "name": "Clínica 27 (IMSS)",
+          "located": false,
+          "location_precision": "unlocated",
+          "stop_type": "named_boarding_or_landmark_unclassified"
+        },
+        {
+          "stop_id": "pasajero_stop_542",
+          "name": "Natura",
+          "located": false,
+          "location_precision": "unlocated",
+          "stop_type": "named_boarding_or_landmark_unclassified"
+        }
+      ],
+      "finding": "Known source facts can be read from the delivered map/tables; the listed essential gaps prevent an independently verified complete itinerary.",
+      "refreshes_baseline_id": null
+    },
+    {
+      "id": "scenario_dated_tufesa_intercity",
+      "name": "Dated TUFESA: Tijuana Insurgentes ↔ Ensenada",
+      "route_ids": [
+        "ei_tufesa_ensenada_tijuana_plus"
+      ],
+      "pattern_ids": [
+        "ei_tufesa_ensenada_tijuana_plus_inbound_32a22ea3d7",
+        "ei_tufesa_ensenada_tijuana_plus_outbound_33b44fbb39"
+      ],
+      "stop_ids": [
+        "ei_terminal_t_tijuana_tufesa_insurgentes",
+        "ei_terminal_t_ensenada_555246a3_430c_4b66_8273_315ee866aab4"
+      ],
+      "examples": [
+        {
+          "id": "ei_journey_ef040303b18bf28f",
+          "journey_id": "ei_journey_ef040303b18bf28f",
+          "route_id": "ei_tufesa_ensenada_tijuana_plus",
+          "pattern_id": "ei_tufesa_ensenada_tijuana_plus_inbound_32a22ea3d7",
+          "calendar_id": "ei_date_2026-11-03",
+          "service_date": "2026-11-03",
+          "date": "2026-11-03",
+          "departure_time": "09:05:00",
+          "arrival_time": "10:55:00",
+          "arrival_date": "2026-11-03",
+          "arrival_day_offset": 0,
+          "origin_stop_id": "ei_terminal_t_tijuana_tufesa_insurgentes",
+          "destination_stop_id": "ei_terminal_t_ensenada_555246a3_430c_4b66_8273_315ee866aab4",
+          "timezone": "America/Tijuana",
+          "arrival_timezone": "America/Tijuana",
+          "destination_geographic_timezone": "America/Tijuana",
+          "duration_minutes": 110,
+          "provider_duration_minutes": 110,
+          "arrival_clock_convention": "same_geographic_zone_no_offset_supplied",
+          "evidence_type": "published_timetable",
+          "booking_status": "available_at_retrieval",
+          "available_seats": 27,
+          "source_ids": [
+            "ei_reservamos_public_queries"
+          ],
+          "booking_query_id": "ei_query_5146ea03d083f515",
+          "schedule_id": "ei_journey_ef040303b18bf28f",
+          "origin": "Sucursal Tufesa Insurgentes",
+          "destination": "Ensenada",
+          "fare_ids": [
+            "ei_journey_ef040303b18bf28f_adult_fare"
+          ],
+          "geometry_available": false,
+          "geometry_class": "unknown",
+          "scope": "Independent source offer; not an operating observation, hold, purchase, guaranteed connection or proof every intermediate stop is known."
+        },
+        {
+          "id": "ei_journey_9728cc919149feb3",
+          "journey_id": "ei_journey_9728cc919149feb3",
+          "route_id": "ei_tufesa_ensenada_tijuana_plus",
+          "pattern_id": "ei_tufesa_ensenada_tijuana_plus_outbound_33b44fbb39",
+          "calendar_id": "ei_date_2026-11-03",
+          "service_date": "2026-11-03",
+          "date": "2026-11-03",
+          "departure_time": "04:30:00",
+          "arrival_time": "06:45:00",
+          "arrival_date": "2026-11-03",
+          "arrival_day_offset": 0,
+          "origin_stop_id": "ei_terminal_t_ensenada_555246a3_430c_4b66_8273_315ee866aab4",
+          "destination_stop_id": "ei_terminal_t_tijuana_tufesa_insurgentes",
+          "timezone": "America/Tijuana",
+          "arrival_timezone": "America/Tijuana",
+          "destination_geographic_timezone": "America/Tijuana",
+          "duration_minutes": 135,
+          "provider_duration_minutes": 135,
+          "arrival_clock_convention": "same_geographic_zone_no_offset_supplied",
+          "evidence_type": "published_timetable",
+          "booking_status": "available_at_retrieval",
+          "available_seats": 28,
+          "source_ids": [
+            "ei_reservamos_public_queries"
+          ],
+          "booking_query_id": "ei_query_88d386671d591cc2",
+          "schedule_id": "ei_journey_9728cc919149feb3",
+          "origin": "Ensenada",
+          "destination": "Sucursal Tufesa Insurgentes",
+          "fare_ids": [
+            "ei_journey_9728cc919149feb3_adult_fare"
+          ],
+          "geometry_available": false,
+          "geometry_class": "unknown",
+          "scope": "Independent source offer; not an operating observation, hold, purchase, guaranteed connection or proof every intermediate stop is known."
+        }
+      ],
+      "boarding": "Sucursal Tufesa Insurgentes [ei_terminal_t_tijuana_tufesa_insurgentes]: Dirección: Avenida Insurgentes #16779, Col. Zona Río Tercera   Teléfono: 01 664 104 0196; located seller_published_terminal_point. Ensenada [ei_terminal_t_ensenada_555246a3_430c_4b66_8273_315ee866aab4]: V98G+6M Ensenada, Baja California, México; located seller_published_terminal_point. A mapped office/facility point does not establish a boarding entrance, bay, accessible path or legal walk.",
+      "direction": "Outbound and return are independently selected published offers. They are examples, not a proposed round trip or a guaranteed connection.",
+      "timing": "2026-11-03: Tijuana 09:05:00 → Ensenada 10:55:00 on 2026-11-03; published/normalized elapsed 110 minutes; departure timezone America/Tijuana; arrival timezone America/Tijuana. 2026-11-03: Ensenada 04:30:00 → Tijuana 06:45:00 on 2026-11-03; published/normalized elapsed 135 minutes; departure timezone America/Tijuana; arrival timezone America/Tijuana. The dated publication is a retrieval-time snapshot; source offers establish only their actual dates, not daily operation or reliability. Seat availability remains subject to the exact source booking-status field.",
+      "cost": "2026-11-03 09:05:00: exact matched one-way fare field 300 MXN; seller API total including returned markup 345 MXN. 2026-11-03 04:30:00: exact matched one-way fare field 300 MXN; seller API total including returned markup 345 MXN. These are retrieval-time source quotes; final checkout, additional fees, availability and payment conditions require reconfirmation.",
+      "transfers": "Use only the source-supported journey. A no-connections seller flag is not proof of non-stop operation, all intermediate boarding points, or the full vehicle run beyond the searched endpoints. No arbitrary transfer chain is inserted.",
+      "eligibility_and_access": "Public adult coach offer; current seat inventory, check-in, baggage, cancellation and assistance terms require operator confirmation. Wheelchair boarding remains unknown.",
+      "unknowns": [
+        "Live availability and final payable fare",
+        "Exact boarding entrance/platform and legal accessible access",
+        "Complete intermediate stopping pattern and any operator-mandated vehicle-change rules",
+        "Operational reliability and disruptions",
+        "No source-traveled geometry for this exact terminal pair; do not substitute a schematic road chord"
+      ],
+      "available_offer_service_dates": {
+        "outbound": [
+          "2026-11-03",
+          "2026-11-07",
+          "2026-11-08",
+          "2026-11-09",
+          "2026-11-16"
+        ],
+        "inbound": [
+          "2026-11-03",
+          "2026-11-07",
+          "2026-11-08",
+          "2026-11-09",
+          "2026-11-16"
+        ]
+      },
+      "selected_dated_offer_count": 2,
+      "cutoff": "2026-11-02",
+      "test_service_date": "2026-11-03",
+      "status": "partial",
+      "end_to_end_trip_ready": false,
+      "crossing_ids": [],
+      "schedule_ids": [
+        "ei_journey_ef040303b18bf28f",
+        "ei_journey_9728cc919149feb3"
+      ],
+      "fare_ids": [
+        "ei_journey_ef040303b18bf28f_adult_fare",
+        "ei_journey_9728cc919149feb3_adult_fare"
+      ],
+      "calendar_ids": [
+        "ei_date_2026-11-03"
+      ],
+      "selected_actual_service_dates": [
+        "2026-11-03"
+      ],
+      "source_ids": [
+        "ei_reservamos_public_queries",
+        "ei_tufesa_terminal_directory"
+      ],
+      "sources": [
+        {
+          "id": "ei_reservamos_public_queries",
+          "title": "Reservamos anonymous public dated coach searches, November 2026",
+          "url": "https://viaje.reservamos.mx/",
+          "retrieved_at": "2026-11-02",
+          "publication_date": null
+        },
+        {
+          "id": "ei_tufesa_terminal_directory",
+          "title": "TUFESA official terminal addresses, facilities and boarding/sales restrictions",
+          "url": "https://www.tufesa.com.mx/cobertura",
+          "retrieved_at": "2026-11-02",
+          "publication_date": null
+        }
+      ],
+      "geometry_evidence": [
+        {
+          "pattern_id": "ei_tufesa_ensenada_tijuana_plus_inbound_32a22ea3d7",
+          "geometry_available": false,
+          "geometry_class": "unknown",
+          "geometry_extent": null,
+          "service_status": "dated_booking_service_available",
+          "default_visibility": null
+        },
+        {
+          "pattern_id": "ei_tufesa_ensenada_tijuana_plus_outbound_33b44fbb39",
+          "geometry_available": false,
+          "geometry_class": "unknown",
+          "geometry_extent": null,
+          "service_status": "dated_booking_service_available",
+          "default_visibility": null
+        }
+      ],
+      "boarding_location_evidence": [
+        {
+          "stop_id": "ei_terminal_t_tijuana_tufesa_insurgentes",
+          "name": "Sucursal Tufesa Insurgentes",
+          "located": true,
+          "location_precision": "seller_published_terminal_point",
+          "stop_type": "coach_terminal"
+        },
+        {
+          "stop_id": "ei_terminal_t_ensenada_555246a3_430c_4b66_8273_315ee866aab4",
+          "name": "Ensenada",
+          "located": true,
+          "location_precision": "seller_published_terminal_point",
+          "stop_type": "coach_terminal"
+        }
+      ],
+      "finding": "Known source facts can be read from the delivered map/tables; the listed essential gaps prevent an independently verified complete itinerary.",
+      "refreshes_baseline_id": null
+    },
+    {
+      "id": "scenario_sonora",
+      "name": "Dated TUFESA: Mexicali ↔ San Luis Río Colorado, Sonora",
+      "route_ids": [
+        "ts_tufesa_reported_mexicali_slrc_plus"
+      ],
+      "pattern_ids": [
+        "ts_tufesa_reported_mexicali_slrc_plus_outbound_7731a5d71e",
+        "ts_tufesa_reported_mexicali_slrc_plus_inbound_e6ac1945a2"
+      ],
+      "stop_ids": [
+        "ei_terminal_t_mexicali_mexicali_tufesa",
+        "ei_terminal_t_san_luis_rio_colorado_rio_colorado_tufesa",
+        "ei_terminal_t_mexicali_4b9eb81c_c5d4_4c51_a030_9443fcc8d7ea"
+      ],
+      "examples": [
+        {
+          "id": "ei_journey_b341226e7d89a8e1",
+          "journey_id": "ei_journey_b341226e7d89a8e1",
+          "route_id": "ts_tufesa_reported_mexicali_slrc_plus",
+          "pattern_id": "ts_tufesa_reported_mexicali_slrc_plus_outbound_7731a5d71e",
+          "calendar_id": "ei_date_2026-11-03",
+          "service_date": "2026-11-03",
+          "date": "2026-11-03",
+          "departure_time": "00:30:00",
+          "arrival_time": "02:40:00",
+          "arrival_date": "2026-11-03",
+          "arrival_day_offset": 0,
+          "origin_stop_id": "ei_terminal_t_mexicali_mexicali_tufesa",
+          "destination_stop_id": "ei_terminal_t_san_luis_rio_colorado_rio_colorado_tufesa",
+          "timezone": "America/Tijuana",
+          "arrival_timezone": null,
+          "destination_geographic_timezone": "America/Hermosillo",
+          "duration_minutes": null,
+          "provider_duration_minutes": 130,
+          "arrival_clock_convention": "unverified_cross_zone_display_clock",
+          "evidence_type": "published_timetable",
+          "booking_status": "available_at_retrieval",
+          "available_seats": 26,
+          "source_ids": [
+            "ei_reservamos_public_queries"
+          ],
+          "booking_query_id": "ei_query_6bbf064b833df0b2",
+          "schedule_id": "ei_journey_b341226e7d89a8e1",
+          "origin": "Sucursal Tufesa",
+          "destination": "Sucursal Tufesa",
+          "fare_ids": [
+            "ei_journey_b341226e7d89a8e1_adult_fare"
+          ],
+          "geometry_available": false,
+          "geometry_class": "unknown",
+          "scope": "Independent source offer; not an operating observation, hold, purchase, guaranteed connection or proof every intermediate stop is known."
+        },
+        {
+          "id": "ei_journey_278c8a7e36916e4f",
+          "journey_id": "ei_journey_278c8a7e36916e4f",
+          "route_id": "ts_tufesa_reported_mexicali_slrc_plus",
+          "pattern_id": "ts_tufesa_reported_mexicali_slrc_plus_inbound_e6ac1945a2",
+          "calendar_id": "ei_date_2026-11-03",
+          "service_date": "2026-11-03",
+          "date": "2026-11-03",
+          "departure_time": "03:40:00",
+          "arrival_time": "04:05:00",
+          "arrival_date": "2026-11-03",
+          "arrival_day_offset": 0,
+          "origin_stop_id": "ei_terminal_t_san_luis_rio_colorado_rio_colorado_tufesa",
+          "destination_stop_id": "ei_terminal_t_mexicali_4b9eb81c_c5d4_4c51_a030_9443fcc8d7ea",
+          "timezone": "America/Hermosillo",
+          "arrival_timezone": null,
+          "destination_geographic_timezone": "America/Tijuana",
+          "duration_minutes": null,
+          "provider_duration_minutes": 25,
+          "arrival_clock_convention": "unverified_cross_zone_display_clock",
+          "evidence_type": "published_timetable",
+          "booking_status": "available_at_retrieval",
+          "available_seats": 28,
+          "source_ids": [
+            "ei_reservamos_public_queries"
+          ],
+          "booking_query_id": "ei_query_45b438000ded52a3",
+          "schedule_id": "ei_journey_278c8a7e36916e4f",
+          "origin": "Sucursal Tufesa",
+          "destination": "Mexicali Centro Civico",
+          "fare_ids": [
+            "ei_journey_278c8a7e36916e4f_adult_fare"
+          ],
+          "geometry_available": false,
+          "geometry_class": "unknown",
+          "scope": "Independent source offer; not an operating observation, hold, purchase, guaranteed connection or proof every intermediate stop is known."
+        }
+      ],
+      "boarding": "Sucursal Tufesa [ei_terminal_t_mexicali_mexicali_tufesa]: Dirección: Blvrd. Lázaro Cárdenas #2000 esq. Blvrd Venustiano Carranza,Fraccionamiento Hacienda Bilbao (Plaza Carranza),CP 21376,Teléfono:01 (686) 555  03 71; located seller_published_terminal_point. Sucursal Tufesa [ei_terminal_t_san_luis_rio_colorado_rio_colorado_tufesa]: Dirección: Avenida Álvaro Obregón s/n (esquina Calle 6ta), Col. Comercial CP 83449  Teléfono: 01 653 534 5832; located seller_published_terminal_point. Mexicali Centro Civico [ei_terminal_t_mexicali_4b9eb81c_c5d4_4c51_a030_9443fcc8d7ea]: JGPJ+9M Mexicali, Baja California, México; located seller_published_terminal_point. A mapped office/facility point does not establish a boarding entrance, bay, accessible path or legal walk.",
+      "direction": "Outbound and return are independently selected published offers. They are examples, not a proposed round trip or a guaranteed connection.",
+      "timing": "2026-11-03: Mexicali 00:30:00 → San Luis Río Colorado 02:40:00 on 2026-11-03; elapsed time withheld because the source clock convention is unverified or incomplete; departure timezone America/Tijuana; destination geographic zone America/Hermosillo does not establish the displayed arrival-clock convention. 2026-11-03: San Luis Río Colorado 03:40:00 → Mexicali 04:05:00 on 2026-11-03; elapsed time withheld because the source clock convention is unverified or incomplete; departure timezone America/Hermosillo; destination geographic zone America/Tijuana does not establish the displayed arrival-clock convention. The dated publication is a retrieval-time snapshot; source offers establish only their actual dates, not daily operation or reliability. Seat availability remains subject to the exact source booking-status field. Baja California and Sonora geographic timezones differ in November. Cross-zone source display-clock convention is unverified; short provider-duration values must not be read as actual elapsed time.",
+      "cost": "2026-11-03 00:30:00: exact matched one-way fare field 177 MXN; seller API total including returned markup 203.55 MXN. 2026-11-03 03:40:00: exact matched one-way fare field 177 MXN; seller API total including returned markup 203.55 MXN. These are retrieval-time source quotes; final checkout, additional fees, availability and payment conditions require reconfirmation.",
+      "transfers": "Use only the source-supported journey. A no-connections seller flag is not proof of non-stop operation, all intermediate boarding points, or the full vehicle run beyond the searched endpoints. No arbitrary transfer chain is inserted.",
+      "eligibility_and_access": "Public adult coach offer; current seat inventory, check-in, baggage, cancellation and assistance terms require operator confirmation. Wheelchair boarding remains unknown.",
+      "unknowns": [
+        "Live availability and final payable fare",
+        "Exact boarding entrance/platform and legal accessible access",
+        "Complete intermediate stopping pattern and any operator-mandated vehicle-change rules",
+        "Operational reliability and disruptions"
+      ],
+      "available_offer_service_dates": {
+        "outbound": [
+          "2026-11-03",
+          "2026-11-07",
+          "2026-11-08",
+          "2026-11-09",
+          "2026-11-16"
+        ],
+        "inbound": [
+          "2026-11-03",
+          "2026-11-07",
+          "2026-11-08",
+          "2026-11-09",
+          "2026-11-16"
+        ]
+      },
+      "selected_dated_offer_count": 2,
+      "cutoff": "2026-11-02",
+      "test_service_date": "2026-11-03",
+      "status": "partial",
+      "end_to_end_trip_ready": false,
+      "crossing_ids": [],
+      "schedule_ids": [
+        "ei_journey_b341226e7d89a8e1",
+        "ei_journey_278c8a7e36916e4f"
+      ],
+      "fare_ids": [
+        "ei_journey_b341226e7d89a8e1_adult_fare",
+        "ei_journey_278c8a7e36916e4f_adult_fare"
+      ],
+      "calendar_ids": [
+        "ei_date_2026-11-03"
+      ],
+      "selected_actual_service_dates": [
+        "2026-11-03"
+      ],
+      "source_ids": [
+        "ts_reservamos_slrc",
+        "ei_reservamos_public_queries",
+        "ei_tufesa_terminal_directory"
+      ],
+      "sources": [
+        {
+          "id": "ts_reservamos_slrc",
+          "title": "Reservamos San Luis R.C. Costa de Oro route/class listings",
+          "url": "https://www.reservamos.mx/central-autobuses/t-san-luis-rio-colorado-terminal-san-luis-r-c",
+          "retrieved_at": "2026-11-01",
+          "publication_date": null
+        },
+        {
+          "id": "ei_reservamos_public_queries",
+          "title": "Reservamos anonymous public dated coach searches, November 2026",
+          "url": "https://viaje.reservamos.mx/",
+          "retrieved_at": "2026-11-02",
+          "publication_date": null
+        },
+        {
+          "id": "ei_tufesa_terminal_directory",
+          "title": "TUFESA official terminal addresses, facilities and boarding/sales restrictions",
+          "url": "https://www.tufesa.com.mx/cobertura",
+          "retrieved_at": "2026-11-02",
+          "publication_date": null
+        }
+      ],
+      "geometry_evidence": [
+        {
+          "pattern_id": "ts_tufesa_reported_mexicali_slrc_plus_outbound_7731a5d71e",
+          "geometry_available": false,
+          "geometry_class": "unknown",
+          "geometry_extent": null,
+          "service_status": "dated_booking_service_available",
+          "default_visibility": null
+        },
+        {
+          "pattern_id": "ts_tufesa_reported_mexicali_slrc_plus_inbound_e6ac1945a2",
+          "geometry_available": false,
+          "geometry_class": "unknown",
+          "geometry_extent": null,
+          "service_status": "dated_booking_service_available",
+          "default_visibility": null
+        }
+      ],
+      "boarding_location_evidence": [
+        {
+          "stop_id": "ei_terminal_t_mexicali_mexicali_tufesa",
+          "name": "Sucursal Tufesa",
+          "located": true,
+          "location_precision": "seller_published_terminal_point",
+          "stop_type": "coach_terminal"
+        },
+        {
+          "stop_id": "ei_terminal_t_san_luis_rio_colorado_rio_colorado_tufesa",
+          "name": "Sucursal Tufesa",
+          "located": true,
+          "location_precision": "seller_published_terminal_point",
+          "stop_type": "coach_terminal"
+        },
+        {
+          "stop_id": "ei_terminal_t_mexicali_4b9eb81c_c5d4_4c51_a030_9443fcc8d7ea",
+          "name": "Mexicali Centro Civico",
+          "located": true,
+          "location_precision": "seller_published_terminal_point",
+          "stop_type": "coach_terminal"
+        }
+      ],
+      "finding": "Known source facts can be read from the delivered map/tables; the listed essential gaps prevent an independently verified complete itinerary.",
+      "refreshes_baseline_id": "scenario_sonora"
+    },
+    {
+      "id": "scenario_odm_mainland_full_endpoint",
+      "name": "Ómnibus de México: Tijuana ↔ Uruapan, full advertised mainland endpoint",
+      "route_ids": [
+        "ei_odm_route_tijuana_uruapan"
+      ],
+      "pattern_ids": [
+        "ei_odm_route_tijuana_uruapan_outbound",
+        "ei_odm_route_tijuana_uruapan_inbound"
+      ],
+      "stop_ids": [
+        "ei_odm_stop_TIJ",
+        "ei_odm_stop_UPN"
+      ],
+      "examples": [
+        {
+          "id": "ei_odm_run_6dffd4513393d57d",
+          "journey_id": "ei_odm_run_6dffd4513393d57d",
+          "route_id": "ei_odm_route_tijuana_uruapan",
+          "pattern_id": "ei_odm_route_tijuana_uruapan_outbound",
+          "calendar_id": "ei_odm_date_2026-11-03",
+          "service_date": "2026-11-03",
+          "date": "2026-11-03",
+          "departure_time": "15:00:00",
+          "arrival_time": "11:15:00",
+          "arrival_date": "2026-11-05",
+          "arrival_day_offset": 2,
+          "origin_stop_id": "ei_odm_stop_TIJ",
+          "destination_stop_id": "ei_odm_stop_UPN",
+          "timezone": "America/Tijuana",
+          "arrival_timezone": null,
+          "destination_geographic_timezone": "America/Mexico_City",
+          "duration_minutes": null,
+          "evidence_type": "published_timetable",
+          "booking_status": "published_price_schedule_offer_seat_availability_unverified",
+          "source_ids": [
+            "ei_odm_public_dated_queries"
+          ],
+          "query_ids": [
+            "ei_tap_query_0115e6c0ee1e0eb3",
+            "ei_tap_query_0861142edd8c88da",
+            "ei_tap_query_10d6aff12a35dc6d",
+            "ei_tap_query_1720ab4824f571e1",
+            "ei_tap_query_184c689e98bb6c77",
+            "ei_tap_query_1a3e881c6f9c9aee",
+            "ei_tap_query_1bd0482c7c1f0a0d",
+            "ei_tap_query_320418ad466eef80",
+            "ei_tap_query_372f4da143eb185f",
+            "ei_tap_query_3b2adb2ad918738e",
+            "ei_tap_query_3daf61d824c6e9c5",
+            "ei_tap_query_3fa5384d346e565e",
+            "ei_tap_query_42206b8b02e9d085",
+            "ei_tap_query_42d2e89186fd389b",
+            "ei_tap_query_44477f8788f996a7",
+            "ei_tap_query_524fe2ce8b067e3c",
+            "ei_tap_query_544d8f8ec4978437",
+            "ei_tap_query_57886dff02bb950c",
+            "ei_tap_query_5a31a04f4d36e7ae",
+            "ei_tap_query_65eca686397a7cb8",
+            "ei_tap_query_6634597a78a7ac53",
+            "ei_tap_query_6a961eee1f591098",
+            "ei_tap_query_72249397d1075d2e",
+            "ei_tap_query_74d99888ba9a95e2",
+            "ei_tap_query_79ba60d6c3ddd88c",
+            "ei_tap_query_7a69f6892e53ba71",
+            "ei_tap_query_7ce47275c04b3e40",
+            "ei_tap_query_8565817783982dcd",
+            "ei_tap_query_8ac102eca21521a1",
+            "ei_tap_query_8f27bb6eb974dc91",
+            "ei_tap_query_960302fa77c1e264",
+            "ei_tap_query_9bb6e7b3d480f86f",
+            "ei_tap_query_9ce6ab6151f28346",
+            "ei_tap_query_a89208ad10dbc9f8",
+            "ei_tap_query_abaed5aeb58c5e8e",
+            "ei_tap_query_af8b9054b2cabdfc",
+            "ei_tap_query_bed55a14995e51ee",
+            "ei_tap_query_c17b1d0337ba4138",
+            "ei_tap_query_c42d88d9bded5294",
+            "ei_tap_query_c4b1b6f9c91decc8",
+            "ei_tap_query_d0c8dfe6ebd46e2d",
+            "ei_tap_query_d44ecd2acf3fe2d8",
+            "ei_tap_query_d4ecf3549346e89f",
+            "ei_tap_query_e0fe929330deec04",
+            "ei_tap_query_e1d1cf1bde5222c4",
+            "ei_tap_query_f933d5ec885d6138",
+            "ei_tap_query_fa76fa6352d809d6",
+            "ei_tap_query_fa8298039fd89883"
+          ],
+          "source_template_id": "1110020",
+          "source_run_anchor_event": "TIJ_departure_2026-11-03T15:00:00",
+          "full_advertised_extent_queried_for_this_run": true,
+          "schedule_id": "ei_odm_run_6dffd4513393d57d",
+          "origin": "Tijuana B.c. [booking code TIJ]",
+          "destination": "Uruapan Michoacan [booking code UPN]",
+          "fare_ids": [
+            "ei_odm_offer_f541c9864991a32e_fare"
+          ],
+          "geometry_available": true,
+          "geometry_class": "approximate_corridor",
+          "scope": "Independent source offer; not an operating observation, hold, purchase, guaranteed connection or proof every intermediate stop is known."
+        },
+        {
+          "id": "ei_odm_run_b5e403030978dc43",
+          "journey_id": "ei_odm_run_b5e403030978dc43",
+          "route_id": "ei_odm_route_tijuana_uruapan",
+          "pattern_id": "ei_odm_route_tijuana_uruapan_inbound",
+          "calendar_id": "ei_odm_date_2026-11-03",
+          "service_date": "2026-11-03",
+          "date": "2026-11-03",
+          "departure_time": "15:30:00",
+          "arrival_time": "06:20:00",
+          "arrival_date": "2026-11-05",
+          "arrival_day_offset": 2,
+          "origin_stop_id": "ei_odm_stop_UPN",
+          "destination_stop_id": "ei_odm_stop_TIJ",
+          "timezone": "America/Mexico_City",
+          "arrival_timezone": null,
+          "destination_geographic_timezone": "America/Tijuana",
+          "duration_minutes": null,
+          "evidence_type": "published_timetable",
+          "booking_status": "published_price_schedule_offer_seat_availability_unverified",
+          "source_ids": [
+            "ei_odm_public_dated_queries"
+          ],
+          "query_ids": [
+            "ei_tap_query_3cd21be9747c50ec",
+            "ei_tap_query_4bfa8f736dd58287",
+            "ei_tap_query_5441a88fc7334d18",
+            "ei_tap_query_5f590a69b9f550aa",
+            "ei_tap_query_76c004aead79d40f",
+            "ei_tap_query_7a1036d3136d7d3c",
+            "ei_tap_query_7ce94e381c6790f6",
+            "ei_tap_query_85e57767d01a4c3b",
+            "ei_tap_query_a94ff77d6309f50c",
+            "ei_tap_query_c08d9b0c11fd47e3",
+            "ei_tap_query_ce4727b73c0e8167",
+            "ei_tap_query_dc2d8d26e5dd3b2c"
+          ],
+          "source_template_id": "1110059",
+          "source_run_anchor_event": "TIJ_arrival_2026-11-05T06:20:00",
+          "full_advertised_extent_queried_for_this_run": true,
+          "schedule_id": "ei_odm_run_b5e403030978dc43",
+          "origin": "Uruapan Michoacan [booking code UPN]",
+          "destination": "Tijuana B.c. [booking code TIJ]",
+          "fare_ids": [
+            "ei_odm_offer_4e179d0964812d8d_fare"
+          ],
+          "geometry_available": true,
+          "geometry_class": "approximate_corridor",
+          "scope": "Independent source offer; not an operating observation, hold, purchase, guaranteed connection or proof every intermediate stop is known."
+        }
+      ],
+      "boarding": "Tijuana B.c. [booking code TIJ] [ei_odm_stop_TIJ]: CLZD. LAZARO CARDENAS #15751, Col. CHAPULTEPEC ALAMAR, CP 22110; located operator_published_office_point_not_verified_boarding. Uruapan Michoacan [booking code UPN] [ei_odm_stop_UPN]: Carretera Nacional Uruapan-Patzcuaro s/n , Col. Lomas del valle, CP 60110; located operator_published_office_point_not_verified_boarding. A mapped office/facility point does not establish a boarding entrance, bay, accessible path or legal walk.",
+      "direction": "Outbound and return are independently selected published offers. They are examples, not a proposed round trip or a guaranteed connection. Route identity continues throughSonora, Sinaloa, Nayarit, Jalisco and Michoacán; linked major points do not constitute a complete stop roster.",
+      "timing": "2026-11-03: Tijuana 15:00:00 → Uruapan 11:15:00 on 2026-11-05; elapsed time withheld because the source clock convention is unverified or incomplete; departure timezone America/Tijuana; destination geographic zone America/Mexico_City does not establish the displayed arrival-clock convention. 2026-11-03: Uruapan 15:30:00 → Tijuana 06:20:00 on 2026-11-05; elapsed time withheld because the source clock convention is unverified or incomplete; departure timezone America/Mexico_City; destination geographic zone America/Tijuana does not establish the displayed arrival-clock convention. The dated publication is a retrieval-time snapshot; source offers establish only their actual dates, not daily operation or reliability. Seat availability remains subject to the exact source booking-status field.",
+      "cost": "2026-11-03 15:00:00: exact matched one-way fare field 3678 MXN. 2026-11-03 15:30:00: exact matched one-way fare field 3678 MXN. These are retrieval-time source quotes; final checkout, additional fees, availability and payment conditions require reconfirmation.",
+      "transfers": "The operator source joins major city offers only when carrier/template share the same dated terminal event. The selected full TIJ–UPN or UPN–TIJ extent is explicitly queried; it is not a sum of arbitrary multi-transfer offers. Source Viaje=Escalas is retained and does not certify no stops or no vehicle change.",
+      "eligibility_and_access": "Public adult coach offer; current seat inventory, check-in, baggage, cancellation and assistance terms require operator confirmation. Wheelchair boarding remains unknown.",
+      "unknowns": [
+        "Live availability and final payable fare",
+        "Exact boarding entrance/platform and legal accessible access",
+        "Complete intermediate stopping pattern and any operator-mandated vehicle-change rules",
+        "Operational reliability and disruptions",
+        "Cross-zone source clock convention; no elapsed duration inferred from geographic zones"
+      ],
+      "available_offer_service_dates": {
+        "outbound": [
+          "2026-11-03",
+          "2026-11-07",
+          "2026-11-08",
+          "2026-11-09",
+          "2026-11-16"
+        ],
+        "inbound": [
+          "2026-11-03",
+          "2026-11-07",
+          "2026-11-08",
+          "2026-11-09",
+          "2026-11-16"
+        ]
+      },
+      "selected_dated_offer_count": 2,
+      "cutoff": "2026-11-02",
+      "test_service_date": "2026-11-03",
+      "status": "partial",
+      "end_to_end_trip_ready": false,
+      "crossing_ids": [],
+      "schedule_ids": [
+        "ei_odm_run_6dffd4513393d57d",
+        "ei_odm_run_b5e403030978dc43"
+      ],
+      "fare_ids": [
+        "ei_odm_offer_f541c9864991a32e_fare",
+        "ei_odm_offer_4e179d0964812d8d_fare"
+      ],
+      "calendar_ids": [
+        "ei_odm_date_2026-11-03"
+      ],
+      "selected_actual_service_dates": [
+        "2026-11-03"
+      ],
+      "source_ids": [
+        "ei_odm_public_dated_queries",
+        "ei_odm_office_directory",
+        "ei_osm_road_reference"
+      ],
+      "sources": [
+        {
+          "id": "ei_odm_public_dated_queries",
+          "title": "TAP/Ómnibus de México ordinary public dated schedule and fare results",
+          "url": "https://tap.com.mx/",
+          "retrieved_at": "2026-11-02",
+          "publication_date": null
+        },
+        {
+          "id": "ei_odm_office_directory",
+          "title": "Ómnibus de México official points-of-sale map and factual coordinates",
+          "url": "https://www.odm.com.mx/cobertura-odm.php",
+          "retrieved_at": "2026-11-02",
+          "publication_date": null
+        },
+        {
+          "id": "ei_osm_road_reference",
+          "title": "OpenStreetMap Mexico road and terminal reference, Geofabrik snapshot2026-10-31",
+          "url": "https://download.geofabrik.de/north-america/mexico.html",
+          "retrieved_at": "2026-11-02",
+          "publication_date": "2026-10-31"
+        }
+      ],
+      "geometry_evidence": [
+        {
+          "pattern_id": "ei_odm_route_tijuana_uruapan_outbound",
+          "geometry_available": true,
+          "geometry_class": "approximate_corridor",
+          "geometry_extent": "TIJ – UPN; exact terminal approach unverified",
+          "service_status": "published_partial_major_timepoint_sequence",
+          "default_visibility": null
+        },
+        {
+          "pattern_id": "ei_odm_route_tijuana_uruapan_inbound",
+          "geometry_available": true,
+          "geometry_class": "approximate_corridor",
+          "geometry_extent": "UPN – TIJ; exact terminal approach unverified",
+          "service_status": "published_partial_major_timepoint_sequence",
+          "default_visibility": null
+        }
+      ],
+      "boarding_location_evidence": [
+        {
+          "stop_id": "ei_odm_stop_TIJ",
+          "name": "Tijuana B.c. [booking code TIJ]",
+          "located": true,
+          "location_precision": "operator_published_office_point_not_verified_boarding",
+          "stop_type": "operator_point_of_sale_boarding_unverified"
+        },
+        {
+          "stop_id": "ei_odm_stop_UPN",
+          "name": "Uruapan Michoacan [booking code UPN]",
+          "located": true,
+          "location_precision": "operator_published_office_point_not_verified_boarding",
+          "stop_type": "operator_point_of_sale_boarding_unverified"
+        }
+      ],
+      "finding": "Known source facts can be read from the delivered map/tables; the listed essential gaps prevent an independently verified complete itinerary.",
+      "refreshes_baseline_id": null
+    },
+    {
+      "id": "scenario_odm_cdmx_partial_map",
+      "name": "Ómnibus de México: Tijuana ↔ Ciudad de México, full identity with partial map extent",
+      "route_ids": [
+        "ei_odm_route_tijuana_ciudad_de_mexico"
+      ],
+      "pattern_ids": [
+        "ei_odm_route_tijuana_ciudad_de_mexico_outbound",
+        "ei_odm_route_tijuana_ciudad_de_mexico_inbound"
+      ],
+      "stop_ids": [
+        "ei_odm_stop_TIJ",
+        "ei_odm_stop_MEX"
+      ],
+      "examples": [
+        {
+          "id": "ei_odm_run_5ecda4dc41ab6975",
+          "journey_id": "ei_odm_run_5ecda4dc41ab6975",
+          "route_id": "ei_odm_route_tijuana_ciudad_de_mexico",
+          "pattern_id": "ei_odm_route_tijuana_ciudad_de_mexico_outbound",
+          "calendar_id": "ei_odm_date_2026-11-03",
+          "service_date": "2026-11-03",
+          "date": "2026-11-03",
+          "departure_time": "08:00:00",
+          "arrival_time": "05:45:00",
+          "arrival_date": "2026-11-05",
+          "arrival_day_offset": 2,
+          "origin_stop_id": "ei_odm_stop_TIJ",
+          "destination_stop_id": "ei_odm_stop_MEX",
+          "timezone": "America/Tijuana",
+          "arrival_timezone": null,
+          "destination_geographic_timezone": "America/Mexico_City",
+          "duration_minutes": null,
+          "evidence_type": "published_timetable",
+          "booking_status": "published_price_schedule_offer_seat_availability_unverified",
+          "source_ids": [
+            "ei_odm_public_dated_queries"
+          ],
+          "query_ids": [
+            "ei_tap_query_0115e6c0ee1e0eb3",
+            "ei_tap_query_06e1e9059f8ec559",
+            "ei_tap_query_06fc75abc2f0f015",
+            "ei_tap_query_0ed5867978102da4",
+            "ei_tap_query_10d6aff12a35dc6d",
+            "ei_tap_query_1720ab4824f571e1",
+            "ei_tap_query_184c689e98bb6c77",
+            "ei_tap_query_1a3e881c6f9c9aee",
+            "ei_tap_query_1bd0482c7c1f0a0d",
+            "ei_tap_query_320418ad466eef80",
+            "ei_tap_query_372f4da143eb185f",
+            "ei_tap_query_3b2adb2ad918738e",
+            "ei_tap_query_3daf61d824c6e9c5",
+            "ei_tap_query_3ed39746ceaae313",
+            "ei_tap_query_3fa5384d346e565e",
+            "ei_tap_query_3fd39f7493585e73",
+            "ei_tap_query_42206b8b02e9d085",
+            "ei_tap_query_42d2e89186fd389b",
+            "ei_tap_query_44477f8788f996a7",
+            "ei_tap_query_524fe2ce8b067e3c",
+            "ei_tap_query_544d8f8ec4978437",
+            "ei_tap_query_56582561ae01e721",
+            "ei_tap_query_57886dff02bb950c",
+            "ei_tap_query_5a31a04f4d36e7ae",
+            "ei_tap_query_65eca686397a7cb8",
+            "ei_tap_query_6634597a78a7ac53",
+            "ei_tap_query_6a961eee1f591098",
+            "ei_tap_query_72249397d1075d2e",
+            "ei_tap_query_73a5d9b6db26fc32",
+            "ei_tap_query_74d99888ba9a95e2",
+            "ei_tap_query_77e07c45ff791e2f",
+            "ei_tap_query_79ba60d6c3ddd88c",
+            "ei_tap_query_7a69f6892e53ba71",
+            "ei_tap_query_7ce47275c04b3e40",
+            "ei_tap_query_8565817783982dcd",
+            "ei_tap_query_93e7cc6a6a34e9b1",
+            "ei_tap_query_94150d2a6c96c394",
+            "ei_tap_query_960302fa77c1e264",
+            "ei_tap_query_9bb6e7b3d480f86f",
+            "ei_tap_query_9ce6ab6151f28346",
+            "ei_tap_query_a3187c0f1ee65d2f",
+            "ei_tap_query_a89208ad10dbc9f8",
+            "ei_tap_query_abaed5aeb58c5e8e",
+            "ei_tap_query_c42d88d9bded5294",
+            "ei_tap_query_c4b1b6f9c91decc8",
+            "ei_tap_query_c91ddb82925226bb",
+            "ei_tap_query_d0c8dfe6ebd46e2d",
+            "ei_tap_query_d4ecf3549346e89f",
+            "ei_tap_query_e0fe929330deec04",
+            "ei_tap_query_e1d1cf1bde5222c4",
+            "ei_tap_query_fa76fa6352d809d6",
+            "ei_tap_query_fa8298039fd89883"
+          ],
+          "source_template_id": "1110175",
+          "source_run_anchor_event": "TIJ_departure_2026-11-03T08:00:00",
+          "full_advertised_extent_queried_for_this_run": true,
+          "schedule_id": "ei_odm_run_5ecda4dc41ab6975",
+          "origin": "Tijuana B.c. [booking code TIJ]",
+          "destination": "Mexico Cdmx [booking code MEX]",
+          "fare_ids": [
+            "ei_odm_offer_6325f0ecd9a0bf9b_fare"
+          ],
+          "geometry_available": true,
+          "geometry_class": "approximate_corridor",
+          "scope": "Independent source offer; not an operating observation, hold, purchase, guaranteed connection or proof every intermediate stop is known."
+        },
+        {
+          "id": "ei_odm_run_9a435c00f17942f8",
+          "journey_id": "ei_odm_run_9a435c00f17942f8",
+          "route_id": "ei_odm_route_tijuana_ciudad_de_mexico",
+          "pattern_id": "ei_odm_route_tijuana_ciudad_de_mexico_inbound",
+          "calendar_id": "ei_odm_date_2026-11-03",
+          "service_date": "2026-11-03",
+          "date": "2026-11-03",
+          "departure_time": "08:00:00",
+          "arrival_time": "01:20:00",
+          "arrival_date": "2026-11-05",
+          "arrival_day_offset": 2,
+          "origin_stop_id": "ei_odm_stop_MEX",
+          "destination_stop_id": "ei_odm_stop_TIJ",
+          "timezone": "America/Mexico_City",
+          "arrival_timezone": null,
+          "destination_geographic_timezone": "America/Tijuana",
+          "duration_minutes": null,
+          "evidence_type": "published_timetable",
+          "booking_status": "published_price_schedule_offer_seat_availability_unverified",
+          "source_ids": [
+            "ei_odm_public_dated_queries"
+          ],
+          "query_ids": [
+            "ei_tap_query_065eeee02bbc6599",
+            "ei_tap_query_0b6563dceaae9e2a",
+            "ei_tap_query_192bf14e873e79d0",
+            "ei_tap_query_1f2c6148f0fc4673",
+            "ei_tap_query_22b0d1ab5e376321",
+            "ei_tap_query_25919ea8af2ad90a",
+            "ei_tap_query_3cd21be9747c50ec",
+            "ei_tap_query_3f4041cbf7530009",
+            "ei_tap_query_4bfa8f736dd58287",
+            "ei_tap_query_5441a88fc7334d18",
+            "ei_tap_query_5c01c034a84ced70",
+            "ei_tap_query_76c004aead79d40f",
+            "ei_tap_query_7cc0e375c3f8b6a4",
+            "ei_tap_query_85e57767d01a4c3b",
+            "ei_tap_query_c08d9b0c11fd47e3",
+            "ei_tap_query_e45e234d683cb5ce",
+            "ei_tap_query_e856d106ed5026ff",
+            "ei_tap_query_eaf0aa48a95bd3bc"
+          ],
+          "source_template_id": "1110174",
+          "source_run_anchor_event": "TIJ_arrival_2026-11-05T01:20:00",
+          "full_advertised_extent_queried_for_this_run": true,
+          "schedule_id": "ei_odm_run_9a435c00f17942f8",
+          "origin": "Mexico Cdmx [booking code MEX]",
+          "destination": "Tijuana B.c. [booking code TIJ]",
+          "fare_ids": [
+            "ei_odm_offer_2cafc643aa0ab40e_fare"
+          ],
+          "geometry_available": true,
+          "geometry_class": "approximate_corridor",
+          "scope": "Independent source offer; not an operating observation, hold, purchase, guaranteed connection or proof every intermediate stop is known."
+        }
+      ],
+      "boarding": "Tijuana B.c. [booking code TIJ] [ei_odm_stop_TIJ]: CLZD. LAZARO CARDENAS #15751, Col. CHAPULTEPEC ALAMAR, CP 22110; located operator_published_office_point_not_verified_boarding. Mexico Cdmx [booking code MEX] [ei_odm_stop_MEX]; unlocated reference; no city-centroid substitute. A mapped office/facility point does not establish a boarding entrance, bay, accessible path or legal walk.",
+      "direction": "Outbound and return are independently selected published offers. They are examples, not a proposed round trip or a guaranteed connection.",
+      "timing": "2026-11-03: Tijuana 08:00:00 → Ciudad de México 05:45:00 on 2026-11-05; elapsed time withheld because the source clock convention is unverified or incomplete; departure timezone America/Tijuana; destination geographic zone America/Mexico_City does not establish the displayed arrival-clock convention. 2026-11-03: Ciudad de México 08:00:00 → Tijuana 01:20:00 on 2026-11-05; elapsed time withheld because the source clock convention is unverified or incomplete; departure timezone America/Mexico_City; destination geographic zone America/Tijuana does not establish the displayed arrival-clock convention. The dated publication is a retrieval-time snapshot; source offers establish only their actual dates, not daily operation or reliability. Seat availability remains subject to the exact source booking-status field.",
+      "cost": "2026-11-03 08:00:00: exact matched one-way fare field 3633 MXN. 2026-11-03 08:00:00: exact matched one-way fare field 3633 MXN. These are retrieval-time source quotes; final checkout, additional fees, availability and payment conditions require reconfirmation.",
+      "transfers": "Full advertised endpoint remainsCiudad de México, with dated source offers. The map has only the reconstructedTijuana–Guadalajara portion; Guadalajara–Ciudad de México and the exactMexico City boarding terminal remain unresolved. Do not truncate the service identity at the end of the drawn line or invent the missing road continuation.",
+      "eligibility_and_access": "Public adult coach offer; current seat inventory, check-in, baggage, cancellation and assistance terms require operator confirmation. Wheelchair boarding remains unknown.",
+      "unknowns": [
+        "Live availability and final payable fare",
+        "Exact boarding entrance/platform and legal accessible access",
+        "Complete intermediate stopping pattern and any operator-mandated vehicle-change rules",
+        "Operational reliability and disruptions",
+        "Guadalajara–Ciudad de México traveled geometry and exact Mexico City terminal",
+        "Cross-zone source display-clock convention and elapsed duration"
+      ],
+      "available_offer_service_dates": {
+        "outbound": [
+          "2026-11-03",
+          "2026-11-07",
+          "2026-11-08",
+          "2026-11-09",
+          "2026-11-16"
+        ],
+        "inbound": [
+          "2026-11-03",
+          "2026-11-07",
+          "2026-11-08",
+          "2026-11-09",
+          "2026-11-16"
+        ]
+      },
+      "selected_dated_offer_count": 2,
+      "cutoff": "2026-11-02",
+      "test_service_date": "2026-11-03",
+      "status": "partial",
+      "end_to_end_trip_ready": false,
+      "crossing_ids": [],
+      "schedule_ids": [
+        "ei_odm_run_5ecda4dc41ab6975",
+        "ei_odm_run_9a435c00f17942f8"
+      ],
+      "fare_ids": [
+        "ei_odm_offer_6325f0ecd9a0bf9b_fare",
+        "ei_odm_offer_2cafc643aa0ab40e_fare"
+      ],
+      "calendar_ids": [
+        "ei_odm_date_2026-11-03"
+      ],
+      "selected_actual_service_dates": [
+        "2026-11-03"
+      ],
+      "source_ids": [
+        "ei_odm_public_dated_queries",
+        "ei_odm_office_directory",
+        "ei_osm_road_reference"
+      ],
+      "sources": [
+        {
+          "id": "ei_odm_public_dated_queries",
+          "title": "TAP/Ómnibus de México ordinary public dated schedule and fare results",
+          "url": "https://tap.com.mx/",
+          "retrieved_at": "2026-11-02",
+          "publication_date": null
+        },
+        {
+          "id": "ei_odm_office_directory",
+          "title": "Ómnibus de México official points-of-sale map and factual coordinates",
+          "url": "https://www.odm.com.mx/cobertura-odm.php",
+          "retrieved_at": "2026-11-02",
+          "publication_date": null
+        },
+        {
+          "id": "ei_osm_road_reference",
+          "title": "OpenStreetMap Mexico road and terminal reference, Geofabrik snapshot2026-10-31",
+          "url": "https://download.geofabrik.de/north-america/mexico.html",
+          "retrieved_at": "2026-11-02",
+          "publication_date": "2026-10-31"
+        }
+      ],
+      "geometry_evidence": [
+        {
+          "pattern_id": "ei_odm_route_tijuana_ciudad_de_mexico_outbound",
+          "geometry_available": true,
+          "geometry_class": "approximate_corridor",
+          "geometry_extent": "TIJ – GD1; missing Guadalajara–CiudaddeMéxico continuation",
+          "service_status": "published_partial_major_timepoint_sequence",
+          "default_visibility": null
+        },
+        {
+          "pattern_id": "ei_odm_route_tijuana_ciudad_de_mexico_inbound",
+          "geometry_available": true,
+          "geometry_class": "approximate_corridor",
+          "geometry_extent": "GDL – TIJ; missing Guadalajara–CiudaddeMéxico continuation",
+          "service_status": "published_partial_major_timepoint_sequence",
+          "default_visibility": null
+        }
+      ],
+      "boarding_location_evidence": [
+        {
+          "stop_id": "ei_odm_stop_TIJ",
+          "name": "Tijuana B.c. [booking code TIJ]",
+          "located": true,
+          "location_precision": "operator_published_office_point_not_verified_boarding",
+          "stop_type": "operator_point_of_sale_boarding_unverified"
+        },
+        {
+          "stop_id": "ei_odm_stop_MEX",
+          "name": "Mexico Cdmx [booking code MEX]",
+          "located": false,
+          "location_precision": "unlocated",
+          "stop_type": "unlocated_booking_city_terminal_unspecified"
+        }
+      ],
+      "finding": "Known source facts can be read from the delivered map/tables; the listed essential gaps prevent an independently verified complete itinerary.",
+      "refreshes_baseline_id": null
+    },
+    {
+      "id": "scenario_sanfelipe",
+      "name": "Mexicali ↔ San Felipe: source-backed corridor and dated-offer check",
+      "route_ids": [
+        "ts_abc_reported_mexicali_san_felipe",
+        "ts_aguila_reported_mexicali_san_felipe"
+      ],
+      "pattern_ids": [
+        "ts_abc_reported_mexicali_san_felipe_outbound",
+        "ts_abc_reported_mexicali_san_felipe_inbound",
+        "ts_aguila_reported_mexicali_san_felipe_outbound",
+        "ts_aguila_reported_mexicali_san_felipe_inbound"
+      ],
+      "stop_ids": [
+        "ts_terminal_mexicali",
+        "ts_terminal_san_felipe"
+      ],
+      "examples": [],
+      "boarding": "Reported terminal identities and any actual source coordinates are retained. No unknown terminal is replaced with a town centroid; confirm the exact provider, frontage and bay.",
+      "direction": "Both reported direction patterns are retained where sourced. Their approximate road reconstructions are not independent operating observations.",
+      "timing": "No usable dated departure for this city pair is present in the current canonical subset. Approximate highway geometry and historical directory information do not establish current clocks, days or frequency.",
+      "cost": "No exact dated adult fare is linked to this corridor in the current subset. Unknown is not zero.",
+      "transfers": "Approximate highway corridor only; service-specific toll/free choices, intermediate boarding, full through terminus and vehicle changes remain unverified. No connection or route is inferred from a road alone.",
+      "eligibility_and_access": "Reported public coach category; current operation, booking/check-in, luggage and accessibility require operator confirmation.",
+      "unknowns": [
+        "Current dated outbound/return operation and seat availability",
+        "Current exact terminal/boarding frontage and intermediate stops",
+        "Dated fare/payment and in-vehicle duration",
+        "Exact service-specific traveled geometry and any vehicle changes"
+      ],
+      "available_offer_service_dates": {
+        "outbound": [],
+        "inbound": []
+      },
+      "selected_dated_offer_count": 0,
+      "finding": "The corridor is now geographically represented as approximate source-constrained highway linework, while current dated travel facts remain unknown. This row refreshes automatically if new qualifying offers are assembled.",
+      "cutoff": "2026-11-02",
+      "test_service_date": "2026-11-03",
+      "status": "partial",
+      "end_to_end_trip_ready": false,
+      "crossing_ids": [],
+      "schedule_ids": [],
+      "fare_ids": [],
+      "calendar_ids": [],
+      "selected_actual_service_dates": [],
+      "source_ids": [
+        "ts_mexicali_secondary",
+        "ei_osm_road_reference",
+        "ei_bc_tourism_road_corridors",
+        "ei_sanfelipe_tourism_bus",
+        "ts_abc_origins",
+        "ts_osm_terminals"
+      ],
+      "sources": [
+        {
+          "id": "ts_mexicali_secondary",
+          "title": "Independent Mexicali central bus directory (claims checked July 2026)",
+          "url": "https://mexicali.org/transporte/central-autobuses/",
+          "retrieved_at": "2026-11-01",
+          "publication_date": null
+        },
+        {
+          "id": "ei_osm_road_reference",
+          "title": "OpenStreetMap Mexico road and terminal reference, Geofabrik snapshot2026-10-31",
+          "url": "https://download.geofabrik.de/north-america/mexico.html",
+          "retrieved_at": "2026-11-02",
+          "publication_date": "2026-10-31"
+        },
+        {
+          "id": "ei_bc_tourism_road_corridors",
+          "title": "Baja California official tourism: roads, coaches and carrier directory",
+          "url": "https://www.bajacalifornia.travel/es/planifica-tu-viaje/info/transporte-carretera",
+          "retrieved_at": "2026-11-02",
+          "publication_date": null
+        },
+        {
+          "id": "ei_sanfelipe_tourism_bus",
+          "title": "SanFelipe.info public guide: ABC service, terminal and disputed resumed Ensenada link",
+          "url": "https://sanfelipe.info/getting-here/travel-by-bus-to-san-felipe/",
+          "retrieved_at": "2026-11-02",
+          "publication_date": null
+        },
+        {
+          "id": "ts_abc_origins",
+          "title": "ABC/Grupo Estrella Blanca public origin catalog",
+          "url": "https://p625o1kova.execute-api.us-east-1.amazonaws.com/dev/api/v1/catalogs/origins?company=ALL&device=1",
+          "retrieved_at": "2026-11-01",
+          "publication_date": null
+        },
+        {
+          "id": "ts_osm_terminals",
+          "title": "OpenStreetMap terminal features via one-time Nominatim queries",
+          "url": "https://www.openstreetmap.org/copyright",
+          "retrieved_at": "2026-11-01",
+          "publication_date": null
+        }
+      ],
+      "geometry_evidence": [
+        {
+          "pattern_id": "ts_abc_reported_mexicali_san_felipe_outbound",
+          "geometry_available": true,
+          "geometry_class": "approximate_corridor",
+          "geometry_extent": "Mexicali – San Felipe highway corridor; terminal approaches may be missing",
+          "service_status": "reported_currentness_unresolved",
+          "default_visibility": null
+        },
+        {
+          "pattern_id": "ts_abc_reported_mexicali_san_felipe_inbound",
+          "geometry_available": true,
+          "geometry_class": "approximate_corridor",
+          "geometry_extent": "Mexicali – San Felipe highway corridor; terminal approaches may be missing",
+          "service_status": "reported_currentness_unresolved",
+          "default_visibility": null
+        },
+        {
+          "pattern_id": "ts_aguila_reported_mexicali_san_felipe_outbound",
+          "geometry_available": false,
+          "geometry_class": "unknown",
+          "geometry_extent": null,
+          "service_status": "reported_currentness_unresolved",
+          "default_visibility": null
+        },
+        {
+          "pattern_id": "ts_aguila_reported_mexicali_san_felipe_inbound",
+          "geometry_available": false,
+          "geometry_class": "unknown",
+          "geometry_extent": null,
+          "service_status": "reported_currentness_unresolved",
+          "default_visibility": null
+        }
+      ],
+      "boarding_location_evidence": [
+        {
+          "stop_id": "ts_terminal_mexicali",
+          "name": "Central de Autobuses de Mexicali",
+          "located": true,
+          "location_precision": "mapped_terminal_feature_centroid",
+          "stop_type": "coach_terminal"
+        },
+        {
+          "stop_id": "ts_terminal_san_felipe",
+          "name": "Terminal de Autobuses de San Felipe",
+          "located": true,
+          "location_precision": "mapped_terminal_feature_representative_point_not_entrance",
+          "stop_type": "terminal_unlocated"
+        }
+      ],
+      "refreshes_baseline_id": "scenario_sanfelipe"
+    },
+    {
+      "id": "scenario_southern_bc",
+      "name": "Ensenada ↔ San Quintín: southern-community corridor and dated-offer check",
+      "route_ids": [
+        "ts_abc_reported_ensenada_san_quint_n"
+      ],
+      "pattern_ids": [
+        "ts_abc_reported_ensenada_san_quint_n_outbound",
+        "ts_abc_reported_ensenada_san_quint_n_inbound"
+      ],
+      "stop_ids": [
+        "ts_terminal_ensenada",
+        "ts_terminal_san_quint_n"
+      ],
+      "examples": [],
+      "boarding": "Reported terminal identities and any actual source coordinates are retained. No unknown terminal is replaced with a town centroid; confirm the exact provider, frontage and bay.",
+      "direction": "Both reported direction patterns are retained where sourced. Their approximate road reconstructions are not independent operating observations.",
+      "timing": "No usable dated departure for this city pair is present in the current canonical subset. Approximate highway geometry and historical directory information do not establish current clocks, days or frequency.",
+      "cost": "No exact dated adult fare is linked to this corridor in the current subset. Unknown is not zero.",
+      "transfers": "Approximate highway corridor only; service-specific toll/free choices, intermediate boarding, full through terminus and vehicle changes remain unverified. No connection or route is inferred from a road alone.",
+      "eligibility_and_access": "Reported public coach category; current operation, booking/check-in, luggage and accessibility require operator confirmation.",
+      "unknowns": [
+        "Current dated outbound/return operation and seat availability",
+        "Current exact terminal/boarding frontage and intermediate stops",
+        "Dated fare/payment and in-vehicle duration",
+        "Exact service-specific traveled geometry and any vehicle changes"
+      ],
+      "available_offer_service_dates": {
+        "outbound": [],
+        "inbound": []
+      },
+      "selected_dated_offer_count": 0,
+      "finding": "The corridor is now geographically represented as approximate source-constrained highway linework, while current dated travel facts remain unknown. This row refreshes automatically if new qualifying offers are assembled.",
+      "cutoff": "2026-11-02",
+      "test_service_date": "2026-11-03",
+      "status": "partial",
+      "end_to_end_trip_ready": false,
+      "crossing_ids": [],
+      "schedule_ids": [],
+      "fare_ids": [],
+      "calendar_ids": [],
+      "selected_actual_service_dates": [],
+      "source_ids": [
+        "ts_ensenada_secondary",
+        "ei_osm_road_reference",
+        "ei_bc_tourism_road_corridors",
+        "ei_wikivoyage_peninsula_hwy"
+      ],
+      "sources": [
+        {
+          "id": "ts_ensenada_secondary",
+          "title": "Independent Ensenada terminal route/schedule directory",
+          "url": "https://www.autobusesycamioneras.com/central-de-autobuses-ensenada.html",
+          "retrieved_at": "2026-11-01",
+          "publication_date": null
+        },
+        {
+          "id": "ei_osm_road_reference",
+          "title": "OpenStreetMap Mexico road and terminal reference, Geofabrik snapshot2026-10-31",
+          "url": "https://download.geofabrik.de/north-america/mexico.html",
+          "retrieved_at": "2026-11-02",
+          "publication_date": "2026-10-31"
+        },
+        {
+          "id": "ei_bc_tourism_road_corridors",
+          "title": "Baja California official tourism: roads, coaches and carrier directory",
+          "url": "https://www.bajacalifornia.travel/es/planifica-tu-viaje/info/transporte-carretera",
+          "retrieved_at": "2026-11-02",
+          "publication_date": null
+        },
+        {
+          "id": "ei_wikivoyage_peninsula_hwy",
+          "title": "Wikivoyage Baja Peninsula: ABC/Águila Hwy1/1D corridor and mainland carriers",
+          "url": "https://en.wikivoyage.org/wiki/Baja_Peninsula#By_bus_2",
+          "retrieved_at": "2026-11-02",
+          "publication_date": null
+        }
+      ],
+      "geometry_evidence": [
+        {
+          "pattern_id": "ts_abc_reported_ensenada_san_quint_n_outbound",
+          "geometry_available": true,
+          "geometry_class": "approximate_corridor",
+          "geometry_extent": "Ensenada – San Quintín highway corridor; terminal approaches may be missing",
+          "service_status": "reported_currentness_unresolved",
+          "default_visibility": null
+        },
+        {
+          "pattern_id": "ts_abc_reported_ensenada_san_quint_n_inbound",
+          "geometry_available": true,
+          "geometry_class": "approximate_corridor",
+          "geometry_extent": "Ensenada – San Quintín highway corridor; terminal approaches may be missing",
+          "service_status": "reported_currentness_unresolved",
+          "default_visibility": null
+        }
+      ],
+      "boarding_location_evidence": [
+        {
+          "stop_id": "ts_terminal_ensenada",
+          "name": "Central de Autobuses de Ensenada",
+          "located": true,
+          "location_precision": "mapped_terminal_feature_representative_point_not_entrance",
+          "stop_type": "terminal_unlocated"
+        },
+        {
+          "stop_id": "ts_terminal_san_quint_n",
+          "name": "Terminal de San Quintín",
+          "located": false,
+          "location_precision": "unlocated",
+          "stop_type": "terminal_unlocated"
+        }
+      ],
+      "refreshes_baseline_id": "scenario_southern_bc"
+    },
+    {
+      "id": "scenario_transpeninsular",
+      "name": "Tijuana/Ensenada ↔ La Paz, Baja California Sur",
+      "route_ids": [
+        "ts_aguila_reported_tijuana_la_paz",
+        "ts_abc_reported_ensenada_la_paz",
+        "ts_abc_reported_ensenada_cabo_san_lucas"
+      ],
+      "pattern_ids": [
+        "ts_abc_reported_ensenada_la_paz_outbound",
+        "ts_abc_reported_ensenada_la_paz_inbound",
+        "ts_abc_reported_ensenada_cabo_san_lucas_outbound",
+        "ts_abc_reported_ensenada_cabo_san_lucas_inbound",
+        "ts_aguila_reported_tijuana_la_paz_outbound",
+        "ts_aguila_reported_tijuana_la_paz_inbound"
+      ],
+      "stop_ids": [
+        "ts_terminal_tijuana",
+        "ts_terminal_la_paz",
+        "ts_terminal_ensenada",
+        "ts_terminal_cabo_san_lucas"
+      ],
+      "examples": [],
+      "boarding": "Reported terminal identities and any actual source coordinates are retained. No unknown terminal is replaced with a town centroid; confirm the exact provider, frontage and bay.",
+      "direction": "Both reported direction patterns are retained where sourced. Their approximate road reconstructions are not independent operating observations.",
+      "timing": "No usable dated departure for this city pair is present in the current canonical subset. Approximate highway geometry and historical directory information do not establish current clocks, days or frequency.",
+      "cost": "No exact dated adult fare is linked to this corridor in the current subset. Unknown is not zero.",
+      "transfers": "Approximate highway corridor only; service-specific toll/free choices, intermediate boarding, full through terminus and vehicle changes remain unverified. No connection or route is inferred from a road alone.",
+      "eligibility_and_access": "Reported public coach category; current operation, booking/check-in, luggage and accessibility require operator confirmation.",
+      "unknowns": [
+        "Current dated outbound/return operation and seat availability",
+        "Current exact terminal/boarding frontage and intermediate stops",
+        "Dated fare/payment and in-vehicle duration",
+        "Exact service-specific traveled geometry and any vehicle changes",
+        "BC–BCS exact state-line stopping and last-mile boarding",
+        "Source departure/arrival clock convention across Baja California/BCS zones; no naive duration subtraction"
+      ],
+      "available_offer_service_dates": {
+        "outbound": [],
+        "inbound": []
+      },
+      "selected_dated_offer_count": 0,
+      "finding": "The corridor is now geographically represented as approximate source-constrained highway linework, while current dated travel facts remain unknown. This row refreshes automatically if new qualifying offers are assembled.",
+      "cutoff": "2026-11-02",
+      "test_service_date": "2026-11-03",
+      "status": "partial",
+      "end_to_end_trip_ready": false,
+      "crossing_ids": [],
+      "schedule_ids": [],
+      "fare_ids": [],
+      "calendar_ids": [],
+      "selected_actual_service_dates": [],
+      "source_ids": [
+        "ts_busbud_peninsula",
+        "ei_osm_road_reference",
+        "ei_bc_tourism_road_corridors",
+        "ei_wikivoyage_peninsula_hwy",
+        "ts_ensenada_secondary",
+        "ts_abc_origins",
+        "ts_osm_terminals",
+        "ts_mexicali_secondary"
+      ],
+      "sources": [
+        {
+          "id": "ts_busbud_peninsula",
+          "title": "Busbud Águila Tijuana–La Paz marketed seat itinerary",
+          "url": "https://www.busbud.com/es-us/autobus-tijuana-la-paz/r/9muc14-9s393w",
+          "retrieved_at": "2026-11-01",
+          "publication_date": null
+        },
+        {
+          "id": "ei_osm_road_reference",
+          "title": "OpenStreetMap Mexico road and terminal reference, Geofabrik snapshot2026-10-31",
+          "url": "https://download.geofabrik.de/north-america/mexico.html",
+          "retrieved_at": "2026-11-02",
+          "publication_date": "2026-10-31"
+        },
+        {
+          "id": "ei_bc_tourism_road_corridors",
+          "title": "Baja California official tourism: roads, coaches and carrier directory",
+          "url": "https://www.bajacalifornia.travel/es/planifica-tu-viaje/info/transporte-carretera",
+          "retrieved_at": "2026-11-02",
+          "publication_date": null
+        },
+        {
+          "id": "ei_wikivoyage_peninsula_hwy",
+          "title": "Wikivoyage Baja Peninsula: ABC/Águila Hwy1/1D corridor and mainland carriers",
+          "url": "https://en.wikivoyage.org/wiki/Baja_Peninsula#By_bus_2",
+          "retrieved_at": "2026-11-02",
+          "publication_date": null
+        },
+        {
+          "id": "ts_ensenada_secondary",
+          "title": "Independent Ensenada terminal route/schedule directory",
+          "url": "https://www.autobusesycamioneras.com/central-de-autobuses-ensenada.html",
+          "retrieved_at": "2026-11-01",
+          "publication_date": null
+        },
+        {
+          "id": "ts_abc_origins",
+          "title": "ABC/Grupo Estrella Blanca public origin catalog",
+          "url": "https://p625o1kova.execute-api.us-east-1.amazonaws.com/dev/api/v1/catalogs/origins?company=ALL&device=1",
+          "retrieved_at": "2026-11-01",
+          "publication_date": null
+        },
+        {
+          "id": "ts_osm_terminals",
+          "title": "OpenStreetMap terminal features via one-time Nominatim queries",
+          "url": "https://www.openstreetmap.org/copyright",
+          "retrieved_at": "2026-11-01",
+          "publication_date": null
+        },
+        {
+          "id": "ts_mexicali_secondary",
+          "title": "Independent Mexicali central bus directory (claims checked July 2026)",
+          "url": "https://mexicali.org/transporte/central-autobuses/",
+          "retrieved_at": "2026-11-01",
+          "publication_date": null
+        }
+      ],
+      "geometry_evidence": [
+        {
+          "pattern_id": "ts_abc_reported_ensenada_la_paz_outbound",
+          "geometry_available": true,
+          "geometry_class": "approximate_corridor",
+          "geometry_extent": "Ensenada – La Paz highway corridor; terminal approaches may be missing",
+          "service_status": "reported_currentness_unresolved",
+          "default_visibility": null
+        },
+        {
+          "pattern_id": "ts_abc_reported_ensenada_la_paz_inbound",
+          "geometry_available": true,
+          "geometry_class": "approximate_corridor",
+          "geometry_extent": "Ensenada – La Paz highway corridor; terminal approaches may be missing",
+          "service_status": "reported_currentness_unresolved",
+          "default_visibility": null
+        },
+        {
+          "pattern_id": "ts_abc_reported_ensenada_cabo_san_lucas_outbound",
+          "geometry_available": true,
+          "geometry_class": "approximate_corridor",
+          "geometry_extent": "Ensenada – La Paz; remaining advertised extent missing",
+          "service_status": "reported_currentness_unresolved",
+          "default_visibility": null
+        },
+        {
+          "pattern_id": "ts_abc_reported_ensenada_cabo_san_lucas_inbound",
+          "geometry_available": true,
+          "geometry_class": "approximate_corridor",
+          "geometry_extent": "Ensenada – La Paz; remaining advertised extent missing",
+          "service_status": "reported_currentness_unresolved",
+          "default_visibility": null
+        },
+        {
+          "pattern_id": "ts_aguila_reported_tijuana_la_paz_outbound",
+          "geometry_available": true,
+          "geometry_class": "approximate_corridor",
+          "geometry_extent": "Tijuana – La Paz highway corridor; terminal approaches may be missing",
+          "service_status": "reported_currentness_unresolved",
+          "default_visibility": null
+        },
+        {
+          "pattern_id": "ts_aguila_reported_tijuana_la_paz_inbound",
+          "geometry_available": true,
+          "geometry_class": "approximate_corridor",
+          "geometry_extent": "Tijuana – La Paz highway corridor; terminal approaches may be missing",
+          "service_status": "reported_currentness_unresolved",
+          "default_visibility": null
+        }
+      ],
+      "boarding_location_evidence": [
+        {
+          "stop_id": "ts_terminal_tijuana",
+          "name": "Central de Autobuses de Tijuana",
+          "located": true,
+          "location_precision": "mapped_terminal_feature_centroid",
+          "stop_type": "coach_terminal"
+        },
+        {
+          "stop_id": "ts_terminal_la_paz",
+          "name": "Terminal Turistica de Autobus",
+          "located": true,
+          "location_precision": "mapped_terminal_feature_representative_point_not_entrance",
+          "stop_type": "terminal_unlocated"
+        },
+        {
+          "stop_id": "ts_terminal_ensenada",
+          "name": "Central de Autobuses de Ensenada",
+          "located": true,
+          "location_precision": "mapped_terminal_feature_representative_point_not_entrance",
+          "stop_type": "terminal_unlocated"
+        },
+        {
+          "stop_id": "ts_terminal_cabo_san_lucas",
+          "name": "Terminal de Autobus Cabo San Lucas",
+          "located": true,
+          "location_precision": "mapped_bus_station_point_not_verified_platform",
+          "stop_type": "terminal_unlocated"
+        }
+      ],
+      "refreshes_baseline_id": "scenario_transpeninsular"
+    },
+    {
+      "id": "scenario_cedros",
+      "name": "Ensenada/El Ciprés ↔ Isla de Cedros: dated ASG seats and unresolved island ground access",
+      "route_ids": [
+        "core_asg_ensenada_cedros_guerrero",
+        "tjx_cedros_osm_3211507",
+        "tjx_cedros_osm_3215158"
+      ],
+      "pattern_ids": [
+        "tjx_cedros_osm_3211507_source_members",
+        "tjx_cedros_osm_3215158_source_members",
+        "core_asg_ensenada_cedros_guerrero_ENS_ICD",
+        "core_asg_ensenada_cedros_guerrero_ICD_ENS"
+      ],
+      "stop_ids": [
+        "core_airport_ENS",
+        "core_airport_ICD"
+      ],
+      "examples": [
+        {
+          "id": "asg_flight_6839_2026-11-05_ENS_ICD",
+          "journey_id": "asg_flight_6839_2026-11-05",
+          "route_id": "core_asg_ensenada_cedros_guerrero",
+          "pattern_id": "core_asg_ensenada_cedros_guerrero_ENS_ICD",
+          "calendar_id": "core_asg_date_2026-11-05",
+          "service_date": "2026-11-05",
+          "departure_time": "11:00:00",
+          "arrival_time": "12:40:00",
+          "origin_stop_id": "core_airport_ENS",
+          "destination_stop_id": "core_airport_ICD",
+          "timezone": "America/Tijuana",
+          "duration_minutes": 100.0,
+          "evidence_type": "published_timetable",
+          "booking_status": "available",
+          "seats_at_retrieval": 11,
+          "source_flight_number": "625",
+          "source_ids": [
+            "core_asg_queries"
+          ],
+          "query_id": "asgq_ENS_ICD_2026-11-05",
+          "schedule_id": "asg_flight_6839_2026-11-05_ENS_ICD",
+          "origin": "Ensenada International Airport / El Ciprés Air Base",
+          "destination": "Isla Cedros Airport",
+          "fare_ids": [
+            "asg_flight_6839_2026-11-05_ENS_ICD_fare"
+          ],
+          "geometry_available": true,
+          "geometry_class": "schematic_connection",
+          "scope": "Independent source offer; not an operating observation, hold, purchase, guaranteed connection or proof every intermediate stop is known."
+        },
+        {
+          "id": "asg_flight_6838_2026-11-05_ICD_ENS",
+          "journey_id": "asg_flight_6838_2026-11-05",
+          "route_id": "core_asg_ensenada_cedros_guerrero",
+          "pattern_id": "core_asg_ensenada_cedros_guerrero_ICD_ENS",
+          "calendar_id": "core_asg_date_2026-11-05",
+          "service_date": "2026-11-05",
+          "departure_time": "08:30:00",
+          "arrival_time": "10:10:00",
+          "origin_stop_id": "core_airport_ICD",
+          "destination_stop_id": "core_airport_ENS",
+          "timezone": "America/Tijuana",
+          "duration_minutes": 100.0,
+          "evidence_type": "published_timetable",
+          "booking_status": "available",
+          "seats_at_retrieval": 5,
+          "source_flight_number": "429",
+          "source_ids": [
+            "core_asg_queries"
+          ],
+          "query_id": "asgq_ICD_ENS_2026-11-05",
+          "schedule_id": "asg_flight_6838_2026-11-05_ICD_ENS",
+          "origin": "Isla Cedros Airport",
+          "destination": "Ensenada International Airport / El Ciprés Air Base",
+          "fare_ids": [
+            "asg_flight_6838_2026-11-05_ICD_ENS_fare"
+          ],
+          "geometry_available": true,
+          "geometry_class": "schematic_connection",
+          "scope": "Independent source offer; not an operating observation, hold, purchase, guaranteed connection or proof every intermediate stop is known."
+        }
+      ],
+      "boarding": "Ensenada International Airport / El Ciprés Air Base [core_airport_ENS]; located airport_reference_point. Isla Cedros Airport [core_airport_ICD]; located airport_reference_point. A mapped office/facility point does not establish a boarding entrance, bay, accessible path or legal walk. Exact ASG check-in desk, deadline and airport-to-settlement boarding are unverified.",
+      "direction": "Outbound and return are separate available-at-query dated seat offers. They are not a proposed same-day connection. A TIJ prefix in a source flight label does not establish public Tijuana boarding.",
+      "timing": "2026-11-05: Ensenada International Airport / El Ciprés Air Base 11:00:00 → Isla Cedros Airport 12:40:00; published/normalized elapsed 100.0 minutes; departure timezone America/Tijuana. 2026-11-05: Isla Cedros Airport 08:30:00 → Ensenada International Airport / El Ciprés Air Base 10:10:00; published/normalized elapsed 100.0 minutes; departure timezone America/Tijuana. Seat counts are retrieval-time snapshots; no flight-operation observation is claimed.",
+      "cost": "2026-11-05 11:00:00: exact matched one-way fare field 3750 MXN. 2026-11-05 08:30:00: exact matched one-way fare field 3750 MXN. These are retrieval-time source quotes; final checkout, additional fees, availability and payment conditions require reconfirmation.",
+      "transfers": "Flight lines are schematic airport connections, not flight tracks. Cedros OSM Pueblo–Morro 002 and Ruta Secundaria have mapped community-source road fragments, but public eligibility/operator/currentness are unresolved; they do not establish an airport transfer. No boat or guaranteed onward island journey is supplied.",
+      "eligibility_and_access": "Public individual ASG seat offers were listed; reconfirm seat availability, identification, baggage, assistance and check-in terms. Island employee transport must not be assumed unrestricted public transport.",
+      "unknowns": [
+        "Current ASG seat/fare confirmation and check-in requirements",
+        "Airport–settlement public ground service, fare and eligibility",
+        "Whether community-mapped island bus fragments are publicly usable/current",
+        "Vehicle/terminal wheelchair access and any boat connection"
+      ],
+      "cutoff": "2026-11-02",
+      "test_service_date": "2026-11-03",
+      "status": "partial",
+      "end_to_end_trip_ready": false,
+      "crossing_ids": [],
+      "schedule_ids": [
+        "asg_flight_6839_2026-11-05_ENS_ICD",
+        "asg_flight_6838_2026-11-05_ICD_ENS"
+      ],
+      "fare_ids": [
+        "asg_flight_6839_2026-11-05_ENS_ICD_fare",
+        "asg_flight_6838_2026-11-05_ICD_ENS_fare"
+      ],
+      "calendar_ids": [
+        "core_asg_date_2026-11-05"
+      ],
+      "selected_actual_service_dates": [
+        "2026-11-05"
+      ],
+      "source_ids": [
+        "core_asg_queries",
+        "tjx_src_osm_cedros_3211507",
+        "tjx_src_cedros_semar",
+        "tjx_src_cedros_employee_contract",
+        "tjx_src_osm_cedros_3215158",
+        "core_ourairports"
+      ],
+      "sources": [
+        {
+          "id": "core_asg_queries",
+          "title": "ASG public dated flight search —168queries, sixODdirections,Nov1–28",
+          "url": "https://www.asg.com.mx/api/api.php",
+          "retrieved_at": "2026-11-01",
+          "publication_date": null
+        },
+        {
+          "id": "tjx_src_osm_cedros_3211507",
+          "title": "OpenStreetMap bus relation — Ruta Secundaria",
+          "url": "https://www.openstreetmap.org/relation/3211507",
+          "retrieved_at": "2026-11-02",
+          "publication_date": null
+        },
+        {
+          "id": "tjx_src_cedros_semar",
+          "title": "SEMAR port profile — historic Cedros airport/town ground transport",
+          "url": "https://digaohm.semar.gob.mx/cuestionarios/cnarioIslacedros.pdf",
+          "retrieved_at": "2026-11-02",
+          "publication_date": null
+        },
+        {
+          "id": "tjx_src_cedros_employee_contract",
+          "title": "ESSA2021 contract — employee transportation Cedros town/MorroRedondo",
+          "url": "https://www.sindicato-salinero.org.mx/images/images-original/TRANSPORTE%20DE%20PERSONAL%20I.C.%282%29.pdf",
+          "retrieved_at": "2026-11-02",
+          "publication_date": null
+        },
+        {
+          "id": "tjx_src_osm_cedros_3215158",
+          "title": "OpenStreetMap bus relation — Pueblo -Morro",
+          "url": "https://www.openstreetmap.org/relation/3215158",
+          "retrieved_at": "2026-11-02",
+          "publication_date": null
+        },
+        {
+          "id": "core_ourairports",
+          "title": "OurAirports public-domain airport reference points",
+          "url": "https://ourairports.com/data/",
+          "retrieved_at": "2026-11-01",
+          "publication_date": null
+        }
+      ],
+      "geometry_evidence": [
+        {
+          "pattern_id": "tjx_cedros_osm_3211507_source_members",
+          "geometry_available": true,
+          "geometry_class": "source_vector",
+          "geometry_extent": "All listed relation-member ways, without invented connectors. Relation completeness for a full vehicle journey is unknown. No airport-terminal turn or boarding stop is inferred.",
+          "service_status": "existence_unresolved_public_access_unverified",
+          "default_visibility": false
+        },
+        {
+          "pattern_id": "tjx_cedros_osm_3215158_source_members",
+          "geometry_available": true,
+          "geometry_class": "source_vector",
+          "geometry_extent": "All listed relation-member ways, without invented connectors. Relation completeness for a full vehicle journey is unknown. No airport-terminal turn or boarding stop is inferred.",
+          "service_status": "existence_unresolved_public_access_unverified",
+          "default_visibility": false
+        },
+        {
+          "pattern_id": "core_asg_ensenada_cedros_guerrero_ENS_ICD",
+          "geometry_available": true,
+          "geometry_class": "schematic_connection",
+          "geometry_extent": null,
+          "service_status": "dated_booking_listing",
+          "default_visibility": null
+        },
+        {
+          "pattern_id": "core_asg_ensenada_cedros_guerrero_ICD_ENS",
+          "geometry_available": true,
+          "geometry_class": "schematic_connection",
+          "geometry_extent": null,
+          "service_status": "dated_booking_listing",
+          "default_visibility": null
+        }
+      ],
+      "boarding_location_evidence": [
+        {
+          "stop_id": "core_airport_ENS",
+          "name": "Ensenada International Airport / El Ciprés Air Base",
+          "located": true,
+          "location_precision": "airport_reference_point",
+          "stop_type": "airport_reference_not_boarding_gate"
+        },
+        {
+          "stop_id": "core_airport_ICD",
+          "name": "Isla Cedros Airport",
+          "located": true,
+          "location_precision": "airport_reference_point",
+          "stop_type": "airport_reference_not_boarding_gate"
+        }
+      ],
+      "finding": "Known source facts can be read from the delivered map/tables; the listed essential gaps prevent an independently verified complete itinerary.",
+      "refreshes_baseline_id": "scenario_cedros"
+    },
+    {
+      "id": "scenario_guerrero_gateway",
+      "name": "Guerrero Negro airport gateway: flight evidence does not establish a BCS ground connection",
+      "route_ids": [
+        "core_asg_ensenada_cedros_guerrero"
+      ],
+      "stop_ids": [
+        "core_airport_GRN",
+        "core_airport_ENS"
+      ],
+      "examples": [
+        {
+          "id": "asg_flight_6807_2026-11-06_ENS_GRN",
+          "journey_id": "asg_flight_6807_2026-11-06",
+          "route_id": "core_asg_ensenada_cedros_guerrero",
+          "pattern_id": "core_asg_ensenada_cedros_guerrero_ENS_ICD_GRN",
+          "calendar_id": "core_asg_date_2026-11-06",
+          "service_date": "2026-11-06",
+          "departure_time": "09:00:00",
+          "arrival_time": "10:40:00",
+          "origin_stop_id": "core_airport_ENS",
+          "destination_stop_id": "core_airport_GRN",
+          "timezone": null,
+          "duration_minutes": null,
+          "evidence_type": "published_timetable",
+          "booking_status": "available",
+          "seats_at_retrieval": 1,
+          "source_flight_number": "635",
+          "source_ids": [
+            "core_asg_queries"
+          ],
+          "query_id": "asgq_ENS_GRN_2026-11-06",
+          "schedule_id": "asg_flight_6807_2026-11-06_ENS_GRN",
+          "origin": "Ensenada International Airport / El Ciprés Air Base",
+          "destination": "Guerrero Negro Airport",
+          "fare_ids": [
+            "asg_flight_6807_2026-11-06_ENS_GRN_fare"
+          ],
+          "geometry_available": true,
+          "geometry_class": "schematic_connection",
+          "scope": "Independent source offer; not an operating observation, hold, purchase, guaranteed connection or proof every intermediate stop is known."
+        }
+      ],
+      "boarding": "Guerrero Negro airport is physically in Baja California in the reference geography; Guerrero Negro town is in Baja California Sur. They are not interchangeable boarding locations.",
+      "direction": "A dated ASG airport segment is separate from an unverified onward ground crossing into the town/state.",
+      "timing": "2026-11-06: Ensenada International Airport / El Ciprés Air Base 09:00:00 → Guerrero Negro Airport 10:40:00; elapsed time withheld because the source clock convention is unverified or incomplete.",
+      "cost": "2026-11-06 09:00:00: exact matched one-way fare field 4481 MXN. These are retrieval-time source quotes; final checkout, additional fees, availability and payment conditions require reconfirmation.",
+      "transfers": "No public airport–town bus, taxi fare, boat connection, walking route or guaranteed state-line ground transfer has been established.",
+      "eligibility_and_access": "Airline seat booking/check-in and onward ground eligibility are separate. Airport and vehicle assistance/accessibility unknown.",
+      "unknowns": [
+        "GRN source displayed clock convention and elapsed time",
+        "Public airport–town operator, route, boarding, calendar and price",
+        "State-line ground transfer and exact accessibility"
+      ],
+      "cutoff": "2026-11-02",
+      "test_service_date": "2026-11-03",
+      "status": "partial",
+      "end_to_end_trip_ready": false,
+      "crossing_ids": [],
+      "pattern_ids": [
+        "core_asg_ensenada_cedros_guerrero_ENS_ICD_GRN"
+      ],
+      "schedule_ids": [
+        "asg_flight_6807_2026-11-06_ENS_GRN"
+      ],
+      "fare_ids": [
+        "asg_flight_6807_2026-11-06_ENS_GRN_fare"
+      ],
+      "calendar_ids": [
+        "core_asg_date_2026-11-06"
+      ],
+      "selected_actual_service_dates": [
+        "2026-11-06"
+      ],
+      "source_ids": [
+        "core_asg_queries",
+        "core_ourairports"
+      ],
+      "sources": [
+        {
+          "id": "core_asg_queries",
+          "title": "ASG public dated flight search —168queries, sixODdirections,Nov1–28",
+          "url": "https://www.asg.com.mx/api/api.php",
+          "retrieved_at": "2026-11-01",
+          "publication_date": null
+        },
+        {
+          "id": "core_ourairports",
+          "title": "OurAirports public-domain airport reference points",
+          "url": "https://ourairports.com/data/",
+          "retrieved_at": "2026-11-01",
+          "publication_date": null
+        }
+      ],
+      "geometry_evidence": [
+        {
+          "pattern_id": "core_asg_ensenada_cedros_guerrero_ENS_ICD_GRN",
+          "geometry_available": true,
+          "geometry_class": "schematic_connection",
+          "geometry_extent": null,
+          "service_status": "dated_booking_listing",
+          "default_visibility": null
+        }
+      ],
+      "boarding_location_evidence": [
+        {
+          "stop_id": "core_airport_GRN",
+          "name": "Guerrero Negro Airport",
+          "located": true,
+          "location_precision": "airport_reference_point",
+          "stop_type": "airport_reference_not_boarding_gate"
+        },
+        {
+          "stop_id": "core_airport_ENS",
+          "name": "Ensenada International Airport / El Ciprés Air Base",
+          "located": true,
+          "location_precision": "airport_reference_point",
+          "stop_type": "airport_reference_not_boarding_gate"
+        }
+      ],
+      "finding": "Known source facts can be read from the delivered map/tables; the listed essential gaps prevent an independently verified complete itinerary.",
+      "refreshes_baseline_id": "scenario_guerrero_gateway"
+    }
+  ]
+}

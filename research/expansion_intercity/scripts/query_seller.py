@@ -5,6 +5,7 @@ non-redistributed cache; do not package the working browser manifest.
 """
 import requests,json,hashlib,time,datetime,concurrent.futures
 from pathlib import Path
+from zoneinfo import ZoneInfo
 P=Path(__file__).resolve().parents[1]/'cache';M=P/'seller_browser_manifest.json'
 m=json.loads(M.read_text());a=next(x for x in m if x['method']=='POST')
 HEAD={k:v for k,v in a['request_headers'].items() if k.lower() in ['authorization','accept','origin','referer','content-type','user-agent']}
@@ -16,7 +17,7 @@ def go(j):
  o,d,dt=j;key=hashlib.sha256(('|'.join(j)).encode()).hexdigest()[:16];stem=f'query_{key}';done=P/(stem+'_meta.json')
  if done.exists():return json.loads(done.read_text())
  payload={'origin':o,'destination':d,'date':datetime.date.fromisoformat(dt).strftime('%d-%m-%Y'),'passengers':['adult'],'way':'departure','round':False}
- meta={'id':'ei_query_'+key,'origin':o,'destination':d,'date':dt,'payload':payload,'public_frontend':f'https://viaje.reservamos.mx/search/{o}/{d}/{dt[8:]}-nov-26/p/A1/departures','retrieved_at':'2026-11-01','evidence_type':'dated_booking_query','request_start_utc':datetime.datetime.now(datetime.timezone.utc).isoformat()}
+ meta={'id':'ei_query_'+key,'origin':o,'destination':d,'date':dt,'payload':payload,'public_frontend':f'https://viaje.reservamos.mx/search/{o}/{d}/{dt[8:]}-nov-26/p/A1/departures','retrieved_at':datetime.datetime.now(ZoneInfo('America/Los_Angeles')).date().isoformat(),'evidence_type':'dated_booking_query','request_start_utc':datetime.datetime.now(datetime.timezone.utc).isoformat()}
  try:
   r=requests.post('https://one-api.reservamos.mx/api/v2/search',headers=HEAD,json=payload,timeout=40);meta['search_status']=r.status_code;meta['search_file']=stem+'_search.json';(P/meta['search_file']).write_bytes(r.content)
   if r.ok and r.json().get('search',{}).get('id'):

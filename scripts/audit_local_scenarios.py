@@ -26,6 +26,14 @@ def main():
         sources=list(dict.fromkeys(s for rid in routeids for s in routes[rid].get("source_ids",[])))
         report["scenarios"]=[s for s in report["scenarios"] if s["id"]!=id]
         report["scenarios"].append(dict(id=id,name=name,cutoff="2026-11-01",test_service_date="2026-11-02",status="partial",end_to_end_trip_ready=False,route_ids=routeids,stop_ids=[],crossing_ids=[],boarding=boarding,direction=direction,timing=timing,cost=cost,transfers=transfers,eligibility_and_access=access,unknowns=["Current operation and exact service-date applicability","Complete directional boarding and passenger fields","Operational reliability and actual accessibility"],source_ids=sources,examples=[],finding="Published facts are usable as research leads; essential unknowns prevent a complete travel-ready itinerary."))
+    # Review-specific replacements supersede stale initial prose by stable ID.
+    refreshed=ROOT/"research/expansion_south/expanded_scenarios.json"
+    if refreshed.exists():
+        revision=json.loads(refreshed.read_text())
+        byid={row["id"]:row for row in report["scenarios"]}
+        byid.update({row["id"]:row for row in revision["scenarios"]})
+        report["scenarios"]=list(byid.values())
+        report["metadata"]["expanded_scenario_audit"]=revision["metadata"]
     report["metadata"].update(scenario_count=len(report["scenarios"]),canonical_sha256=hashlib.sha256((ROOT/"data/canonical.json").read_bytes()).hexdigest(),local_scenario_method="Four additional local checks read actual canonical IDs; no itinerary router, field observation or inferred walking path.")
     out=ROOT/"output/audits";out.mkdir(parents=True,exist_ok=True)
     (out/"PASSENGER_SCENARIOS.json").write_text(json.dumps(report,ensure_ascii=False,indent=2),encoding="utf-8")
@@ -33,7 +41,7 @@ def main():
     with (out/"PASSENGER_SCENARIOS.csv").open("w",encoding="utf-8",newline="") as f:
         writer=csv.DictWriter(f,fieldnames=keys);writer.writeheader()
         for row in rows:writer.writerow({k:json.dumps(v,ensure_ascii=False) if isinstance(v,(list,dict)) else v for k,v in row.items()})
-    text=["# Passenger scenario audit\n\nCutoff: November1,2026. These are source-question checks, not promised itineraries. Every end-to-end scenario retains essential gaps. All identifiers refer to the delivered canonical dataset.\n"]
+    text=["# Passenger scenario audit\n\nResearch updated November 2, 2026; original scenarios November 1. These are source-question checks, not promised itineraries. Every end-to-end scenario retains essential gaps. All identifiers refer to the delivered canonical dataset.\n"]
     for row in rows:
         text.append("## "+row["name"]+"\n\n"+"\n\n".join("**"+label+":** "+row[field] for label,field in [("Boarding","boarding"),("Direction","direction"),("Timing","timing"),("Cost","cost"),("Transfers","transfers"),("Eligibility/access","eligibility_and_access")])+"\n\nRoute IDs: `"+"`, `".join(row["route_ids"])+"`. Source IDs: `"+"`, `".join(row["source_ids"])+"`.\n\nStatus: **partial**. "+row["finding"]+"\n")
     (out/"PASSENGER_SCENARIOS.md").write_text("\n".join(text),encoding="utf-8")

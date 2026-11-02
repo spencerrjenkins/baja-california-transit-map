@@ -7,3 +7,6 @@ fiona>=1.10,<2
 pypdf>=6,<7
 matplotlib>=3.10,<4
 Pillow>=11,<13
+osmium>=4.3,<5
+networkx>=3.6,<4
+playwright>=1.64,<2

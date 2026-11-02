@@ -84,6 +84,62 @@
     "full_extent_offer_present": true
   },
   {
+    "id": "ei_odm_run_997f039606b37ca6",
+    "route_id": "ei_odm_route_tijuana_ciudad_obregon",
+    "pattern_id": "ei_odm_route_tijuana_ciudad_obregon_outbound",
+    "source_company_code": "007",
+    "source_template_id": "1109006",
+    "source_run_anchor_event": "TIJ_departure_2026-11-09T19:00:00",
+    "fullest_template_endpoints": [
+      "TIJ",
+      "CEN"
+    ],
+    "ordered_known_codes": [
+      "TIJ",
+      "MXL",
+      "SPC",
+      "UAC",
+      "SON",
+      "CAB",
+      "HET",
+      "HMO",
+      "GYM",
+      "EML",
+      "CEN"
+    ],
+    "major_point_count": 11,
+    "market_offer_count": 26,
+    "full_extent_offer_present": true
+  },
+  {
+    "id": "ei_odm_run_f03fdb553de5770c",
+    "route_id": "ei_odm_route_tijuana_ciudad_obregon",
+    "pattern_id": "ei_odm_route_tijuana_ciudad_obregon_outbound",
+    "source_company_code": "007",
+    "source_template_id": "1109006",
+    "source_run_anchor_event": "TIJ_departure_2026-11-16T19:00:00",
+    "fullest_template_endpoints": [
+      "TIJ",
+      "CEN"
+    ],
+    "ordered_known_codes": [
+      "TIJ",
+      "MXL",
+      "SPC",
+      "UAC",
+      "SON",
+      "CAB",
+      "HET",
+      "HMO",
+      "GYM",
+      "EML",
+      "CEN"
+    ],
+    "major_point_count": 11,
+    "market_offer_count": 26,
+    "full_extent_offer_present": true
+  },
+  {
     "id": "ei_odm_run_6dffd4513393d57d",
     "route_id": "ei_odm_route_tijuana_uruapan",
     "pattern_id": "ei_odm_route_tijuana_uruapan_outbound",
@@ -162,6 +218,78 @@
     "source_company_code": "007",
     "source_template_id": "1110020",
     "source_run_anchor_event": "TIJ_departure_2026-11-08T15:00:00",
+    "fullest_template_endpoints": [
+      "TIJ",
+      "UPN"
+    ],
+    "ordered_known_codes": [
+      "TIJ",
+      "MXL",
+      "SPC",
+      "UAC",
+      "SON",
+      "CAB",
+      "HET",
+      "HMO",
+      "CEN",
+      "LMM",
+      "CAC",
+      "MZT",
+      "TNY",
+      "CLO",
+      "ZPP",
+      "GD1",
+      "MLM",
+      "PTC",
+      "UPN"
+    ],
+    "major_point_count": 19,
+    "market_offer_count": 48,
+    "full_extent_offer_present": true
+  },
+  {
+    "id": "ei_odm_run_614e291cf7ab31a6",
+    "route_id": "ei_odm_route_tijuana_uruapan",
+    "pattern_id": "ei_odm_route_tijuana_uruapan_outbound",
+    "source_company_code": "007",
+    "source_template_id": "1110020",
+    "source_run_anchor_event": "TIJ_departure_2026-11-09T15:00:00",
+    "fullest_template_endpoints": [
+      "TIJ",
+      "UPN"
+    ],
+    "ordered_known_codes": [
+      "TIJ",
+      "MXL",
+      "SPC",
+      "UAC",
+      "SON",
+      "CAB",
+      "HET",
+      "HMO",
+      "CEN",
+      "LMM",
+      "CAC",
+      "MZT",
+      "TNY",
+      "CLO",
+      "ZPP",
+      "GD1",
+      "MLM",
+      "PTC",
+      "UPN"
+    ],
+    "major_point_count": 19,
+    "market_offer_count": 48,
+    "full_extent_offer_present": true
+  },
+  {
+    "id": "ei_odm_run_a2937cdae46e211c",
+    "route_id": "ei_odm_route_tijuana_uruapan",
+    "pattern_id": "ei_odm_route_tijuana_uruapan_outbound",
+    "source_company_code": "007",
+    "source_template_id": "1110020",
+    "source_run_anchor_event": "TIJ_departure_2026-11-16T15:00:00",
     "fullest_template_endpoints": [
       "TIJ",
       "UPN"
@@ -304,11 +432,12 @@
       "HMO",
       "CAB",
       "SON",
+      "UAC",
       "MXL",
       "TIJ"
     ],
-    "major_point_count": 10,
-    "market_offer_count": 17,
+    "major_point_count": 11,
+    "market_offer_count": 19,
     "full_extent_offer_present": false
   },
   {
@@ -336,11 +465,13 @@
       "HET",
       "HMO",
       "CAB",
+      "SON",
+      "UAC",
       "MXL",
       "TIJ"
     ],
-    "major_point_count": 15,
-    "market_offer_count": 26,
+    "major_point_count": 17,
+    "market_offer_count": 31,
     "full_extent_offer_present": true
   },
   {
@@ -355,16 +486,122 @@
       "TIJ"
     ],
     "ordered_known_codes": [
+      "UPN",
       "PTC",
       "MLM",
       "GDL",
       "GD1",
+      "ZPP",
+      "MZT",
+      "CAC",
+      "LMM",
+      "CEN",
+      "HET",
+      "HMO",
+      "CAB",
       "MXL",
       "TIJ"
     ],
-    "major_point_count": 6,
-    "market_offer_count": 8,
+    "major_point_count": 15,
+    "market_offer_count": 26,
+    "full_extent_offer_present": true
+  },
+  {
+    "id": "ei_odm_run_e9ade7462876f29e",
+    "route_id": "ei_odm_route_tijuana_uruapan",
+    "pattern_id": "ei_odm_route_tijuana_uruapan_inbound",
+    "source_company_code": "007",
+    "source_template_id": "1110059",
+    "source_run_anchor_event": "TIJ_arrival_2026-11-11T06:20:00",
+    "fullest_template_endpoints": [
+      "UPN",
+      "TIJ"
+    ],
+    "ordered_known_codes": [
+      "UPN",
+      "PTC",
+      "MLM",
+      "GDL",
+      "GD1",
+      "ZPP",
+      "MXL",
+      "TIJ"
+    ],
+    "major_point_count": 8,
+    "market_offer_count": 12,
+    "full_extent_offer_present": true
+  },
+  {
+    "id": "ei_odm_run_8a121331145c50ac",
+    "route_id": "ei_odm_route_tijuana_uruapan",
+    "pattern_id": "ei_odm_route_tijuana_uruapan_inbound",
+    "source_company_code": "007",
+    "source_template_id": "1110059",
+    "source_run_anchor_event": "TIJ_arrival_2026-11-16T06:20:00",
+    "fullest_template_endpoints": [
+      "UPN",
+      "TIJ"
+    ],
+    "ordered_known_codes": [
+      "SON",
+      "UAC",
+      "MXL",
+      "TIJ"
+    ],
+    "major_point_count": 4,
+    "market_offer_count": 5,
     "full_extent_offer_present": false
+  },
+  {
+    "id": "ei_odm_run_b6094041c09092a2",
+    "route_id": "ei_odm_route_tijuana_uruapan",
+    "pattern_id": "ei_odm_route_tijuana_uruapan_inbound",
+    "source_company_code": "007",
+    "source_template_id": "1110059",
+    "source_run_anchor_event": "TIJ_arrival_2026-11-17T06:20:00",
+    "fullest_template_endpoints": [
+      "UPN",
+      "TIJ"
+    ],
+    "ordered_known_codes": [
+      "MZT",
+      "CAC",
+      "LMM",
+      "CEN",
+      "HET",
+      "HMO",
+      "CAB",
+      "MXL",
+      "TIJ"
+    ],
+    "major_point_count": 9,
+    "market_offer_count": 14,
+    "full_extent_offer_present": false
+  },
+  {
+    "id": "ei_odm_run_b4f4017cc2d720b6",
+    "route_id": "ei_odm_route_tijuana_uruapan",
+    "pattern_id": "ei_odm_route_tijuana_uruapan_inbound",
+    "source_company_code": "007",
+    "source_template_id": "1110059",
+    "source_run_anchor_event": "TIJ_arrival_2026-11-18T06:20:00",
+    "fullest_template_endpoints": [
+      "UPN",
+      "TIJ"
+    ],
+    "ordered_known_codes": [
+      "UPN",
+      "PTC",
+      "MLM",
+      "GDL",
+      "GD1",
+      "ZPP",
+      "MXL",
+      "TIJ"
+    ],
+    "major_point_count": 8,
+    "market_offer_count": 12,
+    "full_extent_offer_present": true
   },
   {
     "id": "ei_odm_run_547e8ef2de65aeab",
@@ -474,11 +711,12 @@
       "HMO",
       "CAB",
       "SON",
+      "UAC",
       "MXL",
       "TIJ"
     ],
-    "major_point_count": 18,
-    "market_offer_count": 33,
+    "major_point_count": 19,
+    "market_offer_count": 35,
     "full_extent_offer_present": true
   },
   {
@@ -496,6 +734,43 @@
       "GDL",
       "GD1",
       "TLI",
+      "ZPP",
+      "TNY",
+      "CLO",
+      "MZT",
+      "CAC",
+      "GCH",
+      "GSV",
+      "LMM",
+      "CEN",
+      "HET",
+      "HMO",
+      "CAB",
+      "SON",
+      "UAC",
+      "MXL",
+      "TIJ"
+    ],
+    "major_point_count": 19,
+    "market_offer_count": 35,
+    "full_extent_offer_present": true
+  },
+  {
+    "id": "ei_odm_run_128d5822584c85be",
+    "route_id": "ei_odm_route_tijuana_guadalajara",
+    "pattern_id": "ei_odm_route_tijuana_guadalajara_inbound",
+    "source_company_code": "007",
+    "source_template_id": "1110068",
+    "source_run_anchor_event": "TIJ_arrival_2026-11-10T17:45:00",
+    "fullest_template_endpoints": [
+      "GDL",
+      "TIJ"
+    ],
+    "ordered_known_codes": [
+      "GDL",
+      "GD1",
+      "TLI",
+      "ZPP",
       "TNY",
       "CLO",
       "MZT",
@@ -506,8 +781,63 @@
       "MXL",
       "TIJ"
     ],
-    "major_point_count": 12,
-    "market_offer_count": 19,
+    "major_point_count": 13,
+    "market_offer_count": 22,
+    "full_extent_offer_present": true
+  },
+  {
+    "id": "ei_odm_run_a7d7996731bd5002",
+    "route_id": "ei_odm_route_tijuana_guadalajara",
+    "pattern_id": "ei_odm_route_tijuana_guadalajara_inbound",
+    "source_company_code": "007",
+    "source_template_id": "1110068",
+    "source_run_anchor_event": "TIJ_arrival_2026-11-16T17:45:00",
+    "fullest_template_endpoints": [
+      "GDL",
+      "TIJ"
+    ],
+    "ordered_known_codes": [
+      "CEN",
+      "HET",
+      "HMO",
+      "CAB",
+      "SON",
+      "UAC",
+      "MXL",
+      "TIJ"
+    ],
+    "major_point_count": 8,
+    "market_offer_count": 13,
+    "full_extent_offer_present": false
+  },
+  {
+    "id": "ei_odm_run_15f6d9a6d94be165",
+    "route_id": "ei_odm_route_tijuana_guadalajara",
+    "pattern_id": "ei_odm_route_tijuana_guadalajara_inbound",
+    "source_company_code": "007",
+    "source_template_id": "1110068",
+    "source_run_anchor_event": "TIJ_arrival_2026-11-17T17:45:00",
+    "fullest_template_endpoints": [
+      "GDL",
+      "TIJ"
+    ],
+    "ordered_known_codes": [
+      "GDL",
+      "GD1",
+      "TLI",
+      "ZPP",
+      "TNY",
+      "CLO",
+      "MZT",
+      "CAC",
+      "GCH",
+      "GSV",
+      "LMM",
+      "MXL",
+      "TIJ"
+    ],
+    "major_point_count": 13,
+    "market_offer_count": 22,
     "full_extent_offer_present": true
   },
   {
@@ -583,6 +913,72 @@
     "source_company_code": "007",
     "source_template_id": "1110072",
     "source_run_anchor_event": "TIJ_departure_2026-11-08T05:00:00",
+    "fullest_template_endpoints": [
+      "TIJ",
+      "GD1"
+    ],
+    "ordered_known_codes": [
+      "TIJ",
+      "MXL",
+      "SPC",
+      "UAC",
+      "SON",
+      "CAB",
+      "HET",
+      "HMO",
+      "CEN",
+      "LMM",
+      "CAC",
+      "MZT",
+      "TNY",
+      "CLO",
+      "ZPP",
+      "GD1"
+    ],
+    "major_point_count": 16,
+    "market_offer_count": 40,
+    "full_extent_offer_present": true
+  },
+  {
+    "id": "ei_odm_run_3b330b598bff15f7",
+    "route_id": "ei_odm_route_tijuana_guadalajara",
+    "pattern_id": "ei_odm_route_tijuana_guadalajara_outbound",
+    "source_company_code": "007",
+    "source_template_id": "1110072",
+    "source_run_anchor_event": "TIJ_departure_2026-11-09T05:00:00",
+    "fullest_template_endpoints": [
+      "TIJ",
+      "GD1"
+    ],
+    "ordered_known_codes": [
+      "TIJ",
+      "MXL",
+      "SPC",
+      "UAC",
+      "SON",
+      "CAB",
+      "HET",
+      "HMO",
+      "CEN",
+      "LMM",
+      "CAC",
+      "MZT",
+      "TNY",
+      "CLO",
+      "ZPP",
+      "GD1"
+    ],
+    "major_point_count": 16,
+    "market_offer_count": 40,
+    "full_extent_offer_present": true
+  },
+  {
+    "id": "ei_odm_run_f3a8897bdef0353e",
+    "route_id": "ei_odm_route_tijuana_guadalajara",
+    "pattern_id": "ei_odm_route_tijuana_guadalajara_outbound",
+    "source_company_code": "007",
+    "source_template_id": "1110072",
+    "source_run_anchor_event": "TIJ_departure_2026-11-16T05:00:00",
     "fullest_template_endpoints": [
       "TIJ",
       "GD1"
@@ -711,11 +1107,12 @@
       "HMO",
       "CAB",
       "SON",
+      "UAC",
       "MXL",
       "TIJ"
     ],
-    "major_point_count": 15,
-    "market_offer_count": 27,
+    "major_point_count": 16,
+    "market_offer_count": 29,
     "full_extent_offer_present": true
   },
   {
@@ -733,6 +1130,40 @@
       "GDL",
       "GD1",
       "TLI",
+      "ZPP",
+      "TNY",
+      "CLO",
+      "MZT",
+      "CAC",
+      "LMM",
+      "HET",
+      "HMO",
+      "CAB",
+      "SON",
+      "UAC",
+      "MXL",
+      "TIJ"
+    ],
+    "major_point_count": 16,
+    "market_offer_count": 29,
+    "full_extent_offer_present": true
+  },
+  {
+    "id": "ei_odm_run_3b7f614cc850053c",
+    "route_id": "ei_odm_route_tijuana_guadalajara",
+    "pattern_id": "ei_odm_route_tijuana_guadalajara_inbound",
+    "source_company_code": "007",
+    "source_template_id": "1110073",
+    "source_run_anchor_event": "TIJ_arrival_2026-11-10T20:45:00",
+    "fullest_template_endpoints": [
+      "GDL",
+      "TIJ"
+    ],
+    "ordered_known_codes": [
+      "GDL",
+      "GD1",
+      "TLI",
+      "ZPP",
       "TNY",
       "CLO",
       "MZT",
@@ -740,8 +1171,60 @@
       "MXL",
       "TIJ"
     ],
-    "major_point_count": 9,
+    "major_point_count": 10,
+    "market_offer_count": 16,
+    "full_extent_offer_present": true
+  },
+  {
+    "id": "ei_odm_run_a0f471a9698d5f80",
+    "route_id": "ei_odm_route_tijuana_guadalajara",
+    "pattern_id": "ei_odm_route_tijuana_guadalajara_inbound",
+    "source_company_code": "007",
+    "source_template_id": "1110073",
+    "source_run_anchor_event": "TIJ_arrival_2026-11-16T20:45:00",
+    "fullest_template_endpoints": [
+      "GDL",
+      "TIJ"
+    ],
+    "ordered_known_codes": [
+      "LMM",
+      "HET",
+      "HMO",
+      "CAB",
+      "SON",
+      "UAC",
+      "MXL",
+      "TIJ"
+    ],
+    "major_point_count": 8,
     "market_offer_count": 13,
+    "full_extent_offer_present": false
+  },
+  {
+    "id": "ei_odm_run_da8af747ed51d35c",
+    "route_id": "ei_odm_route_tijuana_guadalajara",
+    "pattern_id": "ei_odm_route_tijuana_guadalajara_inbound",
+    "source_company_code": "007",
+    "source_template_id": "1110073",
+    "source_run_anchor_event": "TIJ_arrival_2026-11-17T20:45:00",
+    "fullest_template_endpoints": [
+      "GDL",
+      "TIJ"
+    ],
+    "ordered_known_codes": [
+      "GDL",
+      "GD1",
+      "TLI",
+      "ZPP",
+      "TNY",
+      "CLO",
+      "MZT",
+      "CAC",
+      "MXL",
+      "TIJ"
+    ],
+    "major_point_count": 10,
+    "market_offer_count": 16,
     "full_extent_offer_present": true
   },
   {
@@ -850,12 +1333,158 @@
     "full_extent_offer_present": true
   },
   {
+    "id": "ei_odm_run_258a393435f41bc8",
+    "route_id": "ei_odm_route_tijuana_guadalajara",
+    "pattern_id": "ei_odm_route_tijuana_guadalajara_outbound",
+    "source_company_code": "007",
+    "source_template_id": "1110088",
+    "source_run_anchor_event": "TIJ_departure_2026-11-09T02:00:00",
+    "fullest_template_endpoints": [
+      "TIJ",
+      "GD1"
+    ],
+    "ordered_known_codes": [
+      "TIJ",
+      "MXL",
+      "UAC",
+      "SON",
+      "CAB",
+      "HET",
+      "HMO",
+      "GYM",
+      "EML",
+      "CEN",
+      "LMM",
+      "GSV",
+      "CAC",
+      "MZT",
+      "TNY",
+      "CLO",
+      "ZPP",
+      "GD1"
+    ],
+    "major_point_count": 18,
+    "market_offer_count": 33,
+    "full_extent_offer_present": true
+  },
+  {
+    "id": "ei_odm_run_bc62efaee960b551",
+    "route_id": "ei_odm_route_tijuana_guadalajara",
+    "pattern_id": "ei_odm_route_tijuana_guadalajara_outbound",
+    "source_company_code": "007",
+    "source_template_id": "1110088",
+    "source_run_anchor_event": "TIJ_departure_2026-11-16T02:00:00",
+    "fullest_template_endpoints": [
+      "TIJ",
+      "GD1"
+    ],
+    "ordered_known_codes": [
+      "TIJ",
+      "MXL",
+      "UAC",
+      "SON",
+      "CAB",
+      "HET",
+      "HMO",
+      "GYM",
+      "EML",
+      "CEN",
+      "LMM",
+      "GSV",
+      "CAC",
+      "MZT",
+      "TNY",
+      "CLO",
+      "ZPP",
+      "GD1"
+    ],
+    "major_point_count": 18,
+    "market_offer_count": 33,
+    "full_extent_offer_present": true
+  },
+  {
     "id": "ei_odm_run_9e7a4edae4cdd4bd",
     "route_id": "ei_odm_route_tijuana_puruandiro",
     "pattern_id": "ei_odm_route_tijuana_puruandiro_outbound",
     "source_company_code": "007",
     "source_template_id": "1110089",
     "source_run_anchor_event": "TIJ_departure_2026-11-08T13:00:00",
+    "fullest_template_endpoints": [
+      "TIJ",
+      "PUR"
+    ],
+    "ordered_known_codes": [
+      "TIJ",
+      "MXL",
+      "SPC",
+      "UAC",
+      "SON",
+      "CAB",
+      "HET",
+      "HMO",
+      "CEN",
+      "LMM",
+      "GSV",
+      "GCH",
+      "CAC",
+      "MZT",
+      "TNY",
+      "CLO",
+      "ZPP",
+      "GD1",
+      "LPI",
+      "ANM",
+      "PUR"
+    ],
+    "major_point_count": 21,
+    "market_offer_count": 55,
+    "full_extent_offer_present": true
+  },
+  {
+    "id": "ei_odm_run_f90fbb073ab2a19c",
+    "route_id": "ei_odm_route_tijuana_puruandiro",
+    "pattern_id": "ei_odm_route_tijuana_puruandiro_outbound",
+    "source_company_code": "007",
+    "source_template_id": "1110089",
+    "source_run_anchor_event": "TIJ_departure_2026-11-09T13:00:00",
+    "fullest_template_endpoints": [
+      "TIJ",
+      "PUR"
+    ],
+    "ordered_known_codes": [
+      "TIJ",
+      "MXL",
+      "SPC",
+      "UAC",
+      "SON",
+      "CAB",
+      "HET",
+      "HMO",
+      "CEN",
+      "LMM",
+      "GSV",
+      "GCH",
+      "CAC",
+      "MZT",
+      "TNY",
+      "CLO",
+      "ZPP",
+      "GD1",
+      "LPI",
+      "ANM",
+      "PUR"
+    ],
+    "major_point_count": 21,
+    "market_offer_count": 55,
+    "full_extent_offer_present": true
+  },
+  {
+    "id": "ei_odm_run_dcb68c97eaa61312",
+    "route_id": "ei_odm_route_tijuana_puruandiro",
+    "pattern_id": "ei_odm_route_tijuana_puruandiro_outbound",
+    "source_company_code": "007",
+    "source_template_id": "1110089",
+    "source_run_anchor_event": "TIJ_departure_2026-11-16T13:00:00",
     "fullest_template_endpoints": [
       "TIJ",
       "PUR"
@@ -976,11 +1605,12 @@
       "HMO",
       "CAB",
       "SON",
+      "UAC",
       "MXL",
       "TIJ"
     ],
-    "major_point_count": 11,
-    "market_offer_count": 19,
+    "major_point_count": 12,
+    "market_offer_count": 21,
     "full_extent_offer_present": false
   },
   {
@@ -1001,13 +1631,107 @@
       "GDL",
       "GD1",
       "TLI",
+      "ZPP",
+      "TNY",
+      "CLO",
+      "CAC",
+      "GCH",
+      "GSV",
+      "LMM",
+      "CEN",
+      "HET",
+      "HMO",
+      "CAB",
+      "SON",
+      "MXL",
+      "TIJ"
+    ],
+    "major_point_count": 20,
+    "market_offer_count": 36,
+    "full_extent_offer_present": true
+  },
+  {
+    "id": "ei_odm_run_f69f9f93335d4dba",
+    "route_id": "ei_odm_route_tijuana_puruandiro",
+    "pattern_id": "ei_odm_route_tijuana_puruandiro_inbound",
+    "source_company_code": "007",
+    "source_template_id": "1110090",
+    "source_run_anchor_event": "TIJ_arrival_2026-11-11T04:35:00",
+    "fullest_template_endpoints": [
+      "PUR",
+      "TIJ"
+    ],
+    "ordered_known_codes": [
+      "PUR",
+      "ANM",
+      "LPI",
+      "GDL",
+      "GD1",
+      "TLI",
+      "ZPP",
       "TNY",
       "CLO",
       "MXL",
       "TIJ"
     ],
-    "major_point_count": 10,
-    "market_offer_count": 15,
+    "major_point_count": 11,
+    "market_offer_count": 18,
+    "full_extent_offer_present": true
+  },
+  {
+    "id": "ei_odm_run_2bce70beb3eb1b2f",
+    "route_id": "ei_odm_route_tijuana_puruandiro",
+    "pattern_id": "ei_odm_route_tijuana_puruandiro_inbound",
+    "source_company_code": "007",
+    "source_template_id": "1110090",
+    "source_run_anchor_event": "TIJ_arrival_2026-11-17T04:35:00",
+    "fullest_template_endpoints": [
+      "PUR",
+      "TIJ"
+    ],
+    "ordered_known_codes": [
+      "CAC",
+      "GCH",
+      "GSV",
+      "LMM",
+      "CEN",
+      "HET",
+      "HMO",
+      "CAB",
+      "SON",
+      "MXL",
+      "TIJ"
+    ],
+    "major_point_count": 11,
+    "market_offer_count": 18,
+    "full_extent_offer_present": false
+  },
+  {
+    "id": "ei_odm_run_0f865099c47a7183",
+    "route_id": "ei_odm_route_tijuana_puruandiro",
+    "pattern_id": "ei_odm_route_tijuana_puruandiro_inbound",
+    "source_company_code": "007",
+    "source_template_id": "1110090",
+    "source_run_anchor_event": "TIJ_arrival_2026-11-18T04:35:00",
+    "fullest_template_endpoints": [
+      "PUR",
+      "TIJ"
+    ],
+    "ordered_known_codes": [
+      "PUR",
+      "ANM",
+      "LPI",
+      "GDL",
+      "GD1",
+      "TLI",
+      "ZPP",
+      "TNY",
+      "CLO",
+      "MXL",
+      "TIJ"
+    ],
+    "major_point_count": 11,
+    "market_offer_count": 18,
     "full_extent_offer_present": true
   },
   {
@@ -1065,6 +1789,54 @@
     "source_company_code": "007",
     "source_template_id": "1110165",
     "source_run_anchor_event": "TIJ_departure_2026-11-08T21:00:00",
+    "fullest_template_endpoints": [
+      "TIJ",
+      "NOG"
+    ],
+    "ordered_known_codes": [
+      "TIJ",
+      "MXL",
+      "UAC",
+      "SON",
+      "CAB",
+      "ANA",
+      "NOG"
+    ],
+    "major_point_count": 7,
+    "market_offer_count": 11,
+    "full_extent_offer_present": true
+  },
+  {
+    "id": "ei_odm_run_be47357d5280c084",
+    "route_id": "ei_odm_route_tijuana_nogales",
+    "pattern_id": "ei_odm_route_tijuana_nogales_outbound",
+    "source_company_code": "007",
+    "source_template_id": "1110165",
+    "source_run_anchor_event": "TIJ_departure_2026-11-09T21:00:00",
+    "fullest_template_endpoints": [
+      "TIJ",
+      "NOG"
+    ],
+    "ordered_known_codes": [
+      "TIJ",
+      "MXL",
+      "UAC",
+      "SON",
+      "CAB",
+      "ANA",
+      "NOG"
+    ],
+    "major_point_count": 7,
+    "market_offer_count": 11,
+    "full_extent_offer_present": true
+  },
+  {
+    "id": "ei_odm_run_37cc5612d6f6a1eb",
+    "route_id": "ei_odm_route_tijuana_nogales",
+    "pattern_id": "ei_odm_route_tijuana_nogales_outbound",
+    "source_company_code": "007",
+    "source_template_id": "1110165",
+    "source_run_anchor_event": "TIJ_departure_2026-11-16T21:00:00",
     "fullest_template_endpoints": [
       "TIJ",
       "NOG"
@@ -1192,11 +1964,12 @@
       "HMO",
       "CAB",
       "SON",
+      "UAC",
       "MXL",
       "TIJ"
     ],
-    "major_point_count": 18,
-    "market_offer_count": 33,
+    "major_point_count": 19,
+    "market_offer_count": 35,
     "full_extent_offer_present": true
   },
   {
@@ -1212,17 +1985,110 @@
     ],
     "ordered_known_codes": [
       "MEX",
+      "TPZ",
       "GDL",
       "GD1",
       "TLI",
+      "ZPP",
+      "TNY",
+      "CLO",
+      "MZT",
+      "CAC",
+      "LMM",
+      "CEN",
+      "HET",
+      "HMO",
+      "CAB",
+      "SON",
+      "UAC",
+      "MXL",
+      "TIJ"
+    ],
+    "major_point_count": 19,
+    "market_offer_count": 35,
+    "full_extent_offer_present": true
+  },
+  {
+    "id": "ei_odm_run_42a97528405b2bd8",
+    "route_id": "ei_odm_route_tijuana_ciudad_de_mexico",
+    "pattern_id": "ei_odm_route_tijuana_ciudad_de_mexico_inbound",
+    "source_company_code": "007",
+    "source_template_id": "1110174",
+    "source_run_anchor_event": "TIJ_arrival_2026-11-11T01:20:00",
+    "fullest_template_endpoints": [
+      "MEX",
+      "TIJ"
+    ],
+    "ordered_known_codes": [
+      "MEX",
+      "TPZ",
+      "GDL",
+      "GD1",
+      "TLI",
+      "ZPP",
       "TNY",
       "CLO",
       "MZT",
       "MXL",
       "TIJ"
     ],
-    "major_point_count": 9,
-    "market_offer_count": 13,
+    "major_point_count": 11,
+    "market_offer_count": 18,
+    "full_extent_offer_present": true
+  },
+  {
+    "id": "ei_odm_run_5f547b7bf61e1477",
+    "route_id": "ei_odm_route_tijuana_ciudad_de_mexico",
+    "pattern_id": "ei_odm_route_tijuana_ciudad_de_mexico_inbound",
+    "source_company_code": "007",
+    "source_template_id": "1110174",
+    "source_run_anchor_event": "TIJ_arrival_2026-11-17T01:20:00",
+    "fullest_template_endpoints": [
+      "MEX",
+      "TIJ"
+    ],
+    "ordered_known_codes": [
+      "CAC",
+      "LMM",
+      "CEN",
+      "HET",
+      "HMO",
+      "CAB",
+      "SON",
+      "UAC",
+      "MXL",
+      "TIJ"
+    ],
+    "major_point_count": 10,
+    "market_offer_count": 17,
+    "full_extent_offer_present": false
+  },
+  {
+    "id": "ei_odm_run_7f958070bf3d79d3",
+    "route_id": "ei_odm_route_tijuana_ciudad_de_mexico",
+    "pattern_id": "ei_odm_route_tijuana_ciudad_de_mexico_inbound",
+    "source_company_code": "007",
+    "source_template_id": "1110174",
+    "source_run_anchor_event": "TIJ_arrival_2026-11-18T01:20:00",
+    "fullest_template_endpoints": [
+      "MEX",
+      "TIJ"
+    ],
+    "ordered_known_codes": [
+      "MEX",
+      "TPZ",
+      "GDL",
+      "GD1",
+      "TLI",
+      "ZPP",
+      "TNY",
+      "CLO",
+      "MZT",
+      "MXL",
+      "TIJ"
+    ],
+    "major_point_count": 11,
+    "market_offer_count": 18,
     "full_extent_offer_present": true
   },
   {
@@ -1306,6 +2172,80 @@
     "source_company_code": "007",
     "source_template_id": "1110175",
     "source_run_anchor_event": "TIJ_departure_2026-11-08T08:00:00",
+    "fullest_template_endpoints": [
+      "TIJ",
+      "MEX"
+    ],
+    "ordered_known_codes": [
+      "TIJ",
+      "MXL",
+      "SPC",
+      "UAC",
+      "SON",
+      "CAB",
+      "ANA",
+      "HET",
+      "HMO",
+      "GYM",
+      "CEN",
+      "LMM",
+      "CAC",
+      "MZT",
+      "TNY",
+      "CLO",
+      "ZPP",
+      "GD1",
+      "TPZ",
+      "MEX"
+    ],
+    "major_point_count": 20,
+    "market_offer_count": 52,
+    "full_extent_offer_present": true
+  },
+  {
+    "id": "ei_odm_run_af2353c05647a3e2",
+    "route_id": "ei_odm_route_tijuana_ciudad_de_mexico",
+    "pattern_id": "ei_odm_route_tijuana_ciudad_de_mexico_outbound",
+    "source_company_code": "007",
+    "source_template_id": "1110175",
+    "source_run_anchor_event": "TIJ_departure_2026-11-09T08:00:00",
+    "fullest_template_endpoints": [
+      "TIJ",
+      "MEX"
+    ],
+    "ordered_known_codes": [
+      "TIJ",
+      "MXL",
+      "SPC",
+      "UAC",
+      "SON",
+      "CAB",
+      "ANA",
+      "HET",
+      "HMO",
+      "GYM",
+      "CEN",
+      "LMM",
+      "CAC",
+      "MZT",
+      "TNY",
+      "CLO",
+      "ZPP",
+      "GD1",
+      "TPZ",
+      "MEX"
+    ],
+    "major_point_count": 20,
+    "market_offer_count": 52,
+    "full_extent_offer_present": true
+  },
+  {
+    "id": "ei_odm_run_8f62f94778f73871",
+    "route_id": "ei_odm_route_tijuana_ciudad_de_mexico",
+    "pattern_id": "ei_odm_route_tijuana_ciudad_de_mexico_outbound",
+    "source_company_code": "007",
+    "source_template_id": "1110175",
+    "source_run_anchor_event": "TIJ_departure_2026-11-16T08:00:00",
     "fullest_template_endpoints": [
       "TIJ",
       "MEX"
@@ -1447,11 +2387,12 @@
       "HMO",
       "CAB",
       "SON",
+      "UAC",
       "MXL",
       "TIJ"
     ],
-    "major_point_count": 10,
-    "market_offer_count": 17,
+    "major_point_count": 11,
+    "market_offer_count": 19,
     "full_extent_offer_present": false
   },
   {
@@ -1473,11 +2414,15 @@
       "LMM",
       "CEN",
       "HET",
+      "HMO",
+      "CAB",
+      "SON",
+      "UAC",
       "MXL",
       "TIJ"
     ],
-    "major_point_count": 9,
-    "market_offer_count": 14,
+    "major_point_count": 13,
+    "market_offer_count": 23,
     "full_extent_offer_present": true
   },
   {
@@ -1493,11 +2438,106 @@
     ],
     "ordered_known_codes": [
       "MEX",
+      "TPZ",
+      "MZT",
+      "CAC",
+      "LMM",
+      "CEN",
+      "HET",
       "MXL",
       "TIJ"
     ],
-    "major_point_count": 3,
-    "market_offer_count": 2,
+    "major_point_count": 9,
+    "market_offer_count": 14,
+    "full_extent_offer_present": true
+  },
+  {
+    "id": "ei_odm_run_55547b68f06d19c8",
+    "route_id": "ei_odm_route_tijuana_ciudad_de_mexico",
+    "pattern_id": "ei_odm_route_tijuana_ciudad_de_mexico_inbound",
+    "source_company_code": "007",
+    "source_template_id": "1110177",
+    "source_run_anchor_event": "TIJ_arrival_2026-11-11T12:15:00",
+    "fullest_template_endpoints": [
+      "MEX",
+      "TIJ"
+    ],
+    "ordered_known_codes": [
+      "MEX",
+      "TPZ",
+      "MXL",
+      "TIJ"
+    ],
+    "major_point_count": 4,
+    "market_offer_count": 4,
+    "full_extent_offer_present": true
+  },
+  {
+    "id": "ei_odm_run_4d97c44a6a44d6ea",
+    "route_id": "ei_odm_route_tijuana_ciudad_de_mexico",
+    "pattern_id": "ei_odm_route_tijuana_ciudad_de_mexico_inbound",
+    "source_company_code": "007",
+    "source_template_id": "1110177",
+    "source_run_anchor_event": "TIJ_arrival_2026-11-16T12:15:00",
+    "fullest_template_endpoints": [
+      "MEX",
+      "TIJ"
+    ],
+    "ordered_known_codes": [
+      "HMO",
+      "CAB",
+      "SON",
+      "UAC",
+      "MXL",
+      "TIJ"
+    ],
+    "major_point_count": 6,
+    "market_offer_count": 9,
+    "full_extent_offer_present": false
+  },
+  {
+    "id": "ei_odm_run_ec6c6ecad19a41b5",
+    "route_id": "ei_odm_route_tijuana_ciudad_de_mexico",
+    "pattern_id": "ei_odm_route_tijuana_ciudad_de_mexico_inbound",
+    "source_company_code": "007",
+    "source_template_id": "1110177",
+    "source_run_anchor_event": "TIJ_arrival_2026-11-17T12:15:00",
+    "fullest_template_endpoints": [
+      "MEX",
+      "TIJ"
+    ],
+    "ordered_known_codes": [
+      "MZT",
+      "CAC",
+      "LMM",
+      "CEN",
+      "HET",
+      "MXL",
+      "TIJ"
+    ],
+    "major_point_count": 7,
+    "market_offer_count": 10,
+    "full_extent_offer_present": false
+  },
+  {
+    "id": "ei_odm_run_f6c4e7d1bd90275b",
+    "route_id": "ei_odm_route_tijuana_ciudad_de_mexico",
+    "pattern_id": "ei_odm_route_tijuana_ciudad_de_mexico_inbound",
+    "source_company_code": "007",
+    "source_template_id": "1110177",
+    "source_run_anchor_event": "TIJ_arrival_2026-11-18T12:15:00",
+    "fullest_template_endpoints": [
+      "MEX",
+      "TIJ"
+    ],
+    "ordered_known_codes": [
+      "MEX",
+      "TPZ",
+      "MXL",
+      "TIJ"
+    ],
+    "major_point_count": 4,
+    "market_offer_count": 4,
     "full_extent_offer_present": true
   },
   {
@@ -1577,6 +2617,76 @@
     "source_company_code": "007",
     "source_template_id": "1110179",
     "source_run_anchor_event": "TIJ_departure_2026-11-08T20:00:00",
+    "fullest_template_endpoints": [
+      "TIJ",
+      "MEX"
+    ],
+    "ordered_known_codes": [
+      "TIJ",
+      "MXL",
+      "UAC",
+      "SON",
+      "CAB",
+      "HET",
+      "HMO",
+      "CEN",
+      "NAV",
+      "LMM",
+      "CAC",
+      "MZT",
+      "TNY",
+      "CLO",
+      "ZPP",
+      "GD1",
+      "TPZ",
+      "MEX"
+    ],
+    "major_point_count": 18,
+    "market_offer_count": 33,
+    "full_extent_offer_present": true
+  },
+  {
+    "id": "ei_odm_run_dd9afd94f98399e3",
+    "route_id": "ei_odm_route_tijuana_ciudad_de_mexico",
+    "pattern_id": "ei_odm_route_tijuana_ciudad_de_mexico_outbound",
+    "source_company_code": "007",
+    "source_template_id": "1110179",
+    "source_run_anchor_event": "TIJ_departure_2026-11-09T20:00:00",
+    "fullest_template_endpoints": [
+      "TIJ",
+      "MEX"
+    ],
+    "ordered_known_codes": [
+      "TIJ",
+      "MXL",
+      "UAC",
+      "SON",
+      "CAB",
+      "HET",
+      "HMO",
+      "CEN",
+      "NAV",
+      "LMM",
+      "CAC",
+      "MZT",
+      "TNY",
+      "CLO",
+      "ZPP",
+      "GD1",
+      "TPZ",
+      "MEX"
+    ],
+    "major_point_count": 18,
+    "market_offer_count": 33,
+    "full_extent_offer_present": true
+  },
+  {
+    "id": "ei_odm_run_6c44c3e42c0e6a63",
+    "route_id": "ei_odm_route_tijuana_ciudad_de_mexico",
+    "pattern_id": "ei_odm_route_tijuana_ciudad_de_mexico_outbound",
+    "source_company_code": "007",
+    "source_template_id": "1110179",
+    "source_run_anchor_event": "TIJ_departure_2026-11-16T20:00:00",
     "fullest_template_endpoints": [
       "TIJ",
       "MEX"
@@ -1719,11 +2829,12 @@
       "HMO",
       "CAB",
       "SON",
+      "UAC",
       "MXL",
       "TIJ"
     ],
-    "major_point_count": 11,
-    "market_offer_count": 19,
+    "major_point_count": 12,
+    "market_offer_count": 21,
     "full_extent_offer_present": false
   },
   {
@@ -1742,17 +2853,21 @@
       "TPZ",
       "GDL",
       "GD1",
+      "ZPP",
       "MZT",
       "CAC",
       "LMM",
       "CEN",
       "HET",
       "HMO",
+      "CAB",
+      "SON",
+      "UAC",
       "MXL",
       "TIJ"
     ],
-    "major_point_count": 12,
-    "market_offer_count": 20,
+    "major_point_count": 16,
+    "market_offer_count": 29,
     "full_extent_offer_present": true
   },
   {
@@ -1768,13 +2883,115 @@
     ],
     "ordered_known_codes": [
       "MEX",
+      "TPZ",
+      "GDL",
+      "GD1",
+      "ZPP",
+      "MZT",
+      "CAC",
+      "LMM",
+      "CEN",
+      "HET",
+      "HMO",
+      "MXL",
+      "TIJ"
+    ],
+    "major_point_count": 13,
+    "market_offer_count": 22,
+    "full_extent_offer_present": true
+  },
+  {
+    "id": "ei_odm_run_07730ec87f3f5a1c",
+    "route_id": "ei_odm_route_tijuana_ciudad_de_mexico",
+    "pattern_id": "ei_odm_route_tijuana_ciudad_de_mexico_inbound",
+    "source_company_code": "007",
+    "source_template_id": "1110181",
+    "source_run_anchor_event": "TIJ_arrival_2026-11-11T08:20:00",
+    "fullest_template_endpoints": [
+      "MEX",
+      "TIJ"
+    ],
+    "ordered_known_codes": [
+      "MEX",
+      "TPZ",
       "GDL",
       "GD1",
       "MXL",
       "TIJ"
     ],
+    "major_point_count": 6,
+    "market_offer_count": 8,
+    "full_extent_offer_present": true
+  },
+  {
+    "id": "ei_odm_run_7736bfca55df4894",
+    "route_id": "ei_odm_route_tijuana_ciudad_de_mexico",
+    "pattern_id": "ei_odm_route_tijuana_ciudad_de_mexico_inbound",
+    "source_company_code": "007",
+    "source_template_id": "1110181",
+    "source_run_anchor_event": "TIJ_arrival_2026-11-16T08:20:00",
+    "fullest_template_endpoints": [
+      "MEX",
+      "TIJ"
+    ],
+    "ordered_known_codes": [
+      "CAB",
+      "SON",
+      "UAC",
+      "MXL",
+      "TIJ"
+    ],
     "major_point_count": 5,
-    "market_offer_count": 6,
+    "market_offer_count": 7,
+    "full_extent_offer_present": false
+  },
+  {
+    "id": "ei_odm_run_f86d98893a726d63",
+    "route_id": "ei_odm_route_tijuana_ciudad_de_mexico",
+    "pattern_id": "ei_odm_route_tijuana_ciudad_de_mexico_inbound",
+    "source_company_code": "007",
+    "source_template_id": "1110181",
+    "source_run_anchor_event": "TIJ_arrival_2026-11-17T08:20:00",
+    "fullest_template_endpoints": [
+      "MEX",
+      "TIJ"
+    ],
+    "ordered_known_codes": [
+      "ZPP",
+      "MZT",
+      "CAC",
+      "LMM",
+      "CEN",
+      "HET",
+      "HMO",
+      "MXL",
+      "TIJ"
+    ],
+    "major_point_count": 9,
+    "market_offer_count": 14,
+    "full_extent_offer_present": false
+  },
+  {
+    "id": "ei_odm_run_37222805e8529d6b",
+    "route_id": "ei_odm_route_tijuana_ciudad_de_mexico",
+    "pattern_id": "ei_odm_route_tijuana_ciudad_de_mexico_inbound",
+    "source_company_code": "007",
+    "source_template_id": "1110181",
+    "source_run_anchor_event": "TIJ_arrival_2026-11-18T08:20:00",
+    "fullest_template_endpoints": [
+      "MEX",
+      "TIJ"
+    ],
+    "ordered_known_codes": [
+      "MEX",
+      "TPZ",
+      "GDL",
+      "GD1",
+      "MXL",
+      "TIJ"
+    ],
+    "major_point_count": 6,
+    "market_offer_count": 8,
     "full_extent_offer_present": true
   },
   {
@@ -1858,6 +3075,80 @@
     "source_company_code": "007",
     "source_template_id": "1110182",
     "source_run_anchor_event": "TIJ_departure_2026-11-08T17:00:00",
+    "fullest_template_endpoints": [
+      "TIJ",
+      "MEX"
+    ],
+    "ordered_known_codes": [
+      "TIJ",
+      "MXL",
+      "SPC",
+      "UAC",
+      "SON",
+      "CAB",
+      "HET",
+      "HMO",
+      "GYM",
+      "EML",
+      "CEN",
+      "LMM",
+      "CAC",
+      "MZT",
+      "TNY",
+      "CLO",
+      "ZPP",
+      "GD1",
+      "TPZ",
+      "MEX"
+    ],
+    "major_point_count": 20,
+    "market_offer_count": 52,
+    "full_extent_offer_present": true
+  },
+  {
+    "id": "ei_odm_run_66a503df3ec5f654",
+    "route_id": "ei_odm_route_tijuana_ciudad_de_mexico",
+    "pattern_id": "ei_odm_route_tijuana_ciudad_de_mexico_outbound",
+    "source_company_code": "007",
+    "source_template_id": "1110182",
+    "source_run_anchor_event": "TIJ_departure_2026-11-09T17:00:00",
+    "fullest_template_endpoints": [
+      "TIJ",
+      "MEX"
+    ],
+    "ordered_known_codes": [
+      "TIJ",
+      "MXL",
+      "SPC",
+      "UAC",
+      "SON",
+      "CAB",
+      "HET",
+      "HMO",
+      "GYM",
+      "EML",
+      "CEN",
+      "LMM",
+      "CAC",
+      "MZT",
+      "TNY",
+      "CLO",
+      "ZPP",
+      "GD1",
+      "TPZ",
+      "MEX"
+    ],
+    "major_point_count": 20,
+    "market_offer_count": 52,
+    "full_extent_offer_present": true
+  },
+  {
+    "id": "ei_odm_run_483210c32f262787",
+    "route_id": "ei_odm_route_tijuana_ciudad_de_mexico",
+    "pattern_id": "ei_odm_route_tijuana_ciudad_de_mexico_outbound",
+    "source_company_code": "007",
+    "source_template_id": "1110182",
+    "source_run_anchor_event": "TIJ_departure_2026-11-16T17:00:00",
     "fullest_template_endpoints": [
       "TIJ",
       "MEX"
@@ -2005,11 +3296,12 @@
       "HMO",
       "CAB",
       "SON",
+      "UAC",
       "MXL",
       "TIJ"
     ],
-    "major_point_count": 13,
-    "market_offer_count": 23,
+    "major_point_count": 14,
+    "market_offer_count": 25,
     "full_extent_offer_present": false
   },
   {
@@ -2038,11 +3330,13 @@
       "HET",
       "HMO",
       "CAB",
+      "SON",
+      "UAC",
       "MXL",
       "TIJ"
     ],
-    "major_point_count": 16,
-    "market_offer_count": 28,
+    "major_point_count": 18,
+    "market_offer_count": 33,
     "full_extent_offer_present": true
   },
   {
@@ -2058,13 +3352,120 @@
     ],
     "ordered_known_codes": [
       "MEX",
+      "TPZ",
+      "TNY",
+      "CLO",
+      "MZT",
+      "CAC",
+      "GCH",
+      "GSV",
+      "LMM",
+      "NAV",
+      "CEN",
+      "HET",
+      "HMO",
+      "CAB",
+      "MXL",
+      "TIJ"
+    ],
+    "major_point_count": 16,
+    "market_offer_count": 28,
+    "full_extent_offer_present": true
+  },
+  {
+    "id": "ei_odm_run_4dcbfc363d9f8bc9",
+    "route_id": "ei_odm_route_tijuana_ciudad_de_mexico",
+    "pattern_id": "ei_odm_route_tijuana_ciudad_de_mexico_inbound",
+    "source_company_code": "007",
+    "source_template_id": "1110185",
+    "source_run_anchor_event": "TIJ_arrival_2026-11-11T07:05:00",
+    "fullest_template_endpoints": [
+      "MEX",
+      "TIJ"
+    ],
+    "ordered_known_codes": [
+      "MEX",
+      "TPZ",
       "TNY",
       "CLO",
       "MXL",
       "TIJ"
     ],
-    "major_point_count": 5,
+    "major_point_count": 6,
+    "market_offer_count": 8,
+    "full_extent_offer_present": true
+  },
+  {
+    "id": "ei_odm_run_1f7f1550040c00f8",
+    "route_id": "ei_odm_route_tijuana_ciudad_de_mexico",
+    "pattern_id": "ei_odm_route_tijuana_ciudad_de_mexico_inbound",
+    "source_company_code": "007",
+    "source_template_id": "1110185",
+    "source_run_anchor_event": "TIJ_arrival_2026-11-16T07:05:00",
+    "fullest_template_endpoints": [
+      "MEX",
+      "TIJ"
+    ],
+    "ordered_known_codes": [
+      "SON",
+      "UAC",
+      "MXL",
+      "TIJ"
+    ],
+    "major_point_count": 4,
     "market_offer_count": 5,
+    "full_extent_offer_present": false
+  },
+  {
+    "id": "ei_odm_run_0711126c8016f461",
+    "route_id": "ei_odm_route_tijuana_ciudad_de_mexico",
+    "pattern_id": "ei_odm_route_tijuana_ciudad_de_mexico_inbound",
+    "source_company_code": "007",
+    "source_template_id": "1110185",
+    "source_run_anchor_event": "TIJ_arrival_2026-11-17T07:05:00",
+    "fullest_template_endpoints": [
+      "MEX",
+      "TIJ"
+    ],
+    "ordered_known_codes": [
+      "MZT",
+      "CAC",
+      "GCH",
+      "GSV",
+      "LMM",
+      "NAV",
+      "CEN",
+      "HET",
+      "HMO",
+      "CAB",
+      "MXL",
+      "TIJ"
+    ],
+    "major_point_count": 12,
+    "market_offer_count": 20,
+    "full_extent_offer_present": false
+  },
+  {
+    "id": "ei_odm_run_1a30a45c56001b08",
+    "route_id": "ei_odm_route_tijuana_ciudad_de_mexico",
+    "pattern_id": "ei_odm_route_tijuana_ciudad_de_mexico_inbound",
+    "source_company_code": "007",
+    "source_template_id": "1110185",
+    "source_run_anchor_event": "TIJ_arrival_2026-11-18T07:05:00",
+    "fullest_template_endpoints": [
+      "MEX",
+      "TIJ"
+    ],
+    "ordered_known_codes": [
+      "MEX",
+      "TPZ",
+      "TNY",
+      "CLO",
+      "MXL",
+      "TIJ"
+    ],
+    "major_point_count": 6,
+    "market_offer_count": 8,
     "full_extent_offer_present": true
   },
   {
@@ -2136,6 +3537,68 @@
     "source_company_code": "007",
     "source_template_id": "1110187",
     "source_run_anchor_event": "TIJ_departure_2026-11-08T14:00:00",
+    "fullest_template_endpoints": [
+      "TIJ",
+      "MEX"
+    ],
+    "ordered_known_codes": [
+      "TIJ",
+      "MXL",
+      "SPC",
+      "UAC",
+      "SON",
+      "CAB",
+      "HET",
+      "HMO",
+      "CEN",
+      "LMM",
+      "CAC",
+      "MZT",
+      "TPZ",
+      "MEX"
+    ],
+    "major_point_count": 14,
+    "market_offer_count": 35,
+    "full_extent_offer_present": true
+  },
+  {
+    "id": "ei_odm_run_2c5c71b5603e5f50",
+    "route_id": "ei_odm_route_tijuana_ciudad_de_mexico",
+    "pattern_id": "ei_odm_route_tijuana_ciudad_de_mexico_outbound",
+    "source_company_code": "007",
+    "source_template_id": "1110187",
+    "source_run_anchor_event": "TIJ_departure_2026-11-09T14:00:00",
+    "fullest_template_endpoints": [
+      "TIJ",
+      "MEX"
+    ],
+    "ordered_known_codes": [
+      "TIJ",
+      "MXL",
+      "SPC",
+      "UAC",
+      "SON",
+      "CAB",
+      "HET",
+      "HMO",
+      "CEN",
+      "LMM",
+      "CAC",
+      "MZT",
+      "TPZ",
+      "MEX"
+    ],
+    "major_point_count": 14,
+    "market_offer_count": 35,
+    "full_extent_offer_present": true
+  },
+  {
+    "id": "ei_odm_run_18aa84fe1edbc93c",
+    "route_id": "ei_odm_route_tijuana_ciudad_de_mexico",
+    "pattern_id": "ei_odm_route_tijuana_ciudad_de_mexico_outbound",
+    "source_company_code": "007",
+    "source_template_id": "1110187",
+    "source_run_anchor_event": "TIJ_departure_2026-11-16T14:00:00",
     "fullest_template_endpoints": [
       "TIJ",
       "MEX"
@@ -2241,6 +3704,80 @@
     "source_company_code": "007",
     "source_template_id": "1110192",
     "source_run_anchor_event": "TIJ_departure_2026-11-08T11:00:00",
+    "fullest_template_endpoints": [
+      "TIJ",
+      "MEX"
+    ],
+    "ordered_known_codes": [
+      "TIJ",
+      "MXL",
+      "SPC",
+      "UAC",
+      "SON",
+      "CAB",
+      "ANA",
+      "HET",
+      "HMO",
+      "CEN",
+      "LMM",
+      "GSV",
+      "CAC",
+      "MZT",
+      "TNY",
+      "CLO",
+      "ZPP",
+      "GD1",
+      "TPZ",
+      "MEX"
+    ],
+    "major_point_count": 20,
+    "market_offer_count": 52,
+    "full_extent_offer_present": true
+  },
+  {
+    "id": "ei_odm_run_b3a57092e20dd30b",
+    "route_id": "ei_odm_route_tijuana_ciudad_de_mexico",
+    "pattern_id": "ei_odm_route_tijuana_ciudad_de_mexico_outbound",
+    "source_company_code": "007",
+    "source_template_id": "1110192",
+    "source_run_anchor_event": "TIJ_departure_2026-11-09T11:00:00",
+    "fullest_template_endpoints": [
+      "TIJ",
+      "MEX"
+    ],
+    "ordered_known_codes": [
+      "TIJ",
+      "MXL",
+      "SPC",
+      "UAC",
+      "SON",
+      "CAB",
+      "ANA",
+      "HET",
+      "HMO",
+      "CEN",
+      "LMM",
+      "GSV",
+      "CAC",
+      "MZT",
+      "TNY",
+      "CLO",
+      "ZPP",
+      "GD1",
+      "TPZ",
+      "MEX"
+    ],
+    "major_point_count": 20,
+    "market_offer_count": 52,
+    "full_extent_offer_present": true
+  },
+  {
+    "id": "ei_odm_run_cb116f7eecb83dbc",
+    "route_id": "ei_odm_route_tijuana_ciudad_de_mexico",
+    "pattern_id": "ei_odm_route_tijuana_ciudad_de_mexico_outbound",
+    "source_company_code": "007",
+    "source_template_id": "1110192",
+    "source_run_anchor_event": "TIJ_departure_2026-11-16T11:00:00",
     "fullest_template_endpoints": [
       "TIJ",
       "MEX"
@@ -2388,11 +3925,12 @@
       "HMO",
       "CAB",
       "SON",
+      "UAC",
       "MXL",
       "TIJ"
     ],
-    "major_point_count": 13,
-    "market_offer_count": 23,
+    "major_point_count": 14,
+    "market_offer_count": 25,
     "full_extent_offer_present": false
   },
   {
@@ -2408,6 +3946,109 @@
     ],
     "ordered_known_codes": [
       "MEX",
+      "TPZ",
+      "TNY",
+      "CLO",
+      "MZT",
+      "CAC",
+      "LMM",
+      "CEN",
+      "HET",
+      "HMO",
+      "CAB",
+      "SON",
+      "UAC",
+      "MXL",
+      "TIJ"
+    ],
+    "major_point_count": 15,
+    "market_offer_count": 27,
+    "full_extent_offer_present": true
+  },
+  {
+    "id": "ei_odm_run_1c11781a6592327c",
+    "route_id": "ei_odm_route_tijuana_ciudad_de_mexico",
+    "pattern_id": "ei_odm_route_tijuana_ciudad_de_mexico_inbound",
+    "source_company_code": "007",
+    "source_template_id": "1110193",
+    "source_run_anchor_event": "TIJ_arrival_2026-11-10T15:50:00",
+    "fullest_template_endpoints": [
+      "MEX",
+      "TIJ"
+    ],
+    "ordered_known_codes": [
+      "MEX",
+      "TPZ",
+      "TNY",
+      "CLO",
+      "MZT",
+      "CAC",
+      "LMM",
+      "CEN",
+      "MXL",
+      "TIJ"
+    ],
+    "major_point_count": 10,
+    "market_offer_count": 16,
+    "full_extent_offer_present": true
+  },
+  {
+    "id": "ei_odm_run_6b2863656739dfb9",
+    "route_id": "ei_odm_route_tijuana_ciudad_de_mexico",
+    "pattern_id": "ei_odm_route_tijuana_ciudad_de_mexico_inbound",
+    "source_company_code": "007",
+    "source_template_id": "1110193",
+    "source_run_anchor_event": "TIJ_arrival_2026-11-11T15:50:00",
+    "fullest_template_endpoints": [
+      "MEX",
+      "TIJ"
+    ],
+    "ordered_known_codes": [
+      "MEX",
+      "MXL",
+      "TIJ"
+    ],
+    "major_point_count": 3,
+    "market_offer_count": 2,
+    "full_extent_offer_present": true
+  },
+  {
+    "id": "ei_odm_run_97465561c9c244db",
+    "route_id": "ei_odm_route_tijuana_ciudad_de_mexico",
+    "pattern_id": "ei_odm_route_tijuana_ciudad_de_mexico_inbound",
+    "source_company_code": "007",
+    "source_template_id": "1110193",
+    "source_run_anchor_event": "TIJ_arrival_2026-11-16T15:50:00",
+    "fullest_template_endpoints": [
+      "MEX",
+      "TIJ"
+    ],
+    "ordered_known_codes": [
+      "HET",
+      "HMO",
+      "CAB",
+      "SON",
+      "UAC",
+      "MXL",
+      "TIJ"
+    ],
+    "major_point_count": 7,
+    "market_offer_count": 11,
+    "full_extent_offer_present": false
+  },
+  {
+    "id": "ei_odm_run_6a568c5b242ef5cf",
+    "route_id": "ei_odm_route_tijuana_ciudad_de_mexico",
+    "pattern_id": "ei_odm_route_tijuana_ciudad_de_mexico_inbound",
+    "source_company_code": "007",
+    "source_template_id": "1110193",
+    "source_run_anchor_event": "TIJ_arrival_2026-11-17T15:50:00",
+    "fullest_template_endpoints": [
+      "MEX",
+      "TIJ"
+    ],
+    "ordered_known_codes": [
+      "TPZ",
       "TNY",
       "CLO",
       "MZT",
@@ -2418,16 +4059,16 @@
       "TIJ"
     ],
     "major_point_count": 9,
-    "market_offer_count": 13,
-    "full_extent_offer_present": true
+    "market_offer_count": 14,
+    "full_extent_offer_present": false
   },
   {
-    "id": "ei_odm_run_1c11781a6592327c",
+    "id": "ei_odm_run_31723631ac44bb19",
     "route_id": "ei_odm_route_tijuana_ciudad_de_mexico",
     "pattern_id": "ei_odm_route_tijuana_ciudad_de_mexico_inbound",
     "source_company_code": "007",
     "source_template_id": "1110193",
-    "source_run_anchor_event": "TIJ_arrival_2026-11-10T15:50:00",
+    "source_run_anchor_event": "TIJ_arrival_2026-11-18T15:50:00",
     "fullest_template_endpoints": [
       "MEX",
       "TIJ"
@@ -2569,11 +4210,12 @@
       "HMO",
       "CAB",
       "SON",
+      "UAC",
       "MXL",
       "TIJ"
     ],
-    "major_point_count": 18,
-    "market_offer_count": 33,
+    "major_point_count": 19,
+    "market_offer_count": 35,
     "full_extent_offer_present": false
   },
   {
@@ -2592,6 +4234,7 @@
       "TPZ",
       "GDL",
       "GD1",
+      "ZPP",
       "TNY",
       "CLO",
       "MZT",
@@ -2601,11 +4244,16 @@
       "LMM",
       "NAV",
       "CEN",
+      "HET",
+      "HMO",
+      "CAB",
+      "SON",
+      "UAC",
       "MXL",
       "TIJ"
     ],
-    "major_point_count": 15,
-    "market_offer_count": 25,
+    "major_point_count": 21,
+    "market_offer_count": 39,
     "full_extent_offer_present": true
   },
   {
@@ -2621,11 +4269,121 @@
     ],
     "ordered_known_codes": [
       "MEX",
+      "TPZ",
+      "GDL",
+      "GD1",
+      "ZPP",
+      "TNY",
+      "CLO",
+      "MZT",
+      "CAC",
+      "GCH",
+      "GSV",
+      "LMM",
+      "NAV",
+      "CEN",
       "MXL",
       "TIJ"
     ],
-    "major_point_count": 3,
-    "market_offer_count": 2,
+    "major_point_count": 16,
+    "market_offer_count": 28,
+    "full_extent_offer_present": true
+  },
+  {
+    "id": "ei_odm_run_00fa70b22f1dc998",
+    "route_id": "ei_odm_route_tijuana_ciudad_de_mexico",
+    "pattern_id": "ei_odm_route_tijuana_ciudad_de_mexico_inbound",
+    "source_company_code": "007",
+    "source_template_id": "1110195",
+    "source_run_anchor_event": "TIJ_arrival_2026-11-11T13:15:00",
+    "fullest_template_endpoints": [
+      "MEX",
+      "TIJ"
+    ],
+    "ordered_known_codes": [
+      "MEX",
+      "TPZ",
+      "MXL",
+      "TIJ"
+    ],
+    "major_point_count": 4,
+    "market_offer_count": 4,
+    "full_extent_offer_present": true
+  },
+  {
+    "id": "ei_odm_run_7f17e2bac99c2636",
+    "route_id": "ei_odm_route_tijuana_ciudad_de_mexico",
+    "pattern_id": "ei_odm_route_tijuana_ciudad_de_mexico_inbound",
+    "source_company_code": "007",
+    "source_template_id": "1110195",
+    "source_run_anchor_event": "TIJ_arrival_2026-11-16T13:15:00",
+    "fullest_template_endpoints": [
+      "MEX",
+      "TIJ"
+    ],
+    "ordered_known_codes": [
+      "HET",
+      "HMO",
+      "CAB",
+      "SON",
+      "UAC",
+      "MXL",
+      "TIJ"
+    ],
+    "major_point_count": 7,
+    "market_offer_count": 11,
+    "full_extent_offer_present": false
+  },
+  {
+    "id": "ei_odm_run_57cdd5b5e80710a9",
+    "route_id": "ei_odm_route_tijuana_ciudad_de_mexico",
+    "pattern_id": "ei_odm_route_tijuana_ciudad_de_mexico_inbound",
+    "source_company_code": "007",
+    "source_template_id": "1110195",
+    "source_run_anchor_event": "TIJ_arrival_2026-11-17T13:15:00",
+    "fullest_template_endpoints": [
+      "MEX",
+      "TIJ"
+    ],
+    "ordered_known_codes": [
+      "GDL",
+      "GD1",
+      "ZPP",
+      "TNY",
+      "CLO",
+      "MZT",
+      "CAC",
+      "GCH",
+      "GSV",
+      "LMM",
+      "NAV",
+      "CEN",
+      "MXL",
+      "TIJ"
+    ],
+    "major_point_count": 14,
+    "market_offer_count": 24,
+    "full_extent_offer_present": false
+  },
+  {
+    "id": "ei_odm_run_bae2e9ca5f3eeeb6",
+    "route_id": "ei_odm_route_tijuana_ciudad_de_mexico",
+    "pattern_id": "ei_odm_route_tijuana_ciudad_de_mexico_inbound",
+    "source_company_code": "007",
+    "source_template_id": "1110195",
+    "source_run_anchor_event": "TIJ_arrival_2026-11-18T13:15:00",
+    "fullest_template_endpoints": [
+      "MEX",
+      "TIJ"
+    ],
+    "ordered_known_codes": [
+      "MEX",
+      "TPZ",
+      "MXL",
+      "TIJ"
+    ],
+    "major_point_count": 4,
+    "market_offer_count": 4,
     "full_extent_offer_present": true
   },
   {
@@ -2673,6 +4431,44 @@
     "source_company_code": "007",
     "source_template_id": "1110196",
     "source_run_anchor_event": "MXL_departure_2026-11-07T02:40:00",
+    "fullest_template_endpoints": [
+      "TIJ",
+      "MEX"
+    ],
+    "ordered_known_codes": [
+      "MXL",
+      "UAC",
+      "SON",
+      "CAB",
+      "ANA",
+      "HET",
+      "HMO",
+      "GYM",
+      "EML",
+      "CEN",
+      "NAV",
+      "LMM",
+      "GSV",
+      "CAC",
+      "MZT",
+      "TNY",
+      "CLO",
+      "ZPP",
+      "GD1",
+      "TPZ",
+      "MEX"
+    ],
+    "major_point_count": 21,
+    "market_offer_count": 20,
+    "full_extent_offer_present": false
+  },
+  {
+    "id": "ei_odm_run_d8e027ff8cf4ce60",
+    "route_id": "ei_odm_route_tijuana_ciudad_de_mexico",
+    "pattern_id": "ei_odm_route_tijuana_ciudad_de_mexico_outbound",
+    "source_company_code": "007",
+    "source_template_id": "1110196",
+    "source_run_anchor_event": "MXL_departure_2026-11-16T02:40:00",
     "fullest_template_endpoints": [
       "TIJ",
       "MEX"
@@ -2818,6 +4614,84 @@
       "MEX"
     ],
     "major_point_count": 22,
+    "market_offer_count": 41,
+    "full_extent_offer_present": true
+  },
+  {
+    "id": "ei_odm_run_db9900f60a195a88",
+    "route_id": "ei_odm_route_tijuana_ciudad_de_mexico",
+    "pattern_id": "ei_odm_route_tijuana_ciudad_de_mexico_outbound",
+    "source_company_code": "007",
+    "source_template_id": "1110196",
+    "source_run_anchor_event": "TIJ_departure_2026-11-09T23:59:00",
+    "fullest_template_endpoints": [
+      "TIJ",
+      "MEX"
+    ],
+    "ordered_known_codes": [
+      "TIJ",
+      "MXL",
+      "UAC",
+      "SON",
+      "CAB",
+      "ANA",
+      "HET",
+      "HMO",
+      "GYM",
+      "EML",
+      "CEN",
+      "NAV",
+      "LMM",
+      "GSV",
+      "CAC",
+      "MZT",
+      "TNY",
+      "CLO",
+      "ZPP",
+      "GD1",
+      "TPZ",
+      "MEX"
+    ],
+    "major_point_count": 22,
+    "market_offer_count": 21,
+    "full_extent_offer_present": true
+  },
+  {
+    "id": "ei_odm_run_c2d24a7be0c0409c",
+    "route_id": "ei_odm_route_tijuana_ciudad_de_mexico",
+    "pattern_id": "ei_odm_route_tijuana_ciudad_de_mexico_outbound",
+    "source_company_code": "007",
+    "source_template_id": "1110196",
+    "source_run_anchor_event": "TIJ_departure_2026-11-16T23:59:00",
+    "fullest_template_endpoints": [
+      "TIJ",
+      "MEX"
+    ],
+    "ordered_known_codes": [
+      "TIJ",
+      "MXL",
+      "UAC",
+      "SON",
+      "CAB",
+      "ANA",
+      "HET",
+      "HMO",
+      "GYM",
+      "EML",
+      "CEN",
+      "NAV",
+      "LMM",
+      "GSV",
+      "CAC",
+      "MZT",
+      "TNY",
+      "CLO",
+      "ZPP",
+      "GD1",
+      "TPZ",
+      "MEX"
+    ],
+    "major_point_count": 22,
     "market_offer_count": 21,
     "full_extent_offer_present": true
   },
@@ -2900,11 +4774,12 @@
       "ANA",
       "CAB",
       "SON",
+      "UAC",
       "MXL",
       "TIJ"
     ],
-    "major_point_count": 6,
-    "market_offer_count": 9,
+    "major_point_count": 7,
+    "market_offer_count": 11,
     "full_extent_offer_present": true
   },
   {
@@ -2914,6 +4789,73 @@
     "source_company_code": "007",
     "source_template_id": "1114239",
     "source_run_anchor_event": "TIJ_arrival_2026-11-09T04:50:00",
+    "fullest_template_endpoints": [
+      "NOG",
+      "TIJ"
+    ],
+    "ordered_known_codes": [
+      "NOG",
+      "ANA",
+      "CAB",
+      "SON",
+      "UAC",
+      "MXL",
+      "TIJ"
+    ],
+    "major_point_count": 7,
+    "market_offer_count": 11,
+    "full_extent_offer_present": true
+  },
+  {
+    "id": "ei_odm_run_9489c1a58f75d946",
+    "route_id": "ei_odm_route_tijuana_nogales",
+    "pattern_id": "ei_odm_route_tijuana_nogales_inbound",
+    "source_company_code": "007",
+    "source_template_id": "1114239",
+    "source_run_anchor_event": "TIJ_arrival_2026-11-10T04:50:00",
+    "fullest_template_endpoints": [
+      "NOG",
+      "TIJ"
+    ],
+    "ordered_known_codes": [
+      "NOG",
+      "ANA",
+      "CAB",
+      "SON",
+      "MXL",
+      "TIJ"
+    ],
+    "major_point_count": 6,
+    "market_offer_count": 8,
+    "full_extent_offer_present": true
+  },
+  {
+    "id": "ei_odm_run_90520b36b7b90ca1",
+    "route_id": "ei_odm_route_tijuana_nogales",
+    "pattern_id": "ei_odm_route_tijuana_nogales_inbound",
+    "source_company_code": "007",
+    "source_template_id": "1114239",
+    "source_run_anchor_event": "TIJ_arrival_2026-11-16T04:50:00",
+    "fullest_template_endpoints": [
+      "NOG",
+      "TIJ"
+    ],
+    "ordered_known_codes": [
+      "UAC",
+      "MXL",
+      "TIJ"
+    ],
+    "major_point_count": 3,
+    "market_offer_count": 3,
+    "full_extent_offer_present": false
+  },
+  {
+    "id": "ei_odm_run_ac63e274124377f2",
+    "route_id": "ei_odm_route_tijuana_nogales",
+    "pattern_id": "ei_odm_route_tijuana_nogales_inbound",
+    "source_company_code": "007",
+    "source_template_id": "1114239",
+    "source_run_anchor_event": "TIJ_arrival_2026-11-17T04:50:00",
     "fullest_template_endpoints": [
       "NOG",
       "TIJ"
@@ -3000,6 +4942,52 @@
     "full_extent_offer_present": true
   },
   {
+    "id": "ei_odm_run_c11c196adf6065ab",
+    "route_id": "ei_odm_route_tijuana_nogales",
+    "pattern_id": "ei_odm_route_tijuana_nogales_outbound",
+    "source_company_code": "007",
+    "source_template_id": "1114242",
+    "source_run_anchor_event": "TIJ_departure_2026-11-09T17:30:00",
+    "fullest_template_endpoints": [
+      "TIJ",
+      "NOG"
+    ],
+    "ordered_known_codes": [
+      "TIJ",
+      "MXL",
+      "SPC",
+      "UAC",
+      "SON",
+      "NOG"
+    ],
+    "major_point_count": 6,
+    "market_offer_count": 11,
+    "full_extent_offer_present": true
+  },
+  {
+    "id": "ei_odm_run_6cb74b23b7a4474d",
+    "route_id": "ei_odm_route_tijuana_nogales",
+    "pattern_id": "ei_odm_route_tijuana_nogales_outbound",
+    "source_company_code": "007",
+    "source_template_id": "1114242",
+    "source_run_anchor_event": "TIJ_departure_2026-11-16T17:30:00",
+    "fullest_template_endpoints": [
+      "TIJ",
+      "NOG"
+    ],
+    "ordered_known_codes": [
+      "TIJ",
+      "MXL",
+      "SPC",
+      "UAC",
+      "SON",
+      "NOG"
+    ],
+    "major_point_count": 6,
+    "market_offer_count": 11,
+    "full_extent_offer_present": true
+  },
+  {
     "id": "ei_odm_run_f3ee70dcb085d656",
     "route_id": "ei_odm_route_tijuana_caborca",
     "pattern_id": "ei_odm_route_tijuana_caborca_outbound",
@@ -3052,6 +5040,52 @@
     "source_company_code": "007",
     "source_template_id": "1114386",
     "source_run_anchor_event": "TIJ_departure_2026-11-08T06:00:00",
+    "fullest_template_endpoints": [
+      "TIJ",
+      "CAB"
+    ],
+    "ordered_known_codes": [
+      "TIJ",
+      "MXL",
+      "SPC",
+      "UAC",
+      "SON",
+      "CAB"
+    ],
+    "major_point_count": 6,
+    "market_offer_count": 11,
+    "full_extent_offer_present": true
+  },
+  {
+    "id": "ei_odm_run_fe8479c7e71a5856",
+    "route_id": "ei_odm_route_tijuana_caborca",
+    "pattern_id": "ei_odm_route_tijuana_caborca_outbound",
+    "source_company_code": "007",
+    "source_template_id": "1114386",
+    "source_run_anchor_event": "TIJ_departure_2026-11-09T06:00:00",
+    "fullest_template_endpoints": [
+      "TIJ",
+      "CAB"
+    ],
+    "ordered_known_codes": [
+      "TIJ",
+      "MXL",
+      "SPC",
+      "UAC",
+      "SON",
+      "CAB"
+    ],
+    "major_point_count": 6,
+    "market_offer_count": 11,
+    "full_extent_offer_present": true
+  },
+  {
+    "id": "ei_odm_run_fbfa9e434bfcc20f",
+    "route_id": "ei_odm_route_tijuana_caborca",
+    "pattern_id": "ei_odm_route_tijuana_caborca_outbound",
+    "source_company_code": "007",
+    "source_template_id": "1114386",
+    "source_run_anchor_event": "TIJ_departure_2026-11-16T06:00:00",
     "fullest_template_endpoints": [
       "TIJ",
       "CAB"
@@ -3126,11 +5160,56 @@
     "ordered_known_codes": [
       "CAB",
       "SON",
+      "UAC",
       "MXL",
       "TIJ"
     ],
-    "major_point_count": 4,
-    "market_offer_count": 5,
+    "major_point_count": 5,
+    "market_offer_count": 7,
+    "full_extent_offer_present": true
+  },
+  {
+    "id": "ei_odm_run_e07d1f81edf4a1c1",
+    "route_id": "ei_odm_route_tijuana_caborca",
+    "pattern_id": "ei_odm_route_tijuana_caborca_inbound",
+    "source_company_code": "007",
+    "source_template_id": "1114387",
+    "source_run_anchor_event": "TIJ_arrival_2026-11-09T23:30:00",
+    "fullest_template_endpoints": [
+      "CAB",
+      "TIJ"
+    ],
+    "ordered_known_codes": [
+      "CAB",
+      "SON",
+      "UAC",
+      "MXL",
+      "TIJ"
+    ],
+    "major_point_count": 5,
+    "market_offer_count": 7,
+    "full_extent_offer_present": true
+  },
+  {
+    "id": "ei_odm_run_b702340e164c7638",
+    "route_id": "ei_odm_route_tijuana_caborca",
+    "pattern_id": "ei_odm_route_tijuana_caborca_inbound",
+    "source_company_code": "007",
+    "source_template_id": "1114387",
+    "source_run_anchor_event": "TIJ_arrival_2026-11-16T23:30:00",
+    "fullest_template_endpoints": [
+      "CAB",
+      "TIJ"
+    ],
+    "ordered_known_codes": [
+      "CAB",
+      "SON",
+      "UAC",
+      "MXL",
+      "TIJ"
+    ],
+    "major_point_count": 5,
+    "market_offer_count": 7,
     "full_extent_offer_present": true
   },
   {
@@ -3186,6 +5265,52 @@
     "source_company_code": "007",
     "source_template_id": "1114406",
     "source_run_anchor_event": "TIJ_departure_2026-11-08T09:30:00",
+    "fullest_template_endpoints": [
+      "TIJ",
+      "CAB"
+    ],
+    "ordered_known_codes": [
+      "TIJ",
+      "MXL",
+      "SPC",
+      "UAC",
+      "SON",
+      "CAB"
+    ],
+    "major_point_count": 6,
+    "market_offer_count": 11,
+    "full_extent_offer_present": true
+  },
+  {
+    "id": "ei_odm_run_02414be310ef5707",
+    "route_id": "ei_odm_route_tijuana_caborca",
+    "pattern_id": "ei_odm_route_tijuana_caborca_outbound",
+    "source_company_code": "007",
+    "source_template_id": "1114406",
+    "source_run_anchor_event": "TIJ_departure_2026-11-09T09:30:00",
+    "fullest_template_endpoints": [
+      "TIJ",
+      "CAB"
+    ],
+    "ordered_known_codes": [
+      "TIJ",
+      "MXL",
+      "SPC",
+      "UAC",
+      "SON",
+      "CAB"
+    ],
+    "major_point_count": 6,
+    "market_offer_count": 11,
+    "full_extent_offer_present": true
+  },
+  {
+    "id": "ei_odm_run_1de338e320c106ca",
+    "route_id": "ei_odm_route_tijuana_caborca",
+    "pattern_id": "ei_odm_route_tijuana_caborca_outbound",
+    "source_company_code": "007",
+    "source_template_id": "1114406",
+    "source_run_anchor_event": "TIJ_departure_2026-11-16T09:30:00",
     "fullest_template_endpoints": [
       "TIJ",
       "CAB"
@@ -3281,11 +5406,12 @@
       "NOG",
       "CAB",
       "SON",
+      "UAC",
       "MXL",
       "TIJ"
     ],
-    "major_point_count": 5,
-    "market_offer_count": 7,
+    "major_point_count": 6,
+    "market_offer_count": 9,
     "full_extent_offer_present": true
   },
   {
@@ -3295,6 +5421,71 @@
     "source_company_code": "007",
     "source_template_id": "1116320",
     "source_run_anchor_event": "TIJ_arrival_2026-11-09T07:50:00",
+    "fullest_template_endpoints": [
+      "NOG",
+      "TIJ"
+    ],
+    "ordered_known_codes": [
+      "NOG",
+      "CAB",
+      "SON",
+      "UAC",
+      "MXL",
+      "TIJ"
+    ],
+    "major_point_count": 6,
+    "market_offer_count": 9,
+    "full_extent_offer_present": true
+  },
+  {
+    "id": "ei_odm_run_e82c5c0ee095a22e",
+    "route_id": "ei_odm_route_tijuana_nogales",
+    "pattern_id": "ei_odm_route_tijuana_nogales_inbound",
+    "source_company_code": "007",
+    "source_template_id": "1116320",
+    "source_run_anchor_event": "TIJ_arrival_2026-11-10T07:50:00",
+    "fullest_template_endpoints": [
+      "NOG",
+      "TIJ"
+    ],
+    "ordered_known_codes": [
+      "NOG",
+      "MXL",
+      "TIJ"
+    ],
+    "major_point_count": 3,
+    "market_offer_count": 2,
+    "full_extent_offer_present": true
+  },
+  {
+    "id": "ei_odm_run_9a977daf5ec64b8d",
+    "route_id": "ei_odm_route_tijuana_nogales",
+    "pattern_id": "ei_odm_route_tijuana_nogales_inbound",
+    "source_company_code": "007",
+    "source_template_id": "1116320",
+    "source_run_anchor_event": "TIJ_arrival_2026-11-16T07:50:00",
+    "fullest_template_endpoints": [
+      "NOG",
+      "TIJ"
+    ],
+    "ordered_known_codes": [
+      "CAB",
+      "SON",
+      "UAC",
+      "MXL",
+      "TIJ"
+    ],
+    "major_point_count": 5,
+    "market_offer_count": 7,
+    "full_extent_offer_present": false
+  },
+  {
+    "id": "ei_odm_run_cc50956a8607de08",
+    "route_id": "ei_odm_route_tijuana_nogales",
+    "pattern_id": "ei_odm_route_tijuana_nogales_inbound",
+    "source_company_code": "007",
+    "source_template_id": "1116320",
+    "source_run_anchor_event": "TIJ_arrival_2026-11-17T07:50:00",
     "fullest_template_endpoints": [
       "NOG",
       "TIJ"
@@ -3395,11 +5586,12 @@
       "HMO",
       "CAB",
       "SON",
+      "UAC",
       "MXL",
       "TIJ"
     ],
-    "major_point_count": 9,
-    "market_offer_count": 15,
+    "major_point_count": 10,
+    "market_offer_count": 17,
     "full_extent_offer_present": true
   },
   {
@@ -3409,6 +5601,79 @@
     "source_company_code": "007",
     "source_template_id": "1116321",
     "source_run_anchor_event": "TIJ_arrival_2026-11-09T10:30:00",
+    "fullest_template_endpoints": [
+      "CEN",
+      "TIJ"
+    ],
+    "ordered_known_codes": [
+      "CEN",
+      "EML",
+      "GYM",
+      "HET",
+      "HMO",
+      "CAB",
+      "SON",
+      "UAC",
+      "MXL",
+      "TIJ"
+    ],
+    "major_point_count": 10,
+    "market_offer_count": 17,
+    "full_extent_offer_present": true
+  },
+  {
+    "id": "ei_odm_run_65acc86dd9f1fd26",
+    "route_id": "ei_odm_route_tijuana_ciudad_obregon",
+    "pattern_id": "ei_odm_route_tijuana_ciudad_obregon_inbound",
+    "source_company_code": "007",
+    "source_template_id": "1116321",
+    "source_run_anchor_event": "TIJ_arrival_2026-11-10T10:30:00",
+    "fullest_template_endpoints": [
+      "CEN",
+      "TIJ"
+    ],
+    "ordered_known_codes": [
+      "CEN",
+      "EML",
+      "GYM",
+      "HET",
+      "HMO",
+      "MXL",
+      "TIJ"
+    ],
+    "major_point_count": 7,
+    "market_offer_count": 10,
+    "full_extent_offer_present": true
+  },
+  {
+    "id": "ei_odm_run_309587049c3cfa51",
+    "route_id": "ei_odm_route_tijuana_ciudad_obregon",
+    "pattern_id": "ei_odm_route_tijuana_ciudad_obregon_inbound",
+    "source_company_code": "007",
+    "source_template_id": "1116321",
+    "source_run_anchor_event": "TIJ_arrival_2026-11-16T10:30:00",
+    "fullest_template_endpoints": [
+      "CEN",
+      "TIJ"
+    ],
+    "ordered_known_codes": [
+      "CAB",
+      "SON",
+      "UAC",
+      "MXL",
+      "TIJ"
+    ],
+    "major_point_count": 5,
+    "market_offer_count": 7,
+    "full_extent_offer_present": false
+  },
+  {
+    "id": "ei_odm_run_0f68d6ab599599b1",
+    "route_id": "ei_odm_route_tijuana_ciudad_obregon",
+    "pattern_id": "ei_odm_route_tijuana_ciudad_obregon_inbound",
+    "source_company_code": "007",
+    "source_template_id": "1116321",
+    "source_run_anchor_event": "TIJ_arrival_2026-11-17T10:30:00",
     "fullest_template_endpoints": [
       "CEN",
       "TIJ"
@@ -3484,11 +5749,56 @@
     "ordered_known_codes": [
       "CAB",
       "SON",
+      "UAC",
       "MXL",
       "TIJ"
     ],
-    "major_point_count": 4,
-    "market_offer_count": 5,
+    "major_point_count": 5,
+    "market_offer_count": 7,
+    "full_extent_offer_present": true
+  },
+  {
+    "id": "ei_odm_run_33686168aabb0b50",
+    "route_id": "ei_odm_route_tijuana_caborca",
+    "pattern_id": "ei_odm_route_tijuana_caborca_inbound",
+    "source_company_code": "007",
+    "source_template_id": "1116980",
+    "source_run_anchor_event": "TIJ_arrival_2026-11-10T01:30:00",
+    "fullest_template_endpoints": [
+      "CAB",
+      "TIJ"
+    ],
+    "ordered_known_codes": [
+      "CAB",
+      "SON",
+      "UAC",
+      "MXL",
+      "TIJ"
+    ],
+    "major_point_count": 5,
+    "market_offer_count": 7,
+    "full_extent_offer_present": true
+  },
+  {
+    "id": "ei_odm_run_ac2c933a165f672f",
+    "route_id": "ei_odm_route_tijuana_caborca",
+    "pattern_id": "ei_odm_route_tijuana_caborca_inbound",
+    "source_company_code": "007",
+    "source_template_id": "1116980",
+    "source_run_anchor_event": "TIJ_arrival_2026-11-17T01:30:00",
+    "fullest_template_endpoints": [
+      "CAB",
+      "TIJ"
+    ],
+    "ordered_known_codes": [
+      "CAB",
+      "SON",
+      "UAC",
+      "MXL",
+      "TIJ"
+    ],
+    "major_point_count": 5,
+    "market_offer_count": 7,
     "full_extent_offer_present": true
   }
 ]

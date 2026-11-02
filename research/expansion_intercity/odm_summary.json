@@ -1,7 +1,7 @@
 {
-  "queries": 559,
-  "market_offers": 2417,
-  "dated_source_run_keys": 128,
+  "queries": 950,
+  "market_offers": 4240,
+  "dated_source_run_keys": 208,
   "canonical_corridor_families": 7,
   "patterns": 14,
   "located_used_office_points": 30,

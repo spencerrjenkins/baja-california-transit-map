@@ -155,14 +155,15 @@ class Build:
     def route_popup(self,r,p=None):
         op=self.operators.get(r.get("operator_id"),{})
         patterns=[p] if p else self.patterns.get(r["id"],[])
-        parts=[f"<h2>{esc(r['name'])}</h2><p><b>Cutoff: 2026-11-01. Public-source publication; operation was not observed.</b></p>","<table border='1' cellpadding='4'>"]
+        cutoff=self.d.get("metadata",{}).get("cutoff","unknown")
+        parts=[f"<h2>{esc(r['name'])}</h2><p><b>Research cutoff: {esc(cutoff)}. Public-source publication; operation was not observed.</b></p>","<table border='1' cellpadding='4'>"]
         for label,value in [("Operator / operador",op.get("name")),("Status / estado",r.get("service_status")),("Where / recorrido",str(r.get("origin") or "Unknown origin")+" → "+str(r.get("destination") or "Unknown destination")),("Municipalities",r.get("municipalities")),("External jurisdictions",r.get("external_jurisdictions")),("Who may use it / acceso",r.get("eligibility")),("Boarding / abordaje",r.get("boarding_instructions",r.get("boarding"))),("Wheelchair boarding",r.get("wheelchair_accessibility",r.get("accessibility"))), ("Source notes",r.get("notes"))]:
             parts.append(f"<tr><th align='left'>{label}</th><td>{esc(value)}</td></tr>")
         parts.append("</table>")
         if r.get("authority_operator_id"):
             parts.append("<p><b>Authority / marketed program:</b> "+esc(self.operators.get(r["authority_operator_id"],{}).get("name"))+". The operating organization above comes from the separately cited GIS roster.</p>")
         for pat in patterns:
-            parts.append(f"<h3>{esc(pat.get('direction'))} · {esc(pat.get('headsign'))}</h3><p>Geometry: <b>{esc(pat.get('geometry_class'))}</b>. {esc(pat.get('notes'))}</p>")
+            parts.append(f"<h3>{esc(pat.get('direction'))} · {esc(pat.get('headsign'))}</h3><p>Pattern status: <b>{esc(pat.get('service_status',r.get('service_status')))}</b>. Geometry: <b>{esc(pat.get('geometry_class'))}</b>. {esc(pat.get('notes'))}</p>")
             ps=sorted(self.stoppatterns.get(pat["id"],[]),key=lambda s:(s.get("stop_sequence") is None,int(s.get("stop_sequence") or 0)))
             names=[self.stops.get(s.get("stop_id"),{}).get("name","Unknown boarding point") for s in ps]
             ordered=bool(ps) and all(s.get("stop_sequence") is not None for s in ps)
@@ -224,7 +225,12 @@ class Build:
         if file.exists():
             reference=json.loads(file.read_text());tx=Transformer.from_crs(6365,4326,always_xy=True).transform
             for f in reference["features"]:
-                properties=f["properties"]
+                properties=dict(f["properties"])
+                # Upstream mgem lists Asientos (Aguascalientes) as Ensenada's
+                # seat. Its matching locality record 020010001 says Ensenada.
+                if properties.get("cvegeo")=="02001" and properties.get("nom_cab")=="Asientos":
+                    properties.update(nom_cab="Ensenada",nom_cab_source_original="Asientos",nom_cab_correction_source_url="https://gaia.inegi.org.mx/wscatgeo/v2/localidades/020010001",nom_cab_correction_note="Corrected by full municipality+locality key; upstream municipal API metadata conflict retained.")
+                if properties.get("pob_total") is not None:properties["population_reference_year"]=2020
                 self.references.append(dict(type="Feature",id="inegi_"+properties["cvegeo"],geometry=mapping(transform(tx,shape(f["geometry"]))),properties=dict(properties,source_id="core_inegi_geo",source_crs="EPSG:6365",output_crs="EPSG:4326",vintage="2025-12",reference_type="geo_statistical_not_legal_boundary",transformation="PROJ EPSG6365 to4326, always_xy")))
         else:
             # The lawful transformed reference dataset travels with the release;
@@ -264,13 +270,13 @@ class Build:
         csvwrite(self.out/"audits/municipality_mode_coverage.csv",coverage)
         csvwrite(self.out/"audits/boundary_crossing_audit.csv",self.boundary)
         csvwrite(self.out/"audits/unlocated_services.csv",[r for r in self.service_inventory if r["map_status"]=="unlocated_inventory"])
-        self.counts={"route_inventory_records":len(self.d["routes"]),"operators_including_unresolved_identity_groups":len(self.d["operators"]),"route_patterns":len(self.d["route_patterns"]),"patterns_with_geometry":sum(bool(p.get("geometry")) for p in self.d["route_patterns"]),"source_vector_patterns":sum(p.get("geometry_class")=="source_vector" and bool(p.get("geometry")) for p in self.d["route_patterns"]),"schematic_patterns":sum(p.get("geometry_class")=="schematic_connection" and bool(p.get("geometry")) for p in self.d["route_patterns"]),"stops_including_unlocated":len(self.d["stops"]),"located_stops":sum(s.get("lon") is not None for s in self.d["stops"]),"schedule_rows_not_daily_departures":len(self.d["departures_or_frequency_bands"]),"source_count":len(self.sources),"routes_with_published_departures":sum(r["with_published_departure"] for r in self.service_inventory),"routes_with_frequency":sum(r["with_frequency"] for r in self.service_inventory),"routes_with_duration":sum(r["with_duration"] for r in self.service_inventory),"routes_with_fares":sum(r["fare_record_count"]>0 for r in self.service_inventory),"routes_without_located_geometry_or_linked_stop":sum(r["map_status"]=="unlocated_inventory" for r in self.service_inventory),"crossing_records":len(self.d["crossings"]),"unresolved_gap_records":len(self.d["gaps_and_conflicts"]),"counts_by_mode":dict(Counter(r.get("mode") for r in self.d["routes"])),"counts_by_status":dict(Counter(r.get("service_status") for r in self.d["routes"])),"counts_by_municipality_non_additive":{m:sum(m in r.get("municipalities",[]) for r in self.d["routes"]) for m in MUNICIPALITIES},"unique_asg_dated_journeys":len({s.get("journey_id") for s in self.d["departures_or_frequency_bands"] if s.get("journey_id") and s["id"].startswith("asg_")}),"exhaustive":False}
+        self.counts={"route_inventory_records":len(self.d["routes"]),"operators_including_unresolved_identity_groups":len(self.d["operators"]),"route_patterns":len(self.d["route_patterns"]),"patterns_with_geometry":sum(bool(p.get("geometry")) for p in self.d["route_patterns"]),"source_vector_patterns":sum(p.get("geometry_class")=="source_vector" and bool(p.get("geometry")) for p in self.d["route_patterns"]),"schematic_patterns":sum(p.get("geometry_class")=="schematic_connection" and bool(p.get("geometry")) for p in self.d["route_patterns"]),"stops_including_unlocated":len(self.d["stops"]),"located_stops":sum(s.get("lon") is not None for s in self.d["stops"]),"schedule_rows_not_daily_departures":len(self.d["departures_or_frequency_bands"]),"source_count":len(self.sources),"routes_with_published_departures":sum(r["with_published_departure"] for r in self.service_inventory),"routes_with_frequency":sum(r["with_frequency"] for r in self.service_inventory),"routes_with_duration":sum(r["with_duration"] for r in self.service_inventory),"routes_with_fares":sum(r["fare_record_count"]>0 for r in self.service_inventory),"routes_without_located_geometry_or_linked_stop":sum(r["map_status"]=="unlocated_inventory" for r in self.service_inventory),"crossing_records":len(self.d["crossings"]),"gap_and_conflict_records":len(self.d["gaps_and_conflicts"]),"unresolved_gap_records":sum(not str(g.get("status","")).startswith("resolved") for g in self.d["gaps_and_conflicts"]),"counts_by_mode":dict(Counter(r.get("mode") for r in self.d["routes"])),"counts_by_status":dict(Counter(r.get("service_status") for r in self.d["routes"])),"counts_by_municipality_non_additive":{m:sum(m in r.get("municipalities",[]) for r in self.d["routes"]) for m in MUNICIPALITIES},"unique_asg_dated_journeys":len({s.get("journey_id") for s in self.d["departures_or_frequency_bands"] if s.get("journey_id") and s["id"].startswith("asg_")}),"exhaustive":False}
         (self.out/"summary.json").write_text(json.dumps(self.counts,ensure_ascii=False,indent=2))
 
     def kml(self):
         icon_assets(self.out)
         root=ET.Element("{"+NS+"}kml",nsmap={None:NS});doc=el(root,"Document",id="bc_transport")
-        el(doc,"name","Baja California · Passenger transport evidence inventory · 2026-11-01")
+        el(doc,"name","Baja California · Passenger transport evidence inventory · "+self.d.get("metadata",{}).get("version","unknown"))
         el(doc,"description","Evidence-backed research inventory; NOT exhaustive or a live journey planner. Source operation/currentness varies. Unknowns and rights are explicit. See README and gaps.")
         look=el(doc,"LookAt");el(look,"longitude",-115.7);el(look,"latitude",30.4);el(look,"altitude",0);el(look,"heading",0);el(look,"tilt",0);el(look,"range",680000);el(look,"altitudeMode","clampToGround")
         for mode,color in COLORS.items():
@@ -291,7 +297,7 @@ class Build:
         for i,name in enumerate(LAYERS):
             folder=el(doc,"Folder",id="layer_"+str(i));el(folder,"name",name);el(folder,"visibility",1 if i in [0,1,2,3,4,5,11,12] else 0);el(folder,"open",1 if i==0 else 0);folders[i]=folder
         intro=el(folders[0],"Placemark",id="read_me");el(intro,"name","READ FIRST · evidence, dates and missing services")
-        desc="<h2>Baja California passenger transport inventory</h2><p><b>Cutoff2026-11-01; target windowNov1–28,2026; seasonal horizonNov1,2027. NOT exhaustive.</b></p><p>Published source geometry/timetables are not field observation. Expand numbered layers; dense stops, eligibility, air and uncertain layers start off. Air lines are connection diagrams, not flight paths. Select unlocated route entries in the outline to read their known facts.</p><p>Unknown ≠ zero ≠ no service. No fabricated road lines, return routes, departures, fares or accessibility. Full tables and gaps accompany this map.</p><p>Source-vector: published linework; digitized/text-reconstructed: interpretation with provenance; schematic: connection only; unknown: no line. Each route popup reports boarding, timing, fare, eligibility, geometry and evidence gaps.</p><p>Reference boundaries: Fuente:INEGI,MarcoGeoestadístico,diciembre2025,EPSG6365→WGS84 transformed by this project. Statistical, not definitive legal boundaries.</p><p>Core map is offline; source links and background imagery require internet. Source-specific rights retained; seeATTRIBUTION_AND_RIGHTS.md.</p>"
+        desc="<h2>Baja California passenger transport inventory</h2><p><b>Research updated November 2, 2026; original audit window November 1–28, 2026; seasonal horizon November 1, 2027. NOT exhaustive.</b></p><p>Published source geometry/timetables are not field observation. Expand numbered layers; dense stops, eligibility, air and uncertain layers start off. Air lines are connection diagrams, not flight paths. Select unlocated route entries in the outline to read their known facts.</p><p>Unknown ≠ zero ≠ no service. No fabricated road lines, return routes, departures, fares or accessibility. Full tables and gaps accompany this map.</p><p>Source-vector: published linework; digitized/text-reconstructed: interpretation with provenance; schematic: connection only; unknown: no line. Each route popup reports boarding, timing, fare, eligibility, geometry and evidence gaps.</p><p>Reference boundaries: Fuente:INEGI,MarcoGeoestadístico,diciembre2025,EPSG6365→WGS84 transformed by this project. Statistical, not definitive legal boundaries.</p><p>Core map is offline; source links and background imagery require internet. Source-specific rights retained; seeATTRIBUTION_AND_RIGHTS.md.</p>"
         el(intro,"description").text=ET.CDATA(desc)
         legend=el(folders[0],"Placemark",id="legend");el(legend,"name","Legend · colors and data coverage")
         el(legend,"description").text=ET.CDATA("<h3>Mode colors</h3>"+"".join(f'<p><span style="color:#{c}">●</span> {m}</p>' for m,c in COLORS.items())+"<pre>"+html.escape(json.dumps(self.counts,ensure_ascii=False,indent=2))+"</pre>")
@@ -309,10 +315,12 @@ class Build:
                 # Source-conflicting patterns and old alternate traces stay off
                 # even when the route family is displayed.
                 pm=el(rf,"Placemark",id="pattern_"+p["id"]);name=readable(p.get("direction"))+" · "+r["name"]
+                if uncertain(p):name=("HISTORICAL · " if "histor" in str(p.get("service_status","")) else "UNCERTAIN · ")+name
+                if p.get("geometry_class")=="approximate_corridor":name="APPROXIMATE HIGHWAY CORRIDOR · "+name
                 if p.get("geometry_class")=="schematic_connection":name="SCHEMATIC · "+name
                 if p.get("quality_flag"):name="SOURCE CONFLICT · "+name
                 el(pm,"name",name);el(pm,"visibility",0 if not default_visible or p.get("quality_flag") or p.get("default_visibility") in [False,0] or uncertain(p) else 1)
-                el(pm,"description").text=ET.CDATA(self.route_popup(r,p));el(pm,"styleUrl","#style_"+("uncertain" if p.get("quality_flag") else style));extdata(pm,dict(p,pattern_id=p["id"]));write_geometry(pm,p.get("geometry"))
+                el(pm,"description").text=ET.CDATA(self.route_popup(r,p));el(pm,"styleUrl","#style_"+("uncertain" if p.get("quality_flag") or uncertain(p) else style));extdata(pm,dict(p,pattern_id=p["id"]));write_geometry(pm,p.get("geometry"))
         stopfolder=el(folders[11],"Folder",id="all_stops");el(stopfolder,"name","All located source stops and reference points (dense; toggle on)");el(stopfolder,"visibility",0)
         majorfolder=el(folders[11],"Folder",id="major_terminals");el(majorfolder,"name","Major terminals and interchanges");el(majorfolder,"visibility",1)
         stoproutes=defaultdict(set)
@@ -321,8 +329,15 @@ class Build:
         for s in self.d["stops"]:
             if s.get("lon") is None or s.get("lat") is None:continue
             stoptype=str(s.get("stop_type",s.get("location_type",""))).lower()
-            major=stoptype in ["terminal","bus_terminal","bus_station","interchange"] or any(term in s["name"].lower() for term in ["transit center","central camionera","central de autobuses","san ysidro station","otay mesa tc"])
-            pm=el(majorfolder if major else stopfolder,"Placemark",id="stop_"+s["id"]);el(pm,"name",s["name"]);el(pm,"visibility",1 if major else 0)
+            major=stoptype in ["terminal","bus_terminal","bus_station","coach_terminal","interchange"] or any(term in s["name"].lower() for term in ["transit center","central camionera","central de autobuses","san ysidro station","otay mesa tc"])
+            display_name=s["name"]
+            if major and s["id"].startswith("mg_stop_") and len(display_name)>48:
+                # Full legal operator name remains in the popup/ExtendedData;
+                # an address is a more useful compact map label than a company
+                # registration name covering several city blocks of imagery.
+                display_name="Terminal · "+(s.get("address") or display_name.title())
+            if major and len(display_name)>55:display_name=display_name[:52]+"…"
+            pm=el(majorfolder if major else stopfolder,"Placemark",id="stop_"+s["id"]);el(pm,"name",display_name);el(pm,"visibility",1 if major else 0)
             desc="<h3>"+esc(s["name"])+"</h3><p>Location precision: "+esc(s.get("location_precision"))+". This may be a reference point or approximate address, not an entrance.</p><p>Boarding: "+esc(s.get("boarding_instructions",s.get("notes")))+"</p><p>Wheelchair boarding: "+esc(s.get("wheelchair_boarding",s.get("wheelchair_accessibility")))+"</p><p>Associated source route records: "+html.escape("; ".join(self.routes[r]["name"] for r in sorted(stoproutes[s["id"]])))+"</p>"+self.citations(s.get("source_ids"))
             el(pm,"description").text=ET.CDATA(desc);el(pm,"styleUrl","#style_terminal" if major else "#stop_interactive");extdata(pm,dict(s,stop_id=s["id"]));write_geometry(pm,{"type":"Point","coordinates":[s["lon"],s["lat"]]})
         for c in self.d["crossings"]:

@@ -1,0 +1,314 @@
+[
+  {
+    "origin_slug": "aeropuerto-internacional-tijuana-bc",
+    "destination_slug": "ensenada"
+  },
+  {
+    "origin_slug": "aeropuerto-internacional-tijuana-bc",
+    "destination_slug": "mexicali-bc-todas-las-terminales"
+  },
+  {
+    "origin_slug": "aeropuerto-internacional-tijuana-bc",
+    "destination_slug": "rosarito-bc-(todas-las-terminales)"
+  },
+  {
+    "origin_slug": "aeropuerto-internacional-tijuana-bc",
+    "destination_slug": "tecate-bc-(todas-las-terminales)"
+  },
+  {
+    "origin_slug": "aeropuerto-internacional-tijuana-bc",
+    "destination_slug": "tijuana"
+  },
+  {
+    "origin_slug": "bajacaliforniasur-cabo-san-lucas_bjc",
+    "destination_slug": "ensenada"
+  },
+  {
+    "origin_slug": "bajacaliforniasur-cabo-san-lucas_bjc",
+    "destination_slug": "tijuana"
+  },
+  {
+    "origin_slug": "bajacaliforniasur-la-paz-serdan_bjc",
+    "destination_slug": "ensenada"
+  },
+  {
+    "origin_slug": "bajacaliforniasur-la-paz-serdan_bjc",
+    "destination_slug": "tijuana"
+  },
+  {
+    "origin_slug": "central-de-autobuses-la-paz-malecon",
+    "destination_slug": "ensenada"
+  },
+  {
+    "origin_slug": "central-de-autobuses-la-paz-malecon",
+    "destination_slug": "mexicali-bc-todas-las-terminales"
+  },
+  {
+    "origin_slug": "central-de-autobuses-la-paz-malecon",
+    "destination_slug": "tijuana"
+  },
+  {
+    "origin_slug": "central-del-norte-ciudad-de-mexico-df",
+    "destination_slug": "ensenada"
+  },
+  {
+    "origin_slug": "central-del-norte-ciudad-de-mexico-df",
+    "destination_slug": "mexicali-bc-todas-las-terminales"
+  },
+  {
+    "origin_slug": "central-del-norte-ciudad-de-mexico-df",
+    "destination_slug": "tijuana"
+  },
+  {
+    "origin_slug": "el-rosariobc",
+    "destination_slug": "ensenada"
+  },
+  {
+    "origin_slug": "el-rosariobc",
+    "destination_slug": "tijuana"
+  },
+  {
+    "origin_slug": "ensenada",
+    "destination_slug": "aeropuerto-internacional-tijuana-bc"
+  },
+  {
+    "origin_slug": "ensenada",
+    "destination_slug": "bajacaliforniasur-cabo-san-lucas_bjc"
+  },
+  {
+    "origin_slug": "ensenada",
+    "destination_slug": "bajacaliforniasur-la-paz-serdan_bjc"
+  },
+  {
+    "origin_slug": "ensenada",
+    "destination_slug": "central-de-autobuses-la-paz-malecon"
+  },
+  {
+    "origin_slug": "ensenada",
+    "destination_slug": "central-del-norte-ciudad-de-mexico-df"
+  },
+  {
+    "origin_slug": "ensenada",
+    "destination_slug": "el-rosariobc"
+  },
+  {
+    "origin_slug": "ensenada",
+    "destination_slug": "guadalajara-jal-(todas-las-terminales)"
+  },
+  {
+    "origin_slug": "ensenada",
+    "destination_slug": "guerrero-negro-bcs"
+  },
+  {
+    "origin_slug": "ensenada",
+    "destination_slug": "hermosillo-son(todas-las-terminales)"
+  },
+  {
+    "origin_slug": "ensenada",
+    "destination_slug": "mexicali-bc-todas-las-terminales"
+  },
+  {
+    "origin_slug": "ensenada",
+    "destination_slug": "san-luis-rio-colorado-son-todas-las-terminales"
+  },
+  {
+    "origin_slug": "ensenada",
+    "destination_slug": "santa-rosalia-bc"
+  },
+  {
+    "origin_slug": "ensenada",
+    "destination_slug": "tecate-bc-(todas-las-terminales)"
+  },
+  {
+    "origin_slug": "ensenada",
+    "destination_slug": "terminal-acn-san-quintin-bc"
+  },
+  {
+    "origin_slug": "ensenada",
+    "destination_slug": "tijuana"
+  },
+  {
+    "origin_slug": "guadalajara-jal-(todas-las-terminales)",
+    "destination_slug": "ensenada"
+  },
+  {
+    "origin_slug": "guadalajara-jal-(todas-las-terminales)",
+    "destination_slug": "mexicali-bc-todas-las-terminales"
+  },
+  {
+    "origin_slug": "guadalajara-jal-(todas-las-terminales)",
+    "destination_slug": "tijuana"
+  },
+  {
+    "origin_slug": "guerrero-negro-bcs",
+    "destination_slug": "ensenada"
+  },
+  {
+    "origin_slug": "guerrero-negro-bcs",
+    "destination_slug": "tijuana"
+  },
+  {
+    "origin_slug": "hermosillo-son(todas-las-terminales)",
+    "destination_slug": "ensenada"
+  },
+  {
+    "origin_slug": "hermosillo-son(todas-las-terminales)",
+    "destination_slug": "mexicali-bc-todas-las-terminales"
+  },
+  {
+    "origin_slug": "hermosillo-son(todas-las-terminales)",
+    "destination_slug": "tijuana"
+  },
+  {
+    "origin_slug": "mexicali-bc-todas-las-terminales",
+    "destination_slug": "aeropuerto-internacional-tijuana-bc"
+  },
+  {
+    "origin_slug": "mexicali-bc-todas-las-terminales",
+    "destination_slug": "central-de-autobuses-la-paz-malecon"
+  },
+  {
+    "origin_slug": "mexicali-bc-todas-las-terminales",
+    "destination_slug": "central-del-norte-ciudad-de-mexico-df"
+  },
+  {
+    "origin_slug": "mexicali-bc-todas-las-terminales",
+    "destination_slug": "ensenada"
+  },
+  {
+    "origin_slug": "mexicali-bc-todas-las-terminales",
+    "destination_slug": "guadalajara-jal-(todas-las-terminales)"
+  },
+  {
+    "origin_slug": "mexicali-bc-todas-las-terminales",
+    "destination_slug": "hermosillo-son(todas-las-terminales)"
+  },
+  {
+    "origin_slug": "mexicali-bc-todas-las-terminales",
+    "destination_slug": "san-luis-rio-colorado-son-todas-las-terminales"
+  },
+  {
+    "origin_slug": "mexicali-bc-todas-las-terminales",
+    "destination_slug": "sonoyta-son-todas-las-terminales"
+  },
+  {
+    "origin_slug": "mexicali-bc-todas-las-terminales",
+    "destination_slug": "tecate-bc-(todas-las-terminales)"
+  },
+  {
+    "origin_slug": "mexicali-bc-todas-las-terminales",
+    "destination_slug": "tijuana"
+  },
+  {
+    "origin_slug": "rosarito-bc-(todas-las-terminales)",
+    "destination_slug": "aeropuerto-internacional-tijuana-bc"
+  },
+  {
+    "origin_slug": "san-luis-rio-colorado-son-todas-las-terminales",
+    "destination_slug": "ensenada"
+  },
+  {
+    "origin_slug": "san-luis-rio-colorado-son-todas-las-terminales",
+    "destination_slug": "mexicali-bc-todas-las-terminales"
+  },
+  {
+    "origin_slug": "san-luis-rio-colorado-son-todas-las-terminales",
+    "destination_slug": "tijuana"
+  },
+  {
+    "origin_slug": "santa-rosalia-bc",
+    "destination_slug": "ensenada"
+  },
+  {
+    "origin_slug": "santa-rosalia-bc",
+    "destination_slug": "tijuana"
+  },
+  {
+    "origin_slug": "sonoyta-son-todas-las-terminales",
+    "destination_slug": "mexicali-bc-todas-las-terminales"
+  },
+  {
+    "origin_slug": "tecate-bc-(todas-las-terminales)",
+    "destination_slug": "aeropuerto-internacional-tijuana-bc"
+  },
+  {
+    "origin_slug": "tecate-bc-(todas-las-terminales)",
+    "destination_slug": "ensenada"
+  },
+  {
+    "origin_slug": "tecate-bc-(todas-las-terminales)",
+    "destination_slug": "mexicali-bc-todas-las-terminales"
+  },
+  {
+    "origin_slug": "tecate-bc-(todas-las-terminales)",
+    "destination_slug": "tijuana"
+  },
+  {
+    "origin_slug": "terminal-acn-san-quintin-bc",
+    "destination_slug": "ensenada"
+  },
+  {
+    "origin_slug": "terminal-acn-san-quintin-bc",
+    "destination_slug": "tijuana"
+  },
+  {
+    "origin_slug": "tijuana",
+    "destination_slug": "aeropuerto-internacional-tijuana-bc"
+  },
+  {
+    "origin_slug": "tijuana",
+    "destination_slug": "bajacaliforniasur-cabo-san-lucas_bjc"
+  },
+  {
+    "origin_slug": "tijuana",
+    "destination_slug": "bajacaliforniasur-la-paz-serdan_bjc"
+  },
+  {
+    "origin_slug": "tijuana",
+    "destination_slug": "central-de-autobuses-la-paz-malecon"
+  },
+  {
+    "origin_slug": "tijuana",
+    "destination_slug": "central-del-norte-ciudad-de-mexico-df"
+  },
+  {
+    "origin_slug": "tijuana",
+    "destination_slug": "el-rosariobc"
+  },
+  {
+    "origin_slug": "tijuana",
+    "destination_slug": "ensenada"
+  },
+  {
+    "origin_slug": "tijuana",
+    "destination_slug": "guadalajara-jal-(todas-las-terminales)"
+  },
+  {
+    "origin_slug": "tijuana",
+    "destination_slug": "guerrero-negro-bcs"
+  },
+  {
+    "origin_slug": "tijuana",
+    "destination_slug": "hermosillo-son(todas-las-terminales)"
+  },
+  {
+    "origin_slug": "tijuana",
+    "destination_slug": "mexicali-bc-todas-las-terminales"
+  },
+  {
+    "origin_slug": "tijuana",
+    "destination_slug": "san-luis-rio-colorado-son-todas-las-terminales"
+  },
+  {
+    "origin_slug": "tijuana",
+    "destination_slug": "santa-rosalia-bc"
+  },
+  {
+    "origin_slug": "tijuana",
+    "destination_slug": "tecate-bc-(todas-las-terminales)"
+  },
+  {
+    "origin_slug": "tijuana",
+    "destination_slug": "terminal-acn-san-quintin-bc"
+  }
+]

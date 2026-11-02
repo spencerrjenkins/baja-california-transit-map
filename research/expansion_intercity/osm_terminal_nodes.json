@@ -1,0 +1,8083 @@
+[
+  {
+    "osm_type": "node",
+    "osm_id": 293215989,
+    "lon": -99.1757606,
+    "lat": 19.3226625,
+    "tags": {
+      "amenity": "bus_station",
+      "bus": "yes",
+      "name": "Rutas de transporte interno UNAM",
+      "public_transport": "station"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 370481693,
+    "lon": -101.685933,
+    "lat": 21.1264467,
+    "tags": {
+      "Colonia": "Obrera",
+      "amenity": "bus_station",
+      "bus": "yes",
+      "name": "Central Camionera 2",
+      "public_transport": "station"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 436878243,
+    "lon": -99.1882517,
+    "lat": 19.3752331,
+    "tags": {
+      "amenity": "bus_station",
+      "bus": "yes",
+      "name": "Paradero Mixcoac",
+      "public_transport": "station",
+      "wheelchair": "limited"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 674409726,
+    "lon": -99.0272102,
+    "lat": 19.5342996,
+    "tags": {
+      "amenity": "bus_station",
+      "bus": "yes",
+      "name": "Ciudad Azteca",
+      "network": "Mexibús Línea 1",
+      "public_transport": "station",
+      "wheelchair": "yes"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 1030080778,
+    "lon": -102.4732219,
+    "lat": 19.5933728,
+    "tags": {
+      "amenity": "bus_station",
+      "bus": "yes",
+      "name": "Central de Autobuses Los Reyes",
+      "public_transport": "station"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 1097707134,
+    "lon": -99.0251516,
+    "lat": 19.5394989,
+    "tags": {
+      "amenity": "bus_station",
+      "bus": "yes",
+      "name": "Quinto Sol",
+      "network": "Mexibús Línea 1",
+      "public_transport": "station"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 1097707874,
+    "lon": -99.019413,
+    "lat": 19.5539732,
+    "tags": {
+      "amenity": "bus_station",
+      "bus": "yes",
+      "name": "UNITEC",
+      "network": "Mexibús Línea 1",
+      "public_transport": "station"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 1097710065,
+    "lon": -99.0243807,
+    "lat": 19.5881267,
+    "tags": {
+      "amenity": "bus_station",
+      "bus": "yes",
+      "name": "1° de Mayo",
+      "network": "Mexibús Línea 1",
+      "public_transport": "station"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 1097711439,
+    "lon": -99.0256796,
+    "lat": 19.5397187,
+    "tags": {
+      "amenity": "bus_station",
+      "bus": "yes",
+      "name": "Quinto Sol",
+      "network": "Mexibús Línea 1",
+      "public_transport": "station"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 1098329965,
+    "lon": -98.2374245,
+    "lat": 19.3219467,
+    "tags": {
+      "amenity": "bus_station",
+      "bus": "yes",
+      "public_transport": "station"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 1146611549,
+    "lon": -99.5763447,
+    "lat": 24.8754777,
+    "tags": {
+      "amenity": "bus_station",
+      "bus": "yes",
+      "name": "Autobuses Noreste",
+      "public_transport": "station"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 1396032257,
+    "lon": -100.9363783,
+    "lat": 21.1554285,
+    "tags": {
+      "amenity": "bus_station"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 1396032264,
+    "lon": -100.9368765,
+    "lat": 21.1561379,
+    "tags": {
+      "amenity": "bus_station",
+      "name": "Pagaso",
+      "survey:date": "2024-08-21"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 1445044215,
+    "lon": -107.4313826,
+    "lat": 24.7969307,
+    "tags": {
+      "amenity": "bus_station",
+      "name": "Central de Autobuses Millenium Culiacán"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 1472103689,
+    "lon": -102.2569954,
+    "lat": 21.8812232,
+    "tags": {
+      "amenity": "bus_station",
+      "name": "Terminal"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 1490096247,
+    "lon": -102.3511874,
+    "lat": 21.9679706,
+    "tags": {
+      "amenity": "bus_station",
+      "name": "Terminal Jesus Maria"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 1492053932,
+    "lon": -99.518167,
+    "lat": 27.473154,
+    "tags": {
+      "amenity": "bus_station",
+      "bus": "yes",
+      "name": "Terminal de Autobuses",
+      "operator": "Grupo Senda",
+      "public_transport": "station",
+      "source": "survey;Central;TDL;Transportes del Norte;Grupo Senda"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 1506677286,
+    "lon": -99.2749556,
+    "lat": 19.33276,
+    "tags": {
+      "amenity": "bus_station",
+      "name": "Terminal Ruta 117 San Bartolo Ameyalco",
+      "operator": "Ruta 117"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 1608158802,
+    "lon": -103.2257741,
+    "lat": 25.5295394,
+    "tags": {
+      "amenity": "bus_station",
+      "name": "Autobuses Rojos de la Laguna"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 1608158806,
+    "lon": -103.2259988,
+    "lat": 25.5286252,
+    "tags": {
+      "amenity": "bus_station",
+      "name": "Transportes Congregacion Hidalgo"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 1608158837,
+    "lon": -103.225935,
+    "lat": 25.5306599,
+    "tags": {
+      "amenity": "bus_station",
+      "name": "Trasportes Matamoros-Coyote-Torreon"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 1613177087,
+    "lon": -103.4764695,
+    "lat": 25.563908,
+    "tags": {
+      "amenity": "bus_station",
+      "check_date": "2026-07-06",
+      "name": "Central de autobuses de Gómez Palacio"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 1628561226,
+    "lon": -102.2860049,
+    "lat": 21.831383,
+    "tags": {
+      "amenity": "bus_station",
+      "name": "Terminal"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 1628561230,
+    "lon": -102.3174696,
+    "lat": 21.8491079,
+    "tags": {
+      "amenity": "bus_station",
+      "name": "Terminal"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 1701917896,
+    "lon": -103.325958,
+    "lat": 20.7045223,
+    "tags": {
+      "amenity": "bus_station",
+      "bus": "yes",
+      "internet_access": "no",
+      "name": "Monumental",
+      "network": "Mi Macro Calzada",
+      "operator": "Operadora Macrobus",
+      "public_transport": "station",
+      "wheelchair": "yes"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 1710067956,
+    "lon": -102.2340142,
+    "lat": 21.8596381,
+    "tags": {
+      "amenity": "bus_station",
+      "building": "garage",
+      "name": "Ruta 7"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 1731191511,
+    "lon": -99.0691251,
+    "lat": 19.6077992,
+    "tags": {
+      "amenity": "bus_station",
+      "bus": "yes",
+      "internet_access": "no",
+      "name": "las pipas",
+      "public_transport": "station"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 1798887652,
+    "lon": -100.178581,
+    "lat": 25.7064906,
+    "tags": {
+      "amenity": "bus_station",
+      "bus": "yes",
+      "public_transport": "station"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 1804033237,
+    "lon": -102.291018,
+    "lat": 21.9028052,
+    "tags": {
+      "amenity": "bus_station",
+      "name": "Terminal de Combis"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 1804033240,
+    "lon": -102.2911745,
+    "lat": 21.9633122,
+    "tags": {
+      "amenity": "bus_station",
+      "name": "Terminal"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 1808536170,
+    "lon": -104.9207048,
+    "lat": 27.1295667,
+    "tags": {
+      "amenity": "bus_station",
+      "building": "yes",
+      "name": "Omnibus de Mexico"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 1808537207,
+    "lon": -104.9204425,
+    "lat": 27.1294144,
+    "tags": {
+      "amenity": "bus_station",
+      "name": "Rapidos delicias",
+      "phone": "+52 629 542 1910"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 1808537878,
+    "lon": -104.9201335,
+    "lat": 27.1295429,
+    "tags": {
+      "amenity": "bus_station",
+      "name": "Transportes Chihuahuenses"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 1808941217,
+    "lon": -102.2341025,
+    "lat": 21.8675732,
+    "tags": {
+      "amenity": "bus_station"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 1836871258,
+    "lon": -98.1283975,
+    "lat": 19.0663807,
+    "tags": {
+      "amenity": "bus_station",
+      "name": "Base RUTA 8 y 9 Alimentadora"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 1851789994,
+    "lon": -102.2458165,
+    "lat": 21.8595729,
+    "tags": {
+      "amenity": "bus_station",
+      "name": "Terminal Lomas del Gachupin"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 1857946226,
+    "lon": -103.0186827,
+    "lat": 19.9191194,
+    "tags": {
+      "amenity": "bus_station",
+      "bus": "yes",
+      "name": "Autotransportes Mazamitla",
+      "public_transport": "station"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 1859113381,
+    "lon": -109.445631,
+    "lat": 27.0792376,
+    "tags": {
+      "amenity": "bus_station",
+      "bus": "yes",
+      "public_transport": "station"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 1859113391,
+    "lon": -109.445682,
+    "lat": 27.0803672,
+    "tags": {
+      "amenity": "bus_station",
+      "bus": "yes",
+      "public_transport": "station"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 1862612887,
+    "lon": -99.0591313,
+    "lat": 19.3143793,
+    "tags": {
+      "amenity": "bus_station",
+      "bus": "yes",
+      "highway": "bus_stop",
+      "name": "UACM San Lorenzo Tezonco",
+      "operator": "RTP",
+      "public_transport": "station"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 1868498518,
+    "lon": -99.23412,
+    "lat": 20.479284,
+    "tags": {
+      "amenity": "bus_station",
+      "name": "Central de autobuses"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 1868676758,
+    "lon": -98.0982076,
+    "lat": 19.1603379,
+    "tags": {
+      "amenity": "bus_station"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 1868676761,
+    "lon": -98.0965483,
+    "lat": 19.1605875,
+    "tags": {
+      "amenity": "bus_station"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 1871518000,
+    "lon": -99.1607844,
+    "lat": 19.2569906,
+    "tags": {
+      "amenity": "bus_station",
+      "bus": "yes",
+      "internet_access": "no",
+      "local_ref": "JM",
+      "name": "ADO-Pullman de Morelos México-Cuernavaca",
+      "public_transport": "station"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 1927641727,
+    "lon": -98.0508548,
+    "lat": 20.1755888,
+    "tags": {
+      "amenity": "bus_station",
+      "name": "Union Serrana"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 1927643857,
+    "lon": -98.0590838,
+    "lat": 20.174899,
+    "tags": {
+      "amenity": "bus_station",
+      "name": "ADO"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 1927643860,
+    "lon": -98.0590892,
+    "lat": 20.1746774,
+    "tags": {
+      "amenity": "bus_station",
+      "name": "FUTURA"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 1927643863,
+    "lon": -98.0587941,
+    "lat": 20.1750148,
+    "tags": {
+      "amenity": "bus_station",
+      "name": "OMNIBUS DE MEXICO"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 1927645406,
+    "lon": -98.0589601,
+    "lat": 20.1747127,
+    "tags": {
+      "amenity": "bus_station",
+      "name": "VERDES"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 1927645407,
+    "lon": -98.0588048,
+    "lat": 20.1747479,
+    "tags": {
+      "amenity": "bus_station",
+      "name": "ATAH"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 1927721689,
+    "lon": -98.1399876,
+    "lat": 19.4124537,
+    "tags": {
+      "amenity": "bus_station"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 1927721709,
+    "lon": -98.1461355,
+    "lat": 19.4153752,
+    "tags": {
+      "amenity": "bus_station",
+      "name": "Central de autobuses Verdes",
+      "operator": "Autobuses Verdes"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 1929859523,
+    "lon": -98.0486448,
+    "lat": 20.1762828,
+    "tags": {
+      "amenity": "bus_station"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 2013828924,
+    "lon": -102.7130666,
+    "lat": 21.8458419,
+    "tags": {
+      "amenity": "bus_station",
+      "building": "public",
+      "name": "Central Camionera"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 2082791590,
+    "lon": -101.4352517,
+    "lat": 26.8448717,
+    "tags": {
+      "amenity": "bus_station",
+      "building": "industrial",
+      "name": "Patios TMC"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 2134323685,
+    "lon": -104.63896,
+    "lat": 24.0345231,
+    "tags": {
+      "alt_name": "Central de Autobuses Durango",
+      "amenity": "bus_station",
+      "bus": "yes",
+      "name": "Central Camionera",
+      "public_transport": "station"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 2144220615,
+    "lon": -103.190793,
+    "lat": 20.294027,
+    "tags": {
+      "amenity": "bus_station",
+      "bus": "yes",
+      "name": "Terminal de Autobuses de Chapala",
+      "public_transport": "station"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 2261315252,
+    "lon": -99.014921,
+    "lat": 19.2863652,
+    "tags": {
+      "amenity": "bus_station",
+      "bus": "yes",
+      "name": "CETRAM Tláhuac",
+      "public_transport": "station",
+      "wheelchair": "yes"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 2297215667,
+    "lon": -100.3847887,
+    "lat": 21.0060914,
+    "tags": {
+      "amenity": "bus_station",
+      "name": "Autobuses verdes de querétaro"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 2302708035,
+    "lon": -103.349116,
+    "lat": 20.6817858,
+    "tags": {
+      "amenity": "bus_station",
+      "bus": "yes",
+      "name": "Ruta 636 via Coronilla Sor Juana Ines",
+      "public_transport": "station"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 2374444173,
+    "lon": -100.8070998,
+    "lat": 20.5138964,
+    "tags": {
+      "addr:city": "Celaya",
+      "addr:housenumber": "306",
+      "addr:neighbourhood": "El vergel",
+      "addr:postcode": "38078",
+      "addr:state": "Guanajuato",
+      "addr:street": "Calle Plaza Antonio Plaza",
+      "alt_name": "Central",
+      "amenity": "bus_station",
+      "bus": "yes",
+      "name": "Central de Autobuses de Celaya",
+      "public_transport": "station"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 2376121479,
+    "lon": -100.3586674,
+    "lat": 20.5784138,
+    "tags": {
+      "amenity": "bus_station"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 2392975116,
+    "lon": -98.2130331,
+    "lat": 19.0541273,
+    "tags": {
+      "alt_name": "4 Poniente",
+      "amenity": "bus_station",
+      "bus": "yes",
+      "name": "Estrella Roja",
+      "public_transport": "station"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 2396943280,
+    "lon": -101.007675,
+    "lat": 25.3975204,
+    "tags": {
+      "amenity": "bus_station",
+      "building": "public",
+      "bus": "yes",
+      "name": "Central de Autobuses",
+      "public_transport": "station"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 2420832336,
+    "lon": -114.7783414,
+    "lat": 32.4803434,
+    "tags": {
+      "addr:city": "San Luis Río Colorado",
+      "addr:street": "Avenida Benito Juárez García",
+      "amenity": "bus_station",
+      "name": "Terminal de Autobuses"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 2431362141,
+    "lon": -98.1452176,
+    "lat": 19.4155647,
+    "tags": {
+      "amenity": "bus_station",
+      "bus": "yes",
+      "name": "Atah Ejecutivo",
+      "operator": "Atah",
+      "public_transport": "station"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 2504571079,
+    "lon": -99.0190486,
+    "lat": 19.5548341,
+    "tags": {
+      "amenity": "bus_station",
+      "bus": "yes",
+      "name": "UNITEC",
+      "network": "Mexibús Línea 1",
+      "public_transport": "station"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 2504602357,
+    "lon": -99.0248947,
+    "lat": 19.5873459,
+    "tags": {
+      "amenity": "bus_station",
+      "bus": "yes",
+      "name": "1° de Mayo",
+      "network": "Mexibús Línea 1",
+      "public_transport": "station"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 2504622072,
+    "lon": -99.0275168,
+    "lat": 19.5352379,
+    "tags": {
+      "amenity": "bus_station",
+      "bus": "yes",
+      "name": "Ciudad Azteca",
+      "network": "Mexibús Línea 1",
+      "public_transport": "station"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 2514523450,
+    "lon": -98.2686932,
+    "lat": 19.0329573,
+    "tags": {
+      "amenity": "bus_station",
+      "bus": "yes",
+      "name": "Terminal Tlaxcalancingo",
+      "operator": "Red Urbana de Transporte Articulado (RUTA)",
+      "public_transport": "station"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 2640568021,
+    "lon": -104.7741497,
+    "lat": 24.528645,
+    "tags": {
+      "amenity": "bus_station",
+      "building": "public",
+      "name": "Estacion de Autobuses"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 2690699510,
+    "lon": -98.8855905,
+    "lat": 19.5139849,
+    "tags": {
+      "amenity": "bus_station",
+      "name": "\"Del Valle\""
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 2740996845,
+    "lon": -103.9767388,
+    "lat": 20.9090852,
+    "tags": {
+      "amenity": "bus_station",
+      "name": "Estacion de Autobuses"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 2791125060,
+    "lon": -99.0014809,
+    "lat": 19.6616256,
+    "tags": {
+      "amenity": "bus_station",
+      "bus": "yes",
+      "highway": "bus_stop",
+      "name": "24 Ojo de Agua",
+      "network": "Mexibús Línea 1",
+      "operator": "Transmasivo",
+      "public_transport": "station",
+      "wheelchair": "yes"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 3030408416,
+    "lon": -98.0522276,
+    "lat": 20.1791971,
+    "tags": {
+      "amenity": "bus_station",
+      "internet_access": "wlan",
+      "name": "Terminal de Autobuses"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 3041962655,
+    "lon": -99.0784656,
+    "lat": 19.4210133,
+    "tags": {
+      "amenity": "bus_station",
+      "bus": "yes",
+      "name": "Terminal 2 Autobuses",
+      "public_transport": "station"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 3041984556,
+    "lon": -99.0813776,
+    "lat": 19.4369006,
+    "tags": {
+      "amenity": "bus_station",
+      "bus": "yes",
+      "name": "Terminal 1 Autobuses",
+      "public_transport": "station"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 3073930354,
+    "lon": -99.9953248,
+    "lat": 21.920569,
+    "tags": {
+      "amenity": "bus_station",
+      "name": "Terminal de Autobuses Rioverde",
+      "note": "Grupo Vencedor, Grupo Estrella Blanca, Grupo Senda"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 3081232446,
+    "lon": -100.6411878,
+    "lat": 23.6300417,
+    "tags": {
+      "amenity": "bus_station",
+      "name": "Central de Autobuses"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 3211870059,
+    "lon": -99.1307432,
+    "lat": 23.7358642,
+    "tags": {
+      "amenity": "bus_station",
+      "bus": "yes",
+      "name": "ETN y ODM",
+      "public_transport": "station"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 3216939991,
+    "lon": -98.9765924,
+    "lat": 22.7423721,
+    "tags": {
+      "amenity": "bus_station",
+      "name": "TRANSPAIS"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 3216939992,
+    "lon": -98.9774177,
+    "lat": 22.7422821,
+    "tags": {
+      "amenity": "bus_station",
+      "name": "LUMX"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 3251573180,
+    "lon": -100.781756,
+    "lat": 20.5131283,
+    "tags": {
+      "amenity": "bus_station",
+      "bus": "yes",
+      "public_transport": "station"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 3261245503,
+    "lon": -98.1535279,
+    "lat": 24.849082,
+    "tags": {
+      "amenity": "bus_station",
+      "bus": "yes",
+      "name": "Estación de Autobuses Transpais",
+      "public_transport": "station"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 3261245509,
+    "lon": -98.1537382,
+    "lat": 24.8511981,
+    "tags": {
+      "amenity": "bus_station",
+      "bus": "yes",
+      "name": "ADO",
+      "public_transport": "station"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 3265512245,
+    "lon": -100.6921898,
+    "lat": 20.5455961,
+    "tags": {
+      "amenity": "bus_station"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 3284974370,
+    "lon": -105.28394,
+    "lat": 20.7321166,
+    "tags": {
+      "amenity": "bus_station",
+      "bus": "yes",
+      "public_transport": "station"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 3301806712,
+    "lon": -98.8804393,
+    "lat": 19.2929015,
+    "tags": {
+      "amenity": "bus_station",
+      "bus": "yes",
+      "name": "Central camionera Estrella Roja",
+      "public_transport": "station"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 3337083967,
+    "lon": -106.416445,
+    "lat": 31.4919149,
+    "tags": {
+      "amenity": "bus_station",
+      "name": "Univeritaria/1A express"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 3337083968,
+    "lon": -106.4146612,
+    "lat": 31.4920361,
+    "tags": {
+      "amenity": "bus_station",
+      "internet_access:fee": "no",
+      "name": "Indiobús"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 3340799237,
+    "lon": -99.8130864,
+    "lat": 20.7004425,
+    "tags": {
+      "addr:housenumber": "28",
+      "addr:postcode": "76500",
+      "addr:street": "Calle Federal Libre 120 San Juan del Río - Xilitla",
+      "amenity": "bus_station",
+      "name": "Central de Autobuses",
+      "opening_hours": "Mo-Su 09:00-21:00",
+      "phone": "+52 441 276 0214"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 3344872617,
+    "lon": -103.35344,
+    "lat": 20.6527027,
+    "tags": {
+      "amenity": "bus_station",
+      "bus": "yes",
+      "internet_access": "no",
+      "name": "Cipres",
+      "network": "Mi Macro Calzada",
+      "operator": "Operadora Macrobus",
+      "public_transport": "station",
+      "wheelchair": "yes"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 3501537152,
+    "lon": -99.0072579,
+    "lat": 19.3651731,
+    "tags": {
+      "amenity": "bus_station",
+      "bus": "yes",
+      "name": "ADO Santa Martha Acatitla",
+      "operator": "ADO",
+      "public_transport": "station"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 3533239717,
+    "lon": -100.4940658,
+    "lat": 25.686772,
+    "tags": {
+      "amenity": "bus_station",
+      "bus": "yes",
+      "name": "Ruta 203",
+      "public_transport": "station",
+      "source": "Local Knowledge"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 3581913999,
+    "lon": -100.460226,
+    "lat": 25.6935249,
+    "tags": {
+      "amenity": "bus_station",
+      "bus": "yes",
+      "public_transport": "station"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 3627368624,
+    "lon": -100.7351303,
+    "lat": 21.7998608,
+    "tags": {
+      "amenity": "bus_station"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 3666467283,
+    "lon": -102.5838988,
+    "lat": 21.6811476,
+    "tags": {
+      "amenity": "bus_station",
+      "name": "Central de Autobuses"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 3677104128,
+    "lon": -103.2452645,
+    "lat": 20.8637695,
+    "tags": {
+      "amenity": "bus_station"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 3757927387,
+    "lon": -101.293055,
+    "lat": 20.9584448,
+    "tags": {
+      "amenity": "bus_station",
+      "bus": "yes",
+      "public_transport": "station"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 3767737183,
+    "lon": -116.624803,
+    "lat": 32.5735702,
+    "tags": {
+      "amenity": "bus_station",
+      "bus": "yes",
+      "name": "Estacion de Autobuses de Tecate",
+      "public_transport": "station"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 3768244809,
+    "lon": -116.625177,
+    "lat": 32.5631627,
+    "tags": {
+      "amenity": "bus_station",
+      "building": "yes",
+      "bus": "yes",
+      "name": "ACN",
+      "public_transport": "station"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 3845811449,
+    "lon": -104.0487343,
+    "lat": 23.9705717,
+    "tags": {
+      "addr:city": "villaunion, poanas",
+      "addr:housenumber": "12",
+      "addr:street": "avenida durango",
+      "amenity": "bus_station",
+      "name": "estaccion de autobuses villaunion",
+      "operator": "villaunio atobuses"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 3852423525,
+    "lon": -115.0746157,
+    "lat": 32.5519832,
+    "tags": {
+      "amenity": "bus_station",
+      "name": "Parada de Autobuses"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 3853401723,
+    "lon": -115.0751259,
+    "lat": 32.5516935,
+    "tags": {
+      "amenity": "bus_station",
+      "name": "Parada De Autobuses"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 3892445097,
+    "lon": -98.1123076,
+    "lat": 19.0547182,
+    "tags": {
+      "amenity": "bus_station",
+      "bus": "yes",
+      "name": "Terminal Chachapa",
+      "public_transport": "station"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 3894091864,
+    "lon": -98.2048116,
+    "lat": 19.0525206,
+    "tags": {
+      "amenity": "bus_station",
+      "bus": "yes",
+      "name": "Central Flecha Azul",
+      "public_transport": "station"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 3950856690,
+    "lon": -103.835763,
+    "lat": 20.8816976,
+    "tags": {
+      "addr:street": "Francisco Madero",
+      "amenity": "bus_station",
+      "name": "Tequila Plus"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 3987191838,
+    "lon": -99.282925,
+    "lat": 19.3254122,
+    "tags": {
+      "amenity": "bus_station",
+      "name": "Terminal Ruta 43 San Bartolo Ameyalco",
+      "name:en": "Terminal Ruta 43 Santa Rosa",
+      "name:es": "Terminal Ruta 43 Santa Rosa",
+      "operator": "Ruta 43"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 3987195170,
+    "lon": -99.2719548,
+    "lat": 19.3289709,
+    "tags": {
+      "amenity": "bus_station",
+      "name": "Terminal San Bartolo Ameyalco",
+      "operator": "Red de Transporte Colectivo"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 4029192079,
+    "lon": -99.8097496,
+    "lat": 19.2362488,
+    "tags": {
+      "amenity": "bus_station"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 4051991143,
+    "lon": -100.281343,
+    "lat": 25.6837657,
+    "tags": {
+      "amenity": "bus_station",
+      "bus": "yes",
+      "name": "VVJ enterprises",
+      "public_transport": "station"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 4078661319,
+    "lon": -103.317402,
+    "lat": 20.7210849,
+    "tags": {
+      "amenity": "bus_station",
+      "bus": "yes",
+      "name": "Alimentadoras Macrobús",
+      "operator": "Macrobús",
+      "public_transport": "station"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 4078661320,
+    "lon": -103.316728,
+    "lat": 20.7208009,
+    "tags": {
+      "amenity": "bus_station",
+      "bus": "yes",
+      "name": "Alimentadoras Macrobús",
+      "operator": "Macrobús",
+      "public_transport": "station"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 4105223527,
+    "lon": -100.4962978,
+    "lat": 21.2796972,
+    "tags": {
+      "amenity": "bus_station",
+      "name": "Ruta 4 azul"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 4114556815,
+    "lon": -101.1822313,
+    "lat": 19.7167525,
+    "tags": {
+      "amenity": "bus_station",
+      "bus": "yes",
+      "name": "Central del Norte",
+      "public_transport": "station"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 4144305492,
+    "lon": -101.3698568,
+    "lat": 20.5288338,
+    "tags": {
+      "addr:postcode": "36890",
+      "addr:street": "2 de Febrero",
+      "amenity": "bus_station",
+      "name": "Flecha Amarilla Pueblo Nuevo",
+      "opening_hours": "Mo-Su 05:00-22:00"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 4185829037,
+    "lon": -112.2644617,
+    "lat": 27.3374601,
+    "tags": {
+      "amenity": "bus_station"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 4208310089,
+    "lon": -99.115207,
+    "lat": 19.4312455,
+    "tags": {
+      "amenity": "bus_station",
+      "bench": "yes",
+      "bin": "no",
+      "bus": "yes",
+      "departures_board": "realtime",
+      "name": "San Lázaro",
+      "network": "Metrobús",
+      "operator": "Secretaría de Movilidad (SEMOVI)",
+      "public_transport": "station",
+      "shelter": "yes"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 4208310090,
+    "lon": -99.1153251,
+    "lat": 19.4304029,
+    "tags": {
+      "amenity": "bus_station",
+      "bench": "yes",
+      "bus": "yes",
+      "departures_board": "realtime",
+      "name": "San Lázaro",
+      "network": "Metrobús",
+      "operator": "Secretaría de Movilidad (SEMOVI)",
+      "public_transport": "station",
+      "shelter": "yes"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 4213178089,
+    "lon": -99.114411,
+    "lat": 19.4371685,
+    "tags": {
+      "amenity": "bus_station",
+      "bus": "yes",
+      "name": "Archivo General de la Nación",
+      "network": "Metrobús",
+      "operator": "Secretaría de Movilidad (SEMOVI)",
+      "public_transport": "station"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 4213178091,
+    "lon": -99.1523096,
+    "lat": 19.4448305,
+    "tags": {
+      "amenity": "bus_station",
+      "bus": "yes",
+      "name": "Metrobús Linea 4",
+      "operator": "Metrobús",
+      "public_transport": "station"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 4216591689,
+    "lon": -99.5653752,
+    "lat": 20.9141807,
+    "tags": {
+      "addr:housenumber": "34",
+      "addr:street": "Francisco Zarco",
+      "amenity": "bus_station",
+      "bus": "yes",
+      "email": "jefeofnasjoa@flecha-amarilla.com",
+      "name": "Flecha Amarilla",
+      "phone": "+52 441 293 5280",
+      "public_transport": "station"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 4232921000,
+    "lon": -99.6385234,
+    "lat": 19.3138672,
+    "tags": {
+      "addr:postcode": "50010",
+      "addr:street": "Boulevard Alfredo del Mazo Velez",
+      "amenity": "bus_station",
+      "bus": "yes",
+      "name": "Autobuses Herradura De Occidente",
+      "public_transport": "station",
+      "source": "Survey 24 Mayo 2016"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 4236838689,
+    "lon": -116.9685691,
+    "lat": 32.4972917,
+    "tags": {
+      "addr:street": "Boulevard Rosas Magallon",
+      "amenity": "bus_station",
+      "name": "ABC"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 4259722692,
+    "lon": -110.3006008,
+    "lat": 30.9854606,
+    "tags": {
+      "amenity": "bus_station",
+      "name": "Central Estrella Blanca Cananea "
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 4272636396,
+    "lon": -99.2673301,
+    "lat": 19.3137323,
+    "tags": {
+      "addr:street": "29 de Octubre",
+      "amenity": "bus_station",
+      "name": "Terminal capulin ruta 43"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 4272636397,
+    "lon": -99.2629431,
+    "lat": 19.3208931,
+    "tags": {
+      "addr:street": "Avenida 29 de Octubre",
+      "amenity": "bus_station",
+      "name": "Terminal la cruz ruta 111"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 4277834191,
+    "lon": -101.3168866,
+    "lat": 20.8169247,
+    "tags": {
+      "addr:housenumber": "1-A",
+      "addr:street": "Calzada de Guadalupe",
+      "amenity": "bus_station",
+      "name": "Flecha Amarilla Aldama"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 4277844192,
+    "lon": -103.460539,
+    "lat": 20.7027144,
+    "tags": {
+      "addr:street": "Carretera Guadalajara-Tepic",
+      "amenity": "bus_station",
+      "bus": "yes",
+      "name": "Grupo Estrella Blanca Zapopan",
+      "opening_hours": "24/7",
+      "public_transport": "station"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 4277903390,
+    "lon": -103.461131,
+    "lat": 20.7032501,
+    "tags": {
+      "addr:street": "Carretera Guadalajara-Tepic",
+      "amenity": "bus_station",
+      "bus": "yes",
+      "name": "Central Zapopan",
+      "opening_hours": "24/7",
+      "operator": "GFA, ETN, TAP, ODM",
+      "public_transport": "station"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 4277904189,
+    "lon": -103.459919,
+    "lat": 20.7021085,
+    "tags": {
+      "addr:street": "Carretera Guadalajara-Tepic",
+      "amenity": "bus_station",
+      "bus": "yes",
+      "name": "Vallarta Plus Zapopan",
+      "opening_hours": "24/7",
+      "operator": "Vallarta Plus, Tufesa",
+      "public_transport": "station"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 4279519420,
+    "lon": -104.5601061,
+    "lat": 19.2362251,
+    "tags": {
+      "amenity": "bus_station",
+      "name": "Terminal de Autobuses"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 4301483892,
+    "lon": -99.1834079,
+    "lat": 19.4402405,
+    "tags": {
+      "addr:street": "Calzada General Mariano Escobedo",
+      "amenity": "bus_station",
+      "bus": "yes",
+      "name": "Lago Alberto",
+      "public_transport": "station"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 4313439263,
+    "lon": -117.029996,
+    "lat": 32.5386856,
+    "tags": {
+      "amenity": "bus_station",
+      "bus": "yes",
+      "public_transport": "station"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 4313439264,
+    "lon": -117.0296364,
+    "lat": 32.5389959,
+    "tags": {
+      "amenity": "bus_station",
+      "bus": "yes",
+      "name": "ABC Tijuana Linea",
+      "name:en": "ABC Tijuana Line Terminal",
+      "name:es": "ABC Tijuana Linea",
+      "phone": "+52 664 104 7400",
+      "public_transport": "station"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 4332453389,
+    "lon": -99.1881655,
+    "lat": 19.5918843,
+    "tags": {
+      "amenity": "bus_station",
+      "bus": "yes",
+      "highway": "bus_stop",
+      "name": "La Quebrada",
+      "network": "Mexibús Línea 2",
+      "opening_hours": "Mo-Su 04:30-00:30",
+      "public_transport": "station"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 4337600393,
+    "lon": -99.2754831,
+    "lat": 19.494279,
+    "tags": {
+      "amenity": "bus_station",
+      "name": "Ruta 31"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 4337608189,
+    "lon": -99.2730352,
+    "lat": 19.4926252,
+    "tags": {
+      "amenity": "bus_station",
+      "name": "Base ruta colinas",
+      "name:en": "Base ruta 08 Mirador",
+      "name:es": "Base ruta 08 El mirador"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 4346707990,
+    "lon": -99.142608,
+    "lat": 19.7067651,
+    "tags": {
+      "addr:housenumber": "1",
+      "addr:postcode": "54880",
+      "amenity": "bus_station",
+      "name": "AMOSA",
+      "operator": "Autobuses de Melchor Ocampo S.A. de C.V.",
+      "phone": "+52 55 5878 0967"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 4356151501,
+    "lon": -100.276562,
+    "lat": 25.6837465,
+    "tags": {
+      "amenity": "bus_station",
+      "bus": "yes",
+      "name": "Autobuses Pegasso",
+      "public_transport": "station"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 4356488491,
+    "lon": -99.0240704,
+    "lat": 19.5898917,
+    "tags": {
+      "amenity": "bus_station",
+      "bus": "yes",
+      "name": "Las Américas",
+      "network": "Mexibús Línea 2",
+      "opening_hours": "Mo-Su 04:30-00:30",
+      "operator": "SITRAMyTEM",
+      "public_transport": "station"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 4360235753,
+    "lon": -99.048468,
+    "lat": 19.4536213,
+    "tags": {
+      "amenity": "bus_station",
+      "bus": "yes",
+      "name": "Parada Cuchilla",
+      "public_transport": "station"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 4376059791,
+    "lon": -99.2159894,
+    "lat": 20.4876836,
+    "tags": {
+      "amenity": "bus_station",
+      "name": "Terminal"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 4376088158,
+    "lon": -98.5163628,
+    "lat": 19.0815136,
+    "tags": {
+      "amenity": "bus_station",
+      "name": "Combis a Amecameca"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 4376088159,
+    "lon": -98.5219799,
+    "lat": 19.0834733,
+    "tags": {
+      "amenity": "bus_station",
+      "name": "Combis a Cholula"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 4377468392,
+    "lon": -106.419971,
+    "lat": 23.252643,
+    "tags": {
+      "amenity": "bus_station",
+      "bus": "yes",
+      "name": "Autotransportes de Guasave",
+      "public_transport": "station"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 4377498990,
+    "lon": -106.4230675,
+    "lat": 23.2261454,
+    "tags": {
+      "amenity": "bus_station",
+      "name": "EL QUELITE"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 4377507894,
+    "lon": -106.8876791,
+    "lat": 23.9210364,
+    "tags": {
+      "amenity": "bus_station",
+      "bus": "yes",
+      "internet_access": "yes",
+      "name": "Autotransportes Unidos de Sinaloa",
+      "public_transport": "station"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 4377514489,
+    "lon": -106.420034,
+    "lat": 23.2523831,
+    "tags": {
+      "amenity": "bus_station",
+      "bus": "yes",
+      "name": "AD (Autobuses Directos)",
+      "public_transport": "station"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 4377514501,
+    "lon": -105.860913,
+    "lat": 22.9990789,
+    "tags": {
+      "amenity": "bus_station",
+      "bus": "yes",
+      "name": "Autotransportes UNIDOS de Sinaloa",
+      "public_transport": "station"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 4412164973,
+    "lon": -113.534211,
+    "lat": 31.3239298,
+    "tags": {
+      "amenity": "bus_station",
+      "bus": "yes",
+      "name": "Terminal de Autobuses",
+      "public_transport": "station",
+      "source": "survey"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 4413129408,
+    "lon": -99.2348997,
+    "lat": 20.1325515,
+    "tags": {
+      "amenity": "bus_station",
+      "name": "Central de Autobuses de Tlahuelilpan"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 4415810289,
+    "lon": -99.1875167,
+    "lat": 19.6902518,
+    "tags": {
+      "amenity": "bus_station",
+      "name": "FESC-Metro",
+      "name:es": "FESC-Metro",
+      "opening_hours": "Mo-Sa 10:00-21:00"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 4441541489,
+    "lon": -100.175673,
+    "lat": 26.509214,
+    "tags": {
+      "amenity": "bus_station",
+      "bus": "yes",
+      "name": "TRANSPORTES FRONTERA",
+      "public_transport": "station"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 4441556510,
+    "lon": -100.185463,
+    "lat": 26.5032603,
+    "tags": {
+      "amenity": "bus_station",
+      "name": "TRANSPORTES TAMAULIPAS"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 4450379292,
+    "lon": -99.1286834,
+    "lat": 19.3061622,
+    "tags": {
+      "amenity": "bus_station",
+      "bus": "yes",
+      "name": "Primera Plus Coapa",
+      "name:en": "Primera Plus Coapa",
+      "name:es": "Primera Plus Coapa",
+      "public_transport": "station"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 4465012291,
+    "lon": -100.4430915,
+    "lat": 25.675625,
+    "tags": {
+      "amenity": "bus_station",
+      "bus": "yes",
+      "name": "Grupo Senda",
+      "public_transport": "station"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 4465579044,
+    "lon": -98.0750875,
+    "lat": 22.9217646,
+    "tags": {
+      "amenity": "bus_station",
+      "bus": "yes",
+      "name": "Transpais",
+      "public_transport": "station"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 4476480092,
+    "lon": -106.0834988,
+    "lat": 28.6350214,
+    "tags": {
+      "addr:housenumber": "1410",
+      "addr:postcode": "31000",
+      "addr:street": "Avenida Teófilo Borunda",
+      "amenity": "bus_station",
+      "bus": "yes",
+      "name": "Rapidos Cuauhtemoc",
+      "public_transport": "station"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 4476533589,
+    "lon": -106.0960996,
+    "lat": 28.6080505,
+    "tags": {
+      "addr:housenumber": "7027",
+      "addr:street": "Avenida Silvestre Terrazas",
+      "amenity": "bus_station",
+      "bus": "yes",
+      "name": "Autotransportes Turísticos del Noroeste",
+      "public_transport": "station",
+      "website": "https://www.turisticosnoroeste.com/"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 4487809898,
+    "lon": -109.92636,
+    "lat": 22.8985941,
+    "tags": {
+      "amenity": "bus_station",
+      "bus": "yes",
+      "name": "Terminal de Autobus Cabo San Lucas",
+      "name:en": "Terminal de Autobus Cabo San Lucas",
+      "name:es": "Terminal de Autobus Cabo San Lucas",
+      "public_transport": "station"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 4487952094,
+    "lon": -109.9513467,
+    "lat": 27.262838,
+    "tags": {
+      "amenity": "bus_station",
+      "name": "Parada de autobús",
+      "name:es": "Parada de autobús"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 4527484092,
+    "lon": -116.6232366,
+    "lat": 31.8654551,
+    "tags": {
+      "amenity": "bus_station",
+      "bus": "yes",
+      "name": "Collectiva Orange bus, el Sauzal, Centro,",
+      "public_transport": "station"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 4531151021,
+    "lon": -98.4285209,
+    "lat": 22.8229358,
+    "tags": {
+      "amenity": "bus_station",
+      "name": "Central TRANSPAIS"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 4533368091,
+    "lon": -102.2892136,
+    "lat": 21.9712942,
+    "tags": {
+      "addr:street": "Supercarretera Zacatecas-Aguascalientes",
+      "amenity": "bus_station",
+      "name": "Central de autobuses de Aguascalientes norte",
+      "name:es": "Central de autobuses de Aguascalientes norte"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 4535244782,
+    "lon": -98.3143078,
+    "lat": 22.7310705,
+    "tags": {
+      "amenity": "bus_station",
+      "name": "TRANSPAIS"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 4540481889,
+    "lon": -99.5899783,
+    "lat": 19.2931579,
+    "tags": {
+      "amenity": "bus_station",
+      "name": "Estacionamiento de el Piojo",
+      "name:es": "estacionamiento de el Piojo"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 4541541992,
+    "lon": -101.687285,
+    "lat": 21.1172792,
+    "tags": {
+      "addr:housenumber": "503",
+      "addr:street": "Calle Leandro Valle",
+      "amenity": "bus_station",
+      "bus": "yes",
+      "name": "Terminal Metropolitana",
+      "name:es": "Terminal Metropolitana",
+      "public_transport": "station"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 4547092489,
+    "lon": -101.619791,
+    "lat": 21.0947844,
+    "tags": {
+      "addr:street": "Calle Campos Otoñales",
+      "amenity": "bus_station",
+      "name": "AUSL",
+      "name:es": "AUSL",
+      "opening_hours": "Mo-Su 05:00-00:00"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 4552809756,
+    "lon": -100.4387387,
+    "lat": 19.8897517,
+    "tags": {
+      "amenity": "bus_station",
+      "name": "Central de Autobuses de Maravatío"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 4556549889,
+    "lon": -103.4529867,
+    "lat": 25.5358862,
+    "tags": {
+      "addr:street": "Galeana",
+      "amenity": "bus_station",
+      "name": "Autobuses economicos",
+      "name:es": "Autobuses economicos",
+      "wheelchair": "limited"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 4559117290,
+    "lon": -108.996038,
+    "lat": 25.7864168,
+    "tags": {
+      "addr:housenumber": "399",
+      "addr:street": "Tenochtitlan",
+      "amenity": "bus_station",
+      "bus": "yes",
+      "name": "Azules del Noroeste",
+      "public_transport": "station"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 4562922189,
+    "lon": -98.2670854,
+    "lat": 19.0077055,
+    "tags": {
+      "addr:city": "Puebla",
+      "addr:housenumber": "5430",
+      "addr:postcode": "72830",
+      "addr:street": "Via Atlixcayotl",
+      "amenity": "bus_station",
+      "bus": "yes",
+      "name": "Terminal de Autobuses Oro",
+      "name:es": "Autobuses oro terminal",
+      "opening_hours": "24/7",
+      "operator": "Autotransportes Oro",
+      "public_transport": "station",
+      "website": "http://www.autobusesoro.com.mx/terminales.php",
+      "wheelchair": "limited"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 4564425313,
+    "lon": -99.6548891,
+    "lat": 20.3760997,
+    "tags": {
+      "amenity": "bus_station",
+      "bus": "yes",
+      "name": "Central de autobuses de Huichapan",
+      "public_transport": "station"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 4567116690,
+    "lon": -99.1312119,
+    "lat": 19.477127,
+    "tags": {
+      "amenity": "bus_station",
+      "bus": "yes",
+      "name": "Autobuses Teotihuacán",
+      "name:en": "Teotihuacán bus (secondary)",
+      "name:es": "Autobuses Teotihuacán",
+      "public_transport": "station"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 4569439799,
+    "lon": -111.6692347,
+    "lat": 25.0291498,
+    "tags": {
+      "amenity": "bus_station",
+      "internet_access": "wlan",
+      "operator": "Aguila"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 4569458494,
+    "lon": -111.3527442,
+    "lat": 26.0063454,
+    "tags": {
+      "amenity": "bus_station",
+      "internet_access": "wlan"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 4577563492,
+    "lon": -102.2890452,
+    "lat": 21.9700985,
+    "tags": {
+      "amenity": "bus_station",
+      "name": "Terminal 2 Norte",
+      "name:es": "Terminal 2 Norte"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 4584820354,
+    "lon": -100.8297566,
+    "lat": 19.8564501,
+    "tags": {
+      "amenity": "bus_station"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 4586224189,
+    "lon": -104.7071656,
+    "lat": 19.223949,
+    "tags": {
+      "amenity": "bus_station",
+      "bus": "yes",
+      "public_transport": "station"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 4587564895,
+    "lon": -108.996315,
+    "lat": 25.7863943,
+    "tags": {
+      "amenity": "bus_station",
+      "bus": "yes",
+      "name": "Azules del Noroeste",
+      "public_transport": "station"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 4590098295,
+    "lon": -108.987543,
+    "lat": 25.7820063,
+    "tags": {
+      "amenity": "bus_station",
+      "bus": "yes",
+      "name": "TAP",
+      "operator": "TAP",
+      "public_transport": "station"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 4590102191,
+    "lon": -108.988822,
+    "lat": 25.7827638,
+    "tags": {
+      "amenity": "bus_station",
+      "bus": "yes",
+      "operator": "ETN/Elite/Chihuahuenses/Estrella",
+      "public_transport": "station"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 4595646190,
+    "lon": -107.6351181,
+    "lat": 27.7533991,
+    "tags": {
+      "addr:street": "Francisco Villa",
+      "amenity": "bus_station",
+      "bus": "yes",
+      "name": "Autotransportes Noroeste",
+      "public_transport": "station"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 4595803191,
+    "lon": -107.6343908,
+    "lat": 27.7508538,
+    "tags": {
+      "addr:street": "Adolfo López Mateos",
+      "amenity": "bus_station",
+      "name": "Transportes Turisticos (batopillas)"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 4602692339,
+    "lon": -99.1466748,
+    "lat": 19.300358,
+    "tags": {
+      "amenity": "bus_station",
+      "bus": "yes",
+      "name": "CETRAM Huipulco",
+      "public_transport": "station"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 4613112651,
+    "lon": -103.4558261,
+    "lat": 20.7752544,
+    "tags": {
+      "amenity": "bus_station",
+      "name": "Centro de Validación Vehicular Tesistán SyT"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 4615061395,
+    "lon": -99.3435079,
+    "lat": 20.0575614,
+    "tags": {
+      "amenity": "bus_station",
+      "name": "Central de Camiones Local",
+      "name:es": "Central de Camiones Local"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 4635306889,
+    "lon": -98.2057129,
+    "lat": 19.0512195,
+    "tags": {
+      "amenity": "bus_station",
+      "bus": "yes",
+      "public_transport": "station"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 4646472861,
+    "lon": -99.1900788,
+    "lat": 19.3615801,
+    "tags": {
+      "amenity": "bus_station",
+      "bus": "yes",
+      "name": "CETRAM Barranca del Muerto",
+      "public_transport": "station"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 4665934934,
+    "lon": -102.7766302,
+    "lat": 20.3478767,
+    "tags": {
+      "amenity": "bus_station",
+      "bus": "yes",
+      "internet_access": "no",
+      "name": "Central de autobuses Ocotlan",
+      "public_transport": "station"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 4704112904,
+    "lon": -98.2036242,
+    "lat": 19.0044148,
+    "tags": {
+      "amenity": "bus_station",
+      "name": "Parada de Lobobus"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 4710934990,
+    "lon": -103.4597735,
+    "lat": 20.7020093,
+    "tags": {
+      "addr:street": "Avenida Aviación",
+      "amenity": "bus_station",
+      "bus": "yes",
+      "name": "TUFESA BUS COMPANY",
+      "public_transport": "station"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 4717265746,
+    "lon": -99.3674963,
+    "lat": 19.9652116,
+    "tags": {
+      "amenity": "bus_station",
+      "name": "AMMOSA",
+      "operator": "Autobuses Melchor Ocampo"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 4724263215,
+    "lon": -103.3901835,
+    "lat": 20.7299403,
+    "tags": {
+      "amenity": "bus_station",
+      "name": "Ómnibus de México Guadalajara-Mercado del Mar"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 4730902528,
+    "lon": -107.8248998,
+    "lat": 27.5334937,
+    "tags": {
+      "amenity": "bus_station"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 4730902529,
+    "lon": -107.6369207,
+    "lat": 27.7495483,
+    "tags": {
+      "amenity": "bus_station"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 4738917327,
+    "lon": -102.4961838,
+    "lat": 22.7505474,
+    "tags": {
+      "amenity": "bus_station",
+      "name": "Omnibus de Mexico"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 4738917328,
+    "lon": -105.466938,
+    "lat": 28.1969194,
+    "tags": {
+      "amenity": "bus_station",
+      "bus": "yes",
+      "name": "Ómnibus de México Plus",
+      "public_transport": "station"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 4741615624,
+    "lon": -105.4695708,
+    "lat": 28.1990094,
+    "tags": {
+      "addr:street": "Avenida Rio Chuviscar",
+      "amenity": "bus_station",
+      "name": "Transportes Chihuahuenses",
+      "opening_hours": "24/7"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 4741634504,
+    "lon": -99.0588937,
+    "lat": 19.3978626,
+    "tags": {
+      "amenity": "bus_station",
+      "bus": "yes",
+      "internet_access": "no",
+      "internet_access:fee": "no",
+      "name": "Canal de San Juan - Delegacion Iztacalco",
+      "public_transport": "station"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 4790318822,
+    "lon": -115.2757505,
+    "lat": 32.6379131,
+    "tags": {
+      "amenity": "bus_station",
+      "name": "Nicoya",
+      "name:es": "Nicoya"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 4790331922,
+    "lon": -115.3393956,
+    "lat": 32.5702828,
+    "tags": {
+      "amenity": "bus_station",
+      "name": "Thermo Kinuño",
+      "name:es": "Thermo Kinuño"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 4798921626,
+    "lon": -99.1444487,
+    "lat": 19.3429969,
+    "tags": {
+      "amenity": "bus_station",
+      "bus": "yes",
+      "public_transport": "station"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 4888348421,
+    "lon": -110.937749,
+    "lat": 31.2959284,
+    "tags": {
+      "amenity": "bus_station",
+      "bus": "yes",
+      "name": "Central Camionera TAP Nogales",
+      "name:es": "Central Camionera TAP Nogales",
+      "public_transport": "station"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 4900249821,
+    "lon": -101.879468,
+    "lat": 21.0286177,
+    "tags": {
+      "amenity": "bus_station",
+      "name": "Purisa boletos",
+      "name:es": "Purisa boletos"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 4900249823,
+    "lon": -101.5921718,
+    "lat": 21.8660329,
+    "tags": {
+      "amenity": "bus_station",
+      "name": "Boletos flecha amarilla",
+      "name:es": "Boletos flecha amarilla"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 4900249921,
+    "lon": -102.4745172,
+    "lat": 20.272954,
+    "tags": {
+      "amenity": "bus_station",
+      "name": "Taquilla de flecha vista hermosa",
+      "name:es": "Taquilla de flecha vista hermosa"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 4900249923,
+    "lon": -102.1861992,
+    "lat": 21.011835,
+    "tags": {
+      "amenity": "bus_station",
+      "name": "Central de Autobuses de San Julian",
+      "name:es": "san julian boletos"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 4900249924,
+    "lon": -101.9921513,
+    "lat": 20.9947853,
+    "tags": {
+      "amenity": "bus_station",
+      "name": "San Diego de Alejandría boletos",
+      "name:es": "San Diego de Alejandría boletos"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 4900249925,
+    "lon": -102.2438127,
+    "lat": 21.5325873,
+    "tags": {
+      "amenity": "bus_station",
+      "name": "Central de autobuses de encarnacion de diaz",
+      "name:es": "Central de autobuses de encarnacion de diaz"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 4900249926,
+    "lon": -101.9245377,
+    "lat": 21.3582264,
+    "tags": {
+      "amenity": "bus_station",
+      "name": "Central camionera de lagos",
+      "name:es": "Central camionera de lagos",
+      "wheelchair": "yes"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 4900249927,
+    "lon": -102.3560512,
+    "lat": 20.7049262,
+    "tags": {
+      "amenity": "bus_station",
+      "name": "Central camionera de Arandas Jalisco",
+      "name:es": "Central camionera de Arandas Jalisco"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 4900250122,
+    "lon": -103.287512,
+    "lat": 20.6215708,
+    "tags": {
+      "amenity": "bus_station",
+      "bus": "yes",
+      "name": "Central de Guadalajara anden de flecha amarilla",
+      "name:es": "Central de Guadalajara anden de flecha amarilla",
+      "public_transport": "station"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 4900250221,
+    "lon": -102.6674658,
+    "lat": 20.952227,
+    "tags": {
+      "amenity": "bus_station",
+      "name": "Pegueros boletos flecha",
+      "name:es": "Pegueros boletos flecha"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 4906694922,
+    "lon": -111.120055,
+    "lat": 30.5476544,
+    "tags": {
+      "amenity": "bus_station",
+      "bus": "yes",
+      "name": "Central Camionera",
+      "name:es": "Central Camionera",
+      "public_transport": "station"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 4953594922,
+    "lon": -100.9469535,
+    "lat": 25.5372796,
+    "tags": {
+      "amenity": "bus_station",
+      "bus": "yes",
+      "name": "Coahuilenses",
+      "name:en": "Coahuilenses",
+      "name:es": "Coahuilenses",
+      "public_transport": "station"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 4983996121,
+    "lon": -117.02999,
+    "lat": 32.529091,
+    "tags": {
+      "amenity": "bus_station",
+      "bus": "yes",
+      "name:en": "ACN Bus tickets and terminal",
+      "public_transport": "station"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 4987343899,
+    "lon": -99.1300534,
+    "lat": 19.5056556,
+    "tags": {
+      "addr:street": "Avenida Instituto Politécnico Nacional",
+      "amenity": "bus_station",
+      "bus": "yes",
+      "name": "Estación de autobuses Politécnico-Universidad",
+      "public_transport": "station",
+      "wheelchair": "yes"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 4987349521,
+    "lon": -116.963294,
+    "lat": 32.517018,
+    "tags": {
+      "amenity": "bus_station",
+      "bus": "yes",
+      "name:en": "ACN Autobuses coordinados Station",
+      "public_transport": "station"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 4987398144,
+    "lon": -99.180035,
+    "lat": 19.3139518,
+    "tags": {
+      "amenity": "bus_station",
+      "bench": "yes",
+      "covered": "yes",
+      "name": "Investigaciones Filosóficas",
+      "operator": "Pumabús",
+      "public_transport": "platform"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 4987399085,
+    "lon": -99.1811442,
+    "lat": 19.3140764,
+    "tags": {
+      "amenity": "bus_station",
+      "bench": "yes",
+      "covered": "yes",
+      "name": "Investigaciones Filológicas",
+      "operator": "Pumabús",
+      "public_transport": "platform",
+      "ref": "Pumabús Ruta 3",
+      "ref_1": "Pumabús Ruta 10"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 4987402914,
+    "lon": -99.1815201,
+    "lat": 19.3141346,
+    "tags": {
+      "amenity": "bus_station",
+      "bench": "yes",
+      "covered": "yes",
+      "name": "Coordinación de Humanidades",
+      "operator": "Pumabús",
+      "public_transport": "platform",
+      "ref": "Pumabús Ruta 3",
+      "ref_1": "Pumabús Ruta 10"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 4998777908,
+    "lon": -99.1496652,
+    "lat": 19.4272618,
+    "tags": {
+      "amenity": "bus_station",
+      "bus": "yes",
+      "name": "Paradero RTP Balderas",
+      "operator": "M1",
+      "public_transport": "station",
+      "ref": "Ecobús",
+      "ref_1": "Ruta 34 A",
+      "wheelchair": "yes"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 5018042622,
+    "lon": -105.275062,
+    "lat": 20.7107717,
+    "tags": {
+      "amenity": "bus_station",
+      "bus": "yes",
+      "name": "Vallarte Plus",
+      "public_transport": "station"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 5026739313,
+    "lon": -99.6777899,
+    "lat": 19.2623525,
+    "tags": {
+      "amenity": "bus_station",
+      "bus": "yes",
+      "internet_access": "wired",
+      "name": "Linea de transporte publico Adolfo Lopez Mateos",
+      "public_transport": "station"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 5026740705,
+    "lon": -99.612694,
+    "lat": 19.3124937,
+    "tags": {
+      "amenity": "bus_station"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 5063057921,
+    "lon": -99.5940144,
+    "lat": 19.2867181,
+    "tags": {
+      "addr:postcode": "52179",
+      "addr:street": "Calle Manuel J. Clouthier",
+      "amenity": "bus_station",
+      "bus": "yes",
+      "name": "Turismo Y Autobuses Mexico Toluca Triangulo Flecha Sa De Cv",
+      "name:es": "Caminante",
+      "public_transport": "station"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 5076393921,
+    "lon": -98.3243782,
+    "lat": 19.0690844,
+    "tags": {
+      "amenity": "bus_station",
+      "bus": "yes",
+      "name": "Cholula - Puebla",
+      "public_transport": "station"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 5076459828,
+    "lon": -98.7868961,
+    "lat": 20.0545727,
+    "tags": {
+      "amenity": "bus_station",
+      "name": "Ovnibus Station",
+      "name:es": "Ovnibus Station"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 5116493367,
+    "lon": -99.1643102,
+    "lat": 19.4185396,
+    "tags": {
+      "amenity": "bus_station",
+      "bus": "yes",
+      "name": "Insurgentes_1_7",
+      "public_transport": "station"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 5116493368,
+    "lon": -99.1642845,
+    "lat": 19.4183833,
+    "tags": {
+      "amenity": "bus_station",
+      "bus": "yes",
+      "public_transport": "station"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 5133050723,
+    "lon": -99.1956941,
+    "lat": 19.3985327,
+    "tags": {
+      "addr:housenumber": "87",
+      "addr:postcode": "01120",
+      "addr:street": "Avenida Río de Tacubaya",
+      "amenity": "bus_station",
+      "bus": "yes",
+      "name": "Terminal Poniente",
+      "public_transport": "station"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 5213516322,
+    "lon": -99.1035251,
+    "lat": 19.4810822,
+    "tags": {
+      "amenity": "bus_station",
+      "bus": "yes",
+      "name": "Autobuses 107 B",
+      "public_transport": "station"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 5229406955,
+    "lon": -99.1385183,
+    "lat": 19.4803313,
+    "tags": {
+      "amenity": "bus_station",
+      "bus": "yes",
+      "name": "México Central Norte",
+      "public_transport": "station"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 5267355257,
+    "lon": -101.22691,
+    "lat": 27.9327382,
+    "tags": {
+      "amenity": "bus_station",
+      "bus": "yes",
+      "internet_access": "no",
+      "internet_access:fee": "no",
+      "name": "ATMR",
+      "public_transport": "station"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 5274518329,
+    "lon": -101.211126,
+    "lat": 27.9374353,
+    "tags": {
+      "amenity": "bus_station",
+      "bus": "yes",
+      "name": "Muzquiz-Rosita",
+      "public_transport": "station"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 5292129454,
+    "lon": -100.9682896,
+    "lat": 20.4843857,
+    "tags": {
+      "amenity": "bus_station",
+      "name": "Central de Autobuses Cortazar",
+      "wheelchair": "yes"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 5297935748,
+    "lon": -100.837064,
+    "lat": 20.5310418,
+    "tags": {
+      "amenity": "bus_station",
+      "bus": "yes",
+      "public_transport": "station",
+      "wheelchair": "yes"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 5311341923,
+    "lon": -108.4640242,
+    "lat": 25.5746903,
+    "tags": {
+      "amenity": "bus_station",
+      "name": "TAP"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 5335335849,
+    "lon": -102.2478564,
+    "lat": 22.5708413,
+    "tags": {
+      "amenity": "bus_station",
+      "name": "Estación de autobuses Ags-Zac"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 5335335850,
+    "lon": -102.2490473,
+    "lat": 22.5707423,
+    "tags": {
+      "amenity": "bus_station",
+      "name": "Estación de autobuses Zac-Ags"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 5344475744,
+    "lon": -108.4662223,
+    "lat": 25.5745341,
+    "tags": {
+      "amenity": "bus_station",
+      "name": "tufesa"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 5357722121,
+    "lon": -105.247083,
+    "lat": 21.0383792,
+    "tags": {
+      "amenity": "bus_station",
+      "name": "Autobuses de Pacifico",
+      "name:en": "Autobuses de Pacifico"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 5381318242,
+    "lon": -102.2417305,
+    "lat": 19.986868,
+    "tags": {
+      "addr:postcode": "59669",
+      "amenity": "bus_station",
+      "bus": "yes",
+      "name": "estacion lindavista",
+      "public_transport": "station"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 5381790759,
+    "lon": -111.9993861,
+    "lat": 28.8541892,
+    "tags": {
+      "addr:street": "Hermosillo - Bahía Kino",
+      "amenity": "bus_station",
+      "bus": "yes",
+      "name": "Autobuses Mixtos de Hermosillo",
+      "public_transport": "station"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 5392711624,
+    "lon": -99.1977415,
+    "lat": 19.505472,
+    "tags": {
+      "addr:housenumber": "000 S/N",
+      "addr:street": "Cultura Norte",
+      "amenity": "bus_station",
+      "name": "Servicio de Transportes Eléctricos de la CDMX. Depósito de trolebuses.",
+      "opening_hours": "24/7",
+      "phone": "53190740"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 5413794746,
+    "lon": -102.2827509,
+    "lat": 20.3395868,
+    "tags": {
+      "amenity": "bus_station",
+      "bus": "yes",
+      "public_transport": "station"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 5417632623,
+    "lon": -99.0051567,
+    "lat": 19.3634711,
+    "tags": {
+      "amenity": "bus_station",
+      "bus": "yes",
+      "name": "Autobuses fletes y pasajes fipsa",
+      "name:es": "Autobuses fletes y pasajes fipsa",
+      "public_transport": "station"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 5423131548,
+    "lon": -99.1782582,
+    "lat": 19.5438203,
+    "tags": {
+      "amenity": "bus_station",
+      "bus": "yes",
+      "description": "El final y el inicio de la ruta de peseros que viene desde la estación basílica.",
+      "name": "Base Izcalli Piramide",
+      "public_transport": "station"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 5494440221,
+    "lon": -105.2347273,
+    "lat": 20.6023117,
+    "tags": {
+      "addr:housenumber": "365",
+      "addr:street": "Constitución",
+      "amenity": "bus_station",
+      "bus": "yes",
+      "name:en": "Bus to Boca Bay Beach",
+      "public_transport": "station"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 5495030521,
+    "lon": -99.2014527,
+    "lat": 19.439534,
+    "tags": {
+      "addr:street": "Prol. Moliere",
+      "amenity": "bus_station",
+      "bus": "yes",
+      "name": "Ebus Antara",
+      "public_transport": "station",
+      "website": "http://www.ebus.com.mx"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 5504389728,
+    "lon": -99.8461194,
+    "lat": 19.9529096,
+    "tags": {
+      "amenity": "bus_station",
+      "bus": "yes",
+      "image": "https://i.imgur.com/CSd5Mce.jpg",
+      "name": "Central de autobuses Acambay",
+      "public_transport": "station",
+      "wheelchair": "yes"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 5512818327,
+    "lon": -105.2029444,
+    "lat": 21.8085622,
+    "tags": {
+      "amenity": "bus_station",
+      "name:en": "bus station taxi rank to island"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 5540450722,
+    "lon": -111.008558,
+    "lat": 29.130278,
+    "tags": {
+      "addr:street": "Boulevard Lázaro Cárdenas",
+      "amenity": "bus_station",
+      "name": "Pernocta Femot",
+      "opening_hours": "24/7",
+      "phone": "2418412"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 5640353794,
+    "lon": -100.7587167,
+    "lat": 20.2870978,
+    "tags": {
+      "addr:city": "TARIMORO",
+      "addr:postcode": "38700",
+      "addr:street": "ZARAGOZA",
+      "amenity": "bus_station",
+      "bus": "yes",
+      "internet_access": "no",
+      "name": "Central Camionera de Tarimoro",
+      "network": "TERMINAL DE AUTOBUSES",
+      "operator": "TERMINAL DE AUTOBUSES",
+      "public_transport": "station"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 5645107123,
+    "lon": -108.992327,
+    "lat": 25.786424,
+    "tags": {
+      "amenity": "bus_station",
+      "bus": "yes",
+      "name": "Autotransportes de Guasave",
+      "name:es": "Autotransportes de Guasave",
+      "public_transport": "station"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 5760467172,
+    "lon": -98.5813953,
+    "lat": 19.7714894,
+    "tags": {
+      "amenity": "bus_station",
+      "bus": "yes",
+      "name": "Terminal de Autobus Texcoco",
+      "public_transport": "station"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 5761145758,
+    "lon": -98.9629631,
+    "lat": 19.3806766,
+    "tags": {
+      "amenity": "bus_station",
+      "bus": "yes",
+      "internet_access": "no",
+      "name": "Base Saltillo - Pantitlan",
+      "public_transport": "station"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 5761167711,
+    "lon": -98.9607328,
+    "lat": 19.3845846,
+    "tags": {
+      "amenity": "bus_station",
+      "bus": "yes",
+      "internet_access": "no",
+      "name": "Base Coahuila - Pantitlan",
+      "public_transport": "station"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 5762437553,
+    "lon": -116.9718377,
+    "lat": 32.5461476,
+    "tags": {
+      "amenity": "bus_station",
+      "bus": "yes",
+      "name": "Airport Bus Terminal",
+      "public_transport": "station"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 5764114856,
+    "lon": -108.992296,
+    "lat": 25.7859824,
+    "tags": {
+      "amenity": "bus_station",
+      "bus": "yes",
+      "name": "Terminal Sinaloa - El Fuerte",
+      "public_transport": "station"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 5796761142,
+    "lon": -99.084068,
+    "lat": 19.412948,
+    "tags": {
+      "addr:city": "Ciudad de México",
+      "addr:postcode": "15730",
+      "addr:street": "Calz. Ignacio Zaragoza",
+      "amenity": "bus_station",
+      "bus": "yes",
+      "description": "Nueva Terminal en proceso Zaragoza",
+      "internet_access": "wlan",
+      "name": "Terminal CETRAM Zaragoza",
+      "network": "Metrobus",
+      "operator": "Zaragoza",
+      "public_transport": "station",
+      "wheelchair": "yes"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 5852250825,
+    "lon": -101.1819943,
+    "lat": 20.3943332,
+    "tags": {
+      "addr:city": "Valle de Santiago",
+      "addr:housenumber": "24",
+      "addr:postcode": "38400",
+      "addr:street": "Manuel Doblado",
+      "amenity": "bus_station",
+      "bus": "yes",
+      "internet_access": "yes",
+      "name": "Autobuses Urbanos de Valle de Santiago.",
+      "public_transport": "station"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 5866958485,
+    "lon": -112.2639201,
+    "lat": 27.3364502,
+    "tags": {
+      "amenity": "bus_station",
+      "name": "Terminal Santa Rosalia ABC"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 5874825787,
+    "lon": -111.987312,
+    "lat": 26.8890594,
+    "tags": {
+      "amenity": "bus_station",
+      "highway": "bus_stop",
+      "name": "Autobus Aguila y ABC"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 5938105286,
+    "lon": -98.8675026,
+    "lat": 19.6869352,
+    "tags": {
+      "amenity": "bus_station",
+      "bus": "yes",
+      "public_transport": "station"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 5939842926,
+    "lon": -98.8503056,
+    "lat": 19.6940463,
+    "tags": {
+      "amenity": "bus_station",
+      "bus": "yes",
+      "name": "Autobús a Mexico Norte",
+      "name:en": "Bus to Mexico Norte",
+      "public_transport": "station"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 5966746585,
+    "lon": -99.1529871,
+    "lat": 19.3012495,
+    "tags": {
+      "amenity": "bus_station"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 6077133385,
+    "lon": -105.4360228,
+    "lat": 20.8681095,
+    "tags": {
+      "amenity": "bus_station",
+      "name": "buses a Vallarta",
+      "name:en": "buses to Vallarta",
+      "name:es": "buses a Vallarta",
+      "name:pl": "busy do P.Vallarta"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 6101411017,
+    "lon": -99.12018,
+    "lat": 19.4959553,
+    "tags": {
+      "amenity": "bus_station",
+      "bus": "yes",
+      "name": "Paradero de Indios Verdes",
+      "public_transport": "station"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 6123889226,
+    "lon": -101.235702,
+    "lat": 19.6855207,
+    "tags": {
+      "addr:city": "Morelia",
+      "addr:housenumber": "1020",
+      "addr:street": "Avenida Siervo de la Nación",
+      "amenity": "bus_station",
+      "bus": "yes",
+      "description": "BASE DE LAS COMBIS DE LA RUTA GRIS DE LA CIUDAD DE mORELIA",
+      "internet_access": "yes",
+      "name": "Base Colectivos Ruta Gris",
+      "network": "Sistema de Transporte Público Colectivo de Morelia",
+      "operator": "Colectivos Ruta Gris S.C. de R.L.",
+      "public_transport": "station"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 6133089425,
+    "lon": -102.8463373,
+    "lat": 19.1904863,
+    "tags": {
+      "addr:city": "Tepalcatepec",
+      "addr:housenumber": "134",
+      "addr:postcode": "60540",
+      "addr:street": "Belisario Domínguez",
+      "amenity": "bus_station",
+      "bus": "yes",
+      "internet_access": "wlan",
+      "name": "Central de autobuses Galeana",
+      "network": "Galeana y Paraíso",
+      "operator": "Galeana",
+      "public_transport": "station"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 6138878799,
+    "lon": -100.5480709,
+    "lat": 19.688711,
+    "tags": {
+      "amenity": "bus_station",
+      "name": "Bus a Angangueo",
+      "name:en": "Bus to Angangueo",
+      "name:es": "Bus a Angangueo"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 6152783532,
+    "lon": -105.2828148,
+    "lat": 20.7305345,
+    "tags": {
+      "amenity": "bus_station",
+      "bus": "yes",
+      "name": "TAP",
+      "public_transport": "station"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 6152783534,
+    "lon": -105.2764428,
+    "lat": 20.710429,
+    "tags": {
+      "amenity": "bus_station",
+      "bus": "yes",
+      "name": "TAP",
+      "public_transport": "stop_area"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 6182612985,
+    "lon": -105.6648023,
+    "lat": 26.9305835,
+    "tags": {
+      "amenity": "bus_station",
+      "name": "Transporte Ballezanos"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 6185807085,
+    "lon": -104.9197535,
+    "lat": 27.1292123,
+    "tags": {
+      "amenity": "bus_station",
+      "bus": "yes",
+      "name": "Transporte Ballezanos",
+      "name:es": "Transporte Ballezanos",
+      "phone": "+52 629 542 6879",
+      "public_transport": "station"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 6240187789,
+    "lon": -98.1534376,
+    "lat": 24.8511109,
+    "tags": {
+      "amenity": "bus_station",
+      "bus": "yes",
+      "name": "Omnibus de Mexico",
+      "public_transport": "station"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 6272091407,
+    "lon": -98.2468693,
+    "lat": 19.3153428,
+    "tags": {
+      "amenity": "bus_station",
+      "bus": "yes",
+      "name": "Autotransportes Tlaxcala Apizaco Huamantla",
+      "public_transport": "station"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 6272091408,
+    "lon": -98.2469504,
+    "lat": 19.3151605,
+    "tags": {
+      "amenity": "bus_station",
+      "bus": "yes",
+      "name": "Autobuses Verdes",
+      "public_transport": "station"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 6272091409,
+    "lon": -98.2467078,
+    "lat": 19.315477,
+    "tags": {
+      "amenity": "bus_station",
+      "bus": "yes",
+      "name": "ADO",
+      "public_transport": "station"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 6309388500,
+    "lon": -99.1172703,
+    "lat": 20.6129912,
+    "tags": {
+      "amenity": "bus_station",
+      "bus": "yes",
+      "name": "Cardonal-Ixmiquilpan",
+      "public_transport": "station"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 6317167885,
+    "lon": -110.1736728,
+    "lat": 23.3669361,
+    "tags": {
+      "amenity": "bus_station",
+      "bus": "yes",
+      "name": "Águila Autotransportes",
+      "public_transport": "station"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 6321998042,
+    "lon": -109.702432,
+    "lat": 23.05441,
+    "tags": {
+      "amenity": "bus_station",
+      "bus": "yes",
+      "public_transport": "station"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 6321998043,
+    "lon": -110.3115263,
+    "lat": 24.1157897,
+    "tags": {
+      "amenity": "bus_station",
+      "bus": "yes",
+      "name": "Terminal Turistica",
+      "public_transport": "station"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 6346909228,
+    "lon": -105.1665585,
+    "lat": 27.6867059,
+    "tags": {
+      "amenity": "bus_station",
+      "bus": "yes",
+      "name": "Autotransportes Rápidos Delicias",
+      "public_transport": "station"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 6347863115,
+    "lon": -116.9650414,
+    "lat": 32.425547,
+    "tags": {
+      "amenity": "bus_station",
+      "bus": "yes",
+      "name": "ALTISA Del Prado",
+      "public_transport": "station"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 6389639893,
+    "lon": -99.0587572,
+    "lat": 19.5399219,
+    "tags": {
+      "addr:city": "Ecatepec de Morelos",
+      "addr:housenumber": "S/N",
+      "addr:postcode": "55547",
+      "addr:street": "Mezquite",
+      "amenity": "bus_station",
+      "bus": "yes",
+      "name": "Terminal Mexibús Mexicable",
+      "network": "Línea 4",
+      "operator": "Mexibús",
+      "public_transport": "station"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 6402605179,
+    "lon": -99.349678,
+    "lat": 20.4091818,
+    "tags": {
+      "amenity": "bus_station",
+      "bus": "yes",
+      "name": "AVM",
+      "public_transport": "station"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 6416135723,
+    "lon": -98.9124349,
+    "lat": 20.2204407,
+    "tags": {
+      "amenity": "bus_station",
+      "bus": "yes",
+      "name": "ATIAC",
+      "public_transport": "station"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 6417388978,
+    "lon": -98.927845,
+    "lat": 19.2256767,
+    "tags": {
+      "amenity": "bus_station",
+      "bus": "yes",
+      "name": "Parada del Panteón",
+      "public_transport": "station"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 6417388979,
+    "lon": -98.9246988,
+    "lat": 19.2262719,
+    "tags": {
+      "amenity": "bus_station",
+      "bus": "yes",
+      "name": "Segunda Parada",
+      "public_transport": "station"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 6417388980,
+    "lon": -98.9210958,
+    "lat": 19.2278969,
+    "tags": {
+      "amenity": "bus_station",
+      "bus": "yes",
+      "name": "Tercer Parada",
+      "public_transport": "station"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 6426811679,
+    "lon": -98.3951125,
+    "lat": 20.9943391,
+    "tags": {
+      "amenity": "bus_station",
+      "bus": "yes",
+      "name": "Cochiscuatitla",
+      "public_transport": "station"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 6437406458,
+    "lon": -98.6661725,
+    "lat": 20.2857838,
+    "tags": {
+      "amenity": "bus_station",
+      "bus": "yes",
+      "name": "Pachuca-Atotonilco",
+      "public_transport": "station"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 6437449134,
+    "lon": -98.6711238,
+    "lat": 20.2871625,
+    "tags": {
+      "amenity": "bus_station",
+      "bus": "yes",
+      "name": "Atotonilco",
+      "public_transport": "station"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 6437517251,
+    "lon": -98.6665909,
+    "lat": 20.2866714,
+    "tags": {
+      "amenity": "bus_station",
+      "bus": "yes",
+      "name": "Atotonilco-Potrero Los Reyes",
+      "public_transport": "station"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 6437517275,
+    "lon": -98.6684899,
+    "lat": 20.2855028,
+    "tags": {
+      "amenity": "bus_station",
+      "bus": "yes",
+      "name": "Atotonilco-Santa Ana",
+      "public_transport": "station"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 6438642680,
+    "lon": -98.6691132,
+    "lat": 20.2874706,
+    "tags": {
+      "amenity": "bus_station",
+      "bus": "yes",
+      "public_transport": "station"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 6438734749,
+    "lon": -98.6677426,
+    "lat": 20.2880102,
+    "tags": {
+      "amenity": "bus_station",
+      "bus": "yes",
+      "name": "Atotonilco-Nogalera",
+      "public_transport": "station"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 6438740711,
+    "lon": -98.6663827,
+    "lat": 20.286775,
+    "tags": {
+      "amenity": "bus_station",
+      "bus": "yes",
+      "name": "Atotonilco-Montecillos",
+      "public_transport": "station"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 6438801575,
+    "lon": -98.6680886,
+    "lat": 20.285668,
+    "tags": {
+      "amenity": "bus_station",
+      "bus": "yes",
+      "name": "Atotonilco-Tezahuapa",
+      "public_transport": "station"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 6444273720,
+    "lon": -98.7180764,
+    "lat": 20.407534,
+    "tags": {
+      "amenity": "bus_station",
+      "bus": "yes",
+      "name": "Cerro Colorado",
+      "public_transport": "station"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 6458471887,
+    "lon": -99.1763853,
+    "lat": 19.3309711,
+    "tags": {
+      "amenity": "bus_station",
+      "bus": "yes",
+      "public_transport": "station"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 6460437282,
+    "lon": -99.2211981,
+    "lat": 20.0077641,
+    "tags": {
+      "amenity": "bus_station",
+      "bus": "yes",
+      "name": "Atotonilco de Tula",
+      "public_transport": "station"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 6461667543,
+    "lon": -99.2201989,
+    "lat": 20.0080678,
+    "tags": {
+      "amenity": "bus_station",
+      "bus": "yes",
+      "name": "Atotonilco-Cañada",
+      "public_transport": "station"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 6461667548,
+    "lon": -99.2201507,
+    "lat": 20.0082367,
+    "tags": {
+      "amenity": "bus_station",
+      "bus": "yes",
+      "name": "Atotonilco-Cruz Azul",
+      "public_transport": "station"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 6461769883,
+    "lon": -99.2200254,
+    "lat": 20.0069594,
+    "tags": {
+      "amenity": "bus_station",
+      "bus": "yes",
+      "name": "UST",
+      "public_transport": "station"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 6463155116,
+    "lon": -99.2200911,
+    "lat": 20.0080129,
+    "tags": {
+      "amenity": "bus_station",
+      "bus": "yes",
+      "name": "AVM",
+      "public_transport": "station"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 6470498195,
+    "lon": -99.0705534,
+    "lat": 19.6065049,
+    "tags": {
+      "addr:postcode": "55028",
+      "addr:street": "flor silvestre",
+      "amenity": "bus_station",
+      "bus": "yes",
+      "ele": "19.61",
+      "internet_access": "no",
+      "name": "vista hermosa r44",
+      "network": "44 ruta",
+      "public_transport": "station"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 6470498196,
+    "lon": -99.0695162,
+    "lat": 19.6069194,
+    "tags": {
+      "amenity": "bus_station",
+      "bus": "yes",
+      "name": "vista hermosa autobuses netzahualpilli",
+      "public_transport": "station"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 6470581052,
+    "lon": -99.0674528,
+    "lat": 19.6088699,
+    "tags": {
+      "amenity": "bus_station",
+      "bus": "yes",
+      "name": "la papeleria azul",
+      "network": "ruta 44 ruta an",
+      "public_transport": "station"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 6470581054,
+    "lon": -99.0640714,
+    "lat": 19.6071645,
+    "tags": {
+      "amenity": "bus_station",
+      "bus": "yes",
+      "name": "la curva",
+      "public_transport": "station"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 6470581055,
+    "lon": -99.062095,
+    "lat": 19.605071,
+    "tags": {
+      "amenity": "bus_station",
+      "bus": "yes",
+      "name": "la Torre",
+      "public_transport": "station"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 6470771257,
+    "lon": -99.0751487,
+    "lat": 19.6094475,
+    "tags": {
+      "amenity": "bus_station",
+      "bus": "yes",
+      "name": "la joya",
+      "public_transport": "station"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 6470771258,
+    "lon": -99.0665098,
+    "lat": 19.6179366,
+    "tags": {
+      "amenity": "bus_station",
+      "bus": "yes",
+      "name": "Elektra",
+      "public_transport": "station"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 6470787035,
+    "lon": -99.0694224,
+    "lat": 19.614343,
+    "tags": {
+      "amenity": "bus_station",
+      "bus": "yes",
+      "name": "Panteón de Guadalupe Victoria",
+      "public_transport": "station"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 6475580726,
+    "lon": -98.5826952,
+    "lat": 20.8968287,
+    "tags": {
+      "amenity": "bus_station",
+      "bus": "yes",
+      "name": "Coamitla-Papatlatla",
+      "public_transport": "station"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 6475710315,
+    "lon": -98.5832157,
+    "lat": 20.8979364,
+    "tags": {
+      "amenity": "bus_station",
+      "bus": "yes",
+      "name": "Calnali-Huejutla",
+      "public_transport": "station"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 6475765969,
+    "lon": -98.5836945,
+    "lat": 20.8972567,
+    "tags": {
+      "amenity": "bus_station",
+      "bus": "yes",
+      "public_transport": "station"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 6476958585,
+    "lon": -108.99625,
+    "lat": 25.7863727,
+    "tags": {
+      "amenity": "bus_station",
+      "bus": "yes",
+      "name": "Buses para El Fuerte",
+      "name:en": "Bus to El Fuerte",
+      "name:es": "Buses para El Fuerte",
+      "public_transport": "station"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 6480886767,
+    "lon": -98.451878,
+    "lat": 20.9012986,
+    "tags": {
+      "amenity": "bus_station",
+      "bus": "yes",
+      "name": "Papatlatla",
+      "public_transport": "station"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 6481134462,
+    "lon": -99.1176202,
+    "lat": 20.6138719,
+    "tags": {
+      "amenity": "bus_station",
+      "bus": "yes",
+      "public_transport": "station"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 6481134463,
+    "lon": -99.1174727,
+    "lat": 20.6140678,
+    "tags": {
+      "amenity": "bus_station",
+      "bus": "yes",
+      "name": "Cardonal-Tolantongo",
+      "public_transport": "station"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 6482988421,
+    "lon": -99.1181633,
+    "lat": 20.615756,
+    "tags": {
+      "amenity": "bus_station",
+      "bus": "yes",
+      "name": "Pozuelos-Sauz-Ixmiquilpan",
+      "public_transport": "station"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 6485805350,
+    "lon": -99.1446687,
+    "lat": 20.6334871,
+    "tags": {
+      "amenity": "bus_station",
+      "bus": "yes",
+      "name": "Ixmiquilpan-Cerritos",
+      "public_transport": "station"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 6485857482,
+    "lon": -99.1580958,
+    "lat": 20.6360544,
+    "tags": {
+      "amenity": "bus_station",
+      "bus": "yes",
+      "name": "San Miguel Jigui-Ixmiquilpan",
+      "public_transport": "station"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 6495331319,
+    "lon": -98.3097082,
+    "lat": 20.0362398,
+    "tags": {
+      "amenity": "bus_station",
+      "bus": "yes",
+      "name": "Santa María-Cuautepec",
+      "public_transport": "station"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 6496470118,
+    "lon": -98.3096644,
+    "lat": 20.0340159,
+    "tags": {
+      "amenity": "bus_station",
+      "bus": "yes",
+      "name": "Cuautepec-Almoloya",
+      "public_transport": "station"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 6497545658,
+    "lon": -98.3084239,
+    "lat": 20.0350679,
+    "tags": {
+      "amenity": "bus_station",
+      "bus": "yes",
+      "name": "San Aparicio",
+      "public_transport": "station"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 6497707675,
+    "lon": -98.3091427,
+    "lat": 20.036096,
+    "tags": {
+      "amenity": "bus_station",
+      "bus": "yes",
+      "name": "Cuautepec-Tulantepec",
+      "public_transport": "station"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 6497713398,
+    "lon": -98.3101432,
+    "lat": 20.0361767,
+    "tags": {
+      "amenity": "bus_station",
+      "bus": "yes",
+      "name": "Cuautepec-Texcaltepec",
+      "public_transport": "station"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 6497792387,
+    "lon": -98.3104116,
+    "lat": 20.0361732,
+    "tags": {
+      "amenity": "bus_station",
+      "bus": "yes",
+      "name": "Cuautepec-Tepeyac",
+      "public_transport": "station"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 6497811351,
+    "lon": -98.3114322,
+    "lat": 20.0361587,
+    "tags": {
+      "amenity": "bus_station",
+      "bus": "yes",
+      "name": "Cuautepec-Tulancingo",
+      "public_transport": "station"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 6502527976,
+    "lon": -99.0665461,
+    "lat": 19.6084102,
+    "tags": {
+      "amenity": "bus_station",
+      "bus": "yes",
+      "name": "la iglesia",
+      "public_transport": "station"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 6504673349,
+    "lon": -99.0689907,
+    "lat": 19.607784,
+    "tags": {
+      "amenity": "bus_station",
+      "bus": "yes",
+      "name": "las pipas",
+      "public_transport": "station"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 6524253811,
+    "lon": -99.4116485,
+    "lat": 20.2852955,
+    "tags": {
+      "amenity": "bus_station",
+      "bus": "yes",
+      "name": "Chapantongo",
+      "public_transport": "station"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 6530442896,
+    "lon": -102.3350054,
+    "lat": 21.2461452,
+    "tags": {
+      "amenity": "bus_station",
+      "bus": "yes",
+      "name": "Vieja central de autobuses",
+      "public_transport": "station"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 6532975885,
+    "lon": -106.3895796,
+    "lat": 23.23476,
+    "tags": {
+      "amenity": "bus_station",
+      "name": "ACN Autobus"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 6535334667,
+    "lon": -106.1244954,
+    "lat": 28.7039681,
+    "tags": {
+      "amenity": "bus_station",
+      "bus": "yes",
+      "name": "Terminal Norte",
+      "public_transport": "station"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 6564066706,
+    "lon": -98.9264177,
+    "lat": 21.1978764,
+    "tags": {
+      "amenity": "bus_station",
+      "bus": "yes",
+      "name": "El Zacatal",
+      "public_transport": "station"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 6572334195,
+    "lon": -99.2314283,
+    "lat": 20.3310816,
+    "tags": {
+      "amenity": "bus_station",
+      "bus": "yes",
+      "name": "Chilcuautla",
+      "public_transport": "station"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 6612001500,
+    "lon": -98.703657,
+    "lat": 19.9914934,
+    "tags": {
+      "amenity": "bus_station",
+      "bus": "yes",
+      "name": "La Paloma",
+      "public_transport": "station"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 6612298707,
+    "lon": -98.6653179,
+    "lat": 20.0501799,
+    "tags": {
+      "amenity": "bus_station",
+      "bus": "yes",
+      "name": "Tizahuapán",
+      "public_transport": "station"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 6617579204,
+    "lon": -98.6388361,
+    "lat": 20.0659223,
+    "tags": {
+      "amenity": "bus_station",
+      "bus": "yes",
+      "name": "Xolostitla",
+      "public_transport": "station"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 6629720940,
+    "lon": -99.024132,
+    "lat": 19.3655017,
+    "tags": {
+      "amenity": "bus_station",
+      "bus": "yes",
+      "highway": "bus_stop",
+      "name": "Ejército de Oriente",
+      "operator": "RTP",
+      "public_transport": "station"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 6629824498,
+    "lon": -99.0625413,
+    "lat": 19.4311669,
+    "tags": {
+      "amenity": "bus_station",
+      "bus": "yes",
+      "highway": "bus_stop",
+      "name": "Arenal 4° Sección",
+      "operator": "RTP",
+      "public_transport": "station"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 6630285603,
+    "lon": -98.9590867,
+    "lat": 19.3214829,
+    "tags": {
+      "amenity": "bus_station",
+      "bus": "yes",
+      "highway": "bus_stop",
+      "name": "Santa Catarina",
+      "operator": "RTP",
+      "public_transport": "station"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 6630622711,
+    "lon": -99.1395768,
+    "lat": 19.561334,
+    "tags": {
+      "amenity": "bus_station",
+      "bus": "yes",
+      "highway": "bus_stop",
+      "name": "El Tepetatal (El Charco)",
+      "operator": "RTP",
+      "public_transport": "station"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 6630644291,
+    "lon": -99.1243561,
+    "lat": 19.5492218,
+    "tags": {
+      "amenity": "bus_station",
+      "bus": "yes",
+      "highway": "bus_stop",
+      "name": "Cocoyotes (La Brecha)",
+      "operator": "RTP",
+      "public_transport": "station"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 6630658667,
+    "lon": -99.1346778,
+    "lat": 19.571072,
+    "tags": {
+      "amenity": "bus_station",
+      "bus": "yes",
+      "highway": "bus_stop",
+      "name": "Lomas de Cuautepec",
+      "operator": "RTP",
+      "public_transport": "station"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 6630687841,
+    "lon": -99.1262787,
+    "lat": 19.5663214,
+    "tags": {
+      "amenity": "bus_station",
+      "bus": "yes",
+      "highway": "bus_stop",
+      "name": "La Forestal",
+      "operator": "RTP",
+      "public_transport": "station"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 6631951066,
+    "lon": -99.0734791,
+    "lat": 19.5015185,
+    "tags": {
+      "amenity": "bus_station",
+      "bus": "yes",
+      "highway": "bus_stop",
+      "name": "San Felipe de Jesús (León de los Aldama)",
+      "operator": "RTP",
+      "public_transport": "station"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 6639564962,
+    "lon": -98.9892969,
+    "lat": 19.3370898,
+    "tags": {
+      "amenity": "bus_station",
+      "bus": "yes",
+      "highway": "bus_stop",
+      "name": "San Miguel Teotongo (Avisadero)",
+      "operator": "RTP",
+      "public_transport": "station"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 6639571376,
+    "lon": -99.0287134,
+    "lat": 19.327658,
+    "tags": {
+      "amenity": "bus_station",
+      "bus": "yes",
+      "highway": "bus_stop",
+      "name": "Colonia Buenavista",
+      "operator": "RTP",
+      "public_transport": "station",
+      "shelter": "yes"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 6639575803,
+    "lon": -99.0033454,
+    "lat": 19.3323894,
+    "tags": {
+      "amenity": "bus_station",
+      "bus": "yes",
+      "highway": "bus_stop",
+      "name": "Ampliación Santiago",
+      "operator": "RTP",
+      "public_transport": "station"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 6639624772,
+    "lon": -99.0252821,
+    "lat": 19.331506,
+    "tags": {
+      "amenity": "bus_station",
+      "bus": "yes",
+      "highway": "bus_stop",
+      "name": "Palmitas",
+      "operator": "RTP",
+      "public_transport": "station"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 6642039031,
+    "lon": -98.9900579,
+    "lat": 19.3475584,
+    "tags": {
+      "amenity": "bus_station",
+      "bus": "yes",
+      "highway": "bus_stop",
+      "name": "San Miguel Teotongo (Torres)",
+      "operator": "RTP",
+      "public_transport": "station"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 6644022695,
+    "lon": -99.0889557,
+    "lat": 20.2432362,
+    "tags": {
+      "amenity": "bus_station",
+      "bus": "yes",
+      "name": "San Juan Tepa",
+      "public_transport": "station"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 6697956617,
+    "lon": -98.3175786,
+    "lat": 19.0316985,
+    "tags": {
+      "amenity": "bus_station",
+      "bus": "yes",
+      "internet_access": "no",
+      "public_transport": "station"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 6697956618,
+    "lon": -98.3174951,
+    "lat": 19.0315311,
+    "tags": {
+      "amenity": "bus_station",
+      "bus": "yes",
+      "internet_access": "no",
+      "public_transport": "station"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 6816511440,
+    "lon": -98.2455055,
+    "lat": 19.0086858,
+    "tags": {
+      "amenity": "bus_station",
+      "bus": "yes",
+      "internet_access": "wlan",
+      "name": "Paseo Destino",
+      "public_transport": "station"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 6852355985,
+    "lon": -116.9612939,
+    "lat": 32.506716,
+    "tags": {
+      "amenity": "bus_station",
+      "bus": "yes",
+      "name": "Centro de Transporte - Los Santos",
+      "public_transport": "station"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 6872538158,
+    "lon": -99.0703469,
+    "lat": 19.5718564,
+    "tags": {
+      "amenity": "bus_station",
+      "bus": "yes",
+      "name": "Base San Pedro Santa Clara La Presa",
+      "network": "San Pedro Santa Clara",
+      "public_transport": "station"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 6880032285,
+    "lon": -109.7036047,
+    "lat": 23.6784158,
+    "tags": {
+      "amenity": "bus_station"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 6907063833,
+    "lon": -98.9387438,
+    "lat": 19.634501,
+    "tags": {
+      "amenity": "bus_station",
+      "bus": "yes",
+      "public_transport": "station"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 6909848485,
+    "lon": -98.2452391,
+    "lat": 19.0089437,
+    "tags": {
+      "amenity": "bus_station",
+      "bus": "yes",
+      "name": "Terminal Paseo Destino",
+      "public_transport": "station"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 6909848685,
+    "lon": -98.3090747,
+    "lat": 19.0688125,
+    "tags": {
+      "amenity": "bus_station",
+      "bus": "yes",
+      "name": "Terminal super rapidos",
+      "public_transport": "station"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 6919707786,
+    "lon": -98.4063466,
+    "lat": 19.1557016,
+    "tags": {
+      "amenity": "bus_station",
+      "name": "Terminal Huejotzingo",
+      "operator": "Super Rápidos"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 6960512297,
+    "lon": -98.3998451,
+    "lat": 26.0036133,
+    "tags": {
+      "amenity": "bus_station",
+      "bus": "yes",
+      "name": "Terminal 20 Esfuerzo",
+      "public_transport": "station"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 6960668360,
+    "lon": -98.4002792,
+    "lat": 26.0199322,
+    "tags": {
+      "amenity": "bus_station",
+      "bus": "yes",
+      "name": "Terminal Bugambilias",
+      "public_transport": "station"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 6967518885,
+    "lon": -100.3582996,
+    "lat": 20.576552,
+    "tags": {
+      "amenity": "bus_station",
+      "name": "Flecha Amarilla"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 7027299246,
+    "lon": -102.2096812,
+    "lat": 19.8887836,
+    "tags": {
+      "amenity": "bus_station",
+      "name": "Para Autobuses Tangancicuaro - Zamora"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 7055687385,
+    "lon": -102.180085,
+    "lat": 25.438477,
+    "tags": {
+      "addr:housenumber": "179",
+      "addr:street": "Ramos Arizpe",
+      "amenity": "bus_station",
+      "name": "Parras-Torreon station"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 7057078985,
+    "lon": -102.1735368,
+    "lat": 25.4413556,
+    "tags": {
+      "amenity": "bus_station"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 7057451885,
+    "lon": -102.9785857,
+    "lat": 25.7599423,
+    "tags": {
+      "amenity": "bus_station",
+      "bus": "yes",
+      "name": "Transportes del Norte",
+      "public_transport": "station"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 7058320185,
+    "lon": -102.059808,
+    "lat": 26.9884785,
+    "tags": {
+      "amenity": "bus_station"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 7096122549,
+    "lon": -105.284389,
+    "lat": 21.541824,
+    "tags": {
+      "amenity": "bus_station",
+      "bus": "yes",
+      "name": "Autobuses Coordinados de Nayarit",
+      "public_transport": "station"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 7124869612,
+    "lon": -99.022044,
+    "lat": 19.5824784,
+    "tags": {
+      "amenity": "bus_station",
+      "bus": "yes",
+      "name": "Base Combis Las Américas",
+      "public_transport": "station"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 7159647747,
+    "lon": -99.0704152,
+    "lat": 19.661248,
+    "tags": {
+      "amenity": "bus_station",
+      "bus": "yes",
+      "name": "Base Jaltenco",
+      "public_transport": "station"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 7176270885,
+    "lon": -98.672118,
+    "lat": 20.1356114,
+    "tags": {
+      "amenity": "bus_station",
+      "bus": "yes",
+      "name": "Combie a Pachuca",
+      "public_transport": "station"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 7180105098,
+    "lon": -104.3646554,
+    "lat": 19.1234262,
+    "tags": {
+      "amenity": "bus_station",
+      "bus": "yes",
+      "name": "Transportes Rojos Suburbanos el  Colombo",
+      "public_transport": "station"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 7182226385,
+    "lon": -98.2023356,
+    "lat": 19.0733704,
+    "tags": {
+      "amenity": "bus_station",
+      "bus": "yes",
+      "name:en": "Bus to Natívitas",
+      "public_transport": "station"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 7209619418,
+    "lon": -99.0206274,
+    "lat": 19.5821871,
+    "tags": {
+      "amenity": "bus_station",
+      "bus": "yes",
+      "name": "Primera Plus Ecatepec Plaza Las Américas",
+      "public_transport": "station"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 7214185285,
+    "lon": -101.5825241,
+    "lat": 21.0592583,
+    "tags": {
+      "amenity": "bus_station",
+      "name": "Unebus Guanajuato"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 7253403985,
+    "lon": -99.8981567,
+    "lat": 20.5174245,
+    "tags": {
+      "amenity": "bus_station",
+      "name": "Tequisquiapan",
+      "name:en": "Tequisquiapan"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 7257066437,
+    "lon": -98.7989021,
+    "lat": 19.0337924,
+    "tags": {
+      "addr:city": "Estado de México",
+      "addr:housenumber": "115",
+      "addr:postcode": "56800",
+      "addr:street": "Avenida José Antonio Alzate Sur",
+      "amenity": "bus_station",
+      "bus": "yes",
+      "name": "Terminal Volcanes",
+      "public_transport": "station"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 7286967685,
+    "lon": -99.0484771,
+    "lat": 19.6365727,
+    "tags": {
+      "amenity": "bus_station",
+      "bus": "yes",
+      "name": "Paradero Universidad Mexiquense",
+      "public_transport": "station"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 7292779085,
+    "lon": -106.0753134,
+    "lat": 28.6415683,
+    "tags": {
+      "amenity": "bus_station",
+      "name": "Noroeste",
+      "website": "https://www.noroesteusa.com/"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 7294221493,
+    "lon": -98.2943689,
+    "lat": 26.0584014,
+    "tags": {
+      "amenity": "bus_station",
+      "bus": "yes",
+      "name": "Transpais",
+      "public_transport": "station"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 7310611633,
+    "lon": -99.0787312,
+    "lat": 22.5541144,
+    "tags": {
+      "amenity": "bus_station",
+      "bus": "yes",
+      "name": "Estación Transpaís",
+      "public_transport": "station"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 7326371261,
+    "lon": -99.9849486,
+    "lat": 21.9230244,
+    "tags": {
+      "amenity": "bus_station",
+      "bus": "yes",
+      "name": "Autobuses Zima Real",
+      "public_transport": "station"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 7326371283,
+    "lon": -99.9954467,
+    "lat": 21.9236005,
+    "tags": {
+      "amenity": "bus_station",
+      "bus": "yes",
+      "name": "Autobuses Chavez",
+      "public_transport": "station"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 7387206285,
+    "lon": -105.282778,
+    "lat": 20.7304058,
+    "tags": {
+      "amenity": "bus_station",
+      "bus": "yes",
+      "name": "Primera Plus",
+      "public_transport": "station"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 7392883024,
+    "lon": -98.2458912,
+    "lat": 19.0088478,
+    "tags": {
+      "amenity": "bus_station",
+      "bus": "yes",
+      "name": "E-Bus",
+      "operator": "Paseo Destino",
+      "public_transport": "station"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 7392883025,
+    "lon": -98.2457789,
+    "lat": 19.008705,
+    "tags": {
+      "amenity": "bus_station",
+      "bus": "yes",
+      "name": "Estrella Roja",
+      "network": "estrella Roja",
+      "operator": "Paseo Destino",
+      "public_transport": "station"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 7392924367,
+    "lon": -102.9785434,
+    "lat": 25.7591936,
+    "tags": {
+      "amenity": "bus_station",
+      "bus": "yes",
+      "name": "Central de Autobuses",
+      "public_transport": "station"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 7396405042,
+    "lon": -99.154908,
+    "lat": 19.2730258,
+    "tags": {
+      "amenity": "bus_station",
+      "bus": "yes",
+      "internet_access": "no",
+      "name": "Paradero Camiones a La Joya / Tasqueña",
+      "public_transport": "station"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 7439801520,
+    "lon": -98.1517255,
+    "lat": 24.8471253,
+    "tags": {
+      "amenity": "bus_station",
+      "bus": "yes",
+      "name": "Estrella Blanca",
+      "public_transport": "station"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 7526506301,
+    "lon": -99.0906946,
+    "lat": 19.4171499,
+    "tags": {
+      "amenity": "bus_station",
+      "bus": "yes",
+      "name": "Villas de San Martín",
+      "network": "Ruta 36",
+      "operator": "Ruta 36",
+      "public_transport": "station"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 7566757915,
+    "lon": -98.8787528,
+    "lat": 21.2293457,
+    "tags": {
+      "amenity": "bus_station",
+      "bus": "yes",
+      "name": "Tamán",
+      "public_transport": "station"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 7566789671,
+    "lon": -98.7885619,
+    "lat": 21.2592081,
+    "tags": {
+      "amenity": "bus_station",
+      "bus": "yes",
+      "name": "Terminal Transpaís",
+      "public_transport": "station"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 7566789676,
+    "lon": -98.7891681,
+    "lat": 21.2595343,
+    "tags": {
+      "amenity": "bus_station",
+      "bus": "yes",
+      "name": "Terminal Vencedor",
+      "public_transport": "station"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 7566789677,
+    "lon": -98.7889455,
+    "lat": 21.259373,
+    "tags": {
+      "amenity": "bus_station",
+      "bus": "yes",
+      "name": "Tamán-Tamazunchale",
+      "public_transport": "station"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 7566789685,
+    "lon": -98.7888087,
+    "lat": 21.2594968,
+    "tags": {
+      "amenity": "bus_station",
+      "bus": "yes",
+      "name": "Chapulhuacanito-Tamazunchale",
+      "public_transport": "station"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 7566789686,
+    "lon": -98.7895007,
+    "lat": 21.2598642,
+    "tags": {
+      "amenity": "bus_station",
+      "bus": "yes",
+      "name": "Tezapotla-Tamazunchale",
+      "public_transport": "station"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 7566789687,
+    "lon": -98.7905672,
+    "lat": 21.260981,
+    "tags": {
+      "amenity": "bus_station",
+      "bus": "yes",
+      "name": "Terminal de Autobuses Boulevard",
+      "public_transport": "station"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 7567082101,
+    "lon": -105.1742188,
+    "lat": 27.6940002,
+    "tags": {
+      "amenity": "bus_station",
+      "name": "Omnibus de Mexico"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 7569593715,
+    "lon": -98.7933416,
+    "lat": 21.2636599,
+    "tags": {
+      "amenity": "bus_station",
+      "bus": "yes",
+      "name": "Santa María Picula - Tamazunchale",
+      "public_transport": "station"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 7575029419,
+    "lon": -98.8269527,
+    "lat": 21.3355031,
+    "tags": {
+      "addr:housenumber": "12",
+      "addr:postcode": "79970",
+      "addr:street": "Carretera Federal México-Laredo",
+      "amenity": "bus_station",
+      "bus": "yes",
+      "internet_access": "wlan",
+      "name": "Terminal Transpaís Matlapa",
+      "opening_hours": "Mo-Su 06:00-22:00",
+      "public_transport": "station"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 7575029420,
+    "lon": -98.8279317,
+    "lat": 21.3374018,
+    "tags": {
+      "amenity": "bus_station",
+      "bus": "yes",
+      "name": "Terminal Vencedor Matlapa",
+      "public_transport": "station"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 7575029438,
+    "lon": -98.8281088,
+    "lat": 21.3377972,
+    "tags": {
+      "amenity": "bus_station",
+      "bus": "yes",
+      "name": "Terminal Del Norte - Senda",
+      "public_transport": "station"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 7575029439,
+    "lon": -98.8282563,
+    "lat": 21.3377422,
+    "tags": {
+      "amenity": "bus_station",
+      "bus": "yes",
+      "name": "Terminal Omnibus de México - Flecha",
+      "public_transport": "station"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 7575029441,
+    "lon": -98.8284896,
+    "lat": 21.3382281,
+    "tags": {
+      "amenity": "bus_station",
+      "bus": "yes",
+      "name": "Terminal Frontera",
+      "public_transport": "station"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 7599292293,
+    "lon": -103.463258,
+    "lat": 20.6677997,
+    "tags": {
+      "amenity": "bus_station",
+      "bus": "yes",
+      "departures_board": "timetable",
+      "network": "Intel Zapopan",
+      "operator": "Ruza",
+      "public_transport": "station",
+      "shelter": "no",
+      "type": "public_transport"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 7599292294,
+    "lon": -103.463268,
+    "lat": 20.6678634,
+    "tags": {
+      "amenity": "bus_station",
+      "bus": "yes",
+      "departures_board": "timetable",
+      "network": "Intel Zapopan",
+      "operator": "Ruza",
+      "public_transport": "station",
+      "shelter": "no",
+      "type": "public_transport"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 7599292295,
+    "lon": -103.463283,
+    "lat": 20.6679361,
+    "tags": {
+      "amenity": "bus_station",
+      "bus": "yes",
+      "departures_board": "timetable",
+      "network": "Intel Zapopan",
+      "operator": "Ruza",
+      "public_transport": "station",
+      "shelter": "no",
+      "type": "public_transport"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 7599292296,
+    "lon": -103.463314,
+    "lat": 20.6679709,
+    "tags": {
+      "amenity": "bus_station",
+      "bus": "yes",
+      "departures_board": "timetable",
+      "network": "Intel Zapopan",
+      "operator": "Ruza",
+      "public_transport": "station",
+      "shelter": "no",
+      "type": "public_transport"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 7599292297,
+    "lon": -103.463331,
+    "lat": 20.6680336,
+    "tags": {
+      "amenity": "bus_station",
+      "bus": "yes",
+      "departures_board": "timetable",
+      "network": "Intel Zapopan",
+      "operator": "Ruza",
+      "public_transport": "station",
+      "shelter": "no",
+      "type": "public_transport"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 7732326678,
+    "lon": -106.8641755,
+    "lat": 28.4105752,
+    "tags": {
+      "addr:housename": "Autotransportes Turísticos del Noroeste",
+      "amenity": "bus_station",
+      "name": "Autotransportes Turísticos del Noroeste"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 7732326679,
+    "lon": -106.8647441,
+    "lat": 28.410207,
+    "tags": {
+      "addr:housename": "Omnibus de México",
+      "amenity": "bus_station",
+      "name": "Omnibus de México"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 7787010712,
+    "lon": -101.4701819,
+    "lat": 21.8890477,
+    "tags": {
+      "amenity": "bus_station",
+      "bus": "yes",
+      "name": "Agua Gorda",
+      "public_transport": "station"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 7787010713,
+    "lon": -101.470257,
+    "lat": 21.8887988,
+    "tags": {
+      "amenity": "bus_station",
+      "bus": "yes",
+      "name": "Agua Gorda",
+      "public_transport": "station"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 7788003146,
+    "lon": -102.859386,
+    "lat": 23.1736549,
+    "tags": {
+      "amenity": "bus_station",
+      "bus": "yes",
+      "name": "Central de Autobuses Fresnillo",
+      "public_transport": "station"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 7827789887,
+    "lon": -100.7503788,
+    "lat": 20.9152184,
+    "tags": {
+      "amenity": "bus_station",
+      "bus": "yes",
+      "internet_access": "wlan",
+      "name": "Parada de Camiones Urbados \"San Juan de Dios\"",
+      "public_transport": "station"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 7829879727,
+    "lon": -99.1720782,
+    "lat": 19.5486484,
+    "tags": {
+      "addr:city": "Tlalnepantla",
+      "addr:postcode": "54130",
+      "addr:street": "Avenida de los Pajaritos",
+      "amenity": "bus_station",
+      "bus": "yes",
+      "name": "Base Microbuses",
+      "network": "R-81",
+      "public_transport": "station"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 7855394685,
+    "lon": -99.7388662,
+    "lat": 19.2872702,
+    "tags": {
+      "addr:housenumber": "212",
+      "addr:postcode": "51354",
+      "addr:street": "Calle Cristóbal Colón",
+      "amenity": "bus_station",
+      "bus": "yes",
+      "email": "xinantecatl.2022@gmail.com",
+      "name": "Servicios Urbanos Y Suburbanos Xinantecatl",
+      "public_transport": "station"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 7921398085,
+    "lon": -98.9921171,
+    "lat": 21.3850005,
+    "tags": {
+      "amenity": "bus_station",
+      "name": "Coordinados - Primera Plus - Flecha Amarilla"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 7932894488,
+    "lon": -99.3951952,
+    "lat": 21.9397576,
+    "tags": {
+      "amenity": "bus_station",
+      "bus": "yes",
+      "highway": "bus_stop",
+      "name": "Cascadas",
+      "public_transport": "station"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 7936029585,
+    "lon": -99.3237041,
+    "lat": 22.5226426,
+    "tags": {
+      "amenity": "bus_station",
+      "name": "Vencedor Terminal"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 7949143197,
+    "lon": -102.5742209,
+    "lat": 22.767446,
+    "tags": {
+      "amenity": "bus_station",
+      "name": "Autotransportes Sánchez"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 7973071173,
+    "lon": -101.3360666,
+    "lat": 22.7328332,
+    "tags": {
+      "amenity": "bus_station",
+      "bus": "yes",
+      "name": "Las Cruces",
+      "public_transport": "station"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 7996934962,
+    "lon": -101.1085042,
+    "lat": 23.1281725,
+    "tags": {
+      "amenity": "bus_station",
+      "bus": "yes",
+      "name": "Estación Del Golfo Charcas",
+      "public_transport": "station"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 8020642276,
+    "lon": -99.0379161,
+    "lat": 19.3823138,
+    "tags": {
+      "amenity": "bus_station",
+      "bus": "yes",
+      "public_transport": "station"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 8065826704,
+    "lon": -101.7158191,
+    "lat": 22.6305384,
+    "tags": {
+      "amenity": "bus_station",
+      "bus": "yes",
+      "name": "Terminal de Autobuses Salinas",
+      "public_transport": "station"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 8189762229,
+    "lon": -99.0362522,
+    "lat": 19.3709812,
+    "tags": {
+      "amenity": "bus_station",
+      "bus": "yes",
+      "name": "Parada del Pumabús",
+      "public_transport": "station"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 8207696794,
+    "lon": -99.2442607,
+    "lat": 19.3536798,
+    "tags": {
+      "amenity": "bus_station",
+      "bus": "yes",
+      "name": "Tlacuitlapa (Puerta Grande)",
+      "operator": "RTP",
+      "public_transport": "station",
+      "source": "https://www.rtp.cdmx.gob.mx/storage/app/media/rutas/RUTA%20124.pdf"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 8262719799,
+    "lon": -99.0182234,
+    "lat": 19.5811478,
+    "tags": {
+      "amenity": "bus_station",
+      "bus": "yes",
+      "name": "ETN Turistar Lujo Terminal México-Ecatepec",
+      "network": "Enlaces Terrestres Nacionales",
+      "public_transport": "station"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 8265530838,
+    "lon": -99.2081475,
+    "lat": 19.6380071,
+    "tags": {
+      "amenity": "bus_station",
+      "bus": "yes",
+      "public_transport": "station"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 8358975430,
+    "lon": -103.4746123,
+    "lat": 19.6798483,
+    "tags": {
+      "amenity": "bus_station",
+      "bus": "yes",
+      "name": "Para de Autobuses Los Monos",
+      "public_transport": "station"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 8401078717,
+    "lon": -103.394536,
+    "lat": 20.6655542,
+    "tags": {
+      "amenity": "bus_station",
+      "bus": "yes",
+      "name": "Roll & Bits Autobús",
+      "network": "Roll & Bits",
+      "operator": "Roll & Bits",
+      "public_transport": "station"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 8433442146,
+    "lon": -99.0069237,
+    "lat": 19.394519,
+    "tags": {
+      "addr:city": "Nezahualcoyotl",
+      "addr:postcode": "57710",
+      "addr:street": "Calle Glorieta de Colón",
+      "amenity": "bus_station",
+      "bus": "yes",
+      "name": "Autobuses Yosondua",
+      "public_transport": "station",
+      "wheelchair": "yes"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 8433462588,
+    "lon": -99.0093487,
+    "lat": 19.4100018,
+    "tags": {
+      "addr:city": "Nezahualcoyotl",
+      "addr:postcode": "57000",
+      "addr:street": "Cuarta Avenida",
+      "amenity": "bus_station",
+      "bus": "yes",
+      "name": "Terminal de autobuses AMAO",
+      "public_transport": "station"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 8490591721,
+    "lon": -99.5923635,
+    "lat": 19.4645068,
+    "tags": {
+      "addr:postcode": "50850",
+      "addr:street": "Dr. J. De Jesús Gonzáles",
+      "amenity": "bus_station",
+      "name": "Flecha Roja Temoaya",
+      "opening_hours": "Mo-Su 04:00-18:00",
+      "website": "https://flecharoja.com.mx/"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 8750437785,
+    "lon": -99.1134565,
+    "lat": 19.3994213,
+    "tags": {
+      "amenity": "bus_station",
+      "bus": "yes",
+      "internet_access": "no",
+      "name": "Metro Coyuya",
+      "network": "Metrobús",
+      "operator": "Secretaría de Movilidad (SEMOVI)",
+      "public_transport": "station"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 8769299185,
+    "lon": -99.1114119,
+    "lat": 19.4257336,
+    "tags": {
+      "amenity": "bus_station",
+      "bus": "yes",
+      "name": "Moctezuma",
+      "network": "Metrobús",
+      "operator": "Secretaría de Movilidad (SEMOVI)",
+      "public_transport": "station"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 8773341517,
+    "lon": -100.6432305,
+    "lat": 23.6500188,
+    "tags": {
+      "amenity": "bus_station",
+      "name": "Colectivos"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 8790071324,
+    "lon": -103.2737742,
+    "lat": 20.5444374,
+    "tags": {
+      "amenity": "bus_station",
+      "bus": "yes",
+      "internet_access": "no",
+      "name": "Terminal 176",
+      "network": "Mi Transporte",
+      "operator": "Alianza de Camioneros de Guadalajara",
+      "public_transport": "station"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 8937481217,
+    "lon": -98.8833443,
+    "lat": 19.30062,
+    "tags": {
+      "amenity": "bus_station",
+      "bus": "yes",
+      "name": "ADO Ixtapaluca",
+      "public_transport": "station"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 8960809499,
+    "lon": -116.9712927,
+    "lat": 32.5462958,
+    "tags": {
+      "alt_name": "Terminal de autobuses del Aeropuerto Internacional General Abelardo L. Rodríguez",
+      "amenity": "bus_station",
+      "bus": "yes",
+      "name": "Terminal de autobuses del aeropuerto de Tijuana",
+      "public_transport": "station"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 8980581252,
+    "lon": -108.2719968,
+    "lat": 29.6839549,
+    "tags": {
+      "amenity": "bus_station",
+      "name": "Estrella Blanca"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 8986900117,
+    "lon": -110.9526709,
+    "lat": 29.0812265,
+    "tags": {
+      "amenity": "bus_station",
+      "name": "Bus Hermosillo a San Pedro"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 9092922226,
+    "lon": -99.0120127,
+    "lat": 21.9874392,
+    "tags": {
+      "amenity": "bus_station",
+      "bus": "yes",
+      "name": "Transpaís",
+      "public_transport": "station"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 9159505368,
+    "lon": -98.9722284,
+    "lat": 21.9766627,
+    "tags": {
+      "addr:housenumber": "3.6",
+      "addr:neighbourhood": "Colonia Las Aguilas",
+      "addr:postcode": "79060",
+      "addr:street": "Calle Cóndor",
+      "amenity": "bus_station",
+      "email": "coordinados_huasteca@hotmail.com",
+      "name": "Servicios Coordinados de La Huasteca A En O",
+      "operator": "Servicios Coordinados de La Huasteca, A. En P.",
+      "phone": "+5214813811667"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 9403792938,
+    "lon": -100.111268,
+    "lat": 25.6529576,
+    "tags": {
+      "amenity": "bus_station",
+      "name": "Interenlace"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 9419029859,
+    "lon": -117.026428,
+    "lat": 32.54116,
+    "tags": {
+      "amenity": "bus_station",
+      "bus": "yes",
+      "name": "Zona Shuttle",
+      "name:en": "Zona Shuttle",
+      "public_transport": "station",
+      "source": "survey"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 9419044848,
+    "lon": -117.026795,
+    "lat": 32.541307,
+    "tags": {
+      "amenity": "bus_station",
+      "bus": "yes",
+      "name": "Mexicoach",
+      "name:es": "Mexicoach",
+      "public_transport": "station",
+      "source": "survey"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 9421490817,
+    "lon": -106.8613559,
+    "lat": 28.4102477,
+    "tags": {
+      "amenity": "bus_station",
+      "name": "Rapidos Cuauhtemoc",
+      "wheelchair": "limited"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 9452387735,
+    "lon": -103.4629957,
+    "lat": 21.4644164,
+    "tags": {
+      "addr:city": "Teúl de González Ortega",
+      "addr:postcode": "99800",
+      "addr:street": "Revolución",
+      "amenity": "bus_station",
+      "bus": "yes",
+      "name": "Omnibus- Teul De Glez Ortega Zac",
+      "network": "Omnibus",
+      "operator": "Omnibus De Mexico",
+      "public_transport": "station",
+      "website": "https://www.odm.com.mx/"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 9452447379,
+    "lon": -103.4629803,
+    "lat": 21.4644518,
+    "tags": {
+      "addr:city": "Teúl de González Ortega",
+      "addr:postcode": "99800",
+      "addr:street": "Revolución",
+      "amenity": "bus_station",
+      "bus": "yes",
+      "name": "Estrella Blanca-Teul de Gonzalez Ortega Zacatecas",
+      "network": "Rojo De Los Altos",
+      "operator": "estrella blanca",
+      "public_transport": "station"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 9454614517,
+    "lon": -102.0658207,
+    "lat": 26.9811526,
+    "tags": {
+      "amenity": "bus_station",
+      "name": "Central de Autobuses"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 9499869917,
+    "lon": -100.6431484,
+    "lat": 23.6499187,
+    "tags": {
+      "amenity": "bus_station",
+      "name": "Transport a Real de Catorce",
+      "name:de": "Transport nach Real de Catorce",
+      "name:en": "Transport to Real de Catorce",
+      "name:es": "Transport a Real de Catorce"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 9609082617,
+    "lon": -104.8553116,
+    "lat": 21.4723624,
+    "tags": {
+      "amenity": "bus_station",
+      "bus": "yes",
+      "internet_access": "wlan",
+      "name": "Omnibus de México",
+      "public_transport": "station",
+      "website": "https://odm.com.mx/",
+      "wheelchair": "yes"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 9631645871,
+    "lon": -99.4296034,
+    "lat": 19.1787837,
+    "tags": {
+      "amenity": "bus_station",
+      "bus": "yes",
+      "name": "Terminal de Autobuses Flecha Roja Xalatlaco",
+      "operator": "Autobuses Flecha Roja",
+      "public_transport": "station"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 9652996418,
+    "lon": -106.111081,
+    "lat": 28.5894832,
+    "tags": {
+      "addr:postcode": "31631",
+      "addr:street": "Avenida Silvestre Terrazas",
+      "amenity": "bus_station",
+      "bus": "yes",
+      "name": "Omnibus De Mexico - Zootecnia",
+      "phone": "+52 614 434 0004",
+      "public_transport": "station"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 9672302217,
+    "lon": -104.9019293,
+    "lat": 21.2436069,
+    "tags": {
+      "amenity": "bus_station",
+      "name": "autobús pacifico/coras"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 9672563017,
+    "lon": -105.1369341,
+    "lat": 21.1794785,
+    "tags": {
+      "amenity": "bus_station",
+      "name": "autobús pacifico"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 9685819317,
+    "lon": -105.2469524,
+    "lat": 21.038955,
+    "tags": {
+      "amenity": "bus_station",
+      "name": "estación de pacifico"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 9695860753,
+    "lon": -99.465905,
+    "lat": 19.1684686,
+    "tags": {
+      "amenity": "bus_station",
+      "branch": "Tianguistenco",
+      "bus": "yes",
+      "name": "Terminal de Autobuses Flecha Roja",
+      "operator": "Autotransportes de pasajeros México Toluca San Luis Mextepec Querétaro Flecha Roja, SA de CV",
+      "public_transport": "station"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 9745424783,
+    "lon": -98.4119862,
+    "lat": 20.0683792,
+    "tags": {
+      "addr:housenumber": "90",
+      "addr:street": "Carretera Pachuca - Túxpam",
+      "amenity": "bus_station",
+      "bus": "yes",
+      "name": "Preferida Tulancingo",
+      "public_transport": "station"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 9750852939,
+    "lon": -99.5868271,
+    "lat": 19.0963178,
+    "tags": {
+      "amenity": "bus_station",
+      "bus": "yes",
+      "name": "Linea TEO",
+      "network": "Linea TEO",
+      "public_transport": "station"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 9750870024,
+    "lon": -99.5885974,
+    "lat": 19.1030141,
+    "tags": {
+      "amenity": "bus_station",
+      "bus": "yes",
+      "name": "Linea TEO",
+      "network": "Linea TEO",
+      "public_transport": "station"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 9751021909,
+    "lon": -99.6450455,
+    "lat": 19.2758983,
+    "tags": {
+      "addr:city": "Toluca de Lerdo",
+      "addr:postcode": "50140",
+      "addr:state": "Estado de México",
+      "addr:street": "Calle Doctor Gustavo Baz",
+      "amenity": "bus_station",
+      "bus": "yes",
+      "email": "1demayo.autotransportes@gmail.com",
+      "name": "Autotransportes Primero de Mayo",
+      "network": "Autotransportes Primero de Mayo",
+      "public_transport": "station"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 9806703817,
+    "lon": -104.8965194,
+    "lat": 27.0748301,
+    "tags": {
+      "amenity": "bus_station",
+      "name": "camino a mlv 208 hotel"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 9840083844,
+    "lon": -99.4315934,
+    "lat": 19.1777296,
+    "tags": {
+      "amenity": "bus_station",
+      "bus": "yes",
+      "name": "Terminal de Autobuses (No operando)",
+      "public_transport": "station"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 9840450429,
+    "lon": -99.1204889,
+    "lat": 19.2734324,
+    "tags": {
+      "amenity": "bus_station",
+      "bus": "yes",
+      "name": "Preparatoria 1",
+      "network": "Metrobús",
+      "operator": "Secretaría de Movilidad (SEMOVI)",
+      "public_transport": "station",
+      "wheelchair": "yes"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 9906758658,
+    "lon": -103.832454,
+    "lat": 20.8816941,
+    "tags": {
+      "amenity": "bus_station",
+      "bus": "yes",
+      "name": "Estación de autobuses de Tequila",
+      "public_transport": "station"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 9911197250,
+    "lon": -99.4892568,
+    "lat": 19.1522304,
+    "tags": {
+      "amenity": "bus_station",
+      "bus": "yes",
+      "name": "Autotransportes Primero de Mayo",
+      "public_transport": "station"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 9963616817,
+    "lon": -103.8385954,
+    "lat": 20.8850131,
+    "tags": {
+      "amenity": "bus_station",
+      "name": "Terminal Tequila",
+      "name:es": "Terminal Tequila",
+      "name:uk": "Тури"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 9965340583,
+    "lon": -104.8878338,
+    "lat": 21.49897,
+    "tags": {
+      "addr:city": "Tepic",
+      "amenity": "bus_station",
+      "bus": "yes",
+      "internet_access": "no",
+      "name": "Terminal Insurgentes Tepic Plus",
+      "operator": "ACN (Administración Camionera de Nayarit)"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 10002684297,
+    "lon": -99.1420136,
+    "lat": 19.3613535,
+    "tags": {
+      "amenity": "bus_station",
+      "bus": "yes",
+      "description": "Inicio de Ruta.",
+      "name": "Iztapalapa Progresista UAMI",
+      "public_transport": "station"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 10048565874,
+    "lon": -99.4656186,
+    "lat": 19.1784206,
+    "tags": {
+      "amenity": "bus_station",
+      "bus": "yes",
+      "name": "Autotransportes Estrella del Noreste",
+      "public_transport": "station"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 10101221053,
+    "lon": -98.2217699,
+    "lat": 19.0582949,
+    "tags": {
+      "amenity": "bus_station",
+      "bus": "yes",
+      "name": "Terminal de Autobuses Oro Y Erco",
+      "public_transport": "station"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 10112400905,
+    "lon": -104.6841127,
+    "lat": 19.2061849,
+    "tags": {
+      "amenity": "bus_station",
+      "bus": "yes",
+      "name": "Terminal de ETN",
+      "public_transport": "station"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 10117446774,
+    "lon": -98.2720011,
+    "lat": 26.0848156,
+    "tags": {
+      "amenity": "bus_station",
+      "bus": "yes",
+      "name": "ADO Reynosa",
+      "public_transport": "station"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 10168321760,
+    "lon": -117.035735,
+    "lat": 32.5352991,
+    "tags": {
+      "addr:city": "Tijuana",
+      "addr:postcode": "22000",
+      "addr:street": "Calle Benito Juárez",
+      "amenity": "bus_station",
+      "bus": "yes",
+      "name": "Terminal Suburbaja-Tijuana Centro",
+      "operator": "Suburbaja",
+      "public_transport": "station"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 10175195874,
+    "lon": -98.975907,
+    "lat": 19.3393823,
+    "tags": {
+      "amenity": "bus_station",
+      "name": "La Virgen",
+      "proposed": "station",
+      "public_transport": "station",
+      "trolleybus": "yes"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 10175195878,
+    "lon": -98.9465605,
+    "lat": 19.3136546,
+    "tags": {
+      "amenity": "bus_station",
+      "name": "Cuauhtémoc",
+      "proposed": "station",
+      "public_transport": "station",
+      "trolleybus": "yes",
+      "wheelchair": "yes"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 10175195881,
+    "lon": -98.9143844,
+    "lat": 19.285098,
+    "tags": {
+      "amenity": "bus_station",
+      "name": "Parque Tejones",
+      "proposed": "station",
+      "public_transport": "station",
+      "trolleybus": "yes",
+      "wheelchair": "yes"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 10175195882,
+    "lon": -98.9107063,
+    "lat": 19.2802089,
+    "tags": {
+      "amenity": "bus_station",
+      "name": "Unión de Guadalupe",
+      "proposed": "station",
+      "public_transport": "station",
+      "trolleybus": "yes",
+      "wheelchair": "yes"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 10175195883,
+    "lon": -98.9063558,
+    "lat": 19.2743973,
+    "tags": {
+      "amenity": "bus_station",
+      "name": "La Covadonga",
+      "proposed": "station",
+      "public_transport": "station",
+      "trolleybus": "yes",
+      "wheelchair": "yes"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 10175195884,
+    "lon": -98.8974947,
+    "lat": 19.2658527,
+    "tags": {
+      "amenity": "bus_station",
+      "name": "Ejidal",
+      "proposed": "station",
+      "public_transport": "station",
+      "trolleybus": "yes",
+      "wheelchair": "yes"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 10175195885,
+    "lon": -98.8895796,
+    "lat": 19.2720935,
+    "tags": {
+      "amenity": "bus_station",
+      "name": "José María Martínez",
+      "proposed": "station",
+      "public_transport": "station",
+      "trolleybus": "yes",
+      "wheelchair": "yes"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 10175195886,
+    "lon": -98.8822023,
+    "lat": 19.2789627,
+    "tags": {
+      "amenity": "bus_station",
+      "name": "Amalinalco",
+      "proposed": "station",
+      "public_transport": "station",
+      "trolleybus": "yes",
+      "wheelchair": "yes"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 10175195887,
+    "lon": -98.8835846,
+    "lat": 19.2862301,
+    "tags": {
+      "amenity": "bus_station",
+      "name": "Chalco",
+      "proposed": "station",
+      "public_transport": "station",
+      "trolleybus": "yes"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 10175201660,
+    "lon": -99.0142099,
+    "lat": 19.2871567,
+    "tags": {
+      "amenity": "bus_station",
+      "name": "Metrobus Tláhuac"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 10277129530,
+    "lon": -99.157731,
+    "lat": 19.5018907,
+    "tags": {
+      "amenity": "bus_station",
+      "bus": "yes",
+      "public_transport": "station",
+      "survey:date": "2022-12-20"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 10288541709,
+    "lon": -99.2064927,
+    "lat": 19.5423724,
+    "tags": {
+      "amenity": "bus_station",
+      "wheelchair": "yes"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 10563569216,
+    "lon": -99.1552999,
+    "lat": 19.4393702,
+    "tags": {
+      "amenity": "bus_station",
+      "bus": "yes",
+      "name": "Terminal Metro Revolucion",
+      "network": "Ruta 88",
+      "public_transport": "station",
+      "survey:date": "2023-01-17"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 10576982447,
+    "lon": -99.1494404,
+    "lat": 19.5001272,
+    "tags": {
+      "amenity": "bus_station",
+      "name": "Metro Politécnico (Poniente)",
+      "public_transport": "station",
+      "survey:date": "2023-01-22",
+      "toilets:wheelchair": "yes",
+      "trolleybus": "yes",
+      "wheelchair": "yes"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 10597414605,
+    "lon": -98.8384152,
+    "lat": 19.7044413,
+    "tags": {
+      "addr:street": "Avenida Tuxpan",
+      "amenity": "bus_station",
+      "name": "Estación San Martín de las Pirámides"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 10629322369,
+    "lon": -114.0331046,
+    "lat": 27.9685314,
+    "tags": {
+      "amenity": "bus_station",
+      "bus": "yes",
+      "public_transport": "station"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 10635743565,
+    "lon": -99.4651193,
+    "lat": 19.1773419,
+    "tags": {
+      "amenity": "bus_station",
+      "bus": "yes",
+      "name": "Autotransportes Primero de Mayo SA de CV",
+      "public_transport": "station"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 10671888705,
+    "lon": -99.129528,
+    "lat": 19.5193253,
+    "tags": {
+      "amenity": "bus_station",
+      "bus": "yes",
+      "name": "Zacatenco",
+      "public_transport": "station",
+      "survey:date": "2023-02-16"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 10675409505,
+    "lon": -103.2880117,
+    "lat": 20.6244958,
+    "tags": {
+      "amenity": "bus_station",
+      "bus": "yes",
+      "name": "ACN Terminal de Autobuses",
+      "public_transport": "station"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 10676500605,
+    "lon": -98.2020883,
+    "lat": 19.0749029,
+    "tags": {
+      "amenity": "bus_station",
+      "bus": "yes",
+      "name": "ACN Terminal de Autobuses",
+      "public_transport": "station"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 10838951174,
+    "lon": -108.0844584,
+    "lat": 25.4593008,
+    "tags": {
+      "amenity": "bus_station",
+      "bus": "yes",
+      "public_transport": "station"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 10838951175,
+    "lon": -108.0848437,
+    "lat": 25.4586907,
+    "tags": {
+      "amenity": "bus_station",
+      "bus": "yes",
+      "public_transport": "station"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 10838951176,
+    "lon": -108.0838973,
+    "lat": 25.4581857,
+    "tags": {
+      "amenity": "bus_station",
+      "bus": "yes",
+      "public_transport": "station"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 10838951177,
+    "lon": -108.0837811,
+    "lat": 25.4595879,
+    "tags": {
+      "amenity": "bus_station",
+      "bus": "yes",
+      "public_transport": "station"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 10838951178,
+    "lon": -108.0844498,
+    "lat": 25.458224,
+    "tags": {
+      "amenity": "bus_station",
+      "bus": "yes",
+      "public_transport": "station"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 10838951179,
+    "lon": -108.0832924,
+    "lat": 25.4576928,
+    "tags": {
+      "amenity": "bus_station",
+      "bus": "yes",
+      "public_transport": "station"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 10838951180,
+    "lon": -108.0866391,
+    "lat": 25.4594776,
+    "tags": {
+      "amenity": "bus_station",
+      "bus": "yes",
+      "public_transport": "station"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 10838951181,
+    "lon": -108.0878661,
+    "lat": 25.4600401,
+    "tags": {
+      "amenity": "bus_station",
+      "bus": "yes",
+      "public_transport": "station"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 10838951182,
+    "lon": -108.0883451,
+    "lat": 25.4606108,
+    "tags": {
+      "amenity": "bus_station",
+      "bus": "yes",
+      "public_transport": "station"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 10838951183,
+    "lon": -108.0898167,
+    "lat": 25.4578472,
+    "tags": {
+      "amenity": "bus_station",
+      "bus": "yes",
+      "public_transport": "station"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 10838951184,
+    "lon": -108.0846738,
+    "lat": 25.4599677,
+    "tags": {
+      "amenity": "bus_station",
+      "bus": "yes",
+      "public_transport": "station"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 10838951185,
+    "lon": -108.0853836,
+    "lat": 25.4602187,
+    "tags": {
+      "amenity": "bus_station",
+      "bus": "yes",
+      "public_transport": "station"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 10838951186,
+    "lon": -108.0862177,
+    "lat": 25.4601333,
+    "tags": {
+      "amenity": "bus_station",
+      "bus": "yes",
+      "public_transport": "station"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 10838951187,
+    "lon": -108.0833192,
+    "lat": 25.460646,
+    "tags": {
+      "amenity": "bus_station",
+      "bus": "yes",
+      "public_transport": "station"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 10838951188,
+    "lon": -108.0830472,
+    "lat": 25.460646,
+    "tags": {
+      "amenity": "bus_station",
+      "bus": "yes",
+      "public_transport": "station"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 10838951189,
+    "lon": -108.0878799,
+    "lat": 25.4558657,
+    "tags": {
+      "amenity": "bus_station",
+      "bus": "yes",
+      "public_transport": "station"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 10838951190,
+    "lon": -108.088381,
+    "lat": 25.4552306,
+    "tags": {
+      "amenity": "bus_station",
+      "bus": "yes",
+      "public_transport": "station"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 10895386805,
+    "lon": -99.117806,
+    "lat": 19.4890276,
+    "tags": {
+      "amenity": "bus_station",
+      "name": "La Villa",
+      "public_transport": "station",
+      "trolleybus": "yes"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 10978082908,
+    "lon": -99.1896319,
+    "lat": 19.5416924,
+    "tags": {
+      "amenity": "bus_station",
+      "survey:date": "2023-06-09"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 10978082909,
+    "lon": -99.189892,
+    "lat": 19.541899,
+    "tags": {
+      "amenity": "bus_station",
+      "survey:date": "2023-06-09"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 11079424033,
+    "lon": -107.0712196,
+    "lat": 26.8234893,
+    "tags": {
+      "amenity": "bus_station",
+      "bus": "yes",
+      "name": "Rapidos Cuauhtemoc",
+      "public_transport": "station"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 11084744572,
+    "lon": -116.9679896,
+    "lat": 32.4972228,
+    "tags": {
+      "amenity": "bus_station",
+      "contact:facebook": "https://www.facebook.com/people/Reservaciones-Nayarit/100081455172303/",
+      "name": "Reservaciones Nayarit",
+      "phone": "+52 664 196 9301; +52 664 379 2695"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 11214218889,
+    "lon": -99.189213,
+    "lat": 19.5403603,
+    "tags": {
+      "amenity": "bus_station",
+      "bus": "yes",
+      "name": "Tlanepantla Centro",
+      "public_transport": "station"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 11225888045,
+    "lon": -99.1185109,
+    "lat": 19.4967894,
+    "tags": {
+      "amenity": "bus_station",
+      "bus": "yes",
+      "name": "Poza Rica",
+      "public_transport": "station",
+      "survey:date": "2023-09-28"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 11225888058,
+    "lon": -99.1189114,
+    "lat": 19.4951259,
+    "tags": {
+      "amenity": "bus_station",
+      "bus": "yes",
+      "name": "Terminal ETT",
+      "public_transport": "station",
+      "survey:date": "2023-09-28"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 11278089271,
+    "lon": -99.5097055,
+    "lat": 19.2848217,
+    "tags": {
+      "addr:street": "Avenida Reolin Barejon",
+      "amenity": "bus_station",
+      "name": "Taxis Imperio",
+      "opening_hours": "06:00-22:00"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 11379040770,
+    "lon": -98.9730662,
+    "lat": 19.8818972,
+    "tags": {
+      "amenity": "bus_station",
+      "name": "Combis unión 1"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 11380477133,
+    "lon": -100.2961149,
+    "lat": 25.757277,
+    "tags": {
+      "addr:city": "San Nicolas de los Garza",
+      "addr:housenumber": "503",
+      "addr:postcode": "66400",
+      "addr:street": "Avenida Universidad",
+      "amenity": "bus_station",
+      "bus": "yes",
+      "name": "Autobuses Futura",
+      "public_transport": "station"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 11386630356,
+    "lon": -99.1885015,
+    "lat": 19.538992,
+    "tags": {
+      "amenity": "bus_station",
+      "bus": "yes",
+      "public_transport": "station",
+      "survey:date": "2023-11-30"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 11493857845,
+    "lon": -99.1684923,
+    "lat": 19.4293573,
+    "tags": {
+      "amenity": "bus_station",
+      "bus": "yes",
+      "name": "Terrapuerto El Ángel",
+      "public_transport": "station",
+      "survey:date": "2024-01-05"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 11494838821,
+    "lon": -101.2210162,
+    "lat": 19.673982,
+    "tags": {
+      "amenity": "bus_station",
+      "bus": "yes",
+      "name": "Autobuses a Pátzcuaro, Atacámbaro, Uruapan, Villa Madero",
+      "public_transport": "station"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 11526524300,
+    "lon": -98.3202713,
+    "lat": 26.0486117,
+    "tags": {
+      "amenity": "bus_station",
+      "bus": "yes",
+      "name": "Terminal de La Cañada",
+      "public_transport": "station"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 11544306885,
+    "lon": -113.3866806,
+    "lat": 27.6520047,
+    "tags": {
+      "amenity": "bus_station",
+      "name": "Terminal Vizcaíno"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 11545387069,
+    "lon": -100.6339355,
+    "lat": 23.6518199,
+    "tags": {
+      "amenity": "bus_station",
+      "description": "Solamente Omnibus de México Y Noreste",
+      "name": "Terminal 57"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 11686340525,
+    "lon": -99.0145315,
+    "lat": 19.6040273,
+    "tags": {
+      "amenity": "bus_station",
+      "bus": "yes",
+      "name": "Monumento a la Familia",
+      "network": "Mexibús Línea 2",
+      "operator": "SITRAMYTEM",
+      "public_transport": "station",
+      "ref": "04",
+      "shelter": "yes",
+      "wheelchair": "yes"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 11686340544,
+    "lon": -99.0859087,
+    "lat": 19.5064178,
+    "tags": {
+      "amenity": "bus_station",
+      "bus": "yes",
+      "name": "Río de los Remedios",
+      "network": "Mexibús Línea 2",
+      "operator": "SITRAMYTEM",
+      "public_transport": "station",
+      "ref": "06",
+      "shelter": "yes",
+      "wheelchair": "yes"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 11686340545,
+    "lon": -99.0738912,
+    "lat": 19.5019765,
+    "tags": {
+      "amenity": "bus_station",
+      "bus": "yes",
+      "name": "León de los Aldama",
+      "network": "Mexibús Línea 2",
+      "operator": "SITRAMYTEM",
+      "public_transport": "station",
+      "ref": "07",
+      "shelter": "yes",
+      "wheelchair": "yes"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 11686340546,
+    "lon": -99.0228146,
+    "lat": 19.5790931,
+    "tags": {
+      "amenity": "bus_station",
+      "bus": "yes",
+      "name": "Centro Cultural",
+      "network": "Mexibús Línea 2",
+      "operator": "SITRAMYTEM",
+      "public_transport": "station",
+      "ref": "08",
+      "shelter": "yes",
+      "wheelchair": "yes"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 11686340547,
+    "lon": -99.0207558,
+    "lat": 19.5828491,
+    "tags": {
+      "amenity": "bus_station",
+      "bus": "yes",
+      "name": "Paseo Ventura",
+      "network": "Mexibús Línea 2",
+      "operator": "SITRAMYTEM",
+      "public_transport": "station",
+      "ref": "09",
+      "shelter": "yes",
+      "wheelchair": "yes"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 11686340548,
+    "lon": -99.0216265,
+    "lat": 19.5866424,
+    "tags": {
+      "amenity": "bus_station",
+      "bus": "yes",
+      "name": "Libertadores de America",
+      "network": "Mexibús Línea 2",
+      "operator": "SITRAMYTEM",
+      "public_transport": "station",
+      "ref": "10",
+      "shelter": "yes",
+      "wheelchair": "yes"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 11848885517,
+    "lon": -106.4214234,
+    "lat": 23.2438153,
+    "tags": {
+      "amenity": "bus_station",
+      "bus": "yes",
+      "name": "TUFESA Mazatlán",
+      "public_transport": "station"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 11848885518,
+    "lon": -106.4216896,
+    "lat": 23.2449374,
+    "tags": {
+      "amenity": "bus_station",
+      "bus": "yes",
+      "name": "Primera Plus",
+      "public_transport": "station"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 11869882149,
+    "lon": -100.7425621,
+    "lat": 20.9162123,
+    "tags": {
+      "amenity": "bus_station",
+      "bus": "yes",
+      "name": "Parada de urbanos centro",
+      "public_transport": "station"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 11964540254,
+    "lon": -98.246171,
+    "lat": 19.0085109,
+    "tags": {
+      "amenity": "bus_station",
+      "bus": "yes",
+      "name": "Paseo Destino",
+      "public_transport": "station",
+      "website": "https://paseodestino.com.mx/"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 12076185843,
+    "lon": -100.1489062,
+    "lat": 20.1881179,
+    "tags": {
+      "amenity": "bus_station",
+      "name": "Estación de Autobuses de Amealco"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 12107151047,
+    "lon": -98.3701517,
+    "lat": 20.0829534,
+    "tags": {
+      "amenity": "bus_station",
+      "bus": "yes",
+      "highway": "bus_stop",
+      "name": "Base de combis a Jaltepec",
+      "public_transport": "station"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 12125374052,
+    "lon": -100.9373293,
+    "lat": 21.1560817,
+    "tags": {
+      "amenity": "bus_station",
+      "name": "Flecha Amarilla",
+      "survey:date": "2024-08-21"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 12164153302,
+    "lon": -100.1410922,
+    "lat": 20.1851387,
+    "tags": {
+      "amenity": "bus_station",
+      "name": "Parada de Combis y Micros"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 12173615801,
+    "lon": -100.4074124,
+    "lat": 20.6122517,
+    "tags": {
+      "amenity": "bus_station",
+      "bus": "yes",
+      "name": "Estación Tren Eléctrico",
+      "public_transport": "station",
+      "wheelchair": "yes"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 12173651405,
+    "lon": -100.4048657,
+    "lat": 20.6136548,
+    "tags": {
+      "amenity": "bus_station",
+      "bus": "yes",
+      "public_transport": "station"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 12187410923,
+    "lon": -104.5179445,
+    "lat": 22.2507101,
+    "tags": {
+      "amenity": "bus_station",
+      "name": "Transportes Ramírez"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 12372324272,
+    "lon": -99.1257963,
+    "lat": 19.4856743,
+    "tags": {
+      "amenity": "bus_station",
+      "bus": "yes",
+      "name": "Deportivo 18 de Marzo / Basilica",
+      "public_transport": "station"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 12437623202,
+    "lon": -99.1687501,
+    "lat": 19.4293141,
+    "tags": {
+      "addr:street": "Avenida Río Tíber",
+      "amenity": "bus_station",
+      "bus": "yes",
+      "name": "Terrapuerto El Ángel",
+      "public_transport": "station"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 12489331211,
+    "lon": -108.9969841,
+    "lat": 25.785026,
+    "tags": {
+      "amenity": "bus_station",
+      "name": "Norte de Sinaloa"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 12498082295,
+    "lon": -98.2330114,
+    "lat": 19.0551749,
+    "tags": {
+      "amenity": "bus_station",
+      "bus": "yes",
+      "public_transport": "station"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 12503320101,
+    "lon": -106.1110254,
+    "lat": 28.5893395,
+    "tags": {
+      "amenity": "bus_station",
+      "bus": "yes",
+      "public_transport": "station"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 12519543927,
+    "lon": -99.6833373,
+    "lat": 19.2608975,
+    "tags": {
+      "addr:postcode": "50110",
+      "addr:street": "Calle Ignacio Zaragoza",
+      "amenity": "bus_station",
+      "bus": "yes",
+      "name": "Sistema De Transportes Tollocan",
+      "public_transport": "station"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 12522191940,
+    "lon": -99.6304532,
+    "lat": 19.3021423,
+    "tags": {
+      "addr:neighbourhood": "Industria Minera",
+      "addr:postcode": "50070",
+      "addr:street": "Emiliano Zapata",
+      "amenity": "bus_station",
+      "bus": "yes",
+      "name": "Autotransporte Rapidos De Toluca",
+      "public_transport": "station"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 12528352643,
+    "lon": -99.5496868,
+    "lat": 19.2331056,
+    "tags": {
+      "addr:postcode": "51246",
+      "addr:street": "Privada Segunda Privada Simón Bolívar",
+      "amenity": "bus_station",
+      "email": "magdalenasilva1978@gmail.com",
+      "name": "Transportes Silva",
+      "phone": "+52 729 137 9505",
+      "public_transport": "station",
+      "trolleybus": "yes"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 12530576038,
+    "lon": -99.568509,
+    "lat": 19.3054171,
+    "tags": {
+      "addr:postcode": "52120",
+      "addr:street": "Calle Niño Perdido",
+      "amenity": "bus_station",
+      "email": "facturacion@gruporocha07.com.mx",
+      "name": "Grupo Rocha Sa De CV",
+      "phone": "+527222731281",
+      "public_transport": "station",
+      "trolleybus": "yes",
+      "website": "www.gruporocha07.com"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 12531878534,
+    "lon": -99.282019,
+    "lat": 19.3870773,
+    "tags": {
+      "addr:postcode": "52765",
+      "addr:street": "Avenida San Fernando",
+      "amenity": "bus_station",
+      "bus": "yes",
+      "name": "Ruta 004 Ramal Tacubaya",
+      "public_transport": "station"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 12535339336,
+    "lon": -99.7596814,
+    "lat": 19.2429233,
+    "tags": {
+      "addr:city": "Zinacantepec",
+      "addr:neighbourhood": "San Juan de las Huertas",
+      "addr:postcode": "51370",
+      "addr:state": "Estado de México",
+      "addr:street": "Avenida Porfirio Díaz",
+      "amenity": "bus_station",
+      "bus": "yes",
+      "name": "Servicios Urbanos Y Suburbanos Xinantecatl",
+      "public_transport": "station"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 12540664399,
+    "lon": -99.2446275,
+    "lat": 19.3806945,
+    "tags": {
+      "addr:postcode": "01210",
+      "addr:street": "Avenida Vasco de Quiroga",
+      "amenity": "bus_station",
+      "bus": "yes",
+      "email": "marioyolo93@gmail.com",
+      "name": "Transporte Colectivo Urbano Y Suburbano De Pasajeros En Autobuses De Ruta Fija",
+      "public_transport": "station"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 12542353384,
+    "lon": -99.6451535,
+    "lat": 19.3170908,
+    "tags": {
+      "addr:postcode": "50200",
+      "addr:street": "Boulevard Alfredo del Mazo Velez",
+      "amenity": "bus_station",
+      "bus": "yes",
+      "name": "Flecha Roja",
+      "public_transport": "station"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 12542365816,
+    "lon": -99.635738,
+    "lat": 19.3059263,
+    "tags": {
+      "addr:postcode": "50010",
+      "addr:street": "José Martí",
+      "amenity": "bus_station",
+      "bus": "yes",
+      "name": "Autotransportes Azteca Toluca Ixtlahuaca",
+      "public_transport": "station"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 12556600725,
+    "lon": -99.5267357,
+    "lat": 19.2839418,
+    "tags": {
+      "addr:postcode": "52105",
+      "addr:street": "Calle Tollocan Baja Velocidad",
+      "amenity": "bus_station",
+      "bus": "yes",
+      "name": "Terminal De Autobuses San Mateo Atenco",
+      "public_transport": "station"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 12564297489,
+    "lon": -99.6437304,
+    "lat": 19.2781602,
+    "tags": {
+      "addr:city": "Toluca de Lerdo",
+      "addr:postcode": "50140",
+      "addr:state": "Estado de México",
+      "addr:street": "Calle Felipe Berriozábal",
+      "amenity": "bus_station",
+      "bus": "yes",
+      "name": "Venta De Boletos De Autotransportes de Pasajeros Mex Toluca Flecha Roja",
+      "public_transport": "station"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 12564299785,
+    "lon": -99.6437951,
+    "lat": 19.2770817,
+    "tags": {
+      "addr:city": "Toluca de Lerdo",
+      "addr:postcode": "50140",
+      "addr:state": "Estado de México",
+      "addr:street": "Calle Felipe Berriozábal",
+      "amenity": "bus_station",
+      "bus": "yes",
+      "name": "Central de Autobuses ETN Turistar",
+      "public_transport": "station"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 12564316506,
+    "lon": -99.6437282,
+    "lat": 19.2782153,
+    "tags": {
+      "addr:city": "Toluca de Lerdo",
+      "addr:postcode": "50140",
+      "addr:state": "Estado de México",
+      "addr:street": "Calle Felipe Berriozábal",
+      "amenity": "bus_station",
+      "bus": "yes",
+      "name": "Transportes De Pasajeros De Segunda Clase Flecha De Oro",
+      "public_transport": "station"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 12585954886,
+    "lon": -99.2917511,
+    "lat": 19.4451412,
+    "tags": {
+      "addr:street": "Cerrada Central",
+      "amenity": "bus_station",
+      "bus": "yes",
+      "name": "Auto Transportes El Capulin Ruta 58",
+      "public_transport": "station"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 12610277201,
+    "lon": -99.5653727,
+    "lat": 20.9139938,
+    "tags": {
+      "amenity": "bus_station"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 12616269776,
+    "lon": -100.4032508,
+    "lat": 20.6149141,
+    "tags": {
+      "amenity": "bus_station",
+      "bench": "yes",
+      "bin": "no",
+      "bus": "yes",
+      "lit": "no",
+      "name": "Parada de Ruta Azul",
+      "public_transport": "station",
+      "shelter": "yes"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 12652751201,
+    "lon": -98.1464543,
+    "lat": 19.4152144,
+    "tags": {
+      "amenity": "bus_station",
+      "name": "Atah ejecutivo"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 12682190417,
+    "lon": -99.1388302,
+    "lat": 19.4679136,
+    "tags": {
+      "amenity": "bus_station",
+      "bus": "yes",
+      "highway": "bus_stop",
+      "name": "La Raza",
+      "public_transport": "station"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 12744899202,
+    "lon": -99.2439766,
+    "lat": 19.3181255,
+    "tags": {
+      "amenity": "bus_station",
+      "name": "Transportes Urbanos De Personas Ruta 112",
+      "public_transport": "station",
+      "trolleybus": "yes"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 12748254756,
+    "lon": -99.7464776,
+    "lat": 19.2625063,
+    "tags": {
+      "amenity": "bus_station",
+      "bus": "yes",
+      "name": "Transportes Urbanos Y Suburbanos Xinantecatl",
+      "public_transport": "station"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 12750153990,
+    "lon": -99.3491192,
+    "lat": 19.3601804,
+    "tags": {
+      "amenity": "bus_station",
+      "bus": "yes",
+      "name": "Autotransportes Monte De Las Cruces",
+      "public_transport": "station"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 12779223824,
+    "lon": -99.6593656,
+    "lat": 19.2225761,
+    "tags": {
+      "amenity": "bus_station",
+      "bus": "yes",
+      "name": "Compañia Transportista De Toluca",
+      "public_transport": "station"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 12787345419,
+    "lon": -100.7683563,
+    "lat": 28.4221134,
+    "tags": {
+      "amenity": "bus_station",
+      "name": "Central de autobuses Anahuac"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 12793717142,
+    "lon": -99.4634359,
+    "lat": 19.2715027,
+    "tags": {
+      "amenity": "bus_station",
+      "bus": "yes",
+      "name": "Estación autobuses dirección Ciudad de México",
+      "public_transport": "station"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 12800867605,
+    "lon": -98.1904613,
+    "lat": 22.0467028,
+    "tags": {
+      "amenity": "bus_station",
+      "bus": "yes",
+      "name": "Central Camionera Panuco",
+      "public_transport": "station"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 12852049416,
+    "lon": -98.9874684,
+    "lat": 19.3518741,
+    "tags": {
+      "amenity": "bus_station",
+      "name": "Teotongo",
+      "network": "Trolebús Línea 11",
+      "operator": "STE",
+      "public_transport": "station",
+      "trolleybus": "yes"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 12852049417,
+    "lon": -98.9631858,
+    "lat": 19.3278851,
+    "tags": {
+      "amenity": "bus_station",
+      "name": "Xico",
+      "network": "Trolebús Linea 11",
+      "operator": "STE",
+      "public_transport": "station",
+      "trolleybus": "yes",
+      "wheelchair": "limited"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 12852049418,
+    "lon": -98.9384482,
+    "lat": 19.3068155,
+    "tags": {
+      "amenity": "bus_station",
+      "name": "Puente Rojo",
+      "network": "Trolebús Línea 11",
+      "operator": "STE",
+      "public_transport": "station",
+      "trolleybus": "yes",
+      "wheelchair": "yes"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 12852049419,
+    "lon": -98.9288998,
+    "lat": 19.2987377,
+    "tags": {
+      "amenity": "bus_station",
+      "name": "Puente Blanco",
+      "network": "Trolebús Línea 11",
+      "operator": "STE",
+      "public_transport": "station",
+      "trolleybus": "yes",
+      "wheelchair": "yes"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 12861506998,
+    "lon": -109.5498178,
+    "lat": 31.3198881,
+    "tags": {
+      "amenity": "bus_station",
+      "bus": "yes",
+      "name": "Autobuses Estrella Blanca",
+      "operator": "Grupo Estrella Blanca",
+      "public_transport": "station"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 12861506999,
+    "lon": -109.5494414,
+    "lat": 31.3195324,
+    "tags": {
+      "amenity": "bus_station",
+      "bus": "yes",
+      "name": "Autobuses Omnibus de México",
+      "operator": "Omnibus de Mexico",
+      "public_transport": "station"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 12861551904,
+    "lon": -109.5534847,
+    "lat": 31.3113736,
+    "tags": {
+      "amenity": "bus_station",
+      "bus": "yes",
+      "name": "Autobuses Albatros",
+      "public_transport": "station"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 12861551906,
+    "lon": -109.5577719,
+    "lat": 31.3121837,
+    "tags": {
+      "amenity": "bus_station",
+      "bus": "yes",
+      "name": "Autobuses TUFESA",
+      "operator": "TUFESA Sonora",
+      "public_transport": "station"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 12861870955,
+    "lon": -98.956739,
+    "lat": 19.3222406,
+    "tags": {
+      "amenity": "bus_station",
+      "highway": "bus_stop",
+      "name": "Parque de la Mujer",
+      "network": "Trolebús",
+      "operator": "STE",
+      "public_transport": "station",
+      "shelter": "yes",
+      "trolleybus": "yes",
+      "wheelchair": "yes"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 12865714895,
+    "lon": -109.5498174,
+    "lat": 31.319837,
+    "tags": {
+      "amenity": "bus_station",
+      "bus": "yes",
+      "name": "Autobuses Martinez",
+      "public_transport": "station"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 12953042840,
+    "lon": -98.19323,
+    "lat": 19.0716438,
+    "tags": {
+      "amenity": "bus_station",
+      "bus": "yes",
+      "name": "Unión",
+      "network": "RUTA",
+      "public_transport": "station"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 12953042841,
+    "lon": -98.1994015,
+    "lat": 19.0738939,
+    "tags": {
+      "amenity": "bus_station",
+      "bus": "yes",
+      "name": "Boulevard norte",
+      "network": "RUTA",
+      "public_transport": "station"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 12953042842,
+    "lon": -98.2037527,
+    "lat": 19.0748903,
+    "tags": {
+      "amenity": "bus_station",
+      "bus": "yes",
+      "name": "Terminal CAPU",
+      "network": "RUTA",
+      "public_transport": "station"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 12953042843,
+    "lon": -98.1961527,
+    "lat": 19.0731617,
+    "tags": {
+      "amenity": "bus_station",
+      "bus": "yes",
+      "name": "Hidalgo",
+      "network": "RUTA",
+      "public_transport": "station"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 13013286032,
+    "lon": -99.4489264,
+    "lat": 19.1787328,
+    "tags": {
+      "amenity": "bus_station",
+      "bus": "yes",
+      "name": "Paradero Estrella del Noreste (Sólo Martes).",
+      "network": "Ruta 39",
+      "operator": "Estrella del Noreste",
+      "public_transport": "station"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 13033134701,
+    "lon": -99.1695421,
+    "lat": 19.5529637,
+    "tags": {
+      "addr:street": "Calle Tláloc",
+      "amenity": "bus_station"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 13034369101,
+    "lon": -99.1694257,
+    "lat": 19.5533225,
+    "tags": {
+      "addr:street": "Calle Tláloc",
+      "amenity": "bus_station",
+      "opening_hours": "Mo-Su 06:00-23:59"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 13135318446,
+    "lon": -99.0047924,
+    "lat": 21.9799273,
+    "tags": {
+      "amenity": "bus_station",
+      "name": "Plaza Nobel",
+      "network": "Red Metro Linea 1",
+      "public_transport": "station",
+      "survey:date": "2025-09-10"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 13135318447,
+    "lon": -99.0049871,
+    "lat": 21.9798303,
+    "tags": {
+      "amenity": "bus_station",
+      "name": "Plaza Nobel",
+      "network": "Red Metro Linea 1",
+      "public_transport": "station",
+      "survey:date": "2025-09-10"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 13135322226,
+    "lon": -99.0122559,
+    "lat": 21.986085,
+    "tags": {
+      "amenity": "bus_station",
+      "name": "Zona Centro",
+      "network": "Red Metro Linea 1",
+      "public_transport": "station",
+      "survey:date": "2025-09-10"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 13135322227,
+    "lon": -99.0124319,
+    "lat": 21.9862677,
+    "tags": {
+      "amenity": "bus_station",
+      "name": "Zona Centro",
+      "network": "Red Metro Linea 1",
+      "public_transport": "station",
+      "survey:date": "2025-09-10"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 13135322254,
+    "lon": -99.0112271,
+    "lat": 21.9963828,
+    "tags": {
+      "amenity": "bus_station",
+      "name": "Hospital General IMSS",
+      "network": "Red Metro Linea 1",
+      "public_transport": "station",
+      "survey:date": "2025-09-10"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 13135322255,
+    "lon": -99.0111701,
+    "lat": 21.9958437,
+    "tags": {
+      "amenity": "bus_station",
+      "name": "Hospital General IMSS",
+      "network": "Red Metro Linea 1",
+      "public_transport": "station",
+      "survey:date": "2025-09-10"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 13135322256,
+    "lon": -99.0190267,
+    "lat": 21.9984162,
+    "tags": {
+      "amenity": "bus_station",
+      "name": "Avenida México",
+      "network": "Red Metro Linea 1",
+      "public_transport": "station",
+      "survey:date": "2025-09-10"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 13135322257,
+    "lon": -99.0256757,
+    "lat": 21.9978595,
+    "tags": {
+      "amenity": "bus_station",
+      "bus": "yes",
+      "name": "Lienzo Charro",
+      "network": "Red Metro Linea 1",
+      "public_transport": "station",
+      "survey:date": "2025-09-10"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 13135322258,
+    "lon": -99.0256978,
+    "lat": 21.9977472,
+    "tags": {
+      "amenity": "bus_station",
+      "name": "Lienzo Charro",
+      "network": "Red Metro Linea 1",
+      "public_transport": "station",
+      "survey:date": "2025-09-10"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 13135322259,
+    "lon": -99.0309409,
+    "lat": 22.0054328,
+    "tags": {
+      "amenity": "bus_station",
+      "name": "Morelos",
+      "network": "Red Metro Linea 1",
+      "public_transport": "station",
+      "survey:date": "2025-09-10"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 13135322260,
+    "lon": -99.031048,
+    "lat": 22.0056247,
+    "tags": {
+      "amenity": "bus_station",
+      "name": "Morelos",
+      "network": "Red Metro Linea 1",
+      "public_transport": "station",
+      "survey:date": "2025-09-10"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 13135322261,
+    "lon": -99.0365001,
+    "lat": 22.0085533,
+    "tags": {
+      "amenity": "bus_station",
+      "name": "Tauro",
+      "network": "Red Metro Linea 1",
+      "public_transport": "station",
+      "survey:date": "2025-09-10"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 13135322262,
+    "lon": -99.0363593,
+    "lat": 22.0083915,
+    "tags": {
+      "amenity": "bus_station",
+      "name": "Tauro",
+      "network": "Red Metro Linea 1",
+      "public_transport": "station",
+      "survey:date": "2025-09-10"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 13135364869,
+    "lon": -99.0369609,
+    "lat": 22.0152672,
+    "tags": {
+      "amenity": "bus_station",
+      "name": "Mujeres en Solidaridad",
+      "network": "Red Metro Linea 1",
+      "public_transport": "station",
+      "survey:date": "2025-09-10"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 13135364870,
+    "lon": -99.0370537,
+    "lat": 22.0152672,
+    "tags": {
+      "amenity": "bus_station",
+      "name": "Mujeres en Solidaridad",
+      "network": "Red Metro Linea 1",
+      "public_transport": "station",
+      "survey:date": "2025-09-10"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 13135364871,
+    "lon": -99.0353392,
+    "lat": 22.0216506,
+    "tags": {
+      "amenity": "bus_station",
+      "name": "Tecnológico",
+      "network": "Red Metro Linea 1",
+      "public_transport": "station",
+      "survey:date": "2025-09-10"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 13135364872,
+    "lon": -99.0354216,
+    "lat": 22.0216631,
+    "tags": {
+      "amenity": "bus_station",
+      "name": "Tecnológico",
+      "network": "Red Metro Linea 1",
+      "public_transport": "station",
+      "survey:date": "2025-09-10"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 13135364873,
+    "lon": -99.0282004,
+    "lat": 22.0206516,
+    "tags": {
+      "amenity": "bus_station",
+      "name": "La Estrella",
+      "network": "Red Metro Linea 1",
+      "public_transport": "station",
+      "survey:date": "2025-09-10"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 13135364874,
+    "lon": -99.0282211,
+    "lat": 22.0206088,
+    "tags": {
+      "amenity": "bus_station",
+      "name": "La Estrella",
+      "network": "Red Metro Linea 1",
+      "public_transport": "station",
+      "survey:date": "2025-09-10"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 13135364875,
+    "lon": -99.0260316,
+    "lat": 22.0263344,
+    "tags": {
+      "amenity": "bus_station",
+      "bus": "yes",
+      "name": "El Consuelo",
+      "network": "Red Metro Linea 1",
+      "public_transport": "station",
+      "survey:date": "2025-09-10"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 13135364876,
+    "lon": -99.0119919,
+    "lat": 21.9913323,
+    "tags": {
+      "amenity": "bus_station",
+      "name": "Reforma",
+      "network": "Red Metro Linea 1",
+      "public_transport": "station",
+      "survey:date": "2025-09-10"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 13135364877,
+    "lon": -99.0117646,
+    "lat": 21.9913728,
+    "tags": {
+      "amenity": "bus_station",
+      "name": "Reforma",
+      "network": "Red Metro Linea 1",
+      "public_transport": "station",
+      "survey:date": "2025-09-10"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 13135364878,
+    "lon": -99.0077497,
+    "lat": 21.9825743,
+    "tags": {
+      "amenity": "bus_station",
+      "name": "Rotarios",
+      "network": "Red Metro Linea 1",
+      "public_transport": "station",
+      "survey:date": "2025-09-10"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 13135364879,
+    "lon": -99.0073788,
+    "lat": 21.9826064,
+    "tags": {
+      "amenity": "bus_station",
+      "name": "Rotarios",
+      "network": "Red Metro Linea 1",
+      "public_transport": "station",
+      "survey:date": "2025-09-10"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 13135364880,
+    "lon": -98.9996989,
+    "lat": 21.9801518,
+    "tags": {
+      "amenity": "bus_station",
+      "bus": "yes",
+      "name": "Zona de Transferencia CFE",
+      "public_transport": "station",
+      "survey:date": "2025-09-10"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 13135364881,
+    "lon": -98.9997565,
+    "lat": 21.9802376,
+    "tags": {
+      "amenity": "bus_station",
+      "bus": "yes",
+      "name": "Zona de Transferencia CFE",
+      "public_transport": "station",
+      "survey:date": "2025-09-10"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 13135374331,
+    "lon": -99.0190139,
+    "lat": 21.9982607,
+    "tags": {
+      "amenity": "bus_station",
+      "name": "Avenida México",
+      "network": "Red Metro Linea 1",
+      "public_transport": "station",
+      "survey:date": "2025-09-10"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 13135378895,
+    "lon": -98.9933307,
+    "lat": 21.9779809,
+    "tags": {
+      "amenity": "bus_station",
+      "name": "CBTis",
+      "network": "Red Metro Linea 1",
+      "public_transport": "station",
+      "survey:date": "2025-09-10"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 13135378896,
+    "lon": -98.9933062,
+    "lat": 21.9777671,
+    "tags": {
+      "amenity": "bus_station",
+      "name": "CBTis",
+      "network": "Red Metro Linea 1",
+      "public_transport": "station",
+      "survey:date": "2025-09-10"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 13236953138,
+    "lon": -102.2904095,
+    "lat": 21.9678195,
+    "tags": {
+      "amenity": "bus_station",
+      "bus": "yes",
+      "name": "Omnibus Terminal Paseos",
+      "operator": "Omnibus de Mexico",
+      "public_transport": "station"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 13239742602,
+    "lon": -102.2956131,
+    "lat": 21.9500448,
+    "tags": {
+      "amenity": "bus_station",
+      "name": "Terminal"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 13535908247,
+    "lon": -100.4424986,
+    "lat": 25.6912275,
+    "tags": {
+      "amenity": "bus_station",
+      "bus": "yes",
+      "name": "ESTACIÓN DE CAMIÓN",
+      "public_transport": "station"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 13685697103,
+    "lon": -99.0502832,
+    "lat": 19.5396134,
+    "tags": {
+      "addr:street": "Av. Juan Aldama",
+      "amenity": "bus_station",
+      "description": "Base de combis Campiña",
+      "name": "Ruta 54 Campiña"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 13786901428,
+    "lon": -106.1109598,
+    "lat": 28.5898949,
+    "tags": {
+      "addr:neighbourhood": "Colonia Esperanza",
+      "addr:postcode": "31631",
+      "addr:street": "Avenida Silvestre Terrazas",
+      "amenity": "bus_station",
+      "bus": "yes",
+      "name": "Chihuahuanses - Zootecnia",
+      "phone": "+52 800 507 5500",
+      "public_transport": "station"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 13910954432,
+    "lon": -99.136633,
+    "lat": 19.476392,
+    "tags": {
+      "amenity": "bus_station",
+      "name": "Ecobus"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 13918232501,
+    "lon": -99.1523763,
+    "lat": 19.4495711,
+    "tags": {
+      "amenity": "bus_station",
+      "bus": "yes",
+      "check_date": "2026-06-07",
+      "name": "Flixbus Fórum Buenavista",
+      "public_transport": "station",
+      "website": "https://www.flix.com.mx"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 13918242958,
+    "lon": -98.2773205,
+    "lat": 19.0740249,
+    "tags": {
+      "amenity": "bus_station",
+      "bus": "yes",
+      "check_date": "2026-06-07",
+      "name": "Flixbus Eaplanada Puebla",
+      "operator": "Flixbus",
+      "public_transport": "station",
+      "website": "https://www.flix.com.mx"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 13920424345,
+    "lon": -98.3686178,
+    "lat": 20.0837394,
+    "tags": {
+      "amenity": "bus_station",
+      "bus": "yes",
+      "name": "Base de combis a La Morena",
+      "public_transport": "station"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 13920424346,
+    "lon": -98.3683198,
+    "lat": 20.0793613,
+    "tags": {
+      "amenity": "bus_station",
+      "bus": "yes",
+      "name": "Base de combis a Romeros",
+      "public_transport": "station"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 13920424347,
+    "lon": -98.3682393,
+    "lat": 20.0791686,
+    "tags": {
+      "amenity": "bus_station",
+      "bus": "yes",
+      "name": "Base de combis a Rojo Gómez",
+      "public_transport": "station"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 13920424348,
+    "lon": -98.368255,
+    "lat": 20.0786659,
+    "tags": {
+      "amenity": "bus_station",
+      "bus": "yes",
+      "name": "Base de combis a Habitacional / Felipe Angeles / Paxtepec",
+      "public_transport": "station"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 13973074863,
+    "lon": -100.4712617,
+    "lat": 25.6704492,
+    "tags": {
+      "addr:city": "Santa Catarina",
+      "addr:postcode": "66356",
+      "addr:state": "NL",
+      "addr:street": "Benito Juárez",
+      "amenity": "bus_station",
+      "bus": "yes",
+      "internet_access": "no",
+      "name": "Ruta 126 Aurora & Fama",
+      "network": "Ruta 126",
+      "operator": "Tuesa",
+      "public_transport": "station"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 14088286168,
+    "lon": -104.8912382,
+    "lat": 21.5136207,
+    "tags": {
+      "amenity": "bus_station",
+      "bus": "yes",
+      "name": "Base Colectivos Santiago Ixcuintla y Santa María del Oro",
+      "public_transport": "station"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 14168103601,
+    "lon": -110.9679072,
+    "lat": 30.6274703,
+    "tags": {
+      "amenity": "bus_station",
+      "name": "Tufesa Magdalena"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 14168166601,
+    "lon": -110.8534252,
+    "lat": 30.7825029,
+    "tags": {
+      "amenity": "bus_station",
+      "name": "Tufesa Imuris"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 14168321601,
+    "lon": -110.9376348,
+    "lat": 31.2963635,
+    "tags": {
+      "amenity": "bus_station",
+      "name": "Tufesa Nogales"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 14213274502,
+    "lon": -102.7827103,
+    "lat": 21.2672559,
+    "tags": {
+      "amenity": "bus_station",
+      "name": "Ómnibus de México - Mexticacan"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 14213279202,
+    "lon": -102.887919,
+    "lat": 21.1789335,
+    "tags": {
+      "amenity": "bus_station",
+      "name": "Ómnibus de México - Yahualica"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 14268530901,
+    "lon": -100.9437211,
+    "lat": 21.1536268,
+    "tags": {
+      "amenity": "bus_station",
+      "name": "Nueva Central de Autobuses de Dolores Hidalgo C.I.N., Guanajuato"
+    }
+  },
+  {
+    "osm_type": "node",
+    "osm_id": 14336389661,
+    "lon": -104.8880249,
+    "lat": 21.499721,
+    "tags": {
+      "addr:city": "Tepic",
+      "amenity": "bus_station",
+      "bus": "yes",
+      "internet_access": "no",
+      "name": "Terminal ACN Tepic",
+      "operator": "ACN (Administración Camionera de Nayarit)",
+      "public_transport": "station"
+    }
+  }
+]

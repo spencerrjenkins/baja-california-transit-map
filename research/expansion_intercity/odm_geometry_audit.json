@@ -1,0 +1,1897 @@
+[
+  {
+    "pattern_id": "ei_odm_route_tijuana_ciudad_obregon_outbound",
+    "route_id": "ei_odm_route_tijuana_ciudad_obregon",
+    "status": "approximate_regional_road_corridor",
+    "partial_extent": false,
+    "controls": [
+      "TIJ",
+      "MXL",
+      "SPC",
+      "UAC",
+      "SON",
+      "CAB",
+      "HET",
+      "HMO",
+      "GYM",
+      "EML",
+      "CEN"
+    ],
+    "unknown_terminal_codes": [],
+    "unmapped_final_codes": [],
+    "road_length_km": 1173.824,
+    "unsimplified_vertices": 9303,
+    "rendered_vertices": 936,
+    "road_control_to_connected_graph_offsets": [
+      {
+        "from_code": "TIJ",
+        "to_code": "MXL",
+        "offsets_m": [
+          6.3,
+          32.4
+        ]
+      },
+      {
+        "from_code": "MXL",
+        "to_code": "SPC",
+        "offsets_m": [
+          32.4,
+          23.5
+        ]
+      },
+      {
+        "from_code": "SPC",
+        "to_code": "UAC",
+        "offsets_m": [
+          23.5,
+          32.6
+        ]
+      },
+      {
+        "from_code": "UAC",
+        "to_code": "SON",
+        "offsets_m": [
+          32.6,
+          15.2
+        ]
+      },
+      {
+        "from_code": "SON",
+        "to_code": "CAB",
+        "offsets_m": [
+          15.2,
+          28.9
+        ]
+      },
+      {
+        "from_code": "CAB",
+        "to_code": "HET",
+        "offsets_m": [
+          28.9,
+          2.4
+        ]
+      },
+      {
+        "from_code": "HET",
+        "to_code": "HMO",
+        "offsets_m": [
+          2.4,
+          22.8
+        ]
+      },
+      {
+        "from_code": "HMO",
+        "to_code": "GYM",
+        "offsets_m": [
+          22.8,
+          33.1
+        ]
+      },
+      {
+        "from_code": "GYM",
+        "to_code": "EML",
+        "offsets_m": [
+          33.1,
+          27.4
+        ]
+      },
+      {
+        "from_code": "EML",
+        "to_code": "CEN",
+        "offsets_m": [
+          27.4,
+          26.5
+        ]
+      }
+    ]
+  },
+  {
+    "pattern_id": "ei_odm_route_tijuana_uruapan_outbound",
+    "route_id": "ei_odm_route_tijuana_uruapan",
+    "status": "approximate_regional_road_corridor",
+    "partial_extent": false,
+    "controls": [
+      "TIJ",
+      "MXL",
+      "SPC",
+      "UAC",
+      "SON",
+      "CAB",
+      "HET",
+      "HMO",
+      "CEN",
+      "LMM",
+      "CAC",
+      "MZT",
+      "TNY",
+      "CLO",
+      "ZPP",
+      "GD1",
+      "MLM",
+      "PTC",
+      "UPN"
+    ],
+    "unknown_terminal_codes": [],
+    "unmapped_final_codes": [],
+    "road_length_km": 2739.188,
+    "unsimplified_vertices": 23572,
+    "rendered_vertices": 2606,
+    "road_control_to_connected_graph_offsets": [
+      {
+        "from_code": "TIJ",
+        "to_code": "MXL",
+        "offsets_m": [
+          6.3,
+          32.4
+        ]
+      },
+      {
+        "from_code": "MXL",
+        "to_code": "SPC",
+        "offsets_m": [
+          32.4,
+          23.5
+        ]
+      },
+      {
+        "from_code": "SPC",
+        "to_code": "UAC",
+        "offsets_m": [
+          23.5,
+          32.6
+        ]
+      },
+      {
+        "from_code": "UAC",
+        "to_code": "SON",
+        "offsets_m": [
+          32.6,
+          15.2
+        ]
+      },
+      {
+        "from_code": "SON",
+        "to_code": "CAB",
+        "offsets_m": [
+          15.2,
+          28.9
+        ]
+      },
+      {
+        "from_code": "CAB",
+        "to_code": "HET",
+        "offsets_m": [
+          28.9,
+          2.4
+        ]
+      },
+      {
+        "from_code": "HET",
+        "to_code": "HMO",
+        "offsets_m": [
+          2.4,
+          22.8
+        ]
+      },
+      {
+        "from_code": "HMO",
+        "to_code": "CEN",
+        "offsets_m": [
+          22.8,
+          26.5
+        ]
+      },
+      {
+        "from_code": "CEN",
+        "to_code": "LMM",
+        "offsets_m": [
+          26.5,
+          21.5
+        ]
+      },
+      {
+        "from_code": "LMM",
+        "to_code": "CAC",
+        "offsets_m": [
+          21.5,
+          51.6
+        ]
+      },
+      {
+        "from_code": "CAC",
+        "to_code": "MZT",
+        "offsets_m": [
+          51.6,
+          47.5
+        ]
+      },
+      {
+        "from_code": "MZT",
+        "to_code": "TNY",
+        "offsets_m": [
+          47.5,
+          49.9
+        ]
+      },
+      {
+        "from_code": "TNY",
+        "to_code": "CLO",
+        "offsets_m": [
+          49.9,
+          28.8
+        ]
+      },
+      {
+        "from_code": "CLO",
+        "to_code": "ZPP",
+        "offsets_m": [
+          28.8,
+          23.8
+        ]
+      },
+      {
+        "from_code": "ZPP",
+        "to_code": "GD1",
+        "offsets_m": [
+          23.8,
+          34.3
+        ]
+      },
+      {
+        "from_code": "GD1",
+        "to_code": "MLM",
+        "offsets_m": [
+          34.3,
+          38.2
+        ]
+      },
+      {
+        "from_code": "MLM",
+        "to_code": "PTC",
+        "offsets_m": [
+          38.2,
+          38.0
+        ]
+      },
+      {
+        "from_code": "PTC",
+        "to_code": "UPN",
+        "offsets_m": [
+          38.0,
+          40.3
+        ]
+      }
+    ]
+  },
+  {
+    "pattern_id": "ei_odm_route_tijuana_uruapan_inbound",
+    "route_id": "ei_odm_route_tijuana_uruapan",
+    "status": "approximate_regional_road_corridor",
+    "partial_extent": false,
+    "controls": [
+      "UPN",
+      "PTC",
+      "MLM",
+      "GDL",
+      "GD1",
+      "ZPP",
+      "MZT",
+      "CAC",
+      "LMM",
+      "CEN",
+      "HET",
+      "HMO",
+      "CAB",
+      "SON",
+      "UAC",
+      "MXL",
+      "TIJ"
+    ],
+    "unknown_terminal_codes": [],
+    "unmapped_final_codes": [],
+    "road_length_km": 2751.321,
+    "unsimplified_vertices": 23696,
+    "rendered_vertices": 2766,
+    "road_control_to_connected_graph_offsets": [
+      {
+        "from_code": "UPN",
+        "to_code": "PTC",
+        "offsets_m": [
+          40.3,
+          38.0
+        ]
+      },
+      {
+        "from_code": "PTC",
+        "to_code": "MLM",
+        "offsets_m": [
+          38.0,
+          38.2
+        ]
+      },
+      {
+        "from_code": "MLM",
+        "to_code": "GDL",
+        "offsets_m": [
+          38.2,
+          24.8
+        ]
+      },
+      {
+        "from_code": "GDL",
+        "to_code": "GD1",
+        "offsets_m": [
+          24.8,
+          34.3
+        ]
+      },
+      {
+        "from_code": "GD1",
+        "to_code": "ZPP",
+        "offsets_m": [
+          34.3,
+          23.8
+        ]
+      },
+      {
+        "from_code": "ZPP",
+        "to_code": "MZT",
+        "offsets_m": [
+          23.8,
+          47.5
+        ]
+      },
+      {
+        "from_code": "MZT",
+        "to_code": "CAC",
+        "offsets_m": [
+          47.5,
+          51.6
+        ]
+      },
+      {
+        "from_code": "CAC",
+        "to_code": "LMM",
+        "offsets_m": [
+          51.6,
+          21.5
+        ]
+      },
+      {
+        "from_code": "LMM",
+        "to_code": "CEN",
+        "offsets_m": [
+          21.5,
+          26.5
+        ]
+      },
+      {
+        "from_code": "CEN",
+        "to_code": "HET",
+        "offsets_m": [
+          26.5,
+          2.4
+        ]
+      },
+      {
+        "from_code": "HET",
+        "to_code": "HMO",
+        "offsets_m": [
+          2.4,
+          22.8
+        ]
+      },
+      {
+        "from_code": "HMO",
+        "to_code": "CAB",
+        "offsets_m": [
+          22.8,
+          28.9
+        ]
+      },
+      {
+        "from_code": "CAB",
+        "to_code": "SON",
+        "offsets_m": [
+          28.9,
+          15.2
+        ]
+      },
+      {
+        "from_code": "SON",
+        "to_code": "UAC",
+        "offsets_m": [
+          15.2,
+          32.6
+        ]
+      },
+      {
+        "from_code": "UAC",
+        "to_code": "MXL",
+        "offsets_m": [
+          32.6,
+          32.4
+        ]
+      },
+      {
+        "from_code": "MXL",
+        "to_code": "TIJ",
+        "offsets_m": [
+          32.4,
+          6.3
+        ]
+      }
+    ]
+  },
+  {
+    "pattern_id": "ei_odm_route_tijuana_guadalajara_inbound",
+    "route_id": "ei_odm_route_tijuana_guadalajara",
+    "status": "approximate_regional_road_corridor",
+    "partial_extent": false,
+    "controls": [
+      "GDL",
+      "GD1",
+      "TLI",
+      "ZPP",
+      "TNY",
+      "CLO",
+      "MZT",
+      "CAC",
+      "GCH",
+      "GSV",
+      "LMM",
+      "CEN",
+      "HET",
+      "HMO",
+      "CAB",
+      "SON",
+      "UAC",
+      "MXL",
+      "TIJ"
+    ],
+    "unknown_terminal_codes": [],
+    "unmapped_final_codes": [],
+    "road_length_km": 2384.645,
+    "unsimplified_vertices": 20317,
+    "rendered_vertices": 2216,
+    "road_control_to_connected_graph_offsets": [
+      {
+        "from_code": "GDL",
+        "to_code": "GD1",
+        "offsets_m": [
+          24.8,
+          34.3
+        ]
+      },
+      {
+        "from_code": "GD1",
+        "to_code": "TLI",
+        "offsets_m": [
+          34.3,
+          20.3
+        ]
+      },
+      {
+        "from_code": "TLI",
+        "to_code": "ZPP",
+        "offsets_m": [
+          20.3,
+          23.8
+        ]
+      },
+      {
+        "from_code": "ZPP",
+        "to_code": "TNY",
+        "offsets_m": [
+          23.8,
+          49.9
+        ]
+      },
+      {
+        "from_code": "TNY",
+        "to_code": "CLO",
+        "offsets_m": [
+          49.9,
+          28.8
+        ]
+      },
+      {
+        "from_code": "CLO",
+        "to_code": "MZT",
+        "offsets_m": [
+          28.8,
+          47.5
+        ]
+      },
+      {
+        "from_code": "MZT",
+        "to_code": "CAC",
+        "offsets_m": [
+          47.5,
+          51.6
+        ]
+      },
+      {
+        "from_code": "CAC",
+        "to_code": "GCH",
+        "offsets_m": [
+          51.6,
+          15.9
+        ]
+      },
+      {
+        "from_code": "GCH",
+        "to_code": "GSV",
+        "offsets_m": [
+          15.9,
+          39.7
+        ]
+      },
+      {
+        "from_code": "GSV",
+        "to_code": "LMM",
+        "offsets_m": [
+          39.7,
+          21.5
+        ]
+      },
+      {
+        "from_code": "LMM",
+        "to_code": "CEN",
+        "offsets_m": [
+          21.5,
+          26.5
+        ]
+      },
+      {
+        "from_code": "CEN",
+        "to_code": "HET",
+        "offsets_m": [
+          26.5,
+          2.4
+        ]
+      },
+      {
+        "from_code": "HET",
+        "to_code": "HMO",
+        "offsets_m": [
+          2.4,
+          22.8
+        ]
+      },
+      {
+        "from_code": "HMO",
+        "to_code": "CAB",
+        "offsets_m": [
+          22.8,
+          28.9
+        ]
+      },
+      {
+        "from_code": "CAB",
+        "to_code": "SON",
+        "offsets_m": [
+          28.9,
+          15.2
+        ]
+      },
+      {
+        "from_code": "SON",
+        "to_code": "UAC",
+        "offsets_m": [
+          15.2,
+          32.6
+        ]
+      },
+      {
+        "from_code": "UAC",
+        "to_code": "MXL",
+        "offsets_m": [
+          32.6,
+          32.4
+        ]
+      },
+      {
+        "from_code": "MXL",
+        "to_code": "TIJ",
+        "offsets_m": [
+          32.4,
+          6.3
+        ]
+      }
+    ]
+  },
+  {
+    "pattern_id": "ei_odm_route_tijuana_guadalajara_outbound",
+    "route_id": "ei_odm_route_tijuana_guadalajara",
+    "status": "approximate_regional_road_corridor",
+    "partial_extent": false,
+    "controls": [
+      "TIJ",
+      "MXL",
+      "UAC",
+      "SON",
+      "CAB",
+      "HET",
+      "HMO",
+      "GYM",
+      "EML",
+      "CEN",
+      "LMM",
+      "GSV",
+      "CAC",
+      "MZT",
+      "TNY",
+      "CLO",
+      "ZPP",
+      "GD1"
+    ],
+    "unknown_terminal_codes": [],
+    "unmapped_final_codes": [],
+    "road_length_km": 2341.554,
+    "unsimplified_vertices": 19992,
+    "rendered_vertices": 2059,
+    "road_control_to_connected_graph_offsets": [
+      {
+        "from_code": "TIJ",
+        "to_code": "MXL",
+        "offsets_m": [
+          6.3,
+          32.4
+        ]
+      },
+      {
+        "from_code": "MXL",
+        "to_code": "UAC",
+        "offsets_m": [
+          32.4,
+          32.6
+        ]
+      },
+      {
+        "from_code": "UAC",
+        "to_code": "SON",
+        "offsets_m": [
+          32.6,
+          15.2
+        ]
+      },
+      {
+        "from_code": "SON",
+        "to_code": "CAB",
+        "offsets_m": [
+          15.2,
+          28.9
+        ]
+      },
+      {
+        "from_code": "CAB",
+        "to_code": "HET",
+        "offsets_m": [
+          28.9,
+          2.4
+        ]
+      },
+      {
+        "from_code": "HET",
+        "to_code": "HMO",
+        "offsets_m": [
+          2.4,
+          22.8
+        ]
+      },
+      {
+        "from_code": "HMO",
+        "to_code": "GYM",
+        "offsets_m": [
+          22.8,
+          33.1
+        ]
+      },
+      {
+        "from_code": "GYM",
+        "to_code": "EML",
+        "offsets_m": [
+          33.1,
+          27.4
+        ]
+      },
+      {
+        "from_code": "EML",
+        "to_code": "CEN",
+        "offsets_m": [
+          27.4,
+          26.5
+        ]
+      },
+      {
+        "from_code": "CEN",
+        "to_code": "LMM",
+        "offsets_m": [
+          26.5,
+          21.5
+        ]
+      },
+      {
+        "from_code": "LMM",
+        "to_code": "GSV",
+        "offsets_m": [
+          21.5,
+          39.7
+        ]
+      },
+      {
+        "from_code": "GSV",
+        "to_code": "CAC",
+        "offsets_m": [
+          39.7,
+          51.6
+        ]
+      },
+      {
+        "from_code": "CAC",
+        "to_code": "MZT",
+        "offsets_m": [
+          51.6,
+          47.5
+        ]
+      },
+      {
+        "from_code": "MZT",
+        "to_code": "TNY",
+        "offsets_m": [
+          47.5,
+          49.9
+        ]
+      },
+      {
+        "from_code": "TNY",
+        "to_code": "CLO",
+        "offsets_m": [
+          49.9,
+          28.8
+        ]
+      },
+      {
+        "from_code": "CLO",
+        "to_code": "ZPP",
+        "offsets_m": [
+          28.8,
+          23.8
+        ]
+      },
+      {
+        "from_code": "ZPP",
+        "to_code": "GD1",
+        "offsets_m": [
+          23.8,
+          34.3
+        ]
+      }
+    ]
+  },
+  {
+    "pattern_id": "ei_odm_route_tijuana_puruandiro_outbound",
+    "route_id": "ei_odm_route_tijuana_puruandiro",
+    "status": "approximate_regional_road_corridor",
+    "partial_extent": false,
+    "controls": [
+      "TIJ",
+      "MXL",
+      "SPC",
+      "UAC",
+      "SON",
+      "CAB",
+      "HET",
+      "HMO",
+      "CEN",
+      "LMM",
+      "GSV",
+      "GCH",
+      "CAC",
+      "MZT",
+      "TNY",
+      "CLO",
+      "ZPP",
+      "GD1",
+      "LPI",
+      "ANM",
+      "PUR"
+    ],
+    "unknown_terminal_codes": [],
+    "unmapped_final_codes": [],
+    "road_length_km": 2608.954,
+    "unsimplified_vertices": 22956,
+    "rendered_vertices": 2504,
+    "road_control_to_connected_graph_offsets": [
+      {
+        "from_code": "TIJ",
+        "to_code": "MXL",
+        "offsets_m": [
+          6.3,
+          32.4
+        ]
+      },
+      {
+        "from_code": "MXL",
+        "to_code": "SPC",
+        "offsets_m": [
+          32.4,
+          23.5
+        ]
+      },
+      {
+        "from_code": "SPC",
+        "to_code": "UAC",
+        "offsets_m": [
+          23.5,
+          32.6
+        ]
+      },
+      {
+        "from_code": "UAC",
+        "to_code": "SON",
+        "offsets_m": [
+          32.6,
+          15.2
+        ]
+      },
+      {
+        "from_code": "SON",
+        "to_code": "CAB",
+        "offsets_m": [
+          15.2,
+          28.9
+        ]
+      },
+      {
+        "from_code": "CAB",
+        "to_code": "HET",
+        "offsets_m": [
+          28.9,
+          2.4
+        ]
+      },
+      {
+        "from_code": "HET",
+        "to_code": "HMO",
+        "offsets_m": [
+          2.4,
+          22.8
+        ]
+      },
+      {
+        "from_code": "HMO",
+        "to_code": "CEN",
+        "offsets_m": [
+          22.8,
+          26.5
+        ]
+      },
+      {
+        "from_code": "CEN",
+        "to_code": "LMM",
+        "offsets_m": [
+          26.5,
+          21.5
+        ]
+      },
+      {
+        "from_code": "LMM",
+        "to_code": "GSV",
+        "offsets_m": [
+          21.5,
+          39.7
+        ]
+      },
+      {
+        "from_code": "GSV",
+        "to_code": "GCH",
+        "offsets_m": [
+          39.7,
+          15.9
+        ]
+      },
+      {
+        "from_code": "GCH",
+        "to_code": "CAC",
+        "offsets_m": [
+          15.9,
+          51.6
+        ]
+      },
+      {
+        "from_code": "CAC",
+        "to_code": "MZT",
+        "offsets_m": [
+          51.6,
+          47.5
+        ]
+      },
+      {
+        "from_code": "MZT",
+        "to_code": "TNY",
+        "offsets_m": [
+          47.5,
+          49.9
+        ]
+      },
+      {
+        "from_code": "TNY",
+        "to_code": "CLO",
+        "offsets_m": [
+          49.9,
+          28.8
+        ]
+      },
+      {
+        "from_code": "CLO",
+        "to_code": "ZPP",
+        "offsets_m": [
+          28.8,
+          23.8
+        ]
+      },
+      {
+        "from_code": "ZPP",
+        "to_code": "GD1",
+        "offsets_m": [
+          23.8,
+          34.3
+        ]
+      },
+      {
+        "from_code": "GD1",
+        "to_code": "LPI",
+        "offsets_m": [
+          34.3,
+          10.5
+        ]
+      },
+      {
+        "from_code": "LPI",
+        "to_code": "ANM",
+        "offsets_m": [
+          10.5,
+          166.3
+        ]
+      },
+      {
+        "from_code": "ANM",
+        "to_code": "PUR",
+        "offsets_m": [
+          166.3,
+          42.7
+        ]
+      }
+    ]
+  },
+  {
+    "pattern_id": "ei_odm_route_tijuana_puruandiro_inbound",
+    "route_id": "ei_odm_route_tijuana_puruandiro",
+    "status": "approximate_regional_road_corridor",
+    "partial_extent": false,
+    "controls": [
+      "PUR",
+      "ANM",
+      "LPI",
+      "GDL",
+      "GD1",
+      "TLI",
+      "ZPP",
+      "TNY",
+      "CLO",
+      "CAC",
+      "GCH",
+      "GSV",
+      "LMM",
+      "CEN",
+      "HET",
+      "HMO",
+      "CAB",
+      "SON",
+      "MXL",
+      "TIJ"
+    ],
+    "unknown_terminal_codes": [],
+    "unmapped_final_codes": [],
+    "road_length_km": 2639.869,
+    "unsimplified_vertices": 23059,
+    "rendered_vertices": 2658,
+    "road_control_to_connected_graph_offsets": [
+      {
+        "from_code": "PUR",
+        "to_code": "ANM",
+        "offsets_m": [
+          42.7,
+          166.3
+        ]
+      },
+      {
+        "from_code": "ANM",
+        "to_code": "LPI",
+        "offsets_m": [
+          166.3,
+          10.5
+        ]
+      },
+      {
+        "from_code": "LPI",
+        "to_code": "GDL",
+        "offsets_m": [
+          10.5,
+          24.8
+        ]
+      },
+      {
+        "from_code": "GDL",
+        "to_code": "GD1",
+        "offsets_m": [
+          24.8,
+          34.3
+        ]
+      },
+      {
+        "from_code": "GD1",
+        "to_code": "TLI",
+        "offsets_m": [
+          34.3,
+          20.3
+        ]
+      },
+      {
+        "from_code": "TLI",
+        "to_code": "ZPP",
+        "offsets_m": [
+          20.3,
+          23.8
+        ]
+      },
+      {
+        "from_code": "ZPP",
+        "to_code": "TNY",
+        "offsets_m": [
+          23.8,
+          49.9
+        ]
+      },
+      {
+        "from_code": "TNY",
+        "to_code": "CLO",
+        "offsets_m": [
+          49.9,
+          28.8
+        ]
+      },
+      {
+        "from_code": "CLO",
+        "to_code": "CAC",
+        "offsets_m": [
+          28.8,
+          51.6
+        ]
+      },
+      {
+        "from_code": "CAC",
+        "to_code": "GCH",
+        "offsets_m": [
+          51.6,
+          15.9
+        ]
+      },
+      {
+        "from_code": "GCH",
+        "to_code": "GSV",
+        "offsets_m": [
+          15.9,
+          39.7
+        ]
+      },
+      {
+        "from_code": "GSV",
+        "to_code": "LMM",
+        "offsets_m": [
+          39.7,
+          21.5
+        ]
+      },
+      {
+        "from_code": "LMM",
+        "to_code": "CEN",
+        "offsets_m": [
+          21.5,
+          26.5
+        ]
+      },
+      {
+        "from_code": "CEN",
+        "to_code": "HET",
+        "offsets_m": [
+          26.5,
+          2.4
+        ]
+      },
+      {
+        "from_code": "HET",
+        "to_code": "HMO",
+        "offsets_m": [
+          2.4,
+          22.8
+        ]
+      },
+      {
+        "from_code": "HMO",
+        "to_code": "CAB",
+        "offsets_m": [
+          22.8,
+          28.9
+        ]
+      },
+      {
+        "from_code": "CAB",
+        "to_code": "SON",
+        "offsets_m": [
+          28.9,
+          15.2
+        ]
+      },
+      {
+        "from_code": "SON",
+        "to_code": "MXL",
+        "offsets_m": [
+          15.2,
+          32.4
+        ]
+      },
+      {
+        "from_code": "MXL",
+        "to_code": "TIJ",
+        "offsets_m": [
+          32.4,
+          6.3
+        ]
+      }
+    ]
+  },
+  {
+    "pattern_id": "ei_odm_route_tijuana_nogales_outbound",
+    "route_id": "ei_odm_route_tijuana_nogales",
+    "status": "approximate_regional_road_corridor",
+    "partial_extent": false,
+    "controls": [
+      "TIJ",
+      "MXL",
+      "UAC",
+      "SON",
+      "CAB",
+      "ANA",
+      "NOG"
+    ],
+    "unknown_terminal_codes": [],
+    "unmapped_final_codes": [],
+    "road_length_km": 801.469,
+    "unsimplified_vertices": 7417,
+    "rendered_vertices": 842,
+    "road_control_to_connected_graph_offsets": [
+      {
+        "from_code": "TIJ",
+        "to_code": "MXL",
+        "offsets_m": [
+          6.3,
+          32.4
+        ]
+      },
+      {
+        "from_code": "MXL",
+        "to_code": "UAC",
+        "offsets_m": [
+          32.4,
+          32.6
+        ]
+      },
+      {
+        "from_code": "UAC",
+        "to_code": "SON",
+        "offsets_m": [
+          32.6,
+          15.2
+        ]
+      },
+      {
+        "from_code": "SON",
+        "to_code": "CAB",
+        "offsets_m": [
+          15.2,
+          28.9
+        ]
+      },
+      {
+        "from_code": "CAB",
+        "to_code": "ANA",
+        "offsets_m": [
+          28.9,
+          35.9
+        ]
+      },
+      {
+        "from_code": "ANA",
+        "to_code": "NOG",
+        "offsets_m": [
+          35.9,
+          15.5
+        ]
+      }
+    ]
+  },
+  {
+    "pattern_id": "ei_odm_route_tijuana_ciudad_de_mexico_inbound",
+    "route_id": "ei_odm_route_tijuana_ciudad_de_mexico",
+    "status": "approximate_regional_road_corridor",
+    "partial_extent": true,
+    "controls": [
+      "GDL",
+      "GD1",
+      "ZPP",
+      "TNY",
+      "CLO",
+      "MZT",
+      "CAC",
+      "GCH",
+      "GSV",
+      "LMM",
+      "NAV",
+      "CEN",
+      "HET",
+      "HMO",
+      "CAB",
+      "SON",
+      "UAC",
+      "MXL",
+      "TIJ"
+    ],
+    "unknown_terminal_codes": [],
+    "unmapped_final_codes": [
+      "MEX",
+      "TPZ"
+    ],
+    "road_length_km": 2356.148,
+    "unsimplified_vertices": 19691,
+    "rendered_vertices": 2100,
+    "road_control_to_connected_graph_offsets": [
+      {
+        "from_code": "GDL",
+        "to_code": "GD1",
+        "offsets_m": [
+          24.8,
+          34.3
+        ]
+      },
+      {
+        "from_code": "GD1",
+        "to_code": "ZPP",
+        "offsets_m": [
+          34.3,
+          23.8
+        ]
+      },
+      {
+        "from_code": "ZPP",
+        "to_code": "TNY",
+        "offsets_m": [
+          23.8,
+          49.9
+        ]
+      },
+      {
+        "from_code": "TNY",
+        "to_code": "CLO",
+        "offsets_m": [
+          49.9,
+          28.8
+        ]
+      },
+      {
+        "from_code": "CLO",
+        "to_code": "MZT",
+        "offsets_m": [
+          28.8,
+          47.5
+        ]
+      },
+      {
+        "from_code": "MZT",
+        "to_code": "CAC",
+        "offsets_m": [
+          47.5,
+          51.6
+        ]
+      },
+      {
+        "from_code": "CAC",
+        "to_code": "GCH",
+        "offsets_m": [
+          51.6,
+          15.9
+        ]
+      },
+      {
+        "from_code": "GCH",
+        "to_code": "GSV",
+        "offsets_m": [
+          15.9,
+          39.7
+        ]
+      },
+      {
+        "from_code": "GSV",
+        "to_code": "LMM",
+        "offsets_m": [
+          39.7,
+          21.5
+        ]
+      },
+      {
+        "from_code": "LMM",
+        "to_code": "NAV",
+        "offsets_m": [
+          21.5,
+          25.6
+        ]
+      },
+      {
+        "from_code": "NAV",
+        "to_code": "CEN",
+        "offsets_m": [
+          25.6,
+          26.5
+        ]
+      },
+      {
+        "from_code": "CEN",
+        "to_code": "HET",
+        "offsets_m": [
+          26.5,
+          2.4
+        ]
+      },
+      {
+        "from_code": "HET",
+        "to_code": "HMO",
+        "offsets_m": [
+          2.4,
+          22.8
+        ]
+      },
+      {
+        "from_code": "HMO",
+        "to_code": "CAB",
+        "offsets_m": [
+          22.8,
+          28.9
+        ]
+      },
+      {
+        "from_code": "CAB",
+        "to_code": "SON",
+        "offsets_m": [
+          28.9,
+          15.2
+        ]
+      },
+      {
+        "from_code": "SON",
+        "to_code": "UAC",
+        "offsets_m": [
+          15.2,
+          32.6
+        ]
+      },
+      {
+        "from_code": "UAC",
+        "to_code": "MXL",
+        "offsets_m": [
+          32.6,
+          32.4
+        ]
+      },
+      {
+        "from_code": "MXL",
+        "to_code": "TIJ",
+        "offsets_m": [
+          32.4,
+          6.3
+        ]
+      }
+    ]
+  },
+  {
+    "pattern_id": "ei_odm_route_tijuana_ciudad_de_mexico_outbound",
+    "route_id": "ei_odm_route_tijuana_ciudad_de_mexico",
+    "status": "approximate_regional_road_corridor",
+    "partial_extent": true,
+    "controls": [
+      "TIJ",
+      "MXL",
+      "UAC",
+      "SON",
+      "CAB",
+      "ANA",
+      "HET",
+      "HMO",
+      "GYM",
+      "EML",
+      "CEN",
+      "NAV",
+      "LMM",
+      "GSV",
+      "CAC",
+      "MZT",
+      "TNY",
+      "CLO",
+      "ZPP",
+      "GD1"
+    ],
+    "unknown_terminal_codes": [],
+    "unmapped_final_codes": [
+      "TPZ",
+      "MEX"
+    ],
+    "road_length_km": 2342.015,
+    "unsimplified_vertices": 19998,
+    "rendered_vertices": 2066,
+    "road_control_to_connected_graph_offsets": [
+      {
+        "from_code": "TIJ",
+        "to_code": "MXL",
+        "offsets_m": [
+          6.3,
+          32.4
+        ]
+      },
+      {
+        "from_code": "MXL",
+        "to_code": "UAC",
+        "offsets_m": [
+          32.4,
+          32.6
+        ]
+      },
+      {
+        "from_code": "UAC",
+        "to_code": "SON",
+        "offsets_m": [
+          32.6,
+          15.2
+        ]
+      },
+      {
+        "from_code": "SON",
+        "to_code": "CAB",
+        "offsets_m": [
+          15.2,
+          28.9
+        ]
+      },
+      {
+        "from_code": "CAB",
+        "to_code": "ANA",
+        "offsets_m": [
+          28.9,
+          35.9
+        ]
+      },
+      {
+        "from_code": "ANA",
+        "to_code": "HET",
+        "offsets_m": [
+          35.9,
+          2.4
+        ]
+      },
+      {
+        "from_code": "HET",
+        "to_code": "HMO",
+        "offsets_m": [
+          2.4,
+          22.8
+        ]
+      },
+      {
+        "from_code": "HMO",
+        "to_code": "GYM",
+        "offsets_m": [
+          22.8,
+          33.1
+        ]
+      },
+      {
+        "from_code": "GYM",
+        "to_code": "EML",
+        "offsets_m": [
+          33.1,
+          27.4
+        ]
+      },
+      {
+        "from_code": "EML",
+        "to_code": "CEN",
+        "offsets_m": [
+          27.4,
+          26.5
+        ]
+      },
+      {
+        "from_code": "CEN",
+        "to_code": "NAV",
+        "offsets_m": [
+          26.5,
+          25.6
+        ]
+      },
+      {
+        "from_code": "NAV",
+        "to_code": "LMM",
+        "offsets_m": [
+          25.6,
+          21.5
+        ]
+      },
+      {
+        "from_code": "LMM",
+        "to_code": "GSV",
+        "offsets_m": [
+          21.5,
+          39.7
+        ]
+      },
+      {
+        "from_code": "GSV",
+        "to_code": "CAC",
+        "offsets_m": [
+          39.7,
+          51.6
+        ]
+      },
+      {
+        "from_code": "CAC",
+        "to_code": "MZT",
+        "offsets_m": [
+          51.6,
+          47.5
+        ]
+      },
+      {
+        "from_code": "MZT",
+        "to_code": "TNY",
+        "offsets_m": [
+          47.5,
+          49.9
+        ]
+      },
+      {
+        "from_code": "TNY",
+        "to_code": "CLO",
+        "offsets_m": [
+          49.9,
+          28.8
+        ]
+      },
+      {
+        "from_code": "CLO",
+        "to_code": "ZPP",
+        "offsets_m": [
+          28.8,
+          23.8
+        ]
+      },
+      {
+        "from_code": "ZPP",
+        "to_code": "GD1",
+        "offsets_m": [
+          23.8,
+          34.3
+        ]
+      }
+    ]
+  },
+  {
+    "pattern_id": "ei_odm_route_tijuana_nogales_inbound",
+    "route_id": "ei_odm_route_tijuana_nogales",
+    "status": "approximate_regional_road_corridor",
+    "partial_extent": false,
+    "controls": [
+      "NOG",
+      "ANA",
+      "CAB",
+      "SON",
+      "UAC",
+      "MXL",
+      "TIJ"
+    ],
+    "unknown_terminal_codes": [],
+    "unmapped_final_codes": [],
+    "road_length_km": 805.802,
+    "unsimplified_vertices": 7082,
+    "rendered_vertices": 805,
+    "road_control_to_connected_graph_offsets": [
+      {
+        "from_code": "NOG",
+        "to_code": "ANA",
+        "offsets_m": [
+          15.5,
+          35.9
+        ]
+      },
+      {
+        "from_code": "ANA",
+        "to_code": "CAB",
+        "offsets_m": [
+          35.9,
+          28.9
+        ]
+      },
+      {
+        "from_code": "CAB",
+        "to_code": "SON",
+        "offsets_m": [
+          28.9,
+          15.2
+        ]
+      },
+      {
+        "from_code": "SON",
+        "to_code": "UAC",
+        "offsets_m": [
+          15.2,
+          32.6
+        ]
+      },
+      {
+        "from_code": "UAC",
+        "to_code": "MXL",
+        "offsets_m": [
+          32.6,
+          32.4
+        ]
+      },
+      {
+        "from_code": "MXL",
+        "to_code": "TIJ",
+        "offsets_m": [
+          32.4,
+          6.3
+        ]
+      }
+    ]
+  },
+  {
+    "pattern_id": "ei_odm_route_tijuana_caborca_outbound",
+    "route_id": "ei_odm_route_tijuana_caborca",
+    "status": "approximate_regional_road_corridor",
+    "partial_extent": false,
+    "controls": [
+      "TIJ",
+      "MXL",
+      "SPC",
+      "UAC",
+      "SON",
+      "CAB"
+    ],
+    "unknown_terminal_codes": [],
+    "unmapped_final_codes": [],
+    "road_length_km": 592.919,
+    "unsimplified_vertices": 5121,
+    "rendered_vertices": 586,
+    "road_control_to_connected_graph_offsets": [
+      {
+        "from_code": "TIJ",
+        "to_code": "MXL",
+        "offsets_m": [
+          6.3,
+          32.4
+        ]
+      },
+      {
+        "from_code": "MXL",
+        "to_code": "SPC",
+        "offsets_m": [
+          32.4,
+          23.5
+        ]
+      },
+      {
+        "from_code": "SPC",
+        "to_code": "UAC",
+        "offsets_m": [
+          23.5,
+          32.6
+        ]
+      },
+      {
+        "from_code": "UAC",
+        "to_code": "SON",
+        "offsets_m": [
+          32.6,
+          15.2
+        ]
+      },
+      {
+        "from_code": "SON",
+        "to_code": "CAB",
+        "offsets_m": [
+          15.2,
+          28.9
+        ]
+      }
+    ]
+  },
+  {
+    "pattern_id": "ei_odm_route_tijuana_caborca_inbound",
+    "route_id": "ei_odm_route_tijuana_caborca",
+    "status": "approximate_regional_road_corridor",
+    "partial_extent": false,
+    "controls": [
+      "CAB",
+      "SON",
+      "UAC",
+      "MXL",
+      "TIJ"
+    ],
+    "unknown_terminal_codes": [],
+    "unmapped_final_codes": [],
+    "road_length_km": 597.081,
+    "unsimplified_vertices": 4849,
+    "rendered_vertices": 570,
+    "road_control_to_connected_graph_offsets": [
+      {
+        "from_code": "CAB",
+        "to_code": "SON",
+        "offsets_m": [
+          28.9,
+          15.2
+        ]
+      },
+      {
+        "from_code": "SON",
+        "to_code": "UAC",
+        "offsets_m": [
+          15.2,
+          32.6
+        ]
+      },
+      {
+        "from_code": "UAC",
+        "to_code": "MXL",
+        "offsets_m": [
+          32.6,
+          32.4
+        ]
+      },
+      {
+        "from_code": "MXL",
+        "to_code": "TIJ",
+        "offsets_m": [
+          32.4,
+          6.3
+        ]
+      }
+    ]
+  },
+  {
+    "pattern_id": "ei_odm_route_tijuana_ciudad_obregon_inbound",
+    "route_id": "ei_odm_route_tijuana_ciudad_obregon",
+    "status": "approximate_regional_road_corridor",
+    "partial_extent": false,
+    "controls": [
+      "CEN",
+      "EML",
+      "GYM",
+      "HET",
+      "HMO",
+      "CAB",
+      "SON",
+      "UAC",
+      "MXL",
+      "TIJ"
+    ],
+    "unknown_terminal_codes": [],
+    "unmapped_final_codes": [],
+    "road_length_km": 1181.367,
+    "unsimplified_vertices": 8963,
+    "rendered_vertices": 941,
+    "road_control_to_connected_graph_offsets": [
+      {
+        "from_code": "CEN",
+        "to_code": "EML",
+        "offsets_m": [
+          26.5,
+          27.4
+        ]
+      },
+      {
+        "from_code": "EML",
+        "to_code": "GYM",
+        "offsets_m": [
+          27.4,
+          33.1
+        ]
+      },
+      {
+        "from_code": "GYM",
+        "to_code": "HET",
+        "offsets_m": [
+          33.1,
+          2.4
+        ]
+      },
+      {
+        "from_code": "HET",
+        "to_code": "HMO",
+        "offsets_m": [
+          2.4,
+          22.8
+        ]
+      },
+      {
+        "from_code": "HMO",
+        "to_code": "CAB",
+        "offsets_m": [
+          22.8,
+          28.9
+        ]
+      },
+      {
+        "from_code": "CAB",
+        "to_code": "SON",
+        "offsets_m": [
+          28.9,
+          15.2
+        ]
+      },
+      {
+        "from_code": "SON",
+        "to_code": "UAC",
+        "offsets_m": [
+          15.2,
+          32.6
+        ]
+      },
+      {
+        "from_code": "UAC",
+        "to_code": "MXL",
+        "offsets_m": [
+          32.6,
+          32.4
+        ]
+      },
+      {
+        "from_code": "MXL",
+        "to_code": "TIJ",
+        "offsets_m": [
+          32.4,
+          6.3
+        ]
+      }
+    ]
+  }
+]

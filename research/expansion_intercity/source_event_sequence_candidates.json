@@ -1,0 +1,6560 @@
+[
+  {
+    "pattern_id": "ei_cb_route_ts_elite_ciudad_de_mexico_ensenada_outbound_elite_select_primera",
+    "operator": "ts_elite",
+    "origin": "Ciudad de México",
+    "destination": "Ensenada",
+    "cities": [
+      "Ciudad de México",
+      "Mexicali",
+      "Tijuana",
+      "Ensenada"
+    ],
+    "event_path": [
+      [
+        "Ciudad de México",
+        "2026-11-07T16:00:00"
+      ],
+      [
+        "Mexicali",
+        "2026-11-09T07:00:00"
+      ],
+      [
+        "Tijuana",
+        "2026-11-09T10:30:00"
+      ],
+      [
+        "Ensenada",
+        "2026-11-09T12:00:00"
+      ]
+    ],
+    "source_row": "ei_cb_fact_56402df19f4d2048"
+  },
+  {
+    "pattern_id": "ei_cb_route_ts_elite_ensenada_tecate_inbound_elite_select_primera",
+    "operator": "ts_elite",
+    "origin": "Tecate",
+    "destination": "Ensenada",
+    "cities": [
+      "Tecate",
+      "Tijuana",
+      "Ensenada"
+    ],
+    "event_path": [
+      [
+        "Tecate",
+        "2026-11-08T09:30:00"
+      ],
+      [
+        "Tijuana",
+        "2026-11-08T10:30:00"
+      ],
+      [
+        "Ensenada",
+        "2026-11-08T12:00:00"
+      ]
+    ],
+    "source_row": "ei_cb_fact_a0ff695fd77d1b50"
+  },
+  {
+    "pattern_id": "ts_abc_reported_ensenada_tecate_inbound",
+    "operator": "ts_abc",
+    "origin": "Tecate",
+    "destination": "Ensenada",
+    "cities": [
+      "Tecate",
+      "Ensenada"
+    ],
+    "event_path": [
+      [
+        "Tecate",
+        "2026-11-08T09:58:00"
+      ],
+      [
+        "Ensenada",
+        "2026-11-08T11:33:00"
+      ]
+    ],
+    "source_row": "ei_cb_fact_129e609ebe81b9b3"
+  },
+  {
+    "pattern_id": "ei_cb_route_ei_cb_op_aguacaliente_ensenada_tecate_inbound_aguacaliente_primera",
+    "operator": "ei_cb_op_aguacaliente",
+    "origin": "Tecate",
+    "destination": "Ensenada",
+    "cities": [
+      "Tecate",
+      "Ensenada"
+    ],
+    "event_path": [
+      [
+        "Tecate",
+        "2026-11-08T18:25:00"
+      ],
+      [
+        "Ensenada",
+        "2026-11-08T20:23:00"
+      ]
+    ],
+    "source_row": "ei_cb_fact_8d884dc6f4413a74"
+  },
+  {
+    "pattern_id": "ei_cb_route_ts_abc_ensenada_tijuana_airport_inbound_abc_primera",
+    "operator": "ts_abc",
+    "origin": "Tijuana",
+    "destination": "Ensenada",
+    "cities": [
+      "Tijuana",
+      "Ensenada"
+    ],
+    "event_path": [
+      [
+        "Tijuana",
+        "2026-11-07T00:50:00"
+      ],
+      [
+        "Ensenada",
+        "2026-11-07T02:20:00"
+      ]
+    ],
+    "source_row": "ei_cb_fact_d77b3a0a6e7d01cf"
+  },
+  {
+    "pattern_id": "ei_cb_route_ts_elite_hermosillo_tijuana_inbound_elite_select_primera",
+    "operator": "ts_elite",
+    "origin": "Tijuana",
+    "destination": "Hermosillo",
+    "cities": [
+      "Tijuana",
+      "Tecate",
+      "Mexicali",
+      "Hermosillo"
+    ],
+    "event_path": [
+      [
+        "Tijuana",
+        "2026-11-03T13:00:00"
+      ],
+      [
+        "Tecate",
+        "2026-11-03T14:00:00"
+      ],
+      [
+        "Mexicali",
+        "2026-11-03T16:30:00"
+      ],
+      [
+        "Hermosillo",
+        "2026-11-04T03:30:00"
+      ]
+    ],
+    "source_row": "ei_cb_fact_6d1578afda0457b6"
+  },
+  {
+    "pattern_id": "ei_cb_route_ei_cb_op_aguacaliente_hermosillo_tijuana_inbound_aguacaliente_select_primera_select",
+    "operator": "ei_cb_op_aguacaliente",
+    "origin": "Tijuana",
+    "destination": "Hermosillo",
+    "cities": [
+      "Tijuana",
+      "Mexicali",
+      "Hermosillo"
+    ],
+    "event_path": [
+      [
+        "Tijuana",
+        "2026-11-03T06:45:00"
+      ],
+      [
+        "Mexicali",
+        "2026-11-03T09:45:00"
+      ],
+      [
+        "Hermosillo",
+        "2026-11-03T21:45:00"
+      ]
+    ],
+    "source_row": "ei_cb_fact_05bf66edf9d8fb05"
+  },
+  {
+    "pattern_id": "ei_cb_route_ts_abc_ensenada_tijuana_airport_outbound_abc_primera",
+    "operator": "ts_abc",
+    "origin": "Ensenada",
+    "destination": "Tijuana",
+    "cities": [
+      "Ensenada",
+      "Tijuana"
+    ],
+    "event_path": [
+      [
+        "Ensenada",
+        "2026-11-09T05:30:00"
+      ],
+      [
+        "Tijuana",
+        "2026-11-09T07:20:00"
+      ]
+    ],
+    "source_row": "ei_cb_fact_ea1101952c3dc852"
+  },
+  {
+    "pattern_id": "ei_cb_route_ts_elite_ciudad_de_mexico_tijuana_outbound_elite_select_primera",
+    "operator": "ts_elite",
+    "origin": "Ciudad de México",
+    "destination": "Tijuana",
+    "cities": [
+      "Ciudad de México",
+      "Mexicali",
+      "Tijuana"
+    ],
+    "event_path": [
+      [
+        "Ciudad de México",
+        "2026-11-08T00:45:00"
+      ],
+      [
+        "Mexicali",
+        "2026-11-09T11:00:00"
+      ],
+      [
+        "Tijuana",
+        "2026-11-09T14:00:00"
+      ]
+    ],
+    "source_row": "ei_cb_fact_88a2a9d8477d6f8d"
+  },
+  {
+    "pattern_id": "ei_cb_route_ei_cb_op_chihuahuenses_tecate_tijuana_inbound_chihuahuenses_select_primer_select",
+    "operator": "ei_cb_op_chihuahuenses",
+    "origin": "Tijuana",
+    "destination": "Tecate",
+    "cities": [
+      "Tijuana",
+      "Tecate"
+    ],
+    "event_path": [
+      [
+        "Tijuana",
+        "2026-11-07T09:45:00"
+      ],
+      [
+        "Tecate",
+        "2026-11-07T11:00:00"
+      ]
+    ],
+    "source_row": "ei_cb_fact_fd27e3669c361bfd"
+  },
+  {
+    "pattern_id": "ei_cb_route_ts_elite_tecate_tijuana_inbound_elite_select_primera",
+    "operator": "ts_elite",
+    "origin": "Tijuana",
+    "destination": "Tecate",
+    "cities": [
+      "Tijuana",
+      "Tecate"
+    ],
+    "event_path": [
+      [
+        "Tijuana",
+        "2026-11-07T13:00:00"
+      ],
+      [
+        "Tecate",
+        "2026-11-07T14:00:00"
+      ]
+    ],
+    "source_row": "ei_cb_fact_21cbc563d27b7b4f"
+  },
+  {
+    "pattern_id": "ei_cb_route_ts_elite_ensenada_hermosillo_inbound_elite_select_primera",
+    "operator": "ts_elite",
+    "origin": "Hermosillo",
+    "destination": "Ensenada",
+    "cities": [
+      "Hermosillo",
+      "Mexicali",
+      "Tecate",
+      "Tijuana",
+      "Ensenada"
+    ],
+    "event_path": [
+      [
+        "Hermosillo",
+        "2026-11-07T22:30:00"
+      ],
+      [
+        "Mexicali",
+        "2026-11-08T07:00:00"
+      ],
+      [
+        "Tecate",
+        "2026-11-08T09:30:00"
+      ],
+      [
+        "Tijuana",
+        "2026-11-08T10:30:00"
+      ],
+      [
+        "Ensenada",
+        "2026-11-08T12:00:00"
+      ]
+    ],
+    "source_row": "ei_cb_fact_78b2e534a90491cc"
+  },
+  {
+    "pattern_id": "ei_cb_route_ei_cb_op_aguacaliente_ensenada_hermosillo_inbound_aguacaliente_select_primera_select",
+    "operator": "ei_cb_op_aguacaliente",
+    "origin": "Hermosillo",
+    "destination": "Ensenada",
+    "cities": [
+      "Hermosillo",
+      "Mexicali",
+      "Tijuana",
+      "Ensenada"
+    ],
+    "event_path": [
+      [
+        "Hermosillo",
+        "2026-11-03T08:30:00"
+      ],
+      [
+        "Mexicali",
+        "2026-11-03T18:10:00"
+      ],
+      [
+        "Tijuana",
+        "2026-11-03T20:55:00"
+      ],
+      [
+        "Ensenada",
+        "2026-11-03T22:25:00"
+      ]
+    ],
+    "source_row": "ei_cb_fact_c698f3048d582dd7"
+  },
+  {
+    "pattern_id": "ei_tufesa_mexicali_hermosillo_titanium_doble_piso_inbound_tufesa_titanium_doble_piso",
+    "operator": "ts_tufesa",
+    "origin": "Hermosillo",
+    "destination": "Mexicali",
+    "cities": [
+      "Hermosillo",
+      "Mexicali"
+    ],
+    "event_path": [
+      [
+        "Hermosillo",
+        "2026-11-16T00:05:00"
+      ],
+      [
+        "Mexicali",
+        "2026-11-16T08:50:00"
+      ]
+    ],
+    "source_row": "ei_cb_fact_54a587b028a5dc59"
+  },
+  {
+    "pattern_id": "ei_tufesa_mexicali_hermosillo_titanium_inbound_tufesa_titanium",
+    "operator": "ts_tufesa",
+    "origin": "Hermosillo",
+    "destination": "Mexicali",
+    "cities": [
+      "Hermosillo",
+      "Mexicali"
+    ],
+    "event_path": [
+      [
+        "Hermosillo",
+        "2026-11-16T01:00:00"
+      ],
+      [
+        "Mexicali",
+        "2026-11-16T09:45:00"
+      ]
+    ],
+    "source_row": "ei_cb_fact_ec0efaa971d2bade"
+  },
+  {
+    "pattern_id": "ei_cb_route_ts_elite_hermosillo_mexicali_outbound_elite_select_primera",
+    "operator": "ts_elite",
+    "origin": "Hermosillo",
+    "destination": "Mexicali",
+    "cities": [
+      "Hermosillo",
+      "Mexicali"
+    ],
+    "event_path": [
+      [
+        "Hermosillo",
+        "2026-11-16T01:10:00"
+      ],
+      [
+        "Mexicali",
+        "2026-11-16T09:50:00"
+      ]
+    ],
+    "source_row": "ei_cb_fact_eedf745d806fb9ac"
+  },
+  {
+    "pattern_id": "ei_tufesa_mexicali_hermosillo_plus_inbound_tufesa_plus",
+    "operator": "ts_tufesa",
+    "origin": "Hermosillo",
+    "destination": "Mexicali",
+    "cities": [
+      "Hermosillo",
+      "Mexicali"
+    ],
+    "event_path": [
+      [
+        "Hermosillo",
+        "2026-11-16T02:35:00"
+      ],
+      [
+        "Mexicali",
+        "2026-11-16T11:15:00"
+      ]
+    ],
+    "source_row": "ei_cb_fact_68dce72988ea9ed1"
+  },
+  {
+    "pattern_id": "ei_cb_route_ei_cb_op_aguacaliente_hermosillo_mexicali_outbound_aguacaliente_select_primera_select",
+    "operator": "ei_cb_op_aguacaliente",
+    "origin": "Hermosillo",
+    "destination": "Mexicali",
+    "cities": [
+      "Hermosillo",
+      "Mexicali"
+    ],
+    "event_path": [
+      [
+        "Hermosillo",
+        "2026-11-16T08:30:00"
+      ],
+      [
+        "Mexicali",
+        "2026-11-16T18:10:00"
+      ]
+    ],
+    "source_row": "ei_cb_fact_f6020b32b0e9b29f"
+  },
+  {
+    "pattern_id": "ei_cb_route_ei_cb_op_chihuahuenses_hermosillo_mexicali_outbound_chihuahuenses_select_primer_select",
+    "operator": "ei_cb_op_chihuahuenses",
+    "origin": "Hermosillo",
+    "destination": "Mexicali",
+    "cities": [
+      "Hermosillo",
+      "Mexicali"
+    ],
+    "event_path": [
+      [
+        "Hermosillo",
+        "2026-11-16T14:11:00"
+      ],
+      [
+        "Mexicali",
+        "2026-11-16T22:51:00"
+      ]
+    ],
+    "source_row": "ei_cb_fact_a4b7a6fb9c74f134"
+  },
+  {
+    "pattern_id": "ei_cb_route_ts_elite_san_luis_rio_colorado_tijuana_inbound_elite_select_primera",
+    "operator": "ts_elite",
+    "origin": "Tijuana",
+    "destination": "San Luis Río Colorado",
+    "cities": [
+      "Tijuana",
+      "Tecate",
+      "Mexicali",
+      "San Luis Río Colorado"
+    ],
+    "event_path": [
+      [
+        "Tijuana",
+        "2026-11-16T13:00:00"
+      ],
+      [
+        "Tecate",
+        "2026-11-16T14:00:00"
+      ],
+      [
+        "Mexicali",
+        "2026-11-16T16:30:00"
+      ],
+      [
+        "San Luis Río Colorado",
+        "2026-11-16T18:30:00"
+      ]
+    ],
+    "source_row": "ei_cb_fact_85fddca7a4758179"
+  },
+  {
+    "pattern_id": "ei_cb_route_ei_cb_op_aguacaliente_san_luis_rio_colorado_tijuana_inbound_aguacaliente_primera",
+    "operator": "ei_cb_op_aguacaliente",
+    "origin": "Tijuana",
+    "destination": "San Luis Río Colorado",
+    "cities": [
+      "Tijuana",
+      "Mexicali",
+      "San Luis Río Colorado"
+    ],
+    "event_path": [
+      [
+        "Tijuana",
+        "2026-11-16T06:00:00"
+      ],
+      [
+        "Mexicali",
+        "2026-11-16T08:50:00"
+      ],
+      [
+        "San Luis Río Colorado",
+        "2026-11-16T11:10:00"
+      ]
+    ],
+    "source_row": "ei_cb_fact_9e6b4c03420b5110"
+  },
+  {
+    "pattern_id": "ei_cb_route_ei_cb_op_aguacaliente_san_luis_rio_colorado_tijuana_inbound_aguacaliente_select_primera_select",
+    "operator": "ei_cb_op_aguacaliente",
+    "origin": "Tijuana",
+    "destination": "San Luis Río Colorado",
+    "cities": [
+      "Tijuana",
+      "Mexicali",
+      "San Luis Río Colorado"
+    ],
+    "event_path": [
+      [
+        "Tijuana",
+        "2026-11-16T06:45:00"
+      ],
+      [
+        "Mexicali",
+        "2026-11-16T09:45:00"
+      ],
+      [
+        "San Luis Río Colorado",
+        "2026-11-16T12:15:00"
+      ]
+    ],
+    "source_row": "ei_cb_fact_7dab1cef08f20785"
+  },
+  {
+    "pattern_id": "ei_cb_route_ei_cb_op_chihuahuenses_san_luis_rio_colorado_tijuana_inbound_chihuahuenses_select_primer_select",
+    "operator": "ei_cb_op_chihuahuenses",
+    "origin": "Tijuana",
+    "destination": "San Luis Río Colorado",
+    "cities": [
+      "Tijuana",
+      "Tecate",
+      "Mexicali",
+      "San Luis Río Colorado"
+    ],
+    "event_path": [
+      [
+        "Tijuana",
+        "2026-11-16T09:45:00"
+      ],
+      [
+        "Tecate",
+        "2026-11-16T11:00:00"
+      ],
+      [
+        "Mexicali",
+        "2026-11-16T13:15:00"
+      ],
+      [
+        "San Luis Río Colorado",
+        "2026-11-16T15:35:00"
+      ]
+    ],
+    "source_row": "ei_cb_fact_97941bb71db92c59"
+  },
+  {
+    "pattern_id": "ei_cb_route_ei_cb_op_futura_san_luis_rio_colorado_tijuana_inbound_futura_select_primera_select",
+    "operator": "ei_cb_op_futura",
+    "origin": "Tijuana",
+    "destination": "San Luis Río Colorado",
+    "cities": [
+      "Tijuana",
+      "Mexicali",
+      "San Luis Río Colorado"
+    ],
+    "event_path": [
+      [
+        "Tijuana",
+        "2026-11-08T21:15:00"
+      ],
+      [
+        "Mexicali",
+        "2026-11-09T00:05:00"
+      ],
+      [
+        "San Luis Río Colorado",
+        "2026-11-09T02:30:00"
+      ]
+    ],
+    "source_row": "ei_cb_fact_74680df27e0bd9e0"
+  },
+  {
+    "pattern_id": "ei_cb_route_ts_abc_san_luis_rio_colorado_tijuana_inbound_abc_primera",
+    "operator": "ts_abc",
+    "origin": "Tijuana",
+    "destination": "San Luis Río Colorado",
+    "cities": [
+      "Tijuana",
+      "Mexicali",
+      "San Luis Río Colorado"
+    ],
+    "event_path": [
+      [
+        "Tijuana",
+        "2026-11-08T23:00:00"
+      ],
+      [
+        "Mexicali",
+        "2026-11-09T01:45:00"
+      ],
+      [
+        "San Luis Río Colorado",
+        "2026-11-09T03:27:00"
+      ]
+    ],
+    "source_row": "ei_cb_fact_51a4f8ba201b4c8b"
+  },
+  {
+    "pattern_id": "ei_cb_route_ei_cb_op_chihuahuenses_tecate_tijuana_outbound_chihuahuenses_select_primer_select",
+    "operator": "ei_cb_op_chihuahuenses",
+    "origin": "Tecate",
+    "destination": "Tijuana",
+    "cities": [
+      "Tecate",
+      "Tijuana"
+    ],
+    "event_path": [
+      [
+        "Tecate",
+        "2026-11-09T00:36:00"
+      ],
+      [
+        "Tijuana",
+        "2026-11-09T01:51:00"
+      ]
+    ],
+    "source_row": "ei_cb_fact_a7021c91ce3bc450"
+  },
+  {
+    "pattern_id": "ei_cb_route_ts_elite_tecate_tijuana_outbound_elite_select_primera",
+    "operator": "ts_elite",
+    "origin": "Tecate",
+    "destination": "Tijuana",
+    "cities": [
+      "Tecate",
+      "Tijuana"
+    ],
+    "event_path": [
+      [
+        "Tecate",
+        "2026-11-09T02:30:00"
+      ],
+      [
+        "Tijuana",
+        "2026-11-09T03:45:00"
+      ]
+    ],
+    "source_row": "ei_cb_fact_5bd0cbd53e16e0a5"
+  },
+  {
+    "pattern_id": "ts_abc_reported_ensenada_tecate_outbound",
+    "operator": "ts_abc",
+    "origin": "Ensenada",
+    "destination": "Tecate",
+    "cities": [
+      "Ensenada",
+      "Tecate"
+    ],
+    "event_path": [
+      [
+        "Ensenada",
+        "2026-11-09T08:00:00"
+      ],
+      [
+        "Tecate",
+        "2026-11-09T10:00:00"
+      ]
+    ],
+    "source_row": "ei_cb_fact_ff37833be42a9e9b"
+  },
+  {
+    "pattern_id": "ei_cb_route_ei_cb_op_aguacaliente_ensenada_tecate_outbound_aguacaliente_primera",
+    "operator": "ei_cb_op_aguacaliente",
+    "origin": "Ensenada",
+    "destination": "Tecate",
+    "cities": [
+      "Ensenada",
+      "Tecate"
+    ],
+    "event_path": [
+      [
+        "Ensenada",
+        "2026-11-09T08:40:00"
+      ],
+      [
+        "Tecate",
+        "2026-11-09T10:40:00"
+      ]
+    ],
+    "source_row": "ei_cb_fact_67ed7c65b69ac587"
+  },
+  {
+    "pattern_id": "ei_cb_route_ts_elite_ensenada_tecate_outbound_elite_select_primera",
+    "operator": "ts_elite",
+    "origin": "Ensenada",
+    "destination": "Tecate",
+    "cities": [
+      "Ensenada",
+      "Tijuana",
+      "Tecate"
+    ],
+    "event_path": [
+      [
+        "Ensenada",
+        "2026-11-09T10:30:00"
+      ],
+      [
+        "Tijuana",
+        "2026-11-09T13:00:00"
+      ],
+      [
+        "Tecate",
+        "2026-11-09T14:00:00"
+      ]
+    ],
+    "source_row": "ei_cb_fact_542c5ca30ff10316"
+  },
+  {
+    "pattern_id": "ei_cb_route_ts_elite_ciudad_de_mexico_mexicali_inbound_elite_select_primera",
+    "operator": "ts_elite",
+    "origin": "Mexicali",
+    "destination": "Ciudad de México",
+    "cities": [
+      "Mexicali",
+      "Ciudad de México"
+    ],
+    "event_path": [
+      [
+        "Mexicali",
+        "2026-11-16T00:30:00"
+      ],
+      [
+        "Ciudad de México",
+        "2026-11-17T15:30:00"
+      ]
+    ],
+    "source_row": "ei_cb_fact_e298f1b6b1acb095"
+  },
+  {
+    "pattern_id": "ei_cb_route_ei_cb_op_chihuahuenses_ciudad_de_mexico_mexicali_inbound_chihuahuenses_select_primer_select",
+    "operator": "ei_cb_op_chihuahuenses",
+    "origin": "Mexicali",
+    "destination": "Ciudad de México",
+    "cities": [
+      "Mexicali",
+      "Ciudad de México"
+    ],
+    "event_path": [
+      [
+        "Mexicali",
+        "2026-11-16T11:45:00"
+      ],
+      [
+        "Ciudad de México",
+        "2026-11-18T11:05:00"
+      ]
+    ],
+    "source_row": "ei_cb_fact_fc7411c35f64402d"
+  },
+  {
+    "pattern_id": "ei_cb_route_ts_elite_guadalajara_mexicali_outbound_elite_select_primera",
+    "operator": "ts_elite",
+    "origin": "Guadalajara",
+    "destination": "Mexicali",
+    "cities": [
+      "Guadalajara",
+      "Mexicali"
+    ],
+    "event_path": [
+      [
+        "Guadalajara",
+        "2026-11-08T00:30:00"
+      ],
+      [
+        "Mexicali",
+        "2026-11-09T07:00:00"
+      ]
+    ],
+    "source_row": "ei_cb_fact_113749d5636745bb"
+  },
+  {
+    "pattern_id": "ei_tufesa_mexicali_guadalajara_plus_inbound_81ce0d4168",
+    "operator": "ts_tufesa",
+    "origin": "Guadalajara",
+    "destination": "Mexicali",
+    "cities": [
+      "Guadalajara",
+      "Mexicali"
+    ],
+    "event_path": [
+      [
+        "Guadalajara",
+        "2026-11-08T09:00:00"
+      ],
+      [
+        "Mexicali",
+        "2026-11-09T14:30:00"
+      ]
+    ],
+    "source_row": "ei_cb_fact_ce79c483bcc507c9"
+  },
+  {
+    "pattern_id": "ei_tufesa_mexicali_guadalajara_titanium_inbound_81ce0d4168",
+    "operator": "ts_tufesa",
+    "origin": "Guadalajara",
+    "destination": "Mexicali",
+    "cities": [
+      "Guadalajara",
+      "Mexicali"
+    ],
+    "event_path": [
+      [
+        "Guadalajara",
+        "2026-11-08T22:00:00"
+      ],
+      [
+        "Mexicali",
+        "2026-11-10T01:45:00"
+      ]
+    ],
+    "source_row": "ei_cb_fact_8c3eae6234befb44"
+  },
+  {
+    "pattern_id": "ei_cb_route_ei_cb_op_aguacaliente_ensenada_san_luis_rio_colorado_inbound_aguacaliente_select_primera_select",
+    "operator": "ei_cb_op_aguacaliente",
+    "origin": "San Luis Río Colorado",
+    "destination": "Ensenada",
+    "cities": [
+      "San Luis Río Colorado",
+      "Mexicali",
+      "Tijuana",
+      "Ensenada"
+    ],
+    "event_path": [
+      [
+        "San Luis Río Colorado",
+        "2026-11-03T01:50:00"
+      ],
+      [
+        "Mexicali",
+        "2026-11-03T02:10:00"
+      ],
+      [
+        "Tijuana",
+        "2026-11-03T05:10:00"
+      ],
+      [
+        "Ensenada",
+        "2026-11-03T06:40:00"
+      ]
+    ],
+    "source_row": "ei_cb_fact_02e1beeb6a20aad8"
+  },
+  {
+    "pattern_id": "ei_cb_route_ts_elite_ensenada_san_luis_rio_colorado_inbound_elite_select_primera",
+    "operator": "ts_elite",
+    "origin": "San Luis Río Colorado",
+    "destination": "Ensenada",
+    "cities": [
+      "San Luis Río Colorado",
+      "Mexicali",
+      "Tecate",
+      "Tijuana",
+      "Ensenada"
+    ],
+    "event_path": [
+      [
+        "San Luis Río Colorado",
+        "2026-11-03T07:00:00"
+      ],
+      [
+        "Mexicali",
+        "2026-11-03T07:00:00"
+      ],
+      [
+        "Tecate",
+        "2026-11-03T09:30:00"
+      ],
+      [
+        "Tijuana",
+        "2026-11-03T10:30:00"
+      ],
+      [
+        "Ensenada",
+        "2026-11-03T12:00:00"
+      ]
+    ],
+    "source_row": "ei_cb_fact_f53132c82e06757f"
+  },
+  {
+    "pattern_id": "ei_cb_route_ei_cb_op_aguacaliente_ensenada_san_luis_rio_colorado_inbound_aguacaliente_primera",
+    "operator": "ei_cb_op_aguacaliente",
+    "origin": "San Luis Río Colorado",
+    "destination": "Ensenada",
+    "cities": [
+      "San Luis Río Colorado",
+      "Mexicali",
+      "Tecate",
+      "Ensenada"
+    ],
+    "event_path": [
+      [
+        "San Luis Río Colorado",
+        "2026-11-03T16:15:00"
+      ],
+      [
+        "Mexicali",
+        "2026-11-03T16:40:00"
+      ],
+      [
+        "Tecate",
+        "2026-11-03T18:25:00"
+      ],
+      [
+        "Ensenada",
+        "2026-11-03T20:23:00"
+      ]
+    ],
+    "source_row": "ei_cb_fact_ae807a7f865f9435"
+  },
+  {
+    "pattern_id": "ei_cb_route_ei_cb_op_aguacaliente_mexicali_san_luis_rio_colorado_outbound_aguacaliente_select_primera_select",
+    "operator": "ei_cb_op_aguacaliente",
+    "origin": "Mexicali",
+    "destination": "San Luis Río Colorado",
+    "cities": [
+      "Mexicali",
+      "San Luis Río Colorado"
+    ],
+    "event_path": [
+      [
+        "Mexicali",
+        "2026-11-03T00:00:00"
+      ],
+      [
+        "San Luis Río Colorado",
+        "2026-11-03T02:25:00"
+      ]
+    ],
+    "source_row": "ei_cb_fact_52d596df24d96663"
+  },
+  {
+    "pattern_id": "ei_cb_route_ei_cb_op_futura_mexicali_san_luis_rio_colorado_outbound_futura_select_primera_select",
+    "operator": "ei_cb_op_futura",
+    "origin": "Mexicali",
+    "destination": "San Luis Río Colorado",
+    "cities": [
+      "Mexicali",
+      "San Luis Río Colorado"
+    ],
+    "event_path": [
+      [
+        "Mexicali",
+        "2026-11-03T00:05:00"
+      ],
+      [
+        "San Luis Río Colorado",
+        "2026-11-03T02:30:00"
+      ]
+    ],
+    "source_row": "ei_cb_fact_e38d89d16b9c89ec"
+  },
+  {
+    "pattern_id": "ts_tufesa_reported_mexicali_slrc_plus_outbound_tufesa_plus",
+    "operator": "ts_tufesa",
+    "origin": "Mexicali",
+    "destination": "San Luis Río Colorado",
+    "cities": [
+      "Mexicali",
+      "San Luis Río Colorado"
+    ],
+    "event_path": [
+      [
+        "Mexicali",
+        "2026-11-03T00:05:00"
+      ],
+      [
+        "San Luis Río Colorado",
+        "2026-11-03T02:40:00"
+      ]
+    ],
+    "source_row": "ei_cb_fact_912eee5388369e4f"
+  },
+  {
+    "pattern_id": "ei_cb_route_ts_elite_mexicali_san_luis_rio_colorado_outbound_elite_select_primera",
+    "operator": "ts_elite",
+    "origin": "Mexicali",
+    "destination": "San Luis Río Colorado",
+    "cities": [
+      "Mexicali",
+      "San Luis Río Colorado"
+    ],
+    "event_path": [
+      [
+        "Mexicali",
+        "2026-11-03T00:30:00"
+      ],
+      [
+        "San Luis Río Colorado",
+        "2026-11-03T02:45:00"
+      ]
+    ],
+    "source_row": "ei_cb_fact_974bfb2727c17526"
+  },
+  {
+    "pattern_id": "ts_tufesa_reported_mexicali_slrc_plus_outbound_7731a5d71e",
+    "operator": "ts_tufesa",
+    "origin": "Mexicali",
+    "destination": "San Luis Río Colorado",
+    "cities": [
+      "Mexicali",
+      "San Luis Río Colorado"
+    ],
+    "event_path": [
+      [
+        "Mexicali",
+        "2026-11-03T00:30:00"
+      ],
+      [
+        "San Luis Río Colorado",
+        "2026-11-03T02:40:00"
+      ]
+    ],
+    "source_row": "ei_cb_fact_b672dd66a9cb8ac9"
+  },
+  {
+    "pattern_id": "ei_cb_route_ts_abc_mexicali_san_luis_rio_colorado_outbound_abc_primera",
+    "operator": "ts_abc",
+    "origin": "Mexicali",
+    "destination": "San Luis Río Colorado",
+    "cities": [
+      "Mexicali",
+      "San Luis Río Colorado"
+    ],
+    "event_path": [
+      [
+        "Mexicali",
+        "2026-11-03T01:45:00"
+      ],
+      [
+        "San Luis Río Colorado",
+        "2026-11-03T03:27:00"
+      ]
+    ],
+    "source_row": "ei_cb_fact_2387f4c3b674d0f1"
+  },
+  {
+    "pattern_id": "ei_cb_route_ei_cb_op_chihuahuenses_mexicali_san_luis_rio_colorado_outbound_chihuahuenses_select_primer_select",
+    "operator": "ei_cb_op_chihuahuenses",
+    "origin": "Mexicali",
+    "destination": "San Luis Río Colorado",
+    "cities": [
+      "Mexicali",
+      "San Luis Río Colorado"
+    ],
+    "event_path": [
+      [
+        "Mexicali",
+        "2026-11-03T02:30:00"
+      ],
+      [
+        "San Luis Río Colorado",
+        "2026-11-03T04:45:00"
+      ]
+    ],
+    "source_row": "ei_cb_fact_f0e4a4cdcd2ef632"
+  },
+  {
+    "pattern_id": "ei_cb_route_ei_cb_op_aguacaliente_mexicali_san_luis_rio_colorado_outbound_aguacaliente_primera",
+    "operator": "ei_cb_op_aguacaliente",
+    "origin": "Mexicali",
+    "destination": "San Luis Río Colorado",
+    "cities": [
+      "Mexicali",
+      "San Luis Río Colorado"
+    ],
+    "event_path": [
+      [
+        "Mexicali",
+        "2026-11-03T08:50:00"
+      ],
+      [
+        "San Luis Río Colorado",
+        "2026-11-03T11:10:00"
+      ]
+    ],
+    "source_row": "ei_cb_fact_a0aec2cec5aaebcb"
+  },
+  {
+    "pattern_id": "ts_tufesa_reported_mexicali_slrc_titanium_outbound_tufesa_titanium",
+    "operator": "ts_tufesa",
+    "origin": "Mexicali",
+    "destination": "San Luis Río Colorado",
+    "cities": [
+      "Mexicali",
+      "San Luis Río Colorado"
+    ],
+    "event_path": [
+      [
+        "Mexicali",
+        "2026-11-03T12:35:00"
+      ],
+      [
+        "San Luis Río Colorado",
+        "2026-11-03T15:30:00"
+      ]
+    ],
+    "source_row": "ei_cb_fact_efc437ec565f9391"
+  },
+  {
+    "pattern_id": "ts_tufesa_reported_mexicali_slrc_titanium_outbound_7731a5d71e",
+    "operator": "ts_tufesa",
+    "origin": "Mexicali",
+    "destination": "San Luis Río Colorado",
+    "cities": [
+      "Mexicali",
+      "San Luis Río Colorado"
+    ],
+    "event_path": [
+      [
+        "Mexicali",
+        "2026-11-03T13:15:00"
+      ],
+      [
+        "San Luis Río Colorado",
+        "2026-11-03T15:30:00"
+      ]
+    ],
+    "source_row": "ei_cb_fact_617beef963ead596"
+  },
+  {
+    "pattern_id": "ts_tufesa_reported_mexicali_slrc_titanium_doble_piso_outbound_tufesa_titanium_doble_piso",
+    "operator": "ts_tufesa",
+    "origin": "Mexicali",
+    "destination": "San Luis Río Colorado",
+    "cities": [
+      "Mexicali",
+      "San Luis Río Colorado"
+    ],
+    "event_path": [
+      [
+        "Mexicali",
+        "2026-11-03T16:45:00"
+      ],
+      [
+        "San Luis Río Colorado",
+        "2026-11-03T19:35:00"
+      ]
+    ],
+    "source_row": "ei_cb_fact_273c43dc94d263c2"
+  },
+  {
+    "pattern_id": "ts_tufesa_reported_mexicali_slrc_titanium_doble_piso_outbound_7731a5d71e",
+    "operator": "ts_tufesa",
+    "origin": "Mexicali",
+    "destination": "San Luis Río Colorado",
+    "cities": [
+      "Mexicali",
+      "San Luis Río Colorado"
+    ],
+    "event_path": [
+      [
+        "Mexicali",
+        "2026-11-03T17:20:00"
+      ],
+      [
+        "San Luis Río Colorado",
+        "2026-11-03T19:35:00"
+      ]
+    ],
+    "source_row": "ei_cb_fact_b087ae92fb1419a1"
+  },
+  {
+    "pattern_id": "ei_cb_route_ts_tufesa_ensenada_mexicali_plus_outbound_tufesa_plus",
+    "operator": "ts_tufesa",
+    "origin": "Ensenada",
+    "destination": "Mexicali",
+    "cities": [
+      "Ensenada",
+      "Tijuana",
+      "Mexicali"
+    ],
+    "event_path": [
+      [
+        "Ensenada",
+        "2026-11-03T04:30:00"
+      ],
+      [
+        "Tijuana",
+        "2026-11-03T06:45:00"
+      ],
+      [
+        "Mexicali",
+        "2026-11-03T09:55:00"
+      ]
+    ],
+    "source_row": "ei_cb_fact_6fe2051cd90ec1b9"
+  },
+  {
+    "pattern_id": "ei_cb_route_ts_aguila_ensenada_mexicali_outbound_aguila_primera",
+    "operator": "ts_aguila",
+    "origin": "Ensenada",
+    "destination": "Mexicali",
+    "cities": [
+      "Ensenada",
+      "Tijuana",
+      "Mexicali"
+    ],
+    "event_path": [
+      [
+        "Ensenada",
+        "2026-11-03T05:10:00"
+      ],
+      [
+        "Tijuana",
+        "2026-11-03T06:50:00"
+      ],
+      [
+        "Mexicali",
+        "2026-11-03T09:50:00"
+      ]
+    ],
+    "source_row": "ei_cb_fact_288b20c2558add4b"
+  },
+  {
+    "pattern_id": "ei_cb_route_ei_cb_op_aguacaliente_ensenada_mexicali_outbound_aguacaliente_primera",
+    "operator": "ei_cb_op_aguacaliente",
+    "origin": "Ensenada",
+    "destination": "Mexicali",
+    "cities": [
+      "Ensenada",
+      "Tecate",
+      "Mexicali"
+    ],
+    "event_path": [
+      [
+        "Ensenada",
+        "2026-11-03T08:40:00"
+      ],
+      [
+        "Tecate",
+        "2026-11-03T10:40:00"
+      ],
+      [
+        "Mexicali",
+        "2026-11-03T12:40:00"
+      ]
+    ],
+    "source_row": "ei_cb_fact_801559cfe2c4fe74"
+  },
+  {
+    "pattern_id": "ei_cb_route_ei_cb_op_chihuahuenses_ensenada_mexicali_outbound_chihuahuenses_select_primer_select",
+    "operator": "ei_cb_op_chihuahuenses",
+    "origin": "Ensenada",
+    "destination": "Mexicali",
+    "cities": [
+      "Ensenada",
+      "Tijuana",
+      "Mexicali"
+    ],
+    "event_path": [
+      [
+        "Ensenada",
+        "2026-11-03T06:30:00"
+      ],
+      [
+        "Tijuana",
+        "2026-11-03T09:00:00"
+      ],
+      [
+        "Mexicali",
+        "2026-11-03T11:45:00"
+      ]
+    ],
+    "source_row": "ei_cb_fact_247f7522324064c5"
+  },
+  {
+    "pattern_id": "ts_abc_reported_mexicali_ensenada_inbound",
+    "operator": "ts_abc",
+    "origin": "Ensenada",
+    "destination": "Mexicali",
+    "cities": [
+      "Ensenada",
+      "Tecate",
+      "Mexicali"
+    ],
+    "event_path": [
+      [
+        "Ensenada",
+        "2026-11-03T08:00:00"
+      ],
+      [
+        "Tecate",
+        "2026-11-03T10:00:00"
+      ],
+      [
+        "Mexicali",
+        "2026-11-03T11:58:00"
+      ]
+    ],
+    "source_row": "ei_cb_fact_6d2f1a206e3d51af"
+  },
+  {
+    "pattern_id": "ei_cb_route_ts_elite_ensenada_mexicali_outbound_elite_select_primera",
+    "operator": "ts_elite",
+    "origin": "Ensenada",
+    "destination": "Mexicali",
+    "cities": [
+      "Ensenada",
+      "Tijuana",
+      "Tecate",
+      "Mexicali"
+    ],
+    "event_path": [
+      [
+        "Ensenada",
+        "2026-11-03T10:30:00"
+      ],
+      [
+        "Tijuana",
+        "2026-11-03T13:00:00"
+      ],
+      [
+        "Tecate",
+        "2026-11-03T14:00:00"
+      ],
+      [
+        "Mexicali",
+        "2026-11-03T16:30:00"
+      ]
+    ],
+    "source_row": "ei_cb_fact_efc253539bd5ae3a"
+  },
+  {
+    "pattern_id": "ei_cb_route_ei_cb_op_aguacaliente_ensenada_mexicali_outbound_aguacaliente_select_primera_select",
+    "operator": "ei_cb_op_aguacaliente",
+    "origin": "Ensenada",
+    "destination": "Mexicali",
+    "cities": [
+      "Ensenada",
+      "Tijuana",
+      "Mexicali"
+    ],
+    "event_path": [
+      [
+        "Ensenada",
+        "2026-11-03T13:45:00"
+      ],
+      [
+        "Tijuana",
+        "2026-11-03T16:25:00"
+      ],
+      [
+        "Mexicali",
+        "2026-11-03T19:25:00"
+      ]
+    ],
+    "source_row": "ei_cb_fact_bd813fe4b707c652"
+  },
+  {
+    "pattern_id": "ei_cb_route_ts_elite_san_luis_rio_colorado_tijuana_outbound_elite_select_primera",
+    "operator": "ts_elite",
+    "origin": "San Luis Río Colorado",
+    "destination": "Tijuana",
+    "cities": [
+      "San Luis Río Colorado",
+      "Mexicali",
+      "Tecate",
+      "Tijuana"
+    ],
+    "event_path": [
+      [
+        "San Luis Río Colorado",
+        "2026-11-03T00:20:00"
+      ],
+      [
+        "Mexicali",
+        "2026-11-03T00:50:00"
+      ],
+      [
+        "Tecate",
+        "2026-11-03T02:30:00"
+      ],
+      [
+        "Tijuana",
+        "2026-11-03T03:45:00"
+      ]
+    ],
+    "source_row": "ei_cb_fact_de44d98a0d3b8638"
+  },
+  {
+    "pattern_id": "ei_cb_route_ei_cb_op_aguacaliente_san_luis_rio_colorado_tijuana_outbound_aguacaliente_primera",
+    "operator": "ei_cb_op_aguacaliente",
+    "origin": "San Luis Río Colorado",
+    "destination": "Tijuana",
+    "cities": [
+      "San Luis Río Colorado",
+      "Mexicali",
+      "Tijuana"
+    ],
+    "event_path": [
+      [
+        "San Luis Río Colorado",
+        "2026-11-09T01:00:00"
+      ],
+      [
+        "Mexicali",
+        "2026-11-09T01:20:00"
+      ],
+      [
+        "Tijuana",
+        "2026-11-09T04:20:00"
+      ]
+    ],
+    "source_row": "ei_cb_fact_be9f745137b08ec9"
+  },
+  {
+    "pattern_id": "ei_cb_route_ei_cb_op_aguacaliente_san_luis_rio_colorado_tijuana_outbound_aguacaliente_select_primera_select",
+    "operator": "ei_cb_op_aguacaliente",
+    "origin": "San Luis Río Colorado",
+    "destination": "Tijuana",
+    "cities": [
+      "San Luis Río Colorado",
+      "Mexicali",
+      "Tijuana"
+    ],
+    "event_path": [
+      [
+        "San Luis Río Colorado",
+        "2026-11-09T01:50:00"
+      ],
+      [
+        "Mexicali",
+        "2026-11-09T02:10:00"
+      ],
+      [
+        "Tijuana",
+        "2026-11-09T05:10:00"
+      ]
+    ],
+    "source_row": "ei_cb_fact_f820dee9b3662766"
+  },
+  {
+    "pattern_id": "ei_cb_route_ei_cb_op_futura_san_luis_rio_colorado_tijuana_outbound_futura_select_primera_select",
+    "operator": "ei_cb_op_futura",
+    "origin": "San Luis Río Colorado",
+    "destination": "Tijuana",
+    "cities": [
+      "San Luis Río Colorado",
+      "Mexicali",
+      "Tijuana"
+    ],
+    "event_path": [
+      [
+        "San Luis Río Colorado",
+        "2026-11-09T03:05:00"
+      ],
+      [
+        "Mexicali",
+        "2026-11-09T03:45:00"
+      ],
+      [
+        "Tijuana",
+        "2026-11-09T06:45:00"
+      ]
+    ],
+    "source_row": "ei_cb_fact_48a2e7cca6a8eb10"
+  },
+  {
+    "pattern_id": "ei_cb_route_ei_cb_op_chihuahuenses_san_luis_rio_colorado_tijuana_outbound_chihuahuenses_select_primer_select",
+    "operator": "ei_cb_op_chihuahuenses",
+    "origin": "San Luis Río Colorado",
+    "destination": "Tijuana",
+    "cities": [
+      "San Luis Río Colorado",
+      "Mexicali",
+      "Tecate",
+      "Tijuana"
+    ],
+    "event_path": [
+      [
+        "San Luis Río Colorado",
+        "2026-11-03T04:44:00"
+      ],
+      [
+        "Mexicali",
+        "2026-11-03T05:04:00"
+      ],
+      [
+        "Tecate",
+        "2026-11-03T06:49:00"
+      ],
+      [
+        "Tijuana",
+        "2026-11-03T08:04:00"
+      ]
+    ],
+    "source_row": "ei_cb_fact_7a0089b26a18e956"
+  },
+  {
+    "pattern_id": "ei_cb_route_ts_elite_ciudad_de_mexico_mexicali_outbound_elite_select_primera",
+    "operator": "ts_elite",
+    "origin": "Ciudad de México",
+    "destination": "Mexicali",
+    "cities": [
+      "Ciudad de México",
+      "Mexicali"
+    ],
+    "event_path": [
+      [
+        "Ciudad de México",
+        "2026-11-07T00:45:00"
+      ],
+      [
+        "Mexicali",
+        "2026-11-08T11:00:00"
+      ]
+    ],
+    "source_row": "ei_cb_fact_d456a5a318294367"
+  },
+  {
+    "pattern_id": "ei_cb_route_ei_cb_op_aguacaliente_hermosillo_mexicali_inbound_aguacaliente_select_primera_select",
+    "operator": "ei_cb_op_aguacaliente",
+    "origin": "Mexicali",
+    "destination": "Hermosillo",
+    "cities": [
+      "Mexicali",
+      "Hermosillo"
+    ],
+    "event_path": [
+      [
+        "Mexicali",
+        "2026-11-07T00:00:00"
+      ],
+      [
+        "Hermosillo",
+        "2026-11-07T10:25:00"
+      ]
+    ],
+    "source_row": "ei_cb_fact_0e330311cad748dd"
+  },
+  {
+    "pattern_id": "ei_tufesa_mexicali_hermosillo_plus_outbound_tufesa_plus",
+    "operator": "ts_tufesa",
+    "origin": "Mexicali",
+    "destination": "Hermosillo",
+    "cities": [
+      "Mexicali",
+      "Hermosillo"
+    ],
+    "event_path": [
+      [
+        "Mexicali",
+        "2026-11-07T00:30:00"
+      ],
+      [
+        "Hermosillo",
+        "2026-11-07T10:40:00"
+      ]
+    ],
+    "source_row": "ei_cb_fact_28557880dd936521"
+  },
+  {
+    "pattern_id": "ei_cb_route_ts_elite_hermosillo_mexicali_inbound_elite_select_primera",
+    "operator": "ts_elite",
+    "origin": "Mexicali",
+    "destination": "Hermosillo",
+    "cities": [
+      "Mexicali",
+      "Hermosillo"
+    ],
+    "event_path": [
+      [
+        "Mexicali",
+        "2026-11-07T00:30:00"
+      ],
+      [
+        "Hermosillo",
+        "2026-11-07T11:30:00"
+      ]
+    ],
+    "source_row": "ei_cb_fact_21f90123e3b1c56d"
+  },
+  {
+    "pattern_id": "ei_tufesa_mexicali_hermosillo_titanium_outbound_tufesa_titanium",
+    "operator": "ts_tufesa",
+    "origin": "Mexicali",
+    "destination": "Hermosillo",
+    "cities": [
+      "Mexicali",
+      "Hermosillo"
+    ],
+    "event_path": [
+      [
+        "Mexicali",
+        "2026-11-07T13:15:00"
+      ],
+      [
+        "Hermosillo",
+        "2026-11-07T23:25:00"
+      ]
+    ],
+    "source_row": "ei_cb_fact_186aee2a3e1db0ce"
+  },
+  {
+    "pattern_id": "ei_tufesa_mexicali_hermosillo_titanium_doble_piso_outbound_tufesa_titanium_doble_piso",
+    "operator": "ts_tufesa",
+    "origin": "Mexicali",
+    "destination": "Hermosillo",
+    "cities": [
+      "Mexicali",
+      "Hermosillo"
+    ],
+    "event_path": [
+      [
+        "Mexicali",
+        "2026-11-07T17:20:00"
+      ],
+      [
+        "Hermosillo",
+        "2026-11-08T03:55:00"
+      ]
+    ],
+    "source_row": "ei_cb_fact_4e9d10cb9036884a"
+  },
+  {
+    "pattern_id": "ei_cb_route_ts_elite_ciudad_de_mexico_tijuana_inbound_elite_select_primera",
+    "operator": "ts_elite",
+    "origin": "Tijuana",
+    "destination": "Ciudad de México",
+    "cities": [
+      "Tijuana",
+      "Tecate",
+      "Mexicali",
+      "Ciudad de México"
+    ],
+    "event_path": [
+      [
+        "Tijuana",
+        "2026-11-03T13:00:00"
+      ],
+      [
+        "Tecate",
+        "2026-11-03T14:00:00"
+      ],
+      [
+        "Mexicali",
+        "2026-11-03T16:30:00"
+      ],
+      [
+        "Ciudad de México",
+        "2026-11-05T05:00:00"
+      ]
+    ],
+    "source_row": "ei_cb_fact_ea3240d5b3ba4edb"
+  },
+  {
+    "pattern_id": "ei_cb_route_ei_cb_op_chihuahuenses_ciudad_de_mexico_tijuana_inbound_chihuahuenses_select_primer_select",
+    "operator": "ei_cb_op_chihuahuenses",
+    "origin": "Tijuana",
+    "destination": "Ciudad de México",
+    "cities": [
+      "Tijuana",
+      "Mexicali",
+      "Ciudad de México"
+    ],
+    "event_path": [
+      [
+        "Tijuana",
+        "2026-11-03T09:00:00"
+      ],
+      [
+        "Mexicali",
+        "2026-11-03T11:45:00"
+      ],
+      [
+        "Ciudad de México",
+        "2026-11-05T11:05:00"
+      ]
+    ],
+    "source_row": "ei_cb_fact_57f79b80a8a6cba4"
+  },
+  {
+    "pattern_id": "ts_tufesa_reported_mexicali_slrc_plus_outbound_f4fc587947",
+    "operator": "ts_tufesa",
+    "origin": "Mexicali",
+    "destination": "San Luis Río Colorado",
+    "cities": [
+      "Mexicali",
+      "San Luis Río Colorado"
+    ],
+    "event_path": [
+      [
+        "Mexicali",
+        "2026-11-09T00:05:00"
+      ],
+      [
+        "San Luis Río Colorado",
+        "2026-11-09T02:40:00"
+      ]
+    ],
+    "source_row": "ei_cb_fact_32e516fb988047c2"
+  },
+  {
+    "pattern_id": "ts_tufesa_reported_mexicali_slrc_titanium_outbound_f4fc587947",
+    "operator": "ts_tufesa",
+    "origin": "Mexicali",
+    "destination": "San Luis Río Colorado",
+    "cities": [
+      "Mexicali",
+      "San Luis Río Colorado"
+    ],
+    "event_path": [
+      [
+        "Mexicali",
+        "2026-11-09T12:35:00"
+      ],
+      [
+        "San Luis Río Colorado",
+        "2026-11-09T15:30:00"
+      ]
+    ],
+    "source_row": "ei_cb_fact_42d5999e6c55225a"
+  },
+  {
+    "pattern_id": "ts_tufesa_reported_mexicali_slrc_titanium_doble_piso_outbound_f4fc587947",
+    "operator": "ts_tufesa",
+    "origin": "Mexicali",
+    "destination": "San Luis Río Colorado",
+    "cities": [
+      "Mexicali",
+      "San Luis Río Colorado"
+    ],
+    "event_path": [
+      [
+        "Mexicali",
+        "2026-11-09T16:45:00"
+      ],
+      [
+        "San Luis Río Colorado",
+        "2026-11-09T19:35:00"
+      ]
+    ],
+    "source_row": "ei_cb_fact_ca8fba0fa714e437"
+  },
+  {
+    "pattern_id": "ei_cb_route_ts_elite_guadalajara_tijuana_outbound_elite_select_primera",
+    "operator": "ts_elite",
+    "origin": "Guadalajara",
+    "destination": "Tijuana",
+    "cities": [
+      "Guadalajara",
+      "Mexicali",
+      "Tijuana"
+    ],
+    "event_path": [
+      [
+        "Guadalajara",
+        "2026-11-08T00:30:00"
+      ],
+      [
+        "Mexicali",
+        "2026-11-09T07:00:00"
+      ],
+      [
+        "Tijuana",
+        "2026-11-09T10:30:00"
+      ]
+    ],
+    "source_row": "ei_cb_fact_229d5152a3333dc7"
+  },
+  {
+    "pattern_id": "ei_cb_route_ts_elite_mexicali_tijuana_inbound_elite_select_primera",
+    "operator": "ts_elite",
+    "origin": "Tijuana",
+    "destination": "Mexicali",
+    "cities": [
+      "Tijuana",
+      "Tecate",
+      "Mexicali"
+    ],
+    "event_path": [
+      [
+        "Tijuana",
+        "2026-11-03T13:00:00"
+      ],
+      [
+        "Tecate",
+        "2026-11-03T14:00:00"
+      ],
+      [
+        "Mexicali",
+        "2026-11-03T16:30:00"
+      ]
+    ],
+    "source_row": "ei_cb_fact_7c4e23cd20651955"
+  },
+  {
+    "pattern_id": "ts_abc_reported_mexicali_tijuana_inbound",
+    "operator": "ts_abc",
+    "origin": "Tijuana",
+    "destination": "Mexicali",
+    "cities": [
+      "Tijuana",
+      "Mexicali"
+    ],
+    "event_path": [
+      [
+        "Tijuana",
+        "2026-11-03T05:00:00"
+      ],
+      [
+        "Mexicali",
+        "2026-11-03T08:15:00"
+      ]
+    ],
+    "source_row": "ei_cb_fact_ae7c5b7e42f71af6"
+  },
+  {
+    "pattern_id": "ei_cb_route_ei_cb_op_aguacaliente_mexicali_tijuana_inbound_aguacaliente_primera",
+    "operator": "ei_cb_op_aguacaliente",
+    "origin": "Tijuana",
+    "destination": "Mexicali",
+    "cities": [
+      "Tijuana",
+      "Mexicali"
+    ],
+    "event_path": [
+      [
+        "Tijuana",
+        "2026-11-03T05:30:00"
+      ],
+      [
+        "Mexicali",
+        "2026-11-03T08:30:00"
+      ]
+    ],
+    "source_row": "ei_cb_fact_fb720f1c867574bb"
+  },
+  {
+    "pattern_id": "ei_cb_route_ei_cb_op_aguacaliente_mexicali_tijuana_inbound_aguacaliente_select_primera_select",
+    "operator": "ei_cb_op_aguacaliente",
+    "origin": "Tijuana",
+    "destination": "Mexicali",
+    "cities": [
+      "Tijuana",
+      "Mexicali"
+    ],
+    "event_path": [
+      [
+        "Tijuana",
+        "2026-11-03T06:45:00"
+      ],
+      [
+        "Mexicali",
+        "2026-11-03T09:45:00"
+      ]
+    ],
+    "source_row": "ei_cb_fact_8b9cb9c146ff0e9e"
+  },
+  {
+    "pattern_id": "ei_cb_route_ts_aguila_mexicali_tijuana_inbound_aguila_primera",
+    "operator": "ts_aguila",
+    "origin": "Tijuana",
+    "destination": "Mexicali",
+    "cities": [
+      "Tijuana",
+      "Mexicali"
+    ],
+    "event_path": [
+      [
+        "Tijuana",
+        "2026-11-03T06:50:00"
+      ],
+      [
+        "Mexicali",
+        "2026-11-03T09:50:00"
+      ]
+    ],
+    "source_row": "ei_cb_fact_223545c8de304fa7"
+  },
+  {
+    "pattern_id": "ei_cb_route_ei_cb_op_chihuahuenses_mexicali_tijuana_inbound_chihuahuenses_select_primer_select",
+    "operator": "ei_cb_op_chihuahuenses",
+    "origin": "Tijuana",
+    "destination": "Mexicali",
+    "cities": [
+      "Tijuana",
+      "Tecate",
+      "Mexicali"
+    ],
+    "event_path": [
+      [
+        "Tijuana",
+        "2026-11-03T09:45:00"
+      ],
+      [
+        "Tecate",
+        "2026-11-03T11:00:00"
+      ],
+      [
+        "Mexicali",
+        "2026-11-03T13:15:00"
+      ]
+    ],
+    "source_row": "ei_cb_fact_37f5ebba7499c41a"
+  },
+  {
+    "pattern_id": "ei_cb_route_ei_cb_op_futura_mexicali_tijuana_inbound_futura_select_primera_select",
+    "operator": "ei_cb_op_futura",
+    "origin": "Tijuana",
+    "destination": "Mexicali",
+    "cities": [
+      "Tijuana",
+      "Mexicali"
+    ],
+    "event_path": [
+      [
+        "Tijuana",
+        "2026-11-03T21:15:00"
+      ],
+      [
+        "Mexicali",
+        "2026-11-04T00:05:00"
+      ]
+    ],
+    "source_row": "ei_cb_fact_0a4f9ad58bb622fb"
+  },
+  {
+    "pattern_id": "ei_cb_route_ei_cb_op_aguacaliente_ensenada_mexicali_inbound_aguacaliente_select_primera_select",
+    "operator": "ei_cb_op_aguacaliente",
+    "origin": "Mexicali",
+    "destination": "Ensenada",
+    "cities": [
+      "Mexicali",
+      "Tijuana",
+      "Ensenada"
+    ],
+    "event_path": [
+      [
+        "Mexicali",
+        "2026-11-03T02:10:00"
+      ],
+      [
+        "Tijuana",
+        "2026-11-03T05:10:00"
+      ],
+      [
+        "Ensenada",
+        "2026-11-03T06:40:00"
+      ]
+    ],
+    "source_row": "ei_cb_fact_bd01b0a390c114d3"
+  },
+  {
+    "pattern_id": "ei_cb_route_ts_tufesa_ensenada_mexicali_plus_inbound_tufesa_plus",
+    "operator": "ts_tufesa",
+    "origin": "Mexicali",
+    "destination": "Ensenada",
+    "cities": [
+      "Mexicali",
+      "Tijuana",
+      "Ensenada"
+    ],
+    "event_path": [
+      [
+        "Mexicali",
+        "2026-11-03T04:25:00"
+      ],
+      [
+        "Tijuana",
+        "2026-11-03T08:05:00"
+      ],
+      [
+        "Ensenada",
+        "2026-11-03T10:30:00"
+      ]
+    ],
+    "source_row": "ei_cb_fact_0d0e50d36caa53bd"
+  },
+  {
+    "pattern_id": "ei_cb_route_ts_elite_ensenada_mexicali_inbound_elite_select_primera",
+    "operator": "ts_elite",
+    "origin": "Mexicali",
+    "destination": "Ensenada",
+    "cities": [
+      "Mexicali",
+      "Tecate",
+      "Tijuana",
+      "Ensenada"
+    ],
+    "event_path": [
+      [
+        "Mexicali",
+        "2026-11-03T07:00:00"
+      ],
+      [
+        "Tecate",
+        "2026-11-03T09:30:00"
+      ],
+      [
+        "Tijuana",
+        "2026-11-03T10:30:00"
+      ],
+      [
+        "Ensenada",
+        "2026-11-03T12:00:00"
+      ]
+    ],
+    "source_row": "ei_cb_fact_52b2ed0b74a94e42"
+  },
+  {
+    "pattern_id": "ei_cb_route_ei_cb_op_aguacaliente_ensenada_mexicali_inbound_aguacaliente_primera",
+    "operator": "ei_cb_op_aguacaliente",
+    "origin": "Mexicali",
+    "destination": "Ensenada",
+    "cities": [
+      "Mexicali",
+      "Tecate",
+      "Ensenada"
+    ],
+    "event_path": [
+      [
+        "Mexicali",
+        "2026-11-03T16:40:00"
+      ],
+      [
+        "Tecate",
+        "2026-11-03T18:25:00"
+      ],
+      [
+        "Ensenada",
+        "2026-11-03T20:23:00"
+      ]
+    ],
+    "source_row": "ei_cb_fact_64f744822a7c6507"
+  },
+  {
+    "pattern_id": "ts_abc_reported_mexicali_ensenada_outbound",
+    "operator": "ts_abc",
+    "origin": "Mexicali",
+    "destination": "Ensenada",
+    "cities": [
+      "Mexicali",
+      "Tecate",
+      "Ensenada"
+    ],
+    "event_path": [
+      [
+        "Mexicali",
+        "2026-11-03T08:00:00"
+      ],
+      [
+        "Tecate",
+        "2026-11-03T09:58:00"
+      ],
+      [
+        "Ensenada",
+        "2026-11-03T11:33:00"
+      ]
+    ],
+    "source_row": "ei_cb_fact_60df1b48f9c0a145"
+  },
+  {
+    "pattern_id": "ei_cb_route_ts_aguila_ensenada_mexicali_inbound_aguila_primera",
+    "operator": "ts_aguila",
+    "origin": "Mexicali",
+    "destination": "Ensenada",
+    "cities": [
+      "Mexicali",
+      "Tijuana",
+      "Ensenada"
+    ],
+    "event_path": [
+      [
+        "Mexicali",
+        "2026-11-03T17:30:00"
+      ],
+      [
+        "Tijuana",
+        "2026-11-03T21:00:00"
+      ],
+      [
+        "Ensenada",
+        "2026-11-03T23:10:00"
+      ]
+    ],
+    "source_row": "ei_cb_fact_a28f89e33a663b69"
+  },
+  {
+    "pattern_id": "ei_cb_route_ts_elite_ensenada_tijuana_inbound_elite_select_primera",
+    "operator": "ts_elite",
+    "origin": "Tijuana",
+    "destination": "Ensenada",
+    "cities": [
+      "Tijuana",
+      "Ensenada"
+    ],
+    "event_path": [
+      [
+        "Tijuana",
+        "2026-11-09T02:05:00"
+      ],
+      [
+        "Ensenada",
+        "2026-11-09T03:40:00"
+      ]
+    ],
+    "source_row": "ei_cb_fact_22d176738535a319"
+  },
+  {
+    "pattern_id": "ei_cb_route_ei_cb_op_aguacaliente_ensenada_tijuana_inbound_aguacaliente_primera",
+    "operator": "ei_cb_op_aguacaliente",
+    "origin": "Tijuana",
+    "destination": "Ensenada",
+    "cities": [
+      "Tijuana",
+      "Ensenada"
+    ],
+    "event_path": [
+      [
+        "Tijuana",
+        "2026-11-09T05:00:00"
+      ],
+      [
+        "Ensenada",
+        "2026-11-09T06:40:00"
+      ]
+    ],
+    "source_row": "ei_cb_fact_8905e430f4ea3287"
+  },
+  {
+    "pattern_id": "ei_cb_route_ei_cb_op_aguacaliente_ensenada_tijuana_inbound_aguacaliente_select_primera_select",
+    "operator": "ei_cb_op_aguacaliente",
+    "origin": "Tijuana",
+    "destination": "Ensenada",
+    "cities": [
+      "Tijuana",
+      "Ensenada"
+    ],
+    "event_path": [
+      [
+        "Tijuana",
+        "2026-11-09T05:10:00"
+      ],
+      [
+        "Ensenada",
+        "2026-11-09T06:40:00"
+      ]
+    ],
+    "source_row": "ei_cb_fact_172544dd6a77b0a1"
+  },
+  {
+    "pattern_id": "ei_cb_route_ts_aguila_ensenada_tijuana_inbound_aguila_primera",
+    "operator": "ts_aguila",
+    "origin": "Tijuana",
+    "destination": "Ensenada",
+    "cities": [
+      "Tijuana",
+      "Ensenada"
+    ],
+    "event_path": [
+      [
+        "Tijuana",
+        "2026-11-09T08:00:00"
+      ],
+      [
+        "Ensenada",
+        "2026-11-09T10:00:00"
+      ]
+    ],
+    "source_row": "ei_cb_fact_4851d938c85dd417"
+  },
+  {
+    "pattern_id": "ei_cb_route_ts_elite_ensenada_guadalajara_outbound_elite_select_primera",
+    "operator": "ts_elite",
+    "origin": "Ensenada",
+    "destination": "Guadalajara",
+    "cities": [
+      "Ensenada",
+      "Tijuana",
+      "Tecate",
+      "Mexicali",
+      "Guadalajara"
+    ],
+    "event_path": [
+      [
+        "Ensenada",
+        "2026-11-09T10:30:00"
+      ],
+      [
+        "Tijuana",
+        "2026-11-09T13:00:00"
+      ],
+      [
+        "Tecate",
+        "2026-11-09T14:00:00"
+      ],
+      [
+        "Mexicali",
+        "2026-11-09T16:30:00"
+      ],
+      [
+        "Guadalajara",
+        "2026-11-10T21:30:00"
+      ]
+    ],
+    "source_row": "ei_cb_fact_b6416636187f47b6"
+  },
+  {
+    "pattern_id": "ei_cb_route_ts_elite_ensenada_hermosillo_outbound_elite_select_primera",
+    "operator": "ts_elite",
+    "origin": "Ensenada",
+    "destination": "Hermosillo",
+    "cities": [
+      "Ensenada",
+      "Tijuana",
+      "Tecate",
+      "Mexicali",
+      "Hermosillo"
+    ],
+    "event_path": [
+      [
+        "Ensenada",
+        "2026-11-09T10:30:00"
+      ],
+      [
+        "Tijuana",
+        "2026-11-09T13:00:00"
+      ],
+      [
+        "Tecate",
+        "2026-11-09T14:00:00"
+      ],
+      [
+        "Mexicali",
+        "2026-11-09T16:30:00"
+      ],
+      [
+        "Hermosillo",
+        "2026-11-10T03:30:00"
+      ]
+    ],
+    "source_row": "ei_cb_fact_c65b3800d3bca7b2"
+  },
+  {
+    "pattern_id": "ei_cb_route_ei_cb_op_aguacaliente_ensenada_hermosillo_outbound_aguacaliente_select_primera_select",
+    "operator": "ei_cb_op_aguacaliente",
+    "origin": "Ensenada",
+    "destination": "Hermosillo",
+    "cities": [
+      "Ensenada",
+      "Tijuana",
+      "Mexicali",
+      "Hermosillo"
+    ],
+    "event_path": [
+      [
+        "Ensenada",
+        "2026-11-09T13:45:00"
+      ],
+      [
+        "Tijuana",
+        "2026-11-09T16:25:00"
+      ],
+      [
+        "Mexicali",
+        "2026-11-09T19:25:00"
+      ],
+      [
+        "Hermosillo",
+        "2026-11-10T06:35:00"
+      ]
+    ],
+    "source_row": "ei_cb_fact_3d94b110c8447bca"
+  },
+  {
+    "pattern_id": "ei_cb_route_ei_cb_op_chihuahuenses_mexicali_tecate_inbound_chihuahuenses_select_primer_select",
+    "operator": "ei_cb_op_chihuahuenses",
+    "origin": "Tecate",
+    "destination": "Mexicali",
+    "cities": [
+      "Tecate",
+      "Mexicali"
+    ],
+    "event_path": [
+      [
+        "Tecate",
+        "2026-11-07T01:15:00"
+      ],
+      [
+        "Mexicali",
+        "2026-11-07T02:30:00"
+      ]
+    ],
+    "source_row": "ei_cb_fact_040635a2c3deaf5e"
+  },
+  {
+    "pattern_id": "ts_abc_reported_mexicali_tecate_inbound",
+    "operator": "ts_abc",
+    "origin": "Tecate",
+    "destination": "Mexicali",
+    "cities": [
+      "Tecate",
+      "Mexicali"
+    ],
+    "event_path": [
+      [
+        "Tecate",
+        "2026-11-07T10:00:00"
+      ],
+      [
+        "Mexicali",
+        "2026-11-07T11:58:00"
+      ]
+    ],
+    "source_row": "ei_cb_fact_f2a3a2bd8db9a526"
+  },
+  {
+    "pattern_id": "ei_cb_route_ei_cb_op_aguacaliente_mexicali_tecate_inbound_aguacaliente_primera",
+    "operator": "ei_cb_op_aguacaliente",
+    "origin": "Tecate",
+    "destination": "Mexicali",
+    "cities": [
+      "Tecate",
+      "Mexicali"
+    ],
+    "event_path": [
+      [
+        "Tecate",
+        "2026-11-07T10:40:00"
+      ],
+      [
+        "Mexicali",
+        "2026-11-07T12:40:00"
+      ]
+    ],
+    "source_row": "ei_cb_fact_c201e7923f33fcf6"
+  },
+  {
+    "pattern_id": "ei_cb_route_ts_elite_mexicali_tecate_inbound_elite_select_primera",
+    "operator": "ts_elite",
+    "origin": "Tecate",
+    "destination": "Mexicali",
+    "cities": [
+      "Tecate",
+      "Mexicali"
+    ],
+    "event_path": [
+      [
+        "Tecate",
+        "2026-11-07T14:00:00"
+      ],
+      [
+        "Mexicali",
+        "2026-11-07T16:30:00"
+      ]
+    ],
+    "source_row": "ei_cb_fact_3106912acd71046f"
+  },
+  {
+    "pattern_id": "ei_cb_route_ts_elite_guadalajara_mexicali_inbound_elite_select_primera",
+    "operator": "ts_elite",
+    "origin": "Mexicali",
+    "destination": "Guadalajara",
+    "cities": [
+      "Mexicali",
+      "Guadalajara"
+    ],
+    "event_path": [
+      [
+        "Mexicali",
+        "2026-11-16T00:30:00"
+      ],
+      [
+        "Guadalajara",
+        "2026-11-17T08:00:00"
+      ]
+    ],
+    "source_row": "ei_cb_fact_f5111b20a097bc6e"
+  },
+  {
+    "pattern_id": "ei_tufesa_mexicali_guadalajara_plus_outbound_79597efa3d",
+    "operator": "ts_tufesa",
+    "origin": "Mexicali",
+    "destination": "Guadalajara",
+    "cities": [
+      "Mexicali",
+      "Guadalajara"
+    ],
+    "event_path": [
+      [
+        "Mexicali",
+        "2026-11-16T08:15:00"
+      ],
+      [
+        "Guadalajara",
+        "2026-11-17T17:45:00"
+      ]
+    ],
+    "source_row": "ei_cb_fact_ba225a9a5af8b43c"
+  },
+  {
+    "pattern_id": "ei_cb_route_ts_elite_mexicali_tijuana_outbound_elite_select_primera",
+    "operator": "ts_elite",
+    "origin": "Mexicali",
+    "destination": "Tijuana",
+    "cities": [
+      "Mexicali",
+      "Tecate",
+      "Tijuana"
+    ],
+    "event_path": [
+      [
+        "Mexicali",
+        "2026-11-16T00:50:00"
+      ],
+      [
+        "Tecate",
+        "2026-11-16T02:30:00"
+      ],
+      [
+        "Tijuana",
+        "2026-11-16T03:45:00"
+      ]
+    ],
+    "source_row": "ei_cb_fact_9d85877f8769be86"
+  },
+  {
+    "pattern_id": "ei_cb_route_ei_cb_op_aguacaliente_mexicali_tijuana_outbound_aguacaliente_primera",
+    "operator": "ei_cb_op_aguacaliente",
+    "origin": "Mexicali",
+    "destination": "Tijuana",
+    "cities": [
+      "Mexicali",
+      "Tijuana"
+    ],
+    "event_path": [
+      [
+        "Mexicali",
+        "2026-11-07T01:20:00"
+      ],
+      [
+        "Tijuana",
+        "2026-11-07T04:20:00"
+      ]
+    ],
+    "source_row": "ei_cb_fact_53bd786ec2a256ad"
+  },
+  {
+    "pattern_id": "ei_cb_route_ei_cb_op_aguacaliente_mexicali_tijuana_outbound_aguacaliente_select_primera_select",
+    "operator": "ei_cb_op_aguacaliente",
+    "origin": "Mexicali",
+    "destination": "Tijuana",
+    "cities": [
+      "Mexicali",
+      "Tijuana"
+    ],
+    "event_path": [
+      [
+        "Mexicali",
+        "2026-11-07T02:10:00"
+      ],
+      [
+        "Tijuana",
+        "2026-11-07T05:10:00"
+      ]
+    ],
+    "source_row": "ei_cb_fact_6c444d002341e098"
+  },
+  {
+    "pattern_id": "ei_cb_route_ei_cb_op_futura_mexicali_tijuana_outbound_futura_select_primera_select",
+    "operator": "ei_cb_op_futura",
+    "origin": "Mexicali",
+    "destination": "Tijuana",
+    "cities": [
+      "Mexicali",
+      "Tijuana"
+    ],
+    "event_path": [
+      [
+        "Mexicali",
+        "2026-11-07T03:45:00"
+      ],
+      [
+        "Tijuana",
+        "2026-11-07T06:45:00"
+      ]
+    ],
+    "source_row": "ei_cb_fact_56814247a9ab29f2"
+  },
+  {
+    "pattern_id": "ei_cb_route_ei_cb_op_chihuahuenses_mexicali_tijuana_outbound_chihuahuenses_select_primer_select",
+    "operator": "ei_cb_op_chihuahuenses",
+    "origin": "Mexicali",
+    "destination": "Tijuana",
+    "cities": [
+      "Mexicali",
+      "Tecate",
+      "Tijuana"
+    ],
+    "event_path": [
+      [
+        "Mexicali",
+        "2026-11-16T05:04:00"
+      ],
+      [
+        "Tecate",
+        "2026-11-16T06:49:00"
+      ],
+      [
+        "Tijuana",
+        "2026-11-16T08:04:00"
+      ]
+    ],
+    "source_row": "ei_cb_fact_3af106fc0be58c7e"
+  },
+  {
+    "pattern_id": "ts_abc_reported_mexicali_tijuana_outbound",
+    "operator": "ts_abc",
+    "origin": "Mexicali",
+    "destination": "Tijuana",
+    "cities": [
+      "Mexicali",
+      "Tijuana"
+    ],
+    "event_path": [
+      [
+        "Mexicali",
+        "2026-11-07T04:20:00"
+      ],
+      [
+        "Tijuana",
+        "2026-11-07T04:42:00"
+      ]
+    ],
+    "source_row": "ei_cb_fact_812ffd4fea254486"
+  },
+  {
+    "pattern_id": "ei_cb_route_ts_aguila_mexicali_tijuana_outbound_aguila_primera",
+    "operator": "ts_aguila",
+    "origin": "Mexicali",
+    "destination": "Tijuana",
+    "cities": [
+      "Mexicali",
+      "Tijuana"
+    ],
+    "event_path": [
+      [
+        "Mexicali",
+        "2026-11-07T17:30:00"
+      ],
+      [
+        "Tijuana",
+        "2026-11-07T21:00:00"
+      ]
+    ],
+    "source_row": "ei_cb_fact_f1ea88659a2765fc"
+  },
+  {
+    "pattern_id": "ei_cb_route_ei_cb_op_aguacaliente_ensenada_tijuana_outbound_aguacaliente_primera",
+    "operator": "ei_cb_op_aguacaliente",
+    "origin": "Ensenada",
+    "destination": "Tijuana",
+    "cities": [
+      "Ensenada",
+      "Tijuana"
+    ],
+    "event_path": [
+      [
+        "Ensenada",
+        "2026-11-07T05:00:00"
+      ],
+      [
+        "Tijuana",
+        "2026-11-07T06:27:00"
+      ]
+    ],
+    "source_row": "ei_cb_fact_fc12ce9273b3f73b"
+  },
+  {
+    "pattern_id": "ei_cb_route_ts_aguila_ensenada_tijuana_outbound_aguila_primera",
+    "operator": "ts_aguila",
+    "origin": "Ensenada",
+    "destination": "Tijuana",
+    "cities": [
+      "Ensenada",
+      "Tijuana"
+    ],
+    "event_path": [
+      [
+        "Ensenada",
+        "2026-11-07T05:10:00"
+      ],
+      [
+        "Tijuana",
+        "2026-11-07T06:50:00"
+      ]
+    ],
+    "source_row": "ei_cb_fact_134cccba38ce0764"
+  },
+  {
+    "pattern_id": "ei_cb_route_ei_cb_op_chihuahuenses_ensenada_tijuana_outbound_chihuahuenses_select_primer_select",
+    "operator": "ei_cb_op_chihuahuenses",
+    "origin": "Ensenada",
+    "destination": "Tijuana",
+    "cities": [
+      "Ensenada",
+      "Tijuana"
+    ],
+    "event_path": [
+      [
+        "Ensenada",
+        "2026-11-07T06:30:00"
+      ],
+      [
+        "Tijuana",
+        "2026-11-07T09:00:00"
+      ]
+    ],
+    "source_row": "ei_cb_fact_e0406c2d77d76f67"
+  },
+  {
+    "pattern_id": "ei_cb_route_ts_elite_ensenada_tijuana_outbound_elite_select_primera",
+    "operator": "ts_elite",
+    "origin": "Ensenada",
+    "destination": "Tijuana",
+    "cities": [
+      "Ensenada",
+      "Tijuana"
+    ],
+    "event_path": [
+      [
+        "Ensenada",
+        "2026-11-07T10:30:00"
+      ],
+      [
+        "Tijuana",
+        "2026-11-07T13:00:00"
+      ]
+    ],
+    "source_row": "ei_cb_fact_9f5c4c3cbdede9b1"
+  },
+  {
+    "pattern_id": "ei_cb_route_ei_cb_op_aguacaliente_ensenada_tijuana_outbound_aguacaliente_select_primera_select",
+    "operator": "ei_cb_op_aguacaliente",
+    "origin": "Ensenada",
+    "destination": "Tijuana",
+    "cities": [
+      "Ensenada",
+      "Tijuana"
+    ],
+    "event_path": [
+      [
+        "Ensenada",
+        "2026-11-07T12:20:00"
+      ],
+      [
+        "Tijuana",
+        "2026-11-07T13:33:00"
+      ]
+    ],
+    "source_row": "ei_cb_fact_0631b826a5502217"
+  },
+  {
+    "pattern_id": "ei_cb_route_ei_cb_op_aguacaliente_mexicali_sonoyta_outbound_aguacaliente_select_primera_select",
+    "operator": "ei_cb_op_aguacaliente",
+    "origin": "Mexicali",
+    "destination": "Sonoyta",
+    "cities": [
+      "Mexicali",
+      "Sonoyta"
+    ],
+    "event_path": [
+      [
+        "Mexicali",
+        "2026-11-16T00:00:00"
+      ],
+      [
+        "Sonoyta",
+        "2026-11-16T05:05:00"
+      ]
+    ],
+    "source_row": "ei_cb_fact_ffbde2e3f978d1f2"
+  },
+  {
+    "pattern_id": "ei_cb_route_ei_cb_op_futura_mexicali_sonoyta_outbound_futura_select_primera_select",
+    "operator": "ei_cb_op_futura",
+    "origin": "Mexicali",
+    "destination": "Sonoyta",
+    "cities": [
+      "Mexicali",
+      "Sonoyta"
+    ],
+    "event_path": [
+      [
+        "Mexicali",
+        "2026-11-16T00:05:00"
+      ],
+      [
+        "Sonoyta",
+        "2026-11-16T04:45:00"
+      ]
+    ],
+    "source_row": "ei_cb_fact_42ada66db101c0cb"
+  },
+  {
+    "pattern_id": "ts_geb_route_112_outbound_elite_select_primera",
+    "operator": "ts_elite",
+    "origin": "Mexicali",
+    "destination": "Sonoyta",
+    "cities": [
+      "Mexicali",
+      "Sonoyta"
+    ],
+    "event_path": [
+      [
+        "Mexicali",
+        "2026-11-16T00:30:00"
+      ],
+      [
+        "Sonoyta",
+        "2026-11-16T05:15:00"
+      ]
+    ],
+    "source_row": "ei_cb_fact_b9960da636282534"
+  },
+  {
+    "pattern_id": "ei_cb_route_ei_cb_op_chihuahuenses_mexicali_sonoyta_outbound_chihuahuenses_select_primer_select",
+    "operator": "ei_cb_op_chihuahuenses",
+    "origin": "Mexicali",
+    "destination": "Sonoyta",
+    "cities": [
+      "Mexicali",
+      "Sonoyta"
+    ],
+    "event_path": [
+      [
+        "Mexicali",
+        "2026-11-16T02:30:00"
+      ],
+      [
+        "Sonoyta",
+        "2026-11-16T07:15:00"
+      ]
+    ],
+    "source_row": "ei_cb_fact_1256c12cac55f9ac"
+  },
+  {
+    "pattern_id": "ei_cb_route_ts_tufesa_mexicali_sonoyta_plus_outbound_tufesa_plus",
+    "operator": "ts_tufesa",
+    "origin": "Mexicali",
+    "destination": "Sonoyta",
+    "cities": [
+      "Mexicali",
+      "Sonoyta"
+    ],
+    "event_path": [
+      [
+        "Mexicali",
+        "2026-11-16T08:15:00"
+      ],
+      [
+        "Sonoyta",
+        "2026-11-16T13:05:00"
+      ]
+    ],
+    "source_row": "ei_cb_fact_05d75a90b28ba830"
+  },
+  {
+    "pattern_id": "ei_cb_route_ts_tufesa_mexicali_sonoyta_titanium_outbound_tufesa_titanium",
+    "operator": "ts_tufesa",
+    "origin": "Mexicali",
+    "destination": "Sonoyta",
+    "cities": [
+      "Mexicali",
+      "Sonoyta"
+    ],
+    "event_path": [
+      [
+        "Mexicali",
+        "2026-11-16T13:15:00"
+      ],
+      [
+        "Sonoyta",
+        "2026-11-16T17:40:00"
+      ]
+    ],
+    "source_row": "ei_cb_fact_1e974ecceff7e528"
+  },
+  {
+    "pattern_id": "ei_cb_route_ts_tufesa_mexicali_sonoyta_titanium_doble_piso_outbound_tufesa_titanium_doble_piso",
+    "operator": "ts_tufesa",
+    "origin": "Mexicali",
+    "destination": "Sonoyta",
+    "cities": [
+      "Mexicali",
+      "Sonoyta"
+    ],
+    "event_path": [
+      [
+        "Mexicali",
+        "2026-11-16T17:20:00"
+      ],
+      [
+        "Sonoyta",
+        "2026-11-16T22:10:00"
+      ]
+    ],
+    "source_row": "ei_cb_fact_adc5ac00d603873d"
+  },
+  {
+    "pattern_id": "ei_cb_route_ei_cb_op_chihuahuenses_ciudad_de_mexico_ensenada_inbound_chihuahuenses_select_primer_select",
+    "operator": "ei_cb_op_chihuahuenses",
+    "origin": "Ensenada",
+    "destination": "Ciudad de México",
+    "cities": [
+      "Ensenada",
+      "Tijuana",
+      "Mexicali",
+      "Ciudad de México"
+    ],
+    "event_path": [
+      [
+        "Ensenada",
+        "2026-11-07T06:30:00"
+      ],
+      [
+        "Tijuana",
+        "2026-11-07T09:00:00"
+      ],
+      [
+        "Mexicali",
+        "2026-11-07T11:45:00"
+      ],
+      [
+        "Ciudad de México",
+        "2026-11-09T11:05:00"
+      ]
+    ],
+    "source_row": "ei_cb_fact_5d85ab5b5d2f3cb7"
+  },
+  {
+    "pattern_id": "ei_cb_route_ts_elite_ciudad_de_mexico_ensenada_inbound_elite_select_primera",
+    "operator": "ts_elite",
+    "origin": "Ensenada",
+    "destination": "Ciudad de México",
+    "cities": [
+      "Ensenada",
+      "Tijuana",
+      "Tecate",
+      "Mexicali",
+      "Ciudad de México"
+    ],
+    "event_path": [
+      [
+        "Ensenada",
+        "2026-11-07T10:30:00"
+      ],
+      [
+        "Tijuana",
+        "2026-11-07T13:00:00"
+      ],
+      [
+        "Tecate",
+        "2026-11-07T14:00:00"
+      ],
+      [
+        "Mexicali",
+        "2026-11-07T16:30:00"
+      ],
+      [
+        "Ciudad de México",
+        "2026-11-09T05:00:00"
+      ]
+    ],
+    "source_row": "ei_cb_fact_fc96939092145062"
+  },
+  {
+    "pattern_id": "ts_geb_route_112_inbound_elite_select_primera",
+    "operator": "ts_elite",
+    "origin": "Sonoyta",
+    "destination": "Mexicali",
+    "cities": [
+      "Sonoyta",
+      "Mexicali"
+    ],
+    "event_path": [
+      [
+        "Sonoyta",
+        "2026-11-09T00:30:00"
+      ],
+      [
+        "Mexicali",
+        "2026-11-09T03:00:00"
+      ]
+    ],
+    "source_row": "ei_cb_fact_0b8e3d37fdae8f00"
+  },
+  {
+    "pattern_id": "ei_cb_route_ei_cb_op_chihuahuenses_mexicali_sonoyta_inbound_chihuahuenses_select_primer_select",
+    "operator": "ei_cb_op_chihuahuenses",
+    "origin": "Sonoyta",
+    "destination": "Mexicali",
+    "cities": [
+      "Sonoyta",
+      "Mexicali"
+    ],
+    "event_path": [
+      [
+        "Sonoyta",
+        "2026-11-09T01:35:00"
+      ],
+      [
+        "Mexicali",
+        "2026-11-09T04:18:00"
+      ]
+    ],
+    "source_row": "ei_cb_fact_a198f08ac84b4d05"
+  },
+  {
+    "pattern_id": "ei_cb_route_ts_tufesa_mexicali_sonoyta_titanium_doble_piso_inbound_tufesa_titanium_doble_piso",
+    "operator": "ts_tufesa",
+    "origin": "Sonoyta",
+    "destination": "Mexicali",
+    "cities": [
+      "Sonoyta",
+      "Mexicali"
+    ],
+    "event_path": [
+      [
+        "Sonoyta",
+        "2026-11-09T06:10:00"
+      ],
+      [
+        "Mexicali",
+        "2026-11-09T08:50:00"
+      ]
+    ],
+    "source_row": "ei_cb_fact_0cadd2b37bbc59b0"
+  },
+  {
+    "pattern_id": "ei_cb_route_ts_tufesa_mexicali_sonoyta_plus_inbound_tufesa_plus",
+    "operator": "ts_tufesa",
+    "origin": "Sonoyta",
+    "destination": "Mexicali",
+    "cities": [
+      "Sonoyta",
+      "Mexicali"
+    ],
+    "event_path": [
+      [
+        "Sonoyta",
+        "2026-11-09T08:35:00"
+      ],
+      [
+        "Mexicali",
+        "2026-11-09T11:15:00"
+      ]
+    ],
+    "source_row": "ei_cb_fact_bddac1e59cff66a6"
+  },
+  {
+    "pattern_id": "ei_cb_route_ts_tufesa_mexicali_sonoyta_titanium_inbound_tufesa_titanium",
+    "operator": "ts_tufesa",
+    "origin": "Sonoyta",
+    "destination": "Mexicali",
+    "cities": [
+      "Sonoyta",
+      "Mexicali"
+    ],
+    "event_path": [
+      [
+        "Sonoyta",
+        "2026-11-09T10:15:00"
+      ],
+      [
+        "Mexicali",
+        "2026-11-09T12:50:00"
+      ]
+    ],
+    "source_row": "ei_cb_fact_fdc69f32586efc4a"
+  },
+  {
+    "pattern_id": "ei_cb_route_ei_cb_op_aguacaliente_mexicali_sonoyta_inbound_aguacaliente_select_primera_select",
+    "operator": "ei_cb_op_aguacaliente",
+    "origin": "Sonoyta",
+    "destination": "Mexicali",
+    "cities": [
+      "Sonoyta",
+      "Mexicali"
+    ],
+    "event_path": [
+      [
+        "Sonoyta",
+        "2026-11-09T15:00:00"
+      ],
+      [
+        "Mexicali",
+        "2026-11-09T18:10:00"
+      ]
+    ],
+    "source_row": "ei_cb_fact_44dcf788b13f3dc7"
+  },
+  {
+    "pattern_id": "ei_cb_route_ei_cb_op_futura_mexicali_sonoyta_inbound_futura_select_primera_select",
+    "operator": "ei_cb_op_futura",
+    "origin": "Sonoyta",
+    "destination": "Mexicali",
+    "cities": [
+      "Sonoyta",
+      "Mexicali"
+    ],
+    "event_path": [
+      [
+        "Sonoyta",
+        "2026-11-09T23:20:00"
+      ],
+      [
+        "Mexicali",
+        "2026-11-10T03:45:00"
+      ]
+    ],
+    "source_row": "ei_cb_fact_b709d7c75e254057"
+  },
+  {
+    "pattern_id": "ei_cb_route_ts_elite_guadalajara_tijuana_inbound_elite_select_primera",
+    "operator": "ts_elite",
+    "origin": "Tijuana",
+    "destination": "Guadalajara",
+    "cities": [
+      "Tijuana",
+      "Tecate",
+      "Mexicali",
+      "Guadalajara"
+    ],
+    "event_path": [
+      [
+        "Tijuana",
+        "2026-11-16T13:00:00"
+      ],
+      [
+        "Tecate",
+        "2026-11-16T14:00:00"
+      ],
+      [
+        "Mexicali",
+        "2026-11-16T16:30:00"
+      ],
+      [
+        "Guadalajara",
+        "2026-11-17T21:30:00"
+      ]
+    ],
+    "source_row": "ei_cb_fact_ad8cf3df16d8446a"
+  },
+  {
+    "pattern_id": "ei_tufesa_mexicali_hermosillo_titanium_doble_piso_inbound_9af7abab8f",
+    "operator": "ts_tufesa",
+    "origin": "Hermosillo",
+    "destination": "Mexicali",
+    "cities": [
+      "Hermosillo",
+      "Mexicali"
+    ],
+    "event_path": [
+      [
+        "Hermosillo",
+        "2026-11-03T00:05:00"
+      ],
+      [
+        "Mexicali",
+        "2026-11-03T08:50:00"
+      ]
+    ],
+    "source_row": "ei_cb_fact_5d1e3000225b96d5"
+  },
+  {
+    "pattern_id": "ei_tufesa_mexicali_hermosillo_titanium_inbound_9af7abab8f",
+    "operator": "ts_tufesa",
+    "origin": "Hermosillo",
+    "destination": "Mexicali",
+    "cities": [
+      "Hermosillo",
+      "Mexicali"
+    ],
+    "event_path": [
+      [
+        "Hermosillo",
+        "2026-11-03T01:00:00"
+      ],
+      [
+        "Mexicali",
+        "2026-11-03T09:45:00"
+      ]
+    ],
+    "source_row": "ei_cb_fact_2dd3566e9c3e4573"
+  },
+  {
+    "pattern_id": "ei_tufesa_mexicali_hermosillo_plus_inbound_9af7abab8f",
+    "operator": "ts_tufesa",
+    "origin": "Hermosillo",
+    "destination": "Mexicali",
+    "cities": [
+      "Hermosillo",
+      "Mexicali"
+    ],
+    "event_path": [
+      [
+        "Hermosillo",
+        "2026-11-03T02:35:00"
+      ],
+      [
+        "Mexicali",
+        "2026-11-03T11:15:00"
+      ]
+    ],
+    "source_row": "ei_cb_fact_e021e370194107ed"
+  },
+  {
+    "pattern_id": "ei_cb_route_ts_elite_mexicali_san_luis_rio_colorado_inbound_elite_select_primera",
+    "operator": "ts_elite",
+    "origin": "San Luis Río Colorado",
+    "destination": "Mexicali",
+    "cities": [
+      "San Luis Río Colorado",
+      "Mexicali"
+    ],
+    "event_path": [
+      [
+        "San Luis Río Colorado",
+        "2026-11-03T00:20:00"
+      ],
+      [
+        "Mexicali",
+        "2026-11-03T00:50:00"
+      ]
+    ],
+    "source_row": "ei_cb_fact_e908d8137d0a2449"
+  },
+  {
+    "pattern_id": "ei_cb_route_ei_cb_op_aguacaliente_mexicali_san_luis_rio_colorado_inbound_aguacaliente_primera",
+    "operator": "ei_cb_op_aguacaliente",
+    "origin": "San Luis Río Colorado",
+    "destination": "Mexicali",
+    "cities": [
+      "San Luis Río Colorado",
+      "Mexicali"
+    ],
+    "event_path": [
+      [
+        "San Luis Río Colorado",
+        "2026-11-03T01:00:00"
+      ],
+      [
+        "Mexicali",
+        "2026-11-03T01:20:00"
+      ]
+    ],
+    "source_row": "ei_cb_fact_9656ad9c7befcea1"
+  },
+  {
+    "pattern_id": "ts_tufesa_reported_mexicali_slrc_titanium_inbound_e6ac1945a2",
+    "operator": "ts_tufesa",
+    "origin": "San Luis Río Colorado",
+    "destination": "Mexicali",
+    "cities": [
+      "San Luis Río Colorado",
+      "Mexicali"
+    ],
+    "event_path": [
+      [
+        "San Luis Río Colorado",
+        "2026-11-03T01:40:00"
+      ],
+      [
+        "Mexicali",
+        "2026-11-03T02:15:00"
+      ]
+    ],
+    "source_row": "ei_cb_fact_0de16169159bcd2b"
+  },
+  {
+    "pattern_id": "ts_tufesa_reported_mexicali_slrc_titanium_inbound_015922f43a",
+    "operator": "ts_tufesa",
+    "origin": "San Luis Río Colorado",
+    "destination": "Mexicali",
+    "cities": [
+      "San Luis Río Colorado",
+      "Mexicali"
+    ],
+    "event_path": [
+      [
+        "San Luis Río Colorado",
+        "2026-11-03T01:40:00"
+      ],
+      [
+        "Mexicali",
+        "2026-11-03T01:45:00"
+      ]
+    ],
+    "source_row": "ei_cb_fact_711a32781c85e8ce"
+  },
+  {
+    "pattern_id": "ei_cb_route_ei_cb_op_aguacaliente_mexicali_san_luis_rio_colorado_inbound_aguacaliente_select_primera_select",
+    "operator": "ei_cb_op_aguacaliente",
+    "origin": "San Luis Río Colorado",
+    "destination": "Mexicali",
+    "cities": [
+      "San Luis Río Colorado",
+      "Mexicali"
+    ],
+    "event_path": [
+      [
+        "San Luis Río Colorado",
+        "2026-11-03T01:50:00"
+      ],
+      [
+        "Mexicali",
+        "2026-11-03T02:10:00"
+      ]
+    ],
+    "source_row": "ei_cb_fact_10f4d8e90af0de7e"
+  },
+  {
+    "pattern_id": "ei_cb_route_ts_abc_mexicali_san_luis_rio_colorado_inbound_abc_primera",
+    "operator": "ts_abc",
+    "origin": "San Luis Río Colorado",
+    "destination": "Mexicali",
+    "cities": [
+      "San Luis Río Colorado",
+      "Mexicali"
+    ],
+    "event_path": [
+      [
+        "San Luis Río Colorado",
+        "2026-11-03T02:15:00"
+      ],
+      [
+        "Mexicali",
+        "2026-11-03T04:20:00"
+      ]
+    ],
+    "source_row": "ei_cb_fact_6478730875f6ada7"
+  },
+  {
+    "pattern_id": "ei_cb_route_ei_cb_op_futura_mexicali_san_luis_rio_colorado_inbound_futura_select_primera_select",
+    "operator": "ei_cb_op_futura",
+    "origin": "San Luis Río Colorado",
+    "destination": "Mexicali",
+    "cities": [
+      "San Luis Río Colorado",
+      "Mexicali"
+    ],
+    "event_path": [
+      [
+        "San Luis Río Colorado",
+        "2026-11-03T03:05:00"
+      ],
+      [
+        "Mexicali",
+        "2026-11-03T03:45:00"
+      ]
+    ],
+    "source_row": "ei_cb_fact_af65b274a0845b1c"
+  },
+  {
+    "pattern_id": "ts_tufesa_reported_mexicali_slrc_plus_inbound_e6ac1945a2",
+    "operator": "ts_tufesa",
+    "origin": "San Luis Río Colorado",
+    "destination": "Mexicali",
+    "cities": [
+      "San Luis Río Colorado",
+      "Mexicali"
+    ],
+    "event_path": [
+      [
+        "San Luis Río Colorado",
+        "2026-11-03T03:40:00"
+      ],
+      [
+        "Mexicali",
+        "2026-11-03T04:05:00"
+      ]
+    ],
+    "source_row": "ei_cb_fact_38fb11a50e479b49"
+  },
+  {
+    "pattern_id": "ts_tufesa_reported_mexicali_slrc_plus_inbound_015922f43a",
+    "operator": "ts_tufesa",
+    "origin": "San Luis Río Colorado",
+    "destination": "Mexicali",
+    "cities": [
+      "San Luis Río Colorado",
+      "Mexicali"
+    ],
+    "event_path": [
+      [
+        "San Luis Río Colorado",
+        "2026-11-03T03:40:00"
+      ],
+      [
+        "Mexicali",
+        "2026-11-03T03:45:00"
+      ]
+    ],
+    "source_row": "ei_cb_fact_e0f97502fed72590"
+  },
+  {
+    "pattern_id": "ei_cb_route_ei_cb_op_chihuahuenses_mexicali_san_luis_rio_colorado_inbound_chihuahuenses_select_primer_select",
+    "operator": "ei_cb_op_chihuahuenses",
+    "origin": "San Luis Río Colorado",
+    "destination": "Mexicali",
+    "cities": [
+      "San Luis Río Colorado",
+      "Mexicali"
+    ],
+    "event_path": [
+      [
+        "San Luis Río Colorado",
+        "2026-11-03T03:55:00"
+      ],
+      [
+        "Mexicali",
+        "2026-11-03T04:18:00"
+      ]
+    ],
+    "source_row": "ei_cb_fact_c0f6c3a1ceb880c3"
+  },
+  {
+    "pattern_id": "ts_tufesa_reported_mexicali_slrc_titanium_doble_piso_inbound_e6ac1945a2",
+    "operator": "ts_tufesa",
+    "origin": "San Luis Río Colorado",
+    "destination": "Mexicali",
+    "cities": [
+      "San Luis Río Colorado",
+      "Mexicali"
+    ],
+    "event_path": [
+      [
+        "San Luis Río Colorado",
+        "2026-11-03T05:55:00"
+      ],
+      [
+        "Mexicali",
+        "2026-11-03T06:50:00"
+      ]
+    ],
+    "source_row": "ei_cb_fact_48d264343225f164"
+  },
+  {
+    "pattern_id": "ts_tufesa_reported_mexicali_slrc_titanium_doble_piso_inbound_015922f43a",
+    "operator": "ts_tufesa",
+    "origin": "San Luis Río Colorado",
+    "destination": "Mexicali",
+    "cities": [
+      "San Luis Río Colorado",
+      "Mexicali"
+    ],
+    "event_path": [
+      [
+        "San Luis Río Colorado",
+        "2026-11-03T05:55:00"
+      ],
+      [
+        "Mexicali",
+        "2026-11-03T06:05:00"
+      ]
+    ],
+    "source_row": "ei_cb_fact_0fd73ce9fb7d1310"
+  },
+  {
+    "pattern_id": "ei_cb_route_ts_elite_ensenada_guadalajara_inbound_elite_select_primera",
+    "operator": "ts_elite",
+    "origin": "Guadalajara",
+    "destination": "Ensenada",
+    "cities": [
+      "Guadalajara",
+      "Mexicali",
+      "Tecate",
+      "Tijuana",
+      "Ensenada"
+    ],
+    "event_path": [
+      [
+        "Guadalajara",
+        "2026-11-07T00:30:00"
+      ],
+      [
+        "Mexicali",
+        "2026-11-08T07:00:00"
+      ],
+      [
+        "Tecate",
+        "2026-11-08T09:30:00"
+      ],
+      [
+        "Tijuana",
+        "2026-11-08T10:30:00"
+      ],
+      [
+        "Ensenada",
+        "2026-11-08T12:00:00"
+      ]
+    ],
+    "source_row": "ei_cb_fact_7cdad6f3a9e267e5"
+  },
+  {
+    "pattern_id": "ei_cb_route_ei_cb_op_aguacaliente_ensenada_san_luis_rio_colorado_outbound_aguacaliente_primera",
+    "operator": "ei_cb_op_aguacaliente",
+    "origin": "Ensenada",
+    "destination": "San Luis Río Colorado",
+    "cities": [
+      "Ensenada",
+      "Tecate",
+      "Mexicali",
+      "San Luis Río Colorado"
+    ],
+    "event_path": [
+      [
+        "Ensenada",
+        "2026-11-03T08:40:00"
+      ],
+      [
+        "Tecate",
+        "2026-11-03T10:40:00"
+      ],
+      [
+        "Mexicali",
+        "2026-11-03T12:40:00"
+      ],
+      [
+        "San Luis Río Colorado",
+        "2026-11-03T15:00:00"
+      ]
+    ],
+    "source_row": "ei_cb_fact_a0ee8df28767cd60"
+  },
+  {
+    "pattern_id": "ei_cb_route_ei_cb_op_chihuahuenses_ensenada_san_luis_rio_colorado_outbound_chihuahuenses_select_primer_select",
+    "operator": "ei_cb_op_chihuahuenses",
+    "origin": "Ensenada",
+    "destination": "San Luis Río Colorado",
+    "cities": [
+      "Ensenada",
+      "Tijuana",
+      "Mexicali",
+      "San Luis Río Colorado"
+    ],
+    "event_path": [
+      [
+        "Ensenada",
+        "2026-11-03T06:30:00"
+      ],
+      [
+        "Tijuana",
+        "2026-11-03T09:00:00"
+      ],
+      [
+        "Mexicali",
+        "2026-11-03T11:45:00"
+      ],
+      [
+        "San Luis Río Colorado",
+        "2026-11-03T14:30:00"
+      ]
+    ],
+    "source_row": "ei_cb_fact_68cce5cad86bb339"
+  },
+  {
+    "pattern_id": "ei_cb_route_ts_elite_ensenada_san_luis_rio_colorado_outbound_elite_select_primera",
+    "operator": "ts_elite",
+    "origin": "Ensenada",
+    "destination": "San Luis Río Colorado",
+    "cities": [
+      "Ensenada",
+      "Tijuana",
+      "Tecate",
+      "Mexicali",
+      "San Luis Río Colorado"
+    ],
+    "event_path": [
+      [
+        "Ensenada",
+        "2026-11-03T10:30:00"
+      ],
+      [
+        "Tijuana",
+        "2026-11-03T13:00:00"
+      ],
+      [
+        "Tecate",
+        "2026-11-03T14:00:00"
+      ],
+      [
+        "Mexicali",
+        "2026-11-03T16:30:00"
+      ],
+      [
+        "San Luis Río Colorado",
+        "2026-11-03T18:30:00"
+      ]
+    ],
+    "source_row": "ei_cb_fact_24e9573f170e1589"
+  },
+  {
+    "pattern_id": "ei_cb_route_ei_cb_op_aguacaliente_ensenada_san_luis_rio_colorado_outbound_aguacaliente_select_primera_select",
+    "operator": "ei_cb_op_aguacaliente",
+    "origin": "Ensenada",
+    "destination": "San Luis Río Colorado",
+    "cities": [
+      "Ensenada",
+      "Tijuana",
+      "Mexicali",
+      "San Luis Río Colorado"
+    ],
+    "event_path": [
+      [
+        "Ensenada",
+        "2026-11-03T13:45:00"
+      ],
+      [
+        "Tijuana",
+        "2026-11-03T16:25:00"
+      ],
+      [
+        "Mexicali",
+        "2026-11-03T19:25:00"
+      ],
+      [
+        "San Luis Río Colorado",
+        "2026-11-03T21:45:00"
+      ]
+    ],
+    "source_row": "ei_cb_fact_27200d59cbc50a8a"
+  },
+  {
+    "pattern_id": "ei_cb_route_ts_elite_hermosillo_tijuana_outbound_elite_select_primera",
+    "operator": "ts_elite",
+    "origin": "Hermosillo",
+    "destination": "Tijuana",
+    "cities": [
+      "Hermosillo",
+      "Mexicali",
+      "Tecate",
+      "Tijuana"
+    ],
+    "event_path": [
+      [
+        "Hermosillo",
+        "2026-11-07T14:45:00"
+      ],
+      [
+        "Mexicali",
+        "2026-11-08T00:50:00"
+      ],
+      [
+        "Tecate",
+        "2026-11-08T02:30:00"
+      ],
+      [
+        "Tijuana",
+        "2026-11-08T03:45:00"
+      ]
+    ],
+    "source_row": "ei_cb_fact_d4dedb30ebd8a256"
+  },
+  {
+    "pattern_id": "ei_cb_route_ei_cb_op_aguacaliente_hermosillo_tijuana_outbound_aguacaliente_select_primera_select",
+    "operator": "ei_cb_op_aguacaliente",
+    "origin": "Hermosillo",
+    "destination": "Tijuana",
+    "cities": [
+      "Hermosillo",
+      "Mexicali",
+      "Tijuana"
+    ],
+    "event_path": [
+      [
+        "Hermosillo",
+        "2026-11-16T08:30:00"
+      ],
+      [
+        "Mexicali",
+        "2026-11-16T18:10:00"
+      ],
+      [
+        "Tijuana",
+        "2026-11-16T20:55:00"
+      ]
+    ],
+    "source_row": "ei_cb_fact_8ca3dec554f3fb16"
+  },
+  {
+    "pattern_id": "ei_cb_route_ei_cb_op_chihuahuenses_hermosillo_tijuana_outbound_chihuahuenses_select_primer_select",
+    "operator": "ei_cb_op_chihuahuenses",
+    "origin": "Hermosillo",
+    "destination": "Tijuana",
+    "cities": [
+      "Hermosillo",
+      "Mexicali",
+      "Tecate",
+      "Tijuana"
+    ],
+    "event_path": [
+      [
+        "Hermosillo",
+        "2026-11-08T14:11:00"
+      ],
+      [
+        "Mexicali",
+        "2026-11-08T22:51:00"
+      ],
+      [
+        "Tecate",
+        "2026-11-09T00:36:00"
+      ],
+      [
+        "Tijuana",
+        "2026-11-09T01:51:00"
+      ]
+    ],
+    "source_row": "ei_cb_fact_3afbc286039fb6c7"
+  },
+  {
+    "pattern_id": "ei_cb_route_ts_elite_mexicali_tecate_outbound_elite_select_primera",
+    "operator": "ts_elite",
+    "origin": "Mexicali",
+    "destination": "Tecate",
+    "cities": [
+      "Mexicali",
+      "Tecate"
+    ],
+    "event_path": [
+      [
+        "Mexicali",
+        "2026-11-08T00:50:00"
+      ],
+      [
+        "Tecate",
+        "2026-11-08T02:30:00"
+      ]
+    ],
+    "source_row": "ei_cb_fact_cba2d702cf3092a1"
+  },
+  {
+    "pattern_id": "ei_cb_route_ei_cb_op_chihuahuenses_mexicali_tecate_outbound_chihuahuenses_select_primer_select",
+    "operator": "ei_cb_op_chihuahuenses",
+    "origin": "Mexicali",
+    "destination": "Tecate",
+    "cities": [
+      "Mexicali",
+      "Tecate"
+    ],
+    "event_path": [
+      [
+        "Mexicali",
+        "2026-11-08T05:04:00"
+      ],
+      [
+        "Tecate",
+        "2026-11-08T06:49:00"
+      ]
+    ],
+    "source_row": "ei_cb_fact_6ea8f4cfe760542c"
+  },
+  {
+    "pattern_id": "ts_abc_reported_mexicali_tecate_outbound",
+    "operator": "ts_abc",
+    "origin": "Mexicali",
+    "destination": "Tecate",
+    "cities": [
+      "Mexicali",
+      "Tecate"
+    ],
+    "event_path": [
+      [
+        "Mexicali",
+        "2026-11-08T08:00:00"
+      ],
+      [
+        "Tecate",
+        "2026-11-08T09:58:00"
+      ]
+    ],
+    "source_row": "ei_cb_fact_48b369e0acffdba7"
+  },
+  {
+    "pattern_id": "ei_cb_route_ei_cb_op_aguacaliente_mexicali_tecate_outbound_aguacaliente_primera",
+    "operator": "ei_cb_op_aguacaliente",
+    "origin": "Mexicali",
+    "destination": "Tecate",
+    "cities": [
+      "Mexicali",
+      "Tecate"
+    ],
+    "event_path": [
+      [
+        "Mexicali",
+        "2026-11-08T16:40:00"
+      ],
+      [
+        "Tecate",
+        "2026-11-08T18:25:00"
+      ]
+    ],
+    "source_row": "ei_cb_fact_e45a4228acbab52a"
+  },
+  {
+    "pattern_id": "ei_tufesa_mexicali_hermosillo_plus_outbound_73f0799aa4",
+    "operator": "ts_tufesa",
+    "origin": "Mexicali",
+    "destination": "Hermosillo",
+    "cities": [
+      "Mexicali",
+      "Hermosillo"
+    ],
+    "event_path": [
+      [
+        "Mexicali",
+        "2026-11-16T00:30:00"
+      ],
+      [
+        "Hermosillo",
+        "2026-11-16T10:40:00"
+      ]
+    ],
+    "source_row": "ei_cb_fact_292a7615453b4ce8"
+  },
+  {
+    "pattern_id": "ei_tufesa_mexicali_hermosillo_titanium_outbound_73f0799aa4",
+    "operator": "ts_tufesa",
+    "origin": "Mexicali",
+    "destination": "Hermosillo",
+    "cities": [
+      "Mexicali",
+      "Hermosillo"
+    ],
+    "event_path": [
+      [
+        "Mexicali",
+        "2026-11-16T13:15:00"
+      ],
+      [
+        "Hermosillo",
+        "2026-11-16T23:25:00"
+      ]
+    ],
+    "source_row": "ei_cb_fact_900303e0e3f9d8e0"
+  },
+  {
+    "pattern_id": "ei_tufesa_mexicali_hermosillo_titanium_doble_piso_outbound_73f0799aa4",
+    "operator": "ts_tufesa",
+    "origin": "Mexicali",
+    "destination": "Hermosillo",
+    "cities": [
+      "Mexicali",
+      "Hermosillo"
+    ],
+    "event_path": [
+      [
+        "Mexicali",
+        "2026-11-16T17:20:00"
+      ],
+      [
+        "Hermosillo",
+        "2026-11-17T03:55:00"
+      ]
+    ],
+    "source_row": "ei_cb_fact_40a66abaabd4a3bf"
+  },
+  {
+    "pattern_id": "ts_tufesa_reported_mexicali_slrc_plus_inbound_tufesa_plus",
+    "operator": "ts_tufesa",
+    "origin": "San Luis Río Colorado",
+    "destination": "Mexicali",
+    "cities": [
+      "San Luis Río Colorado",
+      "Mexicali"
+    ],
+    "event_path": [
+      [
+        "San Luis Río Colorado",
+        "2026-11-09T04:20:00"
+      ],
+      [
+        "Mexicali",
+        "2026-11-09T05:00:00"
+      ]
+    ],
+    "source_row": "ei_cb_fact_006149ad12fd60fe"
+  },
+  {
+    "pattern_id": "ts_tufesa_reported_mexicali_slrc_titanium_doble_piso_inbound_tufesa_titanium_doble_piso",
+    "operator": "ts_tufesa",
+    "origin": "San Luis Río Colorado",
+    "destination": "Mexicali",
+    "cities": [
+      "San Luis Río Colorado",
+      "Mexicali"
+    ],
+    "event_path": [
+      [
+        "San Luis Río Colorado",
+        "2026-11-09T05:55:00"
+      ],
+      [
+        "Mexicali",
+        "2026-11-09T06:50:00"
+      ]
+    ],
+    "source_row": "ei_cb_fact_b55b2741a9d41b06"
+  },
+  {
+    "pattern_id": "ts_tufesa_reported_mexicali_slrc_titanium_inbound_tufesa_titanium",
+    "operator": "ts_tufesa",
+    "origin": "San Luis Río Colorado",
+    "destination": "Mexicali",
+    "cities": [
+      "San Luis Río Colorado",
+      "Mexicali"
+    ],
+    "event_path": [
+      [
+        "San Luis Río Colorado",
+        "2026-11-09T09:40:00"
+      ],
+      [
+        "Mexicali",
+        "2026-11-09T10:25:00"
+      ]
+    ],
+    "source_row": "ei_cb_fact_56335db6dfa5b623"
+  },
+  {
+    "pattern_id": "ei_tufesa_mexicali_guadalajara_plus_inbound_3f7965b3c6",
+    "operator": "ts_tufesa",
+    "origin": "Guadalajara",
+    "destination": "Mexicali",
+    "cities": [
+      "Guadalajara",
+      "Mexicali"
+    ],
+    "event_path": [
+      [
+        "Guadalajara",
+        "2026-11-07T10:20:00"
+      ],
+      [
+        "Mexicali",
+        "2026-11-08T14:55:00"
+      ]
+    ],
+    "source_row": "ei_journey_edfd89a6fbde1785"
+  },
+  {
+    "pattern_id": "ei_tufesa_mexicali_guadalajara_titanium_inbound_3f7965b3c6",
+    "operator": "ts_tufesa",
+    "origin": "Guadalajara",
+    "destination": "Mexicali",
+    "cities": [
+      "Guadalajara",
+      "Mexicali"
+    ],
+    "event_path": [
+      [
+        "Guadalajara",
+        "2026-11-07T23:00:00"
+      ],
+      [
+        "Mexicali",
+        "2026-11-09T02:15:00"
+      ]
+    ],
+    "source_row": "ei_journey_4b2e8257aec152bf"
+  },
+  {
+    "pattern_id": "ei_tufesa_mexicali_guadalajara_plus_inbound_f72b59f311",
+    "operator": "ts_tufesa",
+    "origin": "Guadalajara",
+    "destination": "Mexicali",
+    "cities": [
+      "Guadalajara",
+      "Mexicali"
+    ],
+    "event_path": [
+      [
+        "Guadalajara",
+        "2026-11-07T10:20:00"
+      ],
+      [
+        "Mexicali",
+        "2026-11-08T14:30:00"
+      ]
+    ],
+    "source_row": "ei_journey_cde9d4c1c64f1ad2"
+  },
+  {
+    "pattern_id": "ei_tufesa_mexicali_guadalajara_titanium_inbound_f72b59f311",
+    "operator": "ts_tufesa",
+    "origin": "Guadalajara",
+    "destination": "Mexicali",
+    "cities": [
+      "Guadalajara",
+      "Mexicali"
+    ],
+    "event_path": [
+      [
+        "Guadalajara",
+        "2026-11-07T23:00:00"
+      ],
+      [
+        "Mexicali",
+        "2026-11-09T01:45:00"
+      ]
+    ],
+    "source_row": "ei_journey_57eb2d214672e8f2"
+  },
+  {
+    "pattern_id": "ei_tufesa_mexicali_guadalajara_plus_inbound_6393201ea5",
+    "operator": "ts_tufesa",
+    "origin": "Guadalajara",
+    "destination": "Mexicali",
+    "cities": [
+      "Guadalajara",
+      "Mexicali"
+    ],
+    "event_path": [
+      [
+        "Guadalajara",
+        "2026-11-07T09:00:00"
+      ],
+      [
+        "Mexicali",
+        "2026-11-08T14:55:00"
+      ]
+    ],
+    "source_row": "ei_journey_eb25408e5ccf37b8"
+  },
+  {
+    "pattern_id": "ei_tufesa_mexicali_guadalajara_titanium_inbound_6393201ea5",
+    "operator": "ts_tufesa",
+    "origin": "Guadalajara",
+    "destination": "Mexicali",
+    "cities": [
+      "Guadalajara",
+      "Mexicali"
+    ],
+    "event_path": [
+      [
+        "Guadalajara",
+        "2026-11-07T22:00:00"
+      ],
+      [
+        "Mexicali",
+        "2026-11-09T02:15:00"
+      ]
+    ],
+    "source_row": "ei_journey_013e90536b6ec5b3"
+  },
+  {
+    "pattern_id": "ts_tufesa_reported_ensenada_slrc_plus_inbound_d2e7da1f84",
+    "operator": "ts_tufesa",
+    "origin": "San Luis Río Colorado",
+    "destination": "Ensenada",
+    "cities": [
+      "San Luis Río Colorado",
+      "Mexicali",
+      "Tijuana",
+      "Ensenada"
+    ],
+    "event_path": [
+      [
+        "San Luis Río Colorado",
+        "2026-11-02T04:35:00"
+      ],
+      [
+        "Mexicali",
+        "2026-11-02T04:40:00"
+      ],
+      [
+        "Tijuana",
+        "2026-11-02T08:20:00"
+      ],
+      [
+        "Ensenada",
+        "2026-11-02T10:45:00"
+      ]
+    ],
+    "source_row": "ei_journey_6162143099433fe6"
+  },
+  {
+    "pattern_id": "ei_acn_tijuana_los_mochis_gran_clase_outbound_9e46924292",
+    "operator": "ei_acn",
+    "origin": "Tijuana",
+    "destination": "Los Mochis",
+    "cities": [
+      "Tijuana",
+      "Mexicali",
+      "Los Mochis"
+    ],
+    "event_path": [
+      [
+        "Tijuana",
+        "2026-11-08T09:40:00"
+      ],
+      [
+        "Mexicali",
+        "2026-11-08T13:30:00"
+      ],
+      [
+        "Los Mochis",
+        "2026-11-09T06:10:00"
+      ]
+    ],
+    "source_row": "ei_journey_5ded9c20938a01f0"
+  },
+  {
+    "pattern_id": "ei_acn_tijuana_los_mochis_gran_clase_outbound_2eb0f4054a",
+    "operator": "ei_acn",
+    "origin": "Tijuana",
+    "destination": "Los Mochis",
+    "cities": [
+      "Tijuana",
+      "Mexicali",
+      "Los Mochis"
+    ],
+    "event_path": [
+      [
+        "Tijuana",
+        "2026-11-08T10:40:00"
+      ],
+      [
+        "Mexicali",
+        "2026-11-08T13:30:00"
+      ],
+      [
+        "Los Mochis",
+        "2026-11-09T06:10:00"
+      ]
+    ],
+    "source_row": "ei_journey_ce707aadcdf46f7b"
+  },
+  {
+    "pattern_id": "ei_tufesa_tijuana_los_mochis_plus_outbound_59fd3d05af",
+    "operator": "ts_tufesa",
+    "origin": "Tijuana",
+    "destination": "Los Mochis",
+    "cities": [
+      "Tijuana",
+      "Mexicali",
+      "Los Mochis"
+    ],
+    "event_path": [
+      [
+        "Tijuana",
+        "2026-11-09T05:00:00"
+      ],
+      [
+        "Mexicali",
+        "2026-11-09T07:45:00"
+      ],
+      [
+        "Los Mochis",
+        "2026-11-10T01:40:00"
+      ]
+    ],
+    "source_row": "ei_journey_3f0943b059228af7"
+  },
+  {
+    "pattern_id": "ei_tufesa_tijuana_los_mochis_titanium_outbound_59fd3d05af",
+    "operator": "ts_tufesa",
+    "origin": "Tijuana",
+    "destination": "Los Mochis",
+    "cities": [
+      "Tijuana",
+      "Mexicali",
+      "Los Mochis"
+    ],
+    "event_path": [
+      [
+        "Tijuana",
+        "2026-11-09T10:00:00"
+      ],
+      [
+        "Mexicali",
+        "2026-11-09T12:35:00"
+      ],
+      [
+        "Los Mochis",
+        "2026-11-10T05:55:00"
+      ]
+    ],
+    "source_row": "ei_journey_236cd2b5ca0d3285"
+  },
+  {
+    "pattern_id": "ei_tufesa_tijuana_los_mochis_titanium_doble_piso_outbound_59fd3d05af",
+    "operator": "ts_tufesa",
+    "origin": "Tijuana",
+    "destination": "Los Mochis",
+    "cities": [
+      "Tijuana",
+      "Mexicali",
+      "Los Mochis"
+    ],
+    "event_path": [
+      [
+        "Tijuana",
+        "2026-11-09T14:00:00"
+      ],
+      [
+        "Mexicali",
+        "2026-11-09T16:45:00"
+      ],
+      [
+        "Los Mochis",
+        "2026-11-10T11:00:00"
+      ]
+    ],
+    "source_row": "ei_journey_7de3024acd0ca247"
+  },
+  {
+    "pattern_id": "ts_tufesa_reported_ensenada_slrc_plus_outbound_5afa9b3cce",
+    "operator": "ts_tufesa",
+    "origin": "Ensenada",
+    "destination": "San Luis Río Colorado",
+    "cities": [
+      "Ensenada",
+      "Tijuana",
+      "Mexicali",
+      "San Luis Río Colorado"
+    ],
+    "event_path": [
+      [
+        "Ensenada",
+        "2026-11-09T04:30:00"
+      ],
+      [
+        "Tijuana",
+        "2026-11-09T06:45:00"
+      ],
+      [
+        "Mexicali",
+        "2026-11-09T09:55:00"
+      ],
+      [
+        "San Luis Río Colorado",
+        "2026-11-09T12:05:00"
+      ]
+    ],
+    "source_row": "ei_journey_2bf6510060d9e690"
+  },
+  {
+    "pattern_id": "ei_tufesa_mexicali_los_mochis_plus_outbound_7940f7befd",
+    "operator": "ts_tufesa",
+    "origin": "Mexicali",
+    "destination": "Los Mochis",
+    "cities": [
+      "Mexicali",
+      "Los Mochis"
+    ],
+    "event_path": [
+      [
+        "Mexicali",
+        "2026-11-08T00:05:00"
+      ],
+      [
+        "Los Mochis",
+        "2026-11-08T17:30:00"
+      ]
+    ],
+    "source_row": "ei_journey_dc4913a36f0dc48a"
+  },
+  {
+    "pattern_id": "ei_tufesa_mexicali_los_mochis_titanium_outbound_7940f7befd",
+    "operator": "ts_tufesa",
+    "origin": "Mexicali",
+    "destination": "Los Mochis",
+    "cities": [
+      "Mexicali",
+      "Los Mochis"
+    ],
+    "event_path": [
+      [
+        "Mexicali",
+        "2026-11-08T12:35:00"
+      ],
+      [
+        "Los Mochis",
+        "2026-11-09T05:55:00"
+      ]
+    ],
+    "source_row": "ei_journey_f5a06790c6fa2617"
+  },
+  {
+    "pattern_id": "ei_tufesa_mexicali_los_mochis_titanium_doble_piso_outbound_7940f7befd",
+    "operator": "ts_tufesa",
+    "origin": "Mexicali",
+    "destination": "Los Mochis",
+    "cities": [
+      "Mexicali",
+      "Los Mochis"
+    ],
+    "event_path": [
+      [
+        "Mexicali",
+        "2026-11-08T16:45:00"
+      ],
+      [
+        "Los Mochis",
+        "2026-11-09T11:00:00"
+      ]
+    ],
+    "source_row": "ei_journey_75e96ee64706dfd4"
+  },
+  {
+    "pattern_id": "ei_tufesa_mexicali_los_mochis_plus_outbound_14ae107bde",
+    "operator": "ts_tufesa",
+    "origin": "Mexicali",
+    "destination": "Los Mochis",
+    "cities": [
+      "Mexicali",
+      "Los Mochis"
+    ],
+    "event_path": [
+      [
+        "Mexicali",
+        "2026-11-08T00:30:00"
+      ],
+      [
+        "Los Mochis",
+        "2026-11-08T17:30:00"
+      ]
+    ],
+    "source_row": "ei_journey_7dc9c31d0af85950"
+  },
+  {
+    "pattern_id": "ei_tufesa_mexicali_los_mochis_titanium_outbound_14ae107bde",
+    "operator": "ts_tufesa",
+    "origin": "Mexicali",
+    "destination": "Los Mochis",
+    "cities": [
+      "Mexicali",
+      "Los Mochis"
+    ],
+    "event_path": [
+      [
+        "Mexicali",
+        "2026-11-08T13:15:00"
+      ],
+      [
+        "Los Mochis",
+        "2026-11-09T05:55:00"
+      ]
+    ],
+    "source_row": "ei_journey_c34fbcb972a45fb5"
+  },
+  {
+    "pattern_id": "ei_tufesa_mexicali_los_mochis_titanium_doble_piso_outbound_14ae107bde",
+    "operator": "ts_tufesa",
+    "origin": "Mexicali",
+    "destination": "Los Mochis",
+    "cities": [
+      "Mexicali",
+      "Los Mochis"
+    ],
+    "event_path": [
+      [
+        "Mexicali",
+        "2026-11-08T17:20:00"
+      ],
+      [
+        "Los Mochis",
+        "2026-11-09T11:00:00"
+      ]
+    ],
+    "source_row": "ei_journey_16f94c80ec4a5634"
+  },
+  {
+    "pattern_id": "ei_acn_mexicali_los_mochis_gran_clase_outbound_e9d880070c",
+    "operator": "ei_acn",
+    "origin": "Mexicali",
+    "destination": "Los Mochis",
+    "cities": [
+      "Mexicali",
+      "Los Mochis"
+    ],
+    "event_path": [
+      [
+        "Mexicali",
+        "2026-11-08T13:00:00"
+      ],
+      [
+        "Los Mochis",
+        "2026-11-09T06:10:00"
+      ]
+    ],
+    "source_row": "ei_journey_a307ed9aaf785c84"
+  },
+  {
+    "pattern_id": "ei_acn_mexicali_los_mochis_gran_clase_outbound_62278e01ce",
+    "operator": "ei_acn",
+    "origin": "Mexicali",
+    "destination": "Los Mochis",
+    "cities": [
+      "Mexicali",
+      "Los Mochis"
+    ],
+    "event_path": [
+      [
+        "Mexicali",
+        "2026-11-08T13:30:00"
+      ],
+      [
+        "Los Mochis",
+        "2026-11-09T06:10:00"
+      ]
+    ],
+    "source_row": "ei_journey_f50879038b521369"
+  },
+  {
+    "pattern_id": "ei_tufesa_ensenada_mazatlan_plus_inbound_045f793cb4",
+    "operator": "ts_tufesa",
+    "origin": "Mazatlán",
+    "destination": "Ensenada",
+    "cities": [
+      "Mazatlán",
+      "Ensenada"
+    ],
+    "event_path": [
+      [
+        "Mazatlán",
+        "2026-11-08T06:30:00"
+      ],
+      [
+        "Ensenada",
+        "2026-11-09T10:55:00"
+      ]
+    ],
+    "source_row": "ei_journey_ba0da7c6b8b3e35d"
+  },
+  {
+    "pattern_id": "ei_acn_ensenada_mazatlan_gran_clase_inbound_ccb5b756f0",
+    "operator": "ei_acn",
+    "origin": "Mazatlán",
+    "destination": "Ensenada",
+    "cities": [
+      "Mazatlán",
+      "Ensenada"
+    ],
+    "event_path": [
+      [
+        "Mazatlán",
+        "2026-11-08T17:00:00"
+      ],
+      [
+        "Ensenada",
+        "2026-11-09T20:20:00"
+      ]
+    ],
+    "source_row": "ei_journey_1a2a86e9ddc0867a"
+  },
+  {
+    "pattern_id": "ei_acn_ensenada_mazatlan_gran_clase_inbound_95165367ce",
+    "operator": "ei_acn",
+    "origin": "Mazatlán",
+    "destination": "Ensenada",
+    "cities": [
+      "Mazatlán",
+      "Ensenada"
+    ],
+    "event_path": [
+      [
+        "Mazatlán",
+        "2026-11-08T17:10:00"
+      ],
+      [
+        "Ensenada",
+        "2026-11-09T20:20:00"
+      ]
+    ],
+    "source_row": "ei_journey_a6122e473f46f215"
+  },
+  {
+    "pattern_id": "ei_tufesa_mexicali_los_mochis_plus_inbound_6c614c7f8b",
+    "operator": "ts_tufesa",
+    "origin": "Los Mochis",
+    "destination": "Mexicali",
+    "cities": [
+      "Los Mochis",
+      "Mexicali"
+    ],
+    "event_path": [
+      [
+        "Los Mochis",
+        "2026-11-09T01:05:00"
+      ],
+      [
+        "Mexicali",
+        "2026-11-09T16:50:00"
+      ]
+    ],
+    "source_row": "ei_journey_6bcc20c4cfe7a664"
+  },
+  {
+    "pattern_id": "ei_tufesa_mexicali_los_mochis_titanium_inbound_6c614c7f8b",
+    "operator": "ts_tufesa",
+    "origin": "Los Mochis",
+    "destination": "Mexicali",
+    "cities": [
+      "Los Mochis",
+      "Mexicali"
+    ],
+    "event_path": [
+      [
+        "Los Mochis",
+        "2026-11-09T10:05:00"
+      ],
+      [
+        "Mexicali",
+        "2026-11-10T02:15:00"
+      ]
+    ],
+    "source_row": "ei_journey_71bbdf521d7591f4"
+  },
+  {
+    "pattern_id": "ei_tufesa_mexicali_los_mochis_titanium_doble_piso_inbound_6c614c7f8b",
+    "operator": "ts_tufesa",
+    "origin": "Los Mochis",
+    "destination": "Mexicali",
+    "cities": [
+      "Los Mochis",
+      "Mexicali"
+    ],
+    "event_path": [
+      [
+        "Los Mochis",
+        "2026-11-09T17:00:00"
+      ],
+      [
+        "Mexicali",
+        "2026-11-10T09:20:00"
+      ]
+    ],
+    "source_row": "ei_journey_45cd8aec7b295196"
+  },
+  {
+    "pattern_id": "ei_tufesa_mexicali_los_mochis_plus_inbound_c35d82ed58",
+    "operator": "ts_tufesa",
+    "origin": "Los Mochis",
+    "destination": "Mexicali",
+    "cities": [
+      "Los Mochis",
+      "Mexicali"
+    ],
+    "event_path": [
+      [
+        "Los Mochis",
+        "2026-11-09T01:05:00"
+      ],
+      [
+        "Mexicali",
+        "2026-11-09T16:15:00"
+      ]
+    ],
+    "source_row": "ei_journey_b7c0c3c1a60b03f5"
+  },
+  {
+    "pattern_id": "ei_tufesa_mexicali_los_mochis_titanium_inbound_c35d82ed58",
+    "operator": "ts_tufesa",
+    "origin": "Los Mochis",
+    "destination": "Mexicali",
+    "cities": [
+      "Los Mochis",
+      "Mexicali"
+    ],
+    "event_path": [
+      [
+        "Los Mochis",
+        "2026-11-09T10:05:00"
+      ],
+      [
+        "Mexicali",
+        "2026-11-10T01:45:00"
+      ]
+    ],
+    "source_row": "ei_journey_4247238afd01ff7c"
+  },
+  {
+    "pattern_id": "ei_tufesa_mexicali_los_mochis_titanium_doble_piso_inbound_c35d82ed58",
+    "operator": "ts_tufesa",
+    "origin": "Los Mochis",
+    "destination": "Mexicali",
+    "cities": [
+      "Los Mochis",
+      "Mexicali"
+    ],
+    "event_path": [
+      [
+        "Los Mochis",
+        "2026-11-09T17:00:00"
+      ],
+      [
+        "Mexicali",
+        "2026-11-10T08:50:00"
+      ]
+    ],
+    "source_row": "ei_journey_2ce50aa83b8c4678"
+  },
+  {
+    "pattern_id": "ei_acn_mexicali_los_mochis_gran_clase_inbound_6995c59aaf",
+    "operator": "ei_acn",
+    "origin": "Los Mochis",
+    "destination": "Mexicali",
+    "cities": [
+      "Los Mochis",
+      "Mexicali"
+    ],
+    "event_path": [
+      [
+        "Los Mochis",
+        "2026-11-09T23:20:00"
+      ],
+      [
+        "Mexicali",
+        "2026-11-10T13:50:00"
+      ]
+    ],
+    "source_row": "ei_journey_4627e6fb2c9e77cf"
+  },
+  {
+    "pattern_id": "ei_tufesa_tijuana_culiacan_plus_outbound_7f002dd955",
+    "operator": "ts_tufesa",
+    "origin": "Tijuana",
+    "destination": "Culiacán",
+    "cities": [
+      "Tijuana",
+      "Mexicali",
+      "Culiacán"
+    ],
+    "event_path": [
+      [
+        "Tijuana",
+        "2026-11-02T21:30:00"
+      ],
+      [
+        "Mexicali",
+        "2026-11-03T00:30:00"
+      ],
+      [
+        "Culiacán",
+        "2026-11-03T20:50:00"
+      ]
+    ],
+    "source_row": "ei_journey_ef46e7daad8cb0e5"
+  },
+  {
+    "pattern_id": "ei_tufesa_tijuana_culiacan_titanium_outbound_7f002dd955",
+    "operator": "ts_tufesa",
+    "origin": "Tijuana",
+    "destination": "Culiacán",
+    "cities": [
+      "Tijuana",
+      "Mexicali",
+      "Culiacán"
+    ],
+    "event_path": [
+      [
+        "Tijuana",
+        "2026-11-03T10:00:00"
+      ],
+      [
+        "Mexicali",
+        "2026-11-03T13:15:00"
+      ],
+      [
+        "Culiacán",
+        "2026-11-04T08:45:00"
+      ]
+    ],
+    "source_row": "ei_journey_38b5038b8e868fce"
+  },
+  {
+    "pattern_id": "ei_tufesa_tijuana_culiacan_titanium_doble_piso_outbound_7f002dd955",
+    "operator": "ts_tufesa",
+    "origin": "Tijuana",
+    "destination": "Culiacán",
+    "cities": [
+      "Tijuana",
+      "Mexicali",
+      "Culiacán"
+    ],
+    "event_path": [
+      [
+        "Tijuana",
+        "2026-11-03T14:00:00"
+      ],
+      [
+        "Mexicali",
+        "2026-11-03T17:20:00"
+      ],
+      [
+        "Culiacán",
+        "2026-11-04T14:20:00"
+      ]
+    ],
+    "source_row": "ei_journey_b7b4d29f1ed1f0ac"
+  },
+  {
+    "pattern_id": "ei_acn_tijuana_culiacan_gran_clase_outbound_ebfb0bbc54",
+    "operator": "ei_acn",
+    "origin": "Tijuana",
+    "destination": "Culiacán",
+    "cities": [
+      "Tijuana",
+      "Mexicali",
+      "Culiacán"
+    ],
+    "event_path": [
+      [
+        "Tijuana",
+        "2026-11-16T10:40:00"
+      ],
+      [
+        "Mexicali",
+        "2026-11-16T13:30:00"
+      ],
+      [
+        "Culiacán",
+        "2026-11-17T10:10:00"
+      ]
+    ],
+    "source_row": "ei_journey_25c4b9b0c8dbd85e"
+  },
+  {
+    "pattern_id": "ei_acn_tijuana_culiacan_gran_clase_outbound_68d2e409b7",
+    "operator": "ei_acn",
+    "origin": "Tijuana",
+    "destination": "Culiacán",
+    "cities": [
+      "Tijuana",
+      "Mexicali",
+      "Culiacán"
+    ],
+    "event_path": [
+      [
+        "Tijuana",
+        "2026-11-16T09:40:00"
+      ],
+      [
+        "Mexicali",
+        "2026-11-16T13:30:00"
+      ],
+      [
+        "Culiacán",
+        "2026-11-17T10:10:00"
+      ]
+    ],
+    "source_row": "ei_journey_e2ef87587f0a39d5"
+  },
+  {
+    "pattern_id": "ts_tufesa_reported_tijuana_slrc_plus_outbound_909e476948",
+    "operator": "ts_tufesa",
+    "origin": "Tijuana",
+    "destination": "San Luis Río Colorado",
+    "cities": [
+      "Tijuana",
+      "Mexicali",
+      "San Luis Río Colorado"
+    ],
+    "event_path": [
+      [
+        "Tijuana",
+        "2026-11-03T05:00:00"
+      ],
+      [
+        "Mexicali",
+        "2026-11-03T08:15:00"
+      ],
+      [
+        "San Luis Río Colorado",
+        "2026-11-03T10:30:00"
+      ]
+    ],
+    "source_row": "ei_journey_54c687a3ef6a45d7"
+  },
+  {
+    "pattern_id": "ts_tufesa_reported_tijuana_slrc_titanium_outbound_909e476948",
+    "operator": "ts_tufesa",
+    "origin": "Tijuana",
+    "destination": "San Luis Río Colorado",
+    "cities": [
+      "Tijuana",
+      "Mexicali",
+      "San Luis Río Colorado"
+    ],
+    "event_path": [
+      [
+        "Tijuana",
+        "2026-11-03T10:00:00"
+      ],
+      [
+        "Mexicali",
+        "2026-11-03T13:15:00"
+      ],
+      [
+        "San Luis Río Colorado",
+        "2026-11-03T15:30:00"
+      ]
+    ],
+    "source_row": "ei_journey_b100ed0dec1d0355"
+  },
+  {
+    "pattern_id": "ts_tufesa_reported_tijuana_slrc_titanium_doble_piso_outbound_909e476948",
+    "operator": "ts_tufesa",
+    "origin": "Tijuana",
+    "destination": "San Luis Río Colorado",
+    "cities": [
+      "Tijuana",
+      "Mexicali",
+      "San Luis Río Colorado"
+    ],
+    "event_path": [
+      [
+        "Tijuana",
+        "2026-11-03T14:00:00"
+      ],
+      [
+        "Mexicali",
+        "2026-11-03T17:20:00"
+      ],
+      [
+        "San Luis Río Colorado",
+        "2026-11-03T19:35:00"
+      ]
+    ],
+    "source_row": "ei_journey_8679c9b822bd4295"
+  },
+  {
+    "pattern_id": "ei_tufesa_mexicali_tijuana_titanium_outbound_d9f83cc309",
+    "operator": "ts_tufesa",
+    "origin": "Mexicali",
+    "destination": "Tijuana",
+    "cities": [
+      "Mexicali",
+      "Tijuana"
+    ],
+    "event_path": [
+      [
+        "Mexicali",
+        "2026-11-07T01:45:00"
+      ],
+      [
+        "Tijuana",
+        "2026-11-07T04:55:00"
+      ]
+    ],
+    "source_row": "ei_journey_0b4f24efea5e90dc"
+  },
+  {
+    "pattern_id": "ei_tufesa_mexicali_tijuana_plus_outbound_d9f83cc309",
+    "operator": "ts_tufesa",
+    "origin": "Mexicali",
+    "destination": "Tijuana",
+    "cities": [
+      "Mexicali",
+      "Tijuana"
+    ],
+    "event_path": [
+      [
+        "Mexicali",
+        "2026-11-07T03:45:00"
+      ],
+      [
+        "Tijuana",
+        "2026-11-07T06:45:00"
+      ]
+    ],
+    "source_row": "ei_journey_3f3eadb0adf4fb6b"
+  },
+  {
+    "pattern_id": "ei_tufesa_mexicali_tijuana_titanium_doble_piso_outbound_d9f83cc309",
+    "operator": "ts_tufesa",
+    "origin": "Mexicali",
+    "destination": "Tijuana",
+    "cities": [
+      "Mexicali",
+      "Tijuana"
+    ],
+    "event_path": [
+      [
+        "Mexicali",
+        "2026-11-07T07:05:00"
+      ],
+      [
+        "Tijuana",
+        "2026-11-07T10:35:00"
+      ]
+    ],
+    "source_row": "ei_journey_3b3b85b5e6e28b22"
+  },
+  {
+    "pattern_id": "ei_tufesa_mexicali_tijuana_titanium_outbound_9a8c7aea3f",
+    "operator": "ts_tufesa",
+    "origin": "Mexicali",
+    "destination": "Tijuana",
+    "cities": [
+      "Mexicali",
+      "Tijuana"
+    ],
+    "event_path": [
+      [
+        "Mexicali",
+        "2026-11-07T02:15:00"
+      ],
+      [
+        "Tijuana",
+        "2026-11-07T04:55:00"
+      ]
+    ],
+    "source_row": "ei_journey_47f319996c4476c4"
+  },
+  {
+    "pattern_id": "ei_tufesa_mexicali_tijuana_plus_outbound_9a8c7aea3f",
+    "operator": "ts_tufesa",
+    "origin": "Mexicali",
+    "destination": "Tijuana",
+    "cities": [
+      "Mexicali",
+      "Tijuana"
+    ],
+    "event_path": [
+      [
+        "Mexicali",
+        "2026-11-07T04:05:00"
+      ],
+      [
+        "Tijuana",
+        "2026-11-07T06:45:00"
+      ]
+    ],
+    "source_row": "ei_journey_83ba2ff4f040c10a"
+  },
+  {
+    "pattern_id": "ei_tufesa_mexicali_tijuana_titanium_doble_piso_outbound_9a8c7aea3f",
+    "operator": "ts_tufesa",
+    "origin": "Mexicali",
+    "destination": "Tijuana",
+    "cities": [
+      "Mexicali",
+      "Tijuana"
+    ],
+    "event_path": [
+      [
+        "Mexicali",
+        "2026-11-07T07:50:00"
+      ],
+      [
+        "Tijuana",
+        "2026-11-07T10:35:00"
+      ]
+    ],
+    "source_row": "ei_journey_56f7047dba579e76"
+  },
+  {
+    "pattern_id": "ei_tufesa_mexicali_guasave_plus_inbound_e960e68295",
+    "operator": "ts_tufesa",
+    "origin": "Guasave",
+    "destination": "Mexicali",
+    "cities": [
+      "Guasave",
+      "Mexicali"
+    ],
+    "event_path": [
+      [
+        "Guasave",
+        "2026-11-16T00:10:00"
+      ],
+      [
+        "Mexicali",
+        "2026-11-16T16:50:00"
+      ]
+    ],
+    "source_row": "ei_journey_2f3e3fa867c86547"
+  },
+  {
+    "pattern_id": "ei_tufesa_mexicali_guasave_titanium_doble_piso_inbound_e960e68295",
+    "operator": "ts_tufesa",
+    "origin": "Guasave",
+    "destination": "Mexicali",
+    "cities": [
+      "Guasave",
+      "Mexicali"
+    ],
+    "event_path": [
+      [
+        "Guasave",
+        "2026-11-16T15:50:00"
+      ],
+      [
+        "Mexicali",
+        "2026-11-17T09:20:00"
+      ]
+    ],
+    "source_row": "ei_journey_923c9d595cf737ea"
+  },
+  {
+    "pattern_id": "ei_tufesa_mexicali_guasave_titanium_inbound_e960e68295",
+    "operator": "ts_tufesa",
+    "origin": "Guasave",
+    "destination": "Mexicali",
+    "cities": [
+      "Guasave",
+      "Mexicali"
+    ],
+    "event_path": [
+      [
+        "Guasave",
+        "2026-11-16T20:05:00"
+      ],
+      [
+        "Mexicali",
+        "2026-11-17T13:15:00"
+      ]
+    ],
+    "source_row": "ei_journey_89dd3e0fd5dc113d"
+  },
+  {
+    "pattern_id": "ei_tufesa_mexicali_guasave_plus_inbound_3c33710d77",
+    "operator": "ts_tufesa",
+    "origin": "Guasave",
+    "destination": "Mexicali",
+    "cities": [
+      "Guasave",
+      "Mexicali"
+    ],
+    "event_path": [
+      [
+        "Guasave",
+        "2026-11-16T00:10:00"
+      ],
+      [
+        "Mexicali",
+        "2026-11-16T16:15:00"
+      ]
+    ],
+    "source_row": "ei_journey_c9187559a504e1d1"
+  },
+  {
+    "pattern_id": "ei_tufesa_mexicali_guasave_titanium_doble_piso_inbound_3c33710d77",
+    "operator": "ts_tufesa",
+    "origin": "Guasave",
+    "destination": "Mexicali",
+    "cities": [
+      "Guasave",
+      "Mexicali"
+    ],
+    "event_path": [
+      [
+        "Guasave",
+        "2026-11-16T15:50:00"
+      ],
+      [
+        "Mexicali",
+        "2026-11-17T08:50:00"
+      ]
+    ],
+    "source_row": "ei_journey_eae10e6efd4022d6"
+  },
+  {
+    "pattern_id": "ei_tufesa_mexicali_guasave_titanium_inbound_3c33710d77",
+    "operator": "ts_tufesa",
+    "origin": "Guasave",
+    "destination": "Mexicali",
+    "cities": [
+      "Guasave",
+      "Mexicali"
+    ],
+    "event_path": [
+      [
+        "Guasave",
+        "2026-11-16T20:05:00"
+      ],
+      [
+        "Mexicali",
+        "2026-11-17T12:50:00"
+      ]
+    ],
+    "source_row": "ei_journey_44692b1cdd97cd61"
+  },
+  {
+    "pattern_id": "ei_acn_mexicali_guasave_gran_clase_inbound_488fa13e82",
+    "operator": "ei_acn",
+    "origin": "Guasave",
+    "destination": "Mexicali",
+    "cities": [
+      "Guasave",
+      "Mexicali"
+    ],
+    "event_path": [
+      [
+        "Guasave",
+        "2026-11-16T22:15:00"
+      ],
+      [
+        "Mexicali",
+        "2026-11-17T13:50:00"
+      ]
+    ],
+    "source_row": "ei_journey_82085ed62dbfca68"
+  },
+  {
+    "pattern_id": "ei_tufesa_mexicali_guadalajara_plus_outbound_ece8e0291e",
+    "operator": "ts_tufesa",
+    "origin": "Mexicali",
+    "destination": "Guadalajara",
+    "cities": [
+      "Mexicali",
+      "Guadalajara"
+    ],
+    "event_path": [
+      [
+        "Mexicali",
+        "2026-11-07T08:15:00"
+      ],
+      [
+        "Guadalajara",
+        "2026-11-08T16:50:00"
+      ]
+    ],
+    "source_row": "ei_journey_91165ec9541b35e3"
+  },
+  {
+    "pattern_id": "ei_tufesa_mexicali_guadalajara_plus_outbound_755bd0e980",
+    "operator": "ts_tufesa",
+    "origin": "Mexicali",
+    "destination": "Guadalajara",
+    "cities": [
+      "Mexicali",
+      "Guadalajara"
+    ],
+    "event_path": [
+      [
+        "Mexicali",
+        "2026-11-07T07:45:00"
+      ],
+      [
+        "Guadalajara",
+        "2026-11-08T17:45:00"
+      ]
+    ],
+    "source_row": "ei_journey_7e704274c7f89c0f"
+  },
+  {
+    "pattern_id": "ei_tufesa_mexicali_guadalajara_plus_outbound_e0ea2d9c6f",
+    "operator": "ts_tufesa",
+    "origin": "Mexicali",
+    "destination": "Guadalajara",
+    "cities": [
+      "Mexicali",
+      "Guadalajara"
+    ],
+    "event_path": [
+      [
+        "Mexicali",
+        "2026-11-07T07:45:00"
+      ],
+      [
+        "Guadalajara",
+        "2026-11-08T16:50:00"
+      ]
+    ],
+    "source_row": "ei_journey_ce73a1d1de0492aa"
+  },
+  {
+    "pattern_id": "ei_tufesa_tijuana_culiacan_plus_inbound_87fa0d9964",
+    "operator": "ts_tufesa",
+    "origin": "Culiacán",
+    "destination": "Tijuana",
+    "cities": [
+      "Culiacán",
+      "Mexicali",
+      "Tijuana"
+    ],
+    "event_path": [
+      [
+        "Culiacán",
+        "2026-11-03T01:10:00"
+      ],
+      [
+        "Mexicali",
+        "2026-11-03T19:30:00"
+      ],
+      [
+        "Tijuana",
+        "2026-11-03T22:05:00"
+      ]
+    ],
+    "source_row": "ei_journey_0c2804ac4dd5ec5c"
+  },
+  {
+    "pattern_id": "ei_tufesa_tijuana_culiacan_titanium_inbound_87fa0d9964",
+    "operator": "ts_tufesa",
+    "origin": "Culiacán",
+    "destination": "Tijuana",
+    "cities": [
+      "Culiacán",
+      "Tijuana"
+    ],
+    "event_path": [
+      [
+        "Culiacán",
+        "2026-11-08T06:50:00"
+      ],
+      [
+        "Tijuana",
+        "2026-11-09T04:55:00"
+      ]
+    ],
+    "source_row": "ei_journey_a577ff65626e495a"
+  },
+  {
+    "pattern_id": "ei_tufesa_tijuana_culiacan_titanium_doble_piso_inbound_87fa0d9964",
+    "operator": "ts_tufesa",
+    "origin": "Culiacán",
+    "destination": "Tijuana",
+    "cities": [
+      "Culiacán",
+      "Tijuana"
+    ],
+    "event_path": [
+      [
+        "Culiacán",
+        "2026-11-08T13:35:00"
+      ],
+      [
+        "Tijuana",
+        "2026-11-09T12:00:00"
+      ]
+    ],
+    "source_row": "ei_journey_21e190a28b7d8eba"
+  },
+  {
+    "pattern_id": "ei_acn_tijuana_culiacan_gran_clase_inbound_aba361d526",
+    "operator": "ei_acn",
+    "origin": "Culiacán",
+    "destination": "Tijuana",
+    "cities": [
+      "Culiacán",
+      "Tijuana"
+    ],
+    "event_path": [
+      [
+        "Culiacán",
+        "2026-11-08T19:30:00"
+      ],
+      [
+        "Tijuana",
+        "2026-11-09T18:20:00"
+      ]
+    ],
+    "source_row": "ei_journey_98a0757ee7c73a8c"
+  },
+  {
+    "pattern_id": "ei_acn_tijuana_culiacan_gran_clase_inbound_b93e7c370a",
+    "operator": "ei_acn",
+    "origin": "Culiacán",
+    "destination": "Tijuana",
+    "cities": [
+      "Culiacán",
+      "Tijuana"
+    ],
+    "event_path": [
+      [
+        "Culiacán",
+        "2026-11-08T19:30:00"
+      ],
+      [
+        "Tijuana",
+        "2026-11-09T17:20:00"
+      ]
+    ],
+    "source_row": "ei_journey_ba6e8a8b58f8b808"
+  },
+  {
+    "pattern_id": "ei_tufesa_ensenada_mazatlan_plus_outbound_d73e61e993",
+    "operator": "ts_tufesa",
+    "origin": "Ensenada",
+    "destination": "Mazatlán",
+    "cities": [
+      "Ensenada",
+      "Mazatlán"
+    ],
+    "event_path": [
+      [
+        "Ensenada",
+        "2026-11-02T14:30:00"
+      ],
+      [
+        "Mazatlán",
+        "2026-11-03T19:40:00"
+      ]
+    ],
+    "source_row": "ei_journey_37a12f727f0441fd"
+  },
+  {
+    "pattern_id": "ei_acn_ensenada_mazatlan_gran_clase_outbound_81c08cc12e",
+    "operator": "ei_acn",
+    "origin": "Ensenada",
+    "destination": "Mazatlán",
+    "cities": [
+      "Ensenada",
+      "Mazatlán"
+    ],
+    "event_path": [
+      [
+        "Ensenada",
+        "2026-11-02T07:40:00"
+      ],
+      [
+        "Mazatlán",
+        "2026-11-03T12:10:00"
+      ]
+    ],
+    "source_row": "ei_journey_2228dfdc0857440a"
+  },
+  {
+    "pattern_id": "ei_tufesa_mexicali_tijuana_plus_inbound_ff142b9639",
+    "operator": "ts_tufesa",
+    "origin": "Tijuana",
+    "destination": "Mexicali",
+    "cities": [
+      "Tijuana",
+      "Mexicali"
+    ],
+    "event_path": [
+      [
+        "Tijuana",
+        "2026-11-09T05:00:00"
+      ],
+      [
+        "Mexicali",
+        "2026-11-09T07:45:00"
+      ]
+    ],
+    "source_row": "ei_journey_f1014eb0fe1777f5"
+  },
+  {
+    "pattern_id": "ei_tufesa_mexicali_tijuana_titanium_inbound_ff142b9639",
+    "operator": "ts_tufesa",
+    "origin": "Tijuana",
+    "destination": "Mexicali",
+    "cities": [
+      "Tijuana",
+      "Mexicali"
+    ],
+    "event_path": [
+      [
+        "Tijuana",
+        "2026-11-09T10:00:00"
+      ],
+      [
+        "Mexicali",
+        "2026-11-09T12:35:00"
+      ]
+    ],
+    "source_row": "ei_journey_49fcbc52b5c28618"
+  },
+  {
+    "pattern_id": "ei_tufesa_mexicali_tijuana_titanium_doble_piso_inbound_ff142b9639",
+    "operator": "ts_tufesa",
+    "origin": "Tijuana",
+    "destination": "Mexicali",
+    "cities": [
+      "Tijuana",
+      "Mexicali"
+    ],
+    "event_path": [
+      [
+        "Tijuana",
+        "2026-11-09T14:00:00"
+      ],
+      [
+        "Mexicali",
+        "2026-11-09T16:45:00"
+      ]
+    ],
+    "source_row": "ei_journey_ddbb0f8e8a788122"
+  },
+  {
+    "pattern_id": "ei_acn_mexicali_tijuana_gran_clase_inbound_baaf8341d0",
+    "operator": "ei_acn",
+    "origin": "Tijuana",
+    "destination": "Mexicali",
+    "cities": [
+      "Tijuana",
+      "Mexicali"
+    ],
+    "event_path": [
+      [
+        "Tijuana",
+        "2026-11-09T10:40:00"
+      ],
+      [
+        "Mexicali",
+        "2026-11-09T13:00:00"
+      ]
+    ],
+    "source_row": "ei_journey_f5548b2cdb8deee9"
+  },
+  {
+    "pattern_id": "ei_acn_mexicali_tijuana_gran_clase_inbound_97ccdad068",
+    "operator": "ei_acn",
+    "origin": "Tijuana",
+    "destination": "Mexicali",
+    "cities": [
+      "Tijuana",
+      "Mexicali"
+    ],
+    "event_path": [
+      [
+        "Tijuana",
+        "2026-11-09T10:40:00"
+      ],
+      [
+        "Mexicali",
+        "2026-11-09T13:30:00"
+      ]
+    ],
+    "source_row": "ei_journey_edb16fb86303bc46"
+  },
+  {
+    "pattern_id": "ei_acn_mexicali_tijuana_gran_clase_inbound_dd2e0ae769",
+    "operator": "ei_acn",
+    "origin": "Tijuana",
+    "destination": "Mexicali",
+    "cities": [
+      "Tijuana",
+      "Mexicali"
+    ],
+    "event_path": [
+      [
+        "Tijuana",
+        "2026-11-09T09:40:00"
+      ],
+      [
+        "Mexicali",
+        "2026-11-09T13:30:00"
+      ]
+    ],
+    "source_row": "ei_journey_f0acc73c00a3b4b7"
+  },
+  {
+    "pattern_id": "ei_acn_mexicali_tijuana_gran_clase_inbound_b789f13580",
+    "operator": "ei_acn",
+    "origin": "Tijuana",
+    "destination": "Mexicali",
+    "cities": [
+      "Tijuana",
+      "Mexicali"
+    ],
+    "event_path": [
+      [
+        "Tijuana",
+        "2026-11-09T09:40:00"
+      ],
+      [
+        "Mexicali",
+        "2026-11-09T13:00:00"
+      ]
+    ],
+    "source_row": "ei_journey_9ba3e1973a40dc98"
+  },
+  {
+    "pattern_id": "ei_tufesa_mexicali_tijuana_plus_inbound_c05548e9d4",
+    "operator": "ts_tufesa",
+    "origin": "Tijuana",
+    "destination": "Mexicali",
+    "cities": [
+      "Tijuana",
+      "Mexicali"
+    ],
+    "event_path": [
+      [
+        "Tijuana",
+        "2026-11-09T05:00:00"
+      ],
+      [
+        "Mexicali",
+        "2026-11-09T08:15:00"
+      ]
+    ],
+    "source_row": "ei_journey_ef8dcf6c4bc1c72c"
+  },
+  {
+    "pattern_id": "ei_tufesa_mexicali_tijuana_titanium_inbound_c05548e9d4",
+    "operator": "ts_tufesa",
+    "origin": "Tijuana",
+    "destination": "Mexicali",
+    "cities": [
+      "Tijuana",
+      "Mexicali"
+    ],
+    "event_path": [
+      [
+        "Tijuana",
+        "2026-11-09T10:00:00"
+      ],
+      [
+        "Mexicali",
+        "2026-11-09T13:15:00"
+      ]
+    ],
+    "source_row": "ei_journey_e87f004a9f93d370"
+  },
+  {
+    "pattern_id": "ei_tufesa_mexicali_tijuana_titanium_doble_piso_inbound_c05548e9d4",
+    "operator": "ts_tufesa",
+    "origin": "Tijuana",
+    "destination": "Mexicali",
+    "cities": [
+      "Tijuana",
+      "Mexicali"
+    ],
+    "event_path": [
+      [
+        "Tijuana",
+        "2026-11-09T14:00:00"
+      ],
+      [
+        "Mexicali",
+        "2026-11-09T17:20:00"
+      ]
+    ],
+    "source_row": "ei_journey_6cc0b3baaaabf783"
+  },
+  {
+    "pattern_id": "ei_tufesa_mexicali_hermosillo_titanium_doble_piso_inbound_a8f1b3209b",
+    "operator": "ts_tufesa",
+    "origin": "Hermosillo",
+    "destination": "Mexicali",
+    "cities": [
+      "Hermosillo",
+      "Mexicali"
+    ],
+    "event_path": [
+      [
+        "Hermosillo",
+        "2026-11-03T00:05:00"
+      ],
+      [
+        "Mexicali",
+        "2026-11-03T09:20:00"
+      ]
+    ],
+    "source_row": "ei_journey_cede2abc85c0f180"
+  },
+  {
+    "pattern_id": "ei_tufesa_mexicali_hermosillo_titanium_inbound_a8f1b3209b",
+    "operator": "ts_tufesa",
+    "origin": "Hermosillo",
+    "destination": "Mexicali",
+    "cities": [
+      "Hermosillo",
+      "Mexicali"
+    ],
+    "event_path": [
+      [
+        "Hermosillo",
+        "2026-11-03T01:00:00"
+      ],
+      [
+        "Mexicali",
+        "2026-11-03T10:25:00"
+      ]
+    ],
+    "source_row": "ei_journey_44bd3b3dd98c2851"
+  },
+  {
+    "pattern_id": "ei_tufesa_mexicali_hermosillo_plus_inbound_a8f1b3209b",
+    "operator": "ts_tufesa",
+    "origin": "Hermosillo",
+    "destination": "Mexicali",
+    "cities": [
+      "Hermosillo",
+      "Mexicali"
+    ],
+    "event_path": [
+      [
+        "Hermosillo",
+        "2026-11-03T02:35:00"
+      ],
+      [
+        "Mexicali",
+        "2026-11-03T11:50:00"
+      ]
+    ],
+    "source_row": "ei_journey_c5046ad979491e5c"
+  },
+  {
+    "pattern_id": "ei_tufesa_ensenada_tijuana_plus_inbound_32a22ea3d7",
+    "operator": "ts_tufesa",
+    "origin": "Tijuana",
+    "destination": "Ensenada",
+    "cities": [
+      "Tijuana",
+      "Ensenada"
+    ],
+    "event_path": [
+      [
+        "Tijuana",
+        "2026-11-09T09:05:00"
+      ],
+      [
+        "Ensenada",
+        "2026-11-09T10:55:00"
+      ]
+    ],
+    "source_row": "ei_journey_09ac06a48abae77b"
+  },
+  {
+    "pattern_id": "ei_acn_ensenada_culiacan_gran_clase_outbound_31c39130d2",
+    "operator": "ei_acn",
+    "origin": "Ensenada",
+    "destination": "Culiacán",
+    "cities": [
+      "Ensenada",
+      "Culiacán"
+    ],
+    "event_path": [
+      [
+        "Ensenada",
+        "2026-11-09T07:40:00"
+      ],
+      [
+        "Culiacán",
+        "2026-11-10T10:10:00"
+      ]
+    ],
+    "source_row": "ei_journey_936d1e3dcfc07250"
+  },
+  {
+    "pattern_id": "ei_tufesa_ensenada_culiacan_plus_outbound_ddf8c0e0ef",
+    "operator": "ts_tufesa",
+    "origin": "Ensenada",
+    "destination": "Culiacán",
+    "cities": [
+      "Ensenada",
+      "Tijuana",
+      "Mexicali",
+      "Culiacán"
+    ],
+    "event_path": [
+      [
+        "Ensenada",
+        "2026-11-16T14:30:00"
+      ],
+      [
+        "Tijuana",
+        "2026-11-16T16:55:00"
+      ],
+      [
+        "Mexicali",
+        "2026-11-16T20:10:00"
+      ],
+      [
+        "Culiacán",
+        "2026-11-17T17:15:00"
+      ]
+    ],
+    "source_row": "ei_journey_7000cf9d5cd97a46"
+  },
+  {
+    "pattern_id": "ei_tufesa_ensenada_culiacan_plus_inbound_6692fba0f7",
+    "operator": "ts_tufesa",
+    "origin": "Culiacán",
+    "destination": "Ensenada",
+    "cities": [
+      "Culiacán",
+      "Tijuana",
+      "Ensenada"
+    ],
+    "event_path": [
+      [
+        "Culiacán",
+        "2026-11-07T09:00:00"
+      ],
+      [
+        "Tijuana",
+        "2026-11-08T09:05:00"
+      ],
+      [
+        "Ensenada",
+        "2026-11-08T10:55:00"
+      ]
+    ],
+    "source_row": "ei_journey_8338a2f969b03401"
+  },
+  {
+    "pattern_id": "ei_tufesa_ensenada_tijuana_plus_outbound_33b44fbb39",
+    "operator": "ts_tufesa",
+    "origin": "Ensenada",
+    "destination": "Tijuana",
+    "cities": [
+      "Ensenada",
+      "Tijuana"
+    ],
+    "event_path": [
+      [
+        "Ensenada",
+        "2026-11-07T04:30:00"
+      ],
+      [
+        "Tijuana",
+        "2026-11-07T06:45:00"
+      ]
+    ],
+    "source_row": "ei_journey_4b6e5361ce79a742"
+  },
+  {
+    "pattern_id": "ei_tufesa_mexicali_guasave_plus_outbound_66ceafc259",
+    "operator": "ts_tufesa",
+    "origin": "Mexicali",
+    "destination": "Guasave",
+    "cities": [
+      "Mexicali",
+      "Guasave"
+    ],
+    "event_path": [
+      [
+        "Mexicali",
+        "2026-11-16T00:30:00"
+      ],
+      [
+        "Guasave",
+        "2026-11-16T18:25:00"
+      ]
+    ],
+    "source_row": "ei_journey_550fdbfdc7466e04"
+  },
+  {
+    "pattern_id": "ei_tufesa_mexicali_guasave_titanium_outbound_66ceafc259",
+    "operator": "ts_tufesa",
+    "origin": "Mexicali",
+    "destination": "Guasave",
+    "cities": [
+      "Mexicali",
+      "Guasave"
+    ],
+    "event_path": [
+      [
+        "Mexicali",
+        "2026-11-16T13:15:00"
+      ],
+      [
+        "Guasave",
+        "2026-11-17T06:50:00"
+      ]
+    ],
+    "source_row": "ei_journey_71fb6f01ab6aa591"
+  },
+  {
+    "pattern_id": "ei_tufesa_mexicali_guasave_titanium_doble_piso_outbound_66ceafc259",
+    "operator": "ts_tufesa",
+    "origin": "Mexicali",
+    "destination": "Guasave",
+    "cities": [
+      "Mexicali",
+      "Guasave"
+    ],
+    "event_path": [
+      [
+        "Mexicali",
+        "2026-11-16T17:20:00"
+      ],
+      [
+        "Guasave",
+        "2026-11-17T12:10:00"
+      ]
+    ],
+    "source_row": "ei_journey_71dd5f46ac6e6fcf"
+  },
+  {
+    "pattern_id": "ei_acn_mexicali_guasave_gran_clase_outbound_adbd42bef3",
+    "operator": "ei_acn",
+    "origin": "Mexicali",
+    "destination": "Guasave",
+    "cities": [
+      "Mexicali",
+      "Guasave"
+    ],
+    "event_path": [
+      [
+        "Mexicali",
+        "2026-11-16T13:00:00"
+      ],
+      [
+        "Guasave",
+        "2026-11-17T07:10:00"
+      ]
+    ],
+    "source_row": "ei_journey_89bc7c3f7c88f2cd"
+  },
+  {
+    "pattern_id": "ei_acn_mexicali_guasave_gran_clase_outbound_5a9f05b4c6",
+    "operator": "ei_acn",
+    "origin": "Mexicali",
+    "destination": "Guasave",
+    "cities": [
+      "Mexicali",
+      "Guasave"
+    ],
+    "event_path": [
+      [
+        "Mexicali",
+        "2026-11-16T13:30:00"
+      ],
+      [
+        "Guasave",
+        "2026-11-17T07:10:00"
+      ]
+    ],
+    "source_row": "ei_journey_efa3bcf2e4af0235"
+  },
+  {
+    "pattern_id": "ei_tufesa_mexicali_guasave_plus_outbound_0b1eb8be41",
+    "operator": "ts_tufesa",
+    "origin": "Mexicali",
+    "destination": "Guasave",
+    "cities": [
+      "Mexicali",
+      "Guasave"
+    ],
+    "event_path": [
+      [
+        "Mexicali",
+        "2026-11-16T00:05:00"
+      ],
+      [
+        "Guasave",
+        "2026-11-16T18:25:00"
+      ]
+    ],
+    "source_row": "ei_journey_52760ca38457ec51"
+  },
+  {
+    "pattern_id": "ei_tufesa_mexicali_guasave_titanium_outbound_0b1eb8be41",
+    "operator": "ts_tufesa",
+    "origin": "Mexicali",
+    "destination": "Guasave",
+    "cities": [
+      "Mexicali",
+      "Guasave"
+    ],
+    "event_path": [
+      [
+        "Mexicali",
+        "2026-11-16T12:35:00"
+      ],
+      [
+        "Guasave",
+        "2026-11-17T06:50:00"
+      ]
+    ],
+    "source_row": "ei_journey_5726a9e6a32c01b0"
+  },
+  {
+    "pattern_id": "ei_tufesa_mexicali_guasave_titanium_doble_piso_outbound_0b1eb8be41",
+    "operator": "ts_tufesa",
+    "origin": "Mexicali",
+    "destination": "Guasave",
+    "cities": [
+      "Mexicali",
+      "Guasave"
+    ],
+    "event_path": [
+      [
+        "Mexicali",
+        "2026-11-16T16:45:00"
+      ],
+      [
+        "Guasave",
+        "2026-11-17T12:10:00"
+      ]
+    ],
+    "source_row": "ei_journey_69bd537ed8f7b570"
+  },
+  {
+    "pattern_id": "ei_tufesa_tijuana_guadalajara_plus_inbound_100f8b5009",
+    "operator": "ts_tufesa",
+    "origin": "Guadalajara",
+    "destination": "Tijuana",
+    "cities": [
+      "Guadalajara",
+      "Mexicali",
+      "Tijuana"
+    ],
+    "event_path": [
+      [
+        "Guadalajara",
+        "2026-11-08T16:30:00"
+      ],
+      [
+        "Mexicali",
+        "2026-11-09T19:05:00"
+      ],
+      [
+        "Tijuana",
+        "2026-11-09T22:05:00"
+      ]
+    ],
+    "source_row": "ei_journey_32d94fdbacda1eb1"
+  },
+  {
+    "pattern_id": "ei_tufesa_tijuana_guadalajara_titanium_inbound_100f8b5009",
+    "operator": "ts_tufesa",
+    "origin": "Guadalajara",
+    "destination": "Tijuana",
+    "cities": [
+      "Guadalajara",
+      "Mexicali",
+      "Tijuana"
+    ],
+    "event_path": [
+      [
+        "Guadalajara",
+        "2026-11-07T23:00:00"
+      ],
+      [
+        "Mexicali",
+        "2026-11-09T02:15:00"
+      ],
+      [
+        "Tijuana",
+        "2026-11-09T04:55:00"
+      ]
+    ],
+    "source_row": "ei_journey_4987b90bc705919c"
+  },
+  {
+    "pattern_id": "ei_tufesa_tijuana_guadalajara_plus_inbound_33aae7053c",
+    "operator": "ts_tufesa",
+    "origin": "Guadalajara",
+    "destination": "Tijuana",
+    "cities": [
+      "Guadalajara",
+      "Mexicali",
+      "Tijuana"
+    ],
+    "event_path": [
+      [
+        "Guadalajara",
+        "2026-11-08T09:00:00"
+      ],
+      [
+        "Mexicali",
+        "2026-11-09T14:30:00"
+      ],
+      [
+        "Tijuana",
+        "2026-11-09T18:05:00"
+      ]
+    ],
+    "source_row": "ei_journey_0879d3e7db7d4dd1"
+  },
+  {
+    "pattern_id": "ei_tufesa_tijuana_guadalajara_titanium_inbound_33aae7053c",
+    "operator": "ts_tufesa",
+    "origin": "Guadalajara",
+    "destination": "Tijuana",
+    "cities": [
+      "Guadalajara",
+      "Mexicali",
+      "Tijuana"
+    ],
+    "event_path": [
+      [
+        "Guadalajara",
+        "2026-11-07T22:00:00"
+      ],
+      [
+        "Mexicali",
+        "2026-11-09T01:45:00"
+      ],
+      [
+        "Tijuana",
+        "2026-11-09T04:55:00"
+      ]
+    ],
+    "source_row": "ei_journey_0eed78a51b74c87f"
+  },
+  {
+    "pattern_id": "ts_tufesa_reported_tijuana_slrc_titanium_inbound_fe7b290541",
+    "operator": "ts_tufesa",
+    "origin": "San Luis Río Colorado",
+    "destination": "Tijuana",
+    "cities": [
+      "San Luis Río Colorado",
+      "Mexicali",
+      "Tijuana"
+    ],
+    "event_path": [
+      [
+        "San Luis Río Colorado",
+        "2026-11-07T01:40:00"
+      ],
+      [
+        "Mexicali",
+        "2026-11-07T01:45:00"
+      ],
+      [
+        "Tijuana",
+        "2026-11-07T04:55:00"
+      ]
+    ],
+    "source_row": "ei_journey_0c9a30bfe6ecd113"
+  },
+  {
+    "pattern_id": "ts_tufesa_reported_tijuana_slrc_plus_inbound_fe7b290541",
+    "operator": "ts_tufesa",
+    "origin": "San Luis Río Colorado",
+    "destination": "Tijuana",
+    "cities": [
+      "San Luis Río Colorado",
+      "Mexicali",
+      "Tijuana"
+    ],
+    "event_path": [
+      [
+        "San Luis Río Colorado",
+        "2026-11-07T03:40:00"
+      ],
+      [
+        "Mexicali",
+        "2026-11-07T03:45:00"
+      ],
+      [
+        "Tijuana",
+        "2026-11-07T06:45:00"
+      ]
+    ],
+    "source_row": "ei_journey_7e3f88554520ec53"
+  },
+  {
+    "pattern_id": "ts_tufesa_reported_tijuana_slrc_titanium_doble_piso_inbound_fe7b290541",
+    "operator": "ts_tufesa",
+    "origin": "San Luis Río Colorado",
+    "destination": "Tijuana",
+    "cities": [
+      "San Luis Río Colorado",
+      "Mexicali",
+      "Tijuana"
+    ],
+    "event_path": [
+      [
+        "San Luis Río Colorado",
+        "2026-11-07T06:50:00"
+      ],
+      [
+        "Mexicali",
+        "2026-11-07T07:50:00"
+      ],
+      [
+        "Tijuana",
+        "2026-11-07T10:35:00"
+      ]
+    ],
+    "source_row": "ei_journey_7e311dc8df8406a9"
+  },
+  {
+    "pattern_id": "ei_acn_tijuana_los_mochis_gran_clase_inbound_48bd24d707",
+    "operator": "ei_acn",
+    "origin": "Los Mochis",
+    "destination": "Tijuana",
+    "cities": [
+      "Los Mochis",
+      "Tijuana"
+    ],
+    "event_path": [
+      [
+        "Los Mochis",
+        "2026-11-02T23:20:00"
+      ],
+      [
+        "Tijuana",
+        "2026-11-03T17:20:00"
+      ]
+    ],
+    "source_row": "ei_journey_4dd24ceb16a6d891"
+  },
+  {
+    "pattern_id": "ei_acn_tijuana_los_mochis_gran_clase_inbound_a600b1ba23",
+    "operator": "ei_acn",
+    "origin": "Los Mochis",
+    "destination": "Tijuana",
+    "cities": [
+      "Los Mochis",
+      "Tijuana"
+    ],
+    "event_path": [
+      [
+        "Los Mochis",
+        "2026-11-02T23:20:00"
+      ],
+      [
+        "Tijuana",
+        "2026-11-03T18:20:00"
+      ]
+    ],
+    "source_row": "ei_journey_4bdcd80af9e062b3"
+  },
+  {
+    "pattern_id": "ei_tufesa_tijuana_los_mochis_plus_inbound_a8c011620e",
+    "operator": "ts_tufesa",
+    "origin": "Los Mochis",
+    "destination": "Tijuana",
+    "cities": [
+      "Los Mochis",
+      "Mexicali",
+      "Tijuana"
+    ],
+    "event_path": [
+      [
+        "Los Mochis",
+        "2026-11-02T01:05:00"
+      ],
+      [
+        "Mexicali",
+        "2026-11-02T16:50:00"
+      ],
+      [
+        "Tijuana",
+        "2026-11-02T19:30:00"
+      ]
+    ],
+    "source_row": "ei_journey_38d845e5e531f082"
+  },
+  {
+    "pattern_id": "ei_tufesa_tijuana_los_mochis_titanium_inbound_a8c011620e",
+    "operator": "ts_tufesa",
+    "origin": "Los Mochis",
+    "destination": "Tijuana",
+    "cities": [
+      "Los Mochis",
+      "Mexicali",
+      "Tijuana"
+    ],
+    "event_path": [
+      [
+        "Los Mochis",
+        "2026-11-02T10:05:00"
+      ],
+      [
+        "Mexicali",
+        "2026-11-03T02:15:00"
+      ],
+      [
+        "Tijuana",
+        "2026-11-03T04:55:00"
+      ]
+    ],
+    "source_row": "ei_journey_7f280aafdb019281"
+  },
+  {
+    "pattern_id": "ei_tufesa_tijuana_los_mochis_titanium_doble_piso_inbound_a8c011620e",
+    "operator": "ts_tufesa",
+    "origin": "Los Mochis",
+    "destination": "Tijuana",
+    "cities": [
+      "Los Mochis",
+      "Mexicali",
+      "Tijuana"
+    ],
+    "event_path": [
+      [
+        "Los Mochis",
+        "2026-11-02T17:00:00"
+      ],
+      [
+        "Mexicali",
+        "2026-11-03T09:20:00"
+      ],
+      [
+        "Tijuana",
+        "2026-11-03T12:00:00"
+      ]
+    ],
+    "source_row": "ei_journey_95b96e8d12c012db"
+  },
+  {
+    "pattern_id": "ei_tufesa_tijuana_guadalajara_plus_outbound_eeda93b599",
+    "operator": "ts_tufesa",
+    "origin": "Tijuana",
+    "destination": "Guadalajara",
+    "cities": [
+      "Tijuana",
+      "Mexicali",
+      "Guadalajara"
+    ],
+    "event_path": [
+      [
+        "Tijuana",
+        "2026-11-02T05:00:00"
+      ],
+      [
+        "Mexicali",
+        "2026-11-02T08:15:00"
+      ],
+      [
+        "Guadalajara",
+        "2026-11-03T16:50:00"
+      ]
+    ],
+    "source_row": "ei_journey_d9beef2c141572b4"
+  },
+  {
+    "pattern_id": "ei_tufesa_tijuana_guadalajara_plus_outbound_5552d0f4ca",
+    "operator": "ts_tufesa",
+    "origin": "Tijuana",
+    "destination": "Guadalajara",
+    "cities": [
+      "Tijuana",
+      "Mexicali",
+      "Guadalajara"
+    ],
+    "event_path": [
+      [
+        "Tijuana",
+        "2026-11-02T05:00:00"
+      ],
+      [
+        "Mexicali",
+        "2026-11-02T08:15:00"
+      ],
+      [
+        "Guadalajara",
+        "2026-11-03T17:45:00"
+      ]
+    ],
+    "source_row": "ei_journey_0b9afb239b45f2dd"
+  },
+  {
+    "pattern_id": "ei_tufesa_mexicali_culiacan_plus_inbound_1f4d3815c0",
+    "operator": "ts_tufesa",
+    "origin": "Culiacán",
+    "destination": "Mexicali",
+    "cities": [
+      "Culiacán",
+      "Mexicali"
+    ],
+    "event_path": [
+      [
+        "Culiacán",
+        "2026-11-16T01:10:00"
+      ],
+      [
+        "Mexicali",
+        "2026-11-16T19:05:00"
+      ]
+    ],
+    "source_row": "ei_journey_a6045fa7f82e6c30"
+  },
+  {
+    "pattern_id": "ei_tufesa_mexicali_culiacan_titanium_inbound_1f4d3815c0",
+    "operator": "ts_tufesa",
+    "origin": "Culiacán",
+    "destination": "Mexicali",
+    "cities": [
+      "Culiacán",
+      "Mexicali"
+    ],
+    "event_path": [
+      [
+        "Culiacán",
+        "2026-11-16T06:50:00"
+      ],
+      [
+        "Mexicali",
+        "2026-11-17T01:45:00"
+      ]
+    ],
+    "source_row": "ei_journey_3d2dac4758cb289f"
+  },
+  {
+    "pattern_id": "ei_tufesa_mexicali_culiacan_titanium_doble_piso_inbound_1f4d3815c0",
+    "operator": "ts_tufesa",
+    "origin": "Culiacán",
+    "destination": "Mexicali",
+    "cities": [
+      "Culiacán",
+      "Mexicali"
+    ],
+    "event_path": [
+      [
+        "Culiacán",
+        "2026-11-16T13:35:00"
+      ],
+      [
+        "Mexicali",
+        "2026-11-17T08:50:00"
+      ]
+    ],
+    "source_row": "ei_journey_c7df8feea42cb2f8"
+  },
+  {
+    "pattern_id": "ei_acn_mexicali_culiacan_gran_clase_inbound_00c2e1db1e",
+    "operator": "ei_acn",
+    "origin": "Culiacán",
+    "destination": "Mexicali",
+    "cities": [
+      "Culiacán",
+      "Mexicali"
+    ],
+    "event_path": [
+      [
+        "Culiacán",
+        "2026-11-16T19:30:00"
+      ],
+      [
+        "Mexicali",
+        "2026-11-17T13:50:00"
+      ]
+    ],
+    "source_row": "ei_journey_5ea718e3aa5789a1"
+  },
+  {
+    "pattern_id": "ei_tufesa_mexicali_hermosillo_plus_outbound_32b534e4f7",
+    "operator": "ts_tufesa",
+    "origin": "Mexicali",
+    "destination": "Hermosillo",
+    "cities": [
+      "Mexicali",
+      "Hermosillo"
+    ],
+    "event_path": [
+      [
+        "Mexicali",
+        "2026-11-16T00:05:00"
+      ],
+      [
+        "Hermosillo",
+        "2026-11-16T10:40:00"
+      ]
+    ],
+    "source_row": "ei_journey_b9fef1b1715c8707"
+  },
+  {
+    "pattern_id": "ei_tufesa_mexicali_hermosillo_titanium_outbound_32b534e4f7",
+    "operator": "ts_tufesa",
+    "origin": "Mexicali",
+    "destination": "Hermosillo",
+    "cities": [
+      "Mexicali",
+      "Hermosillo"
+    ],
+    "event_path": [
+      [
+        "Mexicali",
+        "2026-11-16T12:35:00"
+      ],
+      [
+        "Hermosillo",
+        "2026-11-16T23:25:00"
+      ]
+    ],
+    "source_row": "ei_journey_4107117db20b8c1d"
+  },
+  {
+    "pattern_id": "ei_tufesa_mexicali_hermosillo_titanium_doble_piso_outbound_32b534e4f7",
+    "operator": "ts_tufesa",
+    "origin": "Mexicali",
+    "destination": "Hermosillo",
+    "cities": [
+      "Mexicali",
+      "Hermosillo"
+    ],
+    "event_path": [
+      [
+        "Mexicali",
+        "2026-11-16T16:45:00"
+      ],
+      [
+        "Hermosillo",
+        "2026-11-17T03:55:00"
+      ]
+    ],
+    "source_row": "ei_journey_1cb5e319e280c4c0"
+  },
+  {
+    "pattern_id": "ei_acn_ensenada_culiacan_gran_clase_inbound_9babf418b1",
+    "operator": "ei_acn",
+    "origin": "Culiacán",
+    "destination": "Ensenada",
+    "cities": [
+      "Culiacán",
+      "Ensenada"
+    ],
+    "event_path": [
+      [
+        "Culiacán",
+        "2026-11-08T19:30:00"
+      ],
+      [
+        "Ensenada",
+        "2026-11-09T20:20:00"
+      ]
+    ],
+    "source_row": "ei_journey_c2c5bd121261b5f9"
+  },
+  {
+    "pattern_id": "ei_tufesa_mexicali_culiacan_plus_outbound_3ecd7d0524",
+    "operator": "ts_tufesa",
+    "origin": "Mexicali",
+    "destination": "Culiacán",
+    "cities": [
+      "Mexicali",
+      "Culiacán"
+    ],
+    "event_path": [
+      [
+        "Mexicali",
+        "2026-11-03T00:30:00"
+      ],
+      [
+        "Culiacán",
+        "2026-11-03T20:50:00"
+      ]
+    ],
+    "source_row": "ei_journey_a303c464b28fd5dc"
+  },
+  {
+    "pattern_id": "ei_tufesa_mexicali_culiacan_titanium_outbound_3ecd7d0524",
+    "operator": "ts_tufesa",
+    "origin": "Mexicali",
+    "destination": "Culiacán",
+    "cities": [
+      "Mexicali",
+      "Culiacán"
+    ],
+    "event_path": [
+      [
+        "Mexicali",
+        "2026-11-03T13:15:00"
+      ],
+      [
+        "Culiacán",
+        "2026-11-04T08:45:00"
+      ]
+    ],
+    "source_row": "ei_journey_2c0b5e06cd8c6363"
+  },
+  {
+    "pattern_id": "ei_tufesa_mexicali_culiacan_titanium_doble_piso_outbound_3ecd7d0524",
+    "operator": "ts_tufesa",
+    "origin": "Mexicali",
+    "destination": "Culiacán",
+    "cities": [
+      "Mexicali",
+      "Culiacán"
+    ],
+    "event_path": [
+      [
+        "Mexicali",
+        "2026-11-03T17:20:00"
+      ],
+      [
+        "Culiacán",
+        "2026-11-04T14:20:00"
+      ]
+    ],
+    "source_row": "ei_journey_866a50c71369773c"
+  },
+  {
+    "pattern_id": "ei_tufesa_mexicali_culiacan_plus_outbound_1a02b983dc",
+    "operator": "ts_tufesa",
+    "origin": "Mexicali",
+    "destination": "Culiacán",
+    "cities": [
+      "Mexicali",
+      "Culiacán"
+    ],
+    "event_path": [
+      [
+        "Mexicali",
+        "2026-11-03T00:05:00"
+      ],
+      [
+        "Culiacán",
+        "2026-11-03T20:50:00"
+      ]
+    ],
+    "source_row": "ei_journey_c5fd126516f5ade5"
+  },
+  {
+    "pattern_id": "ei_tufesa_mexicali_culiacan_titanium_outbound_1a02b983dc",
+    "operator": "ts_tufesa",
+    "origin": "Mexicali",
+    "destination": "Culiacán",
+    "cities": [
+      "Mexicali",
+      "Culiacán"
+    ],
+    "event_path": [
+      [
+        "Mexicali",
+        "2026-11-03T12:35:00"
+      ],
+      [
+        "Culiacán",
+        "2026-11-04T08:45:00"
+      ]
+    ],
+    "source_row": "ei_journey_ff5535098d9c885b"
+  },
+  {
+    "pattern_id": "ei_tufesa_mexicali_culiacan_titanium_doble_piso_outbound_1a02b983dc",
+    "operator": "ts_tufesa",
+    "origin": "Mexicali",
+    "destination": "Culiacán",
+    "cities": [
+      "Mexicali",
+      "Culiacán"
+    ],
+    "event_path": [
+      [
+        "Mexicali",
+        "2026-11-03T16:45:00"
+      ],
+      [
+        "Culiacán",
+        "2026-11-04T14:20:00"
+      ]
+    ],
+    "source_row": "ei_journey_57e4478599815d3b"
+  },
+  {
+    "pattern_id": "ei_acn_mexicali_culiacan_gran_clase_outbound_846f140e21",
+    "operator": "ei_acn",
+    "origin": "Mexicali",
+    "destination": "Culiacán",
+    "cities": [
+      "Mexicali",
+      "Culiacán"
+    ],
+    "event_path": [
+      [
+        "Mexicali",
+        "2026-11-03T13:30:00"
+      ],
+      [
+        "Culiacán",
+        "2026-11-04T10:10:00"
+      ]
+    ],
+    "source_row": "ei_journey_2bbbd9623475159b"
+  },
+  {
+    "pattern_id": "ei_acn_mexicali_culiacan_gran_clase_outbound_4ccc1cbd5e",
+    "operator": "ei_acn",
+    "origin": "Mexicali",
+    "destination": "Culiacán",
+    "cities": [
+      "Mexicali",
+      "Culiacán"
+    ],
+    "event_path": [
+      [
+        "Mexicali",
+        "2026-11-03T13:00:00"
+      ],
+      [
+        "Culiacán",
+        "2026-11-04T10:10:00"
+      ]
+    ],
+    "source_row": "ei_journey_d37e411c61425cbc"
+  },
+  {
+    "pattern_id": "ei_tufesa_mexicali_culiacan_plus_inbound_7c352121ef",
+    "operator": "ts_tufesa",
+    "origin": "Culiacán",
+    "destination": "Mexicali",
+    "cities": [
+      "Culiacán",
+      "Mexicali"
+    ],
+    "event_path": [
+      [
+        "Culiacán",
+        "2026-11-03T01:10:00"
+      ],
+      [
+        "Mexicali",
+        "2026-11-03T19:30:00"
+      ]
+    ],
+    "source_row": "ei_journey_aaf966f66fa0d559"
+  },
+  {
+    "pattern_id": "ei_tufesa_mexicali_culiacan_titanium_inbound_7c352121ef",
+    "operator": "ts_tufesa",
+    "origin": "Culiacán",
+    "destination": "Mexicali",
+    "cities": [
+      "Culiacán",
+      "Mexicali"
+    ],
+    "event_path": [
+      [
+        "Culiacán",
+        "2026-11-03T06:50:00"
+      ],
+      [
+        "Mexicali",
+        "2026-11-04T02:15:00"
+      ]
+    ],
+    "source_row": "ei_journey_ea64d1319aab3428"
+  },
+  {
+    "pattern_id": "ei_tufesa_mexicali_culiacan_titanium_doble_piso_inbound_7c352121ef",
+    "operator": "ts_tufesa",
+    "origin": "Culiacán",
+    "destination": "Mexicali",
+    "cities": [
+      "Culiacán",
+      "Mexicali"
+    ],
+    "event_path": [
+      [
+        "Culiacán",
+        "2026-11-03T13:35:00"
+      ],
+      [
+        "Mexicali",
+        "2026-11-04T09:20:00"
+      ]
+    ],
+    "source_row": "ei_journey_123c3a7762acaa3c"
+  }
+]

@@ -1,0 +1,58 @@
+[
+  {
+    "stop_id": "ei_cb_stop_tufesa_2fbd926ef31872ac",
+    "status": "unique_provider_event_terminal_match",
+    "related_terminal_id": "ei_terminal_t_guadalajara_c2c2f090_bbc6_4720_bfe7_32061e346526",
+    "matched_offers": 30,
+    "lon": -103.2889375,
+    "lat": 20.6266875
+  },
+  {
+    "stop_id": "ei_cb_stop_tufesa_11fc27cfe37cb485",
+    "status": "unique_provider_event_terminal_match",
+    "related_terminal_id": "ei_terminal_t_san_luis_rio_colorado_rio_colorado_tufesa",
+    "matched_offers": 184,
+    "lon": -114.7761098227844,
+    "lat": 32.48233834432143
+  },
+  {
+    "stop_id": "ei_cb_stop_c3483e4df9da0dbe",
+    "status": "unique_provider_event_terminal_match",
+    "related_terminal_id": "ei_terminal_t_hermosillo_hermosillo",
+    "matched_offers": 73,
+    "lon": -110.9346339,
+    "lat": 29.0784012
+  },
+  {
+    "stop_id": "ei_cb_stop_d791a8f0db4776bc",
+    "status": "named_formal_terminal_match",
+    "source_feature": "https://www.openstreetmap.org/way/32455081",
+    "basis": "Exact marketed Central del Norte facility name, independently mapped formal terminal.",
+    "lon": -99.13926797468173,
+    "lat": 19.47932765
+  },
+  {
+    "stop_id": "ei_cb_stop_e2aa9ffc428e14d3",
+    "status": "named_formal_terminal_match",
+    "source_feature": "https://www.openstreetmap.org/way/288991063",
+    "basis": "GEB public origin catalog code0540 explicitly names Hermosillo Central de Autobuses; mapped formal terminal.",
+    "lon": -110.92972614572938,
+    "lat": 29.077774050000002
+  },
+  {
+    "stop_id": "ei_cb_stop_geb_1a31bd25486ae05f",
+    "status": "named_formal_terminal_match",
+    "source_feature": "https://www.openstreetmap.org/node/2420832336",
+    "basis": "GEB public origin catalog code1069 explicitly names San Luis Rio Colorado Central de Autobuses; mapped terminal on Juárez. TUFESA branch is kept separate.",
+    "lon": -114.7783414,
+    "lat": 32.4803434
+  },
+  {
+    "stop_id": "ei_cb_stop_geb_2b615c967fd01dcd",
+    "status": "named_formal_terminal_match",
+    "source_feature": "https://www.openstreetmap.org/way/149698980",
+    "basis": "GEB public origin catalog code0048 names Guadalajara Central de Autobuses. The formal Nueva Central is used as a facility reference; precise module/bay remains unknown.",
+    "lon": -103.28551981000282,
+    "lat": 20.619201500000003
+  }
+]

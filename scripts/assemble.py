@@ -61,9 +61,11 @@ def assemble():
     # Missing targets and conflicting new IDs fail rather than silently replacing
     # evidence. Arrays in a patch are intentional replacements; omitted fields
     # retain their previous values, and explicit null clears a field.
-    for part in ["expansion_core","expansion_tijuana","expansion_intercity","expansion_south"]:
-        path=ROOT/"research"/part/"bundle.json"
-        if not path.exists():path=ROOT/"research/checkpoints"/part/"bundle.json"
+    batches=[(part,"bundle.json") for part in ["expansion_core","expansion_tijuana","expansion_intercity","expansion_south"]]+[("expansion_south","alignment_updates.json")]
+    for part,filename in batches:
+        batch_id=part+("_alignment" if filename=="alignment_updates.json" else "")
+        path=ROOT/"research"/part/filename
+        if not path.exists():path=ROOT/"research/checkpoints"/part/filename
         if not path.exists():continue
         bundle=json.loads(path.read_text())
         for key,rows in bundle.items():
@@ -79,14 +81,14 @@ def assemble():
             table=KEYS.get(key,key)
             if table not in data:raise ValueError(f"Unknown revision table: {table}")
             index={r["id"]:r for r in data[table]}
-            for patch in patches:
+            for revision_index,patch in enumerate(patches,1):
                 rid=patch["id"]
                 if rid not in index:raise ValueError(f"Revision target missing in {table}: {rid}")
                 previous=dict(index[rid])
                 index[rid].update(patch)
                 index[rid].setdefault("revision_bundles",[]).append(part)
                 changed=[k for k in patch if previous.get(k)!=patch[k]]
-                data["research_revisions"].append(dict(id=f"revision_{part}_{table}_{rid}",entity_type=table,entity_id=rid,research_bundle=part,changed_fields=changed,previous_record_sha256=hashlib.sha256(json.dumps(previous,sort_keys=True).encode()).hexdigest(),notes="Original record remains in the immutable source checkpoint; patch is supplied with the expansion checkpoint."))
+                data["research_revisions"].append(dict(id=f"revision_{batch_id}_{table}_{rid}_{revision_index}",entity_type=table,entity_id=rid,research_bundle=part,changed_fields=changed,previous_record_sha256=hashlib.sha256(json.dumps(previous,sort_keys=True).encode()).hexdigest(),notes="Original record remains in the immutable source checkpoint; patch is supplied with the expansion checkpoint."))
     # Source catalog + primary publication are evidence for the same route, not
     # extra families. Alias mapping is recorded in a separate reconciliation table.
     aliases={}
@@ -177,7 +179,7 @@ def assemble():
             if not row["source_ids"] and row.get("pattern_id") in pindex:row["source_ids"]=pindex[row["pattern_id"]].get("source_ids",[])
             if row["source_ids"]:
                 data["field_evidence"].append(dict(id="assembled_evidence_"+table+"_"+row["id"],entity_type=table,entity_id=row["id"],field_group="non-null source-derived attributes; interpretation and confidence retained on row",source_ids=row["source_ids"],evidence_type=row.get("evidence_type","published_source"),locator=row.get("source_feature_id",row.get("source_route_id",row.get("source_id"))),interpretation=row.get("notes"),retrieved_at="2026-11-01"))
-    data["metadata"]={"title":"Baja California passenger transport evidence inventory","cutoff":"2026-11-01","cutoff_timezone":"America/Los_Angeles","window_start":"2026-11-01","window_end":"2026-11-28","seasonal_horizon_end":"2027-11-01","exhaustive":False,"version":"2026.11.02-research.2","revision_date":"2026-11-02","observed_operations":False,"limitations":"Public-source research inventory; current operating roster and complete28-day timetables not established. See coverage/gaps; no blanket open-data license.","null_convention":"JSON null / blank CSV means unknown or not supplied; not zero. Empty arrays mean no linked records discovered, not proven no service.","route_aliases":aliases}
+    data["metadata"]={"title":"Baja California passenger transport evidence inventory","cutoff":"2026-11-02","initial_research_cutoff":"2026-11-01","service_window_basis":"Original commissioned audit window retained during expanded revision","cutoff_timezone":"America/Los_Angeles","window_start":"2026-11-01","window_end":"2026-11-28","seasonal_horizon_end":"2027-11-01","exhaustive":False,"version":"2026.11.02-research.2","revision_date":"2026-11-02","observed_operations":False,"limitations":"Public-source research inventory; current operating roster and complete28-day timetables not established. See coverage/gaps; no blanket open-data license.","null_convention":"JSON null / blank CSV means unknown or not supplied; not zero. Empty arrays mean no linked records discovered, not proven no service.","route_aliases":aliases}
     (ROOT/"data").mkdir(exist_ok=True)
     target=ROOT/"data/canonical.json"
     target.write_text(json.dumps(data,ensure_ascii=False,indent=2),encoding="utf-8")

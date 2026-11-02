@@ -1,0 +1,296 @@
+{
+  "checked_at": "2026-11-02",
+  "method": "WGS84points/linesprojectedEPSG32611; exactsourcevectorpatternsandlinkedlocatedstopswithinBajaBbox; >100mflagsforreview,notautomaticdataerror",
+  "association_count": 1680,
+  "within30m": 1602,
+  "within100m": 1661,
+  "flags": [
+    {
+      "pattern_id": "core_comunder_41_nocturno",
+      "route_id": "core_comunder_41",
+      "route_name": "Ruta 702: ENSENADA VESPERTINA/NOCTURNA",
+      "stop_id": "core_comunder_stop_a0d0cc3926f7d1b",
+      "stop_name": "TECNOLOGICO DE ENSENADA",
+      "municipalities": [
+        "Ensenada"
+      ],
+      "distance_m": 378.45,
+      "source_ids": [
+        "core_comunder_json"
+      ],
+      "quality_flag": null
+    },
+    {
+      "pattern_id": "tj_tbdncen_catalog_pattern",
+      "route_id": "tj_tbdncen",
+      "route_name": "El Centro - Natura",
+      "stop_id": "pasajero_stop_968",
+      "stop_name": "Base Centro (Natura) - Blanco franja Dorada y Negra",
+      "municipalities": [
+        "Tijuana"
+      ],
+      "distance_m": 348.49,
+      "source_ids": [
+        "src_pasajero_tbdncen"
+      ],
+      "quality_flag": null
+    },
+    {
+      "pattern_id": "core_comunder_36_matutino",
+      "route_id": "core_comunder_36",
+      "route_name": "RUTA 123 VALLE DE PUEBLA - UABC CENTRAL",
+      "stop_id": "core_comunder_stop_61b5b1246c0ba10",
+      "stop_name": "PLAZA NUEVO MEXICALI",
+      "municipalities": [
+        "Mexicali"
+      ],
+      "distance_m": 166.3,
+      "source_ids": [
+        "core_comunder_json"
+      ],
+      "quality_flag": null
+    },
+    {
+      "pattern_id": "mg_route_rutas_taxi26_14_published",
+      "route_id": "mg_route_rutas_taxi26_14",
+      "route_name": "Ruta 19 San Miguel - Colosio - Av. Jalisco - Centro",
+      "stop_id": "mg_stop_transporte_25_192",
+      "stop_name": "RUTA 19: FRANJA CAFE-NARANJA (COLOSIO)",
+      "municipalities": [
+        "Mexicali"
+      ],
+      "distance_m": 164.18,
+      "source_ids": [
+        "mg_src_transporte_25"
+      ],
+      "quality_flag": null
+    },
+    {
+      "pattern_id": "mg_route_rutas_taxi26_8_published",
+      "route_id": "mg_route_rutas_taxi26_8",
+      "route_name": "Ruta 4 Constitución - Calz. Aviación - Col. Nueva - Centro",
+      "stop_id": "mg_stop_transporte_25_187",
+      "stop_name": "RUTA 4: FRANJA AZUL (CONSTITUCION)",
+      "municipalities": [
+        "Mexicali"
+      ],
+      "distance_m": 161.23,
+      "source_ids": [
+        "mg_src_transporte_25"
+      ],
+      "quality_flag": null
+    },
+    {
+      "pattern_id": "core_comunder_42_matutino",
+      "route_id": "core_comunder_42",
+      "route_name": "RUTA 403: DIAZ ORDAZ-CBTA 308",
+      "stop_id": "core_comunder_stop_892f0dfb77aff99",
+      "stop_name": "4. Descenso CBTA 307",
+      "municipalities": [
+        "San Quintín"
+      ],
+      "distance_m": 154.98,
+      "source_ids": [
+        "core_comunder_json"
+      ],
+      "quality_flag": null
+    },
+    {
+      "pattern_id": "core_comunder_43_matutino",
+      "route_id": "core_comunder_43",
+      "route_name": "RUTA 404: LAZARO CARDENAS-CBTA 307",
+      "stop_id": "core_comunder_stop_81730fe88370866",
+      "stop_name": "12. Concluye CBTA 307",
+      "municipalities": [
+        "San Quintín"
+      ],
+      "distance_m": 154.98,
+      "source_ids": [
+        "core_comunder_json"
+      ],
+      "quality_flag": null
+    },
+    {
+      "pattern_id": "mg_route_rutas_taxi26_7_published",
+      "route_id": "mg_route_rutas_taxi26_7",
+      "route_name": "Ruta 3 Santiago Vidaurri - Hidalgo - Sanchez Taboada - Calz. Justo Sierra - Reforma - Centro",
+      "stop_id": "mg_stop_transporte_25_186",
+      "stop_name": "RUTA 3: FRANJA AMARILLA (SANCHEZ TABOADA)",
+      "municipalities": [
+        "Mexicali"
+      ],
+      "distance_m": 146.57,
+      "source_ids": [
+        "mg_src_transporte_25"
+      ],
+      "quality_flag": null
+    },
+    {
+      "pattern_id": "sitt_t101_source_loop",
+      "route_id": "tj_arbci1",
+      "route_name": "SITT Ruta Troncal — Terminal Insurgentes–Terminal Centro",
+      "stop_id": "sitt_station_30",
+      "stop_name": "Quintana Roo",
+      "municipalities": [
+        "Tijuana"
+      ],
+      "distance_m": 144.31,
+      "source_ids": [
+        "src_sitt_diagram",
+        "src_osm_rel_8903261"
+      ],
+      "quality_flag": null
+    },
+    {
+      "pattern_id": "core_comunder_35_matutino",
+      "route_id": "core_comunder_35",
+      "route_name": "RUTA 122 SANTOREALES - UPBC",
+      "stop_id": "core_comunder_stop_7e19d45d430acd1",
+      "stop_name": "Bodega Aurrera Frontera (INICIO)",
+      "municipalities": [
+        "Mexicali"
+      ],
+      "distance_m": 142.85,
+      "source_ids": [
+        "core_comunder_json"
+      ],
+      "quality_flag": null
+    },
+    {
+      "pattern_id": "sitt_t101_source_loop",
+      "route_id": "tj_arbci1",
+      "route_name": "SITT Ruta Troncal — Terminal Insurgentes–Terminal Centro",
+      "stop_id": "sitt_station_28",
+      "stop_name": "Negrete",
+      "municipalities": [
+        "Tijuana"
+      ],
+      "distance_m": 142.08,
+      "source_ids": [
+        "src_sitt_diagram",
+        "src_osm_rel_8903261"
+      ],
+      "quality_flag": null
+    },
+    {
+      "pattern_id": "mg_route_rutas_taxi26_5_published",
+      "route_id": "mg_route_rutas_taxi26_5",
+      "route_name": "Ruta 1 Infonavit Cucapah - Jardines del Lago - Centro Cívico - Centro",
+      "stop_id": "mg_stop_transporte_25_184",
+      "stop_name": "RUTA 1: FRANJA ROJA (INFONAVIT)",
+      "municipalities": [
+        "Mexicali"
+      ],
+      "distance_m": 139.03,
+      "source_ids": [
+        "mg_src_transporte_25"
+      ],
+      "quality_flag": null
+    },
+    {
+      "pattern_id": "mg_route_rutas_taxi26_6_published",
+      "route_id": "mg_route_rutas_taxi26_6",
+      "route_name": "Ruta 2 Pro Hogar - Calz. Independencia - Centro Cívico - Centro",
+      "stop_id": "mg_stop_transporte_25_185",
+      "stop_name": "RUTA 2: FRANJA VERDE (PROHOGAR)",
+      "municipalities": [
+        "Mexicali"
+      ],
+      "distance_m": 136.21,
+      "source_ids": [
+        "mg_src_transporte_25"
+      ],
+      "quality_flag": null
+    },
+    {
+      "pattern_id": "core_comunder_35_matutino",
+      "route_id": "core_comunder_35",
+      "route_name": "RUTA 122 SANTOREALES - UPBC",
+      "stop_id": "core_comunder_stop_d25e89c4af113d1",
+      "stop_name": "Macro plaza del Valle 6. Villa Nova (transbordo Ruta Violeta)",
+      "municipalities": [
+        "Mexicali"
+      ],
+      "distance_m": 123.08,
+      "source_ids": [
+        "core_comunder_json"
+      ],
+      "quality_flag": null
+    },
+    {
+      "pattern_id": "core_comunder_19_vespertino",
+      "route_id": "core_comunder_19",
+      "route_name": "RUTA 119 (CBTA 41 - COBACH NVO LEON)",
+      "stop_id": "core_comunder_stop_169536862629400",
+      "stop_name": "EJIDO HECHICERA",
+      "municipalities": [
+        "Mexicali"
+      ],
+      "distance_m": 117.16,
+      "source_ids": [
+        "core_comunder_json"
+      ],
+      "quality_flag": null
+    },
+    {
+      "pattern_id": "core_comunder_19_vespertino",
+      "route_id": "core_comunder_19",
+      "route_name": "RUTA 119 (CBTA 41 - COBACH NVO LEON)",
+      "stop_id": "core_comunder_stop_5acaed182855aea",
+      "stop_name": "EJIDO POLVORA",
+      "municipalities": [
+        "Mexicali"
+      ],
+      "distance_m": 116.15,
+      "source_ids": [
+        "core_comunder_json"
+      ],
+      "quality_flag": null
+    },
+    {
+      "pattern_id": "core_comunder_41_nocturno",
+      "route_id": "core_comunder_41",
+      "route_name": "Ruta 702: ENSENADA VESPERTINA/NOCTURNA",
+      "stop_id": "core_comunder_stop_eb13fd95e2fe50e",
+      "stop_name": "UNID ENSENADA",
+      "municipalities": [
+        "Ensenada"
+      ],
+      "distance_m": 110.42,
+      "source_ids": [
+        "core_comunder_json"
+      ],
+      "quality_flag": null
+    },
+    {
+      "pattern_id": "mg_route_rutas_taxi26_9_published",
+      "route_id": "mg_route_rutas_taxi26_9",
+      "route_name": "Ruta 6 El Condor - Villa Verde - Blvr. Lázaro Cárdenas - Lopez Mateos - Centro",
+      "stop_id": "mg_stop_transporte_25_188",
+      "stop_name": "RUTA 6: FRANJA LILA-GRIS (EL CONDOR)",
+      "municipalities": [
+        "Mexicali"
+      ],
+      "distance_m": 107.6,
+      "source_ids": [
+        "mg_src_transporte_25"
+      ],
+      "quality_flag": null
+    },
+    {
+      "pattern_id": "core_comunder_36_matutino",
+      "route_id": "core_comunder_36",
+      "route_name": "RUTA 123 VALLE DE PUEBLA - UABC CENTRAL",
+      "stop_id": "core_comunder_stop_625441c12713125",
+      "stop_name": "PLAZA SENDERO",
+      "municipalities": [
+        "Mexicali"
+      ],
+      "distance_m": 103.15,
+      "source_ids": [
+        "core_comunder_json"
+      ],
+      "quality_flag": null
+    }
+  ]
+}

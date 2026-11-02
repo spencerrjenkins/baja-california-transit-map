@@ -1,19 +1,19 @@
 {
   "queries": 230,
-  "returned_offers": 1760,
+  "returned_offers": 2020,
   "new_route_class_records": 36,
   "upgraded_route_records": 7,
   "city_pair_families": 23,
   "patterns": 142,
   "used_terminals": 22,
   "date_calendars": 6,
-  "cross_zone_unverified_durations": 1388,
+  "cross_zone_unverified_durations": 1648,
   "terminal_coordinate_conflicts": 0,
   "offered_classes": {
-    "TUFESA Plus": 1156,
-    "TUFESA Titanium": 296,
-    "ACN Gran Clase": 124,
-    "TUFESA Titanium Doble Piso": 184
+    "TUFESA Plus": 1319,
+    "TUFESA Titanium": 343,
+    "TUFESA Titanium Doble Piso": 220,
+    "ACN Gran Clase": 138
   },
   "road_shapes": 0,
   "exhaustive": false

@@ -1,0 +1,218 @@
+{
+  "status": "pass",
+  "errors": [],
+  "checks": [
+    {
+      "name": "unique_ids_operators",
+      "status": "pass",
+      "rows": 5,
+      "unique": 5
+    },
+    {
+      "name": "unique_ids_routes",
+      "status": "pass",
+      "rows": 101,
+      "unique": 101
+    },
+    {
+      "name": "unique_ids_patterns",
+      "status": "pass",
+      "rows": 289,
+      "unique": 289
+    },
+    {
+      "name": "unique_ids_stops",
+      "status": "pass",
+      "rows": 66,
+      "unique": 66
+    },
+    {
+      "name": "unique_ids_pattern_stops",
+      "status": "pass",
+      "rows": 782,
+      "unique": 782
+    },
+    {
+      "name": "unique_ids_service_calendars",
+      "status": "pass",
+      "rows": 16,
+      "unique": 16
+    },
+    {
+      "name": "unique_ids_schedules",
+      "status": "pass",
+      "rows": 5768,
+      "unique": 5768
+    },
+    {
+      "name": "unique_ids_fares",
+      "status": "pass",
+      "rows": 10132,
+      "unique": 10132
+    },
+    {
+      "name": "unique_ids_sources",
+      "status": "pass",
+      "rows": 11,
+      "unique": 11
+    },
+    {
+      "name": "unique_ids_gaps",
+      "status": "pass",
+      "rows": 49,
+      "unique": 49
+    },
+    {
+      "name": "unique_ids_booking_queries",
+      "status": "pass",
+      "rows": 1571,
+      "unique": 1571
+    },
+    {
+      "name": "unique_ids_coverage",
+      "status": "pass",
+      "rows": 4,
+      "unique": 4
+    },
+    {
+      "name": "unique_ids_stop_times",
+      "status": "pass",
+      "rows": 2266,
+      "unique": 2266
+    },
+    {
+      "name": "unique_ids_source_route_records",
+      "status": "pass",
+      "rows": 8112,
+      "unique": 8112
+    },
+    {
+      "name": "all_public_catalog_pairs_on_all_five_dates",
+      "status": "pass",
+      "expected": 950,
+      "actual": 950,
+      "missing": []
+    },
+    {
+      "name": "source_date_matches_actual_query",
+      "status": "pass",
+      "offers": 4240,
+      "date_mismatches": []
+    },
+    {
+      "name": "tap_all_950_latest_initial_search_responses_successful",
+      "status": "pass",
+      "failed_query_ids": [],
+      "successful": 950
+    },
+    {
+      "name": "no_default_zero_rows_mapped_as_service",
+      "status": "pass",
+      "invalid_rows": 0
+    },
+    {
+      "name": "reconciled_groups_share_exact_dated_terminal_events",
+      "status": "pass",
+      "groups": 208,
+      "mixed_template_groups": [],
+      "disconnected_groups": [],
+      "method": "Common carrier/template plus exact terminal-code and datetime; FechaSalidaInicio alone not treated as vehicle date."
+    },
+    {
+      "name": "offer_to_journey_pattern_route_links",
+      "status": "pass",
+      "offers": 4240,
+      "missing": []
+    },
+    {
+      "name": "explicit_arrival_dates_normalized_without_rollover_guess",
+      "status": "pass",
+      "bad_rows": []
+    },
+    {
+      "name": "unverified_cross_zone_elapsed_durations_withheld",
+      "status": "pass",
+      "bad_rows": []
+    },
+    {
+      "name": "no_unknown_zero_fare",
+      "status": "pass",
+      "zero_fares": []
+    },
+    {
+      "name": "reconstructions_classified_and_geographically_plausible",
+      "status": "pass",
+      "mapped_patterns": 215,
+      "bad": []
+    },
+    {
+      "name": "no_same_group_clock_conflicts",
+      "status": "pass",
+      "conflicts": 0
+    },
+    {
+      "name": "complete_clickbus_selected_matrix",
+      "status": "pass",
+      "expected_matrix_queries": 390,
+      "actual_queries": 391,
+      "initial_extra_query_count": 1
+    },
+    {
+      "name": "clickbus_raw_single_part_counts_dates_and_links",
+      "status": "pass",
+      "raw_single_part_rows": 3872,
+      "normalized_factual_rows": 3872,
+      "bad": [],
+      "http_errors": []
+    },
+    {
+      "name": "clickbus_price_units_and_unavailable_promotion_sentinels",
+      "status": "pass",
+      "verified": 3872,
+      "bad": [],
+      "method": "Positive promotion cents if present; otherwise normal positive cents. Real page separately confirms cents display. No zero-field means a free fare."
+    },
+    {
+      "name": "exact_existing_tufesa_market_offer_identity_preserved",
+      "status": "pass",
+      "matching_offer_rows": 287,
+      "bad": [],
+      "method": "Same provider trip number and both explicit dates/clocks; no second bus or independent corroboration claimed."
+    },
+    {
+      "name": "all_journey_endpoint_stop_references",
+      "status": "pass",
+      "bad": []
+    },
+    {
+      "name": "dated_regional_geometry_has_exact_event_edge_proof",
+      "status": "pass",
+      "bad": [],
+      "mapped": 187
+    },
+    {
+      "name": "road_spacing_and_original_geometry_deviation",
+      "status": "pass",
+      "mapped_patterns": 215,
+      "maximum_drawn_edge_metres": 1998.572,
+      "maximum_hausdorff_metres_epsg3857": 14.999813,
+      "unchanged_service_facts_sha256": "be74ee29c9028676e5240da9240aa8d87b664bd77384f497215c75dc608b9670"
+    }
+  ],
+  "counts": {
+    "reservamos_queries": 230,
+    "reservamos_origin_destination_offers": 2020,
+    "odm_queries": 950,
+    "odm_market_offers": 4240,
+    "odm_reconciled_source_journey_groups": 208,
+    "odm_corridor_families": 7,
+    "odm_direction_patterns": 14,
+    "clickbus_queries": 391,
+    "clickbus_factual_single_part_offer_rows": 3872,
+    "clickbus_new_unique_market_offers": 3540,
+    "exact_existing_tufesa_matches": 287,
+    "clickbus_new_route_market_records": 58,
+    "mapped_patterns": 215
+  },
+  "limitations": "Programmatic research consistency audit, not proof of actual operations, exact bus paths, future seat availability or exhaustive carrier coverage."
+}

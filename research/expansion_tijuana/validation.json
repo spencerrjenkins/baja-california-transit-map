@@ -1,0 +1,46 @@
+{
+  "checked_at": "2026-11-02",
+  "bundle_sha256": "7313475d69db26ba4bd654143d6d4f3f9d9f2f87f356a1813a5c99f8bf8144df",
+  "new_table_rows": {
+    "sources": 17,
+    "operators": 9,
+    "routes": 43,
+    "patterns": 70,
+    "stops": 68,
+    "pattern_stops": 0,
+    "schedules": 3,
+    "fares": 7,
+    "gaps": 7,
+    "coverage": 3,
+    "field_evidence": 0,
+    "reconciliation": 2,
+    "source_route_records": 91,
+    "inventory_leads": 142,
+    "exclusions": 1
+  },
+  "patch_rows": {
+    "routes": 112,
+    "patterns": 109,
+    "sources": 136,
+    "gaps": 1,
+    "schedules": 4,
+    "stops": 3
+  },
+  "mapped_geometries_checked_against_exact_source_xy": 179,
+  "source_coordinate_reconstruction_or_snapping": false,
+  "located_catalog_stop_associations_checked": 126,
+  "stop_associations_over150m": [
+    {
+      "pattern_id": "tj_tbdncen_catalog_pattern",
+      "stop_id": "pasajero_stop_968",
+      "distance_to_any_source_pattern_m": 348.5,
+      "flag": "off_source_path_over_150m",
+      "interpretation": "Spatial check only; not proof of boarding, direction, pedestrian access or same street side."
+    }
+  ],
+  "cedros_relations_checked": 2,
+  "verified_current_public_cedros_services": 0,
+  "errors": [],
+  "error_count": 0,
+  "limits": "This audit checks source preservation, references and declared uncertainty. It does not observe bus operation, certify boarding, prove a public service roster, or replace the root KML/GIS/viewer validation."
+}

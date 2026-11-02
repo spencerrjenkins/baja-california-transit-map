@@ -13,3 +13,4 @@ output/
 *.pyc
 baja_california_transit_mapping_master_prompt.md
 research/expansion_core/roads_mexico.geojson
+data/canonical.json

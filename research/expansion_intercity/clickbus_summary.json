@@ -1,0 +1,11 @@
+{
+  "queries": 391,
+  "new_unique_market_offer_rows": 3540,
+  "factual_offer_records": 3872,
+  "exact_existing_tufesa_offer_matches": 287,
+  "new_route_market_records": 58,
+  "direction_class_patterns": 141,
+  "new_located_airport_point": 1,
+  "new_unlocated_terminal_records": 10,
+  "date_conflicts": 0
+}
