@@ -1,0 +1,898 @@
+[
+  {
+    "folder": "Azul y Blanco",
+    "index": 0,
+    "name": "R1: Del Cedro-Santa Fe-Fundadores-Centro",
+    "description": "Horario: 5am-10pm Tarifa: $16.00 M.N Estudiantes: $8.00 M.N",
+    "geometry_type": "LineString"
+  },
+  {
+    "folder": "Azul y Blanco",
+    "index": 1,
+    "name": "R2: Fco. Villa-20 de Nov.-UABC-Otay",
+    "description": "Horario: 5am-10pm Tarifa: $16.00 M.N Estudiantes: $8.00 M.N",
+    "geometry_type": "LineString"
+  },
+  {
+    "folder": "Azul y Blanco",
+    "index": 2,
+    "name": "Centro-UABC-Villa Fontana-El Refugio",
+    "description": "Horario: 5am-10pm Tarifa: $16.00 M.N Estudiantes: $8.00 M.N",
+    "geometry_type": "LineString"
+  },
+  {
+    "folder": "Azul y Blanco",
+    "index": 3,
+    "name": "Playas-Centro-Buena Vista- Insurgentes",
+    "description": "Horario: 5am-10pm Tarifa: $14.00 M.N Estudiantes: $7.00 M.N",
+    "geometry_type": "LineString"
+  },
+  {
+    "folder": "Azul y Blanco",
+    "index": 4,
+    "name": "Centro-Aeropuerto-Modulos",
+    "description": "Horario: 5am-10pm Tarifa: $14.00 M.N Estudiantes: $7.00 M.N",
+    "geometry_type": "LineString"
+  },
+  {
+    "folder": "Azul y Blanco",
+    "index": 5,
+    "name": "Soler-Libertad-70-76",
+    "description": "Horario: 5am-10pm Tarifa: $14.00 M.N Estudiantes: $7.00 M.N",
+    "geometry_type": "LineString"
+  },
+  {
+    "folder": "Azul y Blanco",
+    "index": 6,
+    "name": "Centro-Venados-Natura",
+    "description": "Horario: 5am-10pm Tarifa: $16.00 M.N Estudiantes: $7.00 M.N",
+    "geometry_type": "LineString"
+  },
+  {
+    "folder": "Azul y Blanco",
+    "index": 7,
+    "name": "Centro-10 de Mayo",
+    "description": "Horario: 5am-10pm Tarifa: $14.00 M.N Estudiantes: $7.00 M.N",
+    "geometry_type": "LineString"
+  },
+  {
+    "folder": "Azul y Blanco",
+    "index": 8,
+    "name": "Miramar-Otay",
+    "description": "Horario: 5am-10pm Tarifa: $14.00 M.N Estudiantes: $7.00 M.N",
+    "geometry_type": "LineString"
+  },
+  {
+    "folder": "Azul y Blanco",
+    "index": 9,
+    "name": "Centro-Lomas Taurinas-Nido de las Águilas",
+    "description": "Horario: 5am-10pm Tarifa: $14.00 M.N Estudiantes: $7.00 M.N",
+    "geometry_type": "LineString"
+  },
+  {
+    "folder": "Azul y Blanco",
+    "index": 10,
+    "name": "Playas-Centro (Ruta 2)",
+    "description": "Horario: 5am-10pm Tarifa: $14.00 M.N Estudiantes: $7.00 M.N",
+    "geometry_type": "LineString"
+  },
+  {
+    "folder": "Azul y Blanco",
+    "index": 11,
+    "name": "R17: N. Milenio - Artesanal- Centro",
+    "description": "Horario: 5am-10pm Tarifa: $16.00 M.N Estudiantes: $8.00 M.N",
+    "geometry_type": "LineString"
+  },
+  {
+    "folder": "Azul y Blanco",
+    "index": 12,
+    "name": "Base Camión Azul",
+    "description": null,
+    "geometry_type": "other"
+  },
+  {
+    "folder": "Azul y Blanco",
+    "index": 13,
+    "name": "Base Azul",
+    "description": null,
+    "geometry_type": "other"
+  },
+  {
+    "folder": "Azul y Blanco",
+    "index": 14,
+    "name": "Base Azul",
+    "description": "Destinos: UABC, Aeropuerto, 10 de Mayo, 20 de Noviembre, Buena Vista, Torres, Fundadores, Natura, 70-76, Insurgentes",
+    "geometry_type": "other"
+  },
+  {
+    "folder": "Azul y Blanco",
+    "index": 15,
+    "name": "Base Azul",
+    "description": null,
+    "geometry_type": "other"
+  },
+  {
+    "folder": "Azul y Blanco",
+    "index": 16,
+    "name": "TRANSPORTES BAJA CALIFORNIA AZUL Y BLANCO J. MAGALLANES, S.A. DE C.V",
+    "description": "Oficinas   Tel: 01 664 685 0408",
+    "geometry_type": "other"
+  },
+  {
+    "folder": "Azul y Blanco",
+    "index": 17,
+    "name": "Ruta Lázaro Cárdenas- Centro",
+    "description": "Horario: 5am-10pm Tarifa: $15.00 M.N Estudiantes: $7.00 M.N",
+    "geometry_type": "LineString"
+  },
+  {
+    "folder": "Calafias Rojas",
+    "index": 0,
+    "name": "5y10-Buenos Aires-Anabel",
+    "description": "Tarifa normal: $12.00  Estudiantes: $6.00",
+    "geometry_type": "LineString"
+  },
+  {
+    "folder": "Calafias Rojas",
+    "index": 1,
+    "name": "Otay-Mariano-Anabel",
+    "description": "Tarifa normal: $12.00 Estudiantes: $6.00",
+    "geometry_type": "LineString"
+  },
+  {
+    "folder": "Calafias Rojas",
+    "index": 2,
+    "name": "5y10-Altiplano",
+    "description": "Tarifa normal: $12.00 Estudiantes: $6.00",
+    "geometry_type": "LineString"
+  },
+  {
+    "folder": "Calafias Rojas",
+    "index": 3,
+    "name": "Valle Verde- Otay",
+    "description": "Tarifa normal: $12.00 Estudiantes: $6.00",
+    "geometry_type": "LineString"
+  },
+  {
+    "folder": "Calafias Rojas",
+    "index": 4,
+    "name": "5y10-El Lago",
+    "description": "Tarifa normal: $12.00 Estudiantes: $6.00",
+    "geometry_type": "LineString"
+  },
+  {
+    "folder": "Calafias Rojas",
+    "index": 5,
+    "name": "5y10-Zapata/Reforma-Clínica 1",
+    "description": "Tarifa normal: $12.00 Estudiantes: $6.00",
+    "geometry_type": "LineString"
+  },
+  {
+    "folder": "Calafias Rojas",
+    "index": 6,
+    "name": "5y10-Zapata-Reforma-Bule",
+    "description": "Tarifa normal: $12.00 Estudiantes: $6.00",
+    "geometry_type": "LineString"
+  },
+  {
+    "folder": "Calafias Rojas",
+    "index": 7,
+    "name": "5y10-Villas de BC",
+    "description": "Tarifa normal: $12.00 Estudiantes: $6.00",
+    "geometry_type": "LineString"
+  },
+  {
+    "folder": "Calafias Rojas",
+    "index": 8,
+    "name": "5y10-Capistrano",
+    "description": "Tarifa normal: $12.00 Estudiantes: $6.00",
+    "geometry_type": "LineString"
+  },
+  {
+    "folder": "Calafias Rojas",
+    "index": 9,
+    "name": "5y10- Valle Verde",
+    "description": "Tarifa normal: $12.00 Estudiantes: $6.00",
+    "geometry_type": "LineString"
+  },
+  {
+    "folder": "Calafias Rojas",
+    "index": 10,
+    "name": "5y10-Central-Murua-Otay",
+    "description": "Tarifa normal: $12.00 Estudiantes: $6.00",
+    "geometry_type": "LineString"
+  },
+  {
+    "folder": "Calafias Rojas",
+    "index": 11,
+    "name": "5y10-Buenos Aires Norte-Jardín Dorado",
+    "description": "Tarifa normal: $12.00 Estudiantes: $6.00",
+    "geometry_type": "LineString"
+  },
+  {
+    "folder": "Calafias Rojas",
+    "index": 12,
+    "name": "Clínica 27-Presidentes",
+    "description": "Tarifa normal: $12.00 Estudiantes: $6.00",
+    "geometry_type": "LineString"
+  },
+  {
+    "folder": "Calafias Rojas",
+    "index": 13,
+    "name": "5y10-Insurgente-Azteca/Cerro Colorado",
+    "description": "Tarifa normal: $12.00 Estudiantes: $6.00",
+    "geometry_type": "LineString"
+  },
+  {
+    "folder": "Calafias Rojas",
+    "index": 14,
+    "name": "5y10-Pípila-Real de San Francisco",
+    "description": "Tarifa normal: $12.00 Estudiantes: $6.00",
+    "geometry_type": "LineString"
+  },
+  {
+    "folder": "Calafias Rojas",
+    "index": 15,
+    "name": "Florido-Misión-Otay",
+    "description": "Destinos: Buenos Aires, CETYS, Mariano, Anabel, Misión<br>Tarifa normal: $12.00 Estudiantes: $6.00",
+    "geometry_type": "LineString"
+  },
+  {
+    "folder": "Calafias Rojas",
+    "index": 16,
+    "name": "5y10-Villa-Terrazas del Valle",
+    "description": "Tarifa normal: $12.00 Estudiantes: $6.00",
+    "geometry_type": "LineString"
+  },
+  {
+    "folder": "Calafias Rojas",
+    "index": 17,
+    "name": "Villa del Prado-Los Pinos-5y10",
+    "description": "Tarifa normal: $12.00 Estudiantes: $6.00",
+    "geometry_type": "LineString"
+  },
+  {
+    "folder": "Calafias Rojas",
+    "index": 18,
+    "name": "5y10-Gato Bronco-Residencial del Bosque",
+    "description": "Tarifa normal: $12.00 Estudiantes: $6.00",
+    "geometry_type": "LineString"
+  },
+  {
+    "folder": "Calafias Rojas",
+    "index": 19,
+    "name": "Urbi Del Prado-Insurgentes-Otay",
+    "description": "Tarifa normal: $12.00 Estudiantes: $6.00",
+    "geometry_type": "LineString"
+  },
+  {
+    "folder": "Calafias Rojas",
+    "index": 20,
+    "name": "Sitio Calafias Rojas",
+    "description": "<img src=\"https://lh3.googleusercontent.com/umsh/AN6v0v4sdmpRlgFCMwVODXPfSKvzkx69pP1oegK4__cv8YII2o7YkS3EKcM8i_r3VTGzsWxMr0gOKyRn1kgvtvvXgmxJ-sAGzyW4HHydr3zNgzKetCszbvApAe4P05_y0i5rSN2OJp5w6aTAFd8\" height=\"200\" width=\"auto\" /><br><br>Destinos:  CETYS, Buenos Aires, Florido; Mariano; Anabel. ",
+    "geometry_type": "other"
+  },
+  {
+    "folder": "Calafias Rojas",
+    "index": 21,
+    "name": "Sitio Calafias Rojas",
+    "description": "Destinos: Florido-Anabel-Otay",
+    "geometry_type": "other"
+  },
+  {
+    "folder": "Calafias Rojas",
+    "index": 22,
+    "name": "Sitio  Calafias",
+    "description": "Destino: El Dorado-Pípila-5y10",
+    "geometry_type": "other"
+  },
+  {
+    "folder": "Calafias Blancas",
+    "index": 0,
+    "name": "Carroussel-Pípila-2000",
+    "description": null,
+    "geometry_type": "LineString"
+  },
+  {
+    "folder": "Calafias Blancas",
+    "index": 1,
+    "name": "Carroussel-Guaycura-Residencial del Bosque",
+    "description": null,
+    "geometry_type": "LineString"
+  },
+  {
+    "folder": "Calafias Blancas",
+    "index": 2,
+    "name": "Carroussel-Los Lobos-2000",
+    "description": null,
+    "geometry_type": "LineString"
+  },
+  {
+    "folder": "Calafias Blancas",
+    "index": 3,
+    "name": "Carroussel-Lobos-El Dorado",
+    "description": "Tarifa: $10.00 Estudiante: $6.00",
+    "geometry_type": "LineString"
+  },
+  {
+    "folder": "Calafias Blancas",
+    "index": 4,
+    "name": "Carroussel-Pípila-Residencial del Bosque",
+    "description": null,
+    "geometry_type": "LineString"
+  },
+  {
+    "folder": "Calafias Blancas",
+    "index": 5,
+    "name": "Sitio Calafia Blanca ",
+    "description": "Destino: El Dorado-5y10-Mundo Divertido",
+    "geometry_type": "other"
+  },
+  {
+    "folder": "Calafias Blancas",
+    "index": 6,
+    "name": "Sitio Calafias Blancas",
+    "description": "Destino: Residencial del Bosque-El Pípila-Los Lobos-Carroussel",
+    "geometry_type": "other"
+  },
+  {
+    "folder": "Calafias Blancas",
+    "index": 7,
+    "name": "Sitio Calafias ",
+    "description": "Destinos: Villas del Sol-Residencial del Bosque- El Dorado- Real de San Francisco",
+    "geometry_type": "other"
+  },
+  {
+    "folder": "Camiones UNTIMA",
+    "index": 0,
+    "name": "Sitio UNTIMA",
+    "description": "Destinos: Centro-UABC-Otay-Terán Terán",
+    "geometry_type": "other"
+  },
+  {
+    "folder": "Camiones UNTIMA",
+    "index": 1,
+    "name": "Centro-UABC-Cucapah-Villa del Sol",
+    "description": "Tarifa: $10.00 Estudiantes: $5.00",
+    "geometry_type": "LineString"
+  },
+  {
+    "folder": "Camiones UNTIMA",
+    "index": 2,
+    "name": "Centro-UABC-Altiplano",
+    "description": "Tarifa: $10.00 Estudiante: $5.00",
+    "geometry_type": "LineString"
+  },
+  {
+    "folder": "Camiones Verde y Crema",
+    "index": 0,
+    "name": "Centro-La Presa-Villa Fontana",
+    "description": "Horario: 5am-10pm Tarifa: $14.00 M.N Estudiantes: $7.00 M.N",
+    "geometry_type": "LineString"
+  },
+  {
+    "folder": "Camiones Verde y Crema",
+    "index": 1,
+    "name": "Centro-5y10-Insurgentes-Presidentes",
+    "description": "Horario: 5am-10pm Tarifa: $14.00 M.N Estudiantes: $7.00 M.N",
+    "geometry_type": "LineString"
+  },
+  {
+    "folder": "Camiones Verde y Crema",
+    "index": 2,
+    "name": "Centro-5y10-Camino Verde ",
+    "description": "Horario: 4:30am-9:30pm                                                 Tarifa: $14.00 M.N Estudiantes: $7.00 M.N",
+    "geometry_type": "LineString"
+  },
+  {
+    "folder": "Camiones Verde y Crema",
+    "index": 3,
+    "name": "Centro-5y10-Zapata/Reforma",
+    "description": "Horario: 4:30am-9:30pm Tarifa: $14.00 M.N Estudiantes: $7.00 M.N",
+    "geometry_type": "LineString"
+  },
+  {
+    "folder": "Camiones Verde y Crema",
+    "index": 4,
+    "name": "Centro-UABC-Insurgentes-Natura",
+    "description": "Horario: 5am-10pm Tarifa: $14.00 M.N Estudiantes: $7.00 M.N",
+    "geometry_type": "LineString"
+  },
+  {
+    "folder": "Camiones Verde y Crema",
+    "index": 5,
+    "name": "Laurel-Azteca-Clínica 27-5y10",
+    "description": "Horario: 5am-10pm Tarifa: $14.00 M.N Estudiantes: $7.00 M.N",
+    "geometry_type": "LineString"
+  },
+  {
+    "folder": "Camiones Verde y Crema",
+    "index": 6,
+    "name": "5y10-Línea-Otay",
+    "description": "Horario: 5am-10pm Tarifa: $14.00 M.N Estudiantes: $7.00 M.N",
+    "geometry_type": "LineString"
+  },
+  {
+    "folder": "Camiones Verde y Crema",
+    "index": 7,
+    "name": "Sitio Camiones Verde y Crema",
+    "description": "Destinos: Clínica 7-Auditorio Municipal-Estadio Caliente-Macroplaza-Centro",
+    "geometry_type": "other"
+  },
+  {
+    "folder": "Camiones Verde y Crema",
+    "index": 8,
+    "name": "Sitio Camión Verde",
+    "description": null,
+    "geometry_type": "other"
+  },
+  {
+    "folder": "Camiones Verde y Crema",
+    "index": 9,
+    "name": "Sitio Camiones Verdes",
+    "description": null,
+    "geometry_type": "other"
+  },
+  {
+    "folder": "Camiones Verde y Crema",
+    "index": 10,
+    "name": "Sitio Camiones Verde y Crema",
+    "description": "Destinos: 5y10-UABC-Natura-Villa Fontana-La Presa-Azteca-Presidentes-Zapata/Reforma          Horario: 5am-10pm                                                       Tarifa: $10.00 M.N Estudiantes: $5.00 M.N",
+    "geometry_type": "other"
+  },
+  {
+    "folder": "Camiones Verde y Crema",
+    "index": 11,
+    "name": "Sitio Verde",
+    "description": null,
+    "geometry_type": "other"
+  },
+  {
+    "folder": "Altisa (Incluye Camión Naranja)",
+    "index": 0,
+    "name": "5 y 10- Santa Fé 1ra Sección- Cedros",
+    "description": "Horario: 3:30 a.m. a 10:30 p.m.",
+    "geometry_type": "LineString"
+  },
+  {
+    "folder": "Altisa (Incluye Camión Naranja)",
+    "index": 1,
+    "name": "Sitio Altisa",
+    "description": null,
+    "geometry_type": "other"
+  },
+  {
+    "folder": "Altisa (Incluye Camión Naranja)",
+    "index": 2,
+    "name": "5y10-Delicias",
+    "description": "Horario: 3:30 a.m. a 10:30 p.m.",
+    "geometry_type": "LineString"
+  },
+  {
+    "folder": "Altisa (Incluye Camión Naranja)",
+    "index": 3,
+    "name": "Santa Fe-5y10 3ra Sección",
+    "description": "Horario: 3:30 a.m. a 10:30 p.m.",
+    "geometry_type": "LineString"
+  },
+  {
+    "folder": "Altisa (Incluye Camión Naranja)",
+    "index": 4,
+    "name": "Centro-Villa del Campo",
+    "description": "Tarifa Villa del Campo: $14.00 Estudiantes: $7.00   Tarifa Ojo de Agua: $12.00 Estudiantes: $6.00<br>Horario: 3:30 a.m. a 10:30 p.m.",
+    "geometry_type": "LineString"
+  },
+  {
+    "folder": "Altisa (Incluye Camión Naranja)",
+    "index": 5,
+    "name": "Centro-El Niño",
+    "description": "Tarifa: $18.00 Estudiantes: $8.00<br>Horario: 3:30 a.m. a 10:30 p.m.",
+    "geometry_type": "LineString"
+  },
+  {
+    "folder": "Altisa (Incluye Camión Naranja)",
+    "index": 6,
+    "name": "Centro-El Refugio",
+    "description": "Tarifa: $14.00 Estudiantes: $7.00<br>Horario: 3:30 a.m. a 10:30 p.m.",
+    "geometry_type": "LineString"
+  },
+  {
+    "folder": "Altisa (Incluye Camión Naranja)",
+    "index": 7,
+    "name": "Sitio Camiones Naranja",
+    "description": "Destinos: Insurgentes-Bénitez-Centro",
+    "geometry_type": "other"
+  },
+  {
+    "folder": "Altisa (Incluye Camión Naranja)",
+    "index": 8,
+    "name": "Sitio Camiones Naranja",
+    "description": "Rutas:  El Niño* Refugio* Villa del Campo* Valle de las Palmas",
+    "geometry_type": "other"
+  },
+  {
+    "folder": "Camión Blanco y Amarillo",
+    "index": 0,
+    "name": "Linea-Centro-Santa Fé",
+    "description": null,
+    "geometry_type": "LineString"
+  },
+  {
+    "folder": "Camión Blanco y Amarillo",
+    "index": 1,
+    "name": "Centro-Jardín",
+    "description": null,
+    "geometry_type": "LineString"
+  },
+  {
+    "folder": "Taxis ",
+    "index": 0,
+    "name": "Rosarito-5y10-Tec/UABC",
+    "description": null,
+    "geometry_type": "LineString"
+  },
+  {
+    "folder": "Taxis ",
+    "index": 1,
+    "name": "Centro-Lomas Verdes",
+    "description": null,
+    "geometry_type": "LineString"
+  },
+  {
+    "folder": "Taxis ",
+    "index": 2,
+    "name": "Centro-5y10-Presa",
+    "description": "Tarifa Clínica 27  Día: $12.00 Noche: $13.00              Tarifa Los Pinos Día $15.00  Noche: $16.00",
+    "geometry_type": "LineString"
+  },
+  {
+    "folder": "Taxis ",
+    "index": 3,
+    "name": "Centro-UABC-5y10",
+    "description": null,
+    "geometry_type": "LineString"
+  },
+  {
+    "folder": "Taxis ",
+    "index": 4,
+    "name": "Centro-Presidentes",
+    "description": null,
+    "geometry_type": "LineString"
+  },
+  {
+    "folder": "Taxis ",
+    "index": 5,
+    "name": "Centro-Guaycura-Ampliación Guaycura",
+    "description": null,
+    "geometry_type": "LineString"
+  },
+  {
+    "folder": "Taxis ",
+    "index": 6,
+    "name": "Centro-Capistrano",
+    "description": null,
+    "geometry_type": "LineString"
+  },
+  {
+    "folder": "Taxis ",
+    "index": 7,
+    "name": "Centro-Aeropuerto-Otay",
+    "description": null,
+    "geometry_type": "LineString"
+  },
+  {
+    "folder": "Taxis ",
+    "index": 8,
+    "name": "Centro-Buena Vista-Otay",
+    "description": "Destinos: Col. 20 de Noviembre-Buena Vista-UABC.                                                                                   Puede cambiar de ruta en el transcurso del viaje. ",
+    "geometry_type": "LineString"
+  },
+  {
+    "folder": "Taxis ",
+    "index": 9,
+    "name": "Otay-Álamos",
+    "description": null,
+    "geometry_type": "LineString"
+  },
+  {
+    "folder": "Taxis ",
+    "index": 10,
+    "name": "Centro-Olivos-Colinas",
+    "description": "Taxis Guinda con crema",
+    "geometry_type": "LineString"
+  },
+  {
+    "folder": "Taxis ",
+    "index": 11,
+    "name": "Centro-UABC-Rivera del Bosque",
+    "description": "Puede cambiar de ruta en el transcurso del viaje. ",
+    "geometry_type": "LineString"
+  },
+  {
+    "folder": "Taxis ",
+    "index": 12,
+    "name": "Sitio Taxis Blanco franja Guinda",
+    "description": null,
+    "geometry_type": "other"
+  },
+  {
+    "folder": "Taxis ",
+    "index": 13,
+    "name": "Sitio Taxis Blanco franja Cafe",
+    "description": "Destinos: Villa Fontana* Villa del Real* Villa del Sol",
+    "geometry_type": "other"
+  },
+  {
+    "folder": "Taxis ",
+    "index": 14,
+    "name": "Sitio Taxis Naranja con Azul",
+    "description": "Destinos:  Azteca * Presidentes*Insurgentes",
+    "geometry_type": "other"
+  },
+  {
+    "folder": "Taxis ",
+    "index": 15,
+    "name": "Sitio Taxis Amarillo franja Azul",
+    "description": "Destino: Rosarito ",
+    "geometry_type": "other"
+  },
+  {
+    "folder": "Taxis ",
+    "index": 16,
+    "name": "Sitio Taxis dorado con blanco",
+    "description": "Destinos: UABC*Otay*Río Vista*Murua*Clínica 1",
+    "geometry_type": "other"
+  },
+  {
+    "folder": "Taxis ",
+    "index": 17,
+    "name": "Sitio Taxis Blanco franja roja y negra",
+    "description": "DESTINO: Hidalgo*Obrera",
+    "geometry_type": "other"
+  },
+  {
+    "folder": "Taxis ",
+    "index": 18,
+    "name": "Sitio Taxis Blanco con Verde",
+    "description": "Destino: Lomas Verdes",
+    "geometry_type": "other"
+  },
+  {
+    "folder": "Taxis ",
+    "index": 19,
+    "name": "Sitio Taxis Blanco con Azul Aqua",
+    "description": "Destino: 70-76* Otay",
+    "geometry_type": "other"
+  },
+  {
+    "folder": "Taxis ",
+    "index": 20,
+    "name": "Sitio Taxis Naranja con Azul",
+    "description": "Destino: Centro",
+    "geometry_type": "other"
+  },
+  {
+    "folder": "Taxis ",
+    "index": 21,
+    "name": "Sitio Taxis Blanco con Azul Aqua",
+    "description": "Destinos:  Otay* Centro* Info",
+    "geometry_type": "other"
+  },
+  {
+    "folder": "Taxis ",
+    "index": 22,
+    "name": "Sitio Taxis Dorado con Blanco",
+    "description": null,
+    "geometry_type": "other"
+  },
+  {
+    "folder": "Taxis ",
+    "index": 23,
+    "name": "Sitio Taxis Blancos V Guinda",
+    "description": "Destino: Carroussel*Cumbres*Fundadores",
+    "geometry_type": "other"
+  },
+  {
+    "folder": "Taxis ",
+    "index": 24,
+    "name": "Sitio Taxis Naranja con Azul",
+    "description": "Destinos: Guaycura-Ampliación Guaycura-Centro",
+    "geometry_type": "other"
+  },
+  {
+    "folder": "Taxis ",
+    "index": 25,
+    "name": "Sitio Taxis Blanco con Azul Aqua ",
+    "description": null,
+    "geometry_type": "other"
+  },
+  {
+    "folder": "Taxis ",
+    "index": 26,
+    "name": "Sitio Taxi Azul y Crema",
+    "description": "Destino: Cañada Verde-Insurgentes",
+    "geometry_type": "other"
+  },
+  {
+    "folder": "Taxis ",
+    "index": 27,
+    "name": "Sitio Taxis Amarillo con Blanco",
+    "description": "Destino: 5y10-Centro-Playas",
+    "geometry_type": "other"
+  },
+  {
+    "folder": "Taxis ",
+    "index": 28,
+    "name": "Sitio Taxis Dorado con Blanco",
+    "description": "Destinos: 10 de Mayo*UABC*Centro",
+    "geometry_type": "other"
+  },
+  {
+    "folder": "Taxis ",
+    "index": 29,
+    "name": "Centro-UABC-10 de Mayo",
+    "description": "Puede cambiar de ruta en el transcurso del viaje. ",
+    "geometry_type": "LineString"
+  },
+  {
+    "folder": "Taxis ",
+    "index": 30,
+    "name": "Centro-Azteca",
+    "description": null,
+    "geometry_type": "LineString"
+  },
+  {
+    "folder": "Taxis ",
+    "index": 31,
+    "name": "Sitio Taxis Linea Olivo y Café",
+    "description": "Destinos: Buenos Aires-Jardín Dorado-Carroussel-Centro",
+    "geometry_type": "other"
+  },
+  {
+    "folder": "Taxis ",
+    "index": 32,
+    "name": "Sitio Taxis Blanco Franja Morada",
+    "description": "Destinos: Libertad",
+    "geometry_type": "other"
+  },
+  {
+    "folder": "Taxis ",
+    "index": 33,
+    "name": "Sitio Taxis Azules y Blanco",
+    "description": "Destinos: Francisco Villa-Col. Alemán",
+    "geometry_type": "other"
+  },
+  {
+    "folder": "Taxis ",
+    "index": 34,
+    "name": "Sitio Taxis Amarillos y Crema",
+    "description": "Destinos: Playas de Tijuana",
+    "geometry_type": "other"
+  },
+  {
+    "folder": "Taxis ",
+    "index": 35,
+    "name": "Sitio Taxis Dorado con Blanco",
+    "description": null,
+    "geometry_type": "other"
+  },
+  {
+    "folder": "Taxis ",
+    "index": 36,
+    "name": "5y10-Valle Sur-Loma Bonita-Cumbres",
+    "description": null,
+    "geometry_type": "LineString"
+  },
+  {
+    "folder": "Taxis ",
+    "index": 37,
+    "name": "Centro-Libertad",
+    "description": null,
+    "geometry_type": "LineString"
+  },
+  {
+    "folder": "Otros",
+    "index": 0,
+    "name": "Tecate-Villa del Campo",
+    "description": null,
+    "geometry_type": "LineString"
+  },
+  {
+    "folder": "Otros",
+    "index": 1,
+    "name": "Swap Meet XXI-3 de Octubre-Villa Urrieta",
+    "description": null,
+    "geometry_type": "LineString"
+  },
+  {
+    "folder": "Otros",
+    "index": 2,
+    "name": "Villa del Campo-La Curva",
+    "description": "Pendiente de confirmar ruta.                                     Soc. Transportistas Urbanos Siglo XXI S.A de C.V",
+    "geometry_type": "LineString"
+  },
+  {
+    "folder": "Otros",
+    "index": 3,
+    "name": "Ruta Troncal 1  (Ida)",
+    "description": "Del Simón Bolivar al Centro de la ciudad.",
+    "geometry_type": "LineString"
+  },
+  {
+    "folder": "Otros",
+    "index": 4,
+    "name": "Ruta Natura - Estación Insurgentes",
+    "description": "Ruta alimentadora de Ciudad Natura a la Estación Insurgentes del SITT <br>1er salida: 4:20 am",
+    "geometry_type": "LineString"
+  },
+  {
+    "folder": "Otros",
+    "index": 5,
+    "name": "Estación Insurgentes-Garita de Otay",
+    "description": "Ruta del SITT",
+    "geometry_type": "LineString"
+  },
+  {
+    "folder": "Otros",
+    "index": 6,
+    "name": "Estación Insurgentes-Morita",
+    "description": "Ruta alimentadora del SITT <br>5:00am a 6:00pm",
+    "geometry_type": "LineString"
+  },
+  {
+    "folder": "Otros",
+    "index": 7,
+    "name": "Ruta Granjas Familiares La Esperanza - 5y10",
+    "description": "Ruta de Granjas Familiares La Esperanza a 5 y 10 pasando por El Rubí. <br>Tarifa: Pendiente<br>Bases: Pendiente",
+    "geometry_type": "LineString"
+  },
+  {
+    "folder": "Otros",
+    "index": 8,
+    "name": "Lomás de San Martín - Villa Urrutia- 3 de Octubre- 5y10",
+    "description": "Camiones Blancos con franja Amarilla y Azul<br>Tarifa: Pendiente<br>Base: Pendiente<br>Horarios: Pendiente",
+    "geometry_type": "LineString"
+  },
+  {
+    "folder": "Otros",
+    "index": 9,
+    "name": "Dirección Municipal de Vialidad y Transporte",
+    "description": null,
+    "geometry_type": "other"
+  },
+  {
+    "folder": "Otros",
+    "index": 10,
+    "name": "Cimabus",
+    "description": "Desde La Presa hasta la UABC <br>Horario Matutino: <br>Salidas: 6:00 am - Regreso: 2:00pm <br>Horario Vespertino: <br>Salidas: 4:00pm - Regreso: 10:00pm<br>Tarifa: $8 pesos.",
+    "geometry_type": "LineString"
+  },
+  {
+    "folder": "Otros",
+    "index": 11,
+    "name": "RIDE R1: 5y10- Refugio - UABC Valle de las Palmas",
+    "description": "(Exclusivo Docentes y Estudiantes)<br>Desde 5y10: $20<br>Desde El Refugio: $15",
+    "geometry_type": "LineString"
+  },
+  {
+    "folder": "Otros",
+    "index": 12,
+    "name": "Ruta Violeta #2",
+    "description": "Natura - Centro Comunitario La Mesa",
+    "geometry_type": "LineString"
+  },
+  {
+    "folder": "Otros",
+    "index": 13,
+    "name": "Ruta Violeta #1",
+    "description": "Centro - La Presa",
+    "geometry_type": "LineString"
+  },
+  {
+    "folder": "Otros",
+    "index": 14,
+    "name": "El Hongo R2: Tecate - El Hongo - La Rumorosa",
+    "description": null,
+    "geometry_type": "LineString"
+  }
+]

@@ -1,0 +1,777 @@
+<!doctype html>
+<html lang="en">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <title>
+                            Border Express Route | Monday |
+                        Schedule | Imperial Valley Transit
+        </title>
+        <meta name="description" content="">
+        <link rel="icon" href="/favicon.ico" sizes="any">
+        <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Roboto+Mono:ital,wght@0,100..700;1,100..700&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap">
+        <script src="https://maps.googleapis.com/maps/api/js?key=AIzaSyCDPP3HrqU3dCFroUU3oUwtyskmJcjWo0w"></script>
+        <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+        <link rel="preload" as="style" href="https://schedule.ivtransit.com/build/assets/app-jHS2-y3t.css" /><link rel="modulepreload" as="script" href="https://schedule.ivtransit.com/build/assets/app-Cv4gMLs6.js" /><link rel="stylesheet" href="https://schedule.ivtransit.com/build/assets/app-jHS2-y3t.css" /><script type="module" src="https://schedule.ivtransit.com/build/assets/app-Cv4gMLs6.js"></script>        <script async src="https://www.googletagmanager.com/gtag/js?id=G-RSXX286610"></script>
+        <script>
+            window.dataLayer = window.dataLayer || [];
+            function gtag(){dataLayer.push(arguments);}
+            gtag('js', new Date());
+            gtag('config', 'G-RSXX286610');
+        </script>
+    </head>
+    <body>
+        <div id="bus" data-id="24">
+        <div class="container-fluid" id="header-wrapper" role="banner">
+            <div class="row" id="header">
+                <div class="hidden-sm hidden-md hidden-lg mobile">
+                    <div class="col-xs-12 logo">
+                        <h1>
+                            <a href="/">
+                                <svg height="100%" viewBox="0 0 637 115" width="100%" xmlns="http://www.w3.org/2000/svg"><switch><g><path d="m183.12 112.99 31.63.01 6.26-10.49 25.42.01v10.49l31.07.02.03-72.02-53.97-.02-41.98 69.81zm63.32-27.81-15.14-.01-.49-.69-.36.69 15.81-25.92h.2zm217.29 27.92 30.37.01 15.66-57.56-11.47-14.46-15.47-.01zm-87.09-1.25c13.42 2.42 27.14 3.34 43.27 3.35 19.87.01 29.96-1.91 36.21-11.99 2.12-3.43 4.75-11.3 4.75-16.95 0-15.13-10.08-15.64-21.58-15.64-15.84 0-17.86-.81-17.85-3.74 0-3.43 2.83-5.14 14.83-5.14 9.89 0 19.57 1.02 29.36 2.23l2.51-8.82-12.08-15.24c-9.56-.74-18.62-.96-25.13-.96-7.47 0-17.25.19-24.01 2.11-12.1 3.43-20.18 16.03-20.18 31.56 0 11.3 10.18 14.43 19.46 14.43 18.06.01 19.87.71 19.87 4.24 0 4.74-7.06 4.74-10.39 4.74-11.6 0-23-.92-34.49-2.33zm-95.06 1.18 31.07.01 10.2-37.52 8.46 37.52 34.29.02 15.67-58.19-10.96-13.82-16.39-.01-11.11 41.75-6.44-41.76-35.41-.01zm-101.32-.04 1.32-2.19-19.32-27.37h5.44c13.01 0 23.1-8.26 23.11-26.42 0-10.19-2.92-16.03-16.64-16.04l-59.51-.02-19.7 72.01 30.77.01 6.46-25.01 14.92 25.02zm-40.59-51.86h13.42c4.24 0 6.66 1.61 6.66 5.04 0 4.64-3.03 9.88-10.09 9.88l-13.82-.01zm-99.61 51.81 31.37.01 12.53-48.21 20.27.01 2.56-9.43-11.39-14.38-88.93-.03-6.47 23.8 52.59.02zm480.48.18 31.37.01 12.52-48.21 70.23.03 2.98-11-9.96-12.81-108.53-.04-6.46 23.8 20.37.01z" fill="#0067ac"/><path d="m428.7.15-23.03-.01-7.56 29.29 30.2.01 2.01-7.8h-17.48l.7-2.63 17.48.01 1.64-6.32-17.48-.01.82-3.28 17.48.01.68-2.58zm-45.41-.02h-5.41l-7.55 29.29 25.36.01 2.63-10.05-12.72-.01 3.22-12.48zm-40.76 29.29 25.36.01 2.63-10.05-12.72-.01 3.01-11.66-6.02-7.58h-4.7zm-20.49-11.34 6.57-10.54v10.54h-6.28l5.08 7.06h1.19v4.27l12.64.01.01-29.3-21.95-.01-17.62 29.29h14.03l2.6-4.27zm-44.66 11.31 19 .01 15.77-29.29-13.79-.01-9.45 21.09 1.24-21.09-12.76-.01zm-61.56-11.35 6.57-10.54v10.54h-6.3l5.08 7.06h1.23v4.27l12.63.01.01-29.29-21.95-.01-17.62 29.29h14.03l2.57-4.27zm-34.6 11.32h12.36l6.2-22.77-5.18-6.52h-5.61zm-37.85-.02 12.51.01 2.63-10.17 6.07 10.18h14.65l-8.49-12.02h2.22c5.29 0 9.4-3.36 9.4-10.75 0-4.15-1.19-6.52-6.77-6.52l-24.21-.01zm18.18-21.08h5.46c1.73 0 2.71.66 2.71 2.05 0 1.89-1.23 4.02-4.11 4.02h-5.62zm-51.39 21.07 30.2.01 2.01-7.79-17.48-.01.7-2.62h17.48l1.64-6.32-17.48-.01.82-3.28h17.48l2.42-9.27-30.24-.01zm-19.42-20.73h5.7c1.72 0 2.54.66 2.54 2.3 0 3.77-2.46 4.63-3.9 4.63h-6.06l5.3 7.06h6.33c10.01.01 11.37-12.22 11.37-15.38 0-4.84-1.64-7.18-8.16-7.18l-23.05-.01-8.02 29.29 12.52.01 1.2-4.26 2.3-9.53zm-64.7 20.7 12.07.01 4.43-16 1.15 16.01h7.3l9.77-15.51-4.15 15.51 12.27.01 6.05-22.26-5.58-7.04-9.65-.02-8.74 15.75v-9.2l-5.2-6.55h-12.16zm-17.12-.01 12.35.01 6.25-22.96-5.02-6.34h-5.81zm428.14.16h15.02l21.31-29.29-14.53-.01-7.63 12.92-1.6-12.93-13.7-.01 6.1 22.61zm-200.75-.07 25.36.01 2.62-10.05-12.72-.01 3.23-12.5-5.34-6.74h-5.6z" fill="#00a74f"/></g><foreignObject/></switch></svg>
+                            </a>
+                        </h1>
+                    </div>
+                </div>
+                <div class="hidden-xs tablet desktop">
+                    <div class="col-sm-5 col-md-4 col-lg-4 logo">
+                        <h1>
+                            <a href="/">
+                                <svg height="100%" viewBox="0 0 637 115" width="100%" xmlns="http://www.w3.org/2000/svg"><switch><g><path d="m183.12 112.99 31.63.01 6.26-10.49 25.42.01v10.49l31.07.02.03-72.02-53.97-.02-41.98 69.81zm63.32-27.81-15.14-.01-.49-.69-.36.69 15.81-25.92h.2zm217.29 27.92 30.37.01 15.66-57.56-11.47-14.46-15.47-.01zm-87.09-1.25c13.42 2.42 27.14 3.34 43.27 3.35 19.87.01 29.96-1.91 36.21-11.99 2.12-3.43 4.75-11.3 4.75-16.95 0-15.13-10.08-15.64-21.58-15.64-15.84 0-17.86-.81-17.85-3.74 0-3.43 2.83-5.14 14.83-5.14 9.89 0 19.57 1.02 29.36 2.23l2.51-8.82-12.08-15.24c-9.56-.74-18.62-.96-25.13-.96-7.47 0-17.25.19-24.01 2.11-12.1 3.43-20.18 16.03-20.18 31.56 0 11.3 10.18 14.43 19.46 14.43 18.06.01 19.87.71 19.87 4.24 0 4.74-7.06 4.74-10.39 4.74-11.6 0-23-.92-34.49-2.33zm-95.06 1.18 31.07.01 10.2-37.52 8.46 37.52 34.29.02 15.67-58.19-10.96-13.82-16.39-.01-11.11 41.75-6.44-41.76-35.41-.01zm-101.32-.04 1.32-2.19-19.32-27.37h5.44c13.01 0 23.1-8.26 23.11-26.42 0-10.19-2.92-16.03-16.64-16.04l-59.51-.02-19.7 72.01 30.77.01 6.46-25.01 14.92 25.02zm-40.59-51.86h13.42c4.24 0 6.66 1.61 6.66 5.04 0 4.64-3.03 9.88-10.09 9.88l-13.82-.01zm-99.61 51.81 31.37.01 12.53-48.21 20.27.01 2.56-9.43-11.39-14.38-88.93-.03-6.47 23.8 52.59.02zm480.48.18 31.37.01 12.52-48.21 70.23.03 2.98-11-9.96-12.81-108.53-.04-6.46 23.8 20.37.01z" fill="#0067ac"/><path d="m428.7.15-23.03-.01-7.56 29.29 30.2.01 2.01-7.8h-17.48l.7-2.63 17.48.01 1.64-6.32-17.48-.01.82-3.28 17.48.01.68-2.58zm-45.41-.02h-5.41l-7.55 29.29 25.36.01 2.63-10.05-12.72-.01 3.22-12.48zm-40.76 29.29 25.36.01 2.63-10.05-12.72-.01 3.01-11.66-6.02-7.58h-4.7zm-20.49-11.34 6.57-10.54v10.54h-6.28l5.08 7.06h1.19v4.27l12.64.01.01-29.3-21.95-.01-17.62 29.29h14.03l2.6-4.27zm-44.66 11.31 19 .01 15.77-29.29-13.79-.01-9.45 21.09 1.24-21.09-12.76-.01zm-61.56-11.35 6.57-10.54v10.54h-6.3l5.08 7.06h1.23v4.27l12.63.01.01-29.29-21.95-.01-17.62 29.29h14.03l2.57-4.27zm-34.6 11.32h12.36l6.2-22.77-5.18-6.52h-5.61zm-37.85-.02 12.51.01 2.63-10.17 6.07 10.18h14.65l-8.49-12.02h2.22c5.29 0 9.4-3.36 9.4-10.75 0-4.15-1.19-6.52-6.77-6.52l-24.21-.01zm18.18-21.08h5.46c1.73 0 2.71.66 2.71 2.05 0 1.89-1.23 4.02-4.11 4.02h-5.62zm-51.39 21.07 30.2.01 2.01-7.79-17.48-.01.7-2.62h17.48l1.64-6.32-17.48-.01.82-3.28h17.48l2.42-9.27-30.24-.01zm-19.42-20.73h5.7c1.72 0 2.54.66 2.54 2.3 0 3.77-2.46 4.63-3.9 4.63h-6.06l5.3 7.06h6.33c10.01.01 11.37-12.22 11.37-15.38 0-4.84-1.64-7.18-8.16-7.18l-23.05-.01-8.02 29.29 12.52.01 1.2-4.26 2.3-9.53zm-64.7 20.7 12.07.01 4.43-16 1.15 16.01h7.3l9.77-15.51-4.15 15.51 12.27.01 6.05-22.26-5.58-7.04-9.65-.02-8.74 15.75v-9.2l-5.2-6.55h-12.16zm-17.12-.01 12.35.01 6.25-22.96-5.02-6.34h-5.81zm428.14.16h15.02l21.31-29.29-14.53-.01-7.63 12.92-1.6-12.93-13.7-.01 6.1 22.61zm-200.75-.07 25.36.01 2.62-10.05-12.72-.01 3.23-12.5-5.34-6.74h-5.6z" fill="#00a74f"/></g><foreignObject/></switch></svg>
+                            </a>
+                        </h1>
+                    </div>
+                    <div class="col-sm-7 col-md-8 col-lg-8 control-panel" role="navigation">
+                        <ul role="menu">
+                            <li class="options" aria-hidden="true">
+                                <h3>Options</h3>
+                                <button class="map checked"><i class="fa fa-check-square-o"></i> Show Map</button>
+                                <button class="schedule checked"><i class="fa fa-check-square-o"></i> Show Schedule</button>
+                            </li>
+                            <li class="bus" role="presentation">
+                                <a class="dropdown-toggle" href="#" data-toggle="dropdown" role="menuitem" aria-haspopup="true" aria-expanded="false">
+                                    Change Bus<br/>
+                                    <i class="fa fa-caret-down"></i>
+                                </a>
+                                <ul class="dropdown-menu" role="menu">
+                                                                            <li role="presentation">
+                                            <a href="https://schedule.ivtransit.com/bus/1" role="menuitem">
+                                                1N - Calexico to El Centro
+                                            </a>
+                                        </li>
+                                                                            <li role="presentation">
+                                            <a href="https://schedule.ivtransit.com/bus/2" role="menuitem">
+                                                1S - El Centro to Calexico
+                                            </a>
+                                        </li>
+                                                                            <li role="presentation">
+                                            <a href="https://schedule.ivtransit.com/bus/3" role="menuitem">
+                                                2N - El Centro to Niland
+                                            </a>
+                                        </li>
+                                                                            <li role="presentation">
+                                            <a href="https://schedule.ivtransit.com/bus/4" role="menuitem">
+                                                2S - Niland to El Centro
+                                            </a>
+                                        </li>
+                                                                            <li role="presentation">
+                                            <a href="https://schedule.ivtransit.com/bus/5" role="menuitem">
+                                                3E - El Centro to Holtville
+                                            </a>
+                                        </li>
+                                                                            <li role="presentation">
+                                            <a href="https://schedule.ivtransit.com/bus/6" role="menuitem">
+                                                3W - Holtville to El Centro
+                                            </a>
+                                        </li>
+                                                                            <li role="presentation">
+                                            <a href="https://schedule.ivtransit.com/bus/7" role="menuitem">
+                                                4E - Seeley to El Centro
+                                            </a>
+                                        </li>
+                                                                            <li role="presentation">
+                                            <a href="https://schedule.ivtransit.com/bus/8" role="menuitem">
+                                                4W - El Centro to Seeley
+                                            </a>
+                                        </li>
+                                                                            <li role="presentation">
+                                            <a href="https://schedule.ivtransit.com/bus/9" role="menuitem">
+                                                21N - IVC Express - Calexico to IVC
+                                            </a>
+                                        </li>
+                                                                            <li role="presentation">
+                                            <a href="https://schedule.ivtransit.com/bus/10" role="menuitem">
+                                                21S - IVC Express - IVC to Calexico
+                                            </a>
+                                        </li>
+                                                                            <li role="presentation">
+                                            <a href="https://schedule.ivtransit.com/bus/11" role="menuitem">
+                                                22N - IVC Express - IVC to Niland
+                                            </a>
+                                        </li>
+                                                                            <li role="presentation">
+                                            <a href="https://schedule.ivtransit.com/bus/12" role="menuitem">
+                                                22S - IVC Express - Niland to IVC
+                                            </a>
+                                        </li>
+                                                                            <li role="presentation">
+                                            <a href="https://schedule.ivtransit.com/bus/13" role="menuitem">
+                                                31D - Brawley to Calexico
+                                            </a>
+                                        </li>
+                                                                            <li role="presentation">
+                                            <a href="https://schedule.ivtransit.com/bus/14" role="menuitem">
+                                                32D - Calexico to Brawley
+                                            </a>
+                                        </li>
+                                                                            <li role="presentation">
+                                            <a href="https://schedule.ivtransit.com/bus/21" role="menuitem">
+                                                41N - Fast - Brawley
+                                            </a>
+                                        </li>
+                                                                            <li role="presentation">
+                                            <a href="https://schedule.ivtransit.com/bus/15" role="menuitem">
+                                                41S - Fast - Brawley
+                                            </a>
+                                        </li>
+                                                                            <li role="presentation">
+                                            <a href="https://schedule.ivtransit.com/bus/23" role="menuitem">
+                                                45E - Fast - Holtville
+                                            </a>
+                                        </li>
+                                                                            <li role="presentation">
+                                            <a href="https://schedule.ivtransit.com/bus/22" role="menuitem">
+                                                45W - Fast - Holtville
+                                            </a>
+                                        </li>
+                                                                            <li role="presentation">
+                                            <a href="https://schedule.ivtransit.com/bus/16" role="menuitem">
+                                                51N - Brawley to Bombay Beach
+                                            </a>
+                                        </li>
+                                                                            <li role="presentation">
+                                            <a href="https://schedule.ivtransit.com/bus/17" role="menuitem">
+                                                51S - Bombay Beach to Brawley
+                                            </a>
+                                        </li>
+                                                                            <li role="presentation">
+                                            <a href="https://schedule.ivtransit.com/bus/24" role="menuitem">
+                                                EXP - Calexico
+                                            </a>
+                                        </li>
+                                                                            <li role="presentation">
+                                            <a href="https://schedule.ivtransit.com/bus/18" role="menuitem">
+                                                BLU - El Centro
+                                            </a>
+                                        </li>
+                                                                            <li role="presentation">
+                                            <a href="https://schedule.ivtransit.com/bus/20" role="menuitem">
+                                                GLD - Brawley
+                                            </a>
+                                        </li>
+                                                                            <li role="presentation">
+                                            <a href="https://schedule.ivtransit.com/bus/19" role="menuitem">
+                                                GRN - El Centro
+                                            </a>
+                                        </li>
+                                                                    </ul>
+                            </li>
+                            <li class="day" role="presentation">
+                                <a class="dropdown-toggle" href="#" data-toggle="dropdown" role="menuitem" aria-haspopup="true" aria-expanded="false">
+                                    Change Day<br/>
+                                    <i class="fa fa-caret-down"></i>
+                                </a>
+                                <ul class="dropdown-menu" role="menu">
+                                                                            <li role="presentation">
+                                            <a href="https://schedule.ivtransit.com/bus/24/day/1" role="menuitem">
+                                                Monday
+                                            </a>
+                                        </li>
+                                                                            <li role="presentation">
+                                            <a href="https://schedule.ivtransit.com/bus/24/day/2" role="menuitem">
+                                                Tuesday
+                                            </a>
+                                        </li>
+                                                                            <li role="presentation">
+                                            <a href="https://schedule.ivtransit.com/bus/24/day/3" role="menuitem">
+                                                Wednesday
+                                            </a>
+                                        </li>
+                                                                            <li role="presentation">
+                                            <a href="https://schedule.ivtransit.com/bus/24/day/4" role="menuitem">
+                                                Thursday
+                                            </a>
+                                        </li>
+                                                                            <li role="presentation">
+                                            <a href="https://schedule.ivtransit.com/bus/24/day/5" role="menuitem">
+                                                Friday
+                                            </a>
+                                        </li>
+                                                                            <li role="presentation">
+                                            <a href="https://schedule.ivtransit.com/bus/24/day/6" role="menuitem">
+                                                Saturday
+                                            </a>
+                                        </li>
+                                                                            <li role="presentation">
+                                            <a href="https://schedule.ivtransit.com/bus/24/day/7" role="menuitem">
+                                                Sunday
+                                            </a>
+                                        </li>
+                                                                    </ul>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+            <div class="row" id="subheader">
+                <div class="col-xs-7 col-sm-6 col-md-6 col-lg-6 text-left bus">
+                    <h2>EXP - Calexico</h2>
+                </div>
+                <div class="col-xs-5 col-sm-6 col-md-6 col-lg-6 text-right day">
+                    <h2>Monday</h2>
+                </div>
+            </div>
+        </div>
+        <div class="container-fluid" id="content-wrapper" role="main">
+            <div class="hidden-print" id="map-wrapper" aria-hidden="true">
+                <div id="map"></div>
+            </div>
+            <div id="schedule-wrapper">
+                <div class="hidden-print" id="schedule" role="grid" aria-readonly="true">
+                    <div class="stops">
+                        <table class="table">
+                            <thead>
+                                <tr role="row">
+                                                                            <th class="stop" scope="col" data-marker-id="0" data-stop-id="297" role="columnheader">
+                                            <h3>
+                                                Imperial
+                                            </h3>
+                                            <h4>
+                                                Imperial Valley College
+                                            </h4>
+                                        </th>
+                                                                            <th class="stop" scope="col" data-marker-id="1" data-stop-id="298" role="columnheader">
+                                            <h3>
+                                                Calexico
+                                            </h3>
+                                            <h4>
+                                                East Port
+                                            </h4>
+                                        </th>
+                                                                            <th class="stop" scope="col" data-marker-id="2" data-stop-id="299" role="columnheader">
+                                            <h3>
+                                                Calexico
+                                            </h3>
+                                            <h4>
+                                                3rd Street &<br/> Paulin Avenue
+                                            </h4>
+                                        </th>
+                                                                            <th class="stop" scope="col" data-marker-id="3" data-stop-id="300" role="columnheader">
+                                            <h3>
+                                                Calexico
+                                            </h3>
+                                            <h4>
+                                                Paulin Avenue &<br/> 3rd Street
+                                            </h4>
+                                        </th>
+                                                                            <th class="stop" scope="col" data-marker-id="4" data-stop-id="301" role="columnheader">
+                                            <h3>
+                                                Calexico
+                                            </h3>
+                                            <h4>
+                                                East Port
+                                            </h4>
+                                        </th>
+                                                                            <th class="stop" scope="col" data-marker-id="5" data-stop-id="302" role="columnheader">
+                                            <h3>
+                                                Imperial
+                                            </h3>
+                                            <h4>
+                                                Imperial Valley College
+                                            </h4>
+                                        </th>
+                                                                    </tr>
+                            </thead>
+                        </table>
+                    </div>
+                    <div class="times">
+                        <table class="table">
+                            <tbody>
+                                                                    <tr class="time" role="row">
+                                                                                                                                    <td class="past" data-stop-id="137" role="gridcell">
+                                                    &#8212;
+                                                </td>
+                                                                                                                                                                                <td class="future" data-marker-id="1" data-stop-id="298" data-stop-time-id="106133" role="gridcell">
+                                                    06:30 AM
+                                                </td>
+                                                                                                                                                                                <td class="future" data-marker-id="2" data-stop-id="299" data-stop-time-id="106140" role="gridcell">
+                                                    06:50 AM
+                                                </td>
+                                                                                                                                                                                <td class="future" data-marker-id="3" data-stop-id="300" data-stop-time-id="106147" role="gridcell">
+                                                    07:00 AM
+                                                </td>
+                                                                                                                                                                                <td class="future" data-marker-id="4" data-stop-id="301" data-stop-time-id="106154" role="gridcell">
+                                                    07:20 AM
+                                                </td>
+                                                                                                                                                                                <td class="past" data-stop-id="137" role="gridcell">
+                                                    &#8212;
+                                                </td>
+                                                                                                                        </tr>
+                                                                    <tr class="time" role="row">
+                                                                                                                                    <td class="past" data-stop-id="137" role="gridcell">
+                                                    &#8212;
+                                                </td>
+                                                                                                                                                                                <td class="future" data-marker-id="1" data-stop-id="298" data-stop-time-id="106134" role="gridcell">
+                                                    07:30 AM
+                                                </td>
+                                                                                                                                                                                <td class="future" data-marker-id="2" data-stop-id="299" data-stop-time-id="106141" role="gridcell">
+                                                    07:50 AM
+                                                </td>
+                                                                                                                                                                                <td class="future" data-marker-id="3" data-stop-id="300" data-stop-time-id="106148" role="gridcell">
+                                                    08:00 AM
+                                                </td>
+                                                                                                                                                                                <td class="future" data-marker-id="4" data-stop-id="301" data-stop-time-id="106155" role="gridcell">
+                                                    08:20 AM
+                                                </td>
+                                                                                                                                                                                <td class="past" data-stop-id="137" role="gridcell">
+                                                    &#8212;
+                                                </td>
+                                                                                                                        </tr>
+                                                                    <tr class="time" role="row">
+                                                                                                                                    <td class="past" data-stop-id="137" role="gridcell">
+                                                    &#8212;
+                                                </td>
+                                                                                                                                                                                <td class="future" data-marker-id="1" data-stop-id="298" data-stop-time-id="106135" role="gridcell">
+                                                    08:30 AM
+                                                </td>
+                                                                                                                                                                                <td class="future" data-marker-id="2" data-stop-id="299" data-stop-time-id="106142" role="gridcell">
+                                                    08:50 AM
+                                                </td>
+                                                                                                                                                                                <td class="future" data-marker-id="3" data-stop-id="300" data-stop-time-id="106149" role="gridcell">
+                                                    09:00 AM
+                                                </td>
+                                                                                                                                                                                <td class="future" data-marker-id="4" data-stop-id="301" data-stop-time-id="106156" role="gridcell">
+                                                    09:20 AM
+                                                </td>
+                                                                                                                                                                                <td class="past" data-stop-id="137" role="gridcell">
+                                                    &#8212;
+                                                </td>
+                                                                                                                        </tr>
+                                                                    <tr class="time" role="row">
+                                                                                                                                    <td class="past" data-stop-id="137" role="gridcell">
+                                                    &#8212;
+                                                </td>
+                                                                                                                                                                                <td class="future" data-marker-id="1" data-stop-id="298" data-stop-time-id="106136" role="gridcell">
+                                                    09:30 AM
+                                                </td>
+                                                                                                                                                                                <td class="future" data-marker-id="2" data-stop-id="299" data-stop-time-id="106143" role="gridcell">
+                                                    09:50 AM
+                                                </td>
+                                                                                                                                                                                <td class="future" data-marker-id="3" data-stop-id="300" data-stop-time-id="106150" role="gridcell">
+                                                    10:00 AM
+                                                </td>
+                                                                                                                                                                                <td class="past" data-stop-id="152" role="gridcell">
+                                                    &#8212;
+                                                </td>
+                                                                                                                                                                                <td class="future" data-marker-id="5" data-stop-id="302" data-stop-time-id="106164" role="gridcell">
+                                                    10:30 AM
+                                                </td>
+                                                                                                                        </tr>
+                                                                    <tr class="time" role="row">
+                                                                                                                                    <td class="future" data-marker-id="0" data-stop-id="297" data-stop-time-id="106130" role="gridcell">
+                                                    11:30 AM
+                                                </td>
+                                                                                                                                                                                <td class="past" data-stop-id="152" role="gridcell">
+                                                    &#8212;
+                                                </td>
+                                                                                                                                                                                <td class="future" data-marker-id="2" data-stop-id="299" data-stop-time-id="106144" role="gridcell">
+                                                    12:10 PM
+                                                </td>
+                                                                                                                                                                                <td class="future" data-marker-id="3" data-stop-id="300" data-stop-time-id="106151" role="gridcell">
+                                                    12:10 PM
+                                                </td>
+                                                                                                                                                                                <td class="future" data-marker-id="4" data-stop-id="301" data-stop-time-id="106158" role="gridcell">
+                                                    12:30 PM
+                                                </td>
+                                                                                                                                                                                <td class="past" data-stop-id="137" role="gridcell">
+                                                    &#8212;
+                                                </td>
+                                                                                                                        </tr>
+                                                                    <tr class="time" role="row">
+                                                                                                                                    <td class="past" data-stop-id="137" role="gridcell">
+                                                    &#8212;
+                                                </td>
+                                                                                                                                                                                <td class="future" data-marker-id="1" data-stop-id="298" data-stop-time-id="106138" role="gridcell">
+                                                    12:30 PM
+                                                </td>
+                                                                                                                                                                                <td class="future" data-marker-id="2" data-stop-id="299" data-stop-time-id="106145" role="gridcell">
+                                                    12:50 PM
+                                                </td>
+                                                                                                                                                                                <td class="future" data-marker-id="3" data-stop-id="300" data-stop-time-id="106152" role="gridcell">
+                                                    01:00 PM
+                                                </td>
+                                                                                                                                                                                <td class="future" data-marker-id="4" data-stop-id="301" data-stop-time-id="106159" role="gridcell">
+                                                    01:20 PM
+                                                </td>
+                                                                                                                                                                                <td class="past" data-stop-id="137" role="gridcell">
+                                                    &#8212;
+                                                </td>
+                                                                                                                        </tr>
+                                                                    <tr class="time" role="row">
+                                                                                                                                    <td class="past" data-stop-id="137" role="gridcell">
+                                                    &#8212;
+                                                </td>
+                                                                                                                                                                                <td class="future" data-marker-id="1" data-stop-id="298" data-stop-time-id="106139" role="gridcell">
+                                                    01:30 PM
+                                                </td>
+                                                                                                                                                                                <td class="future" data-marker-id="2" data-stop-id="299" data-stop-time-id="106146" role="gridcell">
+                                                    01:50 PM
+                                                </td>
+                                                                                                                                                                                <td class="past" data-stop-id="52" role="gridcell">
+                                                    &#8212;
+                                                </td>
+                                                                                                                                                                                <td class="past" data-stop-id="152" role="gridcell">
+                                                    &#8212;
+                                                </td>
+                                                                                                                                                                                <td class="past" data-stop-id="137" role="gridcell">
+                                                    &#8212;
+                                                </td>
+                                                                                                                        </tr>
+                                                            </tbody>
+                        </table>
+                    </div>
+                </div>
+                <div class="visible-print" id="schedule-print" aria-hidden="true">
+                                            <table class="table">
+                            <thead>
+                                <tr>
+                                    <th></th>
+                                                                            <th>
+                                            <h3>Imperial</h3>
+                                            <h4>Imperial Valley College</h4>
+                                        </th>
+                                                                            <th>
+                                            <h3>Calexico</h3>
+                                            <h4>East Port</h4>
+                                        </th>
+                                                                            <th>
+                                            <h3>Calexico</h3>
+                                            <h4>3rd Street &<br/> Paulin Avenue</h4>
+                                        </th>
+                                                                            <th>
+                                            <h3>Calexico</h3>
+                                            <h4>Paulin Avenue &<br/> 3rd Street</h4>
+                                        </th>
+                                                                                                        </tr>
+                            </thead>
+                            <tbody>
+                                                                    <tr>
+                                        <td class="text-right">#1</td>
+                                                                                                                                    <td>&#8212;</td>
+                                                                                                                                                                                <td>06:30 AM</td>
+                                                                                                                                                                                <td>06:50 AM</td>
+                                                                                                                                                                                <td>07:00 AM</td>
+                                                                                                                                                                </tr>
+                                                                    <tr>
+                                        <td class="text-right">#2</td>
+                                                                                                                                    <td>&#8212;</td>
+                                                                                                                                                                                <td>07:30 AM</td>
+                                                                                                                                                                                <td>07:50 AM</td>
+                                                                                                                                                                                <td>08:00 AM</td>
+                                                                                                                                                                </tr>
+                                                                    <tr>
+                                        <td class="text-right">#3</td>
+                                                                                                                                    <td>&#8212;</td>
+                                                                                                                                                                                <td>08:30 AM</td>
+                                                                                                                                                                                <td>08:50 AM</td>
+                                                                                                                                                                                <td>09:00 AM</td>
+                                                                                                                                                                </tr>
+                                                                    <tr>
+                                        <td class="text-right">#4</td>
+                                                                                                                                    <td>&#8212;</td>
+                                                                                                                                                                                <td>09:30 AM</td>
+                                                                                                                                                                                <td>09:50 AM</td>
+                                                                                                                                                                                <td>10:00 AM</td>
+                                                                                                                                                                </tr>
+                                                                    <tr>
+                                        <td class="text-right">#5</td>
+                                                                                                                                    <td>11:30 AM</td>
+                                                                                                                                                                                <td>&#8212;</td>
+                                                                                                                                                                                <td>12:10 PM</td>
+                                                                                                                                                                                <td>12:10 PM</td>
+                                                                                                                                                                </tr>
+                                                                    <tr>
+                                        <td class="text-right">#6</td>
+                                                                                                                                    <td>&#8212;</td>
+                                                                                                                                                                                <td>12:30 PM</td>
+                                                                                                                                                                                <td>12:50 PM</td>
+                                                                                                                                                                                <td>01:00 PM</td>
+                                                                                                                                                                </tr>
+                                                                    <tr>
+                                        <td class="text-right">#7</td>
+                                                                                                                                    <td>&#8212;</td>
+                                                                                                                                                                                <td>01:30 PM</td>
+                                                                                                                                                                                <td>01:50 PM</td>
+                                                                                                                                                                                <td>&#8212;</td>
+                                                                                                                                                                </tr>
+                                                            </tbody>
+                        </table>
+                                            <table class="table">
+                            <thead>
+                                <tr>
+                                    <th></th>
+                                                                            <th>
+                                            <h3>Calexico</h3>
+                                            <h4>East Port</h4>
+                                        </th>
+                                                                            <th>
+                                            <h3>Imperial</h3>
+                                            <h4>Imperial Valley College</h4>
+                                        </th>
+                                                                                                                <th colspan="2"></th>
+                                                                    </tr>
+                            </thead>
+                            <tbody>
+                                                                    <tr>
+                                        <td class="text-right">#1</td>
+                                                                                                                                    <td>07:20 AM</td>
+                                                                                                                                                                                <td>&#8212;</td>
+                                                                                                                                                                        <td colspan="2"></td>
+                                                                            </tr>
+                                                                    <tr>
+                                        <td class="text-right">#2</td>
+                                                                                                                                    <td>08:20 AM</td>
+                                                                                                                                                                                <td>&#8212;</td>
+                                                                                                                                                                        <td colspan="2"></td>
+                                                                            </tr>
+                                                                    <tr>
+                                        <td class="text-right">#3</td>
+                                                                                                                                    <td>09:20 AM</td>
+                                                                                                                                                                                <td>&#8212;</td>
+                                                                                                                                                                        <td colspan="2"></td>
+                                                                            </tr>
+                                                                    <tr>
+                                        <td class="text-right">#4</td>
+                                                                                                                                    <td>&#8212;</td>
+                                                                                                                                                                                <td>10:30 AM</td>
+                                                                                                                                                                        <td colspan="2"></td>
+                                                                            </tr>
+                                                                    <tr>
+                                        <td class="text-right">#5</td>
+                                                                                                                                    <td>12:30 PM</td>
+                                                                                                                                                                                <td>&#8212;</td>
+                                                                                                                                                                        <td colspan="2"></td>
+                                                                            </tr>
+                                                                    <tr>
+                                        <td class="text-right">#6</td>
+                                                                                                                                    <td>01:20 PM</td>
+                                                                                                                                                                                <td>&#8212;</td>
+                                                                                                                                                                        <td colspan="2"></td>
+                                                                            </tr>
+                                                                    <tr>
+                                        <td class="text-right">#7</td>
+                                                                                                                                    <td>&#8212;</td>
+                                                                                                                                                                                <td>&#8212;</td>
+                                                                                                                                                                        <td colspan="2"></td>
+                                                                            </tr>
+                                                            </tbody>
+                        </table>
+                                    </div>
+            </div>
+        </div>
+        <div class="container-fluid" id="footer-wrapper" role="contentinfo">
+            <div class="row" id="footer">
+                <div class="hidden-sm hidden-md hidden-lg hidden-print mobile" aria-hidden="true">
+                    <div class="col-xs-4 toggle">
+                        <a class="opened" href="#">
+                            Show<br/>
+                            Map
+                        </a>
+                    </div>
+                    <div class="col-xs-4 bus">
+                        <a class="closed" href="#">
+                            <i class="fa fa-caret-up"></i><br/>
+                            Change<br/>
+                            Bus
+                        </a>
+                        <ul class="hidden">
+                                                            <li>
+                                    <a href="https://schedule.ivtransit.com/bus/1">
+                                        1N - Calexico to El Centro
+                                    </a>
+                                </li>
+                                                            <li>
+                                    <a href="https://schedule.ivtransit.com/bus/2">
+                                        1S - El Centro to Calexico
+                                    </a>
+                                </li>
+                                                            <li>
+                                    <a href="https://schedule.ivtransit.com/bus/3">
+                                        2N - El Centro to Niland
+                                    </a>
+                                </li>
+                                                            <li>
+                                    <a href="https://schedule.ivtransit.com/bus/4">
+                                        2S - Niland to El Centro
+                                    </a>
+                                </li>
+                                                            <li>
+                                    <a href="https://schedule.ivtransit.com/bus/5">
+                                        3E - El Centro to Holtville
+                                    </a>
+                                </li>
+                                                            <li>
+                                    <a href="https://schedule.ivtransit.com/bus/6">
+                                        3W - Holtville to El Centro
+                                    </a>
+                                </li>
+                                                            <li>
+                                    <a href="https://schedule.ivtransit.com/bus/7">
+                                        4E - Seeley to El Centro
+                                    </a>
+                                </li>
+                                                            <li>
+                                    <a href="https://schedule.ivtransit.com/bus/8">
+                                        4W - El Centro to Seeley
+                                    </a>
+                                </li>
+                                                            <li>
+                                    <a href="https://schedule.ivtransit.com/bus/9">
+                                        21N - IVC Express - Calexico to IVC
+                                    </a>
+                                </li>
+                                                            <li>
+                                    <a href="https://schedule.ivtransit.com/bus/10">
+                                        21S - IVC Express - IVC to Calexico
+                                    </a>
+                                </li>
+                                                            <li>
+                                    <a href="https://schedule.ivtransit.com/bus/11">
+                                        22N - IVC Express - IVC to Niland
+                                    </a>
+                                </li>
+                                                            <li>
+                                    <a href="https://schedule.ivtransit.com/bus/12">
+                                        22S - IVC Express - Niland to IVC
+                                    </a>
+                                </li>
+                                                            <li>
+                                    <a href="https://schedule.ivtransit.com/bus/13">
+                                        31D - Brawley to Calexico
+                                    </a>
+                                </li>
+                                                            <li>
+                                    <a href="https://schedule.ivtransit.com/bus/14">
+                                        32D - Calexico to Brawley
+                                    </a>
+                                </li>
+                                                            <li>
+                                    <a href="https://schedule.ivtransit.com/bus/21">
+                                        41N - Fast - Brawley
+                                    </a>
+                                </li>
+                                                            <li>
+                                    <a href="https://schedule.ivtransit.com/bus/15">
+                                        41S - Fast - Brawley
+                                    </a>
+                                </li>
+                                                            <li>
+                                    <a href="https://schedule.ivtransit.com/bus/23">
+                                        45E - Fast - Holtville
+                                    </a>
+                                </li>
+                                                            <li>
+                                    <a href="https://schedule.ivtransit.com/bus/22">
+                                        45W - Fast - Holtville
+                                    </a>
+                                </li>
+                                                            <li>
+                                    <a href="https://schedule.ivtransit.com/bus/16">
+                                        51N - Brawley to Bombay Beach
+                                    </a>
+                                </li>
+                                                            <li>
+                                    <a href="https://schedule.ivtransit.com/bus/17">
+                                        51S - Bombay Beach to Brawley
+                                    </a>
+                                </li>
+                                                            <li>
+                                    <a href="https://schedule.ivtransit.com/bus/24">
+                                        EXP - Calexico
+                                    </a>
+                                </li>
+                                                            <li>
+                                    <a href="https://schedule.ivtransit.com/bus/18">
+                                        BLU - El Centro
+                                    </a>
+                                </li>
+                                                            <li>
+                                    <a href="https://schedule.ivtransit.com/bus/20">
+                                        GLD - Brawley
+                                    </a>
+                                </li>
+                                                            <li>
+                                    <a href="https://schedule.ivtransit.com/bus/19">
+                                        GRN - El Centro
+                                    </a>
+                                </li>
+                                                    </ul>
+                    </div>
+                    <div class="col-xs-4 day">
+                        <a class="closed" href="#">
+                            <i class="fa fa-caret-up"></i><br/>
+                            Change<br/>
+                            Day
+                        </a>
+                        <ul class="hidden">
+                                                            <li>
+                                    <a href="https://schedule.ivtransit.com/bus/24/day/1">
+                                        Monday
+                                    </a>
+                                </li>
+                                                            <li>
+                                    <a href="https://schedule.ivtransit.com/bus/24/day/2">
+                                        Tuesday
+                                    </a>
+                                </li>
+                                                            <li>
+                                    <a href="https://schedule.ivtransit.com/bus/24/day/3">
+                                        Wednesday
+                                    </a>
+                                </li>
+                                                            <li>
+                                    <a href="https://schedule.ivtransit.com/bus/24/day/4">
+                                        Thursday
+                                    </a>
+                                </li>
+                                                            <li>
+                                    <a href="https://schedule.ivtransit.com/bus/24/day/5">
+                                        Friday
+                                    </a>
+                                </li>
+                                                            <li>
+                                    <a href="https://schedule.ivtransit.com/bus/24/day/6">
+                                        Saturday
+                                    </a>
+                                </li>
+                                                            <li>
+                                    <a href="https://schedule.ivtransit.com/bus/24/day/7">
+                                        Sunday
+                                    </a>
+                                </li>
+                                                    </ul>
+                    </div>
+                </div>
+                <div class="hidden-xs tablet desktop">
+                    <div class="col-xs-12 col-sm-12 col-md-12 col-lg-12">
+                        2026 &copy; <a href="https://www.ivtransit.com" rel="noopener noreferrer" target="_blank">Imperial Valley Transit</a> | Developed by <a href="https://www.conveyorgroup.com" rel="noopener noreferrer" target="_blank">Conveyor Group</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    </body>
+</html>

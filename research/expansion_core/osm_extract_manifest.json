@@ -1,0 +1,11 @@
+{
+  "road_ways": 253668,
+  "reference_points": 13729,
+  "transit_relations_mexico": 2526,
+  "invalid_ways": 0,
+  "seconds": 320.62,
+  "source_url": "https://download.geofabrik.de/north-america/mexico-latest.osm.pbf",
+  "source_snapshot": "2026-10-31T21:23:06Z",
+  "source_sha256": "aafa71fbee7709f2f7ce5b5bb0cdadf0429291636b97687a2626118670d39ee5",
+  "rights": "\u00a9 OpenStreetMap contributors, ODbL1.0. Roads are reference data, not bus-service evidence."
+}

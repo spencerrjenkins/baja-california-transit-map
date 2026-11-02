@@ -1,0 +1,79 @@
+#!/usr/bin/env python3
+"""Stage reproducibility inputs and create the downloadable research ZIP.
+
+Only explicitly selected deliverables are copied. Proprietary/raw research
+caches, browser profiles and the virtual environment are never packaged.
+"""
+import hashlib
+import json
+import shutil
+import subprocess
+import sys
+import zipfile
+from pathlib import Path
+
+ROOT=Path(__file__).resolve().parents[1]
+OUT=ROOT/"output"
+
+
+def copy_tree(source,destination):
+    if source.exists():shutil.copytree(source,destination,dirs_exist_ok=True,ignore=shutil.ignore_patterns("__pycache__",".DS_Store","*.pyc"))
+
+
+def stage():
+    copy_tree(ROOT/"scripts",OUT/"scripts")
+    copy_tree(ROOT/"tests",OUT/"tests")
+    copy_tree(ROOT/"docs",OUT/"docs")
+    copy_tree(ROOT/"research/schema",OUT/"research/schema")
+    for name in ["requirements.txt","requirements.lock.txt","RESEARCH_CHECKPOINT.md"]:
+        shutil.copyfile(ROOT/name,OUT/name)
+    # Official feed extracts with explicit producer redistribution terms.
+    feeds=OUT/"sources/input_feeds";feeds.mkdir(parents=True,exist_ok=True)
+    for provider in ["mts","ivt"]:
+        name=provider+"_official_input_feed_extract.zip"
+        shutil.copyfile(ROOT/"research/through_services/feed_extracts"/name,feeds/name)
+    # YCAT facts/provenance are retained; its raw feed is not bundled because
+    # no explicit redistribution permission was located.
+    ycat=feeds/"ycat_official_input_feed_extract.zip"
+    if ycat.exists():ycat.unlink()
+    copy_tree(ROOT/"research/through_services/validation",OUT/"validation/gtfs")
+    extra=ROOT/"research/through_services/VALIDATION_SUMMARY.json"
+    if extra.exists():shutil.copyfile(extra,OUT/"validation/gtfs/VALIDATION_SUMMARY.json")
+    rights=ROOT/"research/through_services/FEED_RIGHTS.md"
+    if rights.exists():shutil.copyfile(rights,OUT/"sources/FEED_RIGHTS.md")
+    for name in ["PASSENGER_SCENARIOS.md","PASSENGER_SCENARIOS.json","PASSENGER_SCENARIOS.csv"]:
+        source=ROOT/"research/through_services"/name
+        if source.exists():shutil.copyfile(source,OUT/"audits"/name)
+    if (ROOT/"research/through_services/PASSENGER_SCENARIOS.json").exists():
+        subprocess.run([sys.executable,str(ROOT/"scripts/audit_local_scenarios.py")],check=True,capture_output=True)
+    for part in ["municipal_gis","local_networks","through_services"]:
+        folder=OUT/"research/checkpoints"/part;folder.mkdir(parents=True,exist_ok=True)
+        for filename in ["bundle.json","RESEARCH_SUMMARY.md","VALIDATION_SUMMARY.json","validation.json","crs_validation.json","core_review.json","FEED_RIGHTS.md"]:
+            source=ROOT/"research"/part/filename
+            if source.exists():shutil.copyfile(source,folder/filename)
+        for source in (ROOT/"research"/part).glob("*.py"):shutil.copyfile(source,folder/source.name)
+        copy_tree(ROOT/"research"/part/"scripts",folder/"scripts")
+    # Include the factual core bundle, not its raw booking/API/source cache.
+    core=OUT/"research/checkpoints/core";core.mkdir(parents=True,exist_ok=True)
+    shutil.copyfile(ROOT/"research/core/bundle.json",core/"bundle.json")
+    (feeds/"README.md").write_text("# Official input feed extracts\n\nMTS and IVT extracts preserve original agency IDs and source stop times for the relevant border feeder subset. Producer reuse terms are recorded in the source ledger. Current canonical GTFS Validator v8.0.1 reports are in `validation/gtfs/` at the package root: zero errors, original-source warnings retained. These are imported official inputs, not reconstructed statewide GTFS or a realtime service.\n\nYCAT's raw extract is withheld because no explicit redistribution license was located. Retrieve the producer feed using the URL and checksum in `tables/sources.csv`; the attributed normalized records and validation report remain available. No logo or browser/account data is bundled.\n",encoding="utf-8")
+
+
+def package():
+    stage()
+    excluded={"Baja_California_Transporte_Publico.zip","checksums.sha256","release_manifest.json"}
+    files=sorted(p for p in OUT.rglob("*") if p.is_file() and p.name not in excluded and "__pycache__" not in p.parts and p.name!=".DS_Store")
+    manifest=[dict(path=str(p.relative_to(OUT)),bytes=p.stat().st_size,sha256=hashlib.sha256(p.read_bytes()).hexdigest()) for p in files]
+    (OUT/"release_manifest.json").write_text(json.dumps(dict(cutoff="2026-11-01",exhaustive=False,files=manifest),ensure_ascii=False,indent=2),encoding="utf-8")
+    (OUT/"checksums.sha256").write_text("\n".join(f"{r['sha256']}  {r['path']}" for r in manifest)+"\n",encoding="utf-8")
+    files.extend([OUT/"release_manifest.json",OUT/"checksums.sha256"])
+    target=OUT/"Baja_California_Transporte_Publico.zip"
+    with zipfile.ZipFile(target,"w",compression=zipfile.ZIP_DEFLATED,compresslevel=6) as archive:
+        for file in sorted(files):archive.write(file,file.relative_to(OUT))
+    with zipfile.ZipFile(target) as archive:
+        failure=archive.testzip()
+        if failure:raise ValueError("Invalid ZIP member: "+failure)
+    print(json.dumps(dict(zip=str(target),bytes=target.stat().st_size,files=len(files),sha256=hashlib.sha256(target.read_bytes()).hexdigest()),indent=2))
+
+
+if __name__=="__main__":package()

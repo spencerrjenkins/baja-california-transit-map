@@ -1,0 +1,2991 @@
+[
+  {
+    "osm_type": "way",
+    "osm_id": 124096579,
+    "lon": -108.47301294121397,
+    "lat": 25.570119400000003,
+    "location_precision": "mapped_terminal_feature_representative_point_not_entrance",
+    "tags": {
+      "amenity": "bus_station",
+      "name": "Central Camionera Municipal"
+    },
+    "geometry": {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [
+            -108.473496,
+            25.5708501
+          ],
+          [
+            -108.4729797,
+            25.570985
+          ],
+          [
+            -108.4725304,
+            25.5693887
+          ],
+          [
+            -108.4730454,
+            25.5692532
+          ],
+          [
+            -108.473496,
+            25.5708501
+          ]
+        ]
+      ]
+    }
+  },
+  {
+    "osm_type": "way",
+    "osm_id": 144943467,
+    "lon": -110.31550485208334,
+    "lat": 24.16339495,
+    "location_precision": "mapped_terminal_feature_representative_point_not_entrance",
+    "tags": {
+      "amenity": "bus_station",
+      "bus": "yes",
+      "name": "Terminal Turistica de Autobus",
+      "public_transport": "station"
+    },
+    "geometry": {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [
+            -110.3159427,
+            24.1636972
+          ],
+          [
+            -110.3157361,
+            24.1637926
+          ],
+          [
+            -110.3155108,
+            24.1635822
+          ],
+          [
+            -110.3151782,
+            24.1632077
+          ],
+          [
+            -110.3153016,
+            24.1631466
+          ],
+          [
+            -110.3154304,
+            24.1631392
+          ],
+          [
+            -110.3159427,
+            24.1636972
+          ]
+        ]
+      ]
+    }
+  },
+  {
+    "osm_type": "way",
+    "osm_id": 154038180,
+    "lon": -109.05251856509295,
+    "lat": 25.59962775,
+    "location_precision": "mapped_terminal_feature_representative_point_not_entrance",
+    "tags": {
+      "amenity": "bus_station",
+      "building": "yes",
+      "name": "Busterminal"
+    },
+    "geometry": {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [
+            -109.0525724,
+            25.5998598
+          ],
+          [
+            -109.0525721,
+            25.5997082
+          ],
+          [
+            -109.0525718,
+            25.5995472
+          ],
+          [
+            -109.052465,
+            25.5995473
+          ],
+          [
+            -109.0524657,
+            25.59986
+          ],
+          [
+            -109.0525724,
+            25.5998598
+          ]
+        ]
+      ]
+    }
+  },
+  {
+    "osm_type": "way",
+    "osm_id": 175300280,
+    "lon": -109.44545485865862,
+    "lat": 27.0793912,
+    "location_precision": "mapped_terminal_feature_representative_point_not_entrance",
+    "tags": {
+      "addr:housenumber": "17",
+      "addr:postcode": "85800",
+      "addr:street": "Guerrero",
+      "amenity": "bus_station",
+      "bus": "yes",
+      "name": "Transportes Baldomero Corral",
+      "public_transport": "station"
+    },
+    "geometry": {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [
+            -109.4452402,
+            27.0796802
+          ],
+          [
+            -109.4451839,
+            27.0792407
+          ],
+          [
+            -109.4456766,
+            27.0791851
+          ],
+          [
+            -109.4457284,
+            27.0795417
+          ],
+          [
+            -109.4454816,
+            27.0795703
+          ],
+          [
+            -109.4454916,
+            27.079658
+          ],
+          [
+            -109.4452402,
+            27.0796802
+          ]
+        ]
+      ]
+    }
+  },
+  {
+    "osm_type": "way",
+    "osm_id": 175300426,
+    "lon": -109.44560013204861,
+    "lat": 27.080446000000002,
+    "location_precision": "mapped_terminal_feature_representative_point_not_entrance",
+    "tags": {
+      "addr:housenumber": "s/n",
+      "addr:postcode": "85800",
+      "addr:street": "Hidalgo esq. No Reelección",
+      "amenity": "bus_station",
+      "bus": "yes",
+      "name": "Tufesa",
+      "public_transport": "station"
+    },
+    "geometry": {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [
+            -109.4458762,
+            27.0805672
+          ],
+          [
+            -109.4458596,
+            27.0804408
+          ],
+          [
+            -109.4457587,
+            27.0804512
+          ],
+          [
+            -109.4457415,
+            27.0803201
+          ],
+          [
+            -109.44543,
+            27.0803524
+          ],
+          [
+            -109.4454583,
+            27.0805687
+          ],
+          [
+            -109.4457735,
+            27.080536
+          ],
+          [
+            -109.4457789,
+            27.0805773
+          ],
+          [
+            -109.4458762,
+            27.0805672
+          ]
+        ]
+      ]
+    }
+  },
+  {
+    "osm_type": "way",
+    "osm_id": 283477908,
+    "lon": -114.84442896145579,
+    "lat": 31.01694375,
+    "location_precision": "mapped_terminal_feature_representative_point_not_entrance",
+    "tags": {
+      "amenity": "bus_station",
+      "name": "Terminal de Autobuses de San Felipe",
+      "source": "survey"
+    },
+    "geometry": {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [
+            -114.8444304,
+            31.0170466
+          ],
+          [
+            -114.8443472,
+            31.0168857
+          ],
+          [
+            -114.8444465,
+            31.0168811
+          ],
+          [
+            -114.8445124,
+            31.0170018
+          ],
+          [
+            -114.8445189,
+            31.0170466
+          ],
+          [
+            -114.8444304,
+            31.0170466
+          ]
+        ]
+      ]
+    }
+  },
+  {
+    "osm_type": "way",
+    "osm_id": 288991063,
+    "lon": -110.92972614572938,
+    "lat": 29.077774050000002,
+    "location_precision": "mapped_terminal_feature_representative_point_not_entrance",
+    "tags": {
+      "amenity": "bus_station",
+      "building": "yes",
+      "name": "Central de Autobuses de Hermosillo"
+    },
+    "geometry": {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [
+            -110.9302332,
+            29.0778561
+          ],
+          [
+            -110.9298413,
+            29.0779121
+          ],
+          [
+            -110.9298437,
+            29.0779281
+          ],
+          [
+            -110.9298527,
+            29.0779889
+          ],
+          [
+            -110.9298588,
+            29.0780299
+          ],
+          [
+            -110.9296898,
+            29.0780521
+          ],
+          [
+            -110.9296847,
+            29.0780231
+          ],
+          [
+            -110.9296719,
+            29.0779509
+          ],
+          [
+            -110.9296681,
+            29.077937
+          ],
+          [
+            -110.9292557,
+            29.0779942
+          ],
+          [
+            -110.9292288,
+            29.0779056
+          ],
+          [
+            -110.9292497,
+            29.0778926
+          ],
+          [
+            -110.9292169,
+            29.0776842
+          ],
+          [
+            -110.9291931,
+            29.0776035
+          ],
+          [
+            -110.9297116,
+            29.0775175
+          ],
+          [
+            -110.9300156,
+            29.0774758
+          ],
+          [
+            -110.9301825,
+            29.0774498
+          ],
+          [
+            -110.9302391,
+            29.077679
+          ],
+          [
+            -110.9302093,
+            29.077692
+          ],
+          [
+            -110.9302332,
+            29.0778561
+          ]
+        ]
+      ]
+    }
+  },
+  {
+    "osm_type": "way",
+    "osm_id": 360984092,
+    "lon": -110.38667952068063,
+    "lat": 29.426503699999998,
+    "location_precision": "mapped_terminal_feature_representative_point_not_entrance",
+    "tags": {
+      "amenity": "bus_station",
+      "name": "Central de Autobuses Ures, Sonora."
+    },
+    "geometry": {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [
+            -110.3870383,
+            29.4266003
+          ],
+          [
+            -110.3865625,
+            29.4267717
+          ],
+          [
+            -110.3865334,
+            29.4267306
+          ],
+          [
+            -110.386303,
+            29.4263868
+          ],
+          [
+            -110.3865449,
+            29.4262884
+          ],
+          [
+            -110.3867778,
+            29.4261958
+          ],
+          [
+            -110.3869171,
+            29.4264071
+          ],
+          [
+            -110.3870383,
+            29.4266003
+          ]
+        ]
+      ]
+    }
+  },
+  {
+    "osm_type": "way",
+    "osm_id": 382043197,
+    "lon": -115.0650911975564,
+    "lat": 32.55250185,
+    "location_precision": "mapped_terminal_feature_representative_point_not_entrance",
+    "tags": {
+      "amenity": "bus_station",
+      "name": "Parada De Autobuses"
+    },
+    "geometry": {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [
+            -115.0651258,
+            32.5525146
+          ],
+          [
+            -115.0651212,
+            32.552488
+          ],
+          [
+            -115.0650567,
+            32.55249
+          ],
+          [
+            -115.0650609,
+            32.5525137
+          ],
+          [
+            -115.0651258,
+            32.5525146
+          ]
+        ]
+      ]
+    }
+  },
+  {
+    "osm_type": "way",
+    "osm_id": 510899916,
+    "lon": -108.07618524080445,
+    "lat": 25.45903665,
+    "location_precision": "mapped_terminal_feature_representative_point_not_entrance",
+    "tags": {
+      "amenity": "bus_station",
+      "building": "yes",
+      "name": "TAP"
+    },
+    "geometry": {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [
+            -108.0762015,
+            25.4591523
+          ],
+          [
+            -108.0763005,
+            25.458984
+          ],
+          [
+            -108.076169,
+            25.4589209
+          ],
+          [
+            -108.07607,
+            25.4590893
+          ],
+          [
+            -108.0762015,
+            25.4591523
+          ]
+        ]
+      ]
+    }
+  },
+  {
+    "osm_type": "way",
+    "osm_id": 510901257,
+    "lon": -108.08284203986159,
+    "lat": 25.46090655,
+    "location_precision": "mapped_terminal_feature_representative_point_not_entrance",
+    "tags": {
+      "amenity": "bus_station",
+      "building": "yes",
+      "name": "Transportes del Pacífico"
+    },
+    "geometry": {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [
+            -108.0829359,
+            25.4608436
+          ],
+          [
+            -108.0828445,
+            25.461012
+          ],
+          [
+            -108.0827482,
+            25.4609695
+          ],
+          [
+            -108.0828396,
+            25.460801
+          ],
+          [
+            -108.0829359,
+            25.4608436
+          ]
+        ]
+      ]
+    }
+  },
+  {
+    "osm_type": "way",
+    "osm_id": 510901286,
+    "lon": -108.07545578303126,
+    "lat": 25.4606348,
+    "location_precision": "mapped_terminal_feature_representative_point_not_entrance",
+    "tags": {
+      "amenity": "bus_station",
+      "building": "yes",
+      "name": "Autobuses del Évora"
+    },
+    "geometry": {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [
+            -108.0756536,
+            25.4604535
+          ],
+          [
+            -108.0754763,
+            25.4604447
+          ],
+          [
+            -108.075346,
+            25.4606654
+          ],
+          [
+            -108.0752176,
+            25.4606042
+          ],
+          [
+            -108.0751668,
+            25.460695
+          ],
+          [
+            -108.0754455,
+            25.4608208
+          ],
+          [
+            -108.0755662,
+            25.4606007
+          ],
+          [
+            -108.0756536,
+            25.4604535
+          ]
+        ]
+      ]
+    }
+  },
+  {
+    "osm_type": "way",
+    "osm_id": 510901694,
+    "lon": -108.07579136820699,
+    "lat": 25.46066345,
+    "location_precision": "mapped_terminal_feature_representative_point_not_entrance",
+    "tags": {
+      "amenity": "bus_station",
+      "building": "yes",
+      "name": "D' Guamúchil"
+    },
+    "geometry": {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [
+            -108.0756536,
+            25.4604535
+          ],
+          [
+            -108.0755662,
+            25.4606007
+          ],
+          [
+            -108.0756302,
+            25.4606316
+          ],
+          [
+            -108.0755924,
+            25.4606953
+          ],
+          [
+            -108.0758722,
+            25.4608306
+          ],
+          [
+            -108.0760116,
+            25.4605958
+          ],
+          [
+            -108.0757406,
+            25.4604647
+          ],
+          [
+            -108.0756536,
+            25.4604535
+          ]
+        ]
+      ]
+    }
+  },
+  {
+    "osm_type": "way",
+    "osm_id": 510901760,
+    "lon": -108.07743239999999,
+    "lat": 25.4588369,
+    "location_precision": "mapped_terminal_feature_representative_point_not_entrance",
+    "tags": {
+      "amenity": "bus_station",
+      "building": "yes",
+      "name": "TUFESA"
+    },
+    "geometry": {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [
+            -108.0771996,
+            25.458935
+          ],
+          [
+            -108.0773846,
+            25.458609
+          ],
+          [
+            -108.0776652,
+            25.4587388
+          ],
+          [
+            -108.0774802,
+            25.4590648
+          ],
+          [
+            -108.0771996,
+            25.458935
+          ]
+        ]
+      ]
+    }
+  },
+  {
+    "osm_type": "way",
+    "osm_id": 511807471,
+    "lon": -116.98736061682138,
+    "lat": 32.5155912,
+    "location_precision": "mapped_terminal_feature_representative_point_not_entrance",
+    "tags": {
+      "amenity": "bus_station",
+      "building": "transportation",
+      "bus": "yes",
+      "highway": "bus_stop",
+      "name": "Américas",
+      "public_transport": "station",
+      "ref": "36"
+    },
+    "geometry": {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [
+            -116.9875115,
+            32.5155804
+          ],
+          [
+            -116.987506,
+            32.5155583
+          ],
+          [
+            -116.9874999,
+            32.5155409
+          ],
+          [
+            -116.9872098,
+            32.515602
+          ],
+          [
+            -116.9872215,
+            32.5156414
+          ],
+          [
+            -116.9875115,
+            32.5155804
+          ]
+        ]
+      ]
+    }
+  },
+  {
+    "osm_type": "way",
+    "osm_id": 520712459,
+    "lon": -116.95947524518735,
+    "lat": 32.51786455,
+    "location_precision": "mapped_terminal_feature_representative_point_not_entrance",
+    "tags": {
+      "amenity": "bus_station",
+      "building": "yes",
+      "bus": "yes",
+      "name": "Central de Autobuses de Tijuana",
+      "public_transport": "station"
+    },
+    "geometry": {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [
+            -116.9600795,
+            32.5174939
+          ],
+          [
+            -116.9590586,
+            32.5184774
+          ],
+          [
+            -116.9588806,
+            32.5186488
+          ],
+          [
+            -116.9585622,
+            32.5184138
+          ],
+          [
+            -116.9587357,
+            32.5182352
+          ],
+          [
+            -116.9588151,
+            32.5182959
+          ],
+          [
+            -116.9598259,
+            32.5173064
+          ],
+          [
+            -116.9600394,
+            32.5174643
+          ],
+          [
+            -116.9600795,
+            32.5174939
+          ]
+        ]
+      ]
+    }
+  },
+  {
+    "osm_type": "way",
+    "osm_id": 520712461,
+    "lon": -116.95997558349876,
+    "lat": 32.51717335,
+    "location_precision": "mapped_terminal_feature_representative_point_not_entrance",
+    "tags": {
+      "amenity": "bus_station",
+      "building": "yes",
+      "bus": "yes",
+      "public_transport": "station"
+    },
+    "geometry": {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [
+            -116.9600962,
+            32.5174389
+          ],
+          [
+            -116.9603044,
+            32.5172338
+          ],
+          [
+            -116.9598541,
+            32.5169087
+          ],
+          [
+            -116.9596468,
+            32.5171129
+          ],
+          [
+            -116.9598639,
+            32.5172697
+          ],
+          [
+            -116.9600789,
+            32.5174264
+          ],
+          [
+            -116.9600962,
+            32.5174389
+          ]
+        ]
+      ]
+    }
+  },
+  {
+    "osm_type": "way",
+    "osm_id": 520712463,
+    "lon": -116.95995180219288,
+    "lat": 32.5173664,
+    "location_precision": "mapped_terminal_feature_representative_point_not_entrance",
+    "tags": {
+      "amenity": "bus_station",
+      "building": "yes",
+      "bus": "yes",
+      "public_transport": "station"
+    },
+    "geometry": {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [
+            -116.9600789,
+            32.5174264
+          ],
+          [
+            -116.9600394,
+            32.5174643
+          ],
+          [
+            -116.9598259,
+            32.5173064
+          ],
+          [
+            -116.9598639,
+            32.5172697
+          ],
+          [
+            -116.9600789,
+            32.5174264
+          ]
+        ]
+      ]
+    }
+  },
+  {
+    "osm_type": "way",
+    "osm_id": 543428694,
+    "lon": -116.91310110207624,
+    "lat": 32.4645051,
+    "location_precision": "mapped_terminal_feature_representative_point_not_entrance",
+    "tags": {
+      "amenity": "bus_station",
+      "building": "yes",
+      "bus": "yes",
+      "name": "Terminal Insurgentes - SITT",
+      "public_transport": "station"
+    },
+    "geometry": {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [
+            -116.9140066,
+            32.4650321
+          ],
+          [
+            -116.9121596,
+            32.4640249
+          ],
+          [
+            -116.9121695,
+            32.464012
+          ],
+          [
+            -116.9121799,
+            32.4639985
+          ],
+          [
+            -116.9121956,
+            32.4639781
+          ],
+          [
+            -116.9122277,
+            32.4639956
+          ],
+          [
+            -116.9140426,
+            32.4649853
+          ],
+          [
+            -116.9140242,
+            32.4650092
+          ],
+          [
+            -116.9140066,
+            32.4650321
+          ]
+        ]
+      ]
+    }
+  },
+  {
+    "osm_type": "way",
+    "osm_id": 549786829,
+    "lon": -108.19284199412382,
+    "lat": 30.8885943,
+    "location_precision": "mapped_terminal_feature_representative_point_not_entrance",
+    "tags": {
+      "amenity": "bus_station",
+      "name": "Central de Autobuses de Janos"
+    },
+    "geometry": {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [
+            -108.1932305,
+            30.8886391
+          ],
+          [
+            -108.1928849,
+            30.8889003
+          ],
+          [
+            -108.192839,
+            30.8889307
+          ],
+          [
+            -108.1924535,
+            30.8885495
+          ],
+          [
+            -108.1928449,
+            30.8882579
+          ],
+          [
+            -108.1932305,
+            30.8886391
+          ]
+        ]
+      ]
+    }
+  },
+  {
+    "osm_type": "way",
+    "osm_id": 552517512,
+    "lon": -110.93713962795229,
+    "lat": 31.2910908,
+    "location_precision": "mapped_terminal_feature_representative_point_not_entrance",
+    "tags": {
+      "amenity": "bus_station",
+      "bus": "yes",
+      "name": "Camiones de La Mesa",
+      "public_transport": "station"
+    },
+    "geometry": {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [
+            -110.9374752,
+            31.2914713
+          ],
+          [
+            -110.9373948,
+            31.29154
+          ],
+          [
+            -110.9369924,
+            31.2915355
+          ],
+          [
+            -110.9369388,
+            31.2911687
+          ],
+          [
+            -110.9371105,
+            31.2908249
+          ],
+          [
+            -110.9374431,
+            31.2907837
+          ],
+          [
+            -110.9375396,
+            31.2908662
+          ],
+          [
+            -110.937266,
+            31.2910129
+          ],
+          [
+            -110.9374752,
+            31.2914713
+          ]
+        ]
+      ]
+    }
+  },
+  {
+    "osm_type": "way",
+    "osm_id": 552517517,
+    "lon": -110.93698065800058,
+    "lat": 31.2891173,
+    "location_precision": "mapped_terminal_feature_representative_point_not_entrance",
+    "tags": {
+      "amenity": "bus_station",
+      "building": "yes",
+      "bus": "yes",
+      "name": "Central de Autobuses",
+      "public_transport": "station"
+    },
+    "geometry": {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [
+            -110.9372338,
+            31.2895414
+          ],
+          [
+            -110.9369281,
+            31.2895551
+          ],
+          [
+            -110.9368047,
+            31.289523
+          ],
+          [
+            -110.9367028,
+            31.2887116
+          ],
+          [
+            -110.9371802,
+            31.2886749
+          ],
+          [
+            -110.9372338,
+            31.2895414
+          ]
+        ]
+      ]
+    }
+  },
+  {
+    "osm_type": "way",
+    "osm_id": 553341200,
+    "lon": -110.93995403496768,
+    "lat": 31.27981795,
+    "location_precision": "mapped_terminal_feature_representative_point_not_entrance",
+    "tags": {
+      "amenity": "bus_station",
+      "building": "yes",
+      "bus": "yes",
+      "name": "Parada de camion",
+      "public_transport": "station"
+    },
+    "geometry": {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [
+            -110.9399047,
+            31.2799799
+          ],
+          [
+            -110.9398282,
+            31.2799609
+          ],
+          [
+            -110.9399932,
+            31.279675
+          ],
+          [
+            -110.9400818,
+            31.2796704
+          ],
+          [
+            -110.9399047,
+            31.2799799
+          ]
+        ]
+      ]
+    }
+  },
+  {
+    "osm_type": "way",
+    "osm_id": 592435543,
+    "lon": -109.55778432515007,
+    "lat": 31.312236499999997,
+    "location_precision": "mapped_terminal_feature_representative_point_not_entrance",
+    "tags": {
+      "amenity": "bus_station",
+      "building": "yes",
+      "bus": "yes",
+      "name": "Central de autobuses TUFESA",
+      "public_transport": "station"
+    },
+    "geometry": {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [
+            -109.5579537,
+            31.3124317
+          ],
+          [
+            -109.5579607,
+            31.312046
+          ],
+          [
+            -109.557615,
+            31.3120414
+          ],
+          [
+            -109.5576079,
+            31.312427
+          ],
+          [
+            -109.5579537,
+            31.3124317
+          ]
+        ]
+      ]
+    }
+  },
+  {
+    "osm_type": "way",
+    "osm_id": 592438005,
+    "lon": -109.54976791097285,
+    "lat": 31.3200419,
+    "location_precision": "mapped_terminal_feature_representative_point_not_entrance",
+    "tags": {
+      "amenity": "bus_station",
+      "building": "yes",
+      "bus": "yes",
+      "name": "Central de autobuses de Agua Prieta",
+      "public_transport": "station"
+    },
+    "geometry": {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [
+            -109.5499787,
+            31.3203337
+          ],
+          [
+            -109.549981,
+            31.3197413
+          ],
+          [
+            -109.5495545,
+            31.3197501
+          ],
+          [
+            -109.5495575,
+            31.320338
+          ],
+          [
+            -109.5499787,
+            31.3203337
+          ]
+        ]
+      ]
+    }
+  },
+  {
+    "osm_type": "way",
+    "osm_id": 605090124,
+    "lon": -109.55349840615571,
+    "lat": 31.31142535,
+    "location_precision": "mapped_terminal_feature_representative_point_not_entrance",
+    "tags": {
+      "amenity": "bus_station",
+      "bus": "yes",
+      "internet_access": "yes",
+      "name": "Central de autobuses Albatros",
+      "network": "Albatros",
+      "operator": "Autobuses Albatros",
+      "public_transport": "station"
+    },
+    "geometry": {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [
+            -109.5540478,
+            31.3110345
+          ],
+          [
+            -109.553197,
+            31.3113889
+          ],
+          [
+            -109.5531937,
+            31.3117931
+          ],
+          [
+            -109.553774,
+            31.3115677
+          ],
+          [
+            -109.5537179,
+            31.3114618
+          ],
+          [
+            -109.5541656,
+            31.3112633
+          ],
+          [
+            -109.5540478,
+            31.3110345
+          ]
+        ]
+      ]
+    }
+  },
+  {
+    "osm_type": "way",
+    "osm_id": 613959389,
+    "lon": -108.98064179964184,
+    "lat": 25.81971075,
+    "location_precision": "mapped_terminal_feature_representative_point_not_entrance",
+    "tags": {
+      "amenity": "bus_station",
+      "building": "yes",
+      "bus": "yes",
+      "name": "Tufesa Los Mochis",
+      "public_transport": "station"
+    },
+    "geometry": {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [
+            -108.9811424,
+            25.819815
+          ],
+          [
+            -108.9810611,
+            25.8199175
+          ],
+          [
+            -108.9808416,
+            25.8198077
+          ],
+          [
+            -108.9807846,
+            25.8198553
+          ],
+          [
+            -108.9805488,
+            25.8197455
+          ],
+          [
+            -108.9804675,
+            25.819848
+          ],
+          [
+            -108.9803049,
+            25.8197601
+          ],
+          [
+            -108.9803781,
+            25.819676
+          ],
+          [
+            -108.9805041,
+            25.819493
+          ],
+          [
+            -108.9811424,
+            25.819815
+          ]
+        ]
+      ]
+    }
+  },
+  {
+    "osm_type": "way",
+    "osm_id": 646109583,
+    "lon": -110.93396564999999,
+    "lat": 29.078195649999998,
+    "location_precision": "mapped_terminal_feature_representative_point_not_entrance",
+    "tags": {
+      "amenity": "bus_station",
+      "bus": "yes",
+      "name": "Tufesa",
+      "public_transport": "station"
+    },
+    "geometry": {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [
+            -110.9332724,
+            29.0778697
+          ],
+          [
+            -110.9331856,
+            29.0781028
+          ],
+          [
+            -110.9346589,
+            29.0785216
+          ],
+          [
+            -110.9347457,
+            29.0782885
+          ],
+          [
+            -110.9332724,
+            29.0778697
+          ]
+        ]
+      ]
+    }
+  },
+  {
+    "osm_type": "way",
+    "osm_id": 660364555,
+    "lon": -109.6884699046839,
+    "lat": 30.371761749999997,
+    "location_precision": "mapped_terminal_feature_representative_point_not_entrance",
+    "tags": {
+      "amenity": "bus_station",
+      "building": "yes",
+      "bus": "yes",
+      "internet_access": "no",
+      "name": "Terminal de Autobúses de Nacozari",
+      "public_transport": "station"
+    },
+    "geometry": {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [
+            -109.688539,
+            30.3717829
+          ],
+          [
+            -109.6884093,
+            30.3717854
+          ],
+          [
+            -109.6883834,
+            30.3716984
+          ],
+          [
+            -109.6885044,
+            30.3716959
+          ],
+          [
+            -109.6885361,
+            30.3717406
+          ],
+          [
+            -109.688539,
+            30.3717829
+          ]
+        ]
+      ]
+    }
+  },
+  {
+    "osm_type": "way",
+    "osm_id": 662006820,
+    "lon": -110.9309990067232,
+    "lat": 29.077347500000002,
+    "location_precision": "mapped_terminal_feature_representative_point_not_entrance",
+    "tags": {
+      "amenity": "bus_station",
+      "bus": "yes",
+      "name": "Albatros Autobuses Hermosillo",
+      "public_transport": "station"
+    },
+    "geometry": {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [
+            -110.9313572,
+            29.0775006
+          ],
+          [
+            -110.9311922,
+            29.077541
+          ],
+          [
+            -110.931158,
+            29.0774415
+          ],
+          [
+            -110.9309564,
+            29.0774977
+          ],
+          [
+            -110.9310204,
+            29.0776764
+          ],
+          [
+            -110.930833,
+            29.0777419
+          ],
+          [
+            -110.930566,
+            29.0769686
+          ],
+          [
+            -110.9310456,
+            29.0771634
+          ],
+          [
+            -110.9312668,
+            29.0772535
+          ],
+          [
+            -110.9313572,
+            29.0775006
+          ]
+        ]
+      ]
+    }
+  },
+  {
+    "osm_type": "way",
+    "osm_id": 689423292,
+    "lon": -112.14312201018933,
+    "lat": 30.71720825,
+    "location_precision": "mapped_terminal_feature_representative_point_not_entrance",
+    "tags": {
+      "amenity": "bus_station",
+      "building": "yes",
+      "bus": "yes",
+      "name": "Central de Autobuses Caborca",
+      "public_transport": "station"
+    },
+    "geometry": {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [
+            -112.1433808,
+            30.7168907
+          ],
+          [
+            -112.142964,
+            30.7170265
+          ],
+          [
+            -112.1431483,
+            30.7173619
+          ],
+          [
+            -112.1432421,
+            30.7173254
+          ],
+          [
+            -112.1431182,
+            30.7170911
+          ],
+          [
+            -112.1434314,
+            30.7169648
+          ],
+          [
+            -112.1433808,
+            30.7168907
+          ]
+        ]
+      ]
+    }
+  },
+  {
+    "osm_type": "way",
+    "osm_id": 965086264,
+    "lon": -116.99539681280643,
+    "lat": 32.51627015,
+    "location_precision": "mapped_terminal_feature_representative_point_not_entrance",
+    "tags": {
+      "amenity": "bus_station",
+      "building": "transportation",
+      "bus": "yes",
+      "public_transport": "station"
+    },
+    "geometry": {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [
+            -116.9955513,
+            32.5163015
+          ],
+          [
+            -116.9952379,
+            32.5162693
+          ],
+          [
+            -116.995239,
+            32.516257
+          ],
+          [
+            -116.9952423,
+            32.5162387
+          ],
+          [
+            -116.9955557,
+            32.516271
+          ],
+          [
+            -116.995553,
+            32.516286
+          ],
+          [
+            -116.9955513,
+            32.5163015
+          ]
+        ]
+      ]
+    }
+  },
+  {
+    "osm_type": "way",
+    "osm_id": 969872092,
+    "lon": -117.00970967184975,
+    "lat": 32.5265695,
+    "location_precision": "mapped_terminal_feature_representative_point_not_entrance",
+    "tags": {
+      "amenity": "bus_station",
+      "building": "transportation",
+      "bus": "yes",
+      "name": "Estación SITT Hospital General",
+      "network": "SITT",
+      "public_transport": "station"
+    },
+    "geometry": {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [
+            -117.0098767,
+            32.5266614
+          ],
+          [
+            -117.0098514,
+            32.5266879
+          ],
+          [
+            -117.0095426,
+            32.5264776
+          ],
+          [
+            -117.009568,
+            32.5264511
+          ],
+          [
+            -117.0098767,
+            32.5266614
+          ]
+        ]
+      ]
+    }
+  },
+  {
+    "osm_type": "way",
+    "osm_id": 1005732379,
+    "lon": -109.64258848751894,
+    "lat": 26.8245723,
+    "location_precision": "mapped_terminal_feature_representative_point_not_entrance",
+    "tags": {
+      "amenity": "bus_station",
+      "building": "yes",
+      "bus": "yes",
+      "public_transport": "station"
+    },
+    "geometry": {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [
+            -109.6428118,
+            26.8244157
+          ],
+          [
+            -109.6426297,
+            26.8243215
+          ],
+          [
+            -109.6423652,
+            26.8247289
+          ],
+          [
+            -109.6425473,
+            26.824823
+          ],
+          [
+            -109.6428118,
+            26.8244157
+          ]
+        ]
+      ]
+    }
+  },
+  {
+    "osm_type": "way",
+    "osm_id": 1005732380,
+    "lon": -109.64125611128355,
+    "lat": 26.82835885,
+    "location_precision": "mapped_terminal_feature_representative_point_not_entrance",
+    "tags": {
+      "amenity": "bus_station",
+      "building": "yes",
+      "bus": "yes",
+      "public_transport": "station"
+    },
+    "geometry": {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [
+            -109.6415394,
+            26.8282588
+          ],
+          [
+            -109.6412984,
+            26.8286164
+          ],
+          [
+            -109.6410778,
+            26.8285185
+          ],
+          [
+            -109.641086,
+            26.8285049
+          ],
+          [
+            -109.641023,
+            26.8284758
+          ],
+          [
+            -109.6410128,
+            26.8284631
+          ],
+          [
+            -109.6410189,
+            26.8284341
+          ],
+          [
+            -109.6410657,
+            26.8283688
+          ],
+          [
+            -109.6410148,
+            26.8283489
+          ],
+          [
+            -109.6411876,
+            26.8280822
+          ],
+          [
+            -109.6415394,
+            26.8282588
+          ]
+        ]
+      ]
+    }
+  },
+  {
+    "osm_type": "way",
+    "osm_id": 1005732381,
+    "lon": -109.6438713805648,
+    "lat": 26.82328635,
+    "location_precision": "mapped_terminal_feature_representative_point_not_entrance",
+    "tags": {
+      "amenity": "bus_station",
+      "building": "yes",
+      "bus": "yes",
+      "public_transport": "station"
+    },
+    "geometry": {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [
+            -109.6440825,
+            26.8231346
+          ],
+          [
+            -109.6439158,
+            26.8230477
+          ],
+          [
+            -109.6436603,
+            26.8234381
+          ],
+          [
+            -109.6438269,
+            26.823525
+          ],
+          [
+            -109.6440825,
+            26.8231346
+          ]
+        ]
+      ]
+    }
+  },
+  {
+    "osm_type": "way",
+    "osm_id": 1005740474,
+    "lon": -109.64103778637437,
+    "lat": 26.82901365,
+    "location_precision": "mapped_terminal_feature_representative_point_not_entrance",
+    "tags": {
+      "amenity": "bus_station",
+      "building": "yes",
+      "bus": "yes",
+      "public_transport": "station"
+    },
+    "geometry": {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [
+            -109.6413678,
+            26.8288754
+          ],
+          [
+            -109.6411312,
+            26.8292464
+          ],
+          [
+            -109.640944,
+            26.8291519
+          ],
+          [
+            -109.6408401,
+            26.8293159
+          ],
+          [
+            -109.6406597,
+            26.8292214
+          ],
+          [
+            -109.6410093,
+            26.8286883
+          ],
+          [
+            -109.6413678,
+            26.8288754
+          ]
+        ]
+      ]
+    }
+  },
+  {
+    "osm_type": "way",
+    "osm_id": 1013186646,
+    "lon": -116.9622527,
+    "lat": 32.516451950000004,
+    "location_precision": "mapped_terminal_feature_representative_point_not_entrance",
+    "tags": {
+      "amenity": "bus_station",
+      "building": "transportation",
+      "bus": "yes",
+      "name": "Central Camionera",
+      "public_transport": "station"
+    },
+    "geometry": {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [
+            -116.9624144,
+            32.5164332
+          ],
+          [
+            -116.9624005,
+            32.5163935
+          ],
+          [
+            -116.962091,
+            32.5164707
+          ],
+          [
+            -116.9621049,
+            32.5165104
+          ],
+          [
+            -116.9624144,
+            32.5164332
+          ]
+        ]
+      ]
+    }
+  },
+  {
+    "osm_type": "way",
+    "osm_id": 1028172851,
+    "lon": -116.97186280075303,
+    "lat": 32.546122499999996,
+    "location_precision": "mapped_terminal_feature_representative_point_not_entrance",
+    "tags": {
+      "amenity": "bus_station",
+      "building": "yes",
+      "bus": "yes",
+      "public_transport": "station"
+    },
+    "geometry": {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [
+            -116.971982,
+            32.5461961
+          ],
+          [
+            -116.9717216,
+            32.5461592
+          ],
+          [
+            -116.9717454,
+            32.5460399
+          ],
+          [
+            -116.9718488,
+            32.5460545
+          ],
+          [
+            -116.9718505,
+            32.5460461
+          ],
+          [
+            -116.971994,
+            32.5460664
+          ],
+          [
+            -116.9719905,
+            32.5460839
+          ],
+          [
+            -116.972004,
+            32.5460858
+          ],
+          [
+            -116.971982,
+            32.5461961
+          ]
+        ]
+      ]
+    }
+  },
+  {
+    "osm_type": "way",
+    "osm_id": 1055525966,
+    "lon": -117.0030485302625,
+    "lat": 32.52085700000001,
+    "location_precision": "mapped_terminal_feature_representative_point_not_entrance",
+    "tags": {
+      "amenity": "bus_station",
+      "building": "transportation",
+      "bus": "yes",
+      "name": "Estación SITT Juan Ojeda Robles",
+      "network": "SITT",
+      "public_transport": "station"
+    },
+    "geometry": {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [
+            -117.0031633,
+            32.5209491
+          ],
+          [
+            -117.0031462,
+            32.520963
+          ],
+          [
+            -117.0029339,
+            32.5207649
+          ],
+          [
+            -117.0029507,
+            32.520751
+          ],
+          [
+            -117.0031633,
+            32.5209491
+          ]
+        ]
+      ]
+    }
+  },
+  {
+    "osm_type": "way",
+    "osm_id": 1055525987,
+    "lon": -116.99537449586384,
+    "lat": 32.517922999999996,
+    "location_precision": "mapped_terminal_feature_representative_point_not_entrance",
+    "tags": {
+      "amenity": "bus_station",
+      "building": "transportation",
+      "bus": "yes",
+      "public_transport": "station"
+    },
+    "geometry": {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [
+            -116.9952165,
+            32.5179326
+          ],
+          [
+            -116.995529,
+            32.5179524
+          ],
+          [
+            -116.9955307,
+            32.5179332
+          ],
+          [
+            -116.9955325,
+            32.5179134
+          ],
+          [
+            -116.99522,
+            32.5178937
+          ],
+          [
+            -116.9952184,
+            32.5179115
+          ],
+          [
+            -116.9952165,
+            32.5179326
+          ]
+        ]
+      ]
+    }
+  },
+  {
+    "osm_type": "way",
+    "osm_id": 1072385607,
+    "lon": -116.61963247637283,
+    "lat": 31.87232145,
+    "location_precision": "mapped_terminal_feature_representative_point_not_entrance",
+    "tags": {
+      "amenity": "bus_station",
+      "building": "yes",
+      "bus": "yes",
+      "name": "Central de Autobuses de Ensenada",
+      "operator": "Autobuses de Baja California",
+      "public_transport": "station",
+      "wheelchair": "yes"
+    },
+    "geometry": {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [
+            -116.6195928,
+            31.8721674
+          ],
+          [
+            -116.6193756,
+            31.8720868
+          ],
+          [
+            -116.6193085,
+            31.8722171
+          ],
+          [
+            -116.6193983,
+            31.8722504
+          ],
+          [
+            -116.6197255,
+            31.8723719
+          ],
+          [
+            -116.6199568,
+            31.8724577
+          ],
+          [
+            -116.6199596,
+            31.8724523
+          ],
+          [
+            -116.6199705,
+            31.8724311
+          ],
+          [
+            -116.6195395,
+            31.872271
+          ],
+          [
+            -116.6195928,
+            31.8721674
+          ]
+        ]
+      ]
+    }
+  },
+  {
+    "osm_type": "way",
+    "osm_id": 1079840023,
+    "lon": -117.02954198521797,
+    "lat": 32.53999195,
+    "location_precision": "mapped_terminal_feature_representative_point_not_entrance",
+    "tags": {
+      "amenity": "bus_station",
+      "building": "transportation",
+      "bus": "yes",
+      "name": "Estación SITT Amistad",
+      "network": "SITT",
+      "public_transport": "station"
+    },
+    "geometry": {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [
+            -117.0293942,
+            32.5397417
+          ],
+          [
+            -117.0293773,
+            32.5397495
+          ],
+          [
+            -117.0293657,
+            32.5397552
+          ],
+          [
+            -117.0296897,
+            32.5402423
+          ],
+          [
+            -117.0297026,
+            32.5402359
+          ],
+          [
+            -117.0297184,
+            32.5402287
+          ],
+          [
+            -117.0293942,
+            32.5397417
+          ]
+        ]
+      ]
+    }
+  },
+  {
+    "osm_type": "way",
+    "osm_id": 1089575835,
+    "lon": -116.93616363833806,
+    "lat": 32.5003378,
+    "location_precision": "mapped_terminal_feature_representative_point_not_entrance",
+    "tags": {
+      "amenity": "bus_station",
+      "building": "yes",
+      "bus": "yes",
+      "name": "TAP Plus",
+      "operator": "TAP",
+      "public_transport": "station"
+    },
+    "geometry": {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [
+            -116.9361869,
+            32.5004305
+          ],
+          [
+            -116.9362796,
+            32.50032
+          ],
+          [
+            -116.9361345,
+            32.5002379
+          ],
+          [
+            -116.9360498,
+            32.5003556
+          ],
+          [
+            -116.9361869,
+            32.5004305
+          ]
+        ]
+      ]
+    }
+  },
+  {
+    "osm_type": "way",
+    "osm_id": 1094037417,
+    "lon": -112.14569496421248,
+    "lat": 30.7157564,
+    "location_precision": "mapped_terminal_feature_representative_point_not_entrance",
+    "tags": {
+      "addr:city": "Caborca",
+      "amenity": "bus_station",
+      "building": "yes",
+      "bus": "yes",
+      "name": "Central de autobuses Estrella Blanca",
+      "public_transport": "station"
+    },
+    "geometry": {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [
+            -112.1458755,
+            30.7159175
+          ],
+          [
+            -112.1458346,
+            30.7155692
+          ],
+          [
+            -112.1455159,
+            30.7155953
+          ],
+          [
+            -112.1455539,
+            30.7159462
+          ],
+          [
+            -112.1458755,
+            30.7159175
+          ]
+        ]
+      ]
+    }
+  },
+  {
+    "osm_type": "way",
+    "osm_id": 1094038154,
+    "lon": -112.14242730100153,
+    "lat": 30.7173002,
+    "location_precision": "mapped_terminal_feature_representative_point_not_entrance",
+    "tags": {
+      "addr:city": "Caborca",
+      "amenity": "bus_station",
+      "building": "yes",
+      "bus": "yes",
+      "name": "Tap autobuses",
+      "public_transport": "station"
+    },
+    "geometry": {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [
+            -112.1426672,
+            30.7173649
+          ],
+          [
+            -112.1425383,
+            30.7171148
+          ],
+          [
+            -112.1421938,
+            30.7172355
+          ],
+          [
+            -112.1422806,
+            30.7174439
+          ],
+          [
+            -112.1426672,
+            30.7173649
+          ]
+        ]
+      ]
+    }
+  },
+  {
+    "osm_type": "way",
+    "osm_id": 1094656756,
+    "lon": -112.85117228021424,
+    "lat": 31.8598225,
+    "location_precision": "mapped_terminal_feature_representative_point_not_entrance",
+    "tags": {
+      "addr:city": "Sonoyta",
+      "addr:postcode": "83570",
+      "addr:street": "Calle Constitución",
+      "amenity": "bus_station",
+      "building": "yes",
+      "bus": "yes",
+      "name": "Central De Autobuses Sonoyta",
+      "public_transport": "station"
+    },
+    "geometry": {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [
+            -112.851222,
+            31.8599524
+          ],
+          [
+            -112.8513061,
+            31.8597989
+          ],
+          [
+            -112.8511267,
+            31.8597203
+          ],
+          [
+            -112.851034,
+            31.8598461
+          ],
+          [
+            -112.8510508,
+            31.8598898
+          ],
+          [
+            -112.851222,
+            31.8599524
+          ]
+        ]
+      ]
+    }
+  },
+  {
+    "osm_type": "way",
+    "osm_id": 1175733492,
+    "lon": -115.4065728,
+    "lat": 32.62310875,
+    "location_precision": "mapped_terminal_feature_representative_point_not_entrance",
+    "tags": {
+      "amenity": "bus_station",
+      "bus": "yes",
+      "name": "Tufesa",
+      "public_transport": "station"
+    },
+    "geometry": {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [
+            -115.406578,
+            32.6231909
+          ],
+          [
+            -115.4066695,
+            32.6230971
+          ],
+          [
+            -115.4065676,
+            32.6230266
+          ],
+          [
+            -115.4064761,
+            32.6231204
+          ],
+          [
+            -115.406578,
+            32.6231909
+          ]
+        ]
+      ]
+    }
+  },
+  {
+    "osm_type": "way",
+    "osm_id": 1206536749,
+    "lon": -112.89838998820755,
+    "lat": 27.3012948,
+    "location_precision": "mapped_terminal_feature_representative_point_not_entrance",
+    "tags": {
+      "amenity": "bus_station",
+      "building": "yes",
+      "bus": "yes",
+      "name": "Terminal ABC de San Ignacio",
+      "public_transport": "station"
+    },
+    "geometry": {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [
+            -112.8984478,
+            27.3013048
+          ],
+          [
+            -112.8983436,
+            27.3013272
+          ],
+          [
+            -112.8983322,
+            27.3012848
+          ],
+          [
+            -112.8984363,
+            27.3012624
+          ],
+          [
+            -112.8984478,
+            27.3013048
+          ]
+        ]
+      ]
+    }
+  },
+  {
+    "osm_type": "way",
+    "osm_id": 1233410788,
+    "lon": -117.02209527691744,
+    "lat": 32.5353803,
+    "location_precision": "mapped_terminal_feature_representative_point_not_entrance",
+    "tags": {
+      "amenity": "bus_station",
+      "building": "transportation",
+      "bus": "yes",
+      "name": "Estación SITT Diana Cazadora",
+      "network": "SITT",
+      "public_transport": "station"
+    },
+    "geometry": {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [
+            -117.0222494,
+            32.5354543
+          ],
+          [
+            -117.0219701,
+            32.5352745
+          ],
+          [
+            -117.0219413,
+            32.5353063
+          ],
+          [
+            -117.0222204,
+            32.5354862
+          ],
+          [
+            -117.0222494,
+            32.5354543
+          ]
+        ]
+      ]
+    }
+  },
+  {
+    "osm_type": "way",
+    "osm_id": 1233603338,
+    "lon": -112.85122377865366,
+    "lat": 31.8598196,
+    "location_precision": "mapped_terminal_feature_representative_point_not_entrance",
+    "tags": {
+      "amenity": "bus_station",
+      "bus": "yes",
+      "public_transport": "station"
+    },
+    "geometry": {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [
+            -112.8515429,
+            31.8597512
+          ],
+          [
+            -112.8513738,
+            31.8600919
+          ],
+          [
+            -112.8508894,
+            31.859888
+          ],
+          [
+            -112.8511068,
+            31.8595858
+          ],
+          [
+            -112.8515429,
+            31.8597512
+          ]
+        ]
+      ]
+    }
+  },
+  {
+    "osm_type": "way",
+    "osm_id": 1359380637,
+    "lon": -109.57848113491269,
+    "lat": 31.31289235,
+    "location_precision": "mapped_terminal_feature_representative_point_not_entrance",
+    "tags": {
+      "amenity": "bus_station",
+      "bus": "yes",
+      "name": "Central regional de autobuses Agua Prieta (abandonado)",
+      "public_transport": "station"
+    },
+    "geometry": {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [
+            -109.5793486,
+            31.3125239
+          ],
+          [
+            -109.5794847,
+            31.3134916
+          ],
+          [
+            -109.5787861,
+            31.3134875
+          ],
+          [
+            -109.5781454,
+            31.3134092
+          ],
+          [
+            -109.5775565,
+            31.3132579
+          ],
+          [
+            -109.5775672,
+            31.3125268
+          ],
+          [
+            -109.5793486,
+            31.3125239
+          ]
+        ]
+      ]
+    }
+  },
+  {
+    "osm_type": "way",
+    "osm_id": 1389400672,
+    "lon": -109.54943327047994,
+    "lat": 31.3194151,
+    "location_precision": "mapped_terminal_feature_representative_point_not_entrance",
+    "tags": {
+      "amenity": "bus_station",
+      "bus": "yes",
+      "name": "Central de autobuses ODM",
+      "public_transport": "station"
+    },
+    "geometry": {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [
+            -109.5495616,
+            31.319604
+          ],
+          [
+            -109.5493077,
+            31.3196003
+          ],
+          [
+            -109.5493062,
+            31.3192299
+          ],
+          [
+            -109.5495576,
+            31.3192279
+          ],
+          [
+            -109.5495616,
+            31.319604
+          ]
+        ]
+      ]
+    }
+  },
+  {
+    "osm_type": "way",
+    "osm_id": 1467908919,
+    "lon": -117.02581183361625,
+    "lat": 32.5377712,
+    "location_precision": "mapped_terminal_feature_representative_point_not_entrance",
+    "tags": {
+      "amenity": "bus_station",
+      "bus": "yes",
+      "name": "Estación SITT Pueblo Amigo",
+      "network": "SITT",
+      "public_transport": "station"
+    },
+    "geometry": {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [
+            -117.0261508,
+            32.5379251
+          ],
+          [
+            -117.0260507,
+            32.5380478
+          ],
+          [
+            -117.0259744,
+            32.5379549
+          ],
+          [
+            -117.0259244,
+            32.5379147
+          ],
+          [
+            -117.0254702,
+            32.5376277
+          ],
+          [
+            -117.025558,
+            32.5375186
+          ],
+          [
+            -117.0261508,
+            32.5379251
+          ]
+        ]
+      ]
+    }
+  },
+  {
+    "osm_type": "way",
+    "osm_id": 1468089003,
+    "lon": -117.026726835342,
+    "lat": 32.54082775,
+    "location_precision": "mapped_terminal_feature_representative_point_not_entrance",
+    "tags": {
+      "amenity": "bus_station",
+      "bus": "yes",
+      "internet_access": "no",
+      "name": "GARITA PUERTA MEXICO",
+      "network": "T-101",
+      "operator": "SITT",
+      "public_transport": "station",
+      "wheelchair": "yes"
+    },
+    "geometry": {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [
+            -117.0266996,
+            32.5406774
+          ],
+          [
+            -117.0265982,
+            32.5407291
+          ],
+          [
+            -117.0267343,
+            32.5409918
+          ],
+          [
+            -117.0267397,
+            32.5410379
+          ],
+          [
+            -117.0268315,
+            32.5410642
+          ],
+          [
+            -117.0268501,
+            32.5410708
+          ],
+          [
+            -117.0268811,
+            32.5410909
+          ],
+          [
+            -117.0268932,
+            32.5410406
+          ],
+          [
+            -117.0268999,
+            32.5409993
+          ],
+          [
+            -117.0268892,
+            32.5409592
+          ],
+          [
+            -117.0268731,
+            32.5409264
+          ],
+          [
+            -117.0266996,
+            32.5406774
+          ]
+        ]
+      ]
+    }
+  },
+  {
+    "osm_type": "way",
+    "osm_id": 1476306468,
+    "lon": -116.98731669887081,
+    "lat": 32.517304,
+    "location_precision": "mapped_terminal_feature_representative_point_not_entrance",
+    "tags": {
+      "amenity": "bus_station",
+      "building": "transportation",
+      "bus": "yes",
+      "name": "Buena Vista SITT",
+      "public_transport": "station"
+    },
+    "geometry": {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [
+            -116.9874683,
+            32.5173387
+          ],
+          [
+            -116.9871599,
+            32.5173119
+          ],
+          [
+            -116.9871651,
+            32.5172692
+          ],
+          [
+            -116.9874735,
+            32.5172961
+          ],
+          [
+            -116.9874683,
+            32.5173387
+          ]
+        ]
+      ]
+    }
+  },
+  {
+    "osm_type": "way",
+    "osm_id": 1476306469,
+    "lon": -116.97565159911554,
+    "lat": 32.51647305,
+    "location_precision": "mapped_terminal_feature_representative_point_not_entrance",
+    "tags": {
+      "amenity": "bus_station",
+      "building": "transportation",
+      "bus": "yes",
+      "name": "Álvaro Obregón",
+      "public_transport": "station"
+    },
+    "geometry": {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [
+            -116.9758074,
+            32.5165026
+          ],
+          [
+            -116.9758112,
+            32.5164672
+          ],
+          [
+            -116.9754958,
+            32.5164434
+          ],
+          [
+            -116.975492,
+            32.5164789
+          ],
+          [
+            -116.9758074,
+            32.5165026
+          ]
+        ]
+      ]
+    }
+  },
+  {
+    "osm_type": "way",
+    "osm_id": 1476306470,
+    "lon": -116.97385011072771,
+    "lat": 32.51458715,
+    "location_precision": "mapped_terminal_feature_representative_point_not_entrance",
+    "tags": {
+      "amenity": "bus_station",
+      "building": "transportation",
+      "bus": "yes",
+      "name": "Unidad Deportiva Tijuana",
+      "network": "SITT",
+      "public_transport": "station"
+    },
+    "geometry": {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [
+            -116.9736913,
+            32.5145797
+          ],
+          [
+            -116.973701,
+            32.5145406
+          ],
+          [
+            -116.974009,
+            32.5145946
+          ],
+          [
+            -116.9739993,
+            32.5146338
+          ],
+          [
+            -116.9736913,
+            32.5145797
+          ]
+        ]
+      ]
+    }
+  },
+  {
+    "osm_type": "way",
+    "osm_id": 1476306471,
+    "lon": -116.96762098341279,
+    "lat": 32.515781450000006,
+    "location_precision": "mapped_terminal_feature_representative_point_not_entrance",
+    "tags": {
+      "amenity": "bus_station",
+      "building": "transportation",
+      "bus": "yes",
+      "name": "Guadalupe Victoria",
+      "public_transport": "station"
+    },
+    "geometry": {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [
+            -116.9677724,
+            32.5158143
+          ],
+          [
+            -116.9677773,
+            32.5157827
+          ],
+          [
+            -116.9674696,
+            32.5157487
+          ],
+          [
+            -116.9674647,
+            32.5157802
+          ],
+          [
+            -116.9677724,
+            32.5158143
+          ]
+        ]
+      ]
+    }
+  },
+  {
+    "osm_type": "way",
+    "osm_id": 1476306472,
+    "lon": -116.96880682902543,
+    "lat": 32.513015,
+    "location_precision": "mapped_terminal_feature_representative_point_not_entrance",
+    "tags": {
+      "amenity": "bus_station",
+      "building": "transportation",
+      "bus": "yes",
+      "name": "Ermita",
+      "network": "SITT",
+      "public_transport": "station"
+    },
+    "geometry": {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [
+            -116.9689224,
+            32.5131109
+          ],
+          [
+            -116.968667,
+            32.5129457
+          ],
+          [
+            -116.9686912,
+            32.5129191
+          ],
+          [
+            -116.9689467,
+            32.5130843
+          ],
+          [
+            -116.9689224,
+            32.5131109
+          ]
+        ]
+      ]
+    }
+  },
+  {
+    "osm_type": "way",
+    "osm_id": 1536388986,
+    "lon": -115.46933792375283,
+    "lat": 32.636913899999996,
+    "location_precision": "mapped_terminal_feature_representative_point_not_entrance",
+    "tags": {
+      "addr:street": "Calzada Independencia",
+      "amenity": "bus_station",
+      "bus": "yes",
+      "name": "Central de Autobuses de Mexicali",
+      "public_transport": "station"
+    },
+    "geometry": {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [
+            -115.4694196,
+            32.6372538
+          ],
+          [
+            -115.4693426,
+            32.6373148
+          ],
+          [
+            -115.4692347,
+            32.6370566
+          ],
+          [
+            -115.4692594,
+            32.6370423
+          ],
+          [
+            -115.4692239,
+            32.636984
+          ],
+          [
+            -115.4691854,
+            32.6369347
+          ],
+          [
+            -115.4691377,
+            32.6368931
+          ],
+          [
+            -115.4690837,
+            32.6368503
+          ],
+          [
+            -115.4690221,
+            32.6368114
+          ],
+          [
+            -115.468959,
+            32.636779
+          ],
+          [
+            -115.4688866,
+            32.6367595
+          ],
+          [
+            -115.4688296,
+            32.6367466
+          ],
+          [
+            -115.4688249,
+            32.6367673
+          ],
+          [
+            -115.4686817,
+            32.6367543
+          ],
+          [
+            -115.4687171,
+            32.6366129
+          ],
+          [
+            -115.4687988,
+            32.6366233
+          ],
+          [
+            -115.4688203,
+            32.6365104
+          ],
+          [
+            -115.4689405,
+            32.6365351
+          ],
+          [
+            -115.4689328,
+            32.6365546
+          ],
+          [
+            -115.4690529,
+            32.6365818
+          ],
+          [
+            -115.4691793,
+            32.6366441
+          ],
+          [
+            -115.4692116,
+            32.6366155
+          ],
+          [
+            -115.469321,
+            32.6366869
+          ],
+          [
+            -115.4694057,
+            32.6367699
+          ],
+          [
+            -115.4694874,
+            32.6368672
+          ],
+          [
+            -115.4695382,
+            32.6369554
+          ],
+          [
+            -115.4695906,
+            32.6370475
+          ],
+          [
+            -115.4695474,
+            32.6370618
+          ],
+          [
+            -115.4695644,
+            32.6371072
+          ],
+          [
+            -115.4693811,
+            32.6371643
+          ],
+          [
+            -115.4694196,
+            32.6372538
+          ]
+        ]
+      ]
+    }
+  }
+]

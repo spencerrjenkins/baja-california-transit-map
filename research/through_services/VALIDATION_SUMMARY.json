@@ -1,0 +1,18 @@
+{
+  "cutoff": "2026-11-01",
+  "route_inventory_records": 55,
+  "distinct_declared_family_ids": 51,
+  "route_count_limit": "Declared families include unreconciled marketed coach segments; cannot infer distinct physical through services.",
+  "patterns": 117,
+  "located_patterns": 43,
+  "stops": 482,
+  "located_stops": 432,
+  "published_trip_definition_rows_official_feeds": 2442,
+  "active_trip_definitions_in_28days": 2244,
+  "dated_official_feed_departures_28days": 17179,
+  "sources": 37,
+  "source_specific_rights": "No blanket source-data license",
+  "foreign_key_validation_failures": [],
+  "feeder_validator": "MobilityData8.0.1 zero ERROR notices for all three extracts; preserve source warnings",
+  "unresolved_geometry_patterns_suppressed": 6
+}

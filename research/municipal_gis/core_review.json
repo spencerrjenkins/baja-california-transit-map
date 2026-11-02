@@ -1,0 +1,43 @@
+{
+  "reviewed_files": [
+    "research/core/bundle.json",
+    "scripts/extract_core.py"
+  ],
+  "review_date": "2026-11-01",
+  "findings": [
+    {
+      "severity": "high",
+      "item": "ASGsourceIDs repeat on differentdates",
+      "example": "asg_flight_6841_ENS_ICD repeatsNov9,16,23",
+      "action": "Include service_date in datedjourney/offerIDs; count datedjourneys rather than rawID templates."
+    },
+    {
+      "severity": "high",
+      "item": "COMUNDERtimepoint regressions",
+      "patterns": [
+        "core_comunder_4_vespertino",
+        "core_comunder_7_vespertino",
+        "core_comunder_9_matutino",
+        "core_comunder_24_vespertino"
+      ],
+      "action": "Preserve original; mark conflict; malformed02:45AP.M. must not normalizeasAM."
+    },
+    {
+      "severity": "medium",
+      "item": "Federalrailregulator403 inaccurately markedopened_and_read",
+      "action": "Set status to inaccessible403."
+    },
+    {
+      "severity": "review_pass",
+      "item": "GRNairportreference physicallynorth28inBC; geographicTZAmerica/Tijuanaretained while scheduleclockambiguitycorrectlywithheld."
+    },
+    {
+      "severity": "review_pass",
+      "item": "All168ASGdatedqueries matchreturnedflightdates; no route/operator/sourceFKmissingininspectedcore snapshot."
+    },
+    {
+      "severity": "review_pass",
+      "item": "NozeroASGfareoccurredinactualinspecteddata; zeroshouldremainunknownunlessfreeexplicitlyevidenced."
+    }
+  ]
+}

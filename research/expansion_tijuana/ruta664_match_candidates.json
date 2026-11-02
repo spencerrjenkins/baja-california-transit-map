@@ -1,0 +1,3657 @@
+[
+  {
+    "key": "0:0",
+    "folder": "Azul y Blanco",
+    "name": "R1: Del Cedro-Santa Fe-Fundadores-Centro",
+    "candidates": [
+      [
+        0.569,
+        7338,
+        "tj_tbnn5sf",
+        "5 y 10 - Santa Fe",
+        2,
+        0.53,
+        0.62
+      ],
+      [
+        0.552,
+        8056,
+        "tj_tbapsf2",
+        "Playas de Tijuana - Santa Fe por Nodo Morelos",
+        0,
+        0.63,
+        0.49
+      ],
+      [
+        0.539,
+        8056,
+        "tj_tbapsf2",
+        "Playas de Tijuana - Santa Fe por Nodo Morelos",
+        1,
+        0.64,
+        0.47
+      ],
+      [
+        0.166,
+        6921,
+        "tj_tanra5s",
+        "5 y 10 - Santa Fe (3ra y 5ta Sección)",
+        0,
+        0.15,
+        0.18
+      ]
+    ]
+  },
+  {
+    "key": "0:1",
+    "folder": "Azul y Blanco",
+    "name": "R2: Fco. Villa-20 de Nov.-UABC-Otay",
+    "candidates": [
+      [
+        0.299,
+        6953,
+        "tj_tbdcrb",
+        "El Centro - Ribera del bosque",
+        0,
+        0.3,
+        0.29
+      ],
+      [
+        0.291,
+        6414,
+        "tj_tbacni",
+        "El Centro - Nido de las Aguilas",
+        0,
+        0.3,
+        0.28
+      ],
+      [
+        0.263,
+        5792,
+        "tj_tnrcd",
+        "El Centro - Durango / 5 y 10",
+        3,
+        0.2,
+        0.39
+      ],
+      [
+        0.226,
+        5282,
+        "tj_tnrcd",
+        "El Centro - Durango / 5 y 10",
+        2,
+        0.18,
+        0.31
+      ]
+    ]
+  },
+  {
+    "key": "0:2",
+    "folder": "Azul y Blanco",
+    "name": "Centro-UABC-Villa Fontana-El Refugio",
+    "candidates": [
+      [
+        0.994,
+        279,
+        "tj_tbacre",
+        "El Centro - El Refugio",
+        0,
+        1.0,
+        0.99
+      ],
+      [
+        0.906,
+        1336,
+        "tj_tbacre",
+        "El Centro - El Refugio",
+        1,
+        0.94,
+        0.87
+      ],
+      [
+        0.693,
+        10569,
+        "tj_tbac10",
+        "El Centro - 10 de Mayo",
+        0,
+        0.57,
+        0.88
+      ],
+      [
+        0.571,
+        12492,
+        "tj_tbacna",
+        "El Centro - UABC Otay / Natura",
+        0,
+        0.7,
+        0.48
+      ]
+    ]
+  },
+  {
+    "key": "0:3",
+    "folder": "Azul y Blanco",
+    "name": "Playas-Centro-Buena Vista- Insurgentes",
+    "candidates": [
+      [
+        1.0,
+        0,
+        "tj_tbapin",
+        "Playas de Tijuana - Los Alamos / Insurgentes",
+        0,
+        1.0,
+        1.0
+      ],
+      [
+        0.591,
+        9034,
+        "tj_tboacp1",
+        "El Centro - Playas de Tijuana",
+        0,
+        0.5,
+        0.72
+      ],
+      [
+        0.505,
+        9036,
+        "tj_tbacpl",
+        "El Centro - Playas de Tijuana",
+        0,
+        0.38,
+        0.74
+      ],
+      [
+        0.373,
+        9120,
+        "tj_tbaclc",
+        "El Centro - Col. Lazaro Cardenas",
+        0,
+        0.25,
+        0.72
+      ]
+    ]
+  },
+  {
+    "key": "0:4",
+    "folder": "Azul y Blanco",
+    "name": "Centro-Aeropuerto-Modulos",
+    "candidates": [
+      [
+        1.0,
+        0,
+        "tj_tbacom",
+        "El Centro - Aeropuerto / Otay Modulos (Este)",
+        0,
+        1.0,
+        1.0
+      ],
+      [
+        0.86,
+        922,
+        "tj_tbatcoa",
+        "El Centro - Otay Módulos (Este) por Aeropuerto",
+        0,
+        0.87,
+        0.85
+      ],
+      [
+        0.599,
+        5525,
+        "tj_tbaomi",
+        "Otay Modulos (Este) - Miramar",
+        0,
+        0.9,
+        0.45
+      ],
+      [
+        0.418,
+        5260,
+        "tj_tbatc70",
+        "El Centro - SAT / 70-76",
+        1,
+        0.33,
+        0.57
+      ]
+    ]
+  },
+  {
+    "key": "0:5",
+    "folder": "Azul y Blanco",
+    "name": "Soler-Libertad-70-76",
+    "candidates": [
+      [
+        1.0,
+        0,
+        "tj_tba7so",
+        "Centro Urbano 70-76 - Soler",
+        0,
+        1.0,
+        1.0
+      ],
+      [
+        0.446,
+        5805,
+        "tj_tbatcin",
+        "El Centro - El Soler / INFONAVIT Lomas del Porvenir",
+        0,
+        0.31,
+        0.77
+      ],
+      [
+        0.358,
+        5857,
+        "tj_tbatcal",
+        "El Centro - El Soler / Los Altos",
+        1,
+        0.24,
+        0.71
+      ],
+      [
+        0.306,
+        6173,
+        "tj_tbaomi",
+        "Otay Modulos (Este) - Miramar",
+        0,
+        0.44,
+        0.23
+      ]
+    ]
+  },
+  {
+    "key": "0:6",
+    "folder": "Azul y Blanco",
+    "name": "Centro-Venados-Natura",
+    "candidates": [
+      [
+        1.0,
+        0,
+        "tj_tbacna",
+        "El Centro - UABC Otay / Natura",
+        0,
+        1.0,
+        1.0
+      ],
+      [
+        0.682,
+        2021,
+        "tj_tbacke",
+        "El Centro - Delicias / Homex (Ke Casas)",
+        0,
+        0.72,
+        0.64
+      ],
+      [
+        0.568,
+        12487,
+        "tj_tbacre",
+        "El Centro - El Refugio",
+        0,
+        0.48,
+        0.69
+      ],
+      [
+        0.566,
+        12487,
+        "tj_tbfgor",
+        "Otay Modulos (Este) - El Refugio",
+        2,
+        0.41,
+        0.9
+      ]
+    ]
+  },
+  {
+    "key": "0:7",
+    "folder": "Azul y Blanco",
+    "name": "Centro-10 de Mayo",
+    "candidates": [
+      [
+        0.961,
+        135,
+        "tj_tbac10",
+        "El Centro - 10 de Mayo",
+        0,
+        0.98,
+        0.95
+      ],
+      [
+        0.692,
+        10566,
+        "tj_tbacre",
+        "El Centro - El Refugio",
+        0,
+        0.9,
+        0.56
+      ],
+      [
+        0.607,
+        10540,
+        "tj_tbacre",
+        "El Centro - El Refugio",
+        1,
+        0.83,
+        0.48
+      ],
+      [
+        0.541,
+        1952,
+        "tj_tbdcrb",
+        "El Centro - Ribera del bosque",
+        0,
+        0.54,
+        0.54
+      ]
+    ]
+  },
+  {
+    "key": "0:8",
+    "folder": "Azul y Blanco",
+    "name": "Miramar-Otay",
+    "candidates": [
+      [
+        1.0,
+        0,
+        "tj_tbaomi",
+        "Otay Modulos (Este) - Miramar",
+        0,
+        1.0,
+        1.0
+      ],
+      [
+        0.599,
+        5525,
+        "tj_tbacom",
+        "El Centro - Aeropuerto / Otay Modulos (Este)",
+        0,
+        0.45,
+        0.9
+      ],
+      [
+        0.509,
+        5441,
+        "tj_tbatcoa",
+        "El Centro - Otay Módulos (Este) por Aeropuerto",
+        0,
+        0.38,
+        0.75
+      ],
+      [
+        0.346,
+        12004,
+        "tj_tbaclc",
+        "El Centro - Col. Lazaro Cardenas",
+        0,
+        0.22,
+        0.79
+      ]
+    ]
+  },
+  {
+    "key": "0:9",
+    "folder": "Azul y Blanco",
+    "name": "Centro-Lomas Taurinas-Nido de las Águilas",
+    "candidates": [
+      [
+        1.0,
+        0,
+        "tj_tbacni",
+        "El Centro - Nido de las Aguilas",
+        0,
+        1.0,
+        1.0
+      ],
+      [
+        0.441,
+        7431,
+        "tj_tbd5na",
+        "5 y 10 - Otay Módulos (Este) / Nido de las Águilas",
+        0,
+        0.39,
+        0.51
+      ],
+      [
+        0.429,
+        7257,
+        "tj_tbd5na",
+        "5 y 10 - Otay Módulos (Este) / Nido de las Águilas",
+        1,
+        0.39,
+        0.48
+      ],
+      [
+        0.414,
+        2664,
+        "tj_tbdcrb",
+        "El Centro - Ribera del bosque",
+        0,
+        0.41,
+        0.42
+      ]
+    ]
+  },
+  {
+    "key": "0:10",
+    "folder": "Azul y Blanco",
+    "name": "Playas-Centro (Ruta 2)",
+    "candidates": [
+      [
+        1.0,
+        0,
+        "tj_tbacpl",
+        "El Centro - Playas de Tijuana",
+        0,
+        1.0,
+        1.0
+      ],
+      [
+        0.648,
+        415,
+        "tj_tboacp1",
+        "El Centro - Playas de Tijuana",
+        0,
+        0.72,
+        0.59
+      ],
+      [
+        0.588,
+        3534,
+        "tj_tbaclc",
+        "El Centro - Col. Lazaro Cardenas",
+        0,
+        0.5,
+        0.72
+      ],
+      [
+        0.505,
+        9036,
+        "tj_tbapin",
+        "Playas de Tijuana - Los Alamos / Insurgentes",
+        0,
+        0.74,
+        0.38
+      ]
+    ]
+  },
+  {
+    "key": "0:11",
+    "folder": "Azul y Blanco",
+    "name": "R17: N. Milenio - Artesanal- Centro",
+    "candidates": [
+      [
+        1.0,
+        0,
+        "tj_tbacsl",
+        "El Centro - Salvatierra",
+        0,
+        1.0,
+        1.0
+      ],
+      [
+        1.0,
+        0,
+        "tj_tbacnm",
+        "El Centro - Nuevo Milenio",
+        0,
+        1.0,
+        1.0
+      ],
+      [
+        0.658,
+        1656,
+        "tj_tboasa",
+        "El Centro - Soler / Salvatierra por San Angel",
+        1,
+        0.71,
+        0.61
+      ],
+      [
+        0.356,
+        4186,
+        "tj_tbatcin",
+        "El Centro - El Soler / INFONAVIT Lomas del Porvenir",
+        0,
+        0.3,
+        0.44
+      ]
+    ]
+  },
+  {
+    "key": "0:17",
+    "folder": "Azul y Blanco",
+    "name": "Ruta Lázaro Cárdenas- Centro",
+    "candidates": [
+      [
+        1.0,
+        81,
+        "tj_tbaclc",
+        "El Centro - Col. Lazaro Cardenas",
+        0,
+        1.0,
+        1.0
+      ],
+      [
+        0.593,
+        3540,
+        "tj_tbacpl",
+        "El Centro - Playas de Tijuana",
+        0,
+        0.72,
+        0.5
+      ],
+      [
+        0.532,
+        3209,
+        "tj_tboacp1",
+        "El Centro - Playas de Tijuana",
+        0,
+        0.72,
+        0.42
+      ],
+      [
+        0.501,
+        1933,
+        "tj_tbatcal",
+        "El Centro - El Soler / Los Altos",
+        1,
+        0.41,
+        0.63
+      ]
+    ]
+  },
+  {
+    "key": "1:0",
+    "folder": "Calafias Rojas",
+    "name": "5y10-Buenos Aires-Anabel",
+    "candidates": [
+      [
+        0.906,
+        431,
+        "tj_ccr5an",
+        "5 y 10 - El Florido por el Cucapah",
+        2,
+        0.9,
+        0.91
+      ],
+      [
+        0.894,
+        646,
+        "tj_ccr5an",
+        "5 y 10 - El Florido por el Cucapah",
+        3,
+        0.96,
+        0.84
+      ],
+      [
+        0.617,
+        5717,
+        "tj_ccr5vv",
+        "5 y 10 - Valle Verde",
+        0,
+        0.56,
+        0.68
+      ],
+      [
+        0.615,
+        5713,
+        "tj_ccr5al",
+        "5 y 10 - Altiplano",
+        0,
+        0.59,
+        0.64
+      ]
+    ]
+  },
+  {
+    "key": "1:1",
+    "folder": "Calafias Rojas",
+    "name": "Otay-Mariano-Anabel",
+    "candidates": [
+      [
+        1.0,
+        0,
+        "tj_ccroan",
+        "Otay Módulos (Este) - Anabel / El Florido",
+        0,
+        1.0,
+        1.0
+      ],
+      [
+        0.337,
+        4166,
+        "tj_ccr5an",
+        "5 y 10 - El Florido por el Cucapah",
+        2,
+        0.38,
+        0.3
+      ],
+      [
+        0.321,
+        5139,
+        "tj_ccrovv",
+        "Otay Modulos (Este) - Valle Verde",
+        0,
+        0.34,
+        0.31
+      ],
+      [
+        0.297,
+        4671,
+        "tj_ccr5an",
+        "5 y 10 - El Florido por el Cucapah",
+        3,
+        0.38,
+        0.24
+      ]
+    ]
+  },
+  {
+    "key": "1:2",
+    "folder": "Calafias Rojas",
+    "name": "5y10-Altiplano",
+    "candidates": [
+      [
+        1.0,
+        0,
+        "tj_ccr5al",
+        "5 y 10 - Altiplano",
+        0,
+        1.0,
+        1.0
+      ],
+      [
+        0.757,
+        2515,
+        "tj_ccr5vv",
+        "5 y 10 - Valle Verde",
+        0,
+        0.72,
+        0.8
+      ],
+      [
+        0.598,
+        5642,
+        "tj_ccr5an",
+        "5 y 10 - El Florido por el Cucapah",
+        2,
+        0.62,
+        0.58
+      ],
+      [
+        0.556,
+        5718,
+        "tj_ccr5an",
+        "5 y 10 - El Florido por el Cucapah",
+        3,
+        0.61,
+        0.51
+      ]
+    ]
+  },
+  {
+    "key": "1:3",
+    "folder": "Calafias Rojas",
+    "name": "Valle Verde- Otay",
+    "candidates": [
+      [
+        1.0,
+        0,
+        "tj_ccrovv",
+        "Otay Modulos (Este) - Valle Verde",
+        0,
+        1.0,
+        1.0
+      ],
+      [
+        0.546,
+        4099,
+        "tj_ccr5vv",
+        "5 y 10 - Valle Verde",
+        0,
+        0.54,
+        0.55
+      ],
+      [
+        0.374,
+        4479,
+        "tj_ccr5al",
+        "5 y 10 - Altiplano",
+        0,
+        0.4,
+        0.35
+      ],
+      [
+        0.321,
+        5139,
+        "tj_ccroan",
+        "Otay Módulos (Este) - Anabel / El Florido",
+        0,
+        0.31,
+        0.34
+      ]
+    ]
+  },
+  {
+    "key": "1:4",
+    "folder": "Calafias Rojas",
+    "name": "5y10-El Lago",
+    "candidates": [
+      [
+        1.0,
+        0,
+        "tj_ccr5el",
+        "5 y 10 - El Lago",
+        0,
+        1.0,
+        1.0
+      ],
+      [
+        0.364,
+        3909,
+        "tj_ccr5cc",
+        "5 y 10 - Azteca / Cerro Colorado",
+        0,
+        0.54,
+        0.27
+      ],
+      [
+        0.363,
+        3530,
+        "tj_tcg5jd",
+        "5 y 10 - Porticos del Lago / Jardin Dorado",
+        0,
+        0.57,
+        0.27
+      ],
+      [
+        0.332,
+        5464,
+        "tj_ccr5vv",
+        "5 y 10 - Valle Verde",
+        0,
+        0.59,
+        0.23
+      ]
+    ]
+  },
+  {
+    "key": "1:5",
+    "folder": "Calafias Rojas",
+    "name": "5y10-Zapata/Reforma-Clínica 1",
+    "candidates": [
+      [
+        0.882,
+        817,
+        "tj_ccr5c1",
+        "Plaza Las Brisas - Clinica 1 (IMSS) por Sanchez Taboada",
+        0,
+        0.93,
+        0.84
+      ],
+      [
+        0.384,
+        4200,
+        "tj_ccrcpr",
+        "Clinica 27 - Presidentes",
+        0,
+        0.28,
+        0.61
+      ],
+      [
+        0.158,
+        8798,
+        "tj_tvc5vs",
+        "5 y 10 - Valle del Sol",
+        1,
+        0.19,
+        0.14
+      ],
+      [
+        0.144,
+        8798,
+        "tj_tvc5vs",
+        "5 y 10 - Valle del Sol",
+        2,
+        0.18,
+        0.12
+      ]
+    ]
+  },
+  {
+    "key": "1:6",
+    "folder": "Calafias Rojas",
+    "name": "5y10-Zapata-Reforma-Bule",
+    "candidates": [
+      [
+        0.632,
+        1799,
+        "tj_ccr5c1",
+        "Plaza Las Brisas - Clinica 1 (IMSS) por Sanchez Taboada",
+        0,
+        0.67,
+        0.6
+      ],
+      [
+        0.305,
+        4096,
+        "tj_anb5va",
+        "5 y 10 - Villa del Alamo",
+        1,
+        0.36,
+        0.26
+      ],
+      [
+        0.3,
+        3994,
+        "tj_ccr5vb",
+        "5 y 10 - Villas de BC",
+        0,
+        0.31,
+        0.29
+      ],
+      [
+        0.276,
+        7222,
+        "tj_tnclp",
+        "El Centro - Pinos",
+        2,
+        0.36,
+        0.22
+      ]
+    ]
+  },
+  {
+    "key": "1:7",
+    "folder": "Calafias Rojas",
+    "name": "5y10-Villas de BC",
+    "candidates": [
+      [
+        1.0,
+        0,
+        "tj_ccr5vb",
+        "5 y 10 - Villas de BC",
+        0,
+        1.0,
+        1.0
+      ],
+      [
+        0.684,
+        2090,
+        "tj_anb5va",
+        "5 y 10 - Villa del Alamo",
+        1,
+        0.76,
+        0.62
+      ],
+      [
+        0.551,
+        6841,
+        "tj_tbnn5hx",
+        "5 y 10 - Homex (Ke Casas) por Pinos",
+        2,
+        0.74,
+        0.44
+      ],
+      [
+        0.52,
+        7618,
+        "tj_tnclp",
+        "El Centro - Pinos",
+        2,
+        0.65,
+        0.43
+      ]
+    ]
+  },
+  {
+    "key": "1:8",
+    "folder": "Calafias Rojas",
+    "name": "5y10-Capistrano",
+    "candidates": [
+      [
+        0.583,
+        1228,
+        "tj_ccr5cc",
+        "5 y 10 - Azteca / Cerro Colorado",
+        0,
+        0.74,
+        0.48
+      ],
+      [
+        0.487,
+        3280,
+        "tj_ccr5el",
+        "5 y 10 - El Lago",
+        0,
+        0.43,
+        0.57
+      ],
+      [
+        0.447,
+        7596,
+        "tj_tvccpr",
+        "El Centro - Presidentes",
+        0,
+        0.77,
+        0.31
+      ],
+      [
+        0.416,
+        7487,
+        "tj_tngfacz",
+        "El Centro - Azteca",
+        1,
+        0.68,
+        0.3
+      ]
+    ]
+  },
+  {
+    "key": "1:9",
+    "folder": "Calafias Rojas",
+    "name": "5y10- Valle Verde",
+    "candidates": [
+      [
+        0.971,
+        669,
+        "tj_ccr5vv",
+        "5 y 10 - Valle Verde",
+        0,
+        1.0,
+        0.94
+      ],
+      [
+        0.773,
+        2572,
+        "tj_ccr5al",
+        "5 y 10 - Altiplano",
+        0,
+        0.85,
+        0.71
+      ],
+      [
+        0.645,
+        5652,
+        "tj_ccr5an",
+        "5 y 10 - El Florido por el Cucapah",
+        2,
+        0.73,
+        0.58
+      ],
+      [
+        0.575,
+        7504,
+        "tj_tbdncev",
+        "El Centro - CETYS / Villa Fontana",
+        0,
+        0.79,
+        0.45
+      ]
+    ]
+  },
+  {
+    "key": "1:10",
+    "folder": "Calafias Rojas",
+    "name": "5y10-Central-Murua-Otay",
+    "candidates": [
+      [
+        1.0,
+        0,
+        "tj_ccr5om",
+        "5 y 10 - El Murua / Otay Módulos (Este)",
+        0,
+        1.0,
+        1.0
+      ],
+      [
+        0.262,
+        3618,
+        "tj_tbd5oo",
+        "5 y 10 - UABC Otay (Oeste) / ITT Tomas Aquino",
+        0,
+        0.24,
+        0.28
+      ],
+      [
+        0.247,
+        3618,
+        "tj_avlit",
+        "La Presa - UABC Otay / ITT Tomas Aquino",
+        0,
+        0.24,
+        0.25
+      ],
+      [
+        0.236,
+        7498,
+        "tj_trbcm",
+        "El Centro - Murua",
+        0,
+        0.28,
+        0.2
+      ]
+    ]
+  },
+  {
+    "key": "1:11",
+    "folder": "Calafias Rojas",
+    "name": "5y10-Buenos Aires Norte-Jardín Dorado",
+    "candidates": [
+      [
+        0.805,
+        640,
+        "tj_tcg5jd",
+        "5 y 10 - Porticos del Lago / Jardin Dorado",
+        0,
+        0.78,
+        0.83
+      ],
+      [
+        0.545,
+        4945,
+        "tj_ccr5cc",
+        "5 y 10 - Azteca / Cerro Colorado",
+        0,
+        0.49,
+        0.61
+      ],
+      [
+        0.524,
+        6133,
+        "tj_ccr5an",
+        "5 y 10 - El Florido por el Cucapah",
+        3,
+        0.64,
+        0.44
+      ],
+      [
+        0.509,
+        2072,
+        "tj_ccr5vv",
+        "5 y 10 - Valle Verde",
+        0,
+        0.54,
+        0.48
+      ]
+    ]
+  },
+  {
+    "key": "1:12",
+    "folder": "Calafias Rojas",
+    "name": "Clínica 27-Presidentes",
+    "candidates": [
+      [
+        1.0,
+        0,
+        "tj_ccrcpr",
+        "Clinica 27 - Presidentes",
+        0,
+        1.0,
+        1.0
+      ],
+      [
+        0.341,
+        4205,
+        "tj_ccr5c1",
+        "Plaza Las Brisas - Clinica 1 (IMSS) por Sanchez Taboada",
+        0,
+        0.56,
+        0.25
+      ],
+      [
+        0.231,
+        3813,
+        "tj_tnr5c",
+        "5 y 10 - Colinas de la Presa",
+        0,
+        0.38,
+        0.17
+      ],
+      [
+        0.183,
+        10102,
+        "tj_tvccpr",
+        "El Centro - Presidentes",
+        0,
+        0.27,
+        0.14
+      ]
+    ]
+  },
+  {
+    "key": "1:13",
+    "folder": "Calafias Rojas",
+    "name": "5y10-Insurgente-Azteca/Cerro Colorado",
+    "candidates": [
+      [
+        1.0,
+        0,
+        "tj_ccr5cc",
+        "5 y 10 - Azteca / Cerro Colorado",
+        0,
+        1.0,
+        1.0
+      ],
+      [
+        0.496,
+        11741,
+        "tj_tbfr5n",
+        "5 y 10 - Fracc. El Niño / Margaritas",
+        1,
+        0.93,
+        0.34
+      ],
+      [
+        0.493,
+        7448,
+        "tj_tvccpr",
+        "El Centro - Presidentes",
+        0,
+        0.66,
+        0.39
+      ],
+      [
+        0.447,
+        7288,
+        "tj_tngfacz",
+        "El Centro - Azteca",
+        1,
+        0.55,
+        0.38
+      ]
+    ]
+  },
+  {
+    "key": "1:14",
+    "folder": "Calafias Rojas",
+    "name": "5y10-Pípila-Real de San Francisco",
+    "candidates": [
+      [
+        1.0,
+        0,
+        "tj_ccr5sf",
+        "5 y 10 - El Pípila / Real de San Francisco",
+        0,
+        1.0,
+        1.0
+      ],
+      [
+        0.491,
+        2909,
+        "tj_tbdncat",
+        "Carrusel - Terrazas del Valle",
+        1,
+        0.52,
+        0.47
+      ],
+      [
+        0.453,
+        7836,
+        "tj_tbdncel",
+        "El Centro - El Refugio / Laurel 2",
+        0,
+        0.77,
+        0.32
+      ],
+      [
+        0.45,
+        3903,
+        "tj_tbdncal",
+        "Carrusel - El Refugio / Laurel 2",
+        0,
+        0.54,
+        0.39
+      ]
+    ]
+  },
+  {
+    "key": "1:15",
+    "folder": "Calafias Rojas",
+    "name": "Florido-Misión-Otay",
+    "candidates": [
+      [
+        0.819,
+        1459,
+        "tj_ccroan",
+        "Otay Módulos (Este) - Anabel / El Florido",
+        0,
+        0.75,
+        0.9
+      ],
+      [
+        0.321,
+        4177,
+        "tj_ccr5an",
+        "5 y 10 - El Florido por el Cucapah",
+        2,
+        0.33,
+        0.31
+      ],
+      [
+        0.295,
+        5688,
+        "tj_ccrovv",
+        "Otay Modulos (Este) - Valle Verde",
+        0,
+        0.28,
+        0.32
+      ],
+      [
+        0.285,
+        4685,
+        "tj_ccr5an",
+        "5 y 10 - El Florido por el Cucapah",
+        3,
+        0.33,
+        0.25
+      ]
+    ]
+  },
+  {
+    "key": "1:16",
+    "folder": "Calafias Rojas",
+    "name": "5y10-Villa-Terrazas del Valle",
+    "candidates": [
+      [
+        1.0,
+        0,
+        "tj_ccr5tv",
+        "5 y 10 - Terrazas del Valle",
+        0,
+        1.0,
+        1.0
+      ],
+      [
+        0.674,
+        3626,
+        "tj_acgoc1",
+        "Ojo de Agua - Clinica 1 (IMSS)",
+        2,
+        0.77,
+        0.6
+      ],
+      [
+        0.563,
+        7611,
+        "tj_avccmo",
+        "El Centro - La Morita",
+        0,
+        0.63,
+        0.51
+      ],
+      [
+        0.468,
+        5203,
+        "tj_tcg5ni",
+        "5 y 10 - Fracc. El Nino / Margaritas",
+        0,
+        0.58,
+        0.39
+      ]
+    ]
+  },
+  {
+    "key": "1:17",
+    "folder": "Calafias Rojas",
+    "name": "Villa del Prado-Los Pinos-5y10",
+    "candidates": [
+      [
+        0.713,
+        5851,
+        "tj_tbfdjv",
+        "Los Pinos - Villa del Prado 2 / 1",
+        0,
+        0.57,
+        0.95
+      ],
+      [
+        0.666,
+        7162,
+        "tj_tcg5na",
+        "5 y 10 - Natura",
+        1,
+        0.94,
+        0.52
+      ],
+      [
+        0.5,
+        5054,
+        "tj_ccr5vb",
+        "5 y 10 - Villas de BC",
+        0,
+        0.42,
+        0.61
+      ],
+      [
+        0.487,
+        2965,
+        "tj_anb5va",
+        "5 y 10 - Villa del Alamo",
+        1,
+        0.45,
+        0.52
+      ]
+    ]
+  },
+  {
+    "key": "1:18",
+    "folder": "Calafias Rojas",
+    "name": "5y10-Gato Bronco-Residencial del Bosque",
+    "candidates": [
+      [
+        0.572,
+        1877,
+        "tj_tbdncav",
+        "Carrusel - Villa Fontana",
+        0,
+        0.55,
+        0.6
+      ],
+      [
+        0.395,
+        2865,
+        "tj_ccr5sf",
+        "5 y 10 - El Pípila / Real de San Francisco",
+        0,
+        0.36,
+        0.43
+      ],
+      [
+        0.36,
+        1863,
+        "tj_ccr5al",
+        "5 y 10 - Altiplano",
+        0,
+        0.33,
+        0.39
+      ],
+      [
+        0.359,
+        3548,
+        "tj_ccr5vv",
+        "5 y 10 - Valle Verde",
+        0,
+        0.31,
+        0.42
+      ]
+    ]
+  },
+  {
+    "key": "1:19",
+    "folder": "Calafias Rojas",
+    "name": "Urbi Del Prado-Insurgentes-Otay",
+    "candidates": [
+      [
+        0.574,
+        8705,
+        "tj_tbfdjv",
+        "Los Pinos - Villa del Prado 2 / 1",
+        0,
+        0.42,
+        0.93
+      ],
+      [
+        0.346,
+        7158,
+        "tj_tcg5na",
+        "5 y 10 - Natura",
+        1,
+        0.41,
+        0.3
+      ],
+      [
+        0.315,
+        11291,
+        "tj_ccrovv",
+        "Otay Modulos (Este) - Valle Verde",
+        0,
+        0.26,
+        0.41
+      ],
+      [
+        0.313,
+        10693,
+        "tj_ccroan",
+        "Otay Módulos (Este) - Anabel / El Florido",
+        0,
+        0.25,
+        0.42
+      ]
+    ]
+  },
+  {
+    "key": "2:0",
+    "folder": "Calafias Blancas",
+    "name": "Carroussel-Pípila-2000",
+    "candidates": [
+      [
+        0.758,
+        2903,
+        "tj_tbdncat",
+        "Carrusel - Terrazas del Valle",
+        1,
+        0.86,
+        0.68
+      ],
+      [
+        0.667,
+        3899,
+        "tj_tbdncal",
+        "Carrusel - El Refugio / Laurel 2",
+        0,
+        0.89,
+        0.53
+      ],
+      [
+        0.484,
+        1285,
+        "tj_ccr5sf",
+        "5 y 10 - El Pípila / Real de San Francisco",
+        0,
+        0.52,
+        0.45
+      ],
+      [
+        0.447,
+        8103,
+        "tj_tbdncet",
+        "El Centro - Terrazas del Valle",
+        1,
+        0.64,
+        0.34
+      ]
+    ]
+  },
+  {
+    "key": "2:1",
+    "folder": "Calafias Blancas",
+    "name": "Carroussel-Guaycura-Residencial del Bosque",
+    "candidates": [
+      [
+        0.516,
+        2251,
+        "tj_tbdncav",
+        "Carrusel - Villa Fontana",
+        0,
+        0.5,
+        0.53
+      ],
+      [
+        0.394,
+        4761,
+        "tj_tanraor",
+        "Garita de Otay - Residencial del Bosque por Gato Bronco",
+        0,
+        0.45,
+        0.35
+      ],
+      [
+        0.331,
+        3666,
+        "tj_ccr5vv",
+        "5 y 10 - Valle Verde",
+        0,
+        0.29,
+        0.38
+      ],
+      [
+        0.331,
+        1450,
+        "tj_ccr5al",
+        "5 y 10 - Altiplano",
+        0,
+        0.31,
+        0.35
+      ]
+    ]
+  },
+  {
+    "key": "2:2",
+    "folder": "Calafias Blancas",
+    "name": "Carroussel-Los Lobos-2000",
+    "candidates": [
+      [
+        0.717,
+        2931,
+        "tj_tbdncat",
+        "Carrusel - Terrazas del Valle",
+        1,
+        0.8,
+        0.65
+      ],
+      [
+        0.62,
+        3974,
+        "tj_tbdncal",
+        "Carrusel - El Refugio / Laurel 2",
+        0,
+        0.82,
+        0.5
+      ],
+      [
+        0.453,
+        1322,
+        "tj_ccr5sf",
+        "5 y 10 - El Pípila / Real de San Francisco",
+        0,
+        0.48,
+        0.43
+      ],
+      [
+        0.419,
+        8107,
+        "tj_tbdncet",
+        "El Centro - Terrazas del Valle",
+        1,
+        0.58,
+        0.33
+      ]
+    ]
+  },
+  {
+    "key": "2:3",
+    "folder": "Calafias Blancas",
+    "name": "Carroussel-Lobos-El Dorado",
+    "candidates": [
+      [
+        0.649,
+        4052,
+        "tj_tbdncat",
+        "Carrusel - Terrazas del Valle",
+        1,
+        0.73,
+        0.58
+      ],
+      [
+        0.541,
+        5032,
+        "tj_tbdncal",
+        "Carrusel - El Refugio / Laurel 2",
+        0,
+        0.74,
+        0.43
+      ],
+      [
+        0.388,
+        1779,
+        "tj_tbdncav",
+        "Carrusel - Villa Fontana",
+        0,
+        0.43,
+        0.35
+      ],
+      [
+        0.358,
+        7884,
+        "tj_tbdncet",
+        "El Centro - Terrazas del Valle",
+        1,
+        0.5,
+        0.28
+      ]
+    ]
+  },
+  {
+    "key": "2:4",
+    "folder": "Calafias Blancas",
+    "name": "Carroussel-Pípila-Residencial del Bosque",
+    "candidates": [
+      [
+        0.499,
+        3292,
+        "tj_tbdncat",
+        "Carrusel - Terrazas del Valle",
+        1,
+        0.49,
+        0.51
+      ],
+      [
+        0.422,
+        5341,
+        "tj_tbdncal",
+        "Carrusel - El Refugio / Laurel 2",
+        0,
+        0.49,
+        0.37
+      ],
+      [
+        0.379,
+        2252,
+        "tj_tbdncav",
+        "Carrusel - Villa Fontana",
+        0,
+        0.37,
+        0.39
+      ],
+      [
+        0.275,
+        3284,
+        "tj_ccr5sf",
+        "5 y 10 - El Pípila / Real de San Francisco",
+        0,
+        0.25,
+        0.3
+      ]
+    ]
+  },
+  {
+    "key": "3:1",
+    "folder": "Camiones UNTIMA",
+    "name": "Centro-UABC-Cucapah-Villa del Sol",
+    "candidates": [
+      [
+        0.634,
+        5415,
+        "tj_tbacre",
+        "El Centro - El Refugio",
+        0,
+        0.73,
+        0.56
+      ],
+      [
+        0.633,
+        3261,
+        "tj_tbdcrb",
+        "El Centro - Ribera del bosque",
+        0,
+        0.57,
+        0.71
+      ],
+      [
+        0.609,
+        5184,
+        "tj_tbac10",
+        "El Centro - 10 de Mayo",
+        0,
+        0.56,
+        0.66
+      ],
+      [
+        0.572,
+        5383,
+        "tj_tbacre",
+        "El Centro - El Refugio",
+        1,
+        0.68,
+        0.49
+      ]
+    ]
+  },
+  {
+    "key": "3:2",
+    "folder": "Camiones UNTIMA",
+    "name": "Centro-UABC-Altiplano",
+    "candidates": [
+      [
+        0.631,
+        2497,
+        "tj_tbdcrb",
+        "El Centro - Ribera del bosque",
+        0,
+        0.57,
+        0.7
+      ],
+      [
+        0.623,
+        7407,
+        "tj_tbacre",
+        "El Centro - El Refugio",
+        0,
+        0.72,
+        0.55
+      ],
+      [
+        0.612,
+        3871,
+        "tj_tbac10",
+        "El Centro - 10 de Mayo",
+        0,
+        0.57,
+        0.66
+      ],
+      [
+        0.561,
+        7315,
+        "tj_tbacre",
+        "El Centro - El Refugio",
+        1,
+        0.67,
+        0.48
+      ]
+    ]
+  },
+  {
+    "key": "4:0",
+    "folder": "Camiones Verde y Crema",
+    "name": "Centro-La Presa-Villa Fontana",
+    "candidates": [
+      [
+        0.664,
+        12710,
+        "tj_tnjvf",
+        "Jardines de la Mesa - Villa Fontana",
+        0,
+        0.52,
+        0.91
+      ],
+      [
+        0.617,
+        7978,
+        "tj_avclp",
+        "El Centro - La Presa",
+        0,
+        0.47,
+        0.9
+      ],
+      [
+        0.617,
+        7978,
+        "tj_anclp",
+        "Ruta13 — Corredor Agua Caliente, Centro–Parque Esperanto",
+        0,
+        0.47,
+        0.9
+      ],
+      [
+        0.564,
+        7978,
+        "tj_tnclp",
+        "El Centro - Pinos",
+        2,
+        0.41,
+        0.91
+      ]
+    ]
+  },
+  {
+    "key": "4:1",
+    "folder": "Camiones Verde y Crema",
+    "name": "Centro-5y10-Insurgentes-Presidentes",
+    "candidates": [
+      [
+        1.0,
+        68,
+        "tj_tvccpr",
+        "El Centro - Presidentes",
+        0,
+        1.0,
+        1.0
+      ],
+      [
+        0.569,
+        5863,
+        "tj_avccca",
+        "El Centro - Camino Verde / La Cañada",
+        0,
+        0.49,
+        0.67
+      ],
+      [
+        0.565,
+        5869,
+        "tj_avccmo",
+        "El Centro - La Morita",
+        0,
+        0.71,
+        0.47
+      ],
+      [
+        0.534,
+        5348,
+        "tj_avcit",
+        "El Centro - UABC Otay / ITT Tomas Aquino",
+        0,
+        0.58,
+        0.49
+      ]
+    ]
+  },
+  {
+    "key": "4:2",
+    "folder": "Camiones Verde y Crema",
+    "name": "Centro-5y10-Camino Verde ",
+    "candidates": [
+      [
+        1.0,
+        20,
+        "tj_avccca",
+        "El Centro - Camino Verde / La Cañada",
+        0,
+        1.0,
+        1.0
+      ],
+      [
+        0.566,
+        5881,
+        "tj_tvccpr",
+        "El Centro - Presidentes",
+        0,
+        0.67,
+        0.49
+      ],
+      [
+        0.555,
+        5607,
+        "tj_tnclp",
+        "El Centro - Pinos",
+        2,
+        0.65,
+        0.49
+      ],
+      [
+        0.506,
+        7214,
+        "tj_anclp",
+        "Ruta13 — Corredor Agua Caliente, Centro–Parque Esperanto",
+        0,
+        0.65,
+        0.42
+      ]
+    ]
+  },
+  {
+    "key": "4:3",
+    "folder": "Camiones Verde y Crema",
+    "name": "Centro-5y10-Zapata/Reforma",
+    "candidates": [
+      [
+        0.594,
+        4080,
+        "tj_tnclp",
+        "El Centro - Pinos",
+        2,
+        0.54,
+        0.67
+      ],
+      [
+        0.558,
+        4459,
+        "tj_avclp",
+        "El Centro - La Presa",
+        0,
+        0.54,
+        0.58
+      ],
+      [
+        0.553,
+        4474,
+        "tj_anclp",
+        "Ruta13 — Corredor Agua Caliente, Centro–Parque Esperanto",
+        0,
+        0.54,
+        0.57
+      ],
+      [
+        0.515,
+        8352,
+        "tj_ccr5c1",
+        "Plaza Las Brisas - Clinica 1 (IMSS) por Sanchez Taboada",
+        0,
+        0.45,
+        0.6
+      ]
+    ]
+  },
+  {
+    "key": "4:4",
+    "folder": "Camiones Verde y Crema",
+    "name": "Centro-UABC-Insurgentes-Natura",
+    "candidates": [
+      [
+        0.61,
+        8164,
+        "tj_tbdncan",
+        "Carrusel - Natura",
+        0,
+        0.56,
+        0.68
+      ],
+      [
+        0.603,
+        8019,
+        "tj_tbnn5na",
+        "5 y 10 - Natura por Insurgentes",
+        0,
+        0.56,
+        0.66
+      ],
+      [
+        0.588,
+        3563,
+        "tj_tbdncen",
+        "El Centro - Natura",
+        0,
+        0.59,
+        0.58
+      ],
+      [
+        0.497,
+        7139,
+        "tj_tn5na",
+        "5 y 10 - Natura por Insurgentes",
+        0,
+        0.51,
+        0.48
+      ]
+    ]
+  },
+  {
+    "key": "4:5",
+    "folder": "Camiones Verde y Crema",
+    "name": "Laurel-Azteca-Clínica 27-5y10",
+    "candidates": [
+      [
+        0.652,
+        1611,
+        "tj_tvc5vs",
+        "5 y 10 - Valle del Sol",
+        2,
+        0.65,
+        0.66
+      ],
+      [
+        0.651,
+        1611,
+        "tj_tvc5vs",
+        "5 y 10 - Valle del Sol",
+        1,
+        0.65,
+        0.65
+      ],
+      [
+        0.644,
+        7244,
+        "tj_avcccb",
+        "El Centro - Casas Beta",
+        0,
+        0.73,
+        0.58
+      ],
+      [
+        0.399,
+        7132,
+        "tj_avccmo",
+        "El Centro - La Morita",
+        0,
+        0.44,
+        0.37
+      ]
+    ]
+  },
+  {
+    "key": "4:6",
+    "folder": "Camiones Verde y Crema",
+    "name": "5y10-Línea-Otay",
+    "candidates": [
+      [
+        0.694,
+        4423,
+        "tj_tbd5ma",
+        "5 y 10 - Otay Módulos (Este) / 10 de Mayo",
+        0,
+        0.88,
+        0.57
+      ],
+      [
+        0.633,
+        5096,
+        "tj_tbd5na",
+        "5 y 10 - Otay Módulos (Este) / Nido de las Águilas",
+        0,
+        0.88,
+        0.5
+      ],
+      [
+        0.56,
+        2853,
+        "tj_tbd5oo",
+        "5 y 10 - UABC Otay (Oeste) / ITT Tomas Aquino",
+        0,
+        0.57,
+        0.55
+      ],
+      [
+        0.487,
+        3111,
+        "tj_avlit",
+        "La Presa - UABC Otay / ITT Tomas Aquino",
+        0,
+        0.59,
+        0.42
+      ]
+    ]
+  },
+  {
+    "key": "5:0",
+    "folder": "Altisa (Incluye Camión Naranja)",
+    "name": "5 y 10- Santa Fé 1ra Sección- Cedros",
+    "candidates": [
+      [
+        0.72,
+        1070,
+        "tj_tbnn5sf",
+        "5 y 10 - Santa Fe",
+        2,
+        0.75,
+        0.7
+      ],
+      [
+        0.462,
+        5286,
+        "tj_ccr5pa",
+        "5 y 10 - Panamericano",
+        2,
+        0.35,
+        0.67
+      ],
+      [
+        0.448,
+        4928,
+        "tj_tbv5c",
+        "5 y 10 - Las Cumbres / Salvatierra",
+        1,
+        0.4,
+        0.52
+      ],
+      [
+        0.409,
+        2581,
+        "tj_tanra5s",
+        "5 y 10 - Santa Fe (3ra y 5ta Sección)",
+        0,
+        0.44,
+        0.38
+      ]
+    ]
+  },
+  {
+    "key": "5:2",
+    "folder": "Altisa (Incluye Camión Naranja)",
+    "name": "5y10-Delicias",
+    "candidates": [
+      [
+        0.614,
+        2488,
+        "tj_tbnn5hx",
+        "5 y 10 - Homex (Ke Casas) por Pinos",
+        2,
+        0.65,
+        0.58
+      ],
+      [
+        0.553,
+        2406,
+        "tj_anb5va",
+        "5 y 10 - Villa del Alamo",
+        1,
+        0.51,
+        0.61
+      ],
+      [
+        0.514,
+        5921,
+        "tj_anb5pn",
+        "5 y 10 - Natura por Pinos",
+        1,
+        0.66,
+        0.42
+      ],
+      [
+        0.49,
+        4356,
+        "tj_ccr5vb",
+        "5 y 10 - Villas de BC",
+        0,
+        0.41,
+        0.6
+      ]
+    ]
+  },
+  {
+    "key": "5:3",
+    "folder": "Altisa (Incluye Camión Naranja)",
+    "name": "Santa Fe-5y10 3ra Sección",
+    "candidates": [
+      [
+        0.992,
+        316,
+        "tj_tbnn5sf",
+        "5 y 10 - Santa Fe",
+        2,
+        1.0,
+        0.98
+      ],
+      [
+        0.506,
+        5273,
+        "tj_ccr5pa",
+        "5 y 10 - Panamericano",
+        2,
+        0.38,
+        0.75
+      ],
+      [
+        0.502,
+        10154,
+        "tj_tbapsf2",
+        "Playas de Tijuana - Santa Fe por Nodo Morelos",
+        1,
+        0.66,
+        0.41
+      ],
+      [
+        0.492,
+        10154,
+        "tj_tbapsf2",
+        "Playas de Tijuana - Santa Fe por Nodo Morelos",
+        0,
+        0.63,
+        0.4
+      ]
+    ]
+  },
+  {
+    "key": "5:4",
+    "folder": "Altisa (Incluye Camión Naranja)",
+    "name": "Centro-Villa del Campo",
+    "candidates": [
+      [
+        0.806,
+        1272,
+        "tj_tbnncv",
+        "El Centro - Villa del Campo",
+        0,
+        0.8,
+        0.81
+      ],
+      [
+        0.554,
+        20711,
+        "tj_tbnnvcd",
+        "El Refugio - Villa del Campo (Directo)",
+        0,
+        0.38,
+        1.0
+      ],
+      [
+        0.541,
+        7447,
+        "tj_tbnn5vs",
+        "5 y 10 - Valle de San Pedro",
+        2,
+        0.5,
+        0.58
+      ],
+      [
+        0.46,
+        7415,
+        "tj_tbfr5n",
+        "5 y 10 - Fracc. El Niño / Margaritas",
+        0,
+        0.37,
+        0.6
+      ]
+    ]
+  },
+  {
+    "key": "5:5",
+    "folder": "Altisa (Incluye Camión Naranja)",
+    "name": "Centro-El Niño",
+    "candidates": [
+      [
+        0.617,
+        7315,
+        "tj_taacni2",
+        "Carrusel - Fracc. El Niño (Por Insurgentes)",
+        0,
+        0.55,
+        0.7
+      ],
+      [
+        0.611,
+        7496,
+        "tj_tbfr5n",
+        "5 y 10 - Fracc. El Niño / Margaritas",
+        0,
+        0.51,
+        0.77
+      ],
+      [
+        0.585,
+        7315,
+        "tj_tbfr5n",
+        "5 y 10 - Fracc. El Niño / Margaritas",
+        1,
+        0.5,
+        0.71
+      ],
+      [
+        0.555,
+        5699,
+        "tj_tbnncv",
+        "El Centro - Villa del Campo",
+        0,
+        0.57,
+        0.54
+      ]
+    ]
+  },
+  {
+    "key": "5:6",
+    "folder": "Altisa (Incluye Camión Naranja)",
+    "name": "Centro-El Refugio",
+    "candidates": [
+      [
+        0.534,
+        10542,
+        "tj_tbnncv",
+        "El Centro - Villa del Campo",
+        0,
+        0.66,
+        0.45
+      ],
+      [
+        0.459,
+        10331,
+        "tj_tvbclv",
+        "El Centro - Lomas Verdes",
+        3,
+        0.37,
+        0.61
+      ],
+      [
+        0.436,
+        7414,
+        "tj_tbfr5n",
+        "5 y 10 - Fracc. El Niño / Margaritas",
+        0,
+        0.42,
+        0.45
+      ],
+      [
+        0.424,
+        7255,
+        "tj_tbfr5n",
+        "5 y 10 - Fracc. El Niño / Margaritas",
+        1,
+        0.42,
+        0.42
+      ]
+    ]
+  },
+  {
+    "key": "6:0",
+    "folder": "Camión Blanco y Amarillo",
+    "name": "Linea-Centro-Santa Fé",
+    "candidates": [
+      [
+        0.501,
+        7233,
+        "tj_tbnn5sf",
+        "5 y 10 - Santa Fe",
+        2,
+        0.43,
+        0.59
+      ],
+      [
+        0.436,
+        5364,
+        "tj_cbfachl",
+        "Centro - San Martin / Hacienda Los Laureles",
+        3,
+        0.42,
+        0.46
+      ],
+      [
+        0.407,
+        8359,
+        "tj_tbapsf2",
+        "Playas de Tijuana - Santa Fe por Nodo Morelos",
+        1,
+        0.44,
+        0.38
+      ],
+      [
+        0.402,
+        12696,
+        "tj_tbacr1",
+        "El Centro - Rosarito",
+        0,
+        0.46,
+        0.36
+      ]
+    ]
+  },
+  {
+    "key": "6:1",
+    "folder": "Camión Blanco y Amarillo",
+    "name": "Centro-Jardín",
+    "candidates": [
+      [
+        0.537,
+        1355,
+        "tj_tboafm",
+        "El Centro - Soler / Salvatierra",
+        1,
+        0.5,
+        0.58
+      ],
+      [
+        0.417,
+        4653,
+        "tj_tbatcin",
+        "El Centro - El Soler / INFONAVIT Lomas del Porvenir",
+        0,
+        0.29,
+        0.75
+      ],
+      [
+        0.374,
+        5522,
+        "tj_tbatcal",
+        "El Centro - El Soler / Los Altos",
+        0,
+        0.24,
+        0.8
+      ],
+      [
+        0.321,
+        4790,
+        "tj_tba7so",
+        "Centro Urbano 70-76 - Soler",
+        0,
+        0.31,
+        0.33
+      ]
+    ]
+  },
+  {
+    "key": "7:0",
+    "folder": "Taxis ",
+    "name": "Rosarito-5y10-Tec/UABC",
+    "candidates": [
+      [
+        0.933,
+        707,
+        "tj_tvfb5r1",
+        "5 y 10 - Rosarito",
+        0,
+        0.99,
+        0.88
+      ],
+      [
+        0.558,
+        6957,
+        "tj_tbacr1",
+        "El Centro - Rosarito",
+        0,
+        0.52,
+        0.6
+      ],
+      [
+        0.449,
+        19281,
+        "tj_avlit",
+        "La Presa - UABC Otay / ITT Tomas Aquino",
+        0,
+        0.3,
+        0.86
+      ],
+      [
+        0.44,
+        19808,
+        "tj_tbd5oo",
+        "5 y 10 - UABC Otay (Oeste) / ITT Tomas Aquino",
+        0,
+        0.28,
+        0.96
+      ]
+    ]
+  },
+  {
+    "key": "7:1",
+    "folder": "Taxis ",
+    "name": "Centro-Lomas Verdes",
+    "candidates": [
+      [
+        0.917,
+        658,
+        "tj_tvbclv",
+        "El Centro - Lomas Verdes",
+        3,
+        0.96,
+        0.88
+      ],
+      [
+        0.23,
+        3881,
+        "tj_tnrcd",
+        "El Centro - Durango / 5 y 10",
+        3,
+        0.19,
+        0.3
+      ],
+      [
+        0.229,
+        3919,
+        "tj_tnrcd",
+        "El Centro - Durango / 5 y 10",
+        2,
+        0.2,
+        0.26
+      ],
+      [
+        0.164,
+        20190,
+        "tj_tbnncv",
+        "El Centro - Villa del Campo",
+        0,
+        0.3,
+        0.11
+      ]
+    ]
+  },
+  {
+    "key": "7:2",
+    "folder": "Taxis ",
+    "name": "Centro-5y10-Presa",
+    "candidates": [
+      [
+        0.965,
+        303,
+        "tj_anclp",
+        "Ruta13 — Corredor Agua Caliente, Centro–Parque Esperanto",
+        0,
+        1.0,
+        0.93
+      ],
+      [
+        0.954,
+        388,
+        "tj_avclp",
+        "El Centro - La Presa",
+        0,
+        0.99,
+        0.92
+      ],
+      [
+        0.907,
+        1739,
+        "tj_tnclp",
+        "El Centro - Pinos",
+        2,
+        0.88,
+        0.94
+      ],
+      [
+        0.484,
+        7213,
+        "tj_avccca",
+        "El Centro - Camino Verde / La Cañada",
+        0,
+        0.42,
+        0.58
+      ]
+    ]
+  },
+  {
+    "key": "7:3",
+    "folder": "Taxis ",
+    "name": "Centro-UABC-5y10",
+    "candidates": [
+      [
+        0.689,
+        4903,
+        "tj_tbd5oo",
+        "5 y 10 - UABC Otay (Oeste) / ITT Tomas Aquino",
+        1,
+        0.55,
+        0.94
+      ],
+      [
+        0.68,
+        4380,
+        "tj_avlit",
+        "La Presa - UABC Otay / ITT Tomas Aquino",
+        0,
+        0.58,
+        0.82
+      ],
+      [
+        0.532,
+        7681,
+        "tj_tbdcrb",
+        "El Centro - Ribera del bosque",
+        0,
+        0.62,
+        0.46
+      ],
+      [
+        0.507,
+        1964,
+        "tj_avcit",
+        "El Centro - UABC Otay / ITT Tomas Aquino",
+        0,
+        0.59,
+        0.44
+      ]
+    ]
+  },
+  {
+    "key": "7:4",
+    "folder": "Taxis ",
+    "name": "Centro-Presidentes",
+    "candidates": [
+      [
+        0.836,
+        1780,
+        "tj_tngfacz",
+        "El Centro - Azteca",
+        1,
+        0.81,
+        0.87
+      ],
+      [
+        0.454,
+        5321,
+        "tj_tbdncev",
+        "El Centro - CETYS / Villa Fontana",
+        0,
+        0.52,
+        0.4
+      ],
+      [
+        0.393,
+        1321,
+        "tj_tvccpr",
+        "El Centro - Presidentes",
+        0,
+        0.39,
+        0.39
+      ],
+      [
+        0.371,
+        13759,
+        "tj_tbdncen",
+        "El Centro - Natura",
+        0,
+        0.61,
+        0.27
+      ]
+    ]
+  },
+  {
+    "key": "7:5",
+    "folder": "Taxis ",
+    "name": "Centro-Guaycura-Ampliación Guaycura",
+    "candidates": [
+      [
+        0.297,
+        2870,
+        "tj_arbci1",
+        "SITT Ruta Troncal — Terminal Insurgentes–Terminal Centro",
+        0,
+        0.45,
+        0.22
+      ],
+      [
+        0.296,
+        4338,
+        "tj_tbmbli",
+        "Plaza Las Brisas - Linea San Ysidro",
+        2,
+        0.33,
+        0.27
+      ],
+      [
+        0.262,
+        1941,
+        "tj_tngfacz",
+        "El Centro - Azteca",
+        1,
+        0.25,
+        0.27
+      ],
+      [
+        0.251,
+        9459,
+        "tj_tbdncel",
+        "El Centro - El Refugio / Laurel 2",
+        0,
+        0.54,
+        0.16
+      ]
+    ]
+  },
+  {
+    "key": "7:6",
+    "folder": "Taxis ",
+    "name": "Centro-Capistrano",
+    "candidates": [
+      [
+        0.568,
+        1085,
+        "tj_tngfacz",
+        "El Centro - Azteca",
+        1,
+        0.54,
+        0.6
+      ],
+      [
+        0.434,
+        8504,
+        "tj_tbdncet",
+        "El Centro - Terrazas del Valle",
+        1,
+        0.52,
+        0.37
+      ],
+      [
+        0.4,
+        1536,
+        "tj_arbci1",
+        "SITT Ruta Troncal — Terminal Insurgentes–Terminal Centro",
+        0,
+        0.6,
+        0.3
+      ],
+      [
+        0.299,
+        6114,
+        "tj_tbdncev",
+        "El Centro - CETYS / Villa Fontana",
+        0,
+        0.33,
+        0.27
+      ]
+    ]
+  },
+  {
+    "key": "7:7",
+    "folder": "Taxis ",
+    "name": "Centro-Aeropuerto-Otay",
+    "candidates": [
+      [
+        0.989,
+        372,
+        "tj_tbacom",
+        "El Centro - Aeropuerto / Otay Modulos (Este)",
+        0,
+        0.98,
+        1.0
+      ],
+      [
+        0.857,
+        751,
+        "tj_tbatcoa",
+        "El Centro - Otay Módulos (Este) por Aeropuerto",
+        0,
+        0.86,
+        0.85
+      ],
+      [
+        0.595,
+        5528,
+        "tj_tbaomi",
+        "Otay Modulos (Este) - Miramar",
+        0,
+        0.88,
+        0.45
+      ],
+      [
+        0.424,
+        5257,
+        "tj_tbatc70",
+        "El Centro - SAT / 70-76",
+        1,
+        0.33,
+        0.59
+      ]
+    ]
+  },
+  {
+    "key": "7:8",
+    "folder": "Taxis ",
+    "name": "Centro-Buena Vista-Otay",
+    "candidates": [
+      [
+        0.329,
+        5117,
+        "tj_tbacni",
+        "El Centro - Nido de las Aguilas",
+        0,
+        0.37,
+        0.29
+      ],
+      [
+        0.322,
+        5746,
+        "tj_tbdcrb",
+        "El Centro - Ribera del bosque",
+        0,
+        0.37,
+        0.29
+      ],
+      [
+        0.273,
+        2877,
+        "tj_tbacom",
+        "El Centro - Aeropuerto / Otay Modulos (Este)",
+        0,
+        0.25,
+        0.3
+      ],
+      [
+        0.27,
+        6694,
+        "tj_tnrcd",
+        "El Centro - Durango / 5 y 10",
+        3,
+        0.22,
+        0.36
+      ]
+    ]
+  },
+  {
+    "key": "7:9",
+    "folder": "Taxis ",
+    "name": "Otay-Álamos",
+    "candidates": [
+      [
+        0.648,
+        4495,
+        "tj_tbd5ma",
+        "5 y 10 - Otay Módulos (Este) / 10 de Mayo",
+        0,
+        0.96,
+        0.49
+      ],
+      [
+        0.587,
+        5085,
+        "tj_tbd5na",
+        "5 y 10 - Otay Módulos (Este) / Nido de las Águilas",
+        0,
+        0.96,
+        0.42
+      ],
+      [
+        0.487,
+        2853,
+        "tj_tbd5oo",
+        "5 y 10 - UABC Otay (Oeste) / ITT Tomas Aquino",
+        0,
+        0.56,
+        0.43
+      ],
+      [
+        0.382,
+        4495,
+        "tj_tbd5ma",
+        "5 y 10 - Otay Módulos (Este) / 10 de Mayo",
+        1,
+        0.58,
+        0.28
+      ]
+    ]
+  },
+  {
+    "key": "7:10",
+    "folder": "Taxis ",
+    "name": "Centro-Olivos-Colinas",
+    "candidates": [
+      [
+        0.364,
+        6869,
+        "tj_tnclp",
+        "El Centro - Pinos",
+        2,
+        0.48,
+        0.29
+      ],
+      [
+        0.331,
+        8560,
+        "tj_avclp",
+        "El Centro - La Presa",
+        0,
+        0.48,
+        0.25
+      ],
+      [
+        0.33,
+        8572,
+        "tj_anclp",
+        "Ruta13 — Corredor Agua Caliente, Centro–Parque Esperanto",
+        0,
+        0.48,
+        0.25
+      ],
+      [
+        0.323,
+        5164,
+        "tj_avcit",
+        "El Centro - UABC Otay / ITT Tomas Aquino",
+        0,
+        0.48,
+        0.24
+      ]
+    ]
+  },
+  {
+    "key": "7:11",
+    "folder": "Taxis ",
+    "name": "Centro-UABC-Rivera del Bosque",
+    "candidates": [
+      [
+        0.759,
+        834,
+        "tj_tbdcrb",
+        "El Centro - Ribera del bosque",
+        0,
+        0.73,
+        0.79
+      ],
+      [
+        0.585,
+        1874,
+        "tj_tbac10",
+        "El Centro - 10 de Mayo",
+        0,
+        0.58,
+        0.59
+      ],
+      [
+        0.57,
+        8712,
+        "tj_tbacre",
+        "El Centro - El Refugio",
+        1,
+        0.73,
+        0.47
+      ],
+      [
+        0.533,
+        8739,
+        "tj_tbacre",
+        "El Centro - El Refugio",
+        0,
+        0.67,
+        0.44
+      ]
+    ]
+  },
+  {
+    "key": "7:29",
+    "folder": "Taxis ",
+    "name": "Centro-UABC-10 de Mayo",
+    "candidates": [
+      [
+        0.697,
+        650,
+        "tj_tbac10",
+        "El Centro - 10 de Mayo",
+        0,
+        0.74,
+        0.66
+      ],
+      [
+        0.569,
+        1946,
+        "tj_tbdcrb",
+        "El Centro - Ribera del bosque",
+        0,
+        0.59,
+        0.55
+      ],
+      [
+        0.52,
+        10514,
+        "tj_tbacre",
+        "El Centro - El Refugio",
+        1,
+        0.73,
+        0.4
+      ],
+      [
+        0.477,
+        10540,
+        "tj_tbacre",
+        "El Centro - El Refugio",
+        0,
+        0.66,
+        0.37
+      ]
+    ]
+  },
+  {
+    "key": "7:30",
+    "folder": "Taxis ",
+    "name": "Centro-Azteca",
+    "candidates": [
+      [
+        0.385,
+        930,
+        "tj_tngfacz",
+        "El Centro - Azteca",
+        1,
+        0.39,
+        0.38
+      ],
+      [
+        0.343,
+        889,
+        "tj_arbci1",
+        "SITT Ruta Troncal — Terminal Insurgentes–Terminal Centro",
+        0,
+        0.55,
+        0.25
+      ],
+      [
+        0.29,
+        7327,
+        "tj_ccr5cc",
+        "5 y 10 - Azteca / Cerro Colorado",
+        0,
+        0.24,
+        0.37
+      ],
+      [
+        0.27,
+        4672,
+        "tj_tbmbli",
+        "Plaza Las Brisas - Linea San Ysidro",
+        2,
+        0.31,
+        0.24
+      ]
+    ]
+  },
+  {
+    "key": "7:36",
+    "folder": "Taxis ",
+    "name": "5y10-Valle Sur-Loma Bonita-Cumbres",
+    "candidates": [
+      [
+        0.814,
+        2459,
+        "tj_tbv5c",
+        "5 y 10 - Las Cumbres / Salvatierra",
+        1,
+        0.72,
+        0.94
+      ],
+      [
+        0.592,
+        7179,
+        "tj_ccr5pa",
+        "5 y 10 - Panamericano",
+        2,
+        0.44,
+        0.9
+      ],
+      [
+        0.59,
+        4620,
+        "tj_tbfaacs",
+        "Carrusel - El Soler",
+        2,
+        0.64,
+        0.55
+      ],
+      [
+        0.557,
+        4777,
+        "tj_tbfaacs",
+        "Carrusel - El Soler",
+        3,
+        0.6,
+        0.52
+      ]
+    ]
+  },
+  {
+    "key": "7:37",
+    "folder": "Taxis ",
+    "name": "Centro-Libertad",
+    "candidates": [
+      [
+        0.489,
+        7303,
+        "tj_tbacom",
+        "El Centro - Aeropuerto / Otay Modulos (Este)",
+        0,
+        0.79,
+        0.35
+      ],
+      [
+        0.438,
+        2043,
+        "tj_tbatc70",
+        "El Centro - SAT / 70-76",
+        1,
+        0.5,
+        0.39
+      ],
+      [
+        0.418,
+        2043,
+        "tj_tbatc70",
+        "El Centro - SAT / 70-76",
+        0,
+        0.49,
+        0.36
+      ],
+      [
+        0.304,
+        7590,
+        "tj_tbatcoa",
+        "El Centro - Otay Módulos (Este) por Aeropuerto",
+        0,
+        0.5,
+        0.22
+      ]
+    ]
+  },
+  {
+    "key": "8:0",
+    "folder": "Otros",
+    "name": "Tecate-Villa del Campo",
+    "candidates": [
+      [
+        0.283,
+        30130,
+        "tj_agact",
+        "El Centro - Tecate por Carretera Libre (Suburbaja)",
+        1,
+        0.82,
+        0.17
+      ],
+      [
+        0.283,
+        30130,
+        "tj_agact",
+        "El Centro - Tecate por Carretera Libre (Suburbaja)",
+        0,
+        0.82,
+        0.17
+      ],
+      [
+        0.236,
+        23486,
+        "tj_agatae",
+        "Aeropuerto TJ - Tecate (Suburbaja)",
+        2,
+        0.39,
+        0.17
+      ],
+      [
+        0.187,
+        12827,
+        "tj_tbnnvcd",
+        "El Refugio - Villa del Campo (Directo)",
+        0,
+        0.18,
+        0.19
+      ]
+    ]
+  },
+  {
+    "key": "8:1",
+    "folder": "Otros",
+    "name": "Swap Meet XXI-3 de Octubre-Villa Urrieta",
+    "candidates": [
+      [
+        0.971,
+        759,
+        "tj_tafbsvu",
+        "Siglo XXI - Villa Urrutia",
+        0,
+        0.94,
+        1.0
+      ],
+      [
+        0.32,
+        2328,
+        "tj_ccr5vb",
+        "5 y 10 - Villas de BC",
+        0,
+        0.29,
+        0.36
+      ],
+      [
+        0.291,
+        2719,
+        "tj_anb5va",
+        "5 y 10 - Villa del Alamo",
+        1,
+        0.29,
+        0.29
+      ],
+      [
+        0.267,
+        9752,
+        "tj_tnclp",
+        "El Centro - Pinos",
+        2,
+        0.29,
+        0.25
+      ]
+    ]
+  },
+  {
+    "key": "8:2",
+    "folder": "Otros",
+    "name": "Villa del Campo-La Curva",
+    "candidates": [
+      [
+        0.684,
+        7723,
+        "tj_tbnnvcd",
+        "El Refugio - Villa del Campo (Directo)",
+        0,
+        0.52,
+        1.0
+      ],
+      [
+        0.443,
+        15400,
+        "tj_tbnncv",
+        "El Centro - Villa del Campo",
+        0,
+        0.52,
+        0.39
+      ],
+      [
+        0.316,
+        8103,
+        "tj_tbnn5vs",
+        "5 y 10 - Valle de San Pedro",
+        2,
+        0.35,
+        0.29
+      ],
+      [
+        0.277,
+        15090,
+        "tj_tbacre",
+        "El Centro - El Refugio",
+        0,
+        0.29,
+        0.27
+      ]
+    ]
+  },
+  {
+    "key": "8:3",
+    "folder": "Otros",
+    "name": "Ruta Troncal 1  (Ida)",
+    "candidates": [
+      [
+        0.673,
+        1407,
+        "tj_arbci1",
+        "SITT Ruta Troncal — Terminal Insurgentes–Terminal Centro",
+        0,
+        0.98,
+        0.51
+      ],
+      [
+        0.37,
+        5377,
+        "tj_tbmbli",
+        "Plaza Las Brisas - Linea San Ysidro",
+        2,
+        0.41,
+        0.34
+      ],
+      [
+        0.193,
+        9072,
+        "tj_tbapin",
+        "Playas de Tijuana - Los Alamos / Insurgentes",
+        0,
+        0.24,
+        0.16
+      ],
+      [
+        0.175,
+        29644,
+        "tj_agactc",
+        "El Centro - Tecate por Autopista (Suburbaja)",
+        0,
+        0.35,
+        0.12
+      ]
+    ]
+  },
+  {
+    "key": "8:4",
+    "folder": "Otros",
+    "name": "Ruta Natura - Estación Insurgentes",
+    "candidates": [
+      [
+        0.755,
+        5797,
+        "tj_tbdncan",
+        "Carrusel - Natura",
+        0,
+        0.99,
+        0.61
+      ],
+      [
+        0.751,
+        5889,
+        "tj_tbnn5na",
+        "5 y 10 - Natura por Insurgentes",
+        0,
+        1.0,
+        0.6
+      ],
+      [
+        0.657,
+        13838,
+        "tj_tbdncen",
+        "El Centro - Natura",
+        0,
+        0.99,
+        0.49
+      ],
+      [
+        0.584,
+        6825,
+        "tj_tn5na",
+        "5 y 10 - Natura por Insurgentes",
+        0,
+        0.92,
+        0.43
+      ]
+    ]
+  },
+  {
+    "key": "8:5",
+    "folder": "Otros",
+    "name": "Estación Insurgentes-Garita de Otay",
+    "candidates": [
+      [
+        0.42,
+        3908,
+        "tj_ccroan",
+        "Otay Módulos (Este) - Anabel / El Florido",
+        0,
+        0.42,
+        0.42
+      ],
+      [
+        0.327,
+        4931,
+        "tj_ccrovv",
+        "Otay Modulos (Este) - Valle Verde",
+        0,
+        0.35,
+        0.31
+      ],
+      [
+        0.272,
+        4979,
+        "tj_ccr5cc",
+        "5 y 10 - Azteca / Cerro Colorado",
+        0,
+        0.26,
+        0.28
+      ],
+      [
+        0.238,
+        9094,
+        "tj_ccr5tv",
+        "5 y 10 - Terrazas del Valle",
+        0,
+        0.32,
+        0.19
+      ]
+    ]
+  },
+  {
+    "key": "8:6",
+    "folder": "Otros",
+    "name": "Estación Insurgentes-Morita",
+    "candidates": [
+      [
+        0.526,
+        6860,
+        "tj_tcg5ni",
+        "5 y 10 - Fracc. El Nino / Margaritas",
+        0,
+        0.9,
+        0.37
+      ],
+      [
+        0.433,
+        6665,
+        "tj_tvc5vs",
+        "5 y 10 - Valle del Sol",
+        1,
+        0.61,
+        0.34
+      ],
+      [
+        0.423,
+        6981,
+        "tj_tvc5vs",
+        "5 y 10 - Valle del Sol",
+        2,
+        0.6,
+        0.33
+      ],
+      [
+        0.316,
+        13876,
+        "tj_avccmo",
+        "El Centro - La Morita",
+        0,
+        0.5,
+        0.23
+      ]
+    ]
+  },
+  {
+    "key": "8:7",
+    "folder": "Otros",
+    "name": "Ruta Granjas Familiares La Esperanza - 5y10",
+    "candidates": [
+      [
+        0.826,
+        4096,
+        "tj_tbv5c",
+        "5 y 10 - Las Cumbres / Salvatierra",
+        1,
+        0.7,
+        1.0
+      ],
+      [
+        0.55,
+        5716,
+        "tj_tbfaacs",
+        "Carrusel - El Soler",
+        3,
+        0.57,
+        0.53
+      ],
+      [
+        0.499,
+        5730,
+        "tj_tbfaacs",
+        "Carrusel - El Soler",
+        2,
+        0.52,
+        0.48
+      ],
+      [
+        0.455,
+        5459,
+        "tj_tanra5s",
+        "5 y 10 - Santa Fe (3ra y 5ta Sección)",
+        0,
+        0.45,
+        0.45
+      ]
+    ]
+  },
+  {
+    "key": "8:8",
+    "folder": "Otros",
+    "name": "Lomás de San Martín - Villa Urrutia- 3 de Octubre- 5y10",
+    "candidates": [
+      [
+        0.722,
+        2002,
+        "tj_tafbsvu",
+        "Siglo XXI - Villa Urrutia",
+        0,
+        0.68,
+        0.77
+      ],
+      [
+        0.361,
+        4101,
+        "tj_ccr5vb",
+        "5 y 10 - Villas de BC",
+        0,
+        0.37,
+        0.36
+      ],
+      [
+        0.323,
+        2858,
+        "tj_anb5va",
+        "5 y 10 - Villa del Alamo",
+        1,
+        0.37,
+        0.29
+      ],
+      [
+        0.293,
+        9814,
+        "tj_tnclp",
+        "El Centro - Pinos",
+        2,
+        0.37,
+        0.24
+      ]
+    ]
+  },
+  {
+    "key": "8:10",
+    "folder": "Otros",
+    "name": "Cimabus",
+    "candidates": [
+      [
+        0.639,
+        6159,
+        "tj_tbd5oo",
+        "5 y 10 - UABC Otay (Oeste) / ITT Tomas Aquino",
+        0,
+        0.54,
+        0.77
+      ],
+      [
+        0.56,
+        6360,
+        "tj_avlit",
+        "La Presa - UABC Otay / ITT Tomas Aquino",
+        0,
+        0.53,
+        0.59
+      ],
+      [
+        0.541,
+        4133,
+        "tj_ccr5vb",
+        "5 y 10 - Villas de BC",
+        0,
+        0.47,
+        0.64
+      ],
+      [
+        0.479,
+        3996,
+        "tj_anb5va",
+        "5 y 10 - Villa del Alamo",
+        1,
+        0.46,
+        0.5
+      ]
+    ]
+  },
+  {
+    "key": "8:11",
+    "folder": "Otros",
+    "name": "RIDE R1: 5y10- Refugio - UABC Valle de las Palmas",
+    "candidates": [
+      [
+        0.578,
+        1969,
+        "tj_tbnn5vs",
+        "5 y 10 - Valle de San Pedro",
+        2,
+        0.58,
+        0.58
+      ],
+      [
+        0.475,
+        11180,
+        "tj_taacni1",
+        "Carrusel - Fracc. El Niño (Por Los Pinos)",
+        1,
+        0.41,
+        0.56
+      ],
+      [
+        0.406,
+        13309,
+        "tj_tbnnvcd",
+        "El Refugio - Villa del Campo (Directo)",
+        0,
+        0.29,
+        0.68
+      ],
+      [
+        0.388,
+        13555,
+        "tj_tnr5l",
+        "5 y 10 - Refugio / Laurel 2 por La Presa",
+        0,
+        0.33,
+        0.48
+      ]
+    ]
+  },
+  {
+    "key": "8:12",
+    "folder": "Otros",
+    "name": "Ruta Violeta #2",
+    "candidates": [
+      [
+        0.597,
+        5110,
+        "tj_tbdncan",
+        "Carrusel - Natura",
+        0,
+        0.74,
+        0.5
+      ],
+      [
+        0.588,
+        5174,
+        "tj_tbnn5na",
+        "5 y 10 - Natura por Insurgentes",
+        0,
+        0.74,
+        0.49
+      ],
+      [
+        0.522,
+        13079,
+        "tj_tbdncen",
+        "El Centro - Natura",
+        0,
+        0.74,
+        0.4
+      ],
+      [
+        0.482,
+        6134,
+        "tj_tn5na",
+        "5 y 10 - Natura por Insurgentes",
+        0,
+        0.7,
+        0.37
+      ]
+    ]
+  },
+  {
+    "key": "8:13",
+    "folder": "Otros",
+    "name": "Ruta Violeta #1",
+    "candidates": [
+      [
+        0.945,
+        307,
+        "tj_avclp",
+        "El Centro - La Presa",
+        0,
+        0.98,
+        0.91
+      ],
+      [
+        0.935,
+        371,
+        "tj_anclp",
+        "Ruta13 — Corredor Agua Caliente, Centro–Parque Esperanto",
+        0,
+        0.97,
+        0.9
+      ],
+      [
+        0.898,
+        1663,
+        "tj_tnclp",
+        "El Centro - Pinos",
+        2,
+        0.87,
+        0.93
+      ],
+      [
+        0.516,
+        7190,
+        "tj_avccca",
+        "El Centro - Camino Verde / La Cañada",
+        0,
+        0.45,
+        0.61
+      ]
+    ]
+  },
+  {
+    "key": "8:14",
+    "folder": "Otros",
+    "name": "El Hongo R2: Tecate - El Hongo - La Rumorosa",
+    "candidates": [
+      [
+        0.13,
+        38952,
+        "tj_agact",
+        "El Centro - Tecate por Carretera Libre (Suburbaja)",
+        1,
+        0.16,
+        0.11
+      ],
+      [
+        0.122,
+        38875,
+        "tj_agact",
+        "El Centro - Tecate por Carretera Libre (Suburbaja)",
+        0,
+        0.15,
+        0.1
+      ],
+      [
+        0.002,
+        52776,
+        "tj_agatae",
+        "Aeropuerto TJ - Tecate (Suburbaja)",
+        2,
+        0.0,
+        0.0
+      ],
+      [
+        0.001,
+        52136,
+        "tj_agactc",
+        "El Centro - Tecate por Autopista (Suburbaja)",
+        0,
+        0.0,
+        0.0
+      ]
+    ]
+  }
+]

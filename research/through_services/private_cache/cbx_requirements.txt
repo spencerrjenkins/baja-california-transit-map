@@ -1,0 +1,49 @@
+Agiliza y protege tu próximo viaje y ahorra hasta un 20% en tu boleto de CBX al reservar con anticipación. Conoce más 
+navbar.our_services 
+navbar.traveler_info 
+navbar.about_us 
+navbar.contact 
+​ 
+​ 
+Requirements 
+These are the documents you need to cross the border with CBX. 
+footer.follow_us 
+support@crossborderxpress.com 
+footer.cbx_services 
+footer.parking 
+footer.shuttle 
+footer.tickets 
+footer.unaccompanied 
+footer.assisted 
+footer.documentation 
+footer.rules_and_regulations 
+footer.requirements 
+footer.i94 
+footer.fmm 
+footer.help 
+footer.lost_objects 
+footer.frequent_questions 
+footer.additional_information 
+footer.blog 
+footer.about_cbx 
+footer.become_business_partner 
+footer.advertise 
+footer.how_to_get_to_cbx 
+footer.tcp_black_cars 
+footer.travel_agencies 
+footer.privacy 
+footer.alpr_policy 
+footer.cookie_preferences 
+footer.do_not_sell_my_personal_information 
+footer.privacy_policy 
+footer.legal 
+footer.terms_and_conditions 
+footer.parking_terms_and_conditions 
+footer.rules_and_regulations 
+footer.subscribe_to_our_newsletter 
+​ 
+footer.subscribe 
+footer.download_our_app 
+footer.available_in footer.google_play footer.available_in footer.app_store 
+footer.accepted_payment_methods 
+© 2015–2026 Otay-Tijuana Venture, L.L.C., dba Cross Border Xpress. All rights reserved. 2745 Otay Pacific Drive, San Diego, California 92154 

@@ -1,0 +1,83 @@
+[
+  {
+    "file": "pasajero_privacy.html",
+    "url": "https://www.pasajeroapp.com/privacy-policy",
+    "status": 200,
+    "bytes": 35115,
+    "sha256": "ef7560f1d1680eb942b68bf3a573d89a23415d7a2baaf663135fa04189df8ba6",
+    "retrieved_at": "2026-11-01",
+    "final_url": "https://www.pasajeroapp.com/privacy-policy"
+  },
+  {
+    "file": "pasajero_robots.txt",
+    "url": "https://www.pasajeroapp.com/robots.txt",
+    "status": 200,
+    "bytes": 24,
+    "sha256": "e5c4b84484ee4216e9373be99380320c25dd94805f99f0a805846f087636553f",
+    "retrieved_at": "2026-11-01",
+    "final_url": "https://www.pasajeroapp.com/robots.txt"
+  },
+  {
+    "file": "pasajero_current_catalog.html",
+    "url": "https://www.pasajeroapp.com/rutas",
+    "status": 200,
+    "bytes": 382909,
+    "sha256": "2355b1e089d1ba7ca671d496a23e8cf737f6b0c91661e1d6916d332427376dc6",
+    "retrieved_at": "2026-11-01",
+    "final_url": "https://www.pasajeroapp.com/rutas"
+  },
+  {
+    "file": "ruta664.html",
+    "url": "https://ruta664.wordpress.com/mapa/",
+    "status": 200,
+    "bytes": 125313,
+    "sha256": "beb74bf049cf14b3be67c60e9729963d368ebdccb2c8adc6dcb74878e14dd8f0",
+    "retrieved_at": "2026-11-01",
+    "final_url": "https://ruta664.wordpress.com/mapa/"
+  },
+  {
+    "file": "ruta664.kml",
+    "url": "https://www.google.com/maps/d/kml?mid=1LMUYlEwYEH1aoW3flb0jpUIh-IM&forcekml=1",
+    "status": 200,
+    "bytes": 527830,
+    "sha256": "e19da2adf8102a382ab86a605bede7081b03bfbe352afdab76961bf7f3ef4aaf",
+    "retrieved_at": "2026-11-01",
+    "final_url": "https://www.google.com/maps/d/kml?mid=1LMUYlEwYEH1aoW3flb0jpUIh-IM&forcekml=1"
+  },
+  {
+    "file": "ruta664_view.html",
+    "url": "https://www.google.com/maps/d/viewer?mid=1LMUYlEwYEH1aoW3flb0jpUIh-IM",
+    "status": 200,
+    "bytes": 502229,
+    "sha256": "20397161e82902201de66ffb8bce536bac637f7f1aeb16a035d9c16a272ba28b",
+    "retrieved_at": "2026-11-01",
+    "final_url": "https://www.google.com/maps/d/viewer?mid=1LMUYlEwYEH1aoW3flb0jpUIh-IM"
+  },
+  {
+    "file": "moovit_catalog.html",
+    "url": "https://moovitapp.com/index/es-419/transporte_p%C3%BAblico-Tijuana-6103",
+    "status": 202,
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "retrieved_at": "2026-11-01",
+    "final_url": "https://moovitapp.com/index/es-419/transporte_p%C3%BAblico-Tijuana-6103"
+  },
+  {
+    "file": "violeta.kml",
+    "url": "https://www.google.com/maps/d/kml?mid=1n01i-D-KQYFfxvC5K6KmJDyn3zZHIlk&forcekml=1",
+    "status": 200,
+    "bytes": 78019,
+    "sha256": "218883a928057a495afa261e87b99fb3f9928e41ce5a53f1b63a915694b3ce36",
+    "retrieved_at": "2026-11-01",
+    "final_url": "https://www.google.com/maps/d/kml?mid=1n01i-D-KQYFfxvC5K6KmJDyn3zZHIlk&forcekml=1"
+  },
+  {
+    "file": "violeta_view.html",
+    "url": "https://www.google.com/maps/d/viewer?mid=1n01i-D-KQYFfxvC5K6KmJDyn3zZHIlk",
+    "status": 200,
+    "bytes": 160222,
+    "sha256": "225549ab26e1449d69b0ffd5f8dc3acc8fdb00e97a6a55fb3997788ea0e93745",
+    "retrieved_at": "2026-11-01",
+    "final_url": "https://www.google.com/maps/d/viewer?mid=1n01i-D-KQYFfxvC5K6KmJDyn3zZHIlk"
+  }
+]

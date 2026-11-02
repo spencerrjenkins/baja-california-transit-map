@@ -1,0 +1,19 @@
+{
+  "test": "WFS EPSG32611 original sample independently transformed with pyproj to explicit WFS EPSG4326",
+  "source_feature_id": "rutas_masivo26.1",
+  "original_xy": [
+    662369.7849,
+    3602288.2966
+  ],
+  "wgs84_coordinate": [
+    -115.27077191,
+    32.54610463
+  ],
+  "pyproj_result": [
+    -115.27077191159893,
+    32.54610463255504
+  ],
+  "max_absolute_error_degrees": 2.5550406235197443e-09,
+  "pass": true,
+  "warning": "One sample verifies transform/axis handling, not all source geometry accuracy."
+}

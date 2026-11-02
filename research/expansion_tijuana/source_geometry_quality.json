@@ -1,0 +1,1612 @@
+[
+  {
+    "pattern_id": "tj_acgoc1_catalog_pattern",
+    "route_id": "tj_acgoc1",
+    "source_feature_id": "ACGOC1:feature[2]",
+    "length_km": 26.087,
+    "maximum_source_segment_m": 346.0,
+    "endpoint_separation_m": 11904.7,
+    "trace_form": "open_source_trace"
+  },
+  {
+    "pattern_id": "tj_agact_catalog_pattern",
+    "route_id": "tj_agact",
+    "source_feature_id": "AGACT:feature[0]",
+    "length_km": 84.769,
+    "maximum_source_segment_m": 2714.0,
+    "endpoint_separation_m": 68587.1,
+    "trace_form": "open_source_trace"
+  },
+  {
+    "pattern_id": "tj_agact_catalog_line_1",
+    "route_id": "tj_agact",
+    "source_feature_id": "AGACT:feature[1]",
+    "length_km": 84.834,
+    "maximum_source_segment_m": 3226.6,
+    "endpoint_separation_m": 68587.1,
+    "trace_form": "open_source_trace"
+  },
+  {
+    "pattern_id": "tj_agactc_catalog_pattern",
+    "route_id": "tj_agactc",
+    "source_feature_id": "AGACTC:feature[0]",
+    "length_km": 49.755,
+    "maximum_source_segment_m": 1076.9,
+    "endpoint_separation_m": 38865.9,
+    "trace_form": "open_source_trace"
+  },
+  {
+    "pattern_id": "tj_agatae_catalog_pattern",
+    "route_id": "tj_agatae",
+    "source_feature_id": "AGATAE:feature[2]",
+    "length_km": 41.24,
+    "maximum_source_segment_m": 1464.4,
+    "endpoint_separation_m": 32754.6,
+    "trace_form": "open_source_trace"
+  },
+  {
+    "pattern_id": "tj_anb5ke_catalog_pattern",
+    "route_id": "tj_anb5ke",
+    "source_feature_id": "ANB5KE:feature[2]",
+    "length_km": 21.546,
+    "maximum_source_segment_m": 330.4,
+    "endpoint_separation_m": 12111.9,
+    "trace_form": "open_source_trace"
+  },
+  {
+    "pattern_id": "tj_anb5pn_catalog_pattern",
+    "route_id": "tj_anb5pn",
+    "source_feature_id": "ANB5PN:feature[1]",
+    "length_km": 24.217,
+    "maximum_source_segment_m": 875.1,
+    "endpoint_separation_m": 15646.0,
+    "trace_form": "open_source_trace"
+  },
+  {
+    "pattern_id": "tj_anb5va_catalog_pattern",
+    "route_id": "tj_anb5va",
+    "source_feature_id": "ANB5VA:feature[1]",
+    "length_km": 12.523,
+    "maximum_source_segment_m": 244.0,
+    "endpoint_separation_m": 7859.2,
+    "trace_form": "open_source_trace"
+  },
+  {
+    "pattern_id": "tj_anclp_catalog_pattern",
+    "route_id": "tj_anclp",
+    "source_feature_id": "ANCLP:feature[0]",
+    "length_km": 34.511,
+    "maximum_source_segment_m": 975.2,
+    "endpoint_separation_m": 2.9,
+    "trace_form": "closed_or_near_closed_source_trace"
+  },
+  {
+    "pattern_id": "tj_arbci1_catalog_pattern",
+    "route_id": "tj_arbci1",
+    "source_feature_id": "ARBCI1:feature[0]",
+    "length_km": 34.436,
+    "maximum_source_segment_m": 386.2,
+    "endpoint_separation_m": 112.9,
+    "trace_form": "open_source_trace"
+  },
+  {
+    "pattern_id": "tj_aunn5hx_catalog_pattern",
+    "route_id": "tj_aunn5hx",
+    "source_feature_id": "AUNN5HX:feature[0]",
+    "length_km": 21.548,
+    "maximum_source_segment_m": 256.8,
+    "endpoint_separation_m": 12111.9,
+    "trace_form": "open_source_trace"
+  },
+  {
+    "pattern_id": "tj_avccca_catalog_pattern",
+    "route_id": "tj_avccca",
+    "source_feature_id": "AVCCCA:feature[0]",
+    "length_km": 12.315,
+    "maximum_source_segment_m": 751.6,
+    "endpoint_separation_m": 8713.2,
+    "trace_form": "open_source_trace"
+  },
+  {
+    "pattern_id": "tj_avcccb_catalog_pattern",
+    "route_id": "tj_avcccb",
+    "source_feature_id": "AVCCCB:feature[0]",
+    "length_km": 54.943,
+    "maximum_source_segment_m": 598.4,
+    "endpoint_separation_m": 1.8,
+    "trace_form": "closed_or_near_closed_source_trace"
+  },
+  {
+    "pattern_id": "tj_avccmo_catalog_pattern",
+    "route_id": "tj_avccmo",
+    "source_feature_id": "AVCCMO:feature[0]",
+    "length_km": 25.274,
+    "maximum_source_segment_m": 281.9,
+    "endpoint_separation_m": 19103.7,
+    "trace_form": "open_source_trace"
+  },
+  {
+    "pattern_id": "tj_avcit_catalog_pattern",
+    "route_id": "tj_avcit",
+    "source_feature_id": "AVCIT:feature[0]",
+    "length_km": 35.517,
+    "maximum_source_segment_m": 603.0,
+    "endpoint_separation_m": 28.0,
+    "trace_form": "closed_or_near_closed_source_trace"
+  },
+  {
+    "pattern_id": "tj_avclp_catalog_pattern",
+    "route_id": "tj_avclp",
+    "source_feature_id": "AVCLP:feature[0]",
+    "length_km": 34.665,
+    "maximum_source_segment_m": 975.2,
+    "endpoint_separation_m": 2.9,
+    "trace_form": "closed_or_near_closed_source_trace"
+  },
+  {
+    "pattern_id": "tj_avlit_catalog_pattern",
+    "route_id": "tj_avlit",
+    "source_feature_id": "AVLIT:feature[0]",
+    "length_km": 19.31,
+    "maximum_source_segment_m": 603.0,
+    "endpoint_separation_m": 223.3,
+    "trace_form": "open_source_trace"
+  },
+  {
+    "pattern_id": "tj_cbfachl_catalog_pattern",
+    "route_id": "tj_cbfachl",
+    "source_feature_id": "CBFACHL:feature[2]",
+    "length_km": 0.956,
+    "maximum_source_segment_m": 93.6,
+    "endpoint_separation_m": 344.6,
+    "trace_form": "open_source_trace"
+  },
+  {
+    "pattern_id": "tj_cbfachl_catalog_line_3",
+    "route_id": "tj_cbfachl",
+    "source_feature_id": "CBFACHL:feature[3]",
+    "length_km": 20.734,
+    "maximum_source_segment_m": 394.8,
+    "endpoint_separation_m": 12566.0,
+    "trace_form": "open_source_trace"
+  },
+  {
+    "pattern_id": "tj_ccr5al_catalog_pattern",
+    "route_id": "tj_ccr5al",
+    "source_feature_id": "CCR5AL:feature[0]",
+    "length_km": 14.358,
+    "maximum_source_segment_m": 633.0,
+    "endpoint_separation_m": 11729.4,
+    "trace_form": "open_source_trace"
+  },
+  {
+    "pattern_id": "tj_ccr5an_catalog_pattern",
+    "route_id": "tj_ccr5an",
+    "source_feature_id": "CCR5AN:feature[2]",
+    "length_km": 15.004,
+    "maximum_source_segment_m": 170.4,
+    "endpoint_separation_m": 9614.6,
+    "trace_form": "open_source_trace"
+  },
+  {
+    "pattern_id": "tj_ccr5an_catalog_line_3",
+    "route_id": "tj_ccr5an",
+    "source_feature_id": "CCR5AN:feature[3]",
+    "length_km": 18.562,
+    "maximum_source_segment_m": 262.2,
+    "endpoint_separation_m": 9614.6,
+    "trace_form": "open_source_trace"
+  },
+  {
+    "pattern_id": "tj_ccr5c1_catalog_pattern",
+    "route_id": "tj_ccr5c1",
+    "source_feature_id": "CCR5C1:feature[0]",
+    "length_km": 14.742,
+    "maximum_source_segment_m": 150.8,
+    "endpoint_separation_m": 3511.7,
+    "trace_form": "open_source_trace"
+  },
+  {
+    "pattern_id": "tj_ccr5cc_catalog_pattern",
+    "route_id": "tj_ccr5cc",
+    "source_feature_id": "CCR5CC:feature[0]",
+    "length_km": 10.841,
+    "maximum_source_segment_m": 520.1,
+    "endpoint_separation_m": 5943.2,
+    "trace_form": "open_source_trace"
+  },
+  {
+    "pattern_id": "tj_ccr5el_catalog_pattern",
+    "route_id": "tj_ccr5el",
+    "source_feature_id": "CCR5EL:feature[0]",
+    "length_km": 5.052,
+    "maximum_source_segment_m": 477.3,
+    "endpoint_separation_m": 3624.7,
+    "trace_form": "open_source_trace"
+  },
+  {
+    "pattern_id": "tj_ccr5om_catalog_pattern",
+    "route_id": "tj_ccr5om",
+    "source_feature_id": "CCR5OM:feature[0]",
+    "length_km": 11.008,
+    "maximum_source_segment_m": 731.3,
+    "endpoint_separation_m": 5726.8,
+    "trace_form": "open_source_trace"
+  },
+  {
+    "pattern_id": "tj_ccr5pa_catalog_pattern",
+    "route_id": "tj_ccr5pa",
+    "source_feature_id": "CCR5PA:feature[1]",
+    "length_km": 7.438,
+    "maximum_source_segment_m": 153.3,
+    "endpoint_separation_m": 5482.4,
+    "trace_form": "open_source_trace"
+  },
+  {
+    "pattern_id": "tj_ccr5pa_catalog_line_2",
+    "route_id": "tj_ccr5pa",
+    "source_feature_id": "CCR5PA:feature[2]",
+    "length_km": 8.891,
+    "maximum_source_segment_m": 256.8,
+    "endpoint_separation_m": 5482.4,
+    "trace_form": "open_source_trace"
+  },
+  {
+    "pattern_id": "tj_ccr5sf_catalog_pattern",
+    "route_id": "tj_ccr5sf",
+    "source_feature_id": "CCR5SF:feature[0]",
+    "length_km": 14.39,
+    "maximum_source_segment_m": 768.2,
+    "endpoint_separation_m": 11084.4,
+    "trace_form": "open_source_trace"
+  },
+  {
+    "pattern_id": "tj_ccr5tv_catalog_pattern",
+    "route_id": "tj_ccr5tv",
+    "source_feature_id": "CCR5TV:feature[0]",
+    "length_km": 20.292,
+    "maximum_source_segment_m": 763.3,
+    "endpoint_separation_m": 13555.2,
+    "trace_form": "open_source_trace"
+  },
+  {
+    "pattern_id": "tj_ccr5vb_catalog_pattern",
+    "route_id": "tj_ccr5vb",
+    "source_feature_id": "CCR5VB:feature[0]",
+    "length_km": 10.093,
+    "maximum_source_segment_m": 509.5,
+    "endpoint_separation_m": 6245.8,
+    "trace_form": "open_source_trace"
+  },
+  {
+    "pattern_id": "tj_ccr5vv_catalog_pattern",
+    "route_id": "tj_ccr5vv",
+    "source_feature_id": "CCR5VV:feature[0]",
+    "length_km": 25.001,
+    "maximum_source_segment_m": 473.6,
+    "endpoint_separation_m": 10.0,
+    "trace_form": "closed_or_near_closed_source_trace"
+  },
+  {
+    "pattern_id": "tj_ccrcpr_catalog_pattern",
+    "route_id": "tj_ccrcpr",
+    "source_feature_id": "CCRCPR:feature[0]",
+    "length_km": 8.375,
+    "maximum_source_segment_m": 654.0,
+    "endpoint_separation_m": 3455.9,
+    "trace_form": "open_source_trace"
+  },
+  {
+    "pattern_id": "tj_ccroan_catalog_pattern",
+    "route_id": "tj_ccroan",
+    "source_feature_id": "CCROAN:feature[0]",
+    "length_km": 11.427,
+    "maximum_source_segment_m": 866.6,
+    "endpoint_separation_m": 9305.2,
+    "trace_form": "open_source_trace"
+  },
+  {
+    "pattern_id": "tj_ccrovv_catalog_pattern",
+    "route_id": "tj_ccrovv",
+    "source_feature_id": "CCROVV:feature[0]",
+    "length_km": 12.679,
+    "maximum_source_segment_m": 801.7,
+    "endpoint_separation_m": 5514.2,
+    "trace_form": "open_source_trace"
+  },
+  {
+    "pattern_id": "tj_taacni1_catalog_pattern",
+    "route_id": "tj_taacni1",
+    "source_feature_id": "TAACNI1:feature[1]",
+    "length_km": 27.415,
+    "maximum_source_segment_m": 478.7,
+    "endpoint_separation_m": 17471.9,
+    "trace_form": "open_source_trace"
+  },
+  {
+    "pattern_id": "tj_taacni2_catalog_pattern",
+    "route_id": "tj_taacni2",
+    "source_feature_id": "TAACNI2:feature[0]",
+    "length_km": 61.421,
+    "maximum_source_segment_m": 1392.7,
+    "endpoint_separation_m": 1.2,
+    "trace_form": "closed_or_near_closed_source_trace"
+  },
+  {
+    "pattern_id": "tj_tabfr5l_catalog_pattern",
+    "route_id": "tj_tabfr5l",
+    "source_feature_id": "TABFR5L:feature[1]",
+    "length_km": 8.878,
+    "maximum_source_segment_m": 180.8,
+    "endpoint_separation_m": 21.5,
+    "trace_form": "closed_or_near_closed_source_trace"
+  },
+  {
+    "pattern_id": "tj_tafbsvu_catalog_pattern",
+    "route_id": "tj_tafbsvu",
+    "source_feature_id": "TAFBSVU:feature[0]",
+    "length_km": 14.897,
+    "maximum_source_segment_m": 466.5,
+    "endpoint_separation_m": 6.8,
+    "trace_form": "closed_or_near_closed_source_trace"
+  },
+  {
+    "pattern_id": "tj_tanra5o_catalog_pattern",
+    "route_id": "tj_tanra5o",
+    "source_feature_id": "TANRA5O:feature[0]",
+    "length_km": 20.228,
+    "maximum_source_segment_m": 295.4,
+    "endpoint_separation_m": 62.0,
+    "trace_form": "closed_or_near_closed_source_trace"
+  },
+  {
+    "pattern_id": "tj_tanra5s_catalog_pattern",
+    "route_id": "tj_tanra5s",
+    "source_feature_id": "TANRA5S:feature[0]",
+    "length_km": 32.733,
+    "maximum_source_segment_m": 294.8,
+    "endpoint_separation_m": 0.0,
+    "trace_form": "closed_or_near_closed_source_trace"
+  },
+  {
+    "pattern_id": "tj_tanraor_catalog_pattern",
+    "route_id": "tj_tanraor",
+    "source_feature_id": "TANRAOR:feature[0]",
+    "length_km": 36.328,
+    "maximum_source_segment_m": 295.4,
+    "endpoint_separation_m": 0.0,
+    "trace_form": "closed_or_near_closed_source_trace"
+  },
+  {
+    "pattern_id": "tj_tba7so_catalog_pattern",
+    "route_id": "tj_tba7so",
+    "source_feature_id": "TBA7SO:feature[0]",
+    "length_km": 15.761,
+    "maximum_source_segment_m": 964.2,
+    "endpoint_separation_m": 9720.2,
+    "trace_form": "open_source_trace"
+  },
+  {
+    "pattern_id": "tj_tbac10_catalog_pattern",
+    "route_id": "tj_tbac10",
+    "source_feature_id": "TBAC10:feature[0]",
+    "length_km": 22.254,
+    "maximum_source_segment_m": 224.5,
+    "endpoint_separation_m": 14720.9,
+    "trace_form": "open_source_trace"
+  },
+  {
+    "pattern_id": "tj_tbacke_catalog_pattern",
+    "route_id": "tj_tbacke",
+    "source_feature_id": "TBACKE:feature[0]",
+    "length_km": 53.889,
+    "maximum_source_segment_m": 1833.3,
+    "endpoint_separation_m": 17809.5,
+    "trace_form": "open_source_trace"
+  },
+  {
+    "pattern_id": "tj_tbaclc_catalog_pattern",
+    "route_id": "tj_tbaclc",
+    "source_feature_id": "TBACLC:feature[0]",
+    "length_km": 8.047,
+    "maximum_source_segment_m": 173.8,
+    "endpoint_separation_m": 5524.1,
+    "trace_form": "open_source_trace"
+  },
+  {
+    "pattern_id": "tj_tbacna_catalog_pattern",
+    "route_id": "tj_tbacna",
+    "source_feature_id": "TBACNA:feature[0]",
+    "length_km": 48.5,
+    "maximum_source_segment_m": 1047.2,
+    "endpoint_separation_m": 19037.0,
+    "trace_form": "open_source_trace"
+  },
+  {
+    "pattern_id": "tj_tbacni_catalog_pattern",
+    "route_id": "tj_tbacni",
+    "source_feature_id": "TBACNI:feature[0]",
+    "length_km": 21.341,
+    "maximum_source_segment_m": 1056.9,
+    "endpoint_separation_m": 15414.5,
+    "trace_form": "open_source_trace"
+  },
+  {
+    "pattern_id": "tj_tbacnm_catalog_pattern",
+    "route_id": "tj_tbacnm",
+    "source_feature_id": "TBACNM:feature[0]",
+    "length_km": 9.808,
+    "maximum_source_segment_m": 845.6,
+    "endpoint_separation_m": 6826.5,
+    "trace_form": "open_source_trace"
+  },
+  {
+    "pattern_id": "tj_tbacom_catalog_pattern",
+    "route_id": "tj_tbacom",
+    "source_feature_id": "TBACOM:feature[0]",
+    "length_km": 14.174,
+    "maximum_source_segment_m": 671.0,
+    "endpoint_separation_m": 10833.8,
+    "trace_form": "open_source_trace"
+  },
+  {
+    "pattern_id": "tj_tbacpl_catalog_pattern",
+    "route_id": "tj_tbacpl",
+    "source_feature_id": "TBACPL:feature[0]",
+    "length_km": 12.022,
+    "maximum_source_segment_m": 609.0,
+    "endpoint_separation_m": 8636.1,
+    "trace_form": "open_source_trace"
+  },
+  {
+    "pattern_id": "tj_tbacr1_catalog_pattern",
+    "route_id": "tj_tbacr1",
+    "source_feature_id": "TBACR1:feature[0]",
+    "length_km": 55.469,
+    "maximum_source_segment_m": 266.2,
+    "endpoint_separation_m": 1.6,
+    "trace_form": "closed_or_near_closed_source_trace"
+  },
+  {
+    "pattern_id": "tj_tbacre_catalog_pattern",
+    "route_id": "tj_tbacre",
+    "source_feature_id": "TBACRE:feature[0]",
+    "length_km": 34.373,
+    "maximum_source_segment_m": 981.7,
+    "endpoint_separation_m": 21604.1,
+    "trace_form": "open_source_trace"
+  },
+  {
+    "pattern_id": "tj_tbacre_catalog_line_1",
+    "route_id": "tj_tbacre",
+    "source_feature_id": "TBACRE:feature[1]",
+    "length_km": 36.213,
+    "maximum_source_segment_m": 892.8,
+    "endpoint_separation_m": 21604.1,
+    "trace_form": "open_source_trace"
+  },
+  {
+    "pattern_id": "tj_tbacsl_catalog_pattern",
+    "route_id": "tj_tbacsl",
+    "source_feature_id": "TBACSL:feature[0]",
+    "length_km": 9.808,
+    "maximum_source_segment_m": 845.6,
+    "endpoint_separation_m": 6826.5,
+    "trace_form": "open_source_trace"
+  },
+  {
+    "pattern_id": "tj_tbaomi_catalog_pattern",
+    "route_id": "tj_tbaomi",
+    "source_feature_id": "TBAOMI:feature[0]",
+    "length_km": 28.92,
+    "maximum_source_segment_m": 906.9,
+    "endpoint_separation_m": 15799.9,
+    "trace_form": "open_source_trace"
+  },
+  {
+    "pattern_id": "tj_tbapin_catalog_pattern",
+    "route_id": "tj_tbapin",
+    "source_feature_id": "TBAPIN:feature[0]",
+    "length_km": 23.678,
+    "maximum_source_segment_m": 712.2,
+    "endpoint_separation_m": 15897.9,
+    "trace_form": "open_source_trace"
+  },
+  {
+    "pattern_id": "tj_tbapsf2_catalog_pattern",
+    "route_id": "tj_tbapsf2",
+    "source_feature_id": "TBAPSF2:feature[0]",
+    "length_km": 25.311,
+    "maximum_source_segment_m": 1402.8,
+    "endpoint_separation_m": 10227.3,
+    "trace_form": "open_source_trace"
+  },
+  {
+    "pattern_id": "tj_tbapsf2_catalog_line_1",
+    "route_id": "tj_tbapsf2",
+    "source_feature_id": "TBAPSF2:feature[1]",
+    "length_km": 26.866,
+    "maximum_source_segment_m": 1420.1,
+    "endpoint_separation_m": 10227.3,
+    "trace_form": "open_source_trace"
+  },
+  {
+    "pattern_id": "tj_tbatc70_catalog_pattern",
+    "route_id": "tj_tbatc70",
+    "source_feature_id": "TBATC70:feature[0]",
+    "length_km": 8.749,
+    "maximum_source_segment_m": 192.5,
+    "endpoint_separation_m": 5627.2,
+    "trace_form": "open_source_trace"
+  },
+  {
+    "pattern_id": "tj_tbatc70_catalog_line_1",
+    "route_id": "tj_tbatc70",
+    "source_feature_id": "TBATC70:feature[1]",
+    "length_km": 8.267,
+    "maximum_source_segment_m": 192.5,
+    "endpoint_separation_m": 5627.2,
+    "trace_form": "open_source_trace"
+  },
+  {
+    "pattern_id": "tj_tbatcal_catalog_pattern",
+    "route_id": "tj_tbatcal",
+    "source_feature_id": "TBATCAL:feature[0]",
+    "length_km": 5.007,
+    "maximum_source_segment_m": 162.4,
+    "endpoint_separation_m": 3947.4,
+    "trace_form": "open_source_trace"
+  },
+  {
+    "pattern_id": "tj_tbatcal_catalog_line_1",
+    "route_id": "tj_tbatcal",
+    "source_feature_id": "TBATCAL:feature[1]",
+    "length_km": 5.24,
+    "maximum_source_segment_m": 173.8,
+    "endpoint_separation_m": 3940.9,
+    "trace_form": "open_source_trace"
+  },
+  {
+    "pattern_id": "tj_tbatcin_catalog_pattern",
+    "route_id": "tj_tbatcin",
+    "source_feature_id": "TBATCIN:feature[0]",
+    "length_km": 10.356,
+    "maximum_source_segment_m": 950.9,
+    "endpoint_separation_m": 1.2,
+    "trace_form": "closed_or_near_closed_source_trace"
+  },
+  {
+    "pattern_id": "tj_tbatcoa_catalog_pattern",
+    "route_id": "tj_tbatcoa",
+    "source_feature_id": "TBATCOA:feature[0]",
+    "length_km": 29.41,
+    "maximum_source_segment_m": 561.1,
+    "endpoint_separation_m": 21.1,
+    "trace_form": "closed_or_near_closed_source_trace"
+  },
+  {
+    "pattern_id": "tj_tbd5ma_catalog_pattern",
+    "route_id": "tj_tbd5ma",
+    "source_feature_id": "TBD5MA:feature[0]",
+    "length_km": 13.863,
+    "maximum_source_segment_m": 180.3,
+    "endpoint_separation_m": 8940.4,
+    "trace_form": "open_source_trace"
+  },
+  {
+    "pattern_id": "tj_tbd5ma_catalog_line_1",
+    "route_id": "tj_tbd5ma",
+    "source_feature_id": "TBD5MA:feature[1]",
+    "length_km": 14.781,
+    "maximum_source_segment_m": 248.1,
+    "endpoint_separation_m": 8940.4,
+    "trace_form": "open_source_trace"
+  },
+  {
+    "pattern_id": "tj_tbd5na_catalog_pattern",
+    "route_id": "tj_tbd5na",
+    "source_feature_id": "TBD5NA:feature[0]",
+    "length_km": 16.06,
+    "maximum_source_segment_m": 260.5,
+    "endpoint_separation_m": 9892.8,
+    "trace_form": "open_source_trace"
+  },
+  {
+    "pattern_id": "tj_tbd5na_catalog_line_1",
+    "route_id": "tj_tbd5na",
+    "source_feature_id": "TBD5NA:feature[1]",
+    "length_km": 17.306,
+    "maximum_source_segment_m": 347.6,
+    "endpoint_separation_m": 9892.8,
+    "trace_form": "open_source_trace"
+  },
+  {
+    "pattern_id": "tj_tbd5oo_catalog_pattern",
+    "route_id": "tj_tbd5oo",
+    "source_feature_id": "TBD5OO:feature[0]",
+    "length_km": 9.808,
+    "maximum_source_segment_m": 188.3,
+    "endpoint_separation_m": 4119.5,
+    "trace_form": "open_source_trace"
+  },
+  {
+    "pattern_id": "tj_tbd5oo_catalog_line_1",
+    "route_id": "tj_tbd5oo",
+    "source_feature_id": "TBD5OO:feature[1]",
+    "length_km": 9.722,
+    "maximum_source_segment_m": 224.5,
+    "endpoint_separation_m": 4119.5,
+    "trace_form": "open_source_trace"
+  },
+  {
+    "pattern_id": "tj_tbdcrb_catalog_pattern",
+    "route_id": "tj_tbdcrb",
+    "source_feature_id": "TBDCRB:feature[0]",
+    "length_km": 21.036,
+    "maximum_source_segment_m": 581.6,
+    "endpoint_separation_m": 15848.5,
+    "trace_form": "open_source_trace"
+  },
+  {
+    "pattern_id": "tj_tbdncal_catalog_pattern",
+    "route_id": "tj_tbdncal",
+    "source_feature_id": "TBDNCAL:feature[0]",
+    "length_km": 40.744,
+    "maximum_source_segment_m": 430.1,
+    "endpoint_separation_m": 0.4,
+    "trace_form": "closed_or_near_closed_source_trace"
+  },
+  {
+    "pattern_id": "tj_tbdncan_catalog_pattern",
+    "route_id": "tj_tbdncan",
+    "source_feature_id": "TBDNCAN:feature[0]",
+    "length_km": 30.779,
+    "maximum_source_segment_m": 847.5,
+    "endpoint_separation_m": 15425.0,
+    "trace_form": "open_source_trace"
+  },
+  {
+    "pattern_id": "tj_tbdncat_catalog_pattern",
+    "route_id": "tj_tbdncat",
+    "source_feature_id": "TBDNCAT:feature[1]",
+    "length_km": 16.072,
+    "maximum_source_segment_m": 350.0,
+    "endpoint_separation_m": 13310.3,
+    "trace_form": "open_source_trace"
+  },
+  {
+    "pattern_id": "tj_tbdncav_catalog_pattern",
+    "route_id": "tj_tbdncav",
+    "source_feature_id": "TBDNCAV:feature[0]",
+    "length_km": 15.42,
+    "maximum_source_segment_m": 350.0,
+    "endpoint_separation_m": 10478.4,
+    "trace_form": "open_source_trace"
+  },
+  {
+    "pattern_id": "tj_tbdncel_catalog_pattern",
+    "route_id": "tj_tbdncel",
+    "source_feature_id": "TBDNCEL:feature[0]",
+    "length_km": 59.537,
+    "maximum_source_segment_m": 1923.4,
+    "endpoint_separation_m": 2.7,
+    "trace_form": "closed_or_near_closed_source_trace"
+  },
+  {
+    "pattern_id": "tj_tbdncen_catalog_pattern",
+    "route_id": "tj_tbdncen",
+    "source_feature_id": "TBDNCEN:feature[0]",
+    "length_km": 38.171,
+    "maximum_source_segment_m": 665.2,
+    "endpoint_separation_m": 22166.9,
+    "trace_form": "open_source_trace"
+  },
+  {
+    "pattern_id": "tj_tbdncet_catalog_pattern",
+    "route_id": "tj_tbdncet",
+    "source_feature_id": "TBDNCET:feature[1]",
+    "length_km": 23.937,
+    "maximum_source_segment_m": 362.8,
+    "endpoint_separation_m": 20917.2,
+    "trace_form": "open_source_trace"
+  },
+  {
+    "pattern_id": "tj_tbdncev_catalog_pattern",
+    "route_id": "tj_tbdncev",
+    "source_feature_id": "TBDNCEV:feature[0]",
+    "length_km": 21.46,
+    "maximum_source_segment_m": 311.3,
+    "endpoint_separation_m": 17688.0,
+    "trace_form": "open_source_trace"
+  },
+  {
+    "pattern_id": "tj_tbdncex_catalog_pattern",
+    "route_id": "tj_tbdncex",
+    "source_feature_id": "TBDNCEX:feature[0]",
+    "length_km": 22.091,
+    "maximum_source_segment_m": 311.3,
+    "endpoint_separation_m": 17688.0,
+    "trace_form": "open_source_trace"
+  },
+  {
+    "pattern_id": "tj_tbfaacs_catalog_pattern",
+    "route_id": "tj_tbfaacs",
+    "source_feature_id": "TBFAACS:feature[2]",
+    "length_km": 18.436,
+    "maximum_source_segment_m": 395.6,
+    "endpoint_separation_m": 11479.0,
+    "trace_form": "open_source_trace"
+  },
+  {
+    "pattern_id": "tj_tbfaacs_catalog_line_3",
+    "route_id": "tj_tbfaacs",
+    "source_feature_id": "TBFAACS:feature[3]",
+    "length_km": 18.172,
+    "maximum_source_segment_m": 459.7,
+    "endpoint_separation_m": 11479.0,
+    "trace_form": "open_source_trace"
+  },
+  {
+    "pattern_id": "tj_tbfaagr_catalog_pattern",
+    "route_id": "tj_tbfaagr",
+    "source_feature_id": "TBFAAGR:feature[2]",
+    "length_km": 25.998,
+    "maximum_source_segment_m": 335.5,
+    "endpoint_separation_m": 11651.6,
+    "trace_form": "open_source_trace"
+  },
+  {
+    "pattern_id": "tj_tbfdjv_catalog_pattern",
+    "route_id": "tj_tbfdjv",
+    "source_feature_id": "TBFDJV:feature[0]",
+    "length_km": 17.379,
+    "maximum_source_segment_m": 145.6,
+    "endpoint_separation_m": 4.3,
+    "trace_form": "closed_or_near_closed_source_trace"
+  },
+  {
+    "pattern_id": "tj_tbfgor_catalog_pattern",
+    "route_id": "tj_tbfgor",
+    "source_feature_id": "TBFGOR:feature[2]",
+    "length_km": 43.118,
+    "maximum_source_segment_m": 1432.5,
+    "endpoint_separation_m": 0.0,
+    "trace_form": "closed_or_near_closed_source_trace"
+  },
+  {
+    "pattern_id": "tj_tbfr5n_catalog_pattern",
+    "route_id": "tj_tbfr5n",
+    "source_feature_id": "TBFR5N:feature[0]",
+    "length_km": 26.584,
+    "maximum_source_segment_m": 478.7,
+    "endpoint_separation_m": 16628.2,
+    "trace_form": "open_source_trace"
+  },
+  {
+    "pattern_id": "tj_tbfr5n_catalog_line_1",
+    "route_id": "tj_tbfr5n",
+    "source_feature_id": "TBFR5N:feature[1]",
+    "length_km": 28.136,
+    "maximum_source_segment_m": 463.3,
+    "endpoint_separation_m": 16628.2,
+    "trace_form": "open_source_trace"
+  },
+  {
+    "pattern_id": "tj_tbmbli_catalog_pattern",
+    "route_id": "tj_tbmbli",
+    "source_feature_id": "TBMBLI:feature[2]",
+    "length_km": 21.925,
+    "maximum_source_segment_m": 534.9,
+    "endpoint_separation_m": 7.9,
+    "trace_form": "closed_or_near_closed_source_trace"
+  },
+  {
+    "pattern_id": "tj_tbnn5ha_catalog_pattern",
+    "route_id": "tj_tbnn5ha",
+    "source_feature_id": "TBNN5HA:feature[0]",
+    "length_km": 9.181,
+    "maximum_source_segment_m": 200.2,
+    "endpoint_separation_m": 3443.1,
+    "trace_form": "open_source_trace"
+  },
+  {
+    "pattern_id": "tj_tbnn5ha_catalog_line_1",
+    "route_id": "tj_tbnn5ha",
+    "source_feature_id": "TBNN5HA:feature[1]",
+    "length_km": 8.662,
+    "maximum_source_segment_m": 200.2,
+    "endpoint_separation_m": 3443.1,
+    "trace_form": "open_source_trace"
+  },
+  {
+    "pattern_id": "tj_tbnn5hx_catalog_pattern",
+    "route_id": "tj_tbnn5hx",
+    "source_feature_id": "TBNN5HX:feature[2]",
+    "length_km": 16.955,
+    "maximum_source_segment_m": 258.9,
+    "endpoint_separation_m": 12097.3,
+    "trace_form": "open_source_trace"
+  },
+  {
+    "pattern_id": "tj_tbnn5na_catalog_pattern",
+    "route_id": "tj_tbnn5na",
+    "source_feature_id": "TBNN5NA:feature[0]",
+    "length_km": 31.589,
+    "maximum_source_segment_m": 847.5,
+    "endpoint_separation_m": 15552.3,
+    "trace_form": "open_source_trace"
+  },
+  {
+    "pattern_id": "tj_tbnn5sf_catalog_pattern",
+    "route_id": "tj_tbnn5sf",
+    "source_feature_id": "TBNN5SF:feature[2]",
+    "length_km": 16.478,
+    "maximum_source_segment_m": 294.8,
+    "endpoint_separation_m": 10739.2,
+    "trace_form": "open_source_trace"
+  },
+  {
+    "pattern_id": "tj_tbnn5vs_catalog_pattern",
+    "route_id": "tj_tbnn5vs",
+    "source_feature_id": "TBNN5VS:feature[2]",
+    "length_km": 37.143,
+    "maximum_source_segment_m": 1007.4,
+    "endpoint_separation_m": 27119.3,
+    "trace_form": "open_source_trace"
+  },
+  {
+    "pattern_id": "tj_tbnncv_catalog_pattern",
+    "route_id": "tj_tbnncv",
+    "source_feature_id": "TBNNCV:feature[0]",
+    "length_km": 41.943,
+    "maximum_source_segment_m": 1007.4,
+    "endpoint_separation_m": 29056.3,
+    "trace_form": "open_source_trace"
+  },
+  {
+    "pattern_id": "tj_tbnnvc_catalog_pattern",
+    "route_id": "tj_tbnnvc",
+    "source_feature_id": "TBNNVC:feature[0]",
+    "length_km": 16.98,
+    "maximum_source_segment_m": 218.6,
+    "endpoint_separation_m": 11075.9,
+    "trace_form": "open_source_trace"
+  },
+  {
+    "pattern_id": "tj_tbnnvcd_catalog_pattern",
+    "route_id": "tj_tbnnvcd",
+    "source_feature_id": "TBNNVCD:feature[0]",
+    "length_km": 16.67,
+    "maximum_source_segment_m": 441.1,
+    "endpoint_separation_m": 11075.9,
+    "trace_form": "open_source_trace"
+  },
+  {
+    "pattern_id": "tj_tboa5pl_catalog_pattern",
+    "route_id": "tj_tboa5pl",
+    "source_feature_id": "TBOA5PL:feature[0]",
+    "length_km": 23.666,
+    "maximum_source_segment_m": 256.8,
+    "endpoint_separation_m": 14401.7,
+    "trace_form": "open_source_trace"
+  },
+  {
+    "pattern_id": "tj_tboacp1_catalog_pattern",
+    "route_id": "tj_tboacp1",
+    "source_feature_id": "TBOACP1:feature[0]",
+    "length_km": 23.078,
+    "maximum_source_segment_m": 208.5,
+    "endpoint_separation_m": 0.0,
+    "trace_form": "closed_or_near_closed_source_trace"
+  },
+  {
+    "pattern_id": "tj_tboafm_catalog_pattern",
+    "route_id": "tj_tboafm",
+    "source_feature_id": "TBOAFM:feature[1]",
+    "length_km": 14.276,
+    "maximum_source_segment_m": 228.7,
+    "endpoint_separation_m": 6220.0,
+    "trace_form": "open_source_trace"
+  },
+  {
+    "pattern_id": "tj_tboasa_catalog_pattern",
+    "route_id": "tj_tboasa",
+    "source_feature_id": "TBOASA:feature[1]",
+    "length_km": 11.714,
+    "maximum_source_segment_m": 173.8,
+    "endpoint_separation_m": 6652.6,
+    "trace_form": "open_source_trace"
+  },
+  {
+    "pattern_id": "tj_tbv5c_catalog_pattern",
+    "route_id": "tj_tbv5c",
+    "source_feature_id": "TBV5C:feature[1]",
+    "length_km": 11.811,
+    "maximum_source_segment_m": 137.5,
+    "endpoint_separation_m": 9390.2,
+    "trace_form": "open_source_trace"
+  },
+  {
+    "pattern_id": "tj_tcg5jd_catalog_pattern",
+    "route_id": "tj_tcg5jd",
+    "source_feature_id": "TCG5JD:feature[0]",
+    "length_km": 11.284,
+    "maximum_source_segment_m": 170.4,
+    "endpoint_separation_m": 7568.4,
+    "trace_form": "open_source_trace"
+  },
+  {
+    "pattern_id": "tj_tcg5na_catalog_pattern",
+    "route_id": "tj_tcg5na",
+    "source_feature_id": "TCG5NA:feature[1]",
+    "length_km": 26.533,
+    "maximum_source_segment_m": 699.5,
+    "endpoint_separation_m": 15851.7,
+    "trace_form": "open_source_trace"
+  },
+  {
+    "pattern_id": "tj_tcg5ni_catalog_pattern",
+    "route_id": "tj_tcg5ni",
+    "source_feature_id": "TCG5NI:feature[0]",
+    "length_km": 29.954,
+    "maximum_source_segment_m": 636.9,
+    "endpoint_separation_m": 17819.1,
+    "trace_form": "open_source_trace"
+  },
+  {
+    "pattern_id": "tj_tn5na_catalog_pattern",
+    "route_id": "tj_tn5na",
+    "source_feature_id": "TN5NA:feature[0]",
+    "length_km": 40.33,
+    "maximum_source_segment_m": 1179.4,
+    "endpoint_separation_m": 14555.0,
+    "trace_form": "open_source_trace"
+  },
+  {
+    "pattern_id": "tj_tnclp_catalog_pattern",
+    "route_id": "tj_tnclp",
+    "source_feature_id": "TNCLP:feature[2]",
+    "length_km": 29.51,
+    "maximum_source_segment_m": 975.2,
+    "endpoint_separation_m": 2.9,
+    "trace_form": "closed_or_near_closed_source_trace"
+  },
+  {
+    "pattern_id": "tj_tngfacz_catalog_pattern",
+    "route_id": "tj_tngfacz",
+    "source_feature_id": "TNGFACZ:feature[1]",
+    "length_km": 15.761,
+    "maximum_source_segment_m": 311.3,
+    "endpoint_separation_m": 12755.7,
+    "trace_form": "open_source_trace"
+  },
+  {
+    "pattern_id": "tj_tnjvf_catalog_pattern",
+    "route_id": "tj_tnjvf",
+    "source_feature_id": "TNJVF:feature[0]",
+    "length_km": 19.773,
+    "maximum_source_segment_m": 229.1,
+    "endpoint_separation_m": 7355.7,
+    "trace_form": "open_source_trace"
+  },
+  {
+    "pattern_id": "tj_tnr5c_catalog_pattern",
+    "route_id": "tj_tnr5c",
+    "source_feature_id": "TNR5C:feature[0]",
+    "length_km": 12.286,
+    "maximum_source_segment_m": 176.1,
+    "endpoint_separation_m": 6156.2,
+    "trace_form": "open_source_trace"
+  },
+  {
+    "pattern_id": "tj_tnr5l_catalog_pattern",
+    "route_id": "tj_tnr5l",
+    "source_feature_id": "TNR5L:feature[0]",
+    "length_km": 26.104,
+    "maximum_source_segment_m": 1463.8,
+    "endpoint_separation_m": 14414.7,
+    "trace_form": "open_source_trace"
+  },
+  {
+    "pattern_id": "tj_tnr5l_catalog_line_1",
+    "route_id": "tj_tnr5l",
+    "source_feature_id": "TNR5L:feature[1]",
+    "length_km": 24.789,
+    "maximum_source_segment_m": 1179.4,
+    "endpoint_separation_m": 14414.7,
+    "trace_form": "open_source_trace"
+  },
+  {
+    "pattern_id": "tj_tnrcd_catalog_pattern",
+    "route_id": "tj_tnrcd",
+    "source_feature_id": "TNRCD:feature[2]",
+    "length_km": 11.593,
+    "maximum_source_segment_m": 192.0,
+    "endpoint_separation_m": 7768.0,
+    "trace_form": "open_source_trace"
+  },
+  {
+    "pattern_id": "tj_tnrcd_catalog_line_3",
+    "route_id": "tj_tnrcd",
+    "source_feature_id": "TNRCD:feature[3]",
+    "length_km": 10.054,
+    "maximum_source_segment_m": 147.3,
+    "endpoint_separation_m": 7768.0,
+    "trace_form": "open_source_trace"
+  },
+  {
+    "pattern_id": "tj_trbcm_catalog_pattern",
+    "route_id": "tj_trbcm",
+    "source_feature_id": "TRBCM:feature[0]",
+    "length_km": 14.675,
+    "maximum_source_segment_m": 311.3,
+    "endpoint_separation_m": 11524.0,
+    "trace_form": "open_source_trace"
+  },
+  {
+    "pattern_id": "tj_tvbclv_catalog_pattern",
+    "route_id": "tj_tvbclv",
+    "source_feature_id": "TVBCLV:feature[3]",
+    "length_km": 33.711,
+    "maximum_source_segment_m": 1268.0,
+    "endpoint_separation_m": 3.7,
+    "trace_form": "closed_or_near_closed_source_trace"
+  },
+  {
+    "pattern_id": "tj_tvc5vs_catalog_pattern",
+    "route_id": "tj_tvc5vs",
+    "source_feature_id": "TVC5VS:feature[1]",
+    "length_km": 21.291,
+    "maximum_source_segment_m": 222.6,
+    "endpoint_separation_m": 13115.4,
+    "trace_form": "open_source_trace"
+  },
+  {
+    "pattern_id": "tj_tvc5vs_catalog_line_2",
+    "route_id": "tj_tvc5vs",
+    "source_feature_id": "TVC5VS:feature[2]",
+    "length_km": 20.932,
+    "maximum_source_segment_m": 253.7,
+    "endpoint_separation_m": 13115.4,
+    "trace_form": "open_source_trace"
+  },
+  {
+    "pattern_id": "tj_tvccpr_catalog_pattern",
+    "route_id": "tj_tvccpr",
+    "source_feature_id": "TVCCPR:feature[0]",
+    "length_km": 16.929,
+    "maximum_source_segment_m": 711.5,
+    "endpoint_separation_m": 13249.6,
+    "trace_form": "open_source_trace"
+  },
+  {
+    "pattern_id": "tj_tvfb5r1_catalog_pattern",
+    "route_id": "tj_tvfb5r1",
+    "source_feature_id": "TVFB5R1:feature[0]",
+    "length_km": 63.878,
+    "maximum_source_segment_m": 2282.1,
+    "endpoint_separation_m": 3.2,
+    "trace_form": "closed_or_near_closed_source_trace"
+  },
+  {
+    "pattern_id": "tjx_r664_pattern_0_0",
+    "route_id": "tjx_r664_0_0",
+    "source_feature_id": "folder[0]/Placemark[0]",
+    "length_km": 19.922,
+    "maximum_source_segment_m": 875.1,
+    "endpoint_separation_m": 10383.7,
+    "trace_form": "open_source_trace"
+  },
+  {
+    "pattern_id": "tjx_r664_pattern_0_1",
+    "route_id": "tjx_r664_0_1",
+    "source_feature_id": "folder[0]/Placemark[1]",
+    "length_km": 20.407,
+    "maximum_source_segment_m": 1274.1,
+    "endpoint_separation_m": 11298.8,
+    "trace_form": "open_source_trace"
+  },
+  {
+    "pattern_id": "tjx_r664_pattern_0_7",
+    "route_id": "tj_tbac10",
+    "source_feature_id": "folder[0]/Placemark[7]",
+    "length_km": 21.34,
+    "maximum_source_segment_m": 679.4,
+    "endpoint_separation_m": 14721.1,
+    "trace_form": "open_source_trace"
+  },
+  {
+    "pattern_id": "tjx_r664_pattern_1_0",
+    "route_id": "tj_ccr5an",
+    "source_feature_id": "folder[1]/Placemark[0]",
+    "length_km": 15.424,
+    "maximum_source_segment_m": 778.0,
+    "endpoint_separation_m": 9736.0,
+    "trace_form": "open_source_trace"
+  },
+  {
+    "pattern_id": "tjx_r664_pattern_1_5",
+    "route_id": "tj_ccr5c1",
+    "source_feature_id": "folder[1]/Placemark[5]",
+    "length_km": 13.552,
+    "maximum_source_segment_m": 597.0,
+    "endpoint_separation_m": 3689.9,
+    "trace_form": "open_source_trace"
+  },
+  {
+    "pattern_id": "tjx_r664_pattern_1_6",
+    "route_id": "tjx_r664_1_6",
+    "source_feature_id": "folder[1]/Placemark[6]",
+    "length_km": 13.994,
+    "maximum_source_segment_m": 1113.9,
+    "endpoint_separation_m": 26.6,
+    "trace_form": "closed_or_near_closed_source_trace"
+  },
+  {
+    "pattern_id": "tjx_r664_pattern_1_8",
+    "route_id": "tjx_r664_1_8",
+    "source_feature_id": "folder[1]/Placemark[8]",
+    "length_km": 6.763,
+    "maximum_source_segment_m": 483.0,
+    "endpoint_separation_m": 5609.7,
+    "trace_form": "open_source_trace"
+  },
+  {
+    "pattern_id": "tjx_r664_pattern_1_9",
+    "route_id": "tj_ccr5vv",
+    "source_feature_id": "folder[1]/Placemark[9]",
+    "length_km": 11.842,
+    "maximum_source_segment_m": 1832.2,
+    "endpoint_separation_m": 9226.8,
+    "trace_form": "open_source_trace"
+  },
+  {
+    "pattern_id": "tjx_r664_pattern_1_11",
+    "route_id": "tjx_r664_1_11",
+    "source_feature_id": "folder[1]/Placemark[11]",
+    "length_km": 12.426,
+    "maximum_source_segment_m": 673.1,
+    "endpoint_separation_m": 7710.7,
+    "trace_form": "open_source_trace"
+  },
+  {
+    "pattern_id": "tjx_r664_pattern_1_15",
+    "route_id": "tjx_r664_1_15",
+    "source_feature_id": "folder[1]/Placemark[15]",
+    "length_km": 14.127,
+    "maximum_source_segment_m": 554.7,
+    "endpoint_separation_m": 9479.9,
+    "trace_form": "open_source_trace"
+  },
+  {
+    "pattern_id": "tjx_r664_pattern_1_17",
+    "route_id": "tjx_r664_1_17",
+    "source_feature_id": "folder[1]/Placemark[17]",
+    "length_km": 14.528,
+    "maximum_source_segment_m": 681.9,
+    "endpoint_separation_m": 9970.2,
+    "trace_form": "open_source_trace"
+  },
+  {
+    "pattern_id": "tjx_r664_pattern_1_18",
+    "route_id": "tjx_r664_1_18",
+    "source_feature_id": "folder[1]/Placemark[18]",
+    "length_km": 16.721,
+    "maximum_source_segment_m": 535.9,
+    "endpoint_separation_m": 12193.5,
+    "trace_form": "open_source_trace"
+  },
+  {
+    "pattern_id": "tjx_r664_pattern_1_19",
+    "route_id": "tjx_r664_1_19",
+    "source_feature_id": "folder[1]/Placemark[19]",
+    "length_km": 19.391,
+    "maximum_source_segment_m": 463.5,
+    "endpoint_separation_m": 15015.0,
+    "trace_form": "open_source_trace"
+  },
+  {
+    "pattern_id": "tjx_r664_pattern_2_0",
+    "route_id": "tjx_r664_2_0",
+    "source_feature_id": "folder[2]/Placemark[0]",
+    "length_km": 12.632,
+    "maximum_source_segment_m": 812.2,
+    "endpoint_separation_m": 10440.9,
+    "trace_form": "open_source_trace"
+  },
+  {
+    "pattern_id": "tjx_r664_pattern_2_1",
+    "route_id": "tjx_r664_2_1",
+    "source_feature_id": "folder[2]/Placemark[1]",
+    "length_km": 16.24,
+    "maximum_source_segment_m": 515.4,
+    "endpoint_separation_m": 12244.0,
+    "trace_form": "open_source_trace"
+  },
+  {
+    "pattern_id": "tjx_r664_pattern_2_2",
+    "route_id": "tjx_r664_2_2",
+    "source_feature_id": "folder[2]/Placemark[2]",
+    "length_km": 13.134,
+    "maximum_source_segment_m": 637.5,
+    "endpoint_separation_m": 10347.2,
+    "trace_form": "open_source_trace"
+  },
+  {
+    "pattern_id": "tjx_r664_pattern_2_3",
+    "route_id": "tjx_r664_2_3",
+    "source_feature_id": "folder[2]/Placemark[3]",
+    "length_km": 12.843,
+    "maximum_source_segment_m": 613.0,
+    "endpoint_separation_m": 8778.6,
+    "trace_form": "open_source_trace"
+  },
+  {
+    "pattern_id": "tjx_r664_pattern_2_4",
+    "route_id": "tjx_r664_2_4",
+    "source_feature_id": "folder[2]/Placemark[4]",
+    "length_km": 16.908,
+    "maximum_source_segment_m": 825.6,
+    "endpoint_separation_m": 12241.2,
+    "trace_form": "open_source_trace"
+  },
+  {
+    "pattern_id": "tjx_r664_pattern_3_1",
+    "route_id": "tjx_r664_3_1",
+    "source_feature_id": "folder[3]/Placemark[1]",
+    "length_km": 25.748,
+    "maximum_source_segment_m": 784.1,
+    "endpoint_separation_m": 17927.7,
+    "trace_form": "open_source_trace"
+  },
+  {
+    "pattern_id": "tjx_r664_pattern_3_2",
+    "route_id": "tjx_r664_3_2",
+    "source_feature_id": "folder[3]/Placemark[2]",
+    "length_km": 25.873,
+    "maximum_source_segment_m": 990.5,
+    "endpoint_separation_m": 18059.8,
+    "trace_form": "open_source_trace"
+  },
+  {
+    "pattern_id": "tjx_r664_pattern_4_0",
+    "route_id": "tjx_r664_4_0",
+    "source_feature_id": "folder[4]/Placemark[0]",
+    "length_km": 34.839,
+    "maximum_source_segment_m": 1344.9,
+    "endpoint_separation_m": 16408.6,
+    "trace_form": "open_source_trace"
+  },
+  {
+    "pattern_id": "tjx_r664_pattern_4_3",
+    "route_id": "tjx_r664_4_3",
+    "source_feature_id": "folder[4]/Placemark[3]",
+    "length_km": 20.098,
+    "maximum_source_segment_m": 1099.7,
+    "endpoint_separation_m": 8848.5,
+    "trace_form": "open_source_trace"
+  },
+  {
+    "pattern_id": "tjx_r664_pattern_4_4",
+    "route_id": "tjx_r664_4_4",
+    "source_feature_id": "folder[4]/Placemark[4]",
+    "length_km": 37.269,
+    "maximum_source_segment_m": 1283.1,
+    "endpoint_separation_m": 18460.3,
+    "trace_form": "open_source_trace"
+  },
+  {
+    "pattern_id": "tjx_r664_pattern_4_5",
+    "route_id": "tjx_r664_4_5",
+    "source_feature_id": "folder[4]/Placemark[5]",
+    "length_km": 21.345,
+    "maximum_source_segment_m": 1193.4,
+    "endpoint_separation_m": 12464.6,
+    "trace_form": "open_source_trace"
+  },
+  {
+    "pattern_id": "tjx_r664_pattern_4_6",
+    "route_id": "tjx_r664_4_6",
+    "source_feature_id": "folder[4]/Placemark[6]",
+    "length_km": 9.083,
+    "maximum_source_segment_m": 819.0,
+    "endpoint_separation_m": 5709.6,
+    "trace_form": "open_source_trace"
+  },
+  {
+    "pattern_id": "tjx_r664_pattern_5_0",
+    "route_id": "tjx_r664_5_0",
+    "source_feature_id": "folder[5]/Placemark[0]",
+    "length_km": 15.586,
+    "maximum_source_segment_m": 580.0,
+    "endpoint_separation_m": 10915.2,
+    "trace_form": "open_source_trace"
+  },
+  {
+    "pattern_id": "tjx_r664_pattern_5_2",
+    "route_id": "tj_altisa_delicias_5y10",
+    "source_feature_id": "folder[5]/Placemark[2]",
+    "length_km": 15.52,
+    "maximum_source_segment_m": 676.7,
+    "endpoint_separation_m": 10033.1,
+    "trace_form": "open_source_trace"
+  },
+  {
+    "pattern_id": "tjx_r664_pattern_5_4",
+    "route_id": "tjx_r664_5_4",
+    "source_feature_id": "folder[5]/Placemark[4]",
+    "length_km": 42.587,
+    "maximum_source_segment_m": 1221.8,
+    "endpoint_separation_m": 27464.9,
+    "trace_form": "open_source_trace"
+  },
+  {
+    "pattern_id": "tjx_r664_pattern_5_5",
+    "route_id": "tjx_r664_5_5",
+    "source_feature_id": "folder[5]/Placemark[5]",
+    "length_km": 39.723,
+    "maximum_source_segment_m": 4243.9,
+    "endpoint_separation_m": 26981.3,
+    "trace_form": "open_source_trace"
+  },
+  {
+    "pattern_id": "tjx_r664_pattern_5_6",
+    "route_id": "tjx_r664_5_6",
+    "source_feature_id": "folder[5]/Placemark[6]",
+    "length_km": 28.28,
+    "maximum_source_segment_m": 588.3,
+    "endpoint_separation_m": 20612.9,
+    "trace_form": "open_source_trace"
+  },
+  {
+    "pattern_id": "tjx_r664_pattern_6_0",
+    "route_id": "tjx_r664_6_0",
+    "source_feature_id": "folder[6]/Placemark[0]",
+    "length_km": 23.045,
+    "maximum_source_segment_m": 957.1,
+    "endpoint_separation_m": 10998.6,
+    "trace_form": "open_source_trace"
+  },
+  {
+    "pattern_id": "tjx_r664_pattern_6_1",
+    "route_id": "tjx_r664_6_1",
+    "source_feature_id": "folder[6]/Placemark[1]",
+    "length_km": 16.506,
+    "maximum_source_segment_m": 1221.7,
+    "endpoint_separation_m": 7646.5,
+    "trace_form": "open_source_trace"
+  },
+  {
+    "pattern_id": "tjx_r664_pattern_7_0",
+    "route_id": "tj_tvfb5r1",
+    "source_feature_id": "folder[7]/Placemark[0]",
+    "length_km": 32.268,
+    "maximum_source_segment_m": 1073.3,
+    "endpoint_separation_m": 22228.4,
+    "trace_form": "open_source_trace"
+  },
+  {
+    "pattern_id": "tjx_r664_pattern_7_1",
+    "route_id": "tj_tvbclv",
+    "source_feature_id": "folder[7]/Placemark[1]",
+    "length_km": 15.782,
+    "maximum_source_segment_m": 1240.1,
+    "endpoint_separation_m": 10793.0,
+    "trace_form": "open_source_trace"
+  },
+  {
+    "pattern_id": "tjx_r664_pattern_7_2",
+    "route_id": "tjx_r664_7_2",
+    "source_feature_id": "folder[7]/Placemark[2]",
+    "length_km": 17.041,
+    "maximum_source_segment_m": 740.1,
+    "endpoint_separation_m": 15137.4,
+    "trace_form": "open_source_trace"
+  },
+  {
+    "pattern_id": "tjx_r664_pattern_7_3",
+    "route_id": "tjx_r664_7_3",
+    "source_feature_id": "folder[7]/Placemark[3]",
+    "length_km": 15.781,
+    "maximum_source_segment_m": 788.9,
+    "endpoint_separation_m": 7634.6,
+    "trace_form": "open_source_trace"
+  },
+  {
+    "pattern_id": "tj_tngfacp_catalog_pattern",
+    "route_id": "tj_tngfacp",
+    "source_feature_id": "folder[7]/Placemark[4]",
+    "length_km": 16.875,
+    "maximum_source_segment_m": 953.9,
+    "endpoint_separation_m": 13172.2,
+    "trace_form": "open_source_trace"
+  },
+  {
+    "pattern_id": "tj_tngfacg_catalog_pattern",
+    "route_id": "tj_tngfacg",
+    "source_feature_id": "folder[7]/Placemark[5]",
+    "length_km": 16.814,
+    "maximum_source_segment_m": 925.0,
+    "endpoint_separation_m": 11165.7,
+    "trace_form": "open_source_trace"
+  },
+  {
+    "pattern_id": "tj_tngfacc_catalog_pattern",
+    "route_id": "tj_tngfacc",
+    "source_feature_id": "folder[7]/Placemark[6]",
+    "length_km": 17.169,
+    "maximum_source_segment_m": 904.0,
+    "endpoint_separation_m": 13002.7,
+    "trace_form": "open_source_trace"
+  },
+  {
+    "pattern_id": "tjx_r664_pattern_7_7",
+    "route_id": "tj_tbatcoa",
+    "source_feature_id": "folder[7]/Placemark[7]",
+    "length_km": 14.641,
+    "maximum_source_segment_m": 1405.0,
+    "endpoint_separation_m": 10796.0,
+    "trace_form": "open_source_trace"
+  },
+  {
+    "pattern_id": "tj_tbdco20_catalog_pattern",
+    "route_id": "tj_tbdco20",
+    "source_feature_id": "folder[7]/Placemark[8]",
+    "length_km": 16.585,
+    "maximum_source_segment_m": 974.6,
+    "endpoint_separation_m": 10226.7,
+    "trace_form": "open_source_trace"
+  },
+  {
+    "pattern_id": "tjx_r664_pattern_7_9",
+    "route_id": "tjx_r664_7_9",
+    "source_feature_id": "folder[7]/Placemark[9]",
+    "length_km": 7.081,
+    "maximum_source_segment_m": 964.5,
+    "endpoint_separation_m": 4743.2,
+    "trace_form": "open_source_trace"
+  },
+  {
+    "pattern_id": "tjx_r664_pattern_7_10",
+    "route_id": "tjx_r664_7_10",
+    "source_feature_id": "folder[7]/Placemark[10]",
+    "length_km": 10.753,
+    "maximum_source_segment_m": 1042.4,
+    "endpoint_separation_m": 6828.7,
+    "trace_form": "open_source_trace"
+  },
+  {
+    "pattern_id": "tjx_r664_pattern_7_11",
+    "route_id": "tj_tbdcrb",
+    "source_feature_id": "folder[7]/Placemark[11]",
+    "length_km": 22.673,
+    "maximum_source_segment_m": 1297.2,
+    "endpoint_separation_m": 15545.9,
+    "trace_form": "open_source_trace"
+  },
+  {
+    "pattern_id": "tjx_r664_pattern_7_29",
+    "route_id": "tjx_r664_7_29",
+    "source_feature_id": "folder[7]/Placemark[29]",
+    "length_km": 19.607,
+    "maximum_source_segment_m": 1278.7,
+    "endpoint_separation_m": 15037.5,
+    "trace_form": "open_source_trace"
+  },
+  {
+    "pattern_id": "tjx_r664_pattern_7_30",
+    "route_id": "tj_tngfacz",
+    "source_feature_id": "folder[7]/Placemark[30]",
+    "length_km": 15.654,
+    "maximum_source_segment_m": 696.7,
+    "endpoint_separation_m": 13116.1,
+    "trace_form": "open_source_trace"
+  },
+  {
+    "pattern_id": "tjx_r664_pattern_7_36",
+    "route_id": "tj_tbv5c",
+    "source_feature_id": "folder[7]/Placemark[36]",
+    "length_km": 15.902,
+    "maximum_source_segment_m": 1444.8,
+    "endpoint_separation_m": 12212.6,
+    "trace_form": "open_source_trace"
+  },
+  {
+    "pattern_id": "tjx_r664_pattern_7_37",
+    "route_id": "tjx_r664_7_37",
+    "source_feature_id": "folder[7]/Placemark[37]",
+    "length_km": 6.476,
+    "maximum_source_segment_m": 796.8,
+    "endpoint_separation_m": 2538.2,
+    "trace_form": "open_source_trace"
+  },
+  {
+    "pattern_id": "tjx_r664_pattern_8_0",
+    "route_id": "tjx_r664_8_0",
+    "source_feature_id": "folder[8]/Placemark[0]",
+    "length_km": 17.77,
+    "maximum_source_segment_m": 1196.7,
+    "endpoint_separation_m": 12854.6,
+    "trace_form": "open_source_trace"
+  },
+  {
+    "pattern_id": "tjx_r664_pattern_8_2",
+    "route_id": "tjx_r664_8_2",
+    "source_feature_id": "folder[8]/Placemark[2]",
+    "length_km": 31.872,
+    "maximum_source_segment_m": 2215.3,
+    "endpoint_separation_m": 13034.0,
+    "trace_form": "open_source_trace"
+  },
+  {
+    "pattern_id": "tjx_r664_pattern_8_4",
+    "route_id": "tjx_r664_8_4",
+    "source_feature_id": "folder[8]/Placemark[4]",
+    "length_km": 18.384,
+    "maximum_source_segment_m": 880.1,
+    "endpoint_separation_m": 10785.0,
+    "trace_form": "open_source_trace"
+  },
+  {
+    "pattern_id": "tjx_r664_pattern_8_6",
+    "route_id": "tjx_r664_8_6",
+    "source_feature_id": "folder[8]/Placemark[6]",
+    "length_km": 11.571,
+    "maximum_source_segment_m": 581.1,
+    "endpoint_separation_m": 7763.1,
+    "trace_form": "open_source_trace"
+  },
+  {
+    "pattern_id": "tjx_r664_pattern_8_7",
+    "route_id": "tjx_r664_8_7",
+    "source_feature_id": "folder[8]/Placemark[7]",
+    "length_km": 17.284,
+    "maximum_source_segment_m": 460.2,
+    "endpoint_separation_m": 13446.0,
+    "trace_form": "open_source_trace"
+  },
+  {
+    "pattern_id": "tjx_r664_pattern_8_8",
+    "route_id": "tjx_r664_8_8",
+    "source_feature_id": "folder[8]/Placemark[8]",
+    "length_km": 9.486,
+    "maximum_source_segment_m": 527.1,
+    "endpoint_separation_m": 5829.7,
+    "trace_form": "open_source_trace"
+  },
+  {
+    "pattern_id": "tjx_r664_pattern_8_10",
+    "route_id": "tjx_r664_8_10",
+    "source_feature_id": "folder[8]/Placemark[10]",
+    "length_km": 13.849,
+    "maximum_source_segment_m": 2125.1,
+    "endpoint_separation_m": 9391.8,
+    "trace_form": "open_source_trace"
+  },
+  {
+    "pattern_id": "tjx_r664_pattern_8_11",
+    "route_id": "tjx_r664_8_11",
+    "source_feature_id": "folder[8]/Placemark[11]",
+    "length_km": 37.327,
+    "maximum_source_segment_m": 2373.8,
+    "endpoint_separation_m": 27898.3,
+    "trace_form": "open_source_trace"
+  },
+  {
+    "pattern_id": "tjx_r664_pattern_8_14",
+    "route_id": "tec_hongo_3",
+    "source_feature_id": "folder[8]/Placemark[14]",
+    "length_km": 59.954,
+    "maximum_source_segment_m": 8277.4,
+    "endpoint_separation_m": 52804.5,
+    "trace_form": "open_source_trace"
+  },
+  {
+    "pattern_id": "tj_avcna_catalog_pattern",
+    "route_id": "tj_avcna",
+    "length_km": 59.99,
+    "maximum_source_segment_m": 830.9,
+    "endpoint_separation_m": 14.1,
+    "trace_form": "closed_or_near_closed_source_trace"
+  }
+]

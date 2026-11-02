@@ -1,0 +1,40 @@
+{
+  "pass": true,
+  "errors": [],
+  "counts": {
+    "sources": 31,
+    "operators": 23,
+    "routes": 73,
+    "patterns": 63,
+    "stops": 669,
+    "pattern_stops": 785,
+    "schedules": 73,
+    "fares": 69,
+    "gaps": 92,
+    "coverage": 16,
+    "exclusions": 3,
+    "field_evidence": 51,
+    "reconciliation": 26,
+    "discovery_log": 14
+  },
+  "viewer_tests": "Not performed by this research agent",
+  "crs_test": {
+    "test": "WFS EPSG32611 original sample independently transformed with pyproj to explicit WFS EPSG4326",
+    "source_feature_id": "rutas_masivo26.1",
+    "original_xy": [
+      662369.7849,
+      3602288.2966
+    ],
+    "wgs84_coordinate": [
+      -115.27077191,
+      32.54610463
+    ],
+    "pyproj_result": [
+      -115.27077191159893,
+      32.54610463255504
+    ],
+    "max_absolute_error_degrees": 2.5550406235197443e-09,
+    "pass": true,
+    "warning": "One sample verifies transform/axis handling, not all source geometry accuracy."
+  }
+}

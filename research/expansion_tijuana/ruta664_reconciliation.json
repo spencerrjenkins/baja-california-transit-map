@@ -1,0 +1,767 @@
+[
+  {
+    "source_key": "0:0",
+    "source_name": "R1: Del Cedro-Santa Fe-Fundadores-Centro",
+    "canonical_route_id": "tjx_r664_0_0",
+    "new_family": true,
+    "additional_pattern_mapped": true,
+    "matching_shape_min_overlap_60m": 0,
+    "matching_pattern_id": null
+  },
+  {
+    "source_key": "0:1",
+    "source_name": "R2: Fco. Villa-20 de Nov.-UABC-Otay",
+    "canonical_route_id": "tjx_r664_0_1",
+    "new_family": true,
+    "additional_pattern_mapped": true,
+    "matching_shape_min_overlap_60m": 0,
+    "matching_pattern_id": null
+  },
+  {
+    "source_key": "0:2",
+    "source_name": "Centro-UABC-Villa Fontana-El Refugio",
+    "canonical_route_id": "tj_tbacre",
+    "new_family": false,
+    "additional_pattern_mapped": false,
+    "matching_shape_min_overlap_60m": 0.988,
+    "matching_pattern_id": "tj_tbacre_catalog_pattern"
+  },
+  {
+    "source_key": "0:3",
+    "source_name": "Playas-Centro-Buena Vista- Insurgentes",
+    "canonical_route_id": "tj_tbapin",
+    "new_family": false,
+    "additional_pattern_mapped": false,
+    "matching_shape_min_overlap_60m": 1.0,
+    "matching_pattern_id": "tj_tbapin_catalog_pattern"
+  },
+  {
+    "source_key": "0:4",
+    "source_name": "Centro-Aeropuerto-Modulos",
+    "canonical_route_id": "tj_tbacom",
+    "new_family": false,
+    "additional_pattern_mapped": false,
+    "matching_shape_min_overlap_60m": 1.0,
+    "matching_pattern_id": "tj_tbacom_catalog_pattern"
+  },
+  {
+    "source_key": "0:5",
+    "source_name": "Soler-Libertad-70-76",
+    "canonical_route_id": "tj_tba7so",
+    "new_family": false,
+    "additional_pattern_mapped": false,
+    "matching_shape_min_overlap_60m": 1.0,
+    "matching_pattern_id": "tj_tba7so_catalog_pattern"
+  },
+  {
+    "source_key": "0:6",
+    "source_name": "Centro-Venados-Natura",
+    "canonical_route_id": "tj_tbacna",
+    "new_family": false,
+    "additional_pattern_mapped": false,
+    "matching_shape_min_overlap_60m": 1.0,
+    "matching_pattern_id": "tj_tbacna_catalog_pattern"
+  },
+  {
+    "source_key": "0:7",
+    "source_name": "Centro-10 de Mayo",
+    "canonical_route_id": "tj_tbac10",
+    "new_family": false,
+    "additional_pattern_mapped": true,
+    "matching_shape_min_overlap_60m": 0.938,
+    "matching_pattern_id": "tj_tbac10_catalog_pattern"
+  },
+  {
+    "source_key": "0:8",
+    "source_name": "Miramar-Otay",
+    "canonical_route_id": "tj_tbaomi",
+    "new_family": false,
+    "additional_pattern_mapped": false,
+    "matching_shape_min_overlap_60m": 1.0,
+    "matching_pattern_id": "tj_tbaomi_catalog_pattern"
+  },
+  {
+    "source_key": "0:9",
+    "source_name": "Centro-Lomas Taurinas-Nido de las Águilas",
+    "canonical_route_id": "tj_tbacni",
+    "new_family": false,
+    "additional_pattern_mapped": false,
+    "matching_shape_min_overlap_60m": 1.0,
+    "matching_pattern_id": "tj_tbacni_catalog_pattern"
+  },
+  {
+    "source_key": "0:10",
+    "source_name": "Playas-Centro (Ruta 2)",
+    "canonical_route_id": "tj_tbacpl",
+    "new_family": false,
+    "additional_pattern_mapped": false,
+    "matching_shape_min_overlap_60m": 1.0,
+    "matching_pattern_id": "tj_tbacpl_catalog_pattern"
+  },
+  {
+    "source_key": "0:11",
+    "source_name": "R17: N. Milenio - Artesanal- Centro",
+    "canonical_route_id": "tj_tbacnm",
+    "new_family": false,
+    "additional_pattern_mapped": false,
+    "matching_shape_min_overlap_60m": 1.0,
+    "matching_pattern_id": "tj_tbacnm_catalog_pattern"
+  },
+  {
+    "source_key": "0:17",
+    "source_name": "Ruta Lázaro Cárdenas- Centro",
+    "canonical_route_id": "tj_tbaclc",
+    "new_family": false,
+    "additional_pattern_mapped": false,
+    "matching_shape_min_overlap_60m": 0.969,
+    "matching_pattern_id": "tj_tbaclc_catalog_pattern"
+  },
+  {
+    "source_key": "1:0",
+    "source_name": "5y10-Buenos Aires-Anabel",
+    "canonical_route_id": "tj_ccr5an",
+    "new_family": false,
+    "additional_pattern_mapped": true,
+    "matching_shape_min_overlap_60m": 0.89,
+    "matching_pattern_id": "tj_ccr5an_catalog_pattern"
+  },
+  {
+    "source_key": "1:1",
+    "source_name": "Otay-Mariano-Anabel",
+    "canonical_route_id": "tj_ccroan",
+    "new_family": false,
+    "additional_pattern_mapped": false,
+    "matching_shape_min_overlap_60m": 1.0,
+    "matching_pattern_id": "tj_ccroan_catalog_pattern"
+  },
+  {
+    "source_key": "1:2",
+    "source_name": "5y10-Altiplano",
+    "canonical_route_id": "tj_ccr5al",
+    "new_family": false,
+    "additional_pattern_mapped": false,
+    "matching_shape_min_overlap_60m": 1.0,
+    "matching_pattern_id": "tj_ccr5al_catalog_pattern"
+  },
+  {
+    "source_key": "1:3",
+    "source_name": "Valle Verde- Otay",
+    "canonical_route_id": "tj_ccrovv",
+    "new_family": false,
+    "additional_pattern_mapped": false,
+    "matching_shape_min_overlap_60m": 1.0,
+    "matching_pattern_id": "tj_ccrovv_catalog_pattern"
+  },
+  {
+    "source_key": "1:4",
+    "source_name": "5y10-El Lago",
+    "canonical_route_id": "tj_ccr5el",
+    "new_family": false,
+    "additional_pattern_mapped": false,
+    "matching_shape_min_overlap_60m": 1.0,
+    "matching_pattern_id": "tj_ccr5el_catalog_pattern"
+  },
+  {
+    "source_key": "1:5",
+    "source_name": "5y10-Zapata/Reforma-Clínica 1",
+    "canonical_route_id": "tj_ccr5c1",
+    "new_family": false,
+    "additional_pattern_mapped": true,
+    "matching_shape_min_overlap_60m": 0.838,
+    "matching_pattern_id": "tj_ccr5c1_catalog_pattern"
+  },
+  {
+    "source_key": "1:6",
+    "source_name": "5y10-Zapata-Reforma-Bule",
+    "canonical_route_id": "tjx_r664_1_6",
+    "new_family": true,
+    "additional_pattern_mapped": true,
+    "matching_shape_min_overlap_60m": 0,
+    "matching_pattern_id": null
+  },
+  {
+    "source_key": "1:7",
+    "source_name": "5y10-Villas de BC",
+    "canonical_route_id": "tj_ccr5vb",
+    "new_family": false,
+    "additional_pattern_mapped": false,
+    "matching_shape_min_overlap_60m": 1.0,
+    "matching_pattern_id": "tj_ccr5vb_catalog_pattern"
+  },
+  {
+    "source_key": "1:8",
+    "source_name": "5y10-Capistrano",
+    "canonical_route_id": "tjx_r664_1_8",
+    "new_family": true,
+    "additional_pattern_mapped": true,
+    "matching_shape_min_overlap_60m": 0,
+    "matching_pattern_id": null
+  },
+  {
+    "source_key": "1:9",
+    "source_name": "5y10- Valle Verde",
+    "canonical_route_id": "tj_ccr5vv",
+    "new_family": false,
+    "additional_pattern_mapped": true,
+    "matching_shape_min_overlap_60m": 0.937,
+    "matching_pattern_id": "tj_ccr5vv_catalog_pattern"
+  },
+  {
+    "source_key": "1:10",
+    "source_name": "5y10-Central-Murua-Otay",
+    "canonical_route_id": "tj_ccr5om",
+    "new_family": false,
+    "additional_pattern_mapped": false,
+    "matching_shape_min_overlap_60m": 1.0,
+    "matching_pattern_id": "tj_ccr5om_catalog_pattern"
+  },
+  {
+    "source_key": "1:11",
+    "source_name": "5y10-Buenos Aires Norte-Jardín Dorado",
+    "canonical_route_id": "tjx_r664_1_11",
+    "new_family": true,
+    "additional_pattern_mapped": true,
+    "matching_shape_min_overlap_60m": 0,
+    "matching_pattern_id": null
+  },
+  {
+    "source_key": "1:12",
+    "source_name": "Clínica 27-Presidentes",
+    "canonical_route_id": "tj_ccrcpr",
+    "new_family": false,
+    "additional_pattern_mapped": false,
+    "matching_shape_min_overlap_60m": 1.0,
+    "matching_pattern_id": "tj_ccrcpr_catalog_pattern"
+  },
+  {
+    "source_key": "1:13",
+    "source_name": "5y10-Insurgente-Azteca/Cerro Colorado",
+    "canonical_route_id": "tj_ccr5cc",
+    "new_family": false,
+    "additional_pattern_mapped": false,
+    "matching_shape_min_overlap_60m": 1.0,
+    "matching_pattern_id": "tj_ccr5cc_catalog_pattern"
+  },
+  {
+    "source_key": "1:14",
+    "source_name": "5y10-Pípila-Real de San Francisco",
+    "canonical_route_id": "tj_ccr5sf",
+    "new_family": false,
+    "additional_pattern_mapped": false,
+    "matching_shape_min_overlap_60m": 1.0,
+    "matching_pattern_id": "tj_ccr5sf_catalog_pattern"
+  },
+  {
+    "source_key": "1:15",
+    "source_name": "Florido-Misión-Otay",
+    "canonical_route_id": "tjx_r664_1_15",
+    "new_family": true,
+    "additional_pattern_mapped": true,
+    "matching_shape_min_overlap_60m": 0,
+    "matching_pattern_id": null
+  },
+  {
+    "source_key": "1:16",
+    "source_name": "5y10-Villa-Terrazas del Valle",
+    "canonical_route_id": "tj_ccr5tv",
+    "new_family": false,
+    "additional_pattern_mapped": false,
+    "matching_shape_min_overlap_60m": 1.0,
+    "matching_pattern_id": "tj_ccr5tv_catalog_pattern"
+  },
+  {
+    "source_key": "1:17",
+    "source_name": "Villa del Prado-Los Pinos-5y10",
+    "canonical_route_id": "tjx_r664_1_17",
+    "new_family": true,
+    "additional_pattern_mapped": true,
+    "matching_shape_min_overlap_60m": 0,
+    "matching_pattern_id": null
+  },
+  {
+    "source_key": "1:18",
+    "source_name": "5y10-Gato Bronco-Residencial del Bosque",
+    "canonical_route_id": "tjx_r664_1_18",
+    "new_family": true,
+    "additional_pattern_mapped": true,
+    "matching_shape_min_overlap_60m": 0,
+    "matching_pattern_id": null
+  },
+  {
+    "source_key": "1:19",
+    "source_name": "Urbi Del Prado-Insurgentes-Otay",
+    "canonical_route_id": "tjx_r664_1_19",
+    "new_family": true,
+    "additional_pattern_mapped": true,
+    "matching_shape_min_overlap_60m": 0,
+    "matching_pattern_id": null
+  },
+  {
+    "source_key": "2:0",
+    "source_name": "Carroussel-Pípila-2000",
+    "canonical_route_id": "tjx_r664_2_0",
+    "new_family": true,
+    "additional_pattern_mapped": true,
+    "matching_shape_min_overlap_60m": 0,
+    "matching_pattern_id": null
+  },
+  {
+    "source_key": "2:1",
+    "source_name": "Carroussel-Guaycura-Residencial del Bosque",
+    "canonical_route_id": "tjx_r664_2_1",
+    "new_family": true,
+    "additional_pattern_mapped": true,
+    "matching_shape_min_overlap_60m": 0,
+    "matching_pattern_id": null
+  },
+  {
+    "source_key": "2:2",
+    "source_name": "Carroussel-Los Lobos-2000",
+    "canonical_route_id": "tjx_r664_2_2",
+    "new_family": true,
+    "additional_pattern_mapped": true,
+    "matching_shape_min_overlap_60m": 0,
+    "matching_pattern_id": null
+  },
+  {
+    "source_key": "2:3",
+    "source_name": "Carroussel-Lobos-El Dorado",
+    "canonical_route_id": "tjx_r664_2_3",
+    "new_family": true,
+    "additional_pattern_mapped": true,
+    "matching_shape_min_overlap_60m": 0,
+    "matching_pattern_id": null
+  },
+  {
+    "source_key": "2:4",
+    "source_name": "Carroussel-Pípila-Residencial del Bosque",
+    "canonical_route_id": "tjx_r664_2_4",
+    "new_family": true,
+    "additional_pattern_mapped": true,
+    "matching_shape_min_overlap_60m": 0,
+    "matching_pattern_id": null
+  },
+  {
+    "source_key": "3:1",
+    "source_name": "Centro-UABC-Cucapah-Villa del Sol",
+    "canonical_route_id": "tjx_r664_3_1",
+    "new_family": true,
+    "additional_pattern_mapped": true,
+    "matching_shape_min_overlap_60m": 0,
+    "matching_pattern_id": null
+  },
+  {
+    "source_key": "3:2",
+    "source_name": "Centro-UABC-Altiplano",
+    "canonical_route_id": "tjx_r664_3_2",
+    "new_family": true,
+    "additional_pattern_mapped": true,
+    "matching_shape_min_overlap_60m": 0,
+    "matching_pattern_id": null
+  },
+  {
+    "source_key": "4:0",
+    "source_name": "Centro-La Presa-Villa Fontana",
+    "canonical_route_id": "tjx_r664_4_0",
+    "new_family": true,
+    "additional_pattern_mapped": true,
+    "matching_shape_min_overlap_60m": 0,
+    "matching_pattern_id": null
+  },
+  {
+    "source_key": "4:1",
+    "source_name": "Centro-5y10-Insurgentes-Presidentes",
+    "canonical_route_id": "tj_tvccpr",
+    "new_family": false,
+    "additional_pattern_mapped": false,
+    "matching_shape_min_overlap_60m": 0.997,
+    "matching_pattern_id": "tj_tvccpr_catalog_pattern"
+  },
+  {
+    "source_key": "4:2",
+    "source_name": "Centro-5y10-Camino Verde",
+    "canonical_route_id": "tj_avccca",
+    "new_family": false,
+    "additional_pattern_mapped": false,
+    "matching_shape_min_overlap_60m": 1.0,
+    "matching_pattern_id": "tj_avccca_catalog_pattern"
+  },
+  {
+    "source_key": "4:3",
+    "source_name": "Centro-5y10-Zapata/Reforma",
+    "canonical_route_id": "tjx_r664_4_3",
+    "new_family": true,
+    "additional_pattern_mapped": true,
+    "matching_shape_min_overlap_60m": 0,
+    "matching_pattern_id": null
+  },
+  {
+    "source_key": "4:4",
+    "source_name": "Centro-UABC-Insurgentes-Natura",
+    "canonical_route_id": "tjx_r664_4_4",
+    "new_family": true,
+    "additional_pattern_mapped": true,
+    "matching_shape_min_overlap_60m": 0,
+    "matching_pattern_id": null
+  },
+  {
+    "source_key": "4:5",
+    "source_name": "Laurel-Azteca-Clínica 27-5y10",
+    "canonical_route_id": "tjx_r664_4_5",
+    "new_family": true,
+    "additional_pattern_mapped": true,
+    "matching_shape_min_overlap_60m": 0,
+    "matching_pattern_id": null
+  },
+  {
+    "source_key": "4:6",
+    "source_name": "5y10-Línea-Otay",
+    "canonical_route_id": "tjx_r664_4_6",
+    "new_family": true,
+    "additional_pattern_mapped": true,
+    "matching_shape_min_overlap_60m": 0,
+    "matching_pattern_id": null
+  },
+  {
+    "source_key": "5:0",
+    "source_name": "5 y 10- Santa Fé 1ra Sección- Cedros",
+    "canonical_route_id": "tjx_r664_5_0",
+    "new_family": true,
+    "additional_pattern_mapped": true,
+    "matching_shape_min_overlap_60m": 0,
+    "matching_pattern_id": null
+  },
+  {
+    "source_key": "5:2",
+    "source_name": "5y10-Delicias",
+    "canonical_route_id": "tj_altisa_delicias_5y10",
+    "new_family": false,
+    "additional_pattern_mapped": true,
+    "matching_shape_min_overlap_60m": 0,
+    "matching_pattern_id": null
+  },
+  {
+    "source_key": "5:3",
+    "source_name": "Santa Fe-5y10 3ra Sección",
+    "canonical_route_id": "tj_tbnn5sf",
+    "new_family": false,
+    "additional_pattern_mapped": false,
+    "matching_shape_min_overlap_60m": 0.983,
+    "matching_pattern_id": "tj_tbnn5sf_catalog_pattern"
+  },
+  {
+    "source_key": "5:4",
+    "source_name": "Centro-Villa del Campo",
+    "canonical_route_id": "tjx_r664_5_4",
+    "new_family": true,
+    "additional_pattern_mapped": true,
+    "matching_shape_min_overlap_60m": 0,
+    "matching_pattern_id": null
+  },
+  {
+    "source_key": "5:5",
+    "source_name": "Centro-El Niño",
+    "canonical_route_id": "tjx_r664_5_5",
+    "new_family": true,
+    "additional_pattern_mapped": true,
+    "matching_shape_min_overlap_60m": 0,
+    "matching_pattern_id": null
+  },
+  {
+    "source_key": "5:6",
+    "source_name": "Centro-El Refugio",
+    "canonical_route_id": "tjx_r664_5_6",
+    "new_family": true,
+    "additional_pattern_mapped": true,
+    "matching_shape_min_overlap_60m": 0,
+    "matching_pattern_id": null
+  },
+  {
+    "source_key": "6:0",
+    "source_name": "Linea-Centro-Santa Fé",
+    "canonical_route_id": "tjx_r664_6_0",
+    "new_family": true,
+    "additional_pattern_mapped": true,
+    "matching_shape_min_overlap_60m": 0,
+    "matching_pattern_id": null
+  },
+  {
+    "source_key": "6:1",
+    "source_name": "Centro-Jardín",
+    "canonical_route_id": "tjx_r664_6_1",
+    "new_family": true,
+    "additional_pattern_mapped": true,
+    "matching_shape_min_overlap_60m": 0,
+    "matching_pattern_id": null
+  },
+  {
+    "source_key": "7:0",
+    "source_name": "Rosarito-5y10-Tec/UABC",
+    "canonical_route_id": "tj_tvfb5r1",
+    "new_family": false,
+    "additional_pattern_mapped": true,
+    "matching_shape_min_overlap_60m": 0.852,
+    "matching_pattern_id": "tj_tvfb5r1_catalog_pattern"
+  },
+  {
+    "source_key": "7:1",
+    "source_name": "Centro-Lomas Verdes",
+    "canonical_route_id": "tj_tvbclv",
+    "new_family": false,
+    "additional_pattern_mapped": true,
+    "matching_shape_min_overlap_60m": 0.86,
+    "matching_pattern_id": "tj_tvbclv_catalog_pattern"
+  },
+  {
+    "source_key": "7:2",
+    "source_name": "Centro-5y10-Presa",
+    "canonical_route_id": "tjx_r664_7_2",
+    "new_family": true,
+    "additional_pattern_mapped": true,
+    "matching_shape_min_overlap_60m": 0,
+    "matching_pattern_id": null
+  },
+  {
+    "source_key": "7:3",
+    "source_name": "Centro-UABC-5y10",
+    "canonical_route_id": "tjx_r664_7_3",
+    "new_family": true,
+    "additional_pattern_mapped": true,
+    "matching_shape_min_overlap_60m": 0,
+    "matching_pattern_id": null
+  },
+  {
+    "source_key": "7:4",
+    "source_name": "Centro-Presidentes",
+    "canonical_route_id": "tj_tngfacp",
+    "new_family": false,
+    "additional_pattern_mapped": true,
+    "matching_shape_min_overlap_60m": 0,
+    "matching_pattern_id": null
+  },
+  {
+    "source_key": "7:5",
+    "source_name": "Centro-Guaycura-Ampliación Guaycura",
+    "canonical_route_id": "tj_tngfacg",
+    "new_family": false,
+    "additional_pattern_mapped": true,
+    "matching_shape_min_overlap_60m": 0,
+    "matching_pattern_id": null
+  },
+  {
+    "source_key": "7:6",
+    "source_name": "Centro-Capistrano",
+    "canonical_route_id": "tj_tngfacc",
+    "new_family": false,
+    "additional_pattern_mapped": true,
+    "matching_shape_min_overlap_60m": 0,
+    "matching_pattern_id": null
+  },
+  {
+    "source_key": "7:7",
+    "source_name": "Centro-Aeropuerto-Otay",
+    "canonical_route_id": "tj_tbatcoa",
+    "new_family": false,
+    "additional_pattern_mapped": true,
+    "matching_shape_min_overlap_60m": 0.844,
+    "matching_pattern_id": "tj_tbatcoa_catalog_pattern"
+  },
+  {
+    "source_key": "7:8",
+    "source_name": "Centro-Buena Vista-Otay",
+    "canonical_route_id": "tj_tbdco20",
+    "new_family": false,
+    "additional_pattern_mapped": true,
+    "matching_shape_min_overlap_60m": 0,
+    "matching_pattern_id": null
+  },
+  {
+    "source_key": "7:9",
+    "source_name": "Otay-Álamos",
+    "canonical_route_id": "tjx_r664_7_9",
+    "new_family": true,
+    "additional_pattern_mapped": true,
+    "matching_shape_min_overlap_60m": 0,
+    "matching_pattern_id": null
+  },
+  {
+    "source_key": "7:10",
+    "source_name": "Centro-Olivos-Colinas",
+    "canonical_route_id": "tjx_r664_7_10",
+    "new_family": true,
+    "additional_pattern_mapped": true,
+    "matching_shape_min_overlap_60m": 0,
+    "matching_pattern_id": null
+  },
+  {
+    "source_key": "7:11",
+    "source_name": "Centro-UABC-Rivera del Bosque",
+    "canonical_route_id": "tj_tbdcrb",
+    "new_family": false,
+    "additional_pattern_mapped": true,
+    "matching_shape_min_overlap_60m": 0.7,
+    "matching_pattern_id": "tj_tbdcrb_catalog_pattern"
+  },
+  {
+    "source_key": "7:29",
+    "source_name": "Centro-UABC-10 de Mayo",
+    "canonical_route_id": "tjx_r664_7_29",
+    "new_family": true,
+    "additional_pattern_mapped": true,
+    "matching_shape_min_overlap_60m": 0,
+    "matching_pattern_id": null
+  },
+  {
+    "source_key": "7:30",
+    "source_name": "Centro-Azteca",
+    "canonical_route_id": "tj_tngfacz",
+    "new_family": false,
+    "additional_pattern_mapped": true,
+    "matching_shape_min_overlap_60m": 0.351,
+    "matching_pattern_id": "tj_tngfacz_catalog_pattern"
+  },
+  {
+    "source_key": "7:36",
+    "source_name": "5y10-Valle Sur-Loma Bonita-Cumbres",
+    "canonical_route_id": "tj_tbv5c",
+    "new_family": false,
+    "additional_pattern_mapped": true,
+    "matching_shape_min_overlap_60m": 0.604,
+    "matching_pattern_id": "tj_tbv5c_catalog_pattern"
+  },
+  {
+    "source_key": "7:37",
+    "source_name": "Centro-Libertad",
+    "canonical_route_id": "tjx_r664_7_37",
+    "new_family": true,
+    "additional_pattern_mapped": true,
+    "matching_shape_min_overlap_60m": 0,
+    "matching_pattern_id": null
+  },
+  {
+    "source_key": "8:0",
+    "source_name": "Tecate-Villa del Campo",
+    "canonical_route_id": "tjx_r664_8_0",
+    "new_family": true,
+    "additional_pattern_mapped": true,
+    "matching_shape_min_overlap_60m": 0,
+    "matching_pattern_id": null
+  },
+  {
+    "source_key": "8:1",
+    "source_name": "Swap Meet XXI-3 de Octubre-Villa Urrieta",
+    "canonical_route_id": "tj_tafbsvu",
+    "new_family": false,
+    "additional_pattern_mapped": false,
+    "matching_shape_min_overlap_60m": 0.941,
+    "matching_pattern_id": "tj_tafbsvu_catalog_pattern"
+  },
+  {
+    "source_key": "8:2",
+    "source_name": "Villa del Campo-La Curva",
+    "canonical_route_id": "tjx_r664_8_2",
+    "new_family": true,
+    "additional_pattern_mapped": true,
+    "matching_shape_min_overlap_60m": 0,
+    "matching_pattern_id": null
+  },
+  {
+    "source_key": "8:3",
+    "source_name": "Ruta Troncal 1 (Ida)",
+    "canonical_route_id": "tj_arbci1",
+    "new_family": false,
+    "additional_pattern_mapped": false,
+    "matching_shape_min_overlap_60m": 0.501,
+    "matching_pattern_id": "tj_arbci1_catalog_pattern"
+  },
+  {
+    "source_key": "8:4",
+    "source_name": "Ruta Natura - Estación Insurgentes",
+    "canonical_route_id": "tjx_r664_8_4",
+    "new_family": true,
+    "additional_pattern_mapped": true,
+    "matching_shape_min_overlap_60m": 0,
+    "matching_pattern_id": null
+  },
+  {
+    "source_key": "8:5",
+    "source_name": "Estación Insurgentes-Garita de Otay",
+    "canonical_route_id": "sitt_a405_unresolved",
+    "new_family": false,
+    "additional_pattern_mapped": false,
+    "matching_shape_min_overlap_60m": 0,
+    "matching_pattern_id": null
+  },
+  {
+    "source_key": "8:6",
+    "source_name": "Estación Insurgentes-Morita",
+    "canonical_route_id": "tjx_r664_8_6",
+    "new_family": true,
+    "additional_pattern_mapped": true,
+    "matching_shape_min_overlap_60m": 0,
+    "matching_pattern_id": null
+  },
+  {
+    "source_key": "8:7",
+    "source_name": "Ruta Granjas Familiares La Esperanza - 5y10",
+    "canonical_route_id": "tjx_r664_8_7",
+    "new_family": true,
+    "additional_pattern_mapped": true,
+    "matching_shape_min_overlap_60m": 0,
+    "matching_pattern_id": null
+  },
+  {
+    "source_key": "8:8",
+    "source_name": "Lomás de San Martín - Villa Urrutia- 3 de Octubre- 5y10",
+    "canonical_route_id": "tjx_r664_8_8",
+    "new_family": true,
+    "additional_pattern_mapped": true,
+    "matching_shape_min_overlap_60m": 0,
+    "matching_pattern_id": null
+  },
+  {
+    "source_key": "8:10",
+    "source_name": "Cimabus",
+    "canonical_route_id": "tjx_r664_8_10",
+    "new_family": true,
+    "additional_pattern_mapped": true,
+    "matching_shape_min_overlap_60m": 0,
+    "matching_pattern_id": null
+  },
+  {
+    "source_key": "8:11",
+    "source_name": "RIDE R1: 5y10- Refugio - UABC Valle de las Palmas",
+    "canonical_route_id": "tjx_r664_8_11",
+    "new_family": true,
+    "additional_pattern_mapped": true,
+    "matching_shape_min_overlap_60m": 0,
+    "matching_pattern_id": null
+  },
+  {
+    "source_key": "8:12",
+    "source_name": "Ruta Violeta #2",
+    "canonical_route_id": "core_violeta_tijuana2",
+    "new_family": false,
+    "additional_pattern_mapped": false,
+    "matching_shape_min_overlap_60m": 0,
+    "matching_pattern_id": null
+  },
+  {
+    "source_key": "8:13",
+    "source_name": "Ruta Violeta #1",
+    "canonical_route_id": "tj_avclp",
+    "new_family": false,
+    "additional_pattern_mapped": false,
+    "matching_shape_min_overlap_60m": 0.886,
+    "matching_pattern_id": "tj_avclp_catalog_pattern"
+  },
+  {
+    "source_key": "8:14",
+    "source_name": "El Hongo R2: Tecate - El Hongo - La Rumorosa",
+    "canonical_route_id": "tec_hongo_3",
+    "new_family": false,
+    "additional_pattern_mapped": true,
+    "matching_shape_min_overlap_60m": 0.465,
+    "matching_pattern_id": "tec_hongo_3_public_map_full_circuit"
+  }
+]

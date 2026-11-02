@@ -1,0 +1,1487 @@
+[
+  {
+    "source_id": "src_pasajero_catalog",
+    "url": "https://www.pasajeroapp.com/rutas",
+    "source_page": "https://www.pasajeroapp.com/rutas",
+    "sha256_at_cutoff": "e795ccb772c69d4aa568f8902c4daf8436a728e2aa2c66f04559dcb341cb9b0d",
+    "cache_filename": "pasajero.html",
+    "rights": "All rights reserved; no license found. Proprietary route shape extraction excluded from distributable data.",
+    "retrieved_at_cutoff": "2026-11-01"
+  },
+  {
+    "source_id": "src_pasajero_acgoc1",
+    "url": "https://www.pasajeroapp.com/rutas/ACGOC1",
+    "source_page": "https://www.pasajeroapp.com/rutas/ACGOC1",
+    "sha256_at_cutoff": "7c987803e26c0a4a932816d46194a1b807dbc8bf7b3a2a25d2123b1b774da43a",
+    "cache_filename": "ACGOC1.html",
+    "rights": "All rights reserved; no reuse license identified. Factual route metadata retained; bulk polylines excluded.",
+    "retrieved_at_cutoff": "2026-11-01"
+  },
+  {
+    "source_id": "src_pasajero_agact",
+    "url": "https://www.pasajeroapp.com/rutas/AGACT",
+    "source_page": "https://www.pasajeroapp.com/rutas/AGACT",
+    "sha256_at_cutoff": "303ce2e2c21e64a35231dc160bcd7f1dc5be162dfbc5fe912b9503ff8a0718ec",
+    "cache_filename": "AGACT.html",
+    "rights": "All rights reserved; no reuse license identified. Factual route metadata retained; bulk polylines excluded.",
+    "retrieved_at_cutoff": "2026-11-01"
+  },
+  {
+    "source_id": "src_pasajero_agactc",
+    "url": "https://www.pasajeroapp.com/rutas/AGACTC",
+    "source_page": "https://www.pasajeroapp.com/rutas/AGACTC",
+    "sha256_at_cutoff": "2e036514ff2cc13e3a804734bc2408337b3c059e8d4f1984a793868a510c05cb",
+    "cache_filename": "AGACTC.html",
+    "rights": "All rights reserved; no reuse license identified. Factual route metadata retained; bulk polylines excluded.",
+    "retrieved_at_cutoff": "2026-11-01"
+  },
+  {
+    "source_id": "src_pasajero_agatae",
+    "url": "https://www.pasajeroapp.com/rutas/AGATAE",
+    "source_page": "https://www.pasajeroapp.com/rutas/AGATAE",
+    "sha256_at_cutoff": "2e515be29b96410de8f0d08e19299060557d6d72be2468e7fd0ee3be93b801aa",
+    "cache_filename": "AGATAE.html",
+    "rights": "All rights reserved; no reuse license identified. Factual route metadata retained; bulk polylines excluded.",
+    "retrieved_at_cutoff": "2026-11-01"
+  },
+  {
+    "source_id": "src_pasajero_anb5ke",
+    "url": "https://www.pasajeroapp.com/rutas/ANB5KE",
+    "source_page": "https://www.pasajeroapp.com/rutas/ANB5KE",
+    "sha256_at_cutoff": "d07d03f62e12f90dc7e580ccfee666a49dce6d2a0da6794cce6c4a862d1d3e3f",
+    "cache_filename": "ANB5KE.html",
+    "rights": "All rights reserved; no reuse license identified. Factual route metadata retained; bulk polylines excluded.",
+    "retrieved_at_cutoff": "2026-11-01"
+  },
+  {
+    "source_id": "src_pasajero_anb5pn",
+    "url": "https://www.pasajeroapp.com/rutas/ANB5PN",
+    "source_page": "https://www.pasajeroapp.com/rutas/ANB5PN",
+    "sha256_at_cutoff": "77dc998fda2f52664d42272bd72bcd49d0df0c3e06dbd7d1e6108fc00c65fb8e",
+    "cache_filename": "ANB5PN.html",
+    "rights": "All rights reserved; no reuse license identified. Factual route metadata retained; bulk polylines excluded.",
+    "retrieved_at_cutoff": "2026-11-01"
+  },
+  {
+    "source_id": "src_pasajero_anb5va",
+    "url": "https://www.pasajeroapp.com/rutas/ANB5VA",
+    "source_page": "https://www.pasajeroapp.com/rutas/ANB5VA",
+    "sha256_at_cutoff": "fbbbefe16db19f69f9f3f534510b522db5560df49977462371e561bc24b3959d",
+    "cache_filename": "ANB5VA.html",
+    "rights": "All rights reserved; no reuse license identified. Factual route metadata retained; bulk polylines excluded.",
+    "retrieved_at_cutoff": "2026-11-01"
+  },
+  {
+    "source_id": "src_pasajero_anclp",
+    "url": "https://www.pasajeroapp.com/rutas/ANCLP",
+    "source_page": "https://www.pasajeroapp.com/rutas/ANCLP",
+    "sha256_at_cutoff": "1efae14c5ee0bb192dae449628894f2cc40eeb83b1595befe274736056367ed0",
+    "cache_filename": "ANCLP.html",
+    "rights": "All rights reserved; no reuse license identified. Factual route metadata retained; bulk polylines excluded.",
+    "retrieved_at_cutoff": "2026-11-01"
+  },
+  {
+    "source_id": "src_pasajero_arbci1",
+    "url": "https://www.pasajeroapp.com/rutas/ARBCI1",
+    "source_page": "https://www.pasajeroapp.com/rutas/ARBCI1",
+    "sha256_at_cutoff": "d4d82953f86dbceb8ea3a00cfc8f0bf222a2ec848c2213a354c9cb5095c7ea4b",
+    "cache_filename": "ARBCI1.html",
+    "rights": "All rights reserved; no reuse license identified. Factual route metadata retained; bulk polylines excluded.",
+    "retrieved_at_cutoff": "2026-11-01"
+  },
+  {
+    "source_id": "src_pasajero_arcbcv",
+    "url": "https://www.pasajeroapp.com/rutas/ARCBCV",
+    "source_page": "https://www.pasajeroapp.com/rutas/ARCBCV",
+    "sha256_at_cutoff": "875b471992f2a9c597f111ace5e3b6fcbde7726f7bb6c2a752924db8636fcaac",
+    "cache_filename": "ARCBCV.html",
+    "rights": "All rights reserved; no reuse license identified. Factual route metadata retained; bulk polylines excluded.",
+    "retrieved_at_cutoff": "2026-11-01"
+  },
+  {
+    "source_id": "src_pasajero_aunn5hx",
+    "url": "https://www.pasajeroapp.com/rutas/AUNN5HX",
+    "source_page": "https://www.pasajeroapp.com/rutas/AUNN5HX",
+    "sha256_at_cutoff": "f834bf1efdaa54685b90f12bdb7a8334b21b2021755253ae42f1486bf0ace2c8",
+    "cache_filename": "AUNN5HX.html",
+    "rights": "All rights reserved; no reuse license identified. Factual route metadata retained; bulk polylines excluded.",
+    "retrieved_at_cutoff": "2026-11-01"
+  },
+  {
+    "source_id": "src_pasajero_avccca",
+    "url": "https://www.pasajeroapp.com/rutas/AVCCCA",
+    "source_page": "https://www.pasajeroapp.com/rutas/AVCCCA",
+    "sha256_at_cutoff": "c874e68973a4adea1fafa5467fde5498a793826bb9c7c8d3d08df92a13b7698b",
+    "cache_filename": "AVCCCA.html",
+    "rights": "All rights reserved; no reuse license identified. Factual route metadata retained; bulk polylines excluded.",
+    "retrieved_at_cutoff": "2026-11-01"
+  },
+  {
+    "source_id": "src_pasajero_avcccb",
+    "url": "https://www.pasajeroapp.com/rutas/AVCCCB",
+    "source_page": "https://www.pasajeroapp.com/rutas/AVCCCB",
+    "sha256_at_cutoff": "6791e7dbdced8c684f248ee7bcc972c9b09639b2a51410d597057f9d13985ad3",
+    "cache_filename": "AVCCCB.html",
+    "rights": "All rights reserved; no reuse license identified. Factual route metadata retained; bulk polylines excluded.",
+    "retrieved_at_cutoff": "2026-11-01"
+  },
+  {
+    "source_id": "src_pasajero_avccmo",
+    "url": "https://www.pasajeroapp.com/rutas/AVCCMO",
+    "source_page": "https://www.pasajeroapp.com/rutas/AVCCMO",
+    "sha256_at_cutoff": "861cedb64bb294ef676c29bd5b0c71eae036021859908d64f6ebdad2d05ef518",
+    "cache_filename": "AVCCMO.html",
+    "rights": "All rights reserved; no reuse license identified. Factual route metadata retained; bulk polylines excluded.",
+    "retrieved_at_cutoff": "2026-11-01"
+  },
+  {
+    "source_id": "src_pasajero_avcit",
+    "url": "https://www.pasajeroapp.com/rutas/AVCIT",
+    "source_page": "https://www.pasajeroapp.com/rutas/AVCIT",
+    "sha256_at_cutoff": "9d7a1ee65d451a82162f862f42f3d3f2dbcabd74c26bf10e89e013a040cc3c11",
+    "cache_filename": "AVCIT.html",
+    "rights": "All rights reserved; no reuse license identified. Factual route metadata retained; bulk polylines excluded.",
+    "retrieved_at_cutoff": "2026-11-01"
+  },
+  {
+    "source_id": "src_pasajero_avclp",
+    "url": "https://www.pasajeroapp.com/rutas/AVCLP",
+    "source_page": "https://www.pasajeroapp.com/rutas/AVCLP",
+    "sha256_at_cutoff": "afb4a374102c120c791d99e0f874c6ee4c581878da93b8f482323c4346509ee9",
+    "cache_filename": "AVCLP.html",
+    "rights": "All rights reserved; no reuse license identified. Factual route metadata retained; bulk polylines excluded.",
+    "retrieved_at_cutoff": "2026-11-01"
+  },
+  {
+    "source_id": "src_pasajero_avcna",
+    "url": "https://www.pasajeroapp.com/rutas/AVCNA",
+    "source_page": "https://www.pasajeroapp.com/rutas/AVCNA",
+    "sha256_at_cutoff": "f09d6dff457014b907a4d4e2d487fd43e85968c6d7d901227002e6606d02813a",
+    "cache_filename": "AVCNA.html",
+    "rights": "All rights reserved; no reuse license identified. Factual route metadata retained; bulk polylines excluded.",
+    "retrieved_at_cutoff": "2026-11-01"
+  },
+  {
+    "source_id": "src_pasajero_avlit",
+    "url": "https://www.pasajeroapp.com/rutas/AVLIT",
+    "source_page": "https://www.pasajeroapp.com/rutas/AVLIT",
+    "sha256_at_cutoff": "4c74ad1ef44c1c7ef988b5ec435fdaf2bbfd3383cf9b40e561437471256e9451",
+    "cache_filename": "AVLIT.html",
+    "rights": "All rights reserved; no reuse license identified. Factual route metadata retained; bulk polylines excluded.",
+    "retrieved_at_cutoff": "2026-11-01"
+  },
+  {
+    "source_id": "src_pasajero_cbfachl",
+    "url": "https://www.pasajeroapp.com/rutas/CBFACHL",
+    "source_page": "https://www.pasajeroapp.com/rutas/CBFACHL",
+    "sha256_at_cutoff": "595c590814068556c0183e5bf330fe62b9a27973b51e52fa8c1709c6d4b55f62",
+    "cache_filename": "CBFACHL.html",
+    "rights": "All rights reserved; no reuse license identified. Factual route metadata retained; bulk polylines excluded.",
+    "retrieved_at_cutoff": "2026-11-01"
+  },
+  {
+    "source_id": "src_pasajero_ccr5al",
+    "url": "https://www.pasajeroapp.com/rutas/CCR5AL",
+    "source_page": "https://www.pasajeroapp.com/rutas/CCR5AL",
+    "sha256_at_cutoff": "019ef628612da504740967cf9a73ff738f1a1cb1365a124108fd3e77836dc5fc",
+    "cache_filename": "CCR5AL.html",
+    "rights": "All rights reserved; no reuse license identified. Factual route metadata retained; bulk polylines excluded.",
+    "retrieved_at_cutoff": "2026-11-01"
+  },
+  {
+    "source_id": "src_pasajero_ccr5an",
+    "url": "https://www.pasajeroapp.com/rutas/CCR5AN",
+    "source_page": "https://www.pasajeroapp.com/rutas/CCR5AN",
+    "sha256_at_cutoff": "4f7769005424c4b644119cb07bdf932980bc63479c22376bf3e13b058a5a4018",
+    "cache_filename": "CCR5AN.html",
+    "rights": "All rights reserved; no reuse license identified. Factual route metadata retained; bulk polylines excluded.",
+    "retrieved_at_cutoff": "2026-11-01"
+  },
+  {
+    "source_id": "src_pasajero_ccr5c1",
+    "url": "https://www.pasajeroapp.com/rutas/CCR5C1",
+    "source_page": "https://www.pasajeroapp.com/rutas/CCR5C1",
+    "sha256_at_cutoff": "7b721fed5a64b05f3411d17a204c8eace71c39e1a54040eacaf58eef5946b6dc",
+    "cache_filename": "CCR5C1.html",
+    "rights": "All rights reserved; no reuse license identified. Factual route metadata retained; bulk polylines excluded.",
+    "retrieved_at_cutoff": "2026-11-01"
+  },
+  {
+    "source_id": "src_pasajero_ccr5cc",
+    "url": "https://www.pasajeroapp.com/rutas/CCR5CC",
+    "source_page": "https://www.pasajeroapp.com/rutas/CCR5CC",
+    "sha256_at_cutoff": "20dac1cebe0ae60cb93d7daa53fa7ce141059fe4b56b0355da7b0a4971645235",
+    "cache_filename": "CCR5CC.html",
+    "rights": "All rights reserved; no reuse license identified. Factual route metadata retained; bulk polylines excluded.",
+    "retrieved_at_cutoff": "2026-11-01"
+  },
+  {
+    "source_id": "src_pasajero_ccr5el",
+    "url": "https://www.pasajeroapp.com/rutas/CCR5EL",
+    "source_page": "https://www.pasajeroapp.com/rutas/CCR5EL",
+    "sha256_at_cutoff": "aedde1835c0229d4ea2070c396ed38987e5221335cf5edf603f679aad8d77000",
+    "cache_filename": "CCR5EL.html",
+    "rights": "All rights reserved; no reuse license identified. Factual route metadata retained; bulk polylines excluded.",
+    "retrieved_at_cutoff": "2026-11-01"
+  },
+  {
+    "source_id": "src_pasajero_ccr5om",
+    "url": "https://www.pasajeroapp.com/rutas/CCR5OM",
+    "source_page": "https://www.pasajeroapp.com/rutas/CCR5OM",
+    "sha256_at_cutoff": "d628939157693e4a7b23d21415824b5c7cdb6b039655a0aba8b5264097ec5277",
+    "cache_filename": "CCR5OM.html",
+    "rights": "All rights reserved; no reuse license identified. Factual route metadata retained; bulk polylines excluded.",
+    "retrieved_at_cutoff": "2026-11-01"
+  },
+  {
+    "source_id": "src_pasajero_ccr5pa",
+    "url": "https://www.pasajeroapp.com/rutas/CCR5PA",
+    "source_page": "https://www.pasajeroapp.com/rutas/CCR5PA",
+    "sha256_at_cutoff": "b9987f89aae13f5a2c9580e92c822b684d46e42f289266eaa9f58936cf6c31fc",
+    "cache_filename": "CCR5PA.html",
+    "rights": "All rights reserved; no reuse license identified. Factual route metadata retained; bulk polylines excluded.",
+    "retrieved_at_cutoff": "2026-11-01"
+  },
+  {
+    "source_id": "src_pasajero_ccr5sf",
+    "url": "https://www.pasajeroapp.com/rutas/CCR5SF",
+    "source_page": "https://www.pasajeroapp.com/rutas/CCR5SF",
+    "sha256_at_cutoff": "055fe02f3868bfadc14a5be0b7a25b6e311670663775a3702151673ff317e427",
+    "cache_filename": "CCR5SF.html",
+    "rights": "All rights reserved; no reuse license identified. Factual route metadata retained; bulk polylines excluded.",
+    "retrieved_at_cutoff": "2026-11-01"
+  },
+  {
+    "source_id": "src_pasajero_ccr5tv",
+    "url": "https://www.pasajeroapp.com/rutas/CCR5TV",
+    "source_page": "https://www.pasajeroapp.com/rutas/CCR5TV",
+    "sha256_at_cutoff": "0da5bf5de7b4ad08664f5cebd1afd2ceed6aea60399f2da1bc5239ae72d4c3bd",
+    "cache_filename": "CCR5TV.html",
+    "rights": "All rights reserved; no reuse license identified. Factual route metadata retained; bulk polylines excluded.",
+    "retrieved_at_cutoff": "2026-11-01"
+  },
+  {
+    "source_id": "src_pasajero_ccr5vb",
+    "url": "https://www.pasajeroapp.com/rutas/CCR5VB",
+    "source_page": "https://www.pasajeroapp.com/rutas/CCR5VB",
+    "sha256_at_cutoff": "2aebe52d1b90625e6ec31f2cdc63cc2f62f3d66e1391b43201f11dbb3d2b2ba0",
+    "cache_filename": "CCR5VB.html",
+    "rights": "All rights reserved; no reuse license identified. Factual route metadata retained; bulk polylines excluded.",
+    "retrieved_at_cutoff": "2026-11-01"
+  },
+  {
+    "source_id": "src_pasajero_ccr5vv",
+    "url": "https://www.pasajeroapp.com/rutas/CCR5VV",
+    "source_page": "https://www.pasajeroapp.com/rutas/CCR5VV",
+    "sha256_at_cutoff": "408a5fb56e480fd39e409d4e3c9b38cbfea9578934ebf8809d0dcbe3100ab6a3",
+    "cache_filename": "CCR5VV.html",
+    "rights": "All rights reserved; no reuse license identified. Factual route metadata retained; bulk polylines excluded.",
+    "retrieved_at_cutoff": "2026-11-01"
+  },
+  {
+    "source_id": "src_pasajero_ccrcpr",
+    "url": "https://www.pasajeroapp.com/rutas/CCRCPR",
+    "source_page": "https://www.pasajeroapp.com/rutas/CCRCPR",
+    "sha256_at_cutoff": "e8aed81c60311a9ba767df9869c6653a418722bdb11047a8dd28b9a30e594e0d",
+    "cache_filename": "CCRCPR.html",
+    "rights": "All rights reserved; no reuse license identified. Factual route metadata retained; bulk polylines excluded.",
+    "retrieved_at_cutoff": "2026-11-01"
+  },
+  {
+    "source_id": "src_pasajero_ccroan",
+    "url": "https://www.pasajeroapp.com/rutas/CCROAN",
+    "source_page": "https://www.pasajeroapp.com/rutas/CCROAN",
+    "sha256_at_cutoff": "54e233c67dc7617bcc54dc33674f93e1f73f1c96d2382be3729fa6fe358809ae",
+    "cache_filename": "CCROAN.html",
+    "rights": "All rights reserved; no reuse license identified. Factual route metadata retained; bulk polylines excluded.",
+    "retrieved_at_cutoff": "2026-11-01"
+  },
+  {
+    "source_id": "src_pasajero_ccrovv",
+    "url": "https://www.pasajeroapp.com/rutas/CCROVV",
+    "source_page": "https://www.pasajeroapp.com/rutas/CCROVV",
+    "sha256_at_cutoff": "f6040b04fa249cdd67eb6ee8e8dcaa7b5e8595d8ccb0571192cfecb251d1d76b",
+    "cache_filename": "CCROVV.html",
+    "rights": "All rights reserved; no reuse license identified. Factual route metadata retained; bulk polylines excluded.",
+    "retrieved_at_cutoff": "2026-11-01"
+  },
+  {
+    "source_id": "src_pasajero_taacni1",
+    "url": "https://www.pasajeroapp.com/rutas/TAACNI1",
+    "source_page": "https://www.pasajeroapp.com/rutas/TAACNI1",
+    "sha256_at_cutoff": "72181a6e92f14c4a23f35c626f3a28bad8557679ae4ee30256fe2635fb02353d",
+    "cache_filename": "TAACNI1.html",
+    "rights": "All rights reserved; no reuse license identified. Factual route metadata retained; bulk polylines excluded.",
+    "retrieved_at_cutoff": "2026-11-01"
+  },
+  {
+    "source_id": "src_pasajero_taacni2",
+    "url": "https://www.pasajeroapp.com/rutas/TAACNI2",
+    "source_page": "https://www.pasajeroapp.com/rutas/TAACNI2",
+    "sha256_at_cutoff": "ce8089edbd45cab157eb30470d7e87744dabe9f3a85b57ff3e2158efb09e8705",
+    "cache_filename": "TAACNI2.html",
+    "rights": "All rights reserved; no reuse license identified. Factual route metadata retained; bulk polylines excluded.",
+    "retrieved_at_cutoff": "2026-11-01"
+  },
+  {
+    "source_id": "src_pasajero_tabfr5l",
+    "url": "https://www.pasajeroapp.com/rutas/TABFR5L",
+    "source_page": "https://www.pasajeroapp.com/rutas/TABFR5L",
+    "sha256_at_cutoff": "db6f2cda8eef775323f972fdc653db6250f2079bd1ce92e4146c74966534afe9",
+    "cache_filename": "TABFR5L.html",
+    "rights": "All rights reserved; no reuse license identified. Factual route metadata retained; bulk polylines excluded.",
+    "retrieved_at_cutoff": "2026-11-01"
+  },
+  {
+    "source_id": "src_pasajero_tafbsvu",
+    "url": "https://www.pasajeroapp.com/rutas/TAFBSVU",
+    "source_page": "https://www.pasajeroapp.com/rutas/TAFBSVU",
+    "sha256_at_cutoff": "d3b5db2e144a6f1ea92ff60eb712c3a482c645f9286fea02c7eea4c24b159fa8",
+    "cache_filename": "TAFBSVU.html",
+    "rights": "All rights reserved; no reuse license identified. Factual route metadata retained; bulk polylines excluded.",
+    "retrieved_at_cutoff": "2026-11-01"
+  },
+  {
+    "source_id": "src_pasajero_tanra5o",
+    "url": "https://www.pasajeroapp.com/rutas/TANRA5O",
+    "source_page": "https://www.pasajeroapp.com/rutas/TANRA5O",
+    "sha256_at_cutoff": "05da03220ff060f46b6a7b4dba7592d9bad26fc5dda6d69ee7837e7cb0097f46",
+    "cache_filename": "TANRA5O.html",
+    "rights": "All rights reserved; no reuse license identified. Factual route metadata retained; bulk polylines excluded.",
+    "retrieved_at_cutoff": "2026-11-01"
+  },
+  {
+    "source_id": "src_pasajero_tanra5s",
+    "url": "https://www.pasajeroapp.com/rutas/TANRA5S",
+    "source_page": "https://www.pasajeroapp.com/rutas/TANRA5S",
+    "sha256_at_cutoff": "058541193e54d74bd6564319406beee649b4c057ac7b47a09e0ff0a6f94cdc03",
+    "cache_filename": "TANRA5S.html",
+    "rights": "All rights reserved; no reuse license identified. Factual route metadata retained; bulk polylines excluded.",
+    "retrieved_at_cutoff": "2026-11-01"
+  },
+  {
+    "source_id": "src_pasajero_tanraor",
+    "url": "https://www.pasajeroapp.com/rutas/TANRAOR",
+    "source_page": "https://www.pasajeroapp.com/rutas/TANRAOR",
+    "sha256_at_cutoff": "d64f5f99cf5b6c9aa43631c907834fc20c49eea91231a2b194751a8bb50700c4",
+    "cache_filename": "TANRAOR.html",
+    "rights": "All rights reserved; no reuse license identified. Factual route metadata retained; bulk polylines excluded.",
+    "retrieved_at_cutoff": "2026-11-01"
+  },
+  {
+    "source_id": "src_pasajero_tba7so",
+    "url": "https://www.pasajeroapp.com/rutas/TBA7SO",
+    "source_page": "https://www.pasajeroapp.com/rutas/TBA7SO",
+    "sha256_at_cutoff": "08c453081b2e5847280c13140ab1056ef0802c8da6492ff638918a3a5f75e9c2",
+    "cache_filename": "TBA7SO.html",
+    "rights": "All rights reserved; no reuse license identified. Factual route metadata retained; bulk polylines excluded.",
+    "retrieved_at_cutoff": "2026-11-01"
+  },
+  {
+    "source_id": "src_pasajero_tbac10",
+    "url": "https://www.pasajeroapp.com/rutas/TBAC10",
+    "source_page": "https://www.pasajeroapp.com/rutas/TBAC10",
+    "sha256_at_cutoff": "ccac010eb1a9150e47bccf5278bd2748c12f686cbdef5a17930dcc0f830b2492",
+    "cache_filename": "TBAC10.html",
+    "rights": "All rights reserved; no reuse license identified. Factual route metadata retained; bulk polylines excluded.",
+    "retrieved_at_cutoff": "2026-11-01"
+  },
+  {
+    "source_id": "src_pasajero_tbacke",
+    "url": "https://www.pasajeroapp.com/rutas/TBACKE",
+    "source_page": "https://www.pasajeroapp.com/rutas/TBACKE",
+    "sha256_at_cutoff": "33a12439d55ddcea91e24d4fea6815fd383bda2cd8f647cd1290b57cb0cf5ff9",
+    "cache_filename": "TBACKE.html",
+    "rights": "All rights reserved; no reuse license identified. Factual route metadata retained; bulk polylines excluded.",
+    "retrieved_at_cutoff": "2026-11-01"
+  },
+  {
+    "source_id": "src_pasajero_tbaclc",
+    "url": "https://www.pasajeroapp.com/rutas/TBACLC",
+    "source_page": "https://www.pasajeroapp.com/rutas/TBACLC",
+    "sha256_at_cutoff": "82894bfb8bb253b8469ea3c22dc518d481798b763a504051c05c1521269c562d",
+    "cache_filename": "TBACLC.html",
+    "rights": "All rights reserved; no reuse license identified. Factual route metadata retained; bulk polylines excluded.",
+    "retrieved_at_cutoff": "2026-11-01"
+  },
+  {
+    "source_id": "src_pasajero_tbacna",
+    "url": "https://www.pasajeroapp.com/rutas/TBACNA",
+    "source_page": "https://www.pasajeroapp.com/rutas/TBACNA",
+    "sha256_at_cutoff": "cbfddb746453d44b2daba0130961047a0c5237ad98dae42c07495b15a208da61",
+    "cache_filename": "TBACNA.html",
+    "rights": "All rights reserved; no reuse license identified. Factual route metadata retained; bulk polylines excluded.",
+    "retrieved_at_cutoff": "2026-11-01"
+  },
+  {
+    "source_id": "src_pasajero_tbacni",
+    "url": "https://www.pasajeroapp.com/rutas/TBACNI",
+    "source_page": "https://www.pasajeroapp.com/rutas/TBACNI",
+    "sha256_at_cutoff": "245369f422f6ce33883cbfe72b82928d5dc602da1f497c53dcff316e1356e326",
+    "cache_filename": "TBACNI.html",
+    "rights": "All rights reserved; no reuse license identified. Factual route metadata retained; bulk polylines excluded.",
+    "retrieved_at_cutoff": "2026-11-01"
+  },
+  {
+    "source_id": "src_pasajero_tbacnm",
+    "url": "https://www.pasajeroapp.com/rutas/TBACNM",
+    "source_page": "https://www.pasajeroapp.com/rutas/TBACNM",
+    "sha256_at_cutoff": "b10ac4f27beeb334e299f8d8dc7fc83a16bc5f0e5f9b4a2eb853be844e9b6deb",
+    "cache_filename": "TBACNM.html",
+    "rights": "All rights reserved; no reuse license identified. Factual route metadata retained; bulk polylines excluded.",
+    "retrieved_at_cutoff": "2026-11-01"
+  },
+  {
+    "source_id": "src_pasajero_tbacom",
+    "url": "https://www.pasajeroapp.com/rutas/TBACOM",
+    "source_page": "https://www.pasajeroapp.com/rutas/TBACOM",
+    "sha256_at_cutoff": "97cba6d5b0a2f7756dc2ad6695041956b6f8a26cc22a11a2d1037503b44ecca9",
+    "cache_filename": "TBACOM.html",
+    "rights": "All rights reserved; no reuse license identified. Factual route metadata retained; bulk polylines excluded.",
+    "retrieved_at_cutoff": "2026-11-01"
+  },
+  {
+    "source_id": "src_pasajero_tbacpl",
+    "url": "https://www.pasajeroapp.com/rutas/TBACPL",
+    "source_page": "https://www.pasajeroapp.com/rutas/TBACPL",
+    "sha256_at_cutoff": "bafd7b8c6cfc91e52d45b17c4a8e0d1d4d0cf01a5db6c8a6420e7019a7db6f9b",
+    "cache_filename": "TBACPL.html",
+    "rights": "All rights reserved; no reuse license identified. Factual route metadata retained; bulk polylines excluded.",
+    "retrieved_at_cutoff": "2026-11-01"
+  },
+  {
+    "source_id": "src_pasajero_tbacr1",
+    "url": "https://www.pasajeroapp.com/rutas/TBACR1",
+    "source_page": "https://www.pasajeroapp.com/rutas/TBACR1",
+    "sha256_at_cutoff": "0dff407c7d7c2c6327f6452017b31b0b8524adb89a01a0de1df712536c20dbdb",
+    "cache_filename": "TBACR1.html",
+    "rights": "All rights reserved; no reuse license identified. Factual route metadata retained; bulk polylines excluded.",
+    "retrieved_at_cutoff": "2026-11-01"
+  },
+  {
+    "source_id": "src_pasajero_tbacre",
+    "url": "https://www.pasajeroapp.com/rutas/TBACRE",
+    "source_page": "https://www.pasajeroapp.com/rutas/TBACRE",
+    "sha256_at_cutoff": "aaa1ed8dc8afea017d6dd221f6777beed4c53d135eb58e526590a171137e86f6",
+    "cache_filename": "TBACRE.html",
+    "rights": "All rights reserved; no reuse license identified. Factual route metadata retained; bulk polylines excluded.",
+    "retrieved_at_cutoff": "2026-11-01"
+  },
+  {
+    "source_id": "src_pasajero_tbacsl",
+    "url": "https://www.pasajeroapp.com/rutas/TBACSL",
+    "source_page": "https://www.pasajeroapp.com/rutas/TBACSL",
+    "sha256_at_cutoff": "829ef9c298100709ae7b10dd3a9154608cd215dc83421441bba11f040635d514",
+    "cache_filename": "TBACSL.html",
+    "rights": "All rights reserved; no reuse license identified. Factual route metadata retained; bulk polylines excluded.",
+    "retrieved_at_cutoff": "2026-11-01"
+  },
+  {
+    "source_id": "src_pasajero_tbaomi",
+    "url": "https://www.pasajeroapp.com/rutas/TBAOMI",
+    "source_page": "https://www.pasajeroapp.com/rutas/TBAOMI",
+    "sha256_at_cutoff": "743398220644dfb1552d357650e069f99d04b2f1df679aee4eee08a0e5a3f214",
+    "cache_filename": "TBAOMI.html",
+    "rights": "All rights reserved; no reuse license identified. Factual route metadata retained; bulk polylines excluded.",
+    "retrieved_at_cutoff": "2026-11-01"
+  },
+  {
+    "source_id": "src_pasajero_tbapin",
+    "url": "https://www.pasajeroapp.com/rutas/TBAPIN",
+    "source_page": "https://www.pasajeroapp.com/rutas/TBAPIN",
+    "sha256_at_cutoff": "7dfdf3d67af8a8abda2edfd3b596317d18fec200401f69a28606edf2e2deca5e",
+    "cache_filename": "TBAPIN.html",
+    "rights": "All rights reserved; no reuse license identified. Factual route metadata retained; bulk polylines excluded.",
+    "retrieved_at_cutoff": "2026-11-01"
+  },
+  {
+    "source_id": "src_pasajero_tbapsf2",
+    "url": "https://www.pasajeroapp.com/rutas/TBAPSF2",
+    "source_page": "https://www.pasajeroapp.com/rutas/TBAPSF2",
+    "sha256_at_cutoff": "9a778d9adfb8733c46315159e0c24e7c45defac91a985c191ec394c5c8971476",
+    "cache_filename": "TBAPSF2.html",
+    "rights": "All rights reserved; no reuse license identified. Factual route metadata retained; bulk polylines excluded.",
+    "retrieved_at_cutoff": "2026-11-01"
+  },
+  {
+    "source_id": "src_pasajero_tbatc70",
+    "url": "https://www.pasajeroapp.com/rutas/TBATC70",
+    "source_page": "https://www.pasajeroapp.com/rutas/TBATC70",
+    "sha256_at_cutoff": "98a71404fdda986a92a558af05acebe11c813c1706fa060373f2179ca1d57d21",
+    "cache_filename": "TBATC70.html",
+    "rights": "All rights reserved; no reuse license identified. Factual route metadata retained; bulk polylines excluded.",
+    "retrieved_at_cutoff": "2026-11-01"
+  },
+  {
+    "source_id": "src_pasajero_tbatcal",
+    "url": "https://www.pasajeroapp.com/rutas/TBATCAL",
+    "source_page": "https://www.pasajeroapp.com/rutas/TBATCAL",
+    "sha256_at_cutoff": "44309f96151c2bfe044d3bc206c6be3b3bfcb64b16e3418ff7f007e44d863db1",
+    "cache_filename": "TBATCAL.html",
+    "rights": "All rights reserved; no reuse license identified. Factual route metadata retained; bulk polylines excluded.",
+    "retrieved_at_cutoff": "2026-11-01"
+  },
+  {
+    "source_id": "src_pasajero_tbatcin",
+    "url": "https://www.pasajeroapp.com/rutas/TBATCIN",
+    "source_page": "https://www.pasajeroapp.com/rutas/TBATCIN",
+    "sha256_at_cutoff": "3d989e459502d5542bc0aafa047ff0bbfaf8d2053d54ee735c89c3567bccd64b",
+    "cache_filename": "TBATCIN.html",
+    "rights": "All rights reserved; no reuse license identified. Factual route metadata retained; bulk polylines excluded.",
+    "retrieved_at_cutoff": "2026-11-01"
+  },
+  {
+    "source_id": "src_pasajero_tbatcoa",
+    "url": "https://www.pasajeroapp.com/rutas/TBATCOA",
+    "source_page": "https://www.pasajeroapp.com/rutas/TBATCOA",
+    "sha256_at_cutoff": "0cf5845d163f45c0b08b6f19a134bc385efb69eeff260d2dc1502a9980d1821c",
+    "cache_filename": "TBATCOA.html",
+    "rights": "All rights reserved; no reuse license identified. Factual route metadata retained; bulk polylines excluded.",
+    "retrieved_at_cutoff": "2026-11-01"
+  },
+  {
+    "source_id": "src_pasajero_tbbcl",
+    "url": "https://www.pasajeroapp.com/rutas/TBBCL",
+    "source_page": "https://www.pasajeroapp.com/rutas/TBBCL",
+    "sha256_at_cutoff": "73859ef3d9702c048ca12cb56517cd9365e803a9921af365cef90bd0c0198589",
+    "cache_filename": "TBBCL.html",
+    "rights": "All rights reserved; no reuse license identified. Factual route metadata retained; bulk polylines excluded.",
+    "retrieved_at_cutoff": "2026-11-01"
+  },
+  {
+    "source_id": "src_pasajero_tbd5ma",
+    "url": "https://www.pasajeroapp.com/rutas/TBD5MA",
+    "source_page": "https://www.pasajeroapp.com/rutas/TBD5MA",
+    "sha256_at_cutoff": "a2bfe817eef2b2733d882b649a7bf6d3ca1ffd35f5443cf19ecaaa93d9542bcd",
+    "cache_filename": "TBD5MA.html",
+    "rights": "All rights reserved; no reuse license identified. Factual route metadata retained; bulk polylines excluded.",
+    "retrieved_at_cutoff": "2026-11-01"
+  },
+  {
+    "source_id": "src_pasajero_tbd5na",
+    "url": "https://www.pasajeroapp.com/rutas/TBD5NA",
+    "source_page": "https://www.pasajeroapp.com/rutas/TBD5NA",
+    "sha256_at_cutoff": "e98a222a567d83a36e02793057e1d126c25b5c6b6792cdb21ca972804e8abb87",
+    "cache_filename": "TBD5NA.html",
+    "rights": "All rights reserved; no reuse license identified. Factual route metadata retained; bulk polylines excluded.",
+    "retrieved_at_cutoff": "2026-11-01"
+  },
+  {
+    "source_id": "src_pasajero_tbd5o1",
+    "url": "https://www.pasajeroapp.com/rutas/TBD5O1",
+    "source_page": "https://www.pasajeroapp.com/rutas/TBD5O1",
+    "sha256_at_cutoff": "e0cea1cb45e3f4def91683db0c87e57983dc18375f2c5ba97c1aa781187c9dc4",
+    "cache_filename": "TBD5O1.html",
+    "rights": "All rights reserved; no reuse license identified. Factual route metadata retained; bulk polylines excluded.",
+    "retrieved_at_cutoff": "2026-11-01"
+  },
+  {
+    "source_id": "src_pasajero_tbd5o2",
+    "url": "https://www.pasajeroapp.com/rutas/TBD5O2",
+    "source_page": "https://www.pasajeroapp.com/rutas/TBD5O2",
+    "sha256_at_cutoff": "968b90c98e767e64949ba58cc6b636f30db0baca8c7b9ce8246e9a525c0484d5",
+    "cache_filename": "TBD5O2.html",
+    "rights": "All rights reserved; no reuse license identified. Factual route metadata retained; bulk polylines excluded.",
+    "retrieved_at_cutoff": "2026-11-01"
+  },
+  {
+    "source_id": "src_pasajero_tbd5oo",
+    "url": "https://www.pasajeroapp.com/rutas/TBD5OO",
+    "source_page": "https://www.pasajeroapp.com/rutas/TBD5OO",
+    "sha256_at_cutoff": "5047d9f57142f0e808566b54449f2ba23b9dbf87597bc14862713a7b668201ae",
+    "cache_filename": "TBD5OO.html",
+    "rights": "All rights reserved; no reuse license identified. Factual route metadata retained; bulk polylines excluded.",
+    "retrieved_at_cutoff": "2026-11-01"
+  },
+  {
+    "source_id": "src_pasajero_tbdco20",
+    "url": "https://www.pasajeroapp.com/rutas/TBDCO20",
+    "source_page": "https://www.pasajeroapp.com/rutas/TBDCO20",
+    "sha256_at_cutoff": "bc3849e03cb845a419c7f271a1035ada228565a66206d5f6d829f8bdee118893",
+    "cache_filename": "TBDCO20.html",
+    "rights": "All rights reserved; no reuse license identified. Factual route metadata retained; bulk polylines excluded.",
+    "retrieved_at_cutoff": "2026-11-01"
+  },
+  {
+    "source_id": "src_pasajero_tbdcop",
+    "url": "https://www.pasajeroapp.com/rutas/TBDCOP",
+    "source_page": "https://www.pasajeroapp.com/rutas/TBDCOP",
+    "sha256_at_cutoff": "0d28135ca40fd27e62dd50c2b7a90413b251b4655b6a4fc5c828e3802fd9a0bc",
+    "cache_filename": "TBDCOP.html",
+    "rights": "All rights reserved; no reuse license identified. Factual route metadata retained; bulk polylines excluded.",
+    "retrieved_at_cutoff": "2026-11-01"
+  },
+  {
+    "source_id": "src_pasajero_tbdcrb",
+    "url": "https://www.pasajeroapp.com/rutas/TBDCRB",
+    "source_page": "https://www.pasajeroapp.com/rutas/TBDCRB",
+    "sha256_at_cutoff": "2582e0a86ceffcf65f2faf5c6edab15e53d0724d463445b3ad350254ddbcd757",
+    "cache_filename": "TBDCRB.html",
+    "rights": "All rights reserved; no reuse license identified. Factual route metadata retained; bulk polylines excluded.",
+    "retrieved_at_cutoff": "2026-11-01"
+  },
+  {
+    "source_id": "src_pasajero_tbdncal",
+    "url": "https://www.pasajeroapp.com/rutas/TBDNCAL",
+    "source_page": "https://www.pasajeroapp.com/rutas/TBDNCAL",
+    "sha256_at_cutoff": "a24060ff72ebba4a7ca17521e330983c3f3f2a52c5a6aad3ef9138b3edfa7add",
+    "cache_filename": "TBDNCAL.html",
+    "rights": "All rights reserved; no reuse license identified. Factual route metadata retained; bulk polylines excluded.",
+    "retrieved_at_cutoff": "2026-11-01"
+  },
+  {
+    "source_id": "src_pasajero_tbdncan",
+    "url": "https://www.pasajeroapp.com/rutas/TBDNCAN",
+    "source_page": "https://www.pasajeroapp.com/rutas/TBDNCAN",
+    "sha256_at_cutoff": "987cfe0295a65001db0239eab2b6318809ff50759c1de8404b0f49bca63eeea2",
+    "cache_filename": "TBDNCAN.html",
+    "rights": "All rights reserved; no reuse license identified. Factual route metadata retained; bulk polylines excluded.",
+    "retrieved_at_cutoff": "2026-11-01"
+  },
+  {
+    "source_id": "src_pasajero_tbdncat",
+    "url": "https://www.pasajeroapp.com/rutas/TBDNCAT",
+    "source_page": "https://www.pasajeroapp.com/rutas/TBDNCAT",
+    "sha256_at_cutoff": "980f43453bb8529e66cda1d32e76e14dcaf5dd5fd0bd72f15620b96c21a241cc",
+    "cache_filename": "TBDNCAT.html",
+    "rights": "All rights reserved; no reuse license identified. Factual route metadata retained; bulk polylines excluded.",
+    "retrieved_at_cutoff": "2026-11-01"
+  },
+  {
+    "source_id": "src_pasajero_tbdncav",
+    "url": "https://www.pasajeroapp.com/rutas/TBDNCAV",
+    "source_page": "https://www.pasajeroapp.com/rutas/TBDNCAV",
+    "sha256_at_cutoff": "18b0221aa7c1674110e691622597ab0a3612b838b568a86763d3c1124c23557a",
+    "cache_filename": "TBDNCAV.html",
+    "rights": "All rights reserved; no reuse license identified. Factual route metadata retained; bulk polylines excluded.",
+    "retrieved_at_cutoff": "2026-11-01"
+  },
+  {
+    "source_id": "src_pasajero_tbdnced",
+    "url": "https://www.pasajeroapp.com/rutas/TBDNCED",
+    "source_page": "https://www.pasajeroapp.com/rutas/TBDNCED",
+    "sha256_at_cutoff": "ae62c6b26a896bf9ab371588a94df568683f3496e71ce6f8644dd23f1c864ca5",
+    "cache_filename": "TBDNCED.html",
+    "rights": "All rights reserved; no reuse license identified. Factual route metadata retained; bulk polylines excluded.",
+    "retrieved_at_cutoff": "2026-11-01"
+  },
+  {
+    "source_id": "src_pasajero_tbdncel",
+    "url": "https://www.pasajeroapp.com/rutas/TBDNCEL",
+    "source_page": "https://www.pasajeroapp.com/rutas/TBDNCEL",
+    "sha256_at_cutoff": "60718373f4ee36759bed8aafe3f8dddfdae0f90b14de99e57c7df2a671ab7c3e",
+    "cache_filename": "TBDNCEL.html",
+    "rights": "All rights reserved; no reuse license identified. Factual route metadata retained; bulk polylines excluded.",
+    "retrieved_at_cutoff": "2026-11-01"
+  },
+  {
+    "source_id": "src_pasajero_tbdncen",
+    "url": "https://www.pasajeroapp.com/rutas/TBDNCEN",
+    "source_page": "https://www.pasajeroapp.com/rutas/TBDNCEN",
+    "sha256_at_cutoff": "368d81681a1f437533d0276aa9fa2736cd59d68488ace0a92bd5f4a85256a726",
+    "cache_filename": "TBDNCEN.html",
+    "rights": "All rights reserved; no reuse license identified. Factual route metadata retained; bulk polylines excluded.",
+    "retrieved_at_cutoff": "2026-11-01"
+  },
+  {
+    "source_id": "src_pasajero_tbdncet",
+    "url": "https://www.pasajeroapp.com/rutas/TBDNCET",
+    "source_page": "https://www.pasajeroapp.com/rutas/TBDNCET",
+    "sha256_at_cutoff": "3048f0eafad7dc034d757e57fad1e28084d2bc560f0e9903c14a24cd80834639",
+    "cache_filename": "TBDNCET.html",
+    "rights": "All rights reserved; no reuse license identified. Factual route metadata retained; bulk polylines excluded.",
+    "retrieved_at_cutoff": "2026-11-01"
+  },
+  {
+    "source_id": "src_pasajero_tbdncev",
+    "url": "https://www.pasajeroapp.com/rutas/TBDNCEV",
+    "source_page": "https://www.pasajeroapp.com/rutas/TBDNCEV",
+    "sha256_at_cutoff": "095cadabeeaa673366a0709760da5fe37994ec1041bb125e36d58477d6a3ba3a",
+    "cache_filename": "TBDNCEV.html",
+    "rights": "All rights reserved; no reuse license identified. Factual route metadata retained; bulk polylines excluded.",
+    "retrieved_at_cutoff": "2026-11-01"
+  },
+  {
+    "source_id": "src_pasajero_tbdncex",
+    "url": "https://www.pasajeroapp.com/rutas/TBDNCEX",
+    "source_page": "https://www.pasajeroapp.com/rutas/TBDNCEX",
+    "sha256_at_cutoff": "f3f0a4ca9e75777567b858306c6496c5faad15122a85e0e360e0cf0386ff12c5",
+    "cache_filename": "TBDNCEX.html",
+    "rights": "All rights reserved; no reuse license identified. Factual route metadata retained; bulk polylines excluded.",
+    "retrieved_at_cutoff": "2026-11-01"
+  },
+  {
+    "source_id": "src_pasajero_tbfaacm",
+    "url": "https://www.pasajeroapp.com/rutas/TBFAACM",
+    "source_page": "https://www.pasajeroapp.com/rutas/TBFAACM",
+    "sha256_at_cutoff": "b26b05775743cd14d7c5aa08597ffe78b945b924db0eb75f097302d65b3c1b85",
+    "cache_filename": "TBFAACM.html",
+    "rights": "All rights reserved; no reuse license identified. Factual route metadata retained; bulk polylines excluded.",
+    "retrieved_at_cutoff": "2026-11-01"
+  },
+  {
+    "source_id": "src_pasajero_tbfaacs",
+    "url": "https://www.pasajeroapp.com/rutas/TBFAACS",
+    "source_page": "https://www.pasajeroapp.com/rutas/TBFAACS",
+    "sha256_at_cutoff": "188d141b8a38b44db8f1083cf6a31c97460e5f77c4d8056a070b4f218c0ac0dc",
+    "cache_filename": "TBFAACS.html",
+    "rights": "All rights reserved; no reuse license identified. Factual route metadata retained; bulk polylines excluded.",
+    "retrieved_at_cutoff": "2026-11-01"
+  },
+  {
+    "source_id": "src_pasajero_tbfaacv",
+    "url": "https://www.pasajeroapp.com/rutas/TBFAACV",
+    "source_page": "https://www.pasajeroapp.com/rutas/TBFAACV",
+    "sha256_at_cutoff": "44641b6fd299492347a54f5e474440a4c8ef99ca1c6c37bc847f98296d5376c9",
+    "cache_filename": "TBFAACV.html",
+    "rights": "All rights reserved; no reuse license identified. Factual route metadata retained; bulk polylines excluded.",
+    "retrieved_at_cutoff": "2026-11-01"
+  },
+  {
+    "source_id": "src_pasajero_tbfaagr",
+    "url": "https://www.pasajeroapp.com/rutas/TBFAAGR",
+    "source_page": "https://www.pasajeroapp.com/rutas/TBFAAGR",
+    "sha256_at_cutoff": "5d028451264ec49af6e3183c1b520a5c921d2a942baa85fd0441664a5c2a4c65",
+    "cache_filename": "TBFAAGR.html",
+    "rights": "All rights reserved; no reuse license identified. Factual route metadata retained; bulk polylines excluded.",
+    "retrieved_at_cutoff": "2026-11-01"
+  },
+  {
+    "source_id": "src_pasajero_tbfacc",
+    "url": "https://www.pasajeroapp.com/rutas/TBFACC",
+    "source_page": "https://www.pasajeroapp.com/rutas/TBFACC",
+    "sha256_at_cutoff": "71e3edeae6398d1e10d655f88b86a3dc479f34ee09f95247cfaff2a509121f77",
+    "cache_filename": "TBFACC.html",
+    "rights": "All rights reserved; no reuse license identified. Factual route metadata retained; bulk polylines excluded.",
+    "retrieved_at_cutoff": "2026-11-01"
+  },
+  {
+    "source_id": "src_pasajero_tbfagc1",
+    "url": "https://www.pasajeroapp.com/rutas/TBFAGC1",
+    "source_page": "https://www.pasajeroapp.com/rutas/TBFAGC1",
+    "sha256_at_cutoff": "8c1c766702cc9e12a07a1519bc683a09f00f90cd99fd32374229b8a27151f93d",
+    "cache_filename": "TBFAGC1.html",
+    "rights": "All rights reserved; no reuse license identified. Factual route metadata retained; bulk polylines excluded.",
+    "retrieved_at_cutoff": "2026-11-01"
+  },
+  {
+    "source_id": "src_pasajero_tbfagce",
+    "url": "https://www.pasajeroapp.com/rutas/TBFAGCE",
+    "source_page": "https://www.pasajeroapp.com/rutas/TBFAGCE",
+    "sha256_at_cutoff": "c6318675f5a7164b8784ac1dbd5c545b15435fcdaca4e136e5ec0d43435b115a",
+    "cache_filename": "TBFAGCE.html",
+    "rights": "All rights reserved; no reuse license identified. Factual route metadata retained; bulk polylines excluded.",
+    "retrieved_at_cutoff": "2026-11-01"
+  },
+  {
+    "source_id": "src_pasajero_tbfagcl",
+    "url": "https://www.pasajeroapp.com/rutas/TBFAGCL",
+    "source_page": "https://www.pasajeroapp.com/rutas/TBFAGCL",
+    "sha256_at_cutoff": "6ec5149214585136f6fffb2eee745cdff4ea68c71d22126d4aad9cfd99bcbf79",
+    "cache_filename": "TBFAGCL.html",
+    "rights": "All rights reserved; no reuse license identified. Factual route metadata retained; bulk polylines excluded.",
+    "retrieved_at_cutoff": "2026-11-01"
+  },
+  {
+    "source_id": "src_pasajero_tbfdjv",
+    "url": "https://www.pasajeroapp.com/rutas/TBFDJV",
+    "source_page": "https://www.pasajeroapp.com/rutas/TBFDJV",
+    "sha256_at_cutoff": "bda8332d63fe9afd37287fad8d9d203c354435d7d3a6037a6bc0ef8b9d6cb847",
+    "cache_filename": "TBFDJV.html",
+    "rights": "All rights reserved; no reuse license identified. Factual route metadata retained; bulk polylines excluded.",
+    "retrieved_at_cutoff": "2026-11-01"
+  },
+  {
+    "source_id": "src_pasajero_tbfg5o",
+    "url": "https://www.pasajeroapp.com/rutas/TBFG5O",
+    "source_page": "https://www.pasajeroapp.com/rutas/TBFG5O",
+    "sha256_at_cutoff": "e5c0f50c0ee1cef2e6060ac1339c92a3f4f821dde3386acceed311a102b79b4b",
+    "cache_filename": "TBFG5O.html",
+    "rights": "All rights reserved; no reuse license identified. Factual route metadata retained; bulk polylines excluded.",
+    "retrieved_at_cutoff": "2026-11-01"
+  },
+  {
+    "source_id": "src_pasajero_tbfgcf",
+    "url": "https://www.pasajeroapp.com/rutas/TBFGCF",
+    "source_page": "https://www.pasajeroapp.com/rutas/TBFGCF",
+    "sha256_at_cutoff": "757f42d0545ac849f6e7894b744fdea7b805f190553d8078f8b7216d8aa6f468",
+    "cache_filename": "TBFGCF.html",
+    "rights": "All rights reserved; no reuse license identified. Factual route metadata retained; bulk polylines excluded.",
+    "retrieved_at_cutoff": "2026-11-01"
+  },
+  {
+    "source_id": "src_pasajero_tbfgom",
+    "url": "https://www.pasajeroapp.com/rutas/TBFGOM",
+    "source_page": "https://www.pasajeroapp.com/rutas/TBFGOM",
+    "sha256_at_cutoff": "6afec803e8da0f237037caad138b5e5b5d12ce2ce933a31dea218ed50e287dc1",
+    "cache_filename": "TBFGOM.html",
+    "rights": "All rights reserved; no reuse license identified. Factual route metadata retained; bulk polylines excluded.",
+    "retrieved_at_cutoff": "2026-11-01"
+  },
+  {
+    "source_id": "src_pasajero_tbfgor",
+    "url": "https://www.pasajeroapp.com/rutas/TBFGOR",
+    "source_page": "https://www.pasajeroapp.com/rutas/TBFGOR",
+    "sha256_at_cutoff": "19ff2061b0d516112ae05a553dca7806481e0e62261c875c24982e05a80ebb23",
+    "cache_filename": "TBFGOR.html",
+    "rights": "All rights reserved; no reuse license identified. Factual route metadata retained; bulk polylines excluded.",
+    "retrieved_at_cutoff": "2026-11-01"
+  },
+  {
+    "source_id": "src_pasajero_tbfr5n",
+    "url": "https://www.pasajeroapp.com/rutas/TBFR5N",
+    "source_page": "https://www.pasajeroapp.com/rutas/TBFR5N",
+    "sha256_at_cutoff": "3a4b76010f5592a83a79e49130d62855af5b0225b0387c4bd0e91f78e42a0592",
+    "cache_filename": "TBFR5N.html",
+    "rights": "All rights reserved; no reuse license identified. Factual route metadata retained; bulk polylines excluded.",
+    "retrieved_at_cutoff": "2026-11-01"
+  },
+  {
+    "source_id": "src_pasajero_tbfr5v",
+    "url": "https://www.pasajeroapp.com/rutas/TBFR5V",
+    "source_page": "https://www.pasajeroapp.com/rutas/TBFR5V",
+    "sha256_at_cutoff": "1c5db6520167706ee5b298fa0fb6b1f6d25e59023fa9ac7b18bc51c62e447fd5",
+    "cache_filename": "TBFR5V.html",
+    "rights": "All rights reserved; no reuse license identified. Factual route metadata retained; bulk polylines excluded.",
+    "retrieved_at_cutoff": "2026-11-01"
+  },
+  {
+    "source_id": "src_pasajero_tbfrcm",
+    "url": "https://www.pasajeroapp.com/rutas/TBFRCM",
+    "source_page": "https://www.pasajeroapp.com/rutas/TBFRCM",
+    "sha256_at_cutoff": "250d9cf0276d7af8bbc8dea9972baaa4daf4a6e9f42e50093b710c9c001d93a6",
+    "cache_filename": "TBFRCM.html",
+    "rights": "All rights reserved; no reuse license identified. Factual route metadata retained; bulk polylines excluded.",
+    "retrieved_at_cutoff": "2026-11-01"
+  },
+  {
+    "source_id": "src_pasajero_tbfrcn",
+    "url": "https://www.pasajeroapp.com/rutas/TBFRCN",
+    "source_page": "https://www.pasajeroapp.com/rutas/TBFRCN",
+    "sha256_at_cutoff": "230cac257ba40e942f452e7d6eddb695137f4f55202b976ff9960bca8c24f9a0",
+    "cache_filename": "TBFRCN.html",
+    "rights": "All rights reserved; no reuse license identified. Factual route metadata retained; bulk polylines excluded.",
+    "retrieved_at_cutoff": "2026-11-01"
+  },
+  {
+    "source_id": "src_pasajero_tbmbli",
+    "url": "https://www.pasajeroapp.com/rutas/TBMBLI",
+    "source_page": "https://www.pasajeroapp.com/rutas/TBMBLI",
+    "sha256_at_cutoff": "8a29c72e7d6d42db004275cb4b4d16c4da9b2d30e85d3d4b5967f917f862430d",
+    "cache_filename": "TBMBLI.html",
+    "rights": "All rights reserved; no reuse license identified. Factual route metadata retained; bulk polylines excluded.",
+    "retrieved_at_cutoff": "2026-11-01"
+  },
+  {
+    "source_id": "src_pasajero_tbnn5et",
+    "url": "https://www.pasajeroapp.com/rutas/TBNN5ET",
+    "source_page": "https://www.pasajeroapp.com/rutas/TBNN5ET",
+    "sha256_at_cutoff": "4bc8d43455497cc293d04151e3383af7eeae8b79f64ae67dd5e47dd7d553bf8a",
+    "cache_filename": "TBNN5ET.html",
+    "rights": "All rights reserved; no reuse license identified. Factual route metadata retained; bulk polylines excluded.",
+    "retrieved_at_cutoff": "2026-11-01"
+  },
+  {
+    "source_id": "src_pasajero_tbnn5ha",
+    "url": "https://www.pasajeroapp.com/rutas/TBNN5HA",
+    "source_page": "https://www.pasajeroapp.com/rutas/TBNN5HA",
+    "sha256_at_cutoff": "a55ca12535a63f86a36dec3766663063db80f40c8dd7769667b44b498c79aedb",
+    "cache_filename": "TBNN5HA.html",
+    "rights": "All rights reserved; no reuse license identified. Factual route metadata retained; bulk polylines excluded.",
+    "retrieved_at_cutoff": "2026-11-01"
+  },
+  {
+    "source_id": "src_pasajero_tbnn5hx",
+    "url": "https://www.pasajeroapp.com/rutas/TBNN5HX",
+    "source_page": "https://www.pasajeroapp.com/rutas/TBNN5HX",
+    "sha256_at_cutoff": "7c4dcd088be5ed1c3aafdfabb37fe3687cbc203ecfb7ced8f3de56324ce21301",
+    "cache_filename": "TBNN5HX.html",
+    "rights": "All rights reserved; no reuse license identified. Factual route metadata retained; bulk polylines excluded.",
+    "retrieved_at_cutoff": "2026-11-01"
+  },
+  {
+    "source_id": "src_pasajero_tbnn5na",
+    "url": "https://www.pasajeroapp.com/rutas/TBNN5NA",
+    "source_page": "https://www.pasajeroapp.com/rutas/TBNN5NA",
+    "sha256_at_cutoff": "74fc598fc16a7530754fca539bb8a6fadfbaafee75039d4113492f58abbada8f",
+    "cache_filename": "TBNN5NA.html",
+    "rights": "All rights reserved; no reuse license identified. Factual route metadata retained; bulk polylines excluded.",
+    "retrieved_at_cutoff": "2026-11-01"
+  },
+  {
+    "source_id": "src_pasajero_tbnn5sf",
+    "url": "https://www.pasajeroapp.com/rutas/TBNN5SF",
+    "source_page": "https://www.pasajeroapp.com/rutas/TBNN5SF",
+    "sha256_at_cutoff": "700bb42e16891ad1f7c05ea8da14419d2e40ce6fcc5f68377e897d2999f33685",
+    "cache_filename": "TBNN5SF.html",
+    "rights": "All rights reserved; no reuse license identified. Factual route metadata retained; bulk polylines excluded.",
+    "retrieved_at_cutoff": "2026-11-01"
+  },
+  {
+    "source_id": "src_pasajero_tbnn5vs",
+    "url": "https://www.pasajeroapp.com/rutas/TBNN5VS",
+    "source_page": "https://www.pasajeroapp.com/rutas/TBNN5VS",
+    "sha256_at_cutoff": "87b91d1f3820204b7b9e3390a0f33b378520b3c28455aa614b53f98545f7553b",
+    "cache_filename": "TBNN5VS.html",
+    "rights": "All rights reserved; no reuse license identified. Factual route metadata retained; bulk polylines excluded.",
+    "retrieved_at_cutoff": "2026-11-01"
+  },
+  {
+    "source_id": "src_pasajero_tbnn5vv",
+    "url": "https://www.pasajeroapp.com/rutas/TBNN5VV",
+    "source_page": "https://www.pasajeroapp.com/rutas/TBNN5VV",
+    "sha256_at_cutoff": "3003edab3af39aba3a37901ad120c382243fb660535352b99890c236fac2e108",
+    "cache_filename": "TBNN5VV.html",
+    "rights": "All rights reserved; no reuse license identified. Factual route metadata retained; bulk polylines excluded.",
+    "retrieved_at_cutoff": "2026-11-01"
+  },
+  {
+    "source_id": "src_pasajero_tbnncv",
+    "url": "https://www.pasajeroapp.com/rutas/TBNNCV",
+    "source_page": "https://www.pasajeroapp.com/rutas/TBNNCV",
+    "sha256_at_cutoff": "594005da1da68440a89ec803573072d8cc1ea73528f61366a9fc347534e88b53",
+    "cache_filename": "TBNNCV.html",
+    "rights": "All rights reserved; no reuse license identified. Factual route metadata retained; bulk polylines excluded.",
+    "retrieved_at_cutoff": "2026-11-01"
+  },
+  {
+    "source_id": "src_pasajero_tbnnona",
+    "url": "https://www.pasajeroapp.com/rutas/TBNNONA",
+    "source_page": "https://www.pasajeroapp.com/rutas/TBNNONA",
+    "sha256_at_cutoff": "12ce4bb4845c98dd2939cc0ef0dd646eaf275c9755f848fe263ca276b7a3963f",
+    "cache_filename": "TBNNONA.html",
+    "rights": "All rights reserved; no reuse license identified. Factual route metadata retained; bulk polylines excluded.",
+    "retrieved_at_cutoff": "2026-11-01"
+  },
+  {
+    "source_id": "src_pasajero_tbnnrv",
+    "url": "https://www.pasajeroapp.com/rutas/TBNNRV",
+    "source_page": "https://www.pasajeroapp.com/rutas/TBNNRV",
+    "sha256_at_cutoff": "4aa6e5396a24857798a4bc76eff9e0d89e9dc667f508a74642823748fb3a7bbc",
+    "cache_filename": "TBNNRV.html",
+    "rights": "All rights reserved; no reuse license identified. Factual route metadata retained; bulk polylines excluded.",
+    "retrieved_at_cutoff": "2026-11-01"
+  },
+  {
+    "source_id": "src_pasajero_tbnnvc",
+    "url": "https://www.pasajeroapp.com/rutas/TBNNVC",
+    "source_page": "https://www.pasajeroapp.com/rutas/TBNNVC",
+    "sha256_at_cutoff": "87820610f076ed17a0163f31d4f42f74ba49feacb3f3fbf1e00d62d27bd89637",
+    "cache_filename": "TBNNVC.html",
+    "rights": "All rights reserved; no reuse license identified. Factual route metadata retained; bulk polylines excluded.",
+    "retrieved_at_cutoff": "2026-11-01"
+  },
+  {
+    "source_id": "src_pasajero_tbnnvcd",
+    "url": "https://www.pasajeroapp.com/rutas/TBNNVCD",
+    "source_page": "https://www.pasajeroapp.com/rutas/TBNNVCD",
+    "sha256_at_cutoff": "71371bd14b77da8e3698283acf5106220058b4e072c59ad79832ca8d5ab29d68",
+    "cache_filename": "TBNNVCD.html",
+    "rights": "All rights reserved; no reuse license identified. Factual route metadata retained; bulk polylines excluded.",
+    "retrieved_at_cutoff": "2026-11-01"
+  },
+  {
+    "source_id": "src_pasajero_tboa5pl",
+    "url": "https://www.pasajeroapp.com/rutas/TBOA5PL",
+    "source_page": "https://www.pasajeroapp.com/rutas/TBOA5PL",
+    "sha256_at_cutoff": "4b1733ff2d16aaa159521ebbc228cb6745123373b3290968af3608b017837c79",
+    "cache_filename": "TBOA5PL.html",
+    "rights": "All rights reserved; no reuse license identified. Factual route metadata retained; bulk polylines excluded.",
+    "retrieved_at_cutoff": "2026-11-01"
+  },
+  {
+    "source_id": "src_pasajero_tboacp1",
+    "url": "https://www.pasajeroapp.com/rutas/TBOACP1",
+    "source_page": "https://www.pasajeroapp.com/rutas/TBOACP1",
+    "sha256_at_cutoff": "e02b4c864d9a3275c2f51b7b450f79b663b4d687033ebe54d1f6ee673d7b00e5",
+    "cache_filename": "TBOACP1.html",
+    "rights": "All rights reserved; no reuse license identified. Factual route metadata retained; bulk polylines excluded.",
+    "retrieved_at_cutoff": "2026-11-01"
+  },
+  {
+    "source_id": "src_pasajero_tboafm",
+    "url": "https://www.pasajeroapp.com/rutas/TBOAFM",
+    "source_page": "https://www.pasajeroapp.com/rutas/TBOAFM",
+    "sha256_at_cutoff": "42ab1c93fa4d0bf55c58eb942ec89d3786c55dfba0913b87484d4fa2ce3bc8a3",
+    "cache_filename": "TBOAFM.html",
+    "rights": "All rights reserved; no reuse license identified. Factual route metadata retained; bulk polylines excluded.",
+    "retrieved_at_cutoff": "2026-11-01"
+  },
+  {
+    "source_id": "src_pasajero_tboasa",
+    "url": "https://www.pasajeroapp.com/rutas/TBOASA",
+    "source_page": "https://www.pasajeroapp.com/rutas/TBOASA",
+    "sha256_at_cutoff": "5b11b3f44a398c288cd3f2f065c7388aca2b7c585c19613a13062840ccbe8872",
+    "cache_filename": "TBOASA.html",
+    "rights": "All rights reserved; no reuse license identified. Factual route metadata retained; bulk polylines excluded.",
+    "retrieved_at_cutoff": "2026-11-01"
+  },
+  {
+    "source_id": "src_pasajero_tbv5c",
+    "url": "https://www.pasajeroapp.com/rutas/TBV5C",
+    "source_page": "https://www.pasajeroapp.com/rutas/TBV5C",
+    "sha256_at_cutoff": "b3bc9a871d113bf6e747203669ac6a5178a3725df5a684c434d57e66265c082f",
+    "cache_filename": "TBV5C.html",
+    "rights": "All rights reserved; no reuse license identified. Factual route metadata retained; bulk polylines excluded.",
+    "retrieved_at_cutoff": "2026-11-01"
+  },
+  {
+    "source_id": "src_pasajero_tbv5v",
+    "url": "https://www.pasajeroapp.com/rutas/TBV5V",
+    "source_page": "https://www.pasajeroapp.com/rutas/TBV5V",
+    "sha256_at_cutoff": "44dd9eff82a1a2590cd5477cdf15d43b880ba9b4bc3504f9f72e9d567cbee8dd",
+    "cache_filename": "TBV5V.html",
+    "rights": "All rights reserved; no reuse license identified. Factual route metadata retained; bulk polylines excluded.",
+    "retrieved_at_cutoff": "2026-11-01"
+  },
+  {
+    "source_id": "src_pasajero_tcg5jd",
+    "url": "https://www.pasajeroapp.com/rutas/TCG5JD",
+    "source_page": "https://www.pasajeroapp.com/rutas/TCG5JD",
+    "sha256_at_cutoff": "42b7ec80c6462e3ce3e948c762030308acf56687faab7792cf5d4bf7cc617d17",
+    "cache_filename": "TCG5JD.html",
+    "rights": "All rights reserved; no reuse license identified. Factual route metadata retained; bulk polylines excluded.",
+    "retrieved_at_cutoff": "2026-11-01"
+  },
+  {
+    "source_id": "src_pasajero_tcg5na",
+    "url": "https://www.pasajeroapp.com/rutas/TCG5NA",
+    "source_page": "https://www.pasajeroapp.com/rutas/TCG5NA",
+    "sha256_at_cutoff": "f6a7bcccde34a8887150a21c60e3dae96379433bbf5dab9ac39f753395903bd6",
+    "cache_filename": "TCG5NA.html",
+    "rights": "All rights reserved; no reuse license identified. Factual route metadata retained; bulk polylines excluded.",
+    "retrieved_at_cutoff": "2026-11-01"
+  },
+  {
+    "source_id": "src_pasajero_tcg5ni",
+    "url": "https://www.pasajeroapp.com/rutas/TCG5NI",
+    "source_page": "https://www.pasajeroapp.com/rutas/TCG5NI",
+    "sha256_at_cutoff": "45203364079fa9d1d7e308d2c04e015875eefea1ffe1f7df2a86c0a9ef42a27d",
+    "cache_filename": "TCG5NI.html",
+    "rights": "All rights reserved; no reuse license identified. Factual route metadata retained; bulk polylines excluded.",
+    "retrieved_at_cutoff": "2026-11-01"
+  },
+  {
+    "source_id": "src_pasajero_tcg5re",
+    "url": "https://www.pasajeroapp.com/rutas/TCG5RE",
+    "source_page": "https://www.pasajeroapp.com/rutas/TCG5RE",
+    "sha256_at_cutoff": "e445cd57a127a48859452dc36afffbaaf9e505e5eedb915dcc526de83810df61",
+    "cache_filename": "TCG5RE.html",
+    "rights": "All rights reserved; no reuse license identified. Factual route metadata retained; bulk polylines excluded.",
+    "retrieved_at_cutoff": "2026-11-01"
+  },
+  {
+    "source_id": "src_pasajero_tn5na",
+    "url": "https://www.pasajeroapp.com/rutas/TN5NA",
+    "source_page": "https://www.pasajeroapp.com/rutas/TN5NA",
+    "sha256_at_cutoff": "c9f997c189c2e4dcbcc2670459ea5f4e25d7c51e3f5ad36e827425a72e65357f",
+    "cache_filename": "TN5NA.html",
+    "rights": "All rights reserved; no reuse license identified. Factual route metadata retained; bulk polylines excluded.",
+    "retrieved_at_cutoff": "2026-11-01"
+  },
+  {
+    "source_id": "src_pasajero_tnclp",
+    "url": "https://www.pasajeroapp.com/rutas/TNCLP",
+    "source_page": "https://www.pasajeroapp.com/rutas/TNCLP",
+    "sha256_at_cutoff": "535e3a3947841600d9ac6b54a41fb94332aa741f05ef0654ff394bbbbe034c0e",
+    "cache_filename": "TNCLP.html",
+    "rights": "All rights reserved; no reuse license identified. Factual route metadata retained; bulk polylines excluded.",
+    "retrieved_at_cutoff": "2026-11-01"
+  },
+  {
+    "source_id": "src_pasajero_tnfb5la",
+    "url": "https://www.pasajeroapp.com/rutas/TNFB5LA",
+    "source_page": "https://www.pasajeroapp.com/rutas/TNFB5LA",
+    "sha256_at_cutoff": "e8b60f88210fee9511c79ef79f7cb9d785c4e28471b5b4bfa620dd30f19ecad2",
+    "cache_filename": "TNFB5LA.html",
+    "rights": "All rights reserved; no reuse license identified. Factual route metadata retained; bulk polylines excluded.",
+    "retrieved_at_cutoff": "2026-11-01"
+  },
+  {
+    "source_id": "src_pasajero_tngfacc",
+    "url": "https://www.pasajeroapp.com/rutas/TNGFACC",
+    "source_page": "https://www.pasajeroapp.com/rutas/TNGFACC",
+    "sha256_at_cutoff": "c0bee8eb1ad77ab7573588cf590d72c0bc8c8b210466bc431f09212b4eca4a9d",
+    "cache_filename": "TNGFACC.html",
+    "rights": "All rights reserved; no reuse license identified. Factual route metadata retained; bulk polylines excluded.",
+    "retrieved_at_cutoff": "2026-11-01"
+  },
+  {
+    "source_id": "src_pasajero_tngfacg",
+    "url": "https://www.pasajeroapp.com/rutas/TNGFACG",
+    "source_page": "https://www.pasajeroapp.com/rutas/TNGFACG",
+    "sha256_at_cutoff": "79c66de4f5f44a6daa0b9e23c36f25b2faf2e92c151a85a9970cbe20e7786ade",
+    "cache_filename": "TNGFACG.html",
+    "rights": "All rights reserved; no reuse license identified. Factual route metadata retained; bulk polylines excluded.",
+    "retrieved_at_cutoff": "2026-11-01"
+  },
+  {
+    "source_id": "src_pasajero_tngfacp",
+    "url": "https://www.pasajeroapp.com/rutas/TNGFACP",
+    "source_page": "https://www.pasajeroapp.com/rutas/TNGFACP",
+    "sha256_at_cutoff": "d254ab691938cb3a631a9441b32d0ecf65da8eaad41af63fa3a1d0d0b8ae5f2a",
+    "cache_filename": "TNGFACP.html",
+    "rights": "All rights reserved; no reuse license identified. Factual route metadata retained; bulk polylines excluded.",
+    "retrieved_at_cutoff": "2026-11-01"
+  },
+  {
+    "source_id": "src_pasajero_tngfacz",
+    "url": "https://www.pasajeroapp.com/rutas/TNGFACZ",
+    "source_page": "https://www.pasajeroapp.com/rutas/TNGFACZ",
+    "sha256_at_cutoff": "51e779f3f80a88f841312891ab76f18ef9c0a22fb17b463529d57e7cba501406",
+    "cache_filename": "TNGFACZ.html",
+    "rights": "All rights reserved; no reuse license identified. Factual route metadata retained; bulk polylines excluded.",
+    "retrieved_at_cutoff": "2026-11-01"
+  },
+  {
+    "source_id": "src_pasajero_tnjvf",
+    "url": "https://www.pasajeroapp.com/rutas/TNJVF",
+    "source_page": "https://www.pasajeroapp.com/rutas/TNJVF",
+    "sha256_at_cutoff": "3b3c2538a104d196cfdf13134c758994eb30f78a7597a5d40afa3636a5bf5ec4",
+    "cache_filename": "TNJVF.html",
+    "rights": "All rights reserved; no reuse license identified. Factual route metadata retained; bulk polylines excluded.",
+    "retrieved_at_cutoff": "2026-11-01"
+  },
+  {
+    "source_id": "src_pasajero_tnr5c",
+    "url": "https://www.pasajeroapp.com/rutas/TNR5C",
+    "source_page": "https://www.pasajeroapp.com/rutas/TNR5C",
+    "sha256_at_cutoff": "3f670804f7a6ef2cb1962386dea39383b5dd20cdc1fb631b935202e691080eeb",
+    "cache_filename": "TNR5C.html",
+    "rights": "All rights reserved; no reuse license identified. Factual route metadata retained; bulk polylines excluded.",
+    "retrieved_at_cutoff": "2026-11-01"
+  },
+  {
+    "source_id": "src_pasajero_tnr5l",
+    "url": "https://www.pasajeroapp.com/rutas/TNR5L",
+    "source_page": "https://www.pasajeroapp.com/rutas/TNR5L",
+    "sha256_at_cutoff": "7bbf78a1aa224320b5681db8b5aaa04c648ac7057181882a0f1ca15592f6ddfc",
+    "cache_filename": "TNR5L.html",
+    "rights": "All rights reserved; no reuse license identified. Factual route metadata retained; bulk polylines excluded.",
+    "retrieved_at_cutoff": "2026-11-01"
+  },
+  {
+    "source_id": "src_pasajero_tnrcd",
+    "url": "https://www.pasajeroapp.com/rutas/TNRCD",
+    "source_page": "https://www.pasajeroapp.com/rutas/TNRCD",
+    "sha256_at_cutoff": "cce4369141b4471781e3eadecd63de11e227f7dd782020217aa1e49d5bf9eea0",
+    "cache_filename": "TNRCD.html",
+    "rights": "All rights reserved; no reuse license identified. Factual route metadata retained; bulk polylines excluded.",
+    "retrieved_at_cutoff": "2026-11-01"
+  },
+  {
+    "source_id": "src_pasajero_trbcm",
+    "url": "https://www.pasajeroapp.com/rutas/TRBCM",
+    "source_page": "https://www.pasajeroapp.com/rutas/TRBCM",
+    "sha256_at_cutoff": "2487d099b88608f217e90b959beb456ea4530b454706bdfd2c9644f4020bc4bd",
+    "cache_filename": "TRBCM.html",
+    "rights": "All rights reserved; no reuse license identified. Factual route metadata retained; bulk polylines excluded.",
+    "retrieved_at_cutoff": "2026-11-01"
+  },
+  {
+    "source_id": "src_pasajero_tvbclv",
+    "url": "https://www.pasajeroapp.com/rutas/TVBCLV",
+    "source_page": "https://www.pasajeroapp.com/rutas/TVBCLV",
+    "sha256_at_cutoff": "267863a5c4ca526942bf0798f187c7b0bf6ed55dd4f7c380db384a5ca07dd285",
+    "cache_filename": "TVBCLV.html",
+    "rights": "All rights reserved; no reuse license identified. Factual route metadata retained; bulk polylines excluded.",
+    "retrieved_at_cutoff": "2026-11-01"
+  },
+  {
+    "source_id": "src_pasajero_tvc5vs",
+    "url": "https://www.pasajeroapp.com/rutas/TVC5VS",
+    "source_page": "https://www.pasajeroapp.com/rutas/TVC5VS",
+    "sha256_at_cutoff": "92f5cd5790f87179849fd2f14e6198f639147dd8ee22631305ada5ef4788794e",
+    "cache_filename": "TVC5VS.html",
+    "rights": "All rights reserved; no reuse license identified. Factual route metadata retained; bulk polylines excluded.",
+    "retrieved_at_cutoff": "2026-11-01"
+  },
+  {
+    "source_id": "src_pasajero_tvccmo",
+    "url": "https://www.pasajeroapp.com/rutas/TVCCMO",
+    "source_page": "https://www.pasajeroapp.com/rutas/TVCCMO",
+    "sha256_at_cutoff": "b7506b50be4cd542d19c625bd3074e8f32c7321157d9f8061c0799c13709972b",
+    "cache_filename": "TVCCMO.html",
+    "rights": "All rights reserved; no reuse license identified. Factual route metadata retained; bulk polylines excluded.",
+    "retrieved_at_cutoff": "2026-11-01"
+  },
+  {
+    "source_id": "src_pasajero_tvccpr",
+    "url": "https://www.pasajeroapp.com/rutas/TVCCPR",
+    "source_page": "https://www.pasajeroapp.com/rutas/TVCCPR",
+    "sha256_at_cutoff": "cc6afca3e5966066dc5cbdaac2d9e99622882fe074a35cd4834c441d40fe2693",
+    "cache_filename": "TVCCPR.html",
+    "rights": "All rights reserved; no reuse license identified. Factual route metadata retained; bulk polylines excluded.",
+    "retrieved_at_cutoff": "2026-11-01"
+  },
+  {
+    "source_id": "src_pasajero_tvfb5r1",
+    "url": "https://www.pasajeroapp.com/rutas/TVFB5R1",
+    "source_page": "https://www.pasajeroapp.com/rutas/TVFB5R1",
+    "sha256_at_cutoff": "1e6647f5ebda5b7934f44c2f13e26cb9beb00917cedc006f6394d2c78d98e040",
+    "cache_filename": "TVFB5R1.html",
+    "rights": "All rights reserved; no reuse license identified. Factual route metadata retained; bulk polylines excluded.",
+    "retrieved_at_cutoff": "2026-11-01"
+  },
+  {
+    "source_id": "src_sitt_diagram",
+    "url": "https://sitt.tijuana.gob.mx/img/rutas_08-2025.jpg",
+    "source_page": "https://sitt.tijuana.gob.mx/img/rutas_08-2025.jpg",
+    "sha256_at_cutoff": "79ffbdbeabb9408f48936ba8624570e80d8845e518c96ea32a0ca817a669d311",
+    "cache_filename": "sitt_map.jpg",
+    "rights": "No open license located. Source retains its rights; factual compilation and independently traced information only. No source document/image redistributed.",
+    "retrieved_at_cutoff": "2026-11-01"
+  },
+  {
+    "source_id": "src_sitt_departures",
+    "url": "https://sitt.tijuana.gob.mx/img/horarios_08-2025.jpg",
+    "source_page": "https://sitt.tijuana.gob.mx/img/horarios_08-2025.jpg",
+    "sha256_at_cutoff": "8641e25983f1ab18beca24bec81da02f47d5a66cebdca5c9dfaff8bcd7942d1a",
+    "cache_filename": "sitt_times.jpg",
+    "rights": "No open license located. Source retains its rights; factual compilation and independently traced information only. No source document/image redistributed.",
+    "retrieved_at_cutoff": "2026-11-01"
+  },
+  {
+    "source_id": "src_sitt_faq",
+    "url": "https://sitt.tijuana.gob.mx/preguntas.aspx",
+    "source_page": "https://sitt.tijuana.gob.mx/preguntas.aspx",
+    "sha256_at_cutoff": "2d7e99260acf4f67f19f6dbb376f4aab5b88de60a9a0abd80c969020322b2178",
+    "cache_filename": "sitt_faq.html",
+    "rights": "No open license located. Source retains its rights; factual compilation and independently traced information only. No source document/image redistributed.",
+    "retrieved_at_cutoff": "2026-11-01"
+  },
+  {
+    "source_id": "src_osm_insurgentes_terminal",
+    "url": "https://api.openstreetmap.org/api/0.6/way/543428694/full",
+    "source_page": "https://www.openstreetmap.org/way/543428694",
+    "sha256_at_cutoff": "230ea99e48ce2e05f5b1a93294a7a2968540ce50ee153c7f308bab55ac2daed0",
+    "cache_filename": "osm_insurgentes_terminal.osm",
+    "rights": "© OpenStreetMap contributors, ODbL1.0. https://www.openstreetmap.org/copyright",
+    "retrieved_at_cutoff": "2026-11-01"
+  },
+  {
+    "source_id": "src_osm_rel_8903261",
+    "url": "https://api.openstreetmap.org/api/0.6/relation/8903261/full",
+    "source_page": "https://www.openstreetmap.org/relation/8903261",
+    "sha256_at_cutoff": "c2df808cb4724aa575290468df1edafe51f6eb364c5f90365bb6663d034e9ce3",
+    "cache_filename": "osm_relation_8903261.osm",
+    "rights": "© OpenStreetMap contributors. Open Database License1.0 (ODbL); attribution and share-alike for adapted databases. https://www.openstreetmap.org/copyright",
+    "retrieved_at_cutoff": "2026-11-01"
+  },
+  {
+    "source_id": "src_osm_rel_8903260",
+    "url": "https://api.openstreetmap.org/api/0.6/relation/8903260/full",
+    "source_page": "https://www.openstreetmap.org/relation/8903260",
+    "sha256_at_cutoff": "b23b5bc783a706dfef683fbe39723bb4230ee1324af9271409a2f98d44d07848",
+    "cache_filename": "osm_relation_8903260.osm",
+    "rights": "© OpenStreetMap contributors. Open Database License1.0 (ODbL); attribution and share-alike for adapted databases. https://www.openstreetmap.org/copyright",
+    "retrieved_at_cutoff": "2026-11-01"
+  },
+  {
+    "source_id": "src_osm_rel_8903262",
+    "url": "https://api.openstreetmap.org/api/0.6/relation/8903262/full",
+    "source_page": "https://www.openstreetmap.org/relation/8903262",
+    "sha256_at_cutoff": "0cc9aae923170088fc3ab8ed3c67e4d34911ec3fde2bd2572c7c02482c478050",
+    "cache_filename": "osm_relation_8903262.osm",
+    "rights": "© OpenStreetMap contributors. Open Database License1.0 (ODbL); attribution and share-alike for adapted databases. https://www.openstreetmap.org/copyright",
+    "retrieved_at_cutoff": "2026-11-01"
+  },
+  {
+    "source_id": "src_valle_primary",
+    "url": "https://valledelaspalmas.com/",
+    "source_page": "https://valledelaspalmas.com/",
+    "sha256_at_cutoff": "d7f4e3f73822ad74847526d090ff1060983453edac00bddbd4e8cd70c41b4c23",
+    "cache_filename": "valle.html",
+    "rights": "No open license located. Source retains its rights; factual compilation and independently traced information only. No source document/image redistributed.",
+    "retrieved_at_cutoff": "2026-11-01"
+  },
+  {
+    "source_id": "src_hongo_primary",
+    "url": "https://elhongo.com.mx/",
+    "source_page": "https://elhongo.com.mx/",
+    "sha256_at_cutoff": "e3cdd40e50ca49d9f6629a2f440ad3bcca4058111341d892b8f059af8a48da50",
+    "cache_filename": "hongo.html",
+    "rights": "No open license located. Source retains its rights; factual compilation and independently traced information only. No source document/image redistributed.",
+    "retrieved_at_cutoff": "2026-11-01"
+  },
+  {
+    "source_id": "src_valle_public_map",
+    "url": "https://www.google.com/maps/d/kml?mid=1k7QjmGTZ3vVnYHHbd7KA52peEmCGXemO&forcekml=1",
+    "source_page": "https://www.google.com/maps/d/viewer?mid=1k7QjmGTZ3vVnYHHbd7KA52peEmCGXemO",
+    "sha256_at_cutoff": "ceb5fced5d977d521910fd032927cfc553fb65a62dd20af1be3ee6f6da7ca779",
+    "cache_filename": "valle.kml",
+    "rights": "Operator-linked public map with explicit public KML export. No general open-data license stated; route trace source rights remain with creator. No basemap imagery or Google software redistributed.",
+    "retrieved_at_cutoff": "2026-11-01"
+  },
+  {
+    "source_id": "src_hongo_public_map",
+    "url": "https://www.google.com/maps/d/kml?mid=1eOorLSJ5o2GIiKXU_dHYqhAo7qld7P6R&forcekml=1",
+    "source_page": "https://www.google.com/maps/d/viewer?mid=1eOorLSJ5o2GIiKXU_dHYqhAo7qld7P6R",
+    "sha256_at_cutoff": "5eda62764bd98ea9d1b057473481e2de28e095cdc31d386c76127d3b3d790d12",
+    "cache_filename": "hongo.kml",
+    "rights": "Operator-linked public map with explicit public KML export. No general open-data license stated; route trace source rights remain with creator. No basemap imagery or Google software redistributed.",
+    "retrieved_at_cutoff": "2026-11-01"
+  },
+  {
+    "source_id": "src_ruta13_primary",
+    "url": "https://ruta-13.com/",
+    "source_page": "https://ruta-13.com/",
+    "sha256_at_cutoff": "a4ba1826b96cca448ecd4505d10bf7dcf418afbd8032094e0d9b09637d5183bd",
+    "cache_filename": "ruta13.html",
+    "rights": "No open license located. Source retains its rights; factual compilation and independently traced information only. No source document/image redistributed.",
+    "retrieved_at_cutoff": "2026-11-01"
+  },
+  {
+    "source_id": "src_ruta13_map",
+    "url": "https://ruta-13.com/corredor13.svg",
+    "source_page": "https://ruta-13.com/corredor13.svg",
+    "sha256_at_cutoff": "9c5b954fbad1518e7d82acc16a9fa8f985aaf890ff38599e2d2b43599a80f8a3",
+    "cache_filename": "corredor13.svg",
+    "rights": "No open license located. Source retains its rights; factual compilation and independently traced information only. No source document/image redistributed.",
+    "retrieved_at_cutoff": "2026-11-01"
+  },
+  {
+    "source_id": "src_ruta13_tecate_map",
+    "url": "https://ruta-13.com/corredortecate.svg",
+    "source_page": "https://ruta-13.com/corredortecate.svg",
+    "sha256_at_cutoff": "4a11f6154c6e5a226ae2f302d503ddf8724444b0ef96fd32efb7455ac5583228",
+    "cache_filename": "corredortecate.svg",
+    "rights": "No open license located. Source retains its rights; factual compilation and independently traced information only. No source document/image redistributed.",
+    "retrieved_at_cutoff": "2026-11-01"
+  },
+  {
+    "source_id": "src_rosarito_2023_table38",
+    "url": "https://implanplayasderosarito.gob.mx/wp-content/uploads/2023/12/PPMU-ZR_2023_borrador-final_18AGO2023-v12.pdf",
+    "source_page": "https://implanplayasderosarito.gob.mx/wp-content/uploads/2023/12/PPMU-ZR_2023_borrador-final_18AGO2023-v12.pdf",
+    "sha256_at_cutoff": "2575cb970c431aa4a163f44b557e451b9fb3109c713e247f8617536c97ea669c",
+    "cache_filename": "rosarito.pdf",
+    "rights": "No open license located. Source retains its rights; factual compilation and independently traced information only. No source document/image redistributed.",
+    "retrieved_at_cutoff": "2026-11-01"
+  },
+  {
+    "source_id": "src_metro_2023_tables",
+    "url": "https://www.bajacalifornia.gob.mx/Documentos/coplade/consulta-publica/Programa%20Metropolitano%20de%20Tijuana%2C%20B.C.%20versi%C3%B3n%20Consulta%20P%C3%BAblica.pdf",
+    "source_page": "https://www.bajacalifornia.gob.mx/Documentos/coplade/consulta-publica/Programa%20Metropolitano%20de%20Tijuana%2C%20B.C.%20versi%C3%B3n%20Consulta%20P%C3%BAblica.pdf",
+    "sha256_at_cutoff": "8733cd9fa6855159613c2abd384836b0e5b12128ff536d6d7d2e9e3e8ab66596",
+    "cache_filename": "metropolitano.pdf",
+    "rights": "No open license located. Source retains its rights; factual compilation and independently traced information only. No source document/image redistributed.",
+    "retrieved_at_cutoff": "2026-11-01"
+  },
+  {
+    "source_id": "src_suburbaja_branded_site",
+    "url": "https://sites.google.com/view/suburbaja/amb",
+    "source_page": "https://sites.google.com/view/suburbaja/amb",
+    "sha256_at_cutoff": null,
+    "cache_filename": null,
+    "rights": "No open license located. Source retains its rights; factual compilation and independently traced information only. No source document/image redistributed.",
+    "retrieved_at_cutoff": "2026-11-01"
+  },
+  {
+    "source_id": "src_suburbaja_terminal_maps",
+    "url": "https://sites.google.com/view/suburbaja/ubicaciones",
+    "source_page": "https://sites.google.com/view/suburbaja/ubicaciones",
+    "sha256_at_cutoff": "275f6c1d234e100d29cc46f03412b4342b9aff3f0f3ca115c4044572285fd15d",
+    "cache_filename": "suburbaja_terminals.html",
+    "rights": "No open license located. Source retains its rights; factual compilation and independently traced information only. No source document/image redistributed.",
+    "retrieved_at_cutoff": "2026-11-01"
+  },
+  {
+    "source_id": "src_suburbaja_airport_2026",
+    "url": "https://verazinforma.com/suburbaja-anuncia-nueva-ruta-directa-entre-el-aeropuerto-de-tijuana-y-tecate/",
+    "source_page": "https://verazinforma.com/suburbaja-anuncia-nueva-ruta-directa-entre-el-aeropuerto-de-tijuana-y-tecate/",
+    "sha256_at_cutoff": "a2f380e36505371de04d0889c6937842043aa34888b64caea1c4f7bb824b3ac9",
+    "cache_filename": "suburbaja_airport.html",
+    "rights": "Veraz Informa copyright. Facts summarized; no article/photo redistributed.",
+    "retrieved_at_cutoff": "2026-11-01"
+  },
+  {
+    "source_id": "src_suburbaja_airport_graphic",
+    "url": "https://verazinforma.com/wp-content/uploads/2026/02/suburbaja-salidad-llegadas-aeropuerto-tijuana-tecate-veraz-informa-central-baja-california.jpg",
+    "source_page": "https://verazinforma.com/wp-content/uploads/2026/02/suburbaja-salidad-llegadas-aeropuerto-tijuana-tecate-veraz-informa-central-baja-california.jpg",
+    "sha256_at_cutoff": "925b3917bae89172509ad36035217041b8d405cb5f150a3377eb84034ee55ecc",
+    "cache_filename": "suburbaja_airport_timetable.jpg",
+    "rights": "No open license located. Source retains its rights; factual compilation and independently traced information only. No source document/image redistributed.",
+    "retrieved_at_cutoff": "2026-11-01"
+  },
+  {
+    "source_id": "src_suburbaja_historical_toll",
+    "url": "https://sites.google.com/view/suburbaja/servicio/corridas-vìa-autopista",
+    "source_page": "https://sites.google.com/view/suburbaja/servicio/corridas-vìa-autopista",
+    "sha256_at_cutoff": "c201a39b0fe2f03db9d26f5684868e617339881352bb835315786e18a300b2b3",
+    "cache_filename": "suburbaja_toll_0.jpg",
+    "rights": "No open license located. Source retains its rights; factual compilation and independently traced information only. No source document/image redistributed.",
+    "retrieved_at_cutoff": "2026-11-01"
+  },
+  {
+    "source_id": "src_suburbaja_historical_free",
+    "url": "https://sites.google.com/view/suburbaja/servicio/corridas-vìa-carr-libre-tijuana-tecate",
+    "source_page": "https://sites.google.com/view/suburbaja/servicio/corridas-vìa-carr-libre-tijuana-tecate",
+    "sha256_at_cutoff": "a534405e646c7b58f3d8ca7e6b301941956686d5df8d511c76180793b28ec142",
+    "cache_filename": "suburbaja_free_0.jpg",
+    "rights": "No open license located. Source retains its rights; factual compilation and independently traced information only. No source document/image redistributed.",
+    "retrieved_at_cutoff": "2026-11-01"
+  },
+  {
+    "source_id": "src_suburbaja_historical_ensenada",
+    "url": "https://sites.google.com/view/suburbaja/servicio/corridas-vìa-corta-ensenada",
+    "source_page": "https://sites.google.com/view/suburbaja/servicio/corridas-vìa-corta-ensenada",
+    "sha256_at_cutoff": "db02526fd742878717567fabf6286b4a6be832cdb29ac08dfbd3378f33ce8b8a",
+    "cache_filename": "suburbaja_ensenada_0.jpg",
+    "rights": "No open license located. Source retains its rights; factual compilation and independently traced information only. No source document/image redistributed.",
+    "retrieved_at_cutoff": "2026-11-01"
+  },
+  {
+    "source_id": "src_altisa_imos_report_2026",
+    "url": "https://bcdirecto.com/2026/05/imos-garantiza-operacion-ordenada-de-servicios-de-transporte-en-tijuana/",
+    "source_page": "https://bcdirecto.com/2026/05/imos-garantiza-operacion-ordenada-de-servicios-de-transporte-en-tijuana/",
+    "sha256_at_cutoff": "4f5a51a7812580821f3ef23ab70927a7bf2df850c6827818cc5ddd748286c4fd",
+    "cache_filename": "altisa2026.html",
+    "rights": "BC Directo retains article rights; factual summary only.",
+    "retrieved_at_cutoff": "2026-11-01"
+  },
+  {
+    "source_id": "src_santafe_agreement_2026",
+    "url": "https://www.sandiegored.com/noticia/imos-y-transportistas-logran-acuerdo-para-mejorar-movilidad-en-santa-fe/",
+    "source_page": "https://www.sandiegored.com/noticia/imos-y-transportistas-logran-acuerdo-para-mejorar-movilidad-en-santa-fe/",
+    "sha256_at_cutoff": "9db2670a0bbbee00de0b4a84240ca47d6dc03d070f6dc1ee801a9f0f39646f01",
+    "cache_filename": "santafe2026.html",
+    "rights": "San DiegoRed copyright; factual summary only.",
+    "retrieved_at_cutoff": "2026-11-01"
+  },
+  {
+    "source_id": "src_rosarito_plan2025_historical_transport",
+    "url": "https://www.rosarito.gob.mx/archivo_nuevo/2025-03/plan-municipal-po-2025-2027.pdf",
+    "source_page": "https://www.rosarito.gob.mx/archivo_nuevo/2025-03/plan-municipal-po-2025-2027.pdf",
+    "sha256_at_cutoff": "5025a30780c32a13368173147339129141a0c53f41b21620804bb6dcffaa3147",
+    "cache_filename": "rosarito2025.pdf",
+    "rights": "No open license located. Source retains its rights; factual compilation and independently traced information only. No source document/image redistributed.",
+    "retrieved_at_cutoff": "2026-11-01"
+  },
+  {
+    "source_id": "src_rosarito_change_2026",
+    "url": "https://www.elimparcial.com/tij/rosarito/2026/01/08/expansion-del-transporte-publico-en-rosarito-sujeta-a-mejoras-en-infraestructura/",
+    "source_page": "https://www.elimparcial.com/tij/rosarito/2026/01/08/expansion-del-transporte-publico-en-rosarito-sujeta-a-mejoras-en-infraestructura/",
+    "sha256_at_cutoff": "74d33a2d8b24b10da7dab936fd025f9d0ef143a41415493ebd643eec4a137bf2",
+    "cache_filename": "rosarito_change.html",
+    "rights": "Copyright El Imparcial; factual summary only, article not redistributed.",
+    "retrieved_at_cutoff": "2026-11-01"
+  },
+  {
+    "source_id": "src_tecate_pilot_2026",
+    "url": "https://ndtnoticiasdetijuana.com/ruta-piloto-de-cerro-azul/",
+    "source_page": "https://ndtnoticiasdetijuana.com/ruta-piloto-de-cerro-azul/",
+    "sha256_at_cutoff": "958cc7354937994a6d2d2809f74f5d83a4de3a8703debc28b768b12303442d9a",
+    "cache_filename": "tecate_pilot.html",
+    "rights": "Publisher copyright; factual summary only.",
+    "retrieved_at_cutoff": "2026-11-01"
+  },
+  {
+    "source_id": "src_implan_catalog",
+    "url": "https://implan.tijuana.gob.mx/mapasconsulta.aspx",
+    "source_page": "https://implan.tijuana.gob.mx/mapasconsulta.aspx",
+    "sha256_at_cutoff": "7458d3c2a3653d188783f534060d5d6cdcfacdae32c1657ff47c9148e74190bc",
+    "cache_filename": "implan.html",
+    "rights": "No open license located. Source retains its rights; factual compilation and independently traced information only. No source document/image redistributed.",
+    "retrieved_at_cutoff": "2026-11-01"
+  }
+]

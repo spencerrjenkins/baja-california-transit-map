@@ -1,0 +1,14 @@
+{
+  "checks": [
+    "stable ID uniqueness",
+    "source foreign keys",
+    "operator/route/pattern/stop foreign keys",
+    "geometry coordinate order and regional bounds",
+    "point null-pair consistency"
+  ],
+  "errors": [],
+  "viewer_tests": "not performed",
+  "operational_confirmation": "not performed",
+  "historical_schedule_rows": 62,
+  "located_stops": 118
+}

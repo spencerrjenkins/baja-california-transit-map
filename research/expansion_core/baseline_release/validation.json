@@ -1,0 +1,425 @@
+{
+  "status": "passed",
+  "validation_scope": "canonical_and_full_delivery",
+  "execution_date": "2026-11-01T20:05:39.576019-08:00",
+  "research_cutoff": "2026-11-01",
+  "errors": [],
+  "warnings": [
+    {
+      "code": "acknowledged_time_regression",
+      "message": "Source timepoint regression is explicitly flagged; retained as uncertain evidence.",
+      "pattern_id": "core_comunder_4_vespertino",
+      "from_id": "core_comunder_4_vespertino_t8",
+      "to_id": "core_comunder_4_vespertino_t9"
+    },
+    {
+      "code": "acknowledged_time_regression",
+      "message": "Source timepoint regression is explicitly flagged; retained as uncertain evidence.",
+      "pattern_id": "core_comunder_7_vespertino",
+      "from_id": "core_comunder_7_vespertino_t5",
+      "to_id": "core_comunder_7_vespertino_t6"
+    },
+    {
+      "code": "acknowledged_time_regression",
+      "message": "Source timepoint regression is explicitly flagged; retained as uncertain evidence.",
+      "pattern_id": "core_comunder_9_matutino",
+      "from_id": "core_comunder_9_matutino_t8",
+      "to_id": "core_comunder_9_matutino_t9"
+    }
+  ],
+  "checks": [
+    {
+      "name": "dated_clock_elapsed_time",
+      "result": "pass",
+      "exact_dated_rows_checked": 23,
+      "skipped": {},
+      "cutoff_noon_IANA_offsets": {
+        "America/Tijuana": "-0800",
+        "America/Los_Angeles": "-0800",
+        "America/Hermosillo": "-0700",
+        "America/Phoenix": "-0700",
+        "America/Mazatlan": "-0700",
+        "America/Mexico_City": "-0600"
+      },
+      "method": "Explicit source clock basis and matching endpoint IANA zones only; UTC subtraction; extended hours expanded as stated; ambiguous DST folds skipped; no assumed overnight rollover or GuerreroNegro clock conversion."
+    },
+    {
+      "name": "canonical_tables",
+      "result": "pass",
+      "counts": {
+        "operators": 69,
+        "routes": 425,
+        "route_patterns": 594,
+        "stops": 2281,
+        "pattern_stops": 4087,
+        "service_calendars": 37,
+        "calendar_exceptions": 90,
+        "departures_or_frequency_bands": 3006,
+        "stop_times": 700,
+        "travel_time_estimates": 51,
+        "fares": 310,
+        "transfers": 2,
+        "crossings": 9,
+        "sources": 254,
+        "field_evidence": 10416,
+        "gaps_and_conflicts": 263,
+        "source_coverage_observations": 39,
+        "exclusions": 4,
+        "reconciliation": 29,
+        "booking_queries": 264,
+        "published_stop_time_lists": 224,
+        "inventory_leads": 152,
+        "border_wait_snapshots": 16,
+        "discovery_log": 14,
+        "validation": 3,
+        "source_route_records": 3
+      },
+      "note": "Journey IDs are interpreted as opaque source keys; primary record IDs must be unique. Native source_id fields are not automatically source-ledger FKs."
+    },
+    {
+      "name": "official_schema_acquisition",
+      "result": "pass",
+      "sources": [
+        {
+          "file": "ogckml22.xsd",
+          "url": "https://schemas.opengis.net/kml/2.2.0/ogckml22.xsd",
+          "sha256": "67bb8fd82e7098245360f2aeb2afb561a8eb868ec3660dc06542475f67a4b665"
+        },
+        {
+          "file": "atom-author-link.xsd",
+          "url": "https://schemas.opengis.net/kml/2.2.0/atom-author-link.xsd",
+          "sha256": "62bb577edde174cfcc68c7edfdab04f49c455d194d83e2dfa9649605126fa884"
+        },
+        {
+          "file": "xAL.xsd",
+          "url": "https://docs.oasis-open.org/election/external/xAL.xsd",
+          "sha256": "cc8353e803f2ccb594cea247b00935477d672f2c5b5affc95a04cb3721a50f0e"
+        }
+      ],
+      "imports": "Unmodified official files; Atom and xAL imports resolved to local files; XML network access disabled."
+    },
+    {
+      "name": "kml22_xsd_Baja_California_Transporte_Publico.kml",
+      "result": "pass",
+      "validated_with": "OGC ogckml22.xsd + local Atom/xAL imports"
+    },
+    {
+      "name": "kml_content_Baja_California_Transporte_Publico.kml",
+      "result": "pass",
+      "placemarks": 2783,
+      "xml_ids": 3240,
+      "shared_styles": 14,
+      "top_level_folders": 15,
+      "canonical_references": {
+        "route_id": 425,
+        "pattern_id": 594,
+        "stop_id": 1746
+      },
+      "mapped_pattern_shapes": 251
+    },
+    {
+      "name": "kml22_xsd_Baja_California_Transporte_Publico.kmz/doc.kml",
+      "result": "pass",
+      "validated_with": "OGC ogckml22.xsd + local Atom/xAL imports"
+    },
+    {
+      "name": "kml_content_Baja_California_Transporte_Publico.kmz/doc.kml",
+      "result": "pass",
+      "placemarks": 2783,
+      "xml_ids": 3240,
+      "shared_styles": 14,
+      "top_level_folders": 15,
+      "canonical_references": {
+        "route_id": 425,
+        "pattern_id": 594,
+        "stop_id": 1746
+      },
+      "mapped_pattern_shapes": 251
+    },
+    {
+      "name": "utf8_csv_reimport",
+      "result": "pass",
+      "files_inspected": 32
+    },
+    {
+      "name": "gdal_import_Baja_California_Transporte_Publico.gpkg",
+      "result": "pass",
+      "reader": "Fiona/GDAL",
+      "layers": [
+        {
+          "layer": "route_geometries",
+          "count": 251,
+          "invalid": 0,
+          "null_geometries": 0,
+          "crs": "EPSG:4326"
+        },
+        {
+          "layer": "located_stop_points",
+          "count": 1746,
+          "invalid": 0,
+          "null_geometries": 0,
+          "crs": "EPSG:4326"
+        },
+        {
+          "layer": "statistical_geography",
+          "count": 7,
+          "invalid": 0,
+          "null_geometries": 0,
+          "crs": "EPSG:4326"
+        },
+        {
+          "layer": "operators",
+          "count": 69,
+          "invalid": 0,
+          "null_geometries": 69,
+          "crs": ""
+        },
+        {
+          "layer": "routes",
+          "count": 425,
+          "invalid": 0,
+          "null_geometries": 425,
+          "crs": ""
+        },
+        {
+          "layer": "route_patterns",
+          "count": 594,
+          "invalid": 0,
+          "null_geometries": 594,
+          "crs": ""
+        },
+        {
+          "layer": "stops",
+          "count": 2281,
+          "invalid": 0,
+          "null_geometries": 2281,
+          "crs": ""
+        },
+        {
+          "layer": "pattern_stops",
+          "count": 4087,
+          "invalid": 0,
+          "null_geometries": 4087,
+          "crs": ""
+        },
+        {
+          "layer": "service_calendars",
+          "count": 37,
+          "invalid": 0,
+          "null_geometries": 37,
+          "crs": ""
+        },
+        {
+          "layer": "calendar_exceptions",
+          "count": 90,
+          "invalid": 0,
+          "null_geometries": 90,
+          "crs": ""
+        },
+        {
+          "layer": "departures_or_frequency_bands",
+          "count": 3006,
+          "invalid": 0,
+          "null_geometries": 3006,
+          "crs": ""
+        },
+        {
+          "layer": "stop_times",
+          "count": 700,
+          "invalid": 0,
+          "null_geometries": 700,
+          "crs": ""
+        },
+        {
+          "layer": "travel_time_estimates",
+          "count": 51,
+          "invalid": 0,
+          "null_geometries": 51,
+          "crs": ""
+        },
+        {
+          "layer": "fares",
+          "count": 310,
+          "invalid": 0,
+          "null_geometries": 310,
+          "crs": ""
+        },
+        {
+          "layer": "transfers",
+          "count": 2,
+          "invalid": 0,
+          "null_geometries": 2,
+          "crs": ""
+        },
+        {
+          "layer": "crossings",
+          "count": 9,
+          "invalid": 0,
+          "null_geometries": 9,
+          "crs": ""
+        },
+        {
+          "layer": "sources",
+          "count": 254,
+          "invalid": 0,
+          "null_geometries": 254,
+          "crs": ""
+        },
+        {
+          "layer": "field_evidence",
+          "count": 10416,
+          "invalid": 0,
+          "null_geometries": 10416,
+          "crs": ""
+        },
+        {
+          "layer": "gaps_and_conflicts",
+          "count": 263,
+          "invalid": 0,
+          "null_geometries": 263,
+          "crs": ""
+        },
+        {
+          "layer": "source_coverage_observations",
+          "count": 39,
+          "invalid": 0,
+          "null_geometries": 39,
+          "crs": ""
+        },
+        {
+          "layer": "exclusions",
+          "count": 4,
+          "invalid": 0,
+          "null_geometries": 4,
+          "crs": ""
+        },
+        {
+          "layer": "reconciliation",
+          "count": 29,
+          "invalid": 0,
+          "null_geometries": 29,
+          "crs": ""
+        },
+        {
+          "layer": "booking_queries",
+          "count": 264,
+          "invalid": 0,
+          "null_geometries": 264,
+          "crs": ""
+        },
+        {
+          "layer": "published_stop_time_lists",
+          "count": 224,
+          "invalid": 0,
+          "null_geometries": 224,
+          "crs": ""
+        },
+        {
+          "layer": "inventory_leads",
+          "count": 152,
+          "invalid": 0,
+          "null_geometries": 152,
+          "crs": ""
+        },
+        {
+          "layer": "border_wait_snapshots",
+          "count": 16,
+          "invalid": 0,
+          "null_geometries": 16,
+          "crs": ""
+        },
+        {
+          "layer": "discovery_log",
+          "count": 14,
+          "invalid": 0,
+          "null_geometries": 14,
+          "crs": ""
+        },
+        {
+          "layer": "validation",
+          "count": 3,
+          "invalid": 0,
+          "null_geometries": 3,
+          "crs": ""
+        },
+        {
+          "layer": "source_route_records",
+          "count": 3,
+          "invalid": 0,
+          "null_geometries": 3,
+          "crs": ""
+        }
+      ]
+    },
+    {
+      "name": "gdal_import_route_patterns.geojson",
+      "result": "pass",
+      "reader": "Fiona/GDAL",
+      "layers": [
+        {
+          "layer": "route_patterns",
+          "count": 594,
+          "invalid": 0,
+          "null_geometries": 343,
+          "crs": "EPSG:4326"
+        }
+      ]
+    },
+    {
+      "name": "gdal_import_located_stops.geojson",
+      "result": "pass",
+      "reader": "Fiona/GDAL",
+      "layers": [
+        {
+          "layer": "located_stops",
+          "count": 1746,
+          "invalid": 0,
+          "null_geometries": 0,
+          "crs": "EPSG:4326"
+        }
+      ]
+    },
+    {
+      "name": "gdal_import_reference_geography.geojson",
+      "result": "pass",
+      "reader": "Fiona/GDAL",
+      "layers": [
+        {
+          "layer": "reference_geography",
+          "count": 7,
+          "invalid": 0,
+          "null_geometries": 0,
+          "crs": "EPSG:4326"
+        }
+      ]
+    },
+    {
+      "name": "gdal_import_reference_geography.geojson",
+      "result": "pass",
+      "reader": "Fiona/GDAL",
+      "layers": [
+        {
+          "layer": "reference_geography",
+          "count": 7,
+          "invalid": 0,
+          "null_geometries": 0,
+          "crs": "EPSG:4326"
+        }
+      ]
+    },
+    {
+      "name": "gdal_kml_import",
+      "result": "not_available",
+      "reason": "Installed Fiona/GDAL driver list exposes neither KML nor LIBKML; XML/XSD validation is a separate test."
+    }
+  ],
+  "viewer_testing": {
+    "Google Earth Pro": "Not performed by this validator; see separate actual viewer evidence if supplied.",
+    "QGIS": "Not performed by this validator; Fiona/GDAL import results are reported separately."
+  },
+  "limitations": [
+    "Programmatic source references do not establish that a vehicle operated.",
+    "No complete journey-planning engine, live wait model or guaranteed transfer is asserted.",
+    "Actual operational reliability, route completeness and current accessibility require evidence beyond file validation."
+  ]
+}

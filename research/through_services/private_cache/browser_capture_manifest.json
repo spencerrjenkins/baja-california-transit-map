@@ -1,0 +1,8 @@
+[
+  {
+    "url": "https://p625o1kova.execute-api.us-east-1.amazonaws.com/dev/api/v1/catalogs/origins?company=ALL&device=1",
+    "status": 200,
+    "file": "browser_response_0.json",
+    "bytes": 103762
+  }
+]

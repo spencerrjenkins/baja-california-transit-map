@@ -1,0 +1,7 @@
+{
+     "message":"Unauthorized",
+     "errorMessage": "Unauthorized",
+     "userError": "Unauthorized",
+     "type": UNAUTHORIZED,
+     "errorCode": 401
+}

@@ -1,0 +1,154 @@
+[
+  {
+    "file": "state_mobility.pdf",
+    "url": "https://www.bajacalifornia.gob.mx/Documentos/coplade/planeacion/programas/Programa%20Sectorial%20de%20Movilidad%20Sustentable.pdf",
+    "retrieved_at": "2026-11-01",
+    "return_code": 0,
+    "bytes": 10696328,
+    "sha256": "c511aee3347eec7284ebc02d89233cb0e74e59a231be29ef25d186d9321b721b"
+  },
+  {
+    "file": "ensenada_pdu.pdf",
+    "url": "https://copladem.ensenada.gob.mx/planesyprogramas/docs/20240726_PDUCPE_2024-2036_Publicado_POE.pdf",
+    "retrieved_at": "2026-11-01",
+    "return_code": 0,
+    "bytes": 4358005,
+    "sha256": "4939b57f0e8c1723b35767c79a7e7e706e34a4019e4629910026867e173ab661"
+  },
+  {
+    "file": "mxli_rutas_suburbanas.geojson",
+    "url": "https://www.mexicali.gob.mx/sitioimip/geovisor/geoserver/ows?service=WFS&version=1.0.0&request=GetFeature&typeName=mxli_rutas_suburbanas&outputFormat=application%2Fjson&srsName=EPSG%3A4326",
+    "retrieved_at": "2026-11-01",
+    "return_code": 0,
+    "bytes": 61751,
+    "sha256": "ed514ed7c8368bfcccb279472da310b6bfa826e8dbf1d080ec5241493998d5a2"
+  },
+  {
+    "file": "rutas_trans_pub_urb_oct25.geojson",
+    "url": "https://www.mexicali.gob.mx/sitioimip/geovisor/geoserver/ows?service=WFS&version=1.0.0&request=GetFeature&typeName=rutas_trans_pub_urb_oct25&outputFormat=application%2Fjson&srsName=EPSG%3A4326",
+    "retrieved_at": "2026-11-01",
+    "return_code": 0,
+    "bytes": 115479,
+    "sha256": "c3fa2358a1ae5a65a822cc984fc1b138d58ca46f1f559679fc7d46f02980b670"
+  },
+  {
+    "file": "mxli_rutas_taxi.geojson",
+    "url": "https://www.mexicali.gob.mx/sitioimip/geovisor/geoserver/ows?service=WFS&version=1.0.0&request=GetFeature&typeName=mxli_rutas_taxi&outputFormat=application%2Fjson&srsName=EPSG%3A4326",
+    "retrieved_at": "2026-11-01",
+    "return_code": 0,
+    "bytes": 56803,
+    "sha256": "c2c32d346e9bab066aebf70dd127e4ae93441a59306cb36662277d48436c246c"
+  },
+  {
+    "file": "ruta_tsu_vallemxl22.geojson",
+    "url": "https://www.mexicali.gob.mx/sitioimip/geovisor/geoserver/ows?service=WFS&version=1.0.0&request=GetFeature&typeName=ruta_tsu_vallemxl22&outputFormat=application%2Fjson&srsName=EPSG%3A4326",
+    "retrieved_at": "2026-11-01",
+    "return_code": 0,
+    "bytes": 66462,
+    "sha256": "5c0528db4b85b5a83670aa0d0de0d3b905f5d02a0f91886234d20dec1dbb6240"
+  },
+  {
+    "file": "transporte_25.geojson",
+    "url": "https://www.mexicali.gob.mx/sitioimip/geovisor/geoserver/ows?service=WFS&version=1.0.0&request=GetFeature&typeName=transporte_25&outputFormat=application%2Fjson&srsName=EPSG%3A4326",
+    "retrieved_at": "2026-11-01",
+    "return_code": 0,
+    "bytes": 150026,
+    "sha256": "cc6852e87a7967ad53e91436f0396d77352f7c93a3058ca9e5356dcf51a592e7"
+  },
+  {
+    "file": "rutea_ruta-violeta.html",
+    "url": "https://ruteamx.app/rutas/ruta-violeta",
+    "retrieved_at": "2026-11-01",
+    "return_code": 0,
+    "bytes": 36106,
+    "sha256": "0efc910aa29f74dac4753c9c28c0eef1bedb07c3ca0b366c1855341f2758625d"
+  },
+  {
+    "file": "rutea_amp-indeco.html",
+    "url": "https://ruteamx.app/rutas/amp-indeco",
+    "retrieved_at": "2026-11-01",
+    "return_code": 0,
+    "bytes": 45020,
+    "sha256": "d45e15b5bb9ae213f2119dece7c2121da37a1de25301ddcd2c97d397d7f4619d"
+  },
+  {
+    "file": "rutea_popular-juarez.html",
+    "url": "https://ruteamx.app/rutas/popular-juarez",
+    "retrieved_at": "2026-11-01",
+    "return_code": 0,
+    "bytes": 57617,
+    "sha256": "0ef3dee0ebd7fae6b082522719f279996cf05a1c03048ee541d4466fae39f7b0"
+  },
+  {
+    "file": "rutea_6to-ayuntamiento.html",
+    "url": "https://ruteamx.app/rutas/6to-ayuntamiento",
+    "retrieved_at": "2026-11-01",
+    "return_code": 0,
+    "bytes": 43655,
+    "sha256": "6fc06c5ba08d5ef0bddddbc91478cae2b98c8e5cb050a7a026cf04afdd6bcac0"
+  },
+  {
+    "file": "rutea_chapultepec.html",
+    "url": "https://ruteamx.app/rutas/chapultepec",
+    "retrieved_at": "2026-11-01",
+    "return_code": 0,
+    "bytes": 42416,
+    "sha256": "56d8334911bc88ca764fcbc56936f82e616fbef708ca09465307db481124f99b"
+  },
+  {
+    "file": "rutea_aguilas-89.html",
+    "url": "https://ruteamx.app/rutas/aguilas-89",
+    "retrieved_at": "2026-11-01",
+    "return_code": 0,
+    "bytes": 44474,
+    "sha256": "2df8e7b0f2a632fe3d2f434ce3251c0b78157e93f54d762c8f83ad834f74f6ff"
+  },
+  {
+    "file": "rutea_villas-4.html",
+    "url": "https://ruteamx.app/rutas/villas-4",
+    "retrieved_at": "2026-11-01",
+    "return_code": 0,
+    "bytes": 60148,
+    "sha256": "b3f397af29863bde63f58f4cb61c96a2f886e02a8c644910fc7d67fdb321a277"
+  },
+  {
+    "file": "rutea_ensenada-sauzal.html",
+    "url": "https://ruteamx.app/rutas/ensenada-sauzal",
+    "retrieved_at": "2026-11-01",
+    "return_code": 0,
+    "bytes": 47519,
+    "sha256": "5f810b5ef6635f0aa906892812ed4bef3f1de560437852a7d9551bfab332fbed"
+  },
+  {
+    "file": "rutea_buena-vista-ensenada.html",
+    "url": "https://ruteamx.app/rutas/buena-vista-ensenada",
+    "retrieved_at": "2026-11-01",
+    "return_code": 0,
+    "bytes": 79867,
+    "sha256": "997567ade147c133bab15dc0ba757dc614848c6ee2d99ce1e1844578c2965ddd"
+  },
+  {
+    "file": "rutea_flores-paraiso.html",
+    "url": "https://ruteamx.app/rutas/flores-paraiso",
+    "retrieved_at": "2026-11-01",
+    "return_code": 0,
+    "bytes": 59025,
+    "sha256": "f7b377478a334a424369dd0ed69db44ee13b5056359fe0e447d8c89c79bc86a5"
+  },
+  {
+    "file": "rutea_ensenada-san-miguel.html",
+    "url": "https://ruteamx.app/rutas/ensenada-san-miguel",
+    "retrieved_at": "2026-11-01",
+    "return_code": 0,
+    "bytes": 58483,
+    "sha256": "906e59d540e789c46b498cec2b7e3b760b73673dd3a7579885b32560997ffa0d"
+  },
+  {
+    "file": "rutea_ensenada-buena-vista.html",
+    "url": "https://ruteamx.app/rutas/ensenada-buena-vista",
+    "retrieved_at": "2026-11-01",
+    "return_code": 0,
+    "bytes": 78661,
+    "sha256": "1821d32331dd86461875af79d2b89db5678446a5a6521505cc96e1581937a3c4"
+  }
+]

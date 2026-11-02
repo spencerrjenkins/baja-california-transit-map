@@ -1,0 +1,53 @@
+# Independently reported coach services remain visible as uncertain route identities.
+# These sources are explicitly secondary; none certifies present daily operation.
+src('ts_ensenada_secondary','https://www.autobusesycamioneras.com/central-de-autobuses-ensenada.html','Independent Ensenada terminal route/schedule directory','ensenada_terminal.html',notes='Undated independent directory, not operator. Dates unknown; route existence retained as reported, current schedules not promoted to published-current facts. Source also says off-peninsula passengers change in Tijuana.')
+src('ts_mexicali_secondary','https://mexicali.org/transporte/central-autobuses/','Independent Mexicali central bus directory (claims checked July 2026)','mexicali_terminal.html',notes='Independent site, not government or terminal. Its assertion that all lines use one terminal conflicts with official TUFESA dedicated-office entries; use as discovery, not exclusivity proof.')
+src('ts_reservamos_slrc','https://www.reservamos.mx/central-autobuses/t-san-luis-rio-colorado-terminal-san-luis-r-c','Reservamos San Luis R.C. Costa de Oro route/class listings','reservamos_slrc.html',notes='Reseller/commission-agent summary not dated inventory. Different fetched versions give different departures/travel times; retain city-pair/service-class identity but do not claim exact current frequency, fare or transit elapsed time. Sonora/Baja timezone difference requires dated itinerary.')
+src('ts_busbud_peninsula','https://www.busbud.com/es-us/autobus-tijuana-la-paz/r/9muc14-9s393w','Busbud Águila Tijuana–La Paz marketed seat itinerary','busbud_peninsula.html',notes='Reseller route page explicitly lists Autobuses Aguila origin/destination terminals, but opened web content shows September22, not cutoff November1. Calendar and dynamic price not current; identity retained reported only. La Paz page geographic title incorrectly says BCN; actual destination is BCS.')
+src('ts_osm_terminals','https://www.openstreetmap.org/copyright','OpenStreetMap terminal features via one-time Nominatim queries',notes='© OpenStreetMap contributors, ODbL1.0, https://opendatacommons.org/licenses/odbl/1-0/. Only 9 one-time cached single-thread queries at >1sec spacing. Coordinates use mapped terminal feature centroids, not city centroids. See private-cache retrieval instructions; keep OSM-derived point subset identifiable.')
+for i,n in [(0,'Tijuana'),(1,'Mexicali')]:
+ d=json.loads((P/('osm_geocode_'+str(i)+'.json')).read_text());ms=d['results']
+ if len(ms)==1:
+  x=ms[0];B['stops'].append(dict(id='ts_terminal_'+id(n),name='Central de Autobuses de '+n,lon=float(x['lon']),lat=float(x['lat']),location_precision='mapped_terminal_feature_centroid',municipality=n,timezone='America/Tijuana',stop_type='coach_terminal',source_ids=['ts_abc_origins','ts_osm_terminals'],source_feature='https://www.openstreetmap.org/'+x['osm_type']+'/'+str(x['osm_id']),notes='Mapped bus-terminal feature center. Not a city centroid and not a boarding bay; individual operator/route platform unknown.'))
+# Unlocated terminal names retain null coordinates, avoiding imaginary city-center pins.
+for name,ad in [('Ensenada','Riverol 1075, between calles Diez and Once'),('San Felipe','Avenida Mar Caribe Sur; exact frontage unresolved'),('San Quintín','Central ABC; exact point unresolved'),('Tecate','Central de autobuses; exact point unresolved'),('La Paz','Terminal Malecón, La Paz, Baja California Sur'),('Cabo San Lucas','Terminal, Cabo San Lucas, Baja California Sur'),('Guerrero Negro','Terminal, Guerrero Negro, Baja California Sur'),('Santa Rosalía','Terminal, Santa Rosalía, Baja California Sur'),('San Luis Río Colorado','Terminal Costa de Oro; address requires verification')]:
+ B['stops'].append(dict(id='ts_terminal_'+id(name),name='Terminal de '+name,address=ad,lon=None,lat=None,location_precision='unlocated',stop_type='terminal_unlocated',source_ids=['ts_ensenada_secondary'] if name in ['Ensenada','San Quintín','Tecate','Guerrero Negro','Santa Rosalía'] else ['ts_reservamos_slrc'] if name=='San Luis Río Colorado' else ['ts_busbud_peninsula'] if name=='La Paz' else ['ts_mexicali_secondary'],notes='Name/address evidence does not establish coordinates or a specific boarding bay. Unlocated record, never a guessed locality centroid.'))
+coaches=[
+ ('ts_abc','Mexicali','Tijuana',['Mexicali','Tecate','Tijuana'],'ts_mexicali_secondary','in_state_intercity'),
+ ('ts_abc','Mexicali','Tecate',['Mexicali','Tecate'],'ts_mexicali_secondary','in_state_intercity'),
+ ('ts_abc','Mexicali','Ensenada',['Mexicali','Ensenada'],'ts_mexicali_secondary','in_state_intercity'),
+ ('ts_abc','Mexicali','San Felipe',['Mexicali','San Felipe'],'ts_mexicali_secondary','in_state_intercity'),
+ ('ts_aguila','Mexicali','San Felipe',['Mexicali','San Felipe'],'ts_mexicali_secondary','in_state_intercity'),
+ ('ts_abc','Ensenada','Guerrero Negro',['Ensenada','San Quintín'],'ts_ensenada_secondary','interstate_coach'),
+ ('ts_abc','Ensenada','La Paz',['Ensenada','San Quintín'],'ts_ensenada_secondary','interstate_coach'),
+ ('ts_abc','Ensenada','Cabo San Lucas',['Ensenada','San Quintín'],'ts_ensenada_secondary','interstate_coach'),
+ ('ts_abc','Ensenada','Santa Rosalía',['Ensenada','San Quintín'],'ts_ensenada_secondary','interstate_coach'),
+ ('ts_abc','Ensenada','San Felipe',['Ensenada','San Felipe'],'ts_ensenada_secondary','in_state_intercity'),
+ ('ts_abc','Ensenada','San Quintín',['Ensenada','San Quintín'],'ts_ensenada_secondary','in_state_intercity'),
+ ('ts_abc','Ensenada','Tecate',['Ensenada','Tecate'],'ts_ensenada_secondary','in_state_intercity'),
+ ('ts_aguila','Tijuana','La Paz',['Tijuana','Playas de Rosarito','Ensenada','San Quintín'],'ts_busbud_peninsula','interstate_coach')]
+for op,a,b,munis,ss,mode in coaches:
+ rid=op+'_reported_'+id(a)+'_'+id(b);sids=['ts_terminal_'+id(a),'ts_terminal_'+id(b)]
+ if any(sid not in {s['id'] for s in B['stops']} for sid in sids):raise ValueError(sids)
+ B['routes'].append(dict(id=rid,name=a+' – '+b+' [reported coach service]',operator_id=op,origin=a,destination=b,municipalities=munis,external_jurisdictions=['Baja California Sur'] if mode=='interstate_coach' else [],mode=mode,source_ids=[ss],service_status='reported_currentness_unresolved',geometry_class='unknown',stop_ids=sids,boarding_instructions='Verify selected service with operator at the actual terminal before travel. No booking, departure or boarding bay is confirmed by this compilation.',notes='Retained because service identity is independently reported. Current operation, both directions and exact stopping pattern require primary confirmation. Advertised city-pair endpoints may be segments of longer through services; full through terminus is unresolved. For Los Cabos, secondary directory wording is broad; Cabo San Lucas candidate must be confirmed.'))
+ for di in ['outbound','inbound']:
+  pid=rid+'_'+di;B['patterns'].append(dict(id=pid,route_id=rid,direction=di,geometry=None,geometry_class='unknown',stop_ids=sids if di=='outbound' else sids[::-1],source_ids=[ss],notes='Direction inventory placeholder, not a verified stopping-pattern polyline or timetable. Return service requires independent confirmation.'))
+ gap(rid+'_primary','Confirm present primary operator, distinct service class, all through endpoints and intermediate boarding, both direction calendars, fares and geometry.',route_id=rid,source_ids=[ss])
+# TUFESA seller route/class evidence is kept distinct from the TAP menu leads.
+for a in ['Tijuana','Mexicali','Ensenada']:
+ for cls in (['Plus','Titanium','Titanium Doble Piso'] if a!='Ensenada' else ['Plus']):
+  rid='ts_tufesa_reported_'+id(a)+'_slrc_'+id(cls);sids=['ts_terminal_'+id(a),'ts_terminal_san_luis_r_o_colorado'];B['routes'].append(dict(id=rid,name=a+' – San Luis Río Colorado (TUFESA '+cls+', reported)',operator_id='ts_tufesa',marketed_brand='TUFESA '+cls,origin=a,destination='San Luis Río Colorado',municipalities=['Tijuana','Tecate','Mexicali'] if a=='Tijuana' else ['Mexicali'] if a=='Mexicali' else ['Ensenada','Mexicali'],external_jurisdictions=['Sonora'],mode='interstate_coach',service_status='reported_currentness_unresolved',geometry_class='unknown',stop_ids=sids,source_ids=['ts_reservamos_slrc'],notes='Seller explicitly identifies city pair and service class. Complete through-coach endpoints, exact path and current dated timetable unknown. Source clocks have changed between retrievals; no naive clock subtraction across Sonora/Baja zones.'))
+  for di in ['outbound','inbound']:
+   B['patterns'].append(dict(id=rid+'_'+di,route_id=rid,direction=di,geometry=None,geometry_class='unknown',stop_ids=sids if di=='outbound' else sids[::-1],source_ids=['ts_reservamos_slrc'],notes='Direction needs dated booking validation. Seller did not list return Ensenada in inspected extract; that direction is unresolved, not assumed active.'))
+  gap(rid+'_primary','Dated bookings needed for current class-specific directness, full through terminus, direction-specific stops/timezones, actual fares and shape.',route_id=rid,source_ids=['ts_reservamos_slrc'])
+# Correct source vintage and completed canonical input-feed validation status.
+for s in B['sources']:
+ if s['id']=='ts_mts_feed':s['publication_date']='2026-10-27'
+ if s['id']=='ts_ivt_feed':s['publication_date']='2026-08-27'
+ if s['id']=='ts_ycat_feed':s['publication_date']='2026-03-19'
+ if s.get('publication_date_source'):s['publication_date']=s['publication_date_source'][:10]
+for g in B['gaps']:
+ if g['id']=='ts_gtfs_validator':g.update(status='resolved',description='All three official input-feed extracts tested with latest MobilityData canonical GTFS Validator v8.0.1, validation date2026-11-01: no ERROR notices. MTS two WARNING notice codes (expired_calendar, service_has_no_active_day_of_the_week); IVT two out-of-order stop/shape warnings; YCAT no notices. Original agency data retained; reports included under validation/.')
+ if g['id']=='ts_tap_through':g['description']=g['description'].replace('94(?)','117')
+ if g['id']=='ts_booking_abc':g['description']+=' Normal headless Chrome frontend also presented "Request not allowed due to WAF block"; do not bypass.'
+B['validation']=[dict(id='ts_validator_'+key,validator='MobilityData GTFS Validator',version='8.0.1',validation_date='2026-11-01',country='US',input='feed_extracts/'+key+'_official_input_feed_extract.zip',report='validation/'+key+'/report.json',error_notice_count=0,notes='Agency input subset, not reconstructed Mexican timetable. Full warning context retained in report, including source calendar/shape issues.') for key in ['mts','ivt','ycat']]

@@ -1,0 +1,15 @@
+.venv/
+__pycache__/
+.DS_Store
+research/**/cache/
+research/core/*.html
+research/core/*.txt
+research/core/asg_query_*.json
+research/core/asg_*dest.json
+research/core/comunder_data.json
+research/core/inegi_geo.json
+research/core/inegi_mgem.json
+output/
+*.pyc
+baja_california_transit_mapping_master_prompt.md
+research/expansion_core/roads_mexico.geojson

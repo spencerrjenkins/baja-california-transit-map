@@ -1,0 +1,773 @@
+pattern_id,stop_id,name,sequence,lon,lat,nearest_path_distance_m,stop_type,source_ids
+mg_route_ens_6to_ayuntamiento_catalog,mg_ens_point_eb69d27ef146,6to Ayuntamiento — punto Inicio/Fin,1,-116.62467,31.86829,7.65,terminal,mg_src_rutea_6to_ayuntamiento
+mg_route_ens_6to_ayuntamiento_catalog,mg_ens_point_a755d433f258,6to Ayuntamiento — punto 2,2,-116.6238,31.86856,4.44,mapped_boarding_point,mg_src_rutea_6to_ayuntamiento
+mg_route_ens_6to_ayuntamiento_catalog,mg_ens_point_a61a03779814,6to Ayuntamiento — punto 3,3,-116.62506,31.8723,6.66,mapped_boarding_point,mg_src_rutea_6to_ayuntamiento
+mg_route_ens_6to_ayuntamiento_catalog,mg_ens_point_a26d765e3d3e,6to Ayuntamiento — punto 4,4,-116.62747,31.87318,6.78,mapped_boarding_point,mg_src_rutea_6to_ayuntamiento
+mg_route_ens_6to_ayuntamiento_catalog,mg_ens_point_1ab1f7bcc524,6to Ayuntamiento — punto 5,5,-116.62853,31.87482,9.92,mapped_boarding_point,mg_src_rutea_6to_ayuntamiento
+mg_route_ens_6to_ayuntamiento_catalog,mg_ens_point_44ee6845e70a,6to Ayuntamiento — punto 6,6,-116.63586,31.87355,9.08,mapped_boarding_point,mg_src_rutea_6to_ayuntamiento
+mg_route_ens_6to_ayuntamiento_catalog,mg_ens_point_888f61ab7ada,6to Ayuntamiento — punto 7,7,-116.64128,31.87058,5.26,mapped_boarding_point,mg_src_rutea_6to_ayuntamiento
+mg_route_ens_6to_ayuntamiento_catalog,mg_ens_point_734bf1fc0c6f,6to Ayuntamiento — punto 8,8,-116.64739,31.86966,6.43,mapped_boarding_point,mg_src_rutea_6to_ayuntamiento
+mg_route_ens_6to_ayuntamiento_catalog,mg_ens_point_e85b9757edd1,6to Ayuntamiento — punto 9,9,-116.64664,31.87443,4.86,mapped_boarding_point,mg_src_rutea_6to_ayuntamiento
+mg_route_ens_6to_ayuntamiento_catalog,mg_ens_point_7af1ac4062b4,6to Ayuntamiento — punto 10,10,-116.64818,31.87671,5.74,mapped_boarding_point,mg_src_rutea_6to_ayuntamiento
+mg_route_ens_6to_ayuntamiento_catalog,mg_ens_point_7af1ac4062b4,6to Ayuntamiento — punto 10,11,-116.64818,31.87671,5.74,mapped_boarding_point,mg_src_rutea_6to_ayuntamiento
+mg_route_ens_6to_ayuntamiento_catalog,mg_ens_point_75b9b48509d7,6to Ayuntamiento — punto 12,12,-116.64353,31.88268,8.93,mapped_boarding_point,mg_src_rutea_6to_ayuntamiento
+mg_route_ens_6to_ayuntamiento_catalog,mg_ens_point_77e10591f33c,6to Ayuntamiento — punto 13,13,-116.64215,31.8833,1.58,mapped_boarding_point,mg_src_rutea_6to_ayuntamiento
+mg_route_ens_6to_ayuntamiento_catalog,mg_ens_point_0636a515b666,6to Ayuntamiento — punto 14,14,-116.64221,31.88419,8.06,mapped_boarding_point,mg_src_rutea_6to_ayuntamiento
+mg_route_ens_6to_ayuntamiento_catalog,mg_ens_point_35fad3fc4130,6to Ayuntamiento — punto 15,15,-116.64103,31.88446,5.83,mapped_boarding_point,mg_src_rutea_6to_ayuntamiento
+mg_route_ens_6to_ayuntamiento_catalog,mg_ens_point_4821f0e906c1,6to Ayuntamiento — punto 16,16,-116.64015,31.88595,6.65,mapped_boarding_point,mg_src_rutea_6to_ayuntamiento
+mg_route_ens_6to_ayuntamiento_catalog,mg_ens_point_b5f473633d09,6to Ayuntamiento — punto 17,17,-116.64034,31.88773,7.76,mapped_boarding_point,mg_src_rutea_6to_ayuntamiento
+mg_route_ens_6to_ayuntamiento_catalog,mg_ens_point_b69912ae9900,6to Ayuntamiento — punto 18,18,-116.63967,31.88863,6.63,mapped_boarding_point,mg_src_rutea_6to_ayuntamiento
+mg_route_ens_6to_ayuntamiento_catalog,mg_ens_point_e8092a4f7626,6to Ayuntamiento — punto 19,19,-116.63917,31.88905,2.53,mapped_boarding_point,mg_src_rutea_6to_ayuntamiento
+mg_route_ens_6to_ayuntamiento_catalog,mg_ens_point_92dff70e226e,6to Ayuntamiento — punto 20,20,-116.63682,31.88864,4.36,mapped_boarding_point,mg_src_rutea_6to_ayuntamiento
+mg_route_ens_6to_ayuntamiento_catalog,mg_ens_point_8d25d8a110b2,6to Ayuntamiento — punto 21,21,-116.63647,31.88946,9.81,mapped_boarding_point,mg_src_rutea_6to_ayuntamiento
+mg_route_ens_6to_ayuntamiento_catalog,mg_ens_point_8b2a4f5d2177,6to Ayuntamiento — punto 22,22,-116.63912,31.88913,0.77,mapped_boarding_point,mg_src_rutea_6to_ayuntamiento
+mg_route_ens_6to_ayuntamiento_catalog,mg_ens_point_a0663797984d,6to Ayuntamiento — punto 23,23,-116.64049,31.8877,3.86,mapped_boarding_point,mg_src_rutea_6to_ayuntamiento
+mg_route_ens_6to_ayuntamiento_catalog,mg_ens_point_2ea155519395,6to Ayuntamiento — punto 24,24,-116.64172,31.88478,5.1,mapped_boarding_point,mg_src_rutea_6to_ayuntamiento
+mg_route_ens_6to_ayuntamiento_catalog,mg_ens_point_b14bc0d4ad65,6to Ayuntamiento — punto 25,25,-116.64235,31.88424,3.06,mapped_boarding_point,mg_src_rutea_6to_ayuntamiento
+mg_route_ens_6to_ayuntamiento_catalog,mg_ens_point_af028c87fa86,6to Ayuntamiento — punto 26,26,-116.64285,31.88501,5.06,mapped_boarding_point,mg_src_rutea_6to_ayuntamiento
+mg_route_ens_6to_ayuntamiento_catalog,mg_ens_point_bc2129433854,6to Ayuntamiento — punto 27,27,-116.64475,31.88389,2.92,mapped_boarding_point,mg_src_rutea_6to_ayuntamiento
+mg_route_ens_6to_ayuntamiento_catalog,mg_ens_point_f6d3256944ae,6to Ayuntamiento — punto 28,28,-116.64275,31.88449,3.74,mapped_boarding_point,mg_src_rutea_6to_ayuntamiento
+mg_route_ens_6to_ayuntamiento_catalog,mg_ens_point_51d019fd199d,6to Ayuntamiento — punto 29,29,-116.64391,31.88302,5.35,mapped_boarding_point,mg_src_rutea_6to_ayuntamiento
+mg_route_ens_6to_ayuntamiento_catalog,mg_ens_point_b3f1669ea662,6to Ayuntamiento — punto 30,30,-116.6484,31.87672,4.08,mapped_boarding_point,mg_src_rutea_6to_ayuntamiento
+mg_route_ens_6to_ayuntamiento_catalog,mg_ens_point_1e2b95798402,6to Ayuntamiento — punto 31,31,-116.64748,31.86929,4.76,mapped_boarding_point,mg_src_rutea_6to_ayuntamiento
+mg_route_ens_6to_ayuntamiento_catalog,mg_ens_point_70a8dc369b83,6to Ayuntamiento — punto 32,32,-116.64717,31.86904,5.23,mapped_boarding_point,mg_src_rutea_6to_ayuntamiento
+mg_route_ens_6to_ayuntamiento_catalog,mg_ens_point_5c2631b51f9a,6to Ayuntamiento — punto 33,33,-116.63602,31.87318,5.94,mapped_boarding_point,mg_src_rutea_6to_ayuntamiento
+mg_route_ens_6to_ayuntamiento_catalog,mg_ens_point_00d430d8f2b3,6to Ayuntamiento — punto 34,34,-116.62735,31.87293,5.07,mapped_boarding_point,mg_src_rutea_6to_ayuntamiento
+mg_route_ens_6to_ayuntamiento_catalog,mg_ens_point_ead2565adbac,6to Ayuntamiento — punto 35,35,-116.62508,31.87204,7.83,mapped_boarding_point,mg_src_rutea_6to_ayuntamiento
+mg_route_ens_6to_ayuntamiento_catalog,mg_ens_point_eb69d27ef146,6to Ayuntamiento — punto Inicio/Fin,36,-116.62467,31.86829,7.65,terminal,mg_src_rutea_6to_ayuntamiento
+mg_route_ens_aguilas_89_catalog,mg_ens_point_fcf571feeb8b,Águilas 89 — punto Inicio/Fin,1,-116.62441,31.8634327,7.66,terminal,mg_src_rutea_aguilas_89
+mg_route_ens_aguilas_89_catalog,mg_ens_point_b4b6057e230b,Águilas 89 — punto 2,2,-116.6231256,31.866889,11.62,mapped_boarding_point,mg_src_rutea_aguilas_89
+mg_route_ens_aguilas_89_catalog,mg_ens_point_54bb40ebefca,Águilas 89 — punto 3,3,-116.6203257,31.866744,3.58,mapped_boarding_point,mg_src_rutea_aguilas_89
+mg_route_ens_aguilas_89_catalog,mg_ens_point_fb985681f3ec,Águilas 89 — punto 4,4,-116.6154521,31.8649869,2.02,mapped_boarding_point,mg_src_rutea_aguilas_89
+mg_route_ens_aguilas_89_catalog,mg_ens_point_fd6f9924dea8,Águilas 89 — punto 5,5,-116.61427,31.86451,6.74,mapped_boarding_point,mg_src_rutea_aguilas_89
+mg_route_ens_aguilas_89_catalog,mg_ens_point_55d660237676,Águilas 89 — punto 6,6,-116.6118422,31.8636608,3.12,mapped_boarding_point,mg_src_rutea_aguilas_89
+mg_route_ens_aguilas_89_catalog,mg_ens_point_b61a90a2480e,Águilas 89 — punto 7,7,-116.6081384,31.8624574,7.74,mapped_boarding_point,mg_src_rutea_aguilas_89
+mg_route_ens_aguilas_89_catalog,mg_ens_point_f5930ea519c9,Águilas 89 — punto 8,8,-116.6075466,31.8630343,6.62,mapped_boarding_point,mg_src_rutea_aguilas_89
+mg_route_ens_aguilas_89_catalog,mg_ens_point_7c1bb1fcd8ec,Águilas 89 — punto 9,9,-116.6018915,31.8634025,5.04,mapped_boarding_point,mg_src_rutea_aguilas_89
+mg_route_ens_aguilas_89_catalog,mg_ens_point_500497bec550,Águilas 89 — punto 10,10,-116.5995191,31.8637548,4.29,mapped_boarding_point,mg_src_rutea_aguilas_89
+mg_route_ens_aguilas_89_catalog,mg_ens_point_c8cda61fc76d,Águilas 89 — punto 11,11,-116.5940819,31.8645267,5.18,mapped_boarding_point,mg_src_rutea_aguilas_89
+mg_route_ens_aguilas_89_catalog,mg_ens_point_0999c1b0b65d,Águilas 89 — punto 12,12,-116.5921216,31.8648268,3.3,mapped_boarding_point,mg_src_rutea_aguilas_89
+mg_route_ens_aguilas_89_catalog,mg_ens_point_129d1e8aafe6,Águilas 89 — punto 13,13,-116.5863032,31.8656683,2.58,mapped_boarding_point,mg_src_rutea_aguilas_89
+mg_route_ens_aguilas_89_catalog,mg_ens_point_19cd1644ce3a,Águilas 89 — punto 14,14,-116.584,31.86595,7.73,mapped_boarding_point,mg_src_rutea_aguilas_89
+mg_route_ens_aguilas_89_catalog,mg_ens_point_f58acb5137e3,Águilas 89 — punto 15,15,-116.5824066,31.8664601,7.58,mapped_boarding_point,mg_src_rutea_aguilas_89
+mg_route_ens_aguilas_89_catalog,mg_ens_point_42c28519b29e,Águilas 89 — punto 16,16,-116.5738976,31.8748916,17.5,mapped_boarding_point,mg_src_rutea_aguilas_89
+mg_route_ens_aguilas_89_catalog,mg_ens_point_0da0da0dd692,Águilas 89 — punto 17,17,-116.5747063,31.8770808,7.03,mapped_boarding_point,mg_src_rutea_aguilas_89
+mg_route_ens_aguilas_89_catalog,mg_ens_point_58468e498622,Águilas 89 — punto 18,18,-116.5771106,31.8805755,4.49,mapped_boarding_point,mg_src_rutea_aguilas_89
+mg_route_ens_aguilas_89_catalog,mg_ens_point_b0c32299dda6,Águilas 89 — punto 19,19,-116.5725803,31.8871886,5.56,mapped_boarding_point,mg_src_rutea_aguilas_89
+mg_route_ens_aguilas_89_catalog,mg_ens_point_52ed8be0c714,Águilas 89 — punto 20,20,-116.5702123,31.8882903,3.94,mapped_boarding_point,mg_src_rutea_aguilas_89
+mg_route_ens_aguilas_89_catalog,mg_ens_point_a14af09b32e4,Águilas 89 — punto 21,21,-116.568666,31.8891281,6.1,mapped_boarding_point,mg_src_rutea_aguilas_89
+mg_route_ens_aguilas_89_catalog,mg_ens_point_66c995eb2571,Águilas 89 — punto 22,22,-116.5682888,31.8893086,6.4,mapped_boarding_point,mg_src_rutea_aguilas_89
+mg_route_ens_aguilas_89_catalog,mg_ens_point_d19bcf51acda,Águilas 89 — punto 23,23,-116.5641545,31.8909152,5.71,mapped_boarding_point,mg_src_rutea_aguilas_89
+mg_route_ens_aguilas_89_catalog,mg_ens_point_1cfe113cfaba,Águilas 89 — punto 24,24,-116.5618656,31.8915076,9.38,mapped_boarding_point,mg_src_rutea_aguilas_89
+mg_route_ens_aguilas_89_catalog,mg_ens_point_ec04ee77bdaf,Águilas 89 — punto 25,25,-116.5597574,31.8922776,12.57,mapped_boarding_point,mg_src_rutea_aguilas_89
+mg_route_ens_aguilas_89_catalog,mg_ens_point_54d4a619a0ea,Águilas 89 — punto 26,26,-116.5566996,31.8946938,5.4,mapped_boarding_point,mg_src_rutea_aguilas_89
+mg_route_ens_aguilas_89_catalog,mg_ens_point_434ad84a0501,Águilas 89 — punto 27,27,-116.557274,31.8958162,3.19,mapped_boarding_point,mg_src_rutea_aguilas_89
+mg_route_ens_aguilas_89_catalog,mg_ens_point_540b8ce5da43,Águilas 89 — punto 28,28,-116.5600484,31.8948308,3.47,mapped_boarding_point,mg_src_rutea_aguilas_89
+mg_route_ens_aguilas_89_catalog,mg_ens_point_bbd92c8dd921,Águilas 89 — punto 29,29,-116.5612725,31.8943574,0.76,mapped_boarding_point,mg_src_rutea_aguilas_89
+mg_route_ens_aguilas_89_catalog,mg_ens_point_45985be5f3a8,Águilas 89 — punto 30,30,-116.5620372,31.8940978,2.53,mapped_boarding_point,mg_src_rutea_aguilas_89
+mg_route_ens_aguilas_89_catalog,mg_ens_point_9009fb196211,Águilas 89 — punto 31,31,-116.5639963,31.8933093,0.92,mapped_boarding_point,mg_src_rutea_aguilas_89
+mg_route_ens_aguilas_89_catalog,mg_ens_point_3d97c1112815,Águilas 89 — punto 32,32,-116.5642655,31.8909827,3.57,mapped_boarding_point,mg_src_rutea_aguilas_89
+mg_route_ens_aguilas_89_catalog,mg_ens_point_cc5ee44f0d20,Águilas 89 — punto 33,33,-116.5728113,31.8870975,3.9,mapped_boarding_point,mg_src_rutea_aguilas_89
+mg_route_ens_aguilas_89_catalog,mg_ens_point_bbde771fb703,Águilas 89 — punto 34,34,-116.577117,31.8803344,2.63,mapped_boarding_point,mg_src_rutea_aguilas_89
+mg_route_ens_aguilas_89_catalog,mg_ens_point_fc46b9189cea,Águilas 89 — punto 35,35,-116.5751851,31.8773527,3.22,mapped_boarding_point,mg_src_rutea_aguilas_89
+mg_route_ens_aguilas_89_catalog,mg_ens_point_a953e1424e9b,Águilas 89 — punto 36,36,-116.5798833,31.8731565,7.27,mapped_boarding_point,mg_src_rutea_aguilas_89
+mg_route_ens_aguilas_89_catalog,mg_ens_point_9f5020f226a7,Águilas 89 — punto 37,37,-116.5843026,31.8661125,6.95,mapped_boarding_point,mg_src_rutea_aguilas_89
+mg_route_ens_aguilas_89_catalog,mg_ens_point_63eb878c65f7,Águilas 89 — punto 38,38,-116.5882941,31.86559,11.6,mapped_boarding_point,mg_src_rutea_aguilas_89
+mg_route_ens_aguilas_89_catalog,mg_ens_point_8175f1302b5a,Águilas 89 — punto 39,39,-116.5907805,31.8652195,9.42,mapped_boarding_point,mg_src_rutea_aguilas_89
+mg_route_ens_aguilas_89_catalog,mg_ens_point_4fd012cae079,Águilas 89 — punto 40,40,-116.5919036,31.8650267,6.1,mapped_boarding_point,mg_src_rutea_aguilas_89
+mg_route_ens_aguilas_89_catalog,mg_ens_point_8175f1302b5a,Águilas 89 — punto 39,41,-116.5907805,31.8652195,9.42,mapped_boarding_point,mg_src_rutea_aguilas_89
+mg_route_ens_aguilas_89_catalog,mg_ens_point_4fd012cae079,Águilas 89 — punto 40,42,-116.5919036,31.8650267,6.1,mapped_boarding_point,mg_src_rutea_aguilas_89
+mg_route_ens_aguilas_89_catalog,mg_ens_point_faf55e3b1f76,Águilas 89 — punto 43,43,-116.5942251,31.8647138,8.6,mapped_boarding_point,mg_src_rutea_aguilas_89
+mg_route_ens_aguilas_89_catalog,mg_ens_point_c19cd5cbc6e6,Águilas 89 — punto 44,44,-116.5999201,31.8638968,8.54,mapped_boarding_point,mg_src_rutea_aguilas_89
+mg_route_ens_aguilas_89_catalog,mg_ens_point_6f25ceb19fa3,Águilas 89 — punto 45,45,-116.6078752,31.8633091,3.76,mapped_boarding_point,mg_src_rutea_aguilas_89
+mg_route_ens_aguilas_89_catalog,mg_ens_point_674b9f177c0d,Águilas 89 — punto 46,46,-116.6141898,31.8646577,9.31,mapped_boarding_point,mg_src_rutea_aguilas_89
+mg_route_ens_aguilas_89_catalog,mg_ens_point_8a0cbf92ff2b,Águilas 89 — punto 47,47,-116.6144721,31.8647297,6.15,mapped_boarding_point,mg_src_rutea_aguilas_89
+mg_route_ens_aguilas_89_catalog,mg_ens_point_2addba014beb,Águilas 89 — punto 48,48,-116.6192997,31.8664903,6.42,mapped_boarding_point,mg_src_rutea_aguilas_89
+mg_route_ens_aguilas_89_catalog,mg_ens_point_759d715df79a,Águilas 89 — punto 49,49,-116.6217519,31.867391,7.86,mapped_boarding_point,mg_src_rutea_aguilas_89
+mg_route_ens_aguilas_89_catalog,mg_ens_point_2d2c2ee31190,Águilas 89 — punto 50,50,-116.623143,31.8671344,1.2,mapped_boarding_point,mg_src_rutea_aguilas_89
+mg_route_ens_aguilas_89_catalog,mg_ens_point_d12249578cb7,Águilas 89 — punto 51,51,-116.61247,31.86399,4.87,mapped_boarding_point,mg_src_rutea_aguilas_89
+mg_route_ens_aguilas_89_catalog,mg_ens_point_fcf571feeb8b,Águilas 89 — punto Inicio/Fin,52,-116.62441,31.8634327,7.66,terminal,mg_src_rutea_aguilas_89
+mg_route_ens_amp_indeco_catalog,mg_ens_point_eb69d27ef146,6to Ayuntamiento — punto Inicio/Fin,1,-116.62467,31.86829,7.13,terminal,mg_src_rutea_amp_indeco
+mg_route_ens_amp_indeco_catalog,mg_ens_point_516a25ccc8ac,Amp. Indeco — punto 2,2,-116.62299,31.86645,7.83,mapped_boarding_point,mg_src_rutea_amp_indeco
+mg_route_ens_amp_indeco_catalog,mg_ens_point_d4bbbe5bddd9,Amp. Indeco — punto 3,3,-116.61951,31.86518,7.08,mapped_boarding_point,mg_src_rutea_amp_indeco
+mg_route_ens_amp_indeco_catalog,mg_ens_point_3944b60af5b5,Amp. Indeco — punto 4,4,-116.61469,31.8634,8.16,mapped_boarding_point,mg_src_rutea_amp_indeco
+mg_route_ens_amp_indeco_catalog,mg_ens_point_37d343f978d5,Amp. Indeco — punto 5,5,-116.61227,31.86255,4.24,mapped_boarding_point,mg_src_rutea_amp_indeco
+mg_route_ens_amp_indeco_catalog,mg_ens_point_87ff4a362cdd,Amp. Indeco — punto 6,6,-116.6087,31.86117,10.72,mapped_boarding_point,mg_src_rutea_amp_indeco
+mg_route_ens_amp_indeco_catalog,mg_ens_point_5683afb59a08,Amp. Indeco — punto 8,7,-116.60656,31.86077,5.34,mapped_boarding_point,mg_src_rutea_amp_indeco
+mg_route_ens_amp_indeco_catalog,mg_ens_point_8899eef55f77,Amp. Indeco — punto 9,8,-116.6077,31.86657,6.78,mapped_boarding_point,mg_src_rutea_amp_indeco
+mg_route_ens_amp_indeco_catalog,mg_ens_point_7baed8a9692c,Amp. Indeco — punto 10,9,-116.60829,31.86955,3.61,mapped_boarding_point,mg_src_rutea_amp_indeco
+mg_route_ens_amp_indeco_catalog,mg_ens_point_f85c467a492a,Amp. Indeco — punto 11,10,-116.60919,31.87419,7.06,mapped_boarding_point,mg_src_rutea_amp_indeco
+mg_route_ens_amp_indeco_catalog,mg_ens_point_2ca18c84b5f1,Amp. Indeco — punto 12,11,-116.60995,31.87834,5.78,mapped_boarding_point,mg_src_rutea_amp_indeco
+mg_route_ens_amp_indeco_catalog,mg_ens_point_1258e5c81982,Amp. Indeco — punto 13,12,-116.60567,31.87896,4.96,mapped_boarding_point,mg_src_rutea_amp_indeco
+mg_route_ens_amp_indeco_catalog,mg_ens_point_5f1f88cc2fdb,Amp. Indeco — punto 14,13,-116.60351,31.87925,5.43,mapped_boarding_point,mg_src_rutea_amp_indeco
+mg_route_ens_amp_indeco_catalog,mg_ens_point_9b486d1698e6,Amp. Indeco — punto 15,14,-116.60149,31.87968,7.65,mapped_boarding_point,mg_src_rutea_amp_indeco
+mg_route_ens_amp_indeco_catalog,mg_ens_point_2c19714d1852,Amp. Indeco — punto 16,15,-116.60176,31.88115,8.86,mapped_boarding_point,mg_src_rutea_amp_indeco
+mg_route_ens_amp_indeco_catalog,mg_ens_point_e3a4cacfaca6,Amp. Indeco — punto 17,16,-116.60195,31.88194,4.74,mapped_boarding_point,mg_src_rutea_amp_indeco
+mg_route_ens_amp_indeco_catalog,mg_ens_point_bfd569391892,Amp. Indeco — punto 18,17,-116.59925,31.88235,5.51,mapped_boarding_point,mg_src_rutea_amp_indeco
+mg_route_ens_amp_indeco_catalog,mg_ens_point_e13bfdee69a5,Amp. Indeco — punto 19,18,-116.5959,31.88315,1.44,mapped_boarding_point,mg_src_rutea_amp_indeco
+mg_route_ens_amp_indeco_catalog,mg_ens_point_080e61458c7a,Amp. Indeco — punto 20,19,-116.59395,31.88395,7.08,mapped_boarding_point,mg_src_rutea_amp_indeco
+mg_route_ens_amp_indeco_catalog,mg_ens_point_b04b6c1288d7,Amp. Indeco — punto 21,20,-116.59337,31.88427,5.14,mapped_boarding_point,mg_src_rutea_amp_indeco
+mg_route_ens_amp_indeco_catalog,mg_ens_point_4f0df8989dad,Amp. Indeco — punto 22,21,-116.59435,31.88607,6.96,mapped_boarding_point,mg_src_rutea_amp_indeco
+mg_route_ens_amp_indeco_catalog,mg_ens_point_d31f7e8f7471,Amp. Indeco — punto 23,22,-116.58967,31.88941,3.82,mapped_boarding_point,mg_src_rutea_amp_indeco
+mg_route_ens_amp_indeco_catalog,mg_ens_point_866a6d4c4fd5,Amp. Indeco — punto 24,23,-116.58978,31.88992,7.49,mapped_boarding_point,mg_src_rutea_amp_indeco
+mg_route_ens_amp_indeco_catalog,mg_ens_point_9d5b955ec5dd,Amp. Indeco — punto 25,24,-116.58676,31.89105,6.47,mapped_boarding_point,mg_src_rutea_amp_indeco
+mg_route_ens_amp_indeco_catalog,mg_ens_point_26995cf54467,Amp. Indeco — punto 26,25,-116.584,31.89204,5.54,mapped_boarding_point,mg_src_rutea_amp_indeco
+mg_route_ens_amp_indeco_catalog,mg_ens_point_fa5051140db5,Amp. Indeco — punto 27,26,-116.57814,31.89475,4.48,mapped_boarding_point,mg_src_rutea_amp_indeco
+mg_route_ens_amp_indeco_catalog,mg_ens_point_160e49af23bb,Amp. Indeco — punto 28,27,-116.57727,31.89608,10.26,mapped_boarding_point,mg_src_rutea_amp_indeco
+mg_route_ens_amp_indeco_catalog,mg_ens_point_f5837eeeb8ff,Amp. Indeco — punto 29,28,-116.57666,31.89838,9.73,mapped_boarding_point,mg_src_rutea_amp_indeco
+mg_route_ens_amp_indeco_catalog,mg_ens_point_5b9479c94180,Amp. Indeco — punto 30,29,-116.57742,31.90005,3.21,mapped_boarding_point,mg_src_rutea_amp_indeco
+mg_route_ens_amp_indeco_catalog,mg_ens_point_5ebd243b80af,Amp. Indeco — punto 31,30,-116.57603,31.90289,4.9,mapped_boarding_point,mg_src_rutea_amp_indeco
+mg_route_ens_amp_indeco_catalog,mg_ens_point_ced7d187f0db,Amp. Indeco — punto 32,31,-116.57591,31.90258,8.63,mapped_boarding_point,mg_src_rutea_amp_indeco
+mg_route_ens_amp_indeco_catalog,mg_ens_point_e9aa4b0f1a0c,Amp. Indeco — punto 33,32,-116.57562,31.90254,0.96,mapped_boarding_point,mg_src_rutea_amp_indeco
+mg_route_ens_amp_indeco_catalog,mg_ens_point_501b3025b062,Amp. Indeco — punto 34,33,-116.57363,31.90251,3.0,mapped_boarding_point,mg_src_rutea_amp_indeco
+mg_route_ens_amp_indeco_catalog,mg_ens_point_053298be9e04,Amp. Indeco — punto 35,34,-116.56975,31.90226,6.75,mapped_boarding_point,mg_src_rutea_amp_indeco
+mg_route_ens_amp_indeco_catalog,mg_ens_point_ed55426a3b86,Amp. Indeco — punto 36,35,-116.56948,31.90185,4.48,mapped_boarding_point,mg_src_rutea_amp_indeco
+mg_route_ens_amp_indeco_catalog,mg_ens_point_285d9e50d30d,Amp. Indeco — punto 37,36,-116.56899,31.90021,5.48,mapped_boarding_point,mg_src_rutea_amp_indeco
+mg_route_ens_amp_indeco_catalog,mg_ens_point_881c412e28b6,Amp. Indeco — punto 38,37,-116.56964,31.89901,4.78,mapped_boarding_point,mg_src_rutea_amp_indeco
+mg_route_ens_amp_indeco_catalog,mg_ens_point_186ce2b1fd42,Amp. Indeco — punto 39,38,-116.57791,31.89502,1.01,mapped_boarding_point,mg_src_rutea_amp_indeco
+mg_route_ens_amp_indeco_catalog,mg_ens_point_fa595ce5cf17,Amp. Indeco — punto 40,39,-116.58078,31.89402,4.19,mapped_boarding_point,mg_src_rutea_amp_indeco
+mg_route_ens_amp_indeco_catalog,mg_ens_point_a533c303cc69,Amp. Indeco — punto 41,40,-116.58972,31.88956,4.77,mapped_boarding_point,mg_src_rutea_amp_indeco
+mg_route_ens_amp_indeco_catalog,mg_ens_point_de70b97e2215,Amp. Indeco — punto 42,41,-116.59445,31.88603,1.76,mapped_boarding_point,mg_src_rutea_amp_indeco
+mg_route_ens_amp_indeco_catalog,mg_ens_point_8bc03ffdeb6c,Amp. Indeco — punto 43,42,-116.59733,31.88284,2.79,mapped_boarding_point,mg_src_rutea_amp_indeco
+mg_route_ens_amp_indeco_catalog,mg_ens_point_1f6c304a59a9,Amp. Indeco — punto 44,43,-116.59871,31.88257,3.04,mapped_boarding_point,mg_src_rutea_amp_indeco
+mg_route_ens_amp_indeco_catalog,mg_ens_point_348193e2aa4f,Amp. Indeco — punto 45,44,-116.59931,31.88245,4.18,mapped_boarding_point,mg_src_rutea_amp_indeco
+mg_route_ens_amp_indeco_catalog,mg_ens_point_868082d49fbe,Amp. Indeco — punto 46,45,-116.60197,31.88205,3.4,mapped_boarding_point,mg_src_rutea_amp_indeco
+mg_route_ens_amp_indeco_catalog,mg_ens_point_84e9a121798c,Amp. Indeco — punto 47,46,-116.6017,31.87968,6.56,mapped_boarding_point,mg_src_rutea_amp_indeco
+mg_route_ens_amp_indeco_catalog,mg_ens_point_4fba02d6e08c,Amp. Indeco — punto 48,47,-116.60369,31.87935,6.29,mapped_boarding_point,mg_src_rutea_amp_indeco
+mg_route_ens_amp_indeco_catalog,mg_ens_point_b3eb08cfef13,Amp. Indeco — punto 49,48,-116.60489,31.87919,6.36,mapped_boarding_point,mg_src_rutea_amp_indeco
+mg_route_ens_amp_indeco_catalog,mg_ens_point_88323170692a,Amp. Indeco — punto 50,49,-116.61022,31.87809,5.99,mapped_boarding_point,mg_src_rutea_amp_indeco
+mg_route_ens_amp_indeco_catalog,mg_ens_point_8e925b547604,Amp. Indeco — punto 51,50,-116.60925,31.87323,6.67,mapped_boarding_point,mg_src_rutea_amp_indeco
+mg_route_ens_amp_indeco_catalog,mg_ens_point_b72e7bad0362,Amp. Indeco — punto 52,51,-116.60832,31.86843,7.78,mapped_boarding_point,mg_src_rutea_amp_indeco
+mg_route_ens_amp_indeco_catalog,mg_ens_point_f5295c32831b,Amp. Indeco — punto 53,52,-116.60767,31.86495,8.55,mapped_boarding_point,mg_src_rutea_amp_indeco
+mg_route_ens_amp_indeco_catalog,mg_ens_point_e29107788d9f,Amp. Indeco — punto 54,53,-116.60877,31.86155,6.83,mapped_boarding_point,mg_src_rutea_amp_indeco
+mg_route_ens_amp_indeco_catalog,mg_ens_point_1a4c9250abf7,Amp. Indeco — punto 55,54,-116.60893,31.86151,11.19,mapped_boarding_point,mg_src_rutea_amp_indeco
+mg_route_ens_amp_indeco_catalog,mg_ens_point_e1d3c8c6642e,Amp. Indeco — punto 56,55,-116.615,31.86372,10.22,mapped_boarding_point,mg_src_rutea_amp_indeco
+mg_route_ens_amp_indeco_catalog,mg_ens_point_f2be88e04ed9,Amp. Indeco — punto 57,56,-116.61999,31.86552,8.64,mapped_boarding_point,mg_src_rutea_amp_indeco
+mg_route_ens_amp_indeco_catalog,mg_ens_point_749cef827d38,Amp. Indeco — punto Inicio/Fin,57,-116.62358,31.86683,6.51,terminal,mg_src_rutea_amp_indeco
+mg_route_ens_buena_vista_ensenada_catalog,mg_ens_point_8d20f8bf97b3,Buena Vista - Ensenada — punto Inicio/Fin,1,-116.62357,31.86756,15.59,terminal,mg_src_rutea_buena_vista_ensenada
+mg_route_ens_buena_vista_ensenada_catalog,mg_ens_point_c22396b44897,Buena Vista - Ensenada — punto 02,2,-116.61762,31.86941,3.34,mapped_boarding_point,mg_src_rutea_buena_vista_ensenada
+mg_route_ens_buena_vista_ensenada_catalog,mg_ens_point_8473b414547f,Buena Vista - Ensenada — punto 03,3,-116.61396,31.86805,3.33,mapped_boarding_point,mg_src_rutea_buena_vista_ensenada
+mg_route_ens_buena_vista_ensenada_catalog,mg_ens_point_5150d57f1254,Buena Vista - Ensenada — punto 04,4,-116.61034,31.86672,4.89,mapped_boarding_point,mg_src_rutea_buena_vista_ensenada
+mg_route_ens_buena_vista_ensenada_catalog,mg_ens_point_f5344b707132,Buena Vista - Ensenada — punto 05,5,-116.60763,31.86499,4.57,mapped_boarding_point,mg_src_rutea_buena_vista_ensenada
+mg_route_ens_buena_vista_ensenada_catalog,mg_ens_point_c8f347356e8a,Buena Vista - Ensenada — punto 06,6,-116.60618,31.85762,3.92,mapped_boarding_point,mg_src_rutea_buena_vista_ensenada
+mg_route_ens_buena_vista_ensenada_catalog,mg_ens_point_943b17fff460,Buena Vista - Ensenada — punto 07,7,-116.60477,31.85041,4.18,mapped_boarding_point,mg_src_rutea_buena_vista_ensenada
+mg_route_ens_buena_vista_ensenada_catalog,mg_ens_point_1a485afd8336,Buena Vista - Ensenada — punto 13,8,-116.60579,31.85547,6.09,mapped_boarding_point,mg_src_rutea_buena_vista_ensenada
+mg_route_ens_buena_vista_ensenada_catalog,mg_ens_point_40c73ac3b6ab,Buena Vista - Ensenada — punto 08,9,-116.60339,31.84235,26.07,mapped_boarding_point,mg_src_rutea_buena_vista_ensenada
+mg_route_ens_buena_vista_ensenada_catalog,mg_ens_point_dc3962d12132,Buena Vista - Ensenada — punto 09,10,-116.60227,31.83707,16.84,mapped_boarding_point,mg_src_rutea_buena_vista_ensenada
+mg_route_ens_buena_vista_ensenada_catalog,mg_ens_point_245861f4223b,Buena Vista - Ensenada — punto 10,11,-116.60122,31.83265,5.14,mapped_boarding_point,mg_src_rutea_buena_vista_ensenada
+mg_route_ens_buena_vista_ensenada_catalog,mg_ens_point_9f42c0babea4,Buena Vista - Ensenada — punto 11,12,-116.60082,31.83035,4.48,mapped_boarding_point,mg_src_rutea_buena_vista_ensenada
+mg_route_ens_buena_vista_ensenada_catalog,mg_ens_point_3c3d8ef97e72,Buena Vista - Ensenada — punto 12,13,-116.60038,31.82786,10.33,mapped_boarding_point,mg_src_rutea_buena_vista_ensenada
+mg_route_ens_buena_vista_ensenada_catalog,mg_ens_point_5f0a4ecaac44,Buena Vista - Ensenada — punto 13,14,-116.60007,31.82652,5.63,mapped_boarding_point,mg_src_rutea_buena_vista_ensenada
+mg_route_ens_buena_vista_ensenada_catalog,mg_ens_point_6957d2d2bf35,Buena Vista - Ensenada — punto 14,15,-116.59967,31.82465,5.09,mapped_boarding_point,mg_src_rutea_buena_vista_ensenada
+mg_route_ens_buena_vista_ensenada_catalog,mg_ens_point_f508c686cca5,Buena Vista - Ensenada — punto 15,16,-116.59903,31.82089,15.71,mapped_boarding_point,mg_src_rutea_buena_vista_ensenada
+mg_route_ens_buena_vista_ensenada_catalog,mg_ens_point_784f1af6fc54,Buena Vista - Ensenada — punto 16,17,-116.59805,31.81642,4.75,mapped_boarding_point,mg_src_rutea_buena_vista_ensenada
+mg_route_ens_buena_vista_ensenada_catalog,mg_ens_point_ab960f2a7c03,Buena Vista - Ensenada — punto 17,18,-116.59759,31.81406,5.55,mapped_boarding_point,mg_src_rutea_buena_vista_ensenada
+mg_route_ens_buena_vista_ensenada_catalog,mg_ens_point_b9e60574b507,Buena Vista - Ensenada — punto 18,19,-116.59743,31.81312,8.71,mapped_boarding_point,mg_src_rutea_buena_vista_ensenada
+mg_route_ens_buena_vista_ensenada_catalog,mg_ens_point_13885b824f13,Buena Vista - Ensenada — punto 19,20,-116.59667,31.80957,6.16,mapped_boarding_point,mg_src_rutea_buena_vista_ensenada
+mg_route_ens_buena_vista_ensenada_catalog,mg_ens_point_bf86386796eb,Buena Vista - Ensenada — punto 20,21,-116.59244,31.78816,6.56,mapped_boarding_point,mg_src_rutea_buena_vista_ensenada
+mg_route_ens_buena_vista_ensenada_catalog,mg_ens_point_fc209348d587,Buena Vista - Ensenada — punto 21,22,-116.59212,31.78666,4.08,mapped_boarding_point,mg_src_rutea_buena_vista_ensenada
+mg_route_ens_buena_vista_ensenada_catalog,mg_ens_point_7e67049700fe,Buena Vista - Ensenada — punto 22,23,-116.59151,31.78354,5.41,mapped_boarding_point,mg_src_rutea_buena_vista_ensenada
+mg_route_ens_buena_vista_ensenada_catalog,mg_ens_point_bd3da23264f0,Buena Vista - Ensenada — punto 23,24,-116.59128,31.78231,5.97,mapped_boarding_point,mg_src_rutea_buena_vista_ensenada
+mg_route_ens_buena_vista_ensenada_catalog,mg_ens_point_cd4307cc52a7,Buena Vista - Ensenada — punto 24,25,-116.59049,31.77835,5.2,mapped_boarding_point,mg_src_rutea_buena_vista_ensenada
+mg_route_ens_buena_vista_ensenada_catalog,mg_ens_point_1392130e12f3,Buena Vista - Ensenada — punto 25,26,-116.58738,31.76243,8.45,mapped_boarding_point,mg_src_rutea_buena_vista_ensenada
+mg_route_ens_buena_vista_ensenada_catalog,mg_ens_point_3e7dec70183b,Buena Vista - Ensenada — punto 26,27,-116.58565,31.75388,4.79,mapped_boarding_point,mg_src_rutea_buena_vista_ensenada
+mg_route_ens_buena_vista_ensenada_catalog,mg_ens_point_a4d84c2b3f23,Buena Vista - Ensenada — punto 27,28,-116.58393,31.7452,4.69,mapped_boarding_point,mg_src_rutea_buena_vista_ensenada
+mg_route_ens_buena_vista_ensenada_catalog,mg_ens_point_e06d0ea9be37,Buena Vista - Ensenada — punto 28,29,-116.5835,31.74299,4.67,mapped_boarding_point,mg_src_rutea_buena_vista_ensenada
+mg_route_ens_buena_vista_ensenada_catalog,mg_ens_point_1616837bc422,Buena Vista - Ensenada — punto 29,30,-116.58292,31.74006,3.98,mapped_boarding_point,mg_src_rutea_buena_vista_ensenada
+mg_route_ens_buena_vista_ensenada_catalog,mg_ens_point_b78b9f240fd1,Buena Vista - Ensenada — punto 30,31,-116.58246,31.73779,5.36,mapped_boarding_point,mg_src_rutea_buena_vista_ensenada
+mg_route_ens_buena_vista_ensenada_catalog,mg_ens_point_1b1339bb6d46,Buena Vista - Ensenada — punto 31,32,-116.58101,31.7324,8.72,mapped_boarding_point,mg_src_rutea_buena_vista_ensenada
+mg_route_ens_buena_vista_ensenada_catalog,mg_ens_point_d48d148cdc2f,Buena Vista - Ensenada — punto 32,33,-116.5791,31.73012,5.33,mapped_boarding_point,mg_src_rutea_buena_vista_ensenada
+mg_route_ens_buena_vista_ensenada_catalog,mg_ens_point_0fd3d4276e35,Buena Vista - Ensenada — punto 33,34,-116.57799,31.72881,6.02,mapped_boarding_point,mg_src_rutea_buena_vista_ensenada
+mg_route_ens_buena_vista_ensenada_catalog,mg_ens_point_7c33f4d0539c,Buena Vista - Ensenada — punto 34,35,-116.57547,31.72692,4.21,mapped_boarding_point,mg_src_rutea_buena_vista_ensenada
+mg_route_ens_buena_vista_ensenada_catalog,mg_ens_point_0eba14aa7ddf,Buena Vista - Ensenada — punto 35,36,-116.57455,31.72603,4.2,mapped_boarding_point,mg_src_rutea_buena_vista_ensenada
+mg_route_ens_buena_vista_ensenada_catalog,mg_ens_point_b9f0b22abbd2,Buena Vista - Ensenada — punto 36,37,-116.57372,31.72372,3.01,mapped_boarding_point,mg_src_rutea_buena_vista_ensenada
+mg_route_ens_buena_vista_ensenada_catalog,mg_ens_point_f11ad4210ae7,Buena Vista - Ensenada — punto 37,38,-116.57331,31.72214,3.89,mapped_boarding_point,mg_src_rutea_buena_vista_ensenada
+mg_route_ens_buena_vista_ensenada_catalog,mg_ens_point_49a3392c950a,Buena Vista - Ensenada — punto 38,39,-116.57275,31.72007,2.8,mapped_boarding_point,mg_src_rutea_buena_vista_ensenada
+mg_route_ens_buena_vista_ensenada_catalog,mg_ens_point_4ca04f833602,Buena Vista - Ensenada — punto 39,40,-116.57237,31.71861,3.26,mapped_boarding_point,mg_src_rutea_buena_vista_ensenada
+mg_route_ens_buena_vista_ensenada_catalog,mg_ens_point_d3a5551af3b3,Buena Vista - Ensenada — punto 40,41,-116.5719,31.71679,3.9,mapped_boarding_point,mg_src_rutea_buena_vista_ensenada
+mg_route_ens_buena_vista_ensenada_catalog,mg_ens_point_58b0b028cb2a,Buena Vista - Ensenada — punto 41,42,-116.57148,31.7152,3.0,mapped_boarding_point,mg_src_rutea_buena_vista_ensenada
+mg_route_ens_buena_vista_ensenada_catalog,mg_ens_point_198b5f4a47b9,Buena Vista - Ensenada — punto 42,43,-116.57067,31.71212,4.21,mapped_boarding_point,mg_src_rutea_buena_vista_ensenada
+mg_route_ens_buena_vista_ensenada_catalog,mg_ens_point_c7459803acf3,Buena Vista - Ensenada — punto 43,44,-116.57006,31.70983,2.76,mapped_boarding_point,mg_src_rutea_buena_vista_ensenada
+mg_route_ens_buena_vista_ensenada_catalog,mg_ens_point_21326e3e07d9,Buena Vista - Ensenada — punto 44,45,-116.56744,31.70658,3.16,mapped_boarding_point,mg_src_rutea_buena_vista_ensenada
+mg_route_ens_buena_vista_ensenada_catalog,mg_ens_point_1fa33f43d69c,Buena Vista - Ensenada — punto 45,46,-116.56458,31.70556,3.13,mapped_boarding_point,mg_src_rutea_buena_vista_ensenada
+mg_route_ens_buena_vista_ensenada_catalog,mg_ens_point_cb3a3015af6c,Buena Vista - Ensenada — punto 46,47,-116.56251,31.70482,3.34,mapped_boarding_point,mg_src_rutea_buena_vista_ensenada
+mg_route_ens_buena_vista_ensenada_catalog,mg_ens_point_3fc394bebafe,Buena Vista - Ensenada — punto 47,48,-116.56172,31.70453,3.37,mapped_boarding_point,mg_src_rutea_buena_vista_ensenada
+mg_route_ens_buena_vista_ensenada_catalog,mg_ens_point_4edacb7ffb39,Buena Vista - Ensenada — punto 48,49,-116.55988,31.70385,3.15,mapped_boarding_point,mg_src_rutea_buena_vista_ensenada
+mg_route_ens_buena_vista_ensenada_catalog,mg_ens_point_994cb239d217,Buena Vista - Ensenada — punto 49,50,-116.55626,31.70177,3.43,mapped_boarding_point,mg_src_rutea_buena_vista_ensenada
+mg_route_ens_buena_vista_ensenada_catalog,mg_ens_point_32d1afd9923c,Buena Vista - Ensenada — punto 50,51,-116.55348,31.70051,2.49,mapped_boarding_point,mg_src_rutea_buena_vista_ensenada
+mg_route_ens_buena_vista_ensenada_catalog,mg_ens_point_8ea23f457fca,Buena Vista - Ensenada — punto 51,52,-116.55034,31.69914,3.56,mapped_boarding_point,mg_src_rutea_buena_vista_ensenada
+mg_route_ens_buena_vista_ensenada_catalog,mg_ens_point_a37b456bfc2a,Buena Vista - Ensenada — punto 52,53,-116.54968,31.69876,2.51,mapped_boarding_point,mg_src_rutea_buena_vista_ensenada
+mg_route_ens_buena_vista_ensenada_catalog,mg_ens_point_003d90dbe48f,Buena Vista - Ensenada — punto 53,54,-116.54062,31.69308,3.04,mapped_boarding_point,mg_src_rutea_buena_vista_ensenada
+mg_route_ens_buena_vista_ensenada_catalog,mg_ens_point_387c92bbce15,Buena Vista - Ensenada — punto 54,55,-116.51818,31.66973,2.69,mapped_boarding_point,mg_src_rutea_buena_vista_ensenada
+mg_route_ens_buena_vista_ensenada_catalog,mg_ens_point_65fb58336354,Buena Vista - Ensenada — punto 55,56,-116.51509,31.67002,3.29,mapped_boarding_point,mg_src_rutea_buena_vista_ensenada
+mg_route_ens_buena_vista_ensenada_catalog,mg_ens_point_d774290af130,Buena Vista - Ensenada — punto 56,57,-116.51255,31.67089,3.03,mapped_boarding_point,mg_src_rutea_buena_vista_ensenada
+mg_route_ens_buena_vista_ensenada_catalog,mg_ens_point_6490fcd1a2ae,Buena Vista - Ensenada — punto 57,58,-116.51051,31.67171,3.16,mapped_boarding_point,mg_src_rutea_buena_vista_ensenada
+mg_route_ens_buena_vista_ensenada_catalog,mg_ens_point_4f7a0721cf65,Buena Vista - Ensenada — punto 58,59,-116.50947,31.67296,2.81,mapped_boarding_point,mg_src_rutea_buena_vista_ensenada
+mg_route_ens_buena_vista_ensenada_catalog,mg_ens_point_59fbb62ae3c3,Buena Vista - Ensenada — punto 59,60,-116.50789,31.67445,4.13,mapped_boarding_point,mg_src_rutea_buena_vista_ensenada
+mg_route_ens_buena_vista_ensenada_catalog,mg_ens_point_b33f1b7eab0a,Buena Vista - Ensenada — punto 60,61,-116.50652,31.67489,3.1,mapped_boarding_point,mg_src_rutea_buena_vista_ensenada
+mg_route_ens_buena_vista_ensenada_catalog,mg_ens_point_7ac811ee5c95,Buena Vista - Ensenada — punto 61,62,-116.50432,31.67656,3.43,mapped_boarding_point,mg_src_rutea_buena_vista_ensenada
+mg_route_ens_buena_vista_ensenada_catalog,mg_ens_point_8f45d8a311d9,Buena Vista - Ensenada — punto 62,63,-116.50331,31.67773,2.69,mapped_boarding_point,mg_src_rutea_buena_vista_ensenada
+mg_route_ens_buena_vista_ensenada_catalog,mg_ens_point_41ed883198b9,Buena Vista - Ensenada — punto 63,64,-116.50215,31.67968,8.63,mapped_boarding_point,mg_src_rutea_buena_vista_ensenada
+mg_route_ens_buena_vista_ensenada_catalog,mg_ens_point_efc91d93ae1e,Buena Vista - Ensenada — punto 64,65,-116.50324,31.67782,2.37,mapped_boarding_point,mg_src_rutea_buena_vista_ensenada
+mg_route_ens_buena_vista_ensenada_catalog,mg_ens_point_2a78d96f72a5,Buena Vista - Ensenada — punto 65,66,-116.50433,31.67667,2.69,mapped_boarding_point,mg_src_rutea_buena_vista_ensenada
+mg_route_ens_buena_vista_ensenada_catalog,mg_ens_point_03cc7ab3bfcc,Buena Vista - Ensenada — punto 66,67,-116.50664,31.67493,3.32,mapped_boarding_point,mg_src_rutea_buena_vista_ensenada
+mg_route_ens_buena_vista_ensenada_catalog,mg_ens_point_a99d6ed19690,Buena Vista - Ensenada — punto 67,68,-116.50957,31.67297,3.43,mapped_boarding_point,mg_src_rutea_buena_vista_ensenada
+mg_route_ens_buena_vista_ensenada_catalog,mg_ens_point_e3ef53b6fe28,Buena Vista - Ensenada — punto 68,69,-116.51061,31.67175,3.85,mapped_boarding_point,mg_src_rutea_buena_vista_ensenada
+mg_route_ens_buena_vista_ensenada_catalog,mg_ens_point_6814a23abc5b,Buena Vista - Ensenada — punto 69,70,-116.51266,31.67093,3.45,mapped_boarding_point,mg_src_rutea_buena_vista_ensenada
+mg_route_ens_buena_vista_ensenada_catalog,mg_ens_point_27ff437ca265,Buena Vista - Ensenada — punto 70,71,-116.51523,31.67009,4.84,mapped_boarding_point,mg_src_rutea_buena_vista_ensenada
+mg_route_ens_buena_vista_ensenada_catalog,mg_ens_point_36cea0b22c83,Buena Vista - Ensenada — punto 71,72,-116.51672,31.66994,3.91,mapped_boarding_point,mg_src_rutea_buena_vista_ensenada
+mg_route_ens_buena_vista_ensenada_catalog,mg_ens_point_4be45d527da6,Buena Vista - Ensenada — punto 72,73,-116.51902,31.66971,2.83,mapped_boarding_point,mg_src_rutea_buena_vista_ensenada
+mg_route_ens_buena_vista_ensenada_catalog,mg_ens_point_83a82515b763,Buena Vista - Ensenada — punto 73,74,-116.54066,31.69323,4.33,mapped_boarding_point,mg_src_rutea_buena_vista_ensenada
+mg_route_ens_buena_vista_ensenada_catalog,mg_ens_point_85673316effc,Buena Vista - Ensenada — punto 74,75,-116.55028,31.69923,4.96,mapped_boarding_point,mg_src_rutea_buena_vista_ensenada
+mg_route_ens_buena_vista_ensenada_catalog,mg_ens_point_8e66030e4889,Buena Vista - Ensenada — punto 75,76,-116.55343,31.70059,3.15,mapped_boarding_point,mg_src_rutea_buena_vista_ensenada
+mg_route_ens_buena_vista_ensenada_catalog,mg_ens_point_04d5ddb70c18,Buena Vista - Ensenada — punto 76,77,-116.55619,31.70185,3.9,mapped_boarding_point,mg_src_rutea_buena_vista_ensenada
+mg_route_ens_buena_vista_ensenada_catalog,mg_ens_point_a3f0be606143,Buena Vista - Ensenada — punto 77,78,-116.55984,31.70394,4.07,mapped_boarding_point,mg_src_rutea_buena_vista_ensenada
+mg_route_ens_buena_vista_ensenada_catalog,mg_ens_point_48a9dbda561c,Buena Vista - Ensenada — punto 78,79,-116.56167,31.70462,3.24,mapped_boarding_point,mg_src_rutea_buena_vista_ensenada
+mg_route_ens_buena_vista_ensenada_catalog,mg_ens_point_1f0e86a60f14,Buena Vista - Ensenada — punto 79,80,-116.56269,31.70499,4.22,mapped_boarding_point,mg_src_rutea_buena_vista_ensenada
+mg_route_ens_buena_vista_ensenada_catalog,mg_ens_point_c0db412c235b,Buena Vista - Ensenada — punto 80,81,-116.56458,31.70566,4.01,mapped_boarding_point,mg_src_rutea_buena_vista_ensenada
+mg_route_ens_buena_vista_ensenada_catalog,mg_ens_point_3935c8a29958,Buena Vista - Ensenada — punto 81,82,-116.5674,31.70667,3.35,mapped_boarding_point,mg_src_rutea_buena_vista_ensenada
+mg_route_ens_buena_vista_ensenada_catalog,mg_ens_point_50ca8296af59,Buena Vista - Ensenada — punto 82,83,-116.56995,31.70985,4.21,mapped_boarding_point,mg_src_rutea_buena_vista_ensenada
+mg_route_ens_buena_vista_ensenada_catalog,mg_ens_point_117a7831497d,Buena Vista - Ensenada — punto 83,84,-116.57056,31.71215,4.12,mapped_boarding_point,mg_src_rutea_buena_vista_ensenada
+mg_route_ens_buena_vista_ensenada_catalog,mg_ens_point_187c43bb3844,Buena Vista - Ensenada — punto 84,85,-116.57137,31.71522,3.94,mapped_boarding_point,mg_src_rutea_buena_vista_ensenada
+mg_route_ens_buena_vista_ensenada_catalog,mg_ens_point_acdba8107703,Buena Vista - Ensenada — punto 85,86,-116.57179,31.71681,3.09,mapped_boarding_point,mg_src_rutea_buena_vista_ensenada
+mg_route_ens_buena_vista_ensenada_catalog,mg_ens_point_26ad3bcf4854,Buena Vista - Ensenada — punto 86,87,-116.57226,31.71863,3.98,mapped_boarding_point,mg_src_rutea_buena_vista_ensenada
+mg_route_ens_buena_vista_ensenada_catalog,mg_ens_point_cbe895a54176,Buena Vista - Ensenada — punto 87,88,-116.57264,31.72009,4.14,mapped_boarding_point,mg_src_rutea_buena_vista_ensenada
+mg_route_ens_buena_vista_ensenada_catalog,mg_ens_point_20a819a86e0e,Buena Vista - Ensenada — punto 88,89,-116.5732,31.72216,3.33,mapped_boarding_point,mg_src_rutea_buena_vista_ensenada
+mg_route_ens_buena_vista_ensenada_catalog,mg_ens_point_0af007549536,Buena Vista - Ensenada — punto 89,90,-116.57361,31.72374,3.56,mapped_boarding_point,mg_src_rutea_buena_vista_ensenada
+mg_route_ens_buena_vista_ensenada_catalog,mg_ens_point_5ef78c778c28,Buena Vista - Ensenada — punto 90,91,-116.57428,31.72583,4.31,mapped_boarding_point,mg_src_rutea_buena_vista_ensenada
+mg_route_ens_buena_vista_ensenada_catalog,mg_ens_point_f84ab5f2da28,Buena Vista - Ensenada — punto 91,92,-116.57549,31.72705,3.31,mapped_boarding_point,mg_src_rutea_buena_vista_ensenada
+mg_route_ens_buena_vista_ensenada_catalog,mg_ens_point_e6057c094dcc,Buena Vista - Ensenada — punto 92,93,-116.57776,31.72892,5.04,mapped_boarding_point,mg_src_rutea_buena_vista_ensenada
+mg_route_ens_buena_vista_ensenada_catalog,mg_ens_point_60d6eba241c6,Buena Vista - Ensenada — punto 93,94,-116.57903,31.73045,6.17,mapped_boarding_point,mg_src_rutea_buena_vista_ensenada
+mg_route_ens_buena_vista_ensenada_catalog,mg_ens_point_d14bd4ea3170,Buena Vista - Ensenada — punto 94,95,-116.58121,31.73331,5.27,mapped_boarding_point,mg_src_rutea_buena_vista_ensenada
+mg_route_ens_buena_vista_ensenada_catalog,mg_ens_point_7795729c7f6c,Buena Vista - Ensenada — punto 95,96,-116.58203,31.73697,4.88,mapped_boarding_point,mg_src_rutea_buena_vista_ensenada
+mg_route_ens_buena_vista_ensenada_catalog,mg_ens_point_188cbce7ebe7,Buena Vista - Ensenada — punto 96,97,-116.58353,31.74472,7.12,mapped_boarding_point,mg_src_rutea_buena_vista_ensenada
+mg_route_ens_buena_vista_ensenada_catalog,mg_ens_point_ec350f01e84f,Buena Vista - Ensenada — punto 97,98,-116.58544,31.75439,5.97,mapped_boarding_point,mg_src_rutea_buena_vista_ensenada
+mg_route_ens_buena_vista_ensenada_catalog,mg_ens_point_39f82e813649,Buena Vista - Ensenada — punto 98,99,-116.58714,31.76289,5.46,mapped_boarding_point,mg_src_rutea_buena_vista_ensenada
+mg_route_ens_buena_vista_ensenada_catalog,mg_ens_point_dd5e20ea8b97,Buena Vista - Ensenada — punto 99,100,-116.59017,31.77828,7.73,mapped_boarding_point,mg_src_rutea_buena_vista_ensenada
+mg_route_ens_buena_vista_ensenada_catalog,mg_ens_point_afe426bbe372,Buena Vista - Ensenada — punto 100,101,-116.59121,31.78334,5.11,mapped_boarding_point,mg_src_rutea_buena_vista_ensenada
+mg_route_ens_buena_vista_ensenada_catalog,mg_ens_point_7ca641528d87,Buena Vista - Ensenada — punto 101,102,-116.59183,31.78654,5.75,mapped_boarding_point,mg_src_rutea_buena_vista_ensenada
+mg_route_ens_buena_vista_ensenada_catalog,mg_ens_point_970d28a6d09c,Buena Vista - Ensenada — punto 102,103,-116.5921,31.7879,5.79,mapped_boarding_point,mg_src_rutea_buena_vista_ensenada
+mg_route_ens_buena_vista_ensenada_catalog,mg_ens_point_7011a4678e4d,Buena Vista - Ensenada — punto 103,104,-116.59274,31.79113,5.58,mapped_boarding_point,mg_src_rutea_buena_vista_ensenada
+mg_route_ens_buena_vista_ensenada_catalog,mg_ens_point_a7e7464d81fb,Buena Vista - Ensenada — punto 104,105,-116.59383,31.79652,5.09,mapped_boarding_point,mg_src_rutea_buena_vista_ensenada
+mg_route_ens_buena_vista_ensenada_catalog,mg_ens_point_7b620e11e349,Buena Vista - Ensenada — punto 105,106,-116.59445,31.79972,5.78,mapped_boarding_point,mg_src_rutea_buena_vista_ensenada
+mg_route_ens_buena_vista_ensenada_catalog,mg_ens_point_c3fc77e51767,Buena Vista - Ensenada — punto 106,107,-116.5953,31.80471,19.5,mapped_boarding_point,mg_src_rutea_buena_vista_ensenada
+mg_route_ens_buena_vista_ensenada_catalog,mg_ens_point_f813a623d4ef,Buena Vista - Ensenada — punto 107,108,-116.59619,31.80856,5.33,mapped_boarding_point,mg_src_rutea_buena_vista_ensenada
+mg_route_ens_buena_vista_ensenada_catalog,mg_ens_point_24626739bc1e,Buena Vista - Ensenada — punto 108,109,-116.59723,31.81373,4.82,mapped_boarding_point,mg_src_rutea_buena_vista_ensenada
+mg_route_ens_buena_vista_ensenada_catalog,mg_ens_point_0ecac02448aa,Buena Vista - Ensenada — punto 109,110,-116.59754,31.81537,5.39,mapped_boarding_point,mg_src_rutea_buena_vista_ensenada
+mg_route_ens_buena_vista_ensenada_catalog,mg_ens_point_fb3424eb329b,Buena Vista - Ensenada — punto 110,111,-116.59831,31.81936,9.13,mapped_boarding_point,mg_src_rutea_buena_vista_ensenada
+mg_route_ens_buena_vista_ensenada_catalog,mg_ens_point_0c329c3e1e6c,Buena Vista - Ensenada — punto 111,112,-116.59871,31.82112,5.73,mapped_boarding_point,mg_src_rutea_buena_vista_ensenada
+mg_route_ens_buena_vista_ensenada_catalog,mg_ens_point_28108d2b6ddf,Buena Vista - Ensenada — punto 112,113,-116.59934,31.82432,5.08,mapped_boarding_point,mg_src_rutea_buena_vista_ensenada
+mg_route_ens_buena_vista_ensenada_catalog,mg_ens_point_181975b300a5,Buena Vista - Ensenada — punto 113,114,-116.59987,31.82714,5.31,mapped_boarding_point,mg_src_rutea_buena_vista_ensenada
+mg_route_ens_buena_vista_ensenada_catalog,mg_ens_point_9e2244773b94,Buena Vista - Ensenada — punto 114,115,-116.60003,31.82795,4.82,mapped_boarding_point,mg_src_rutea_buena_vista_ensenada
+mg_route_ens_buena_vista_ensenada_catalog,mg_ens_point_132e0593eb8e,Buena Vista - Ensenada — punto 115,116,-116.60054,31.83039,5.78,mapped_boarding_point,mg_src_rutea_buena_vista_ensenada
+mg_route_ens_buena_vista_ensenada_catalog,mg_ens_point_ad499c5e895c,Buena Vista - Ensenada — punto 116,117,-116.60119,31.83363,5.13,mapped_boarding_point,mg_src_rutea_buena_vista_ensenada
+mg_route_ens_buena_vista_ensenada_catalog,mg_ens_point_91a821ce6e86,Buena Vista - Ensenada — punto 117,118,-116.60193,31.83767,5.8,mapped_boarding_point,mg_src_rutea_buena_vista_ensenada
+mg_route_ens_buena_vista_ensenada_catalog,mg_ens_point_b66e25f85092,Buena Vista - Ensenada — punto 118,119,-116.60232,31.83962,6.1,mapped_boarding_point,mg_src_rutea_buena_vista_ensenada
+mg_route_ens_buena_vista_ensenada_catalog,mg_ens_point_3b3bb7652f87,Buena Vista - Ensenada — punto 119,120,-116.60273,31.84156,6.48,mapped_boarding_point,mg_src_rutea_buena_vista_ensenada
+mg_route_ens_buena_vista_ensenada_catalog,mg_ens_point_23d8b1a8a060,Buena Vista - Ensenada — punto 120,121,-116.60321,31.84395,4.78,mapped_boarding_point,mg_src_rutea_buena_vista_ensenada
+mg_route_ens_buena_vista_ensenada_catalog,mg_ens_point_df0a30654ba0,Buena Vista - Ensenada — punto 120,122,-116.6046,31.85128,11.34,mapped_boarding_point,mg_src_rutea_buena_vista_ensenada
+mg_route_ens_buena_vista_ensenada_catalog,mg_ens_point_d17d434c697c,Buena Vista - Ensenada — punto 121,123,-116.60558,31.85607,7.27,mapped_boarding_point,mg_src_rutea_buena_vista_ensenada
+mg_route_ens_buena_vista_ensenada_catalog,mg_ens_point_f79d24030945,Buena Vista - Ensenada — punto 122,124,-116.60607,31.85857,8.47,mapped_boarding_point,mg_src_rutea_buena_vista_ensenada
+mg_route_ens_buena_vista_ensenada_catalog,mg_ens_point_2dbf4226aa04,Buena Vista - Ensenada — punto 122,125,-116.60657,31.86078,9.17,mapped_boarding_point,mg_src_rutea_buena_vista_ensenada
+mg_route_ens_buena_vista_ensenada_catalog,mg_ens_point_a275eeea86e2,Buena Vista - Ensenada — punto 123,126,-116.60813,31.86606,3.62,mapped_boarding_point,mg_src_rutea_buena_vista_ensenada
+mg_route_ens_buena_vista_ensenada_catalog,mg_ens_point_27bf6513e733,Buena Vista - Ensenada — punto 124,127,-116.61149,31.86731,3.93,mapped_boarding_point,mg_src_rutea_buena_vista_ensenada
+mg_route_ens_buena_vista_ensenada_catalog,mg_ens_point_a818b5cfda55,Buena Vista - Ensenada — punto 125,128,-116.61398,31.86822,3.98,mapped_boarding_point,mg_src_rutea_buena_vista_ensenada
+mg_route_ens_buena_vista_ensenada_catalog,mg_ens_point_1967941d9b05,Buena Vista - Ensenada — punto 126,129,-116.61763,31.86958,4.42,mapped_boarding_point,mg_src_rutea_buena_vista_ensenada
+mg_route_ens_buena_vista_ensenada_catalog,mg_ens_point_7431e91b78a6,Buena Vista - Ensenada — punto 127,130,-116.61996,31.87042,5.04,mapped_boarding_point,mg_src_rutea_buena_vista_ensenada
+mg_route_ens_chapultepec_catalog,mg_ens_point_eb1f194e0be7,Chapultepec — punto Inicio/Fin,1,-116.6238508,31.8687517,7.97,terminal,mg_src_rutea_chapultepec
+mg_route_ens_chapultepec_catalog,mg_ens_point_f48298a929e9,Chapultepec — punto 2,2,-116.6231702,31.8665191,5.48,mapped_boarding_point,mg_src_rutea_chapultepec
+mg_route_ens_chapultepec_catalog,mg_ens_point_e0ee71425a29,Chapultepec — punto 3,3,-116.6218572,31.866031,7.71,mapped_boarding_point,mg_src_rutea_chapultepec
+mg_route_ens_chapultepec_catalog,mg_ens_point_2d0d4005ac49,Chapultepec — punto 4,4,-116.6195217,31.8651617,8.52,mapped_boarding_point,mg_src_rutea_chapultepec
+mg_route_ens_chapultepec_catalog,mg_ens_point_1e59a1120e21,Chapultepec — punto 5,5,-116.6146206,31.8633803,10.23,mapped_boarding_point,mg_src_rutea_chapultepec
+mg_route_ens_chapultepec_catalog,mg_ens_point_bab97976ffe8,Chapultepec — punto 6,6,-116.6086346,31.8612176,7.09,mapped_boarding_point,mg_src_rutea_chapultepec
+mg_route_ens_chapultepec_catalog,mg_ens_point_07273a44cee6,Chapultepec — punto 7,7,-116.6064724,31.8587692,9.28,mapped_boarding_point,mg_src_rutea_chapultepec
+mg_route_ens_chapultepec_catalog,mg_ens_point_bea4a3995d80,Chapultepec — punto 8,8,-116.606178,31.8574034,7.38,mapped_boarding_point,mg_src_rutea_chapultepec
+mg_route_ens_chapultepec_catalog,mg_ens_point_bb77e8f0cf69,Chapultepec — punto 9,9,-116.6057961,31.8554493,7.78,mapped_boarding_point,mg_src_rutea_chapultepec
+mg_route_ens_chapultepec_catalog,mg_ens_point_20b08ed2df14,Chapultepec — punto 10,10,-116.6048859,31.8506322,10.56,mapped_boarding_point,mg_src_rutea_chapultepec
+mg_route_ens_chapultepec_catalog,mg_ens_point_9950c36d81e5,Chapultepec — punto 11,11,-116.6032336,31.8423167,12.63,mapped_boarding_point,mg_src_rutea_chapultepec
+mg_route_ens_chapultepec_catalog,mg_ens_point_6851b8ca0ccd,Chapultepec — punto 12,12,-116.6021631,31.8370437,7.7,mapped_boarding_point,mg_src_rutea_chapultepec
+mg_route_ens_chapultepec_catalog,mg_ens_point_6a9c28fb3cae,Chapultepec — punto 13,13,-116.601293,31.8324996,14.69,mapped_boarding_point,mg_src_rutea_chapultepec
+mg_route_ens_chapultepec_catalog,mg_ens_point_21458d02690f,Chapultepec — punto 14,14,-116.6008119,31.830251,4.63,mapped_boarding_point,mg_src_rutea_chapultepec
+mg_route_ens_chapultepec_catalog,mg_ens_point_74f502cba220,Chapultepec — punto 15,15,-116.6003432,31.8278673,5.21,mapped_boarding_point,mg_src_rutea_chapultepec
+mg_route_ens_chapultepec_catalog,mg_ens_point_9abdf0255cf6,Chapultepec — punto 16,16,-116.6001196,31.8266014,7.89,mapped_boarding_point,mg_src_rutea_chapultepec
+mg_route_ens_chapultepec_catalog,mg_ens_point_09a63cdd0fb7,Chapultepec — punto 17,17,-116.5990534,31.8209167,14.09,mapped_boarding_point,mg_src_rutea_chapultepec
+mg_route_ens_chapultepec_catalog,mg_ens_point_3b754e452d94,Chapultepec — punto 18,18,-116.5976734,31.8142331,9.56,mapped_boarding_point,mg_src_rutea_chapultepec
+mg_route_ens_chapultepec_catalog,mg_ens_point_0f527c14f71a,Chapultepec — punto 19,19,-116.5930268,31.7909423,8.8,mapped_boarding_point,mg_src_rutea_chapultepec
+mg_route_ens_chapultepec_catalog,mg_ens_point_210f5ad0e10e,Chapultepec — punto 20,20,-116.5921819,31.7866758,9.23,mapped_boarding_point,mg_src_rutea_chapultepec
+mg_route_ens_chapultepec_catalog,mg_ens_point_abdda28aa1c0,Chapultepec — punto 21,21,-116.5958562,31.7837808,3.98,mapped_boarding_point,mg_src_rutea_chapultepec
+mg_route_ens_chapultepec_catalog,mg_ens_point_1336429c18f6,Chapultepec — punto 22,22,-116.5986913,31.7833918,6.93,mapped_boarding_point,mg_src_rutea_chapultepec
+mg_route_ens_chapultepec_catalog,mg_ens_point_47476439ae4a,Chapultepec — punto 23,23,-116.599964,31.783198,6.21,mapped_boarding_point,mg_src_rutea_chapultepec
+mg_route_ens_chapultepec_catalog,mg_ens_point_baf928208da2,Chapultepec — punto 24,24,-116.6065026,31.7824259,1.37,mapped_boarding_point,mg_src_rutea_chapultepec
+mg_route_ens_chapultepec_catalog,mg_ens_point_092442b1a04c,Chapultepec — punto 25,25,-116.609688,31.7823427,5.21,mapped_boarding_point,mg_src_rutea_chapultepec
+mg_route_ens_chapultepec_catalog,mg_ens_point_00a39b7bef6f,Chapultepec — punto 26,26,-116.6139273,31.7822088,7.01,mapped_boarding_point,mg_src_rutea_chapultepec
+mg_route_ens_chapultepec_catalog,mg_ens_point_93d2f09cca71,Chapultepec — punto 27,27,-116.6104226,31.7822239,3.79,mapped_boarding_point,mg_src_rutea_chapultepec
+mg_route_ens_chapultepec_catalog,mg_ens_point_d167f47ec431,Chapultepec — punto 28,28,-116.6054592,31.7823627,7.16,mapped_boarding_point,mg_src_rutea_chapultepec
+mg_route_ens_chapultepec_catalog,mg_ens_point_969af1f4e946,Chapultepec — punto 29,29,-116.6044436,31.7824057,6.6,mapped_boarding_point,mg_src_rutea_chapultepec
+mg_route_ens_chapultepec_catalog,mg_ens_point_01ccb03634e4,Chapultepec — punto 30,30,-116.5997414,31.7810545,4.82,mapped_boarding_point,mg_src_rutea_chapultepec
+mg_route_ens_chapultepec_catalog,mg_ens_point_9a11da65ce3d,Chapultepec — punto 31,31,-116.5918326,31.7867781,10.8,mapped_boarding_point,mg_src_rutea_chapultepec
+mg_route_ens_chapultepec_catalog,mg_ens_point_f5687a469ed2,Chapultepec — punto 32,32,-116.593805,31.7966379,9.84,mapped_boarding_point,mg_src_rutea_chapultepec
+mg_route_ens_chapultepec_catalog,mg_ens_point_e6c0d07a3418,Chapultepec — punto 33,33,-116.5943284,31.7993088,9.63,mapped_boarding_point,mg_src_rutea_chapultepec
+mg_route_ens_chapultepec_catalog,mg_ens_point_90c52e7c022b,Chapultepec — punto 34,34,-116.5966371,31.8108337,6.11,mapped_boarding_point,mg_src_rutea_chapultepec
+mg_route_ens_chapultepec_catalog,mg_ens_point_4deddbc0ab35,Chapultepec — punto 35,35,-116.5972027,31.8137165,8.57,mapped_boarding_point,mg_src_rutea_chapultepec
+mg_route_ens_chapultepec_catalog,mg_ens_point_d4640a808846,Chapultepec — punto 36,36,-116.5975202,31.8154522,8.07,mapped_boarding_point,mg_src_rutea_chapultepec
+mg_route_ens_chapultepec_catalog,mg_ens_point_0195160fe072,Chapultepec — punto 37,37,-116.5983215,31.8193923,8.61,mapped_boarding_point,mg_src_rutea_chapultepec
+mg_route_ens_chapultepec_catalog,mg_ens_point_1f34fb627022,Chapultepec — punto 38,38,-116.5993079,31.8244606,11.83,mapped_boarding_point,mg_src_rutea_chapultepec
+mg_route_ens_chapultepec_catalog,mg_ens_point_5fb9e0acef98,Chapultepec — punto 39,39,-116.6019411,31.8377299,5.61,mapped_boarding_point,mg_src_rutea_chapultepec
+mg_route_ens_chapultepec_catalog,mg_ens_point_c5ec3b1c9201,Chapultepec — punto 40,40,-116.6031686,31.8439208,8.76,mapped_boarding_point,mg_src_rutea_chapultepec
+mg_route_ens_chapultepec_catalog,mg_ens_point_6dee51c25644,Chapultepec — punto 41,41,-116.6055886,31.8560766,8.07,mapped_boarding_point,mg_src_rutea_chapultepec
+mg_route_ens_chapultepec_catalog,mg_ens_point_a5a2aeac9d12,Chapultepec — punto 42,42,-116.6060717,31.8585767,8.26,mapped_boarding_point,mg_src_rutea_chapultepec
+mg_route_ens_chapultepec_catalog,mg_ens_point_56c499f1063a,Chapultepec — punto 43,43,-116.6090131,31.8615263,8.65,mapped_boarding_point,mg_src_rutea_chapultepec
+mg_route_ens_chapultepec_catalog,mg_ens_point_18107358da88,Chapultepec — punto 44,44,-116.6125795,31.862835,7.48,mapped_boarding_point,mg_src_rutea_chapultepec
+mg_route_ens_chapultepec_catalog,mg_ens_point_15de5cd334f7,Chapultepec — punto 45,45,-116.6200809,31.865545,6.97,mapped_boarding_point,mg_src_rutea_chapultepec
+mg_route_ens_chapultepec_catalog,mg_ens_point_49937e862939,Chapultepec — punto Inicio/Fin,46,-116.6235312,31.8667924,7.05,terminal,mg_src_rutea_chapultepec
+mg_route_ens_ensenada_buena_vista_catalog,mg_ens_point_4bfb971522c2,Ensenada - Buena Vista — punto Inicio/Fin,1,-116.62305,31.86549,15.3,terminal,mg_src_rutea_ensenada_buena_vista
+mg_route_ens_ensenada_buena_vista_catalog,mg_ens_point_78062bea2db1,Ensenada - Buena Vista — punto 02,2,-116.62388,31.86563,2.15,mapped_boarding_point,mg_src_rutea_ensenada_buena_vista
+mg_route_ens_ensenada_buena_vista_catalog,mg_ens_point_1d0743bc4957,Ensenada - Buena Vista — punto 03,3,-116.61898,31.85682,2.28,mapped_boarding_point,mg_src_rutea_ensenada_buena_vista
+mg_route_ens_ensenada_buena_vista_catalog,mg_ens_point_7d756c2d621b,Ensenada - Buena Vista — punto 04,4,-116.61812,31.85574,3.58,mapped_boarding_point,mg_src_rutea_ensenada_buena_vista
+mg_route_ens_ensenada_buena_vista_catalog,mg_ens_point_2ce5a8e80380,Ensenada - Buena Vista — punto 05,5,-116.61714,31.85434,5.78,mapped_boarding_point,mg_src_rutea_ensenada_buena_vista
+mg_route_ens_ensenada_buena_vista_catalog,mg_ens_point_0e40056fb054,Ensenada - Buena Vista — punto 06,6,-116.61602,31.85203,6.02,mapped_boarding_point,mg_src_rutea_ensenada_buena_vista
+mg_route_ens_ensenada_buena_vista_catalog,mg_ens_point_96e29d6ddc5b,Ensenada - Buena Vista — punto 07,7,-116.61381,31.84962,4.2,mapped_boarding_point,mg_src_rutea_ensenada_buena_vista
+mg_route_ens_ensenada_buena_vista_catalog,mg_ens_point_eb041994413e,Ensenada - Buena Vista — punto 08,8,-116.60919,31.85029,4.16,mapped_boarding_point,mg_src_rutea_ensenada_buena_vista
+mg_route_ens_ensenada_buena_vista_catalog,mg_ens_point_e354d5e059d0,Ensenada - Buena Vista — punto 09,9,-116.60722,31.85056,4.07,mapped_boarding_point,mg_src_rutea_ensenada_buena_vista
+mg_route_ens_ensenada_buena_vista_catalog,mg_ens_point_943b17fff460,Buena Vista - Ensenada — punto 07,10,-116.60477,31.85041,4.18,mapped_boarding_point,mg_src_rutea_ensenada_buena_vista
+mg_route_ens_ensenada_buena_vista_catalog,mg_ens_point_40c73ac3b6ab,Buena Vista - Ensenada — punto 08,11,-116.60339,31.84235,26.07,mapped_boarding_point,mg_src_rutea_ensenada_buena_vista
+mg_route_ens_ensenada_buena_vista_catalog,mg_ens_point_dc3962d12132,Buena Vista - Ensenada — punto 09,12,-116.60227,31.83707,16.84,mapped_boarding_point,mg_src_rutea_ensenada_buena_vista
+mg_route_ens_ensenada_buena_vista_catalog,mg_ens_point_245861f4223b,Buena Vista - Ensenada — punto 10,13,-116.60122,31.83265,5.14,mapped_boarding_point,mg_src_rutea_ensenada_buena_vista
+mg_route_ens_ensenada_buena_vista_catalog,mg_ens_point_9f42c0babea4,Buena Vista - Ensenada — punto 11,14,-116.60082,31.83035,4.48,mapped_boarding_point,mg_src_rutea_ensenada_buena_vista
+mg_route_ens_ensenada_buena_vista_catalog,mg_ens_point_fde5fdff7736,Ensenada - Buena Vista — punto 15,15,-116.60032,31.82787,4.56,mapped_boarding_point,mg_src_rutea_ensenada_buena_vista
+mg_route_ens_ensenada_buena_vista_catalog,mg_ens_point_5f0a4ecaac44,Buena Vista - Ensenada — punto 13,16,-116.60007,31.82652,5.63,mapped_boarding_point,mg_src_rutea_ensenada_buena_vista
+mg_route_ens_ensenada_buena_vista_catalog,mg_ens_point_6957d2d2bf35,Buena Vista - Ensenada — punto 14,17,-116.59967,31.82465,5.09,mapped_boarding_point,mg_src_rutea_ensenada_buena_vista
+mg_route_ens_ensenada_buena_vista_catalog,mg_ens_point_f508c686cca5,Buena Vista - Ensenada — punto 15,18,-116.59903,31.82089,15.71,mapped_boarding_point,mg_src_rutea_ensenada_buena_vista
+mg_route_ens_ensenada_buena_vista_catalog,mg_ens_point_784f1af6fc54,Buena Vista - Ensenada — punto 16,19,-116.59805,31.81642,4.75,mapped_boarding_point,mg_src_rutea_ensenada_buena_vista
+mg_route_ens_ensenada_buena_vista_catalog,mg_ens_point_ab960f2a7c03,Buena Vista - Ensenada — punto 17,20,-116.59759,31.81406,5.55,mapped_boarding_point,mg_src_rutea_ensenada_buena_vista
+mg_route_ens_ensenada_buena_vista_catalog,mg_ens_point_b9e60574b507,Buena Vista - Ensenada — punto 18,21,-116.59743,31.81312,8.71,mapped_boarding_point,mg_src_rutea_ensenada_buena_vista
+mg_route_ens_ensenada_buena_vista_catalog,mg_ens_point_13885b824f13,Buena Vista - Ensenada — punto 19,22,-116.59667,31.80957,6.16,mapped_boarding_point,mg_src_rutea_ensenada_buena_vista
+mg_route_ens_ensenada_buena_vista_catalog,mg_ens_point_bf86386796eb,Buena Vista - Ensenada — punto 20,23,-116.59244,31.78816,6.56,mapped_boarding_point,mg_src_rutea_ensenada_buena_vista
+mg_route_ens_ensenada_buena_vista_catalog,mg_ens_point_fc209348d587,Buena Vista - Ensenada — punto 21,24,-116.59212,31.78666,4.08,mapped_boarding_point,mg_src_rutea_ensenada_buena_vista
+mg_route_ens_ensenada_buena_vista_catalog,mg_ens_point_7e67049700fe,Buena Vista - Ensenada — punto 22,25,-116.59151,31.78354,5.41,mapped_boarding_point,mg_src_rutea_ensenada_buena_vista
+mg_route_ens_ensenada_buena_vista_catalog,mg_ens_point_bd3da23264f0,Buena Vista - Ensenada — punto 23,26,-116.59128,31.78231,5.97,mapped_boarding_point,mg_src_rutea_ensenada_buena_vista
+mg_route_ens_ensenada_buena_vista_catalog,mg_ens_point_cd4307cc52a7,Buena Vista - Ensenada — punto 24,27,-116.59049,31.77835,5.2,mapped_boarding_point,mg_src_rutea_ensenada_buena_vista
+mg_route_ens_ensenada_buena_vista_catalog,mg_ens_point_1392130e12f3,Buena Vista - Ensenada — punto 25,28,-116.58738,31.76243,8.45,mapped_boarding_point,mg_src_rutea_ensenada_buena_vista
+mg_route_ens_ensenada_buena_vista_catalog,mg_ens_point_3e7dec70183b,Buena Vista - Ensenada — punto 26,29,-116.58565,31.75388,4.79,mapped_boarding_point,mg_src_rutea_ensenada_buena_vista
+mg_route_ens_ensenada_buena_vista_catalog,mg_ens_point_e06d0ea9be37,Buena Vista - Ensenada — punto 28,30,-116.5835,31.74299,4.67,mapped_boarding_point,mg_src_rutea_ensenada_buena_vista
+mg_route_ens_ensenada_buena_vista_catalog,mg_ens_point_1616837bc422,Buena Vista - Ensenada — punto 29,31,-116.58292,31.74006,3.98,mapped_boarding_point,mg_src_rutea_ensenada_buena_vista
+mg_route_ens_ensenada_buena_vista_catalog,mg_ens_point_b78b9f240fd1,Buena Vista - Ensenada — punto 30,32,-116.58246,31.73779,5.36,mapped_boarding_point,mg_src_rutea_ensenada_buena_vista
+mg_route_ens_ensenada_buena_vista_catalog,mg_ens_point_1b1339bb6d46,Buena Vista - Ensenada — punto 31,33,-116.58101,31.7324,8.72,mapped_boarding_point,mg_src_rutea_ensenada_buena_vista
+mg_route_ens_ensenada_buena_vista_catalog,mg_ens_point_d48d148cdc2f,Buena Vista - Ensenada — punto 32,34,-116.5791,31.73012,5.33,mapped_boarding_point,mg_src_rutea_ensenada_buena_vista
+mg_route_ens_ensenada_buena_vista_catalog,mg_ens_point_0fd3d4276e35,Buena Vista - Ensenada — punto 33,35,-116.57799,31.72881,6.02,mapped_boarding_point,mg_src_rutea_ensenada_buena_vista
+mg_route_ens_ensenada_buena_vista_catalog,mg_ens_point_7c33f4d0539c,Buena Vista - Ensenada — punto 34,36,-116.57547,31.72692,4.21,mapped_boarding_point,mg_src_rutea_ensenada_buena_vista
+mg_route_ens_ensenada_buena_vista_catalog,mg_ens_point_0eba14aa7ddf,Buena Vista - Ensenada — punto 35,37,-116.57455,31.72603,4.2,mapped_boarding_point,mg_src_rutea_ensenada_buena_vista
+mg_route_ens_ensenada_buena_vista_catalog,mg_ens_point_b9f0b22abbd2,Buena Vista - Ensenada — punto 36,38,-116.57372,31.72372,3.01,mapped_boarding_point,mg_src_rutea_ensenada_buena_vista
+mg_route_ens_ensenada_buena_vista_catalog,mg_ens_point_f11ad4210ae7,Buena Vista - Ensenada — punto 37,39,-116.57331,31.72214,3.89,mapped_boarding_point,mg_src_rutea_ensenada_buena_vista
+mg_route_ens_ensenada_buena_vista_catalog,mg_ens_point_49a3392c950a,Buena Vista - Ensenada — punto 38,40,-116.57275,31.72007,2.8,mapped_boarding_point,mg_src_rutea_ensenada_buena_vista
+mg_route_ens_ensenada_buena_vista_catalog,mg_ens_point_4ca04f833602,Buena Vista - Ensenada — punto 39,41,-116.57237,31.71861,3.26,mapped_boarding_point,mg_src_rutea_ensenada_buena_vista
+mg_route_ens_ensenada_buena_vista_catalog,mg_ens_point_d3a5551af3b3,Buena Vista - Ensenada — punto 40,42,-116.5719,31.71679,3.9,mapped_boarding_point,mg_src_rutea_ensenada_buena_vista
+mg_route_ens_ensenada_buena_vista_catalog,mg_ens_point_58b0b028cb2a,Buena Vista - Ensenada — punto 41,43,-116.57148,31.7152,3.0,mapped_boarding_point,mg_src_rutea_ensenada_buena_vista
+mg_route_ens_ensenada_buena_vista_catalog,mg_ens_point_198b5f4a47b9,Buena Vista - Ensenada — punto 42,44,-116.57067,31.71212,4.21,mapped_boarding_point,mg_src_rutea_ensenada_buena_vista
+mg_route_ens_ensenada_buena_vista_catalog,mg_ens_point_c7459803acf3,Buena Vista - Ensenada — punto 43,45,-116.57006,31.70983,2.76,mapped_boarding_point,mg_src_rutea_ensenada_buena_vista
+mg_route_ens_ensenada_buena_vista_catalog,mg_ens_point_21326e3e07d9,Buena Vista - Ensenada — punto 44,46,-116.56744,31.70658,3.16,mapped_boarding_point,mg_src_rutea_ensenada_buena_vista
+mg_route_ens_ensenada_buena_vista_catalog,mg_ens_point_1fa33f43d69c,Buena Vista - Ensenada — punto 45,47,-116.56458,31.70556,3.13,mapped_boarding_point,mg_src_rutea_ensenada_buena_vista
+mg_route_ens_ensenada_buena_vista_catalog,mg_ens_point_cb3a3015af6c,Buena Vista - Ensenada — punto 46,48,-116.56251,31.70482,3.34,mapped_boarding_point,mg_src_rutea_ensenada_buena_vista
+mg_route_ens_ensenada_buena_vista_catalog,mg_ens_point_3fc394bebafe,Buena Vista - Ensenada — punto 47,49,-116.56172,31.70453,3.37,mapped_boarding_point,mg_src_rutea_ensenada_buena_vista
+mg_route_ens_ensenada_buena_vista_catalog,mg_ens_point_4edacb7ffb39,Buena Vista - Ensenada — punto 48,50,-116.55988,31.70385,3.15,mapped_boarding_point,mg_src_rutea_ensenada_buena_vista
+mg_route_ens_ensenada_buena_vista_catalog,mg_ens_point_994cb239d217,Buena Vista - Ensenada — punto 49,51,-116.55626,31.70177,3.43,mapped_boarding_point,mg_src_rutea_ensenada_buena_vista
+mg_route_ens_ensenada_buena_vista_catalog,mg_ens_point_32d1afd9923c,Buena Vista - Ensenada — punto 50,52,-116.55348,31.70051,2.49,mapped_boarding_point,mg_src_rutea_ensenada_buena_vista
+mg_route_ens_ensenada_buena_vista_catalog,mg_ens_point_8ea23f457fca,Buena Vista - Ensenada — punto 51,53,-116.55034,31.69914,3.56,mapped_boarding_point,mg_src_rutea_ensenada_buena_vista
+mg_route_ens_ensenada_buena_vista_catalog,mg_ens_point_a37b456bfc2a,Buena Vista - Ensenada — punto 52,54,-116.54968,31.69876,2.51,mapped_boarding_point,mg_src_rutea_ensenada_buena_vista
+mg_route_ens_ensenada_buena_vista_catalog,mg_ens_point_003d90dbe48f,Buena Vista - Ensenada — punto 53,55,-116.54062,31.69308,3.04,mapped_boarding_point,mg_src_rutea_ensenada_buena_vista
+mg_route_ens_ensenada_buena_vista_catalog,mg_ens_point_387c92bbce15,Buena Vista - Ensenada — punto 54,56,-116.51818,31.66973,2.69,mapped_boarding_point,mg_src_rutea_ensenada_buena_vista
+mg_route_ens_ensenada_buena_vista_catalog,mg_ens_point_65fb58336354,Buena Vista - Ensenada — punto 55,57,-116.51509,31.67002,3.29,mapped_boarding_point,mg_src_rutea_ensenada_buena_vista
+mg_route_ens_ensenada_buena_vista_catalog,mg_ens_point_d774290af130,Buena Vista - Ensenada — punto 56,58,-116.51255,31.67089,3.03,mapped_boarding_point,mg_src_rutea_ensenada_buena_vista
+mg_route_ens_ensenada_buena_vista_catalog,mg_ens_point_6490fcd1a2ae,Buena Vista - Ensenada — punto 57,59,-116.51051,31.67171,3.16,mapped_boarding_point,mg_src_rutea_ensenada_buena_vista
+mg_route_ens_ensenada_buena_vista_catalog,mg_ens_point_4f7a0721cf65,Buena Vista - Ensenada — punto 58,60,-116.50947,31.67296,2.81,mapped_boarding_point,mg_src_rutea_ensenada_buena_vista
+mg_route_ens_ensenada_buena_vista_catalog,mg_ens_point_59fbb62ae3c3,Buena Vista - Ensenada — punto 59,61,-116.50789,31.67445,4.13,mapped_boarding_point,mg_src_rutea_ensenada_buena_vista
+mg_route_ens_ensenada_buena_vista_catalog,mg_ens_point_73c4ecfbe629,Ensenada - Buena Vista — punto 62,62,-116.50851,31.67617,3.96,mapped_boarding_point,mg_src_rutea_ensenada_buena_vista
+mg_route_ens_ensenada_buena_vista_catalog,mg_ens_point_28c99c1f915c,Ensenada - Buena Vista — punto 63,63,-116.50915,31.67804,3.28,mapped_boarding_point,mg_src_rutea_ensenada_buena_vista
+mg_route_ens_ensenada_buena_vista_catalog,mg_ens_point_5213ed6a9f4d,Ensenada - Buena Vista — punto 64,64,-116.50987,31.67985,3.57,mapped_boarding_point,mg_src_rutea_ensenada_buena_vista
+mg_route_ens_ensenada_buena_vista_catalog,mg_ens_point_89c803aa879a,Ensenada - Buena Vista — punto 65,65,-116.50767,31.68048,3.6,mapped_boarding_point,mg_src_rutea_ensenada_buena_vista
+mg_route_ens_ensenada_buena_vista_catalog,mg_ens_point_f29e1e69ff1b,Ensenada - Buena Vista — punto 66,66,-116.50665,31.68079,3.18,mapped_boarding_point,mg_src_rutea_ensenada_buena_vista
+mg_route_ens_ensenada_buena_vista_catalog,mg_ens_point_52ed2095b414,Ensenada - Buena Vista — punto 67,67,-116.50596,31.68208,3.22,mapped_boarding_point,mg_src_rutea_ensenada_buena_vista
+mg_route_ens_ensenada_buena_vista_catalog,mg_ens_point_e4d3fd8b9dbc,Ensenada - Buena Vista — punto 68,68,-116.50437,31.68287,3.77,mapped_boarding_point,mg_src_rutea_ensenada_buena_vista
+mg_route_ens_ensenada_buena_vista_catalog,mg_ens_point_effc1612439b,Ensenada - Buena Vista — punto 69,69,-116.50609,31.68212,3.17,mapped_boarding_point,mg_src_rutea_ensenada_buena_vista
+mg_route_ens_ensenada_buena_vista_catalog,mg_ens_point_203b05bb1dbc,Ensenada - Buena Vista — punto 70,70,-116.5067,31.68086,3.47,mapped_boarding_point,mg_src_rutea_ensenada_buena_vista
+mg_route_ens_ensenada_buena_vista_catalog,mg_ens_point_8b9832f03fef,Ensenada - Buena Vista — punto 71,71,-116.50762,31.68058,3.56,mapped_boarding_point,mg_src_rutea_ensenada_buena_vista
+mg_route_ens_ensenada_buena_vista_catalog,mg_ens_point_caab07ba445e,Ensenada - Buena Vista — punto 72,72,-116.5099,31.67992,2.74,mapped_boarding_point,mg_src_rutea_ensenada_buena_vista
+mg_route_ens_ensenada_buena_vista_catalog,mg_ens_point_d6960388467e,Ensenada - Buena Vista — punto 73,73,-116.50924,31.67802,3.67,mapped_boarding_point,mg_src_rutea_ensenada_buena_vista
+mg_route_ens_ensenada_buena_vista_catalog,mg_ens_point_8d16fd77c9c2,Ensenada - Buena Vista — punto 74,74,-116.5086,31.67615,3.05,mapped_boarding_point,mg_src_rutea_ensenada_buena_vista
+mg_route_ens_ensenada_buena_vista_catalog,mg_ens_point_1486f58ea79a,Ensenada - Buena Vista — punto 75,75,-116.50785,31.67455,2.75,mapped_boarding_point,mg_src_rutea_ensenada_buena_vista
+mg_route_ens_ensenada_buena_vista_catalog,mg_ens_point_a99d6ed19690,Buena Vista - Ensenada — punto 67,76,-116.50957,31.67297,3.43,mapped_boarding_point,mg_src_rutea_ensenada_buena_vista
+mg_route_ens_ensenada_buena_vista_catalog,mg_ens_point_e3ef53b6fe28,Buena Vista - Ensenada — punto 68,77,-116.51061,31.67175,3.85,mapped_boarding_point,mg_src_rutea_ensenada_buena_vista
+mg_route_ens_ensenada_buena_vista_catalog,mg_ens_point_6814a23abc5b,Buena Vista - Ensenada — punto 69,78,-116.51266,31.67093,3.45,mapped_boarding_point,mg_src_rutea_ensenada_buena_vista
+mg_route_ens_ensenada_buena_vista_catalog,mg_ens_point_27ff437ca265,Buena Vista - Ensenada — punto 70,79,-116.51523,31.67009,4.84,mapped_boarding_point,mg_src_rutea_ensenada_buena_vista
+mg_route_ens_ensenada_buena_vista_catalog,mg_ens_point_36cea0b22c83,Buena Vista - Ensenada — punto 71,80,-116.51672,31.66994,3.91,mapped_boarding_point,mg_src_rutea_ensenada_buena_vista
+mg_route_ens_ensenada_buena_vista_catalog,mg_ens_point_4be45d527da6,Buena Vista - Ensenada — punto 72,81,-116.51902,31.66971,2.83,mapped_boarding_point,mg_src_rutea_ensenada_buena_vista
+mg_route_ens_ensenada_buena_vista_catalog,mg_ens_point_83a82515b763,Buena Vista - Ensenada — punto 73,82,-116.54066,31.69323,4.33,mapped_boarding_point,mg_src_rutea_ensenada_buena_vista
+mg_route_ens_ensenada_buena_vista_catalog,mg_ens_point_85673316effc,Buena Vista - Ensenada — punto 74,83,-116.55028,31.69923,4.96,mapped_boarding_point,mg_src_rutea_ensenada_buena_vista
+mg_route_ens_ensenada_buena_vista_catalog,mg_ens_point_8e66030e4889,Buena Vista - Ensenada — punto 75,84,-116.55343,31.70059,3.15,mapped_boarding_point,mg_src_rutea_ensenada_buena_vista
+mg_route_ens_ensenada_buena_vista_catalog,mg_ens_point_04d5ddb70c18,Buena Vista - Ensenada — punto 76,85,-116.55619,31.70185,3.9,mapped_boarding_point,mg_src_rutea_ensenada_buena_vista
+mg_route_ens_ensenada_buena_vista_catalog,mg_ens_point_a3f0be606143,Buena Vista - Ensenada — punto 77,86,-116.55984,31.70394,4.07,mapped_boarding_point,mg_src_rutea_ensenada_buena_vista
+mg_route_ens_ensenada_buena_vista_catalog,mg_ens_point_48a9dbda561c,Buena Vista - Ensenada — punto 78,87,-116.56167,31.70462,3.24,mapped_boarding_point,mg_src_rutea_ensenada_buena_vista
+mg_route_ens_ensenada_buena_vista_catalog,mg_ens_point_1f0e86a60f14,Buena Vista - Ensenada — punto 79,88,-116.56269,31.70499,4.22,mapped_boarding_point,mg_src_rutea_ensenada_buena_vista
+mg_route_ens_ensenada_buena_vista_catalog,mg_ens_point_c0db412c235b,Buena Vista - Ensenada — punto 80,89,-116.56458,31.70566,4.01,mapped_boarding_point,mg_src_rutea_ensenada_buena_vista
+mg_route_ens_ensenada_buena_vista_catalog,mg_ens_point_3935c8a29958,Buena Vista - Ensenada — punto 81,90,-116.5674,31.70667,3.35,mapped_boarding_point,mg_src_rutea_ensenada_buena_vista
+mg_route_ens_ensenada_buena_vista_catalog,mg_ens_point_50ca8296af59,Buena Vista - Ensenada — punto 82,91,-116.56995,31.70985,4.21,mapped_boarding_point,mg_src_rutea_ensenada_buena_vista
+mg_route_ens_ensenada_buena_vista_catalog,mg_ens_point_117a7831497d,Buena Vista - Ensenada — punto 83,92,-116.57056,31.71215,4.12,mapped_boarding_point,mg_src_rutea_ensenada_buena_vista
+mg_route_ens_ensenada_buena_vista_catalog,mg_ens_point_187c43bb3844,Buena Vista - Ensenada — punto 84,93,-116.57137,31.71522,3.94,mapped_boarding_point,mg_src_rutea_ensenada_buena_vista
+mg_route_ens_ensenada_buena_vista_catalog,mg_ens_point_acdba8107703,Buena Vista - Ensenada — punto 85,94,-116.57179,31.71681,3.09,mapped_boarding_point,mg_src_rutea_ensenada_buena_vista
+mg_route_ens_ensenada_buena_vista_catalog,mg_ens_point_26ad3bcf4854,Buena Vista - Ensenada — punto 86,95,-116.57226,31.71863,3.98,mapped_boarding_point,mg_src_rutea_ensenada_buena_vista
+mg_route_ens_ensenada_buena_vista_catalog,mg_ens_point_cbe895a54176,Buena Vista - Ensenada — punto 87,96,-116.57264,31.72009,4.14,mapped_boarding_point,mg_src_rutea_ensenada_buena_vista
+mg_route_ens_ensenada_buena_vista_catalog,mg_ens_point_20a819a86e0e,Buena Vista - Ensenada — punto 88,97,-116.5732,31.72216,3.33,mapped_boarding_point,mg_src_rutea_ensenada_buena_vista
+mg_route_ens_ensenada_buena_vista_catalog,mg_ens_point_0af007549536,Buena Vista - Ensenada — punto 89,98,-116.57361,31.72374,3.56,mapped_boarding_point,mg_src_rutea_ensenada_buena_vista
+mg_route_ens_ensenada_buena_vista_catalog,mg_ens_point_5ef78c778c28,Buena Vista - Ensenada — punto 90,99,-116.57428,31.72583,4.31,mapped_boarding_point,mg_src_rutea_ensenada_buena_vista
+mg_route_ens_ensenada_buena_vista_catalog,mg_ens_point_f84ab5f2da28,Buena Vista - Ensenada — punto 91,100,-116.57549,31.72705,3.31,mapped_boarding_point,mg_src_rutea_ensenada_buena_vista
+mg_route_ens_ensenada_buena_vista_catalog,mg_ens_point_e6057c094dcc,Buena Vista - Ensenada — punto 92,101,-116.57776,31.72892,5.04,mapped_boarding_point,mg_src_rutea_ensenada_buena_vista
+mg_route_ens_ensenada_buena_vista_catalog,mg_ens_point_60d6eba241c6,Buena Vista - Ensenada — punto 93,102,-116.57903,31.73045,6.17,mapped_boarding_point,mg_src_rutea_ensenada_buena_vista
+mg_route_ens_ensenada_buena_vista_catalog,mg_ens_point_d14bd4ea3170,Buena Vista - Ensenada — punto 94,103,-116.58121,31.73331,5.27,mapped_boarding_point,mg_src_rutea_ensenada_buena_vista
+mg_route_ens_ensenada_buena_vista_catalog,mg_ens_point_7795729c7f6c,Buena Vista - Ensenada — punto 95,104,-116.58203,31.73697,4.88,mapped_boarding_point,mg_src_rutea_ensenada_buena_vista
+mg_route_ens_ensenada_buena_vista_catalog,mg_ens_point_188cbce7ebe7,Buena Vista - Ensenada — punto 96,105,-116.58353,31.74472,7.12,mapped_boarding_point,mg_src_rutea_ensenada_buena_vista
+mg_route_ens_ensenada_buena_vista_catalog,mg_ens_point_a4d84c2b3f23,Buena Vista - Ensenada — punto 27,106,-116.58393,31.7452,4.69,mapped_boarding_point,mg_src_rutea_ensenada_buena_vista
+mg_route_ens_ensenada_buena_vista_catalog,mg_ens_point_ec350f01e84f,Buena Vista - Ensenada — punto 97,107,-116.58544,31.75439,5.97,mapped_boarding_point,mg_src_rutea_ensenada_buena_vista
+mg_route_ens_ensenada_buena_vista_catalog,mg_ens_point_39f82e813649,Buena Vista - Ensenada — punto 98,108,-116.58714,31.76289,5.46,mapped_boarding_point,mg_src_rutea_ensenada_buena_vista
+mg_route_ens_ensenada_buena_vista_catalog,mg_ens_point_dd5e20ea8b97,Buena Vista - Ensenada — punto 99,109,-116.59017,31.77828,7.73,mapped_boarding_point,mg_src_rutea_ensenada_buena_vista
+mg_route_ens_ensenada_buena_vista_catalog,mg_ens_point_afe426bbe372,Buena Vista - Ensenada — punto 100,110,-116.59121,31.78334,5.11,mapped_boarding_point,mg_src_rutea_ensenada_buena_vista
+mg_route_ens_ensenada_buena_vista_catalog,mg_ens_point_7ca641528d87,Buena Vista - Ensenada — punto 101,111,-116.59183,31.78654,5.75,mapped_boarding_point,mg_src_rutea_ensenada_buena_vista
+mg_route_ens_ensenada_buena_vista_catalog,mg_ens_point_970d28a6d09c,Buena Vista - Ensenada — punto 102,112,-116.5921,31.7879,5.79,mapped_boarding_point,mg_src_rutea_ensenada_buena_vista
+mg_route_ens_ensenada_buena_vista_catalog,mg_ens_point_7011a4678e4d,Buena Vista - Ensenada — punto 103,113,-116.59274,31.79113,5.58,mapped_boarding_point,mg_src_rutea_ensenada_buena_vista
+mg_route_ens_ensenada_buena_vista_catalog,mg_ens_point_a7e7464d81fb,Buena Vista - Ensenada — punto 104,114,-116.59383,31.79652,5.09,mapped_boarding_point,mg_src_rutea_ensenada_buena_vista
+mg_route_ens_ensenada_buena_vista_catalog,mg_ens_point_7b620e11e349,Buena Vista - Ensenada — punto 105,115,-116.59445,31.79972,5.78,mapped_boarding_point,mg_src_rutea_ensenada_buena_vista
+mg_route_ens_ensenada_buena_vista_catalog,mg_ens_point_c3fc77e51767,Buena Vista - Ensenada — punto 106,116,-116.5953,31.80471,19.5,mapped_boarding_point,mg_src_rutea_ensenada_buena_vista
+mg_route_ens_ensenada_buena_vista_catalog,mg_ens_point_f813a623d4ef,Buena Vista - Ensenada — punto 107,117,-116.59619,31.80856,5.33,mapped_boarding_point,mg_src_rutea_ensenada_buena_vista
+mg_route_ens_ensenada_buena_vista_catalog,mg_ens_point_24626739bc1e,Buena Vista - Ensenada — punto 108,118,-116.59723,31.81373,4.82,mapped_boarding_point,mg_src_rutea_ensenada_buena_vista
+mg_route_ens_ensenada_buena_vista_catalog,mg_ens_point_0ecac02448aa,Buena Vista - Ensenada — punto 109,119,-116.59754,31.81537,5.39,mapped_boarding_point,mg_src_rutea_ensenada_buena_vista
+mg_route_ens_ensenada_buena_vista_catalog,mg_ens_point_fb3424eb329b,Buena Vista - Ensenada — punto 110,120,-116.59831,31.81936,9.13,mapped_boarding_point,mg_src_rutea_ensenada_buena_vista
+mg_route_ens_ensenada_buena_vista_catalog,mg_ens_point_0c329c3e1e6c,Buena Vista - Ensenada — punto 111,121,-116.59871,31.82112,5.73,mapped_boarding_point,mg_src_rutea_ensenada_buena_vista
+mg_route_ens_ensenada_buena_vista_catalog,mg_ens_point_28108d2b6ddf,Buena Vista - Ensenada — punto 112,122,-116.59934,31.82432,5.08,mapped_boarding_point,mg_src_rutea_ensenada_buena_vista
+mg_route_ens_ensenada_buena_vista_catalog,mg_ens_point_181975b300a5,Buena Vista - Ensenada — punto 113,123,-116.59987,31.82714,5.31,mapped_boarding_point,mg_src_rutea_ensenada_buena_vista
+mg_route_ens_ensenada_buena_vista_catalog,mg_ens_point_9e2244773b94,Buena Vista - Ensenada — punto 114,124,-116.60003,31.82795,4.82,mapped_boarding_point,mg_src_rutea_ensenada_buena_vista
+mg_route_ens_ensenada_buena_vista_catalog,mg_ens_point_132e0593eb8e,Buena Vista - Ensenada — punto 115,125,-116.60054,31.83039,5.78,mapped_boarding_point,mg_src_rutea_ensenada_buena_vista
+mg_route_ens_ensenada_buena_vista_catalog,mg_ens_point_ad499c5e895c,Buena Vista - Ensenada — punto 116,126,-116.60119,31.83363,5.13,mapped_boarding_point,mg_src_rutea_ensenada_buena_vista
+mg_route_ens_ensenada_buena_vista_catalog,mg_ens_point_91a821ce6e86,Buena Vista - Ensenada — punto 117,127,-116.60193,31.83767,5.8,mapped_boarding_point,mg_src_rutea_ensenada_buena_vista
+mg_route_ens_ensenada_buena_vista_catalog,mg_ens_point_b66e25f85092,Buena Vista - Ensenada — punto 118,128,-116.60232,31.83962,6.1,mapped_boarding_point,mg_src_rutea_ensenada_buena_vista
+mg_route_ens_ensenada_buena_vista_catalog,mg_ens_point_3b3bb7652f87,Buena Vista - Ensenada — punto 119,129,-116.60273,31.84156,6.48,mapped_boarding_point,mg_src_rutea_ensenada_buena_vista
+mg_route_ens_ensenada_buena_vista_catalog,mg_ens_point_23d8b1a8a060,Buena Vista - Ensenada — punto 120,130,-116.60321,31.84395,4.78,mapped_boarding_point,mg_src_rutea_ensenada_buena_vista
+mg_route_ens_ensenada_buena_vista_catalog,mg_ens_point_3c18eb728a29,Ensenada - Buena Vista — punto 131,131,-116.60727,31.85072,4.34,mapped_boarding_point,mg_src_rutea_ensenada_buena_vista
+mg_route_ens_ensenada_buena_vista_catalog,mg_ens_point_974343f369ac,Ensenada - Buena Vista — punto 132,132,-116.60923,31.85046,4.44,mapped_boarding_point,mg_src_rutea_ensenada_buena_vista
+mg_route_ens_ensenada_buena_vista_catalog,mg_ens_point_6da39eb3685e,Ensenada - Buena Vista — punto 133,133,-116.61794,31.85594,5.25,mapped_boarding_point,mg_src_rutea_ensenada_buena_vista
+mg_route_ens_ensenada_san_miguel_catalog,mg_ens_point_1fba0cf0592a,Ensenada - San Miguel — punto Inicio/Fin,1,-116.62328,31.86548,5.21,terminal,mg_src_rutea_ensenada_san_miguel
+mg_route_ens_ensenada_san_miguel_catalog,mg_ens_point_c90d4f3e6d4c,Ensenada - San Miguel — punto 02,2,-116.62983,31.86233,7.68,mapped_boarding_point,mg_src_rutea_ensenada_san_miguel
+mg_route_ens_ensenada_san_miguel_catalog,mg_ens_point_4d1f6e8afa53,Ensenada - San Miguel — punto 03,3,-116.63858,31.86029,3.82,mapped_boarding_point,mg_src_rutea_ensenada_san_miguel
+mg_route_ens_ensenada_san_miguel_catalog,mg_ens_point_1b2f47c15ace,Ensenada - San Miguel — punto 04,4,-116.64772,31.86158,8.67,mapped_boarding_point,mg_src_rutea_ensenada_san_miguel
+mg_route_ens_ensenada_san_miguel_catalog,mg_ens_point_a342781f8794,Ensenada - San Miguel — punto 05,5,-116.65299,31.86296,10.13,mapped_boarding_point,mg_src_rutea_ensenada_san_miguel
+mg_route_ens_ensenada_san_miguel_catalog,mg_ens_point_0289d5c6c622,Ensenada - San Miguel — punto 06,6,-116.65652,31.86442,8.11,mapped_boarding_point,mg_src_rutea_ensenada_san_miguel
+mg_route_ens_ensenada_san_miguel_catalog,mg_ens_point_a4d13638fe98,Ensenada - San Miguel — punto 07,7,-116.6599,31.86582,9.41,mapped_boarding_point,mg_src_rutea_ensenada_san_miguel
+mg_route_ens_ensenada_san_miguel_catalog,mg_ens_point_d60c7f995fe1,Ensenada - San Miguel — punto 08,8,-116.66776,31.86673,7.52,mapped_boarding_point,mg_src_rutea_ensenada_san_miguel
+mg_route_ens_ensenada_san_miguel_catalog,mg_ens_point_e782291b30bc,Ensenada - San Miguel — punto 09,9,-116.67261,31.86777,6.6,mapped_boarding_point,mg_src_rutea_ensenada_san_miguel
+mg_route_ens_ensenada_san_miguel_catalog,mg_ens_point_5ee0281c6a07,Ensenada - San Miguel — punto 10,10,-116.67652,31.87039,12.51,mapped_boarding_point,mg_src_rutea_ensenada_san_miguel
+mg_route_ens_ensenada_san_miguel_catalog,mg_ens_point_5b5653e2fdc1,Ensenada - San Miguel — punto 11,11,-116.67998,31.87551,15.07,mapped_boarding_point,mg_src_rutea_ensenada_san_miguel
+mg_route_ens_ensenada_san_miguel_catalog,mg_ens_point_c101c45d71c7,Ensenada - San Miguel — punto 12,12,-116.68221,31.87912,7.67,mapped_boarding_point,mg_src_rutea_ensenada_san_miguel
+mg_route_ens_ensenada_san_miguel_catalog,mg_ens_point_ab7fdc811148,Ensenada - San Miguel — punto 13,13,-116.68375,31.88153,12.44,mapped_boarding_point,mg_src_rutea_ensenada_san_miguel
+mg_route_ens_ensenada_san_miguel_catalog,mg_ens_point_ca00fd793679,Ensenada - San Miguel — punto 14,14,-116.68764,31.88654,11.61,mapped_boarding_point,mg_src_rutea_ensenada_san_miguel
+mg_route_ens_ensenada_san_miguel_catalog,mg_ens_point_35ab5c8aac03,Ensenada - San Miguel — punto 16,15,-116.69173,31.88987,6.79,mapped_boarding_point,mg_src_rutea_ensenada_san_miguel
+mg_route_ens_ensenada_san_miguel_catalog,mg_ens_point_d42416ecae0a,Ensenada - San Miguel — punto 17,16,-116.69388,31.89167,5.98,mapped_boarding_point,mg_src_rutea_ensenada_san_miguel
+mg_route_ens_ensenada_san_miguel_catalog,mg_ens_point_1c5371c96621,Ensenada - San Miguel — punto 18,17,-116.6963,31.89371,5.93,mapped_boarding_point,mg_src_rutea_ensenada_san_miguel
+mg_route_ens_ensenada_san_miguel_catalog,mg_ens_point_a1b91e037edb,Ensenada - San Miguel — punto 19,18,-116.69764,31.89484,6.09,mapped_boarding_point,mg_src_rutea_ensenada_san_miguel
+mg_route_ens_ensenada_san_miguel_catalog,mg_ens_point_588c67a72362,Ensenada - San Miguel — punto 20,19,-116.69983,31.89667,6.53,mapped_boarding_point,mg_src_rutea_ensenada_san_miguel
+mg_route_ens_ensenada_san_miguel_catalog,mg_ens_point_42c26cdbdc35,Ensenada - San Miguel — punto 21,20,-116.70326,31.89857,7.48,mapped_boarding_point,mg_src_rutea_ensenada_san_miguel
+mg_route_ens_ensenada_san_miguel_catalog,mg_ens_point_37313f1625cc,Ensenada - San Miguel — punto 22,21,-116.71461,31.9023,10.64,mapped_boarding_point,mg_src_rutea_ensenada_san_miguel
+mg_route_ens_ensenada_san_miguel_catalog,mg_ens_point_e795039fea09,Ensenada - San Miguel — punto 23,22,-116.71685,31.90277,10.95,mapped_boarding_point,mg_src_rutea_ensenada_san_miguel
+mg_route_ens_ensenada_san_miguel_catalog,mg_ens_point_5b30055b801f,Ensenada - San Miguel — punto 24,23,-116.72002,31.90331,8.52,mapped_boarding_point,mg_src_rutea_ensenada_san_miguel
+mg_route_ens_ensenada_san_miguel_catalog,mg_ens_point_083009fe26b7,Ensenada - San Miguel — punto 25,24,-116.72463,31.90411,9.65,mapped_boarding_point,mg_src_rutea_ensenada_san_miguel
+mg_route_ens_ensenada_san_miguel_catalog,mg_ens_point_6a06f0603ce7,Ensenada - San Miguel — punto 26,25,-116.73183,31.90307,7.25,mapped_boarding_point,mg_src_rutea_ensenada_san_miguel
+mg_route_ens_ensenada_san_miguel_catalog,mg_ens_point_ca9024a3633b,Ensenada - San Miguel — punto 27,26,-116.72921,31.90344,8.37,mapped_boarding_point,mg_src_rutea_ensenada_san_miguel
+mg_route_ens_ensenada_san_miguel_catalog,mg_ens_point_764020e35f2f,Ensenada - San Miguel — punto 28,27,-116.71541,31.90222,7.54,mapped_boarding_point,mg_src_rutea_ensenada_san_miguel
+mg_route_ens_ensenada_san_miguel_catalog,mg_ens_point_2da8616f2431,Ensenada - San Miguel — punto 29,28,-116.70337,31.89833,8.32,mapped_boarding_point,mg_src_rutea_ensenada_san_miguel
+mg_route_ens_ensenada_san_miguel_catalog,mg_ens_point_961817e637d5,Ensenada - San Miguel — punto 30,29,-116.69994,31.89641,10.7,mapped_boarding_point,mg_src_rutea_ensenada_san_miguel
+mg_route_ens_ensenada_san_miguel_catalog,mg_ens_point_af004d119830,Ensenada - San Miguel — punto 31,30,-116.69806,31.89468,22.77,mapped_boarding_point,mg_src_rutea_ensenada_san_miguel
+mg_route_ens_ensenada_san_miguel_catalog,mg_ens_point_ae33c256a53e,Ensenada - San Miguel — punto 32,31,-116.69651,31.89339,20.76,mapped_boarding_point,mg_src_rutea_ensenada_san_miguel
+mg_route_ens_ensenada_san_miguel_catalog,mg_ens_point_f5b52f70723a,Ensenada - San Miguel — punto 33,32,-116.69494,31.8922,10.71,mapped_boarding_point,mg_src_rutea_ensenada_san_miguel
+mg_route_ens_ensenada_san_miguel_catalog,mg_ens_point_c8b464964f8b,Ensenada - San Miguel — punto 34,33,-116.69414,31.89157,9.23,mapped_boarding_point,mg_src_rutea_ensenada_san_miguel
+mg_route_ens_ensenada_san_miguel_catalog,mg_ens_point_933843b282e2,Ensenada - San Miguel — punto 35,34,-116.69195,31.88963,16.36,mapped_boarding_point,mg_src_rutea_ensenada_san_miguel
+mg_route_ens_ensenada_san_miguel_catalog,mg_ens_point_d36f4a887d9d,Ensenada - San Miguel — punto 36,35,-116.68957,31.88773,8.99,mapped_boarding_point,mg_src_rutea_ensenada_san_miguel
+mg_route_ens_ensenada_san_miguel_catalog,mg_ens_point_63e1ff948ad8,Ensenada - San Miguel — punto 37,36,-116.68776,31.8862,9.9,mapped_boarding_point,mg_src_rutea_ensenada_san_miguel
+mg_route_ens_ensenada_san_miguel_catalog,mg_ens_point_6a3c2ebb0afe,Ensenada - San Miguel — punto 38,37,-116.68626,31.8846,13.02,mapped_boarding_point,mg_src_rutea_ensenada_san_miguel
+mg_route_ens_ensenada_san_miguel_catalog,mg_ens_point_a4e375ef5164,Ensenada - San Miguel — punto 39,38,-116.68504,31.88286,10.02,mapped_boarding_point,mg_src_rutea_ensenada_san_miguel
+mg_route_ens_ensenada_san_miguel_catalog,mg_ens_point_cd960f1c8977,Ensenada - San Miguel — punto 40,39,-116.68248,31.879,9.02,mapped_boarding_point,mg_src_rutea_ensenada_san_miguel
+mg_route_ens_ensenada_san_miguel_catalog,mg_ens_point_c7803c8f8faf,Ensenada - San Miguel — punto 41,40,-116.68063,31.8759,12.02,mapped_boarding_point,mg_src_rutea_ensenada_san_miguel
+mg_route_ens_ensenada_san_miguel_catalog,mg_ens_point_b0c9b7cf73b0,Ensenada - San Miguel — punto 42,41,-116.67705,31.87034,12.42,mapped_boarding_point,mg_src_rutea_ensenada_san_miguel
+mg_route_ens_ensenada_san_miguel_catalog,mg_ens_point_44f269bfd2c7,Ensenada - San Miguel — punto 43,42,-116.67278,31.86754,10.32,mapped_boarding_point,mg_src_rutea_ensenada_san_miguel
+mg_route_ens_ensenada_san_miguel_catalog,mg_ens_point_59e62842e111,Ensenada - San Miguel — punto 44,43,-116.66759,31.86643,13.12,mapped_boarding_point,mg_src_rutea_ensenada_san_miguel
+mg_route_ens_ensenada_san_miguel_catalog,mg_ens_point_4992bf2c8b26,Ensenada - San Miguel — punto 45,44,-116.66257,31.86652,12.53,mapped_boarding_point,mg_src_rutea_ensenada_san_miguel
+mg_route_ens_ensenada_san_miguel_catalog,mg_ens_point_12a4dab6b0cf,Ensenada - San Miguel — punto 46,45,-116.65856,31.86496,6.62,mapped_boarding_point,mg_src_rutea_ensenada_san_miguel
+mg_route_ens_ensenada_san_miguel_catalog,mg_ens_point_a52ee58b9d21,Ensenada - San Miguel — punto 47,46,-116.65646,31.86408,8.85,mapped_boarding_point,mg_src_rutea_ensenada_san_miguel
+mg_route_ens_ensenada_san_miguel_catalog,mg_ens_point_48a010ae7d93,Ensenada - San Miguel — punto 48,47,-116.65386,31.86302,8.21,mapped_boarding_point,mg_src_rutea_ensenada_san_miguel
+mg_route_ens_ensenada_san_miguel_catalog,mg_ens_point_ff50ddad5e0c,Ensenada - San Miguel — punto 49,48,-116.64802,31.86123,19.03,mapped_boarding_point,mg_src_rutea_ensenada_san_miguel
+mg_route_ens_ensenada_san_miguel_catalog,mg_ens_point_90f2b8c87308,Ensenada - San Miguel — punto 50,49,-116.63024,31.86181,12.43,mapped_boarding_point,mg_src_rutea_ensenada_san_miguel
+mg_route_ens_ensenada_san_miguel_catalog,mg_ens_point_fc5e08932ff2,Ensenada - San Miguel — punto 51,50,-116.62555,31.8621,4.94,mapped_boarding_point,mg_src_rutea_ensenada_san_miguel
+mg_route_ens_ensenada_san_miguel_catalog,mg_ens_point_963ca03dc2ca,Ensenada - San Miguel — punto 52,51,-116.62471,31.86342,5.63,mapped_boarding_point,mg_src_rutea_ensenada_san_miguel
+mg_route_ens_ensenada_sauzal_catalog,mg_ens_point_99881fbce8e6,Ensenada - Sauzal — punto Inicio/Fin,1,-116.62346,31.86752,3.44,terminal,mg_src_rutea_ensenada_sauzal
+mg_route_ens_ensenada_sauzal_catalog,mg_ens_point_d23b83ed9b7b,Ensenada - Sauzal — punto 02,2,-116.62375,31.8718,5.43,mapped_boarding_point,mg_src_rutea_ensenada_sauzal
+mg_route_ens_ensenada_sauzal_catalog,mg_ens_point_3cbec3589330,Ensenada - Sauzal — punto 03,3,-116.62841,31.87354,5.29,mapped_boarding_point,mg_src_rutea_ensenada_sauzal
+mg_route_ens_ensenada_sauzal_catalog,mg_ens_point_ad20a60091fa,Ensenada - Sauzal — punto 04,4,-116.62842,31.87474,5.13,mapped_boarding_point,mg_src_rutea_ensenada_sauzal
+mg_route_ens_ensenada_sauzal_catalog,mg_ens_point_4e92fc80f6ec,Ensenada - Sauzal — punto 06,5,-116.63575,31.87374,17.88,mapped_boarding_point,mg_src_rutea_ensenada_sauzal
+mg_route_ens_ensenada_sauzal_catalog,mg_ens_point_6f8351b1bbde,Ensenada - Sauzal — punto 07,6,-116.64122,31.87061,3.61,mapped_boarding_point,mg_src_rutea_ensenada_sauzal
+mg_route_ens_ensenada_sauzal_catalog,mg_ens_point_c3ab4ae76f6f,Ensenada - Sauzal — punto 08,7,-116.64727,31.86934,17.02,mapped_boarding_point,mg_src_rutea_ensenada_sauzal
+mg_route_ens_ensenada_sauzal_catalog,mg_ens_point_dec6d15f54b3,Ensenada - Sauzal — punto 09,8,-116.65585,31.86747,3.49,mapped_boarding_point,mg_src_rutea_ensenada_sauzal
+mg_route_ens_ensenada_sauzal_catalog,mg_ens_point_5511664c9768,Ensenada - Sauzal — punto 10,9,-116.65968,31.86718,4.76,mapped_boarding_point,mg_src_rutea_ensenada_sauzal
+mg_route_ens_ensenada_sauzal_catalog,mg_ens_point_3a4d57707f21,Ensenada - Sauzal — punto 11,10,-116.66772,31.86671,5.03,mapped_boarding_point,mg_src_rutea_ensenada_sauzal
+mg_route_ens_ensenada_sauzal_catalog,mg_ens_point_27cdd17508de,Ensenada - Sauzal — punto 12,11,-116.67608,31.86999,4.81,mapped_boarding_point,mg_src_rutea_ensenada_sauzal
+mg_route_ens_ensenada_sauzal_catalog,mg_ens_point_0d02e8107701,Ensenada - Sauzal — punto 13,12,-116.68,31.87557,16.04,mapped_boarding_point,mg_src_rutea_ensenada_sauzal
+mg_route_ens_ensenada_sauzal_catalog,mg_ens_point_8874fdb0be1d,Ensenada - Sauzal — punto 14,13,-116.68359,31.8812,7.63,mapped_boarding_point,mg_src_rutea_ensenada_sauzal
+mg_route_ens_ensenada_sauzal_catalog,mg_ens_point_429fe65c692b,Ensenada - Sauzal — punto 15,14,-116.68629,31.88524,6.22,mapped_boarding_point,mg_src_rutea_ensenada_sauzal
+mg_route_ens_ensenada_sauzal_catalog,mg_ens_point_c720c4dbbf31,Ensenada - Sauzal — punto 16,15,-116.69252,31.89053,7.32,mapped_boarding_point,mg_src_rutea_ensenada_sauzal
+mg_route_ens_ensenada_sauzal_catalog,mg_ens_point_1c029c1b45e5,Ensenada - Sauzal — punto 17,16,-116.69331,31.89118,4.98,mapped_boarding_point,mg_src_rutea_ensenada_sauzal
+mg_route_ens_ensenada_sauzal_catalog,mg_ens_point_9b0e92a0cbee,Ensenada - Sauzal — punto 18,17,-116.69702,31.8943,6.2,mapped_boarding_point,mg_src_rutea_ensenada_sauzal
+mg_route_ens_ensenada_sauzal_catalog,mg_ens_point_26e8d529cac9,Ensenada - Sauzal — punto 19,18,-116.70642,31.89852,3.63,mapped_boarding_point,mg_src_rutea_ensenada_sauzal
+mg_route_ens_ensenada_sauzal_catalog,mg_ens_point_0414312ef22d,Ensenada - Sauzal — punto 20,19,-116.70416,31.8986,7.58,mapped_boarding_point,mg_src_rutea_ensenada_sauzal
+mg_route_ens_ensenada_sauzal_catalog,mg_ens_point_12c16a3d6bc0,Ensenada - Sauzal — punto 21,20,-116.70048,31.89688,9.04,mapped_boarding_point,mg_src_rutea_ensenada_sauzal
+mg_route_ens_ensenada_sauzal_catalog,mg_ens_point_b940f248d152,Ensenada - Sauzal — punto 22,21,-116.69999,31.89647,9.08,mapped_boarding_point,mg_src_rutea_ensenada_sauzal
+mg_route_ens_ensenada_sauzal_catalog,mg_ens_point_d0efe7717e18,Ensenada - Sauzal — punto 23,22,-116.69822,31.895,7.76,mapped_boarding_point,mg_src_rutea_ensenada_sauzal
+mg_route_ens_ensenada_sauzal_catalog,mg_ens_point_1495a3c86bc7,Ensenada - Sauzal — punto 24,23,-116.69494,31.89222,9.59,mapped_boarding_point,mg_src_rutea_ensenada_sauzal
+mg_route_ens_ensenada_sauzal_catalog,mg_ens_point_69f8a1d5ed85,Ensenada - Sauzal — punto 25,24,-116.69341,31.89097,7.32,mapped_boarding_point,mg_src_rutea_ensenada_sauzal
+mg_route_ens_ensenada_sauzal_catalog,mg_ens_point_620786eb6cc0,Ensenada - Sauzal — punto 26,25,-116.6932,31.89082,5.25,mapped_boarding_point,mg_src_rutea_ensenada_sauzal
+mg_route_ens_ensenada_sauzal_catalog,mg_ens_point_8f468c6c73ea,Ensenada - Sauzal — punto 27,26,-116.68789,31.88633,8.11,mapped_boarding_point,mg_src_rutea_ensenada_sauzal
+mg_route_ens_ensenada_sauzal_catalog,mg_ens_point_561d6995e5c5,Ensenada - Sauzal — punto 28,27,-116.68455,31.88207,11.91,mapped_boarding_point,mg_src_rutea_ensenada_sauzal
+mg_route_ens_ensenada_sauzal_catalog,mg_ens_point_d7f3c77f7275,Ensenada - Sauzal — punto 29,28,-116.68054,31.8758,6.28,mapped_boarding_point,mg_src_rutea_ensenada_sauzal
+mg_route_ens_ensenada_sauzal_catalog,mg_ens_point_461f67a8cfa9,Ensenada - Sauzal — punto 30,29,-116.67676,31.87017,8.19,mapped_boarding_point,mg_src_rutea_ensenada_sauzal
+mg_route_ens_ensenada_sauzal_catalog,mg_ens_point_b056172a3873,Ensenada - Sauzal — punto 31,30,-116.66771,31.86648,7.27,mapped_boarding_point,mg_src_rutea_ensenada_sauzal
+mg_route_ens_ensenada_sauzal_catalog,mg_ens_point_299a8471f785,Ensenada - Sauzal — punto 32,31,-116.66421,31.86671,8.77,mapped_boarding_point,mg_src_rutea_ensenada_sauzal
+mg_route_ens_ensenada_sauzal_catalog,mg_ens_point_ba0f01204900,Ensenada - Sauzal — punto 33,32,-116.65958,31.86692,5.26,mapped_boarding_point,mg_src_rutea_ensenada_sauzal
+mg_route_ens_ensenada_sauzal_catalog,mg_ens_point_0b51e09d64b8,Ensenada - Sauzal — punto 34,33,-116.65083,31.86823,9.4,mapped_boarding_point,mg_src_rutea_ensenada_sauzal
+mg_route_ens_ensenada_sauzal_catalog,mg_ens_point_e01f374173d1,Ensenada - Sauzal — punto 35,34,-116.64739,31.869,6.14,mapped_boarding_point,mg_src_rutea_ensenada_sauzal
+mg_route_ens_ensenada_sauzal_catalog,mg_ens_point_667abbb71b30,Ensenada - Sauzal — punto 36,35,-116.64718,31.86905,5.45,mapped_boarding_point,mg_src_rutea_ensenada_sauzal
+mg_route_ens_ensenada_sauzal_catalog,mg_ens_point_e570e69e30af,Ensenada - Sauzal — punto 37,36,-116.64175,31.87021,10.16,mapped_boarding_point,mg_src_rutea_ensenada_sauzal
+mg_route_ens_ensenada_sauzal_catalog,mg_ens_point_201ac10cc888,Ensenada - Sauzal — punto 38,37,-116.63581,31.87333,4.43,mapped_boarding_point,mg_src_rutea_ensenada_sauzal
+mg_route_ens_ensenada_sauzal_catalog,mg_ens_point_ba3c6bed08ff,Ensenada - Sauzal — punto 39,38,-116.63451,31.87405,4.81,mapped_boarding_point,mg_src_rutea_ensenada_sauzal
+mg_route_ens_ensenada_sauzal_catalog,mg_ens_point_a787c5d490d3,Ensenada - Sauzal — punto 40,39,-116.62814,31.87443,5.85,mapped_boarding_point,mg_src_rutea_ensenada_sauzal
+mg_route_ens_ensenada_sauzal_catalog,mg_ens_point_08331d518b24,Ensenada - Sauzal — punto 41,40,-116.6275,31.87298,5.01,mapped_boarding_point,mg_src_rutea_ensenada_sauzal
+mg_route_ens_ensenada_sauzal_catalog,mg_ens_point_772651cab51b,Ensenada - Sauzal — punto 42,41,-116.6249,31.87202,5.94,mapped_boarding_point,mg_src_rutea_ensenada_sauzal
+mg_route_ens_ensenada_sauzal_catalog,mg_ens_point_14c6db827b73,Ensenada - Sauzal — punto 43,42,-116.62369,31.87158,6.01,mapped_boarding_point,mg_src_rutea_ensenada_sauzal
+mg_route_ens_ensenada_sauzal_catalog,mg_ens_point_26e680a0919d,Ensenada - Sauzal — punto 44,43,-116.62326,31.86985,5.22,mapped_boarding_point,mg_src_rutea_ensenada_sauzal
+mg_route_ens_ensenada_sauzal_catalog,mg_ens_point_3f33108eb11c,Ensenada - Sauzal — punto 45,44,-116.62367,31.86906,6.19,mapped_boarding_point,mg_src_rutea_ensenada_sauzal
+mg_route_ens_flores_paraiso_catalog,mg_ens_point_2390e73883bc,Flores Paraiso — punto Inicio/Fin,1,-116.57907,31.72885,7.54,terminal,mg_src_rutea_flores_paraiso
+mg_route_ens_flores_paraiso_catalog,mg_ens_point_21d5aee14bec,Flores Paraiso — punto 02,2,-116.57922,31.73017,0.72,mapped_boarding_point,mg_src_rutea_flores_paraiso
+mg_route_ens_flores_paraiso_catalog,mg_ens_point_a2ebab5ab21b,Flores Paraiso — punto 03,3,-116.57804,31.72885,5.83,mapped_boarding_point,mg_src_rutea_flores_paraiso
+mg_route_ens_flores_paraiso_catalog,mg_ens_point_36283f4814f5,Flores Paraiso — punto 04,4,-116.57545,31.72686,6.07,mapped_boarding_point,mg_src_rutea_flores_paraiso
+mg_route_ens_flores_paraiso_catalog,mg_ens_point_f6f965550303,Flores Paraiso — punto 05,5,-116.57383,31.7238,9.52,mapped_boarding_point,mg_src_rutea_flores_paraiso
+mg_route_ens_flores_paraiso_catalog,mg_ens_point_fae82bf54a8d,Flores Paraiso — punto 06,6,-116.57325,31.72148,13.21,mapped_boarding_point,mg_src_rutea_flores_paraiso
+mg_route_ens_flores_paraiso_catalog,mg_ens_point_4c38f53b6e65,Flores Paraiso — punto 07,7,-116.57186,31.71611,14.26,mapped_boarding_point,mg_src_rutea_flores_paraiso
+mg_route_ens_flores_paraiso_catalog,mg_ens_point_921f250b0b84,Flores Paraiso — punto 08,8,-116.57135,31.71424,13.58,mapped_boarding_point,mg_src_rutea_flores_paraiso
+mg_route_ens_flores_paraiso_catalog,mg_ens_point_d79d56769242,Flores Paraiso — punto 09,9,-116.57072,31.71204,9.36,mapped_boarding_point,mg_src_rutea_flores_paraiso
+mg_route_ens_flores_paraiso_catalog,mg_ens_point_4d7fd921f0d5,Flores Paraiso — punto 10,10,-116.57031,31.71027,15.44,mapped_boarding_point,mg_src_rutea_flores_paraiso
+mg_route_ens_flores_paraiso_catalog,mg_ens_point_bc30e253c228,Flores Paraiso — punto 11,11,-116.56776,31.70657,14.96,mapped_boarding_point,mg_src_rutea_flores_paraiso
+mg_route_ens_flores_paraiso_catalog,mg_ens_point_f763f0b297d6,Flores Paraiso — punto 12,12,-116.56462,31.70547,11.4,mapped_boarding_point,mg_src_rutea_flores_paraiso
+mg_route_ens_flores_paraiso_catalog,mg_ens_point_813fe148ece2,Flores Paraiso — punto 13,13,-116.5613,31.70431,9.64,mapped_boarding_point,mg_src_rutea_flores_paraiso
+mg_route_ens_flores_paraiso_catalog,mg_ens_point_41c8d6a149ef,Flores Paraiso — punto 14,14,-116.55823,31.70333,6.4,mapped_boarding_point,mg_src_rutea_flores_paraiso
+mg_route_ens_flores_paraiso_catalog,mg_ens_point_01f06d18e816,Flores Paraiso — punto 15,15,-116.554724,31.70611,4.37,mapped_boarding_point,mg_src_rutea_flores_paraiso
+mg_route_ens_flores_paraiso_catalog,mg_ens_point_93548be3302c,Flores Paraiso — punto 16,16,-116.55405,31.70826,4.85,mapped_boarding_point,mg_src_rutea_flores_paraiso
+mg_route_ens_flores_paraiso_catalog,mg_ens_point_198406ac7e00,Flores Paraiso — punto 17,17,-116.55401,31.71073,5.88,mapped_boarding_point,mg_src_rutea_flores_paraiso
+mg_route_ens_flores_paraiso_catalog,mg_ens_point_ee4d75be3365,Flores Paraiso — punto 18,18,-116.55433,31.71245,6.55,mapped_boarding_point,mg_src_rutea_flores_paraiso
+mg_route_ens_flores_paraiso_catalog,mg_ens_point_212966af68e3,Flores Paraiso — punto 19,19,-116.55427,31.71432,5.71,mapped_boarding_point,mg_src_rutea_flores_paraiso
+mg_route_ens_flores_paraiso_catalog,mg_ens_point_c2a0e1c970b2,Flores Paraiso — punto 20,20,-116.55353,31.71701,5.22,mapped_boarding_point,mg_src_rutea_flores_paraiso
+mg_route_ens_flores_paraiso_catalog,mg_ens_point_dfaa93443587,Flores Paraiso — punto 21,21,-116.55492,31.71819,4.36,mapped_boarding_point,mg_src_rutea_flores_paraiso
+mg_route_ens_flores_paraiso_catalog,mg_ens_point_60f8ad52f442,Flores Paraiso — punto 22,22,-116.55526,31.71952,5.72,mapped_boarding_point,mg_src_rutea_flores_paraiso
+mg_route_ens_flores_paraiso_catalog,mg_ens_point_ae8487314369,Flores Paraiso — punto 23,23,-116.55488,31.72113,4.7,mapped_boarding_point,mg_src_rutea_flores_paraiso
+mg_route_ens_flores_paraiso_catalog,mg_ens_point_cf456d5b36c9,Flores Paraiso — punto 24,24,-116.55524,31.72325,3.33,mapped_boarding_point,mg_src_rutea_flores_paraiso
+mg_route_ens_flores_paraiso_catalog,mg_ens_point_69d7ee00c98d,Flores Paraiso — punto 25,25,-116.5555,31.72441,3.6,mapped_boarding_point,mg_src_rutea_flores_paraiso
+mg_route_ens_flores_paraiso_catalog,mg_ens_point_58f548c5ab81,Flores Paraiso — punto 26,26,-116.55647,31.7277,3.64,mapped_boarding_point,mg_src_rutea_flores_paraiso
+mg_route_ens_flores_paraiso_catalog,mg_ens_point_f78bd308a49b,Flores Paraiso — punto 27,27,-116.5569,31.72948,3.02,mapped_boarding_point,mg_src_rutea_flores_paraiso
+mg_route_ens_flores_paraiso_catalog,mg_ens_point_c443df67d984,Flores Paraiso — punto 28,28,-116.55708,31.73062,9.87,mapped_boarding_point,mg_src_rutea_flores_paraiso
+mg_route_ens_flores_paraiso_catalog,mg_ens_point_1f8e5a8263c2,Flores Paraiso — punto 29,29,-116.55714,31.73168,7.39,mapped_boarding_point,mg_src_rutea_flores_paraiso
+mg_route_ens_flores_paraiso_catalog,mg_ens_point_7635282048ea,Flores Paraiso — punto 30,30,-116.55498,31.73192,2.3,mapped_boarding_point,mg_src_rutea_flores_paraiso
+mg_route_ens_flores_paraiso_catalog,mg_ens_point_1c8b6a2fb31f,Flores Paraiso — punto 31,31,-116.55366,31.73202,4.52,mapped_boarding_point,mg_src_rutea_flores_paraiso
+mg_route_ens_flores_paraiso_catalog,mg_ens_point_4ff57820307c,Flores Paraiso — punto 32,32,-116.5544,31.73201,0.2,mapped_boarding_point,mg_src_rutea_flores_paraiso
+mg_route_ens_flores_paraiso_catalog,mg_ens_point_91258d501af9,Flores Paraiso — punto 33,33,-116.55746,31.73169,0.29,mapped_boarding_point,mg_src_rutea_flores_paraiso
+mg_route_ens_flores_paraiso_catalog,mg_ens_point_f0f52dcf8ab0,Flores Paraiso — punto 34,34,-116.5573,31.73093,2.33,mapped_boarding_point,mg_src_rutea_flores_paraiso
+mg_route_ens_flores_paraiso_catalog,mg_ens_point_b0fc4174f22e,Flores Paraiso — punto 35,35,-116.55679,31.72862,3.08,mapped_boarding_point,mg_src_rutea_flores_paraiso
+mg_route_ens_flores_paraiso_catalog,mg_ens_point_2eff9e0dba9d,Flores Paraiso — punto 36,36,-116.55604,31.72581,2.81,mapped_boarding_point,mg_src_rutea_flores_paraiso
+mg_route_ens_flores_paraiso_catalog,mg_ens_point_3af899393624,Flores Paraiso — punto 37,37,-116.55549,31.72386,5.23,mapped_boarding_point,mg_src_rutea_flores_paraiso
+mg_route_ens_flores_paraiso_catalog,mg_ens_point_120b8aea6668,Flores Paraiso — punto 38,38,-116.55502,31.72134,3.55,mapped_boarding_point,mg_src_rutea_flores_paraiso
+mg_route_ens_flores_paraiso_catalog,mg_ens_point_b8215a760bbd,Flores Paraiso — punto 39,39,-116.55491,31.72059,2.54,mapped_boarding_point,mg_src_rutea_flores_paraiso
+mg_route_ens_flores_paraiso_catalog,mg_ens_point_8fa84b1d1940,Flores Paraiso — punto 40,40,-116.55551,31.71936,0.23,mapped_boarding_point,mg_src_rutea_flores_paraiso
+mg_route_ens_flores_paraiso_catalog,mg_ens_point_93944107ca8d,Flores Paraiso — punto 41,41,-116.55909,31.72021,0.44,mapped_boarding_point,mg_src_rutea_flores_paraiso
+mg_route_ens_flores_paraiso_catalog,mg_ens_point_d8eb245a6052,Flores Paraiso — punto 42,42,-116.56034,31.71855,1.31,mapped_boarding_point,mg_src_rutea_flores_paraiso
+mg_route_ens_flores_paraiso_catalog,mg_ens_point_d5633cdbd25e,Flores Paraiso — punto 43,43,-116.56163,31.71729,2.09,mapped_boarding_point,mg_src_rutea_flores_paraiso
+mg_route_ens_flores_paraiso_catalog,mg_ens_point_a8c4606d6591,Flores Paraiso — punto 44,44,-116.56197,31.71706,2.05,mapped_boarding_point,mg_src_rutea_flores_paraiso
+mg_route_ens_flores_paraiso_catalog,mg_ens_point_d469a005b844,Flores Paraiso — punto 45,45,-116.55919,31.71494,2.79,mapped_boarding_point,mg_src_rutea_flores_paraiso
+mg_route_ens_flores_paraiso_catalog,mg_ens_point_e0dc27590a1b,Flores Paraiso — punto 46,46,-116.5585,31.71473,1.03,mapped_boarding_point,mg_src_rutea_flores_paraiso
+mg_route_ens_flores_paraiso_catalog,mg_ens_point_3d3f0580f3ce,Flores Paraiso — punto 47,47,-116.5578,31.71288,6.05,mapped_boarding_point,mg_src_rutea_flores_paraiso
+mg_route_ens_flores_paraiso_catalog,mg_ens_point_8dc83b67790f,Flores Paraiso — punto 48,48,-116.55658,31.71243,6.74,mapped_boarding_point,mg_src_rutea_flores_paraiso
+mg_route_ens_flores_paraiso_catalog,mg_ens_point_dfb1841d3e6c,Flores Paraiso — punto 49,49,-116.55575,31.71057,3.33,mapped_boarding_point,mg_src_rutea_flores_paraiso
+mg_route_ens_flores_paraiso_catalog,mg_ens_point_295486e3ceeb,Flores Paraiso — punto 50,50,-116.55423,31.70829,9.67,mapped_boarding_point,mg_src_rutea_flores_paraiso
+mg_route_ens_flores_paraiso_catalog,mg_ens_point_0434a2b96e78,Flores Paraiso — punto 51,51,-116.55479,31.70624,5.69,mapped_boarding_point,mg_src_rutea_flores_paraiso
+mg_route_ens_flores_paraiso_catalog,mg_ens_point_7fb3e443feab,Flores Paraiso — punto 52,52,-116.56119,31.7045,7.04,mapped_boarding_point,mg_src_rutea_flores_paraiso
+mg_route_ens_flores_paraiso_catalog,mg_ens_point_6537a267b92f,Flores Paraiso — punto 53,53,-116.5646,31.70573,8.75,mapped_boarding_point,mg_src_rutea_flores_paraiso
+mg_route_ens_flores_paraiso_catalog,mg_ens_point_f3a061aa07f5,Flores Paraiso — punto 54,54,-116.56702,31.70657,5.72,mapped_boarding_point,mg_src_rutea_flores_paraiso
+mg_route_ens_flores_paraiso_catalog,mg_ens_point_ebe8f4ca0bce,Flores Paraiso — punto 55,55,-116.57011,31.71051,5.26,mapped_boarding_point,mg_src_rutea_flores_paraiso
+mg_route_ens_flores_paraiso_catalog,mg_ens_point_64879eb88f4a,Flores Paraiso — punto 56,56,-116.57076,31.71303,6.64,mapped_boarding_point,mg_src_rutea_flores_paraiso
+mg_route_ens_flores_paraiso_catalog,mg_ens_point_64879eb88f4a,Flores Paraiso — punto 56,57,-116.57076,31.71303,6.64,mapped_boarding_point,mg_src_rutea_flores_paraiso
+mg_route_ens_flores_paraiso_catalog,mg_ens_point_aec7575d7a09,Flores Paraiso — punto 58,58,-116.57135,31.71524,6.02,mapped_boarding_point,mg_src_rutea_flores_paraiso
+mg_route_ens_flores_paraiso_catalog,mg_ens_point_bf0447fd447a,Flores Paraiso — punto 59,59,-116.57267,31.7203,6.17,mapped_boarding_point,mg_src_rutea_flores_paraiso
+mg_route_ens_flores_paraiso_catalog,mg_ens_point_65e33ddca3cc,Flores Paraiso — punto 60,60,-116.57335,31.72293,8.35,mapped_boarding_point,mg_src_rutea_flores_paraiso
+mg_route_ens_flores_paraiso_catalog,mg_ens_point_389a9d17e953,Flores Paraiso — punto 61,61,-116.57525,31.72691,4.92,mapped_boarding_point,mg_src_rutea_flores_paraiso
+mg_route_ens_flores_paraiso_catalog,mg_ens_point_ab5532287731,Flores Paraiso — punto 62,62,-116.5778,31.72898,5.98,mapped_boarding_point,mg_src_rutea_flores_paraiso
+mg_route_ens_flores_paraiso_catalog,mg_ens_point_04169fb64fa4,Flores Paraiso — punto 63,63,-116.57951,31.73001,0.85,mapped_boarding_point,mg_src_rutea_flores_paraiso
+mg_route_ens_popular_juarez_catalog,mg_ens_point_c96fc173cbbd,Popular Juarez — punto Inicio/Fin,1,-116.6009,31.91029,8.51,terminal,mg_src_rutea_popular_juarez
+mg_route_ens_popular_juarez_catalog,mg_ens_point_7c055ba379d2,Popular Juarez — punto 2,2,-116.5937,31.90725,10.56,mapped_boarding_point,mg_src_rutea_popular_juarez
+mg_route_ens_popular_juarez_catalog,mg_ens_point_45cbfdee1db5,Popular Juarez — punto 3,3,-116.5931,31.90608,7.43,mapped_boarding_point,mg_src_rutea_popular_juarez
+mg_route_ens_popular_juarez_catalog,mg_ens_point_a919842c2561,Popular Juarez — punto 4,4,-116.59191,31.90595,7.81,mapped_boarding_point,mg_src_rutea_popular_juarez
+mg_route_ens_popular_juarez_catalog,mg_ens_point_a5d72a0b0d24,Popular Juarez — punto 5,5,-116.58581,31.91366,3.15,mapped_boarding_point,mg_src_rutea_popular_juarez
+mg_route_ens_popular_juarez_catalog,mg_ens_point_d2b8a7982109,Popular Juarez — punto 6,6,-116.58795,31.91569,4.15,mapped_boarding_point,mg_src_rutea_popular_juarez
+mg_route_ens_popular_juarez_catalog,mg_ens_point_3f114c3d58de,Popular Juarez — punto 7,7,-116.58826,31.91618,4.58,mapped_boarding_point,mg_src_rutea_popular_juarez
+mg_route_ens_popular_juarez_catalog,mg_ens_point_9e50084744cb,Popular Juarez — punto 8,8,-116.58848,31.91652,4.47,mapped_boarding_point,mg_src_rutea_popular_juarez
+mg_route_ens_popular_juarez_catalog,mg_ens_point_b696b5bf5f23,Popular Juarez — punto 9,9,-116.58895,31.91727,5.49,mapped_boarding_point,mg_src_rutea_popular_juarez
+mg_route_ens_popular_juarez_catalog,mg_ens_point_58c38f39eefb,Popular Juarez — punto 10,10,-116.58965,31.91838,5.26,mapped_boarding_point,mg_src_rutea_popular_juarez
+mg_route_ens_popular_juarez_catalog,mg_ens_point_a255bb05f7f9,Popular Juarez — punto 11,11,-116.58991,31.91893,15.43,mapped_boarding_point,mg_src_rutea_popular_juarez
+mg_route_ens_popular_juarez_catalog,mg_ens_point_18e1ea417a6c,Popular Juarez — punto 12,12,-116.58748,31.91432,5.82,mapped_boarding_point,mg_src_rutea_popular_juarez
+mg_route_ens_popular_juarez_catalog,mg_ens_point_793d570cf711,Popular Juarez — punto 13,13,-116.59502,31.90224,4.9,mapped_boarding_point,mg_src_rutea_popular_juarez
+mg_route_ens_popular_juarez_catalog,mg_ens_point_ff74dd62c148,Popular Juarez — punto 14,14,-116.59918,31.89752,1.84,mapped_boarding_point,mg_src_rutea_popular_juarez
+mg_route_ens_popular_juarez_catalog,mg_ens_point_33147bd06139,Popular Juarez — punto 15,15,-116.61171,31.88586,5.99,mapped_boarding_point,mg_src_rutea_popular_juarez
+mg_route_ens_popular_juarez_catalog,mg_ens_point_7d814df2ff01,Popular Juarez — punto 16,16,-116.61113,31.88278,10.43,mapped_boarding_point,mg_src_rutea_popular_juarez
+mg_route_ens_popular_juarez_catalog,mg_ens_point_29e85150bba1,Popular Juarez — punto 17,17,-116.6102,31.87806,10.22,mapped_boarding_point,mg_src_rutea_popular_juarez
+mg_route_ens_popular_juarez_catalog,mg_ens_point_fb77545cf3b8,Popular Juarez — punto 18,18,-116.60924,31.87321,6.13,mapped_boarding_point,mg_src_rutea_popular_juarez
+mg_route_ens_popular_juarez_catalog,mg_ens_point_08c18deaa885,Popular Juarez — punto 19,19,-116.61228,31.86253,6.65,mapped_boarding_point,mg_src_rutea_popular_juarez
+mg_route_ens_popular_juarez_catalog,mg_ens_point_edbecdbc814a,Popular Juarez — punto 20,20,-116.62313,31.86647,11.02,mapped_boarding_point,mg_src_rutea_popular_juarez
+mg_route_ens_popular_juarez_catalog,mg_ens_point_ee652a44496e,Popular Juarez — punto 21,21,-116.6235,31.86682,8.13,mapped_boarding_point,mg_src_rutea_popular_juarez
+mg_route_ens_popular_juarez_catalog,mg_ens_point_b699fce2fee5,Popular Juarez — punto 22,22,-116.62445,31.86839,11.27,mapped_boarding_point,mg_src_rutea_popular_juarez
+mg_route_ens_popular_juarez_catalog,mg_ens_point_b93d844c677b,Popular Juarez — punto 23,23,-116.61958,31.86518,9.69,mapped_boarding_point,mg_src_rutea_popular_juarez
+mg_route_ens_popular_juarez_catalog,mg_ens_point_5a0a7a3ddac6,Popular Juarez — punto 24,24,-116.61476,31.86344,6.7,mapped_boarding_point,mg_src_rutea_popular_juarez
+mg_route_ens_popular_juarez_catalog,mg_ens_point_b709cae01035,Popular Juarez — punto 25,25,-116.60856,31.86117,5.58,mapped_boarding_point,mg_src_rutea_popular_juarez
+mg_route_ens_popular_juarez_catalog,mg_ens_point_9592824df95d,Popular Juarez — punto 26,26,-116.6077,31.86653,5.98,mapped_boarding_point,mg_src_rutea_popular_juarez
+mg_route_ens_popular_juarez_catalog,mg_ens_point_527f50b05c8c,Popular Juarez — punto 27,27,-116.60832,31.86964,2.51,mapped_boarding_point,mg_src_rutea_popular_juarez
+mg_route_ens_popular_juarez_catalog,mg_ens_point_1a8d491cca30,Popular Juarez — punto 28,28,-116.61008,31.87863,7.73,mapped_boarding_point,mg_src_rutea_popular_juarez
+mg_route_ens_popular_juarez_catalog,mg_ens_point_9d2913d85c2b,Popular Juarez — punto 29,29,-116.61091,31.88278,8.02,mapped_boarding_point,mg_src_rutea_popular_juarez
+mg_route_ens_popular_juarez_catalog,mg_ens_point_7ee1cdc59571,Popular Juarez — punto 30,30,-116.61153,31.88583,8.38,mapped_boarding_point,mg_src_rutea_popular_juarez
+mg_route_ens_popular_juarez_catalog,mg_ens_point_e6eb62e5e8f1,Popular Juarez — punto 31,31,-116.6102,31.88779,7.34,mapped_boarding_point,mg_src_rutea_popular_juarez
+mg_route_ens_popular_juarez_catalog,mg_ens_point_7e5eb46fc9be,Popular Juarez — punto 32,32,-116.60853,31.88803,5.58,mapped_boarding_point,mg_src_rutea_popular_juarez
+mg_route_ens_popular_juarez_catalog,mg_ens_point_c97975d720f1,Popular Juarez — punto 33,33,-116.6067,31.89026,3.63,mapped_boarding_point,mg_src_rutea_popular_juarez
+mg_route_ens_popular_juarez_catalog,mg_ens_point_8431b14e7bcd,Popular Juarez — punto 34,34,-116.60566,31.89106,3.92,mapped_boarding_point,mg_src_rutea_popular_juarez
+mg_route_ens_popular_juarez_catalog,mg_ens_point_0be1a0558dfa,Popular Juarez — punto 35,35,-116.59746,31.89962,3.9,mapped_boarding_point,mg_src_rutea_popular_juarez
+mg_route_ens_popular_juarez_catalog,mg_ens_point_11b80f7337bb,Popular Juarez — punto 36,36,-116.59449,31.90238,6.28,mapped_boarding_point,mg_src_rutea_popular_juarez
+mg_route_ens_popular_juarez_catalog,mg_ens_point_c1fe2054e97f,Popular Juarez — punto 37,37,-116.59567,31.90398,15.03,mapped_boarding_point,mg_src_rutea_popular_juarez
+mg_route_ens_popular_juarez_catalog,mg_ens_point_6281b3badf6b,Popular Juarez — punto 38,38,-116.59745,31.90619,15.13,mapped_boarding_point,mg_src_rutea_popular_juarez
+mg_route_ens_popular_juarez_catalog,mg_ens_point_545da5bab100,Popular Juarez — punto 39,39,-116.59762,31.90814,13.3,mapped_boarding_point,mg_src_rutea_popular_juarez
+mg_route_ens_popular_juarez_catalog,mg_ens_point_051e12ecebfd,Popular Juarez — punto 40,40,-116.59993,31.91517,7.13,mapped_boarding_point,mg_src_rutea_popular_juarez
+mg_route_ens_popular_juarez_catalog,mg_ens_point_5a5eafecd650,Popular Juarez — punto 41,41,-116.59449,31.90862,8.43,mapped_boarding_point,mg_src_rutea_popular_juarez
+mg_route_ens_popular_juarez_catalog,mg_ens_point_ae739c6dcac2,Popular Juarez — punto Inicio/Fin,42,-116.59325,31.90595,17.76,terminal,mg_src_rutea_popular_juarez
+mg_route_ens_ruta_violeta_catalog,mg_ens_point_086b5fa8d286,Ruta Violeta — punto 1,1,-116.59615,31.80859,4.48,mapped_boarding_point,mg_src_rutea_ruta_violeta
+mg_route_ens_ruta_violeta_catalog,mg_ens_point_717fadce0fd8,Ruta Violeta — punto 2,2,-116.59927,31.82437,7.27,mapped_boarding_point,mg_src_rutea_ruta_violeta
+mg_route_ens_ruta_violeta_catalog,mg_ens_point_a0cae0b3dea9,Ruta Violeta — punto 3,3,-116.60712,31.85077,5.93,mapped_boarding_point,mg_src_rutea_ruta_violeta
+mg_route_ens_ruta_violeta_catalog,mg_ens_point_e7d1ae1d5e3b,Ruta Violeta — punto 4,4,-116.61829,31.85647,11.16,mapped_boarding_point,mg_src_rutea_ruta_violeta
+mg_route_ens_ruta_violeta_catalog,mg_ens_point_de6313eab199,Ruta Violeta — punto 5,5,-116.61947,31.85772,9.29,mapped_boarding_point,mg_src_rutea_ruta_violeta
+mg_route_ens_ruta_violeta_catalog,mg_ens_point_e90cd793870b,Ruta Violeta — punto 6,6,-116.62168,31.86113,13.92,mapped_boarding_point,mg_src_rutea_ruta_violeta
+mg_route_ens_ruta_violeta_catalog,mg_ens_point_bba29a0cb5e4,Ruta Violeta — punto 7,7,-116.61401,31.86438,10.99,mapped_boarding_point,mg_src_rutea_ruta_violeta
+mg_route_ens_ruta_violeta_catalog,mg_ens_point_95c04c9b9d66,Ruta Violeta — punto 8,8,-116.62107,31.86287,73.93,mapped_boarding_point,mg_src_rutea_ruta_violeta
+mg_route_ens_ruta_violeta_catalog,mg_ens_point_ecc0cce2695a,Ruta Violeta — punto 9,9,-116.62086,31.86284,78.17,mapped_boarding_point,mg_src_rutea_ruta_violeta
+mg_route_ens_ruta_violeta_catalog,mg_ens_point_b486eca5f570,Ruta Violeta — punto 10,10,-116.60623,31.85748,9.98,mapped_boarding_point,mg_src_rutea_ruta_violeta
+mg_route_ens_ruta_violeta_catalog,mg_ens_point_bba29a0cb5e4,Ruta Violeta — punto 7,11,-116.61401,31.86438,10.99,mapped_boarding_point,mg_src_rutea_ruta_violeta
+mg_route_ens_ruta_violeta_catalog,mg_ens_point_aa4539433921,Ruta Violeta — punto 12,12,-116.59985,31.82524,8.14,mapped_boarding_point,mg_src_rutea_ruta_violeta
+mg_route_ens_ruta_violeta_catalog,mg_ens_point_086b5fa8d286,Ruta Violeta — punto 1,13,-116.59615,31.80859,4.48,mapped_boarding_point,mg_src_rutea_ruta_violeta
+mg_route_ens_villas_4_catalog,mg_ens_point_d2cb6a1f10a8,Villas 4 — punto Inicio/Fin,1,-116.62463,31.86359,13.14,terminal,mg_src_rutea_villas_4
+mg_route_ens_villas_4_catalog,mg_ens_point_ac58434e49f8,Villas 4 — punto 2,2,-116.62328,31.8667,3.6,mapped_boarding_point,mg_src_rutea_villas_4
+mg_route_ens_villas_4_catalog,mg_ens_point_c57ce70cf367,Villas 4 — punto 3,3,-116.62159,31.86719,3.57,mapped_boarding_point,mg_src_rutea_villas_4
+mg_route_ens_villas_4_catalog,mg_ens_point_3c405b83e0c6,Villas 4 — punto 4,4,-116.62037,31.86675,2.37,mapped_boarding_point,mg_src_rutea_villas_4
+mg_route_ens_villas_4_catalog,mg_ens_point_8f64b958a001,Villas 4 — punto 5,5,-116.61915,31.86631,3.63,mapped_boarding_point,mg_src_rutea_villas_4
+mg_route_ens_villas_4_catalog,mg_ens_point_c46ea45a2b0e,Villas 4 — punto 6,6,-116.61553,31.86498,3.49,mapped_boarding_point,mg_src_rutea_villas_4
+mg_route_ens_villas_4_catalog,mg_ens_point_58b0fdd3652f,Villas 4 — punto 7,7,-116.61431,31.86452,2.71,mapped_boarding_point,mg_src_rutea_villas_4
+mg_route_ens_villas_4_catalog,mg_ens_point_9a353ecdb6f8,Villas 4 — punto 8,8,-116.61187,31.86365,3.55,mapped_boarding_point,mg_src_rutea_villas_4
+mg_route_ens_villas_4_catalog,mg_ens_point_0535db45a559,Villas 4 — punto 9,9,-116.61067,31.8632,3.62,mapped_boarding_point,mg_src_rutea_villas_4
+mg_route_ens_villas_4_catalog,mg_ens_point_cc5ba626c04b,Villas 4 — punto 10,10,-116.60831,31.86234,2.91,mapped_boarding_point,mg_src_rutea_villas_4
+mg_route_ens_villas_4_catalog,mg_ens_point_e197e660e775,Villas 4 — punto 11,11,-116.60646,31.85895,4.37,mapped_boarding_point,mg_src_rutea_villas_4
+mg_route_ens_villas_4_catalog,mg_ens_point_678d37d3ae00,Villas 4 — punto 12,12,-116.60619,31.85756,5.99,mapped_boarding_point,mg_src_rutea_villas_4
+mg_route_ens_villas_4_catalog,mg_ens_point_1a485afd8336,Buena Vista - Ensenada — punto 13,13,-116.60579,31.85547,6.85,mapped_boarding_point,mg_src_rutea_villas_4
+mg_route_ens_villas_4_catalog,mg_ens_point_943b17fff460,Buena Vista - Ensenada — punto 07,14,-116.60477,31.85041,4.48,mapped_boarding_point,mg_src_rutea_villas_4
+mg_route_ens_villas_4_catalog,mg_ens_point_1a485afd8336,Buena Vista - Ensenada — punto 13,15,-116.60579,31.85547,6.85,mapped_boarding_point,mg_src_rutea_villas_4
+mg_route_ens_villas_4_catalog,mg_ens_point_40c73ac3b6ab,Buena Vista - Ensenada — punto 08,16,-116.60339,31.84235,26.74,mapped_boarding_point,mg_src_rutea_villas_4
+mg_route_ens_villas_4_catalog,mg_ens_point_dc3962d12132,Buena Vista - Ensenada — punto 09,17,-116.60227,31.83707,16.19,mapped_boarding_point,mg_src_rutea_villas_4
+mg_route_ens_villas_4_catalog,mg_ens_point_245861f4223b,Buena Vista - Ensenada — punto 10,18,-116.60122,31.83265,4.25,mapped_boarding_point,mg_src_rutea_villas_4
+mg_route_ens_villas_4_catalog,mg_ens_point_9f42c0babea4,Buena Vista - Ensenada — punto 11,19,-116.60082,31.83035,4.55,mapped_boarding_point,mg_src_rutea_villas_4
+mg_route_ens_villas_4_catalog,mg_ens_point_3c3d8ef97e72,Buena Vista - Ensenada — punto 12,20,-116.60038,31.82786,9.67,mapped_boarding_point,mg_src_rutea_villas_4
+mg_route_ens_villas_4_catalog,mg_ens_point_5f0a4ecaac44,Buena Vista - Ensenada — punto 13,21,-116.60007,31.82652,5.74,mapped_boarding_point,mg_src_rutea_villas_4
+mg_route_ens_villas_4_catalog,mg_ens_point_6957d2d2bf35,Buena Vista - Ensenada — punto 14,22,-116.59967,31.82465,5.41,mapped_boarding_point,mg_src_rutea_villas_4
+mg_route_ens_villas_4_catalog,mg_ens_point_f508c686cca5,Buena Vista - Ensenada — punto 15,23,-116.59903,31.82089,16.48,mapped_boarding_point,mg_src_rutea_villas_4
+mg_route_ens_villas_4_catalog,mg_ens_point_784f1af6fc54,Buena Vista - Ensenada — punto 16,24,-116.59805,31.81642,4.8,mapped_boarding_point,mg_src_rutea_villas_4
+mg_route_ens_villas_4_catalog,mg_ens_point_ab960f2a7c03,Buena Vista - Ensenada — punto 17,25,-116.59759,31.81406,5.06,mapped_boarding_point,mg_src_rutea_villas_4
+mg_route_ens_villas_4_catalog,mg_ens_point_b9e60574b507,Buena Vista - Ensenada — punto 18,26,-116.59743,31.81312,8.23,mapped_boarding_point,mg_src_rutea_villas_4
+mg_route_ens_villas_4_catalog,mg_ens_point_13885b824f13,Buena Vista - Ensenada — punto 19,27,-116.59667,31.80957,5.98,mapped_boarding_point,mg_src_rutea_villas_4
+mg_route_ens_villas_4_catalog,mg_ens_point_bf86386796eb,Buena Vista - Ensenada — punto 20,28,-116.59244,31.78816,6.14,mapped_boarding_point,mg_src_rutea_villas_4
+mg_route_ens_villas_4_catalog,mg_ens_point_fc209348d587,Buena Vista - Ensenada — punto 21,29,-116.59212,31.78666,3.98,mapped_boarding_point,mg_src_rutea_villas_4
+mg_route_ens_villas_4_catalog,mg_ens_point_7e67049700fe,Buena Vista - Ensenada — punto 22,30,-116.59151,31.78354,5.18,mapped_boarding_point,mg_src_rutea_villas_4
+mg_route_ens_villas_4_catalog,mg_ens_point_bd3da23264f0,Buena Vista - Ensenada — punto 23,31,-116.59128,31.78231,6.01,mapped_boarding_point,mg_src_rutea_villas_4
+mg_route_ens_villas_4_catalog,mg_ens_point_cd4307cc52a7,Buena Vista - Ensenada — punto 24,32,-116.59049,31.77835,5.39,mapped_boarding_point,mg_src_rutea_villas_4
+mg_route_ens_villas_4_catalog,mg_ens_point_23fd200c7dd6,Villas 4 — punto 33,33,-116.58811,31.77844,4.39,mapped_boarding_point,mg_src_rutea_villas_4
+mg_route_ens_villas_4_catalog,mg_ens_point_209a6919f852,Villas 4 — punto 34,34,-116.58433,31.77901,3.77,mapped_boarding_point,mg_src_rutea_villas_4
+mg_route_ens_villas_4_catalog,mg_ens_point_fb893c1089b3,Villas 4 — punto 35,35,-116.58363,31.7759,3.23,mapped_boarding_point,mg_src_rutea_villas_4
+mg_route_ens_villas_4_catalog,mg_ens_point_b335820605d8,Villas 4 — punto 36,36,-116.58318,31.77465,3.78,mapped_boarding_point,mg_src_rutea_villas_4
+mg_route_ens_villas_4_catalog,mg_ens_point_fa5cc2a6a91e,Villas 4 — punto 37,37,-116.58044,31.77506,2.78,mapped_boarding_point,mg_src_rutea_villas_4
+mg_route_ens_villas_4_catalog,mg_ens_point_4b74418aa3fd,Villas 4 — punto 38,38,-116.57734,31.77549,4.67,mapped_boarding_point,mg_src_rutea_villas_4
+mg_route_ens_villas_4_catalog,mg_ens_point_d4a8b19b5402,Villas 4 — punto 39,39,-116.57708,31.77423,4.03,mapped_boarding_point,mg_src_rutea_villas_4
+mg_route_ens_villas_4_catalog,mg_ens_point_68772db77900,Villas 4 — punto 40,40,-116.57614,31.77352,5.48,mapped_boarding_point,mg_src_rutea_villas_4
+mg_route_ens_villas_4_catalog,mg_ens_point_d1d4cd577424,Villas 4 — punto 41,41,-116.57487,31.77397,5.37,mapped_boarding_point,mg_src_rutea_villas_4
+mg_route_ens_villas_4_catalog,mg_ens_point_7403c2a8f4a3,Villas 4 — punto 42,42,-116.57349,31.77418,3.97,mapped_boarding_point,mg_src_rutea_villas_4
+mg_route_ens_villas_4_catalog,mg_ens_point_a52932392db2,Villas 4 — punto 43,43,-116.57256,31.77479,4.52,mapped_boarding_point,mg_src_rutea_villas_4
+mg_route_ens_villas_4_catalog,mg_ens_point_984f3bdb75fb,Villas 4 — punto 44,44,-116.57163,31.77538,4.29,mapped_boarding_point,mg_src_rutea_villas_4
+mg_route_ens_villas_4_catalog,mg_ens_point_c124f0b05894,Villas 4 — punto 45,45,-116.57044,31.77555,4.55,mapped_boarding_point,mg_src_rutea_villas_4
+mg_route_ens_villas_4_catalog,mg_ens_point_833788536e14,Villas 4 — punto 46,46,-116.56946,31.77577,3.44,mapped_boarding_point,mg_src_rutea_villas_4
+mg_route_ens_villas_4_catalog,mg_ens_point_4c248c70cf85,Villas 4 — punto 47,47,-116.56984,31.77729,4.19,mapped_boarding_point,mg_src_rutea_villas_4
+mg_route_ens_villas_4_catalog,mg_ens_point_dfd7047de652,Villas 4 — punto 48,48,-116.57305,31.77671,4.09,mapped_boarding_point,mg_src_rutea_villas_4
+mg_route_ens_villas_4_catalog,mg_ens_point_43c2df0a782a,Villas 4 — punto 49,49,-116.57217,31.7723,3.77,mapped_boarding_point,mg_src_rutea_villas_4
+mg_route_ens_villas_4_catalog,mg_ens_point_808ba9730c8b,Villas 4 — punto 50,50,-116.56879,31.77269,3.63,mapped_boarding_point,mg_src_rutea_villas_4
+mg_route_ens_villas_4_catalog,mg_ens_point_9bef7e58eb49,Villas 4 — punto 51,51,-116.56695,31.77265,2.95,mapped_boarding_point,mg_src_rutea_villas_4
+mg_route_ens_villas_4_catalog,mg_ens_point_aac9565cea25,Villas 4 — punto 52,52,-116.56511,31.77254,4.04,mapped_boarding_point,mg_src_rutea_villas_4
+mg_route_ens_villas_4_catalog,mg_ens_point_62d1ff6d01de,Villas 4 — punto 53,53,-116.56307,31.77283,3.22,mapped_boarding_point,mg_src_rutea_villas_4
+mg_route_ens_villas_4_catalog,mg_ens_point_473b9f31a4fe,Villas 4 — punto 54,54,-116.56023,31.77323,3.48,mapped_boarding_point,mg_src_rutea_villas_4
+mg_route_ens_villas_4_catalog,mg_ens_point_766997cef083,Villas 4 — punto 55,55,-116.56034,31.77443,3.84,mapped_boarding_point,mg_src_rutea_villas_4
+mg_route_ens_villas_4_catalog,mg_ens_point_559767ea17af,Villas 4 — punto 56,56,-116.56183,31.7742,4.87,mapped_boarding_point,mg_src_rutea_villas_4
+mg_route_ens_villas_4_catalog,mg_ens_point_204877317342,Villas 4 — punto 57,57,-116.56253,31.77301,5.73,mapped_boarding_point,mg_src_rutea_villas_4
+mg_route_ens_villas_4_catalog,mg_ens_point_2c69607483c0,Villas 4 — punto 58,58,-116.564,31.77281,7.26,mapped_boarding_point,mg_src_rutea_villas_4
+mg_route_ens_villas_4_catalog,mg_ens_point_5dac5cc2d7f8,Villas 4 — punto 59,59,-116.56512,31.77264,5.28,mapped_boarding_point,mg_src_rutea_villas_4
+mg_route_ens_villas_4_catalog,mg_ens_point_2c99271e2269,Villas 4 — punto 60,60,-116.56709,31.77276,5.1,mapped_boarding_point,mg_src_rutea_villas_4
+mg_route_ens_villas_4_catalog,mg_ens_point_6a36eb63213a,Villas 4 — punto 61,61,-116.56891,31.77277,4.79,mapped_boarding_point,mg_src_rutea_villas_4
+mg_route_ens_villas_4_catalog,mg_ens_point_dd4724c53de9,Villas 4 — punto 62,62,-116.57206,31.77231,4.7,mapped_boarding_point,mg_src_rutea_villas_4
+mg_route_ens_villas_4_catalog,mg_ens_point_cfe32d5ac676,Villas 4 — punto 63,63,-116.57267,31.77482,3.54,mapped_boarding_point,mg_src_rutea_villas_4
+mg_route_ens_villas_4_catalog,mg_ens_point_c8503fd2a1b4,Villas 4 — punto 64,64,-116.57362,31.77425,5.36,mapped_boarding_point,mg_src_rutea_villas_4
+mg_route_ens_villas_4_catalog,mg_ens_point_0d9a917edc85,Villas 4 — punto 65,65,-116.57499,31.77405,4.3,mapped_boarding_point,mg_src_rutea_villas_4
+mg_route_ens_villas_4_catalog,mg_ens_point_8485834f7c21,Villas 4 — punto 66,66,-116.57608,31.77389,5.12,mapped_boarding_point,mg_src_rutea_villas_4
+mg_route_ens_villas_4_catalog,mg_ens_point_c859f6e9139d,Villas 4 — punto 67,67,-116.57734,31.77559,4.22,mapped_boarding_point,mg_src_rutea_villas_4
+mg_route_ens_villas_4_catalog,mg_ens_point_c12d6f095bc7,Villas 4 — punto 68,68,-116.58046,31.77513,3.17,mapped_boarding_point,mg_src_rutea_villas_4
+mg_route_ens_villas_4_catalog,mg_ens_point_051285becbba,Villas 4 — punto 69,69,-116.58324,31.77472,2.92,mapped_boarding_point,mg_src_rutea_villas_4
+mg_route_ens_villas_4_catalog,mg_ens_point_118d3374fb1a,Villas 4 — punto 70,70,-116.58365,31.77598,3.17,mapped_boarding_point,mg_src_rutea_villas_4
+mg_route_ens_villas_4_catalog,mg_ens_point_2f9bce2f13b1,Villas 4 — punto 71,71,-116.58686,31.77553,4.99,mapped_boarding_point,mg_src_rutea_villas_4
+mg_route_ens_villas_4_catalog,mg_ens_point_dd5e20ea8b97,Buena Vista - Ensenada — punto 99,72,-116.59017,31.77828,7.49,mapped_boarding_point,mg_src_rutea_villas_4
+mg_route_ens_villas_4_catalog,mg_ens_point_afe426bbe372,Buena Vista - Ensenada — punto 100,73,-116.59121,31.78334,5.01,mapped_boarding_point,mg_src_rutea_villas_4
+mg_route_ens_villas_4_catalog,mg_ens_point_7ca641528d87,Buena Vista - Ensenada — punto 101,74,-116.59183,31.78654,5.4,mapped_boarding_point,mg_src_rutea_villas_4
+mg_route_ens_villas_4_catalog,mg_ens_point_970d28a6d09c,Buena Vista - Ensenada — punto 102,75,-116.5921,31.7879,4.92,mapped_boarding_point,mg_src_rutea_villas_4
+mg_route_ens_villas_4_catalog,mg_ens_point_7011a4678e4d,Buena Vista - Ensenada — punto 103,76,-116.59274,31.79113,4.69,mapped_boarding_point,mg_src_rutea_villas_4
+mg_route_ens_villas_4_catalog,mg_ens_point_a7e7464d81fb,Buena Vista - Ensenada — punto 104,77,-116.59383,31.79652,5.08,mapped_boarding_point,mg_src_rutea_villas_4
+mg_route_ens_villas_4_catalog,mg_ens_point_7b620e11e349,Buena Vista - Ensenada — punto 105,78,-116.59445,31.79972,5.43,mapped_boarding_point,mg_src_rutea_villas_4
+mg_route_ens_villas_4_catalog,mg_ens_point_c3fc77e51767,Buena Vista - Ensenada — punto 106,79,-116.5953,31.80471,19.22,mapped_boarding_point,mg_src_rutea_villas_4
+mg_route_ens_villas_4_catalog,mg_ens_point_f813a623d4ef,Buena Vista - Ensenada — punto 107,80,-116.59619,31.80856,5.35,mapped_boarding_point,mg_src_rutea_villas_4
+mg_route_ens_villas_4_catalog,mg_ens_point_24626739bc1e,Buena Vista - Ensenada — punto 108,81,-116.59723,31.81373,5.06,mapped_boarding_point,mg_src_rutea_villas_4
+mg_route_ens_villas_4_catalog,mg_ens_point_0ecac02448aa,Buena Vista - Ensenada — punto 109,82,-116.59754,31.81537,5.1,mapped_boarding_point,mg_src_rutea_villas_4
+mg_route_ens_villas_4_catalog,mg_ens_point_fb3424eb329b,Buena Vista - Ensenada — punto 110,83,-116.59831,31.81936,8.32,mapped_boarding_point,mg_src_rutea_villas_4
+mg_route_ens_villas_4_catalog,mg_ens_point_0c329c3e1e6c,Buena Vista - Ensenada — punto 111,84,-116.59871,31.82112,5.6,mapped_boarding_point,mg_src_rutea_villas_4
+mg_route_ens_villas_4_catalog,mg_ens_point_28108d2b6ddf,Buena Vista - Ensenada — punto 112,85,-116.59934,31.82432,5.18,mapped_boarding_point,mg_src_rutea_villas_4
+mg_route_ens_villas_4_catalog,mg_ens_point_181975b300a5,Buena Vista - Ensenada — punto 113,86,-116.59987,31.82714,4.48,mapped_boarding_point,mg_src_rutea_villas_4
+mg_route_ens_villas_4_catalog,mg_ens_point_9e2244773b94,Buena Vista - Ensenada — punto 114,87,-116.60003,31.82795,4.83,mapped_boarding_point,mg_src_rutea_villas_4
+mg_route_ens_villas_4_catalog,mg_ens_point_132e0593eb8e,Buena Vista - Ensenada — punto 115,88,-116.60054,31.83039,5.04,mapped_boarding_point,mg_src_rutea_villas_4
+mg_route_ens_villas_4_catalog,mg_ens_point_ad499c5e895c,Buena Vista - Ensenada — punto 116,89,-116.60119,31.83363,4.1,mapped_boarding_point,mg_src_rutea_villas_4
+mg_route_ens_villas_4_catalog,mg_ens_point_91a821ce6e86,Buena Vista - Ensenada — punto 117,90,-116.60193,31.83767,5.01,mapped_boarding_point,mg_src_rutea_villas_4
+mg_route_ens_villas_4_catalog,mg_ens_point_b66e25f85092,Buena Vista - Ensenada — punto 118,91,-116.60232,31.83962,5.22,mapped_boarding_point,mg_src_rutea_villas_4
+mg_route_ens_villas_4_catalog,mg_ens_point_3b3bb7652f87,Buena Vista - Ensenada — punto 119,92,-116.60273,31.84156,5.7,mapped_boarding_point,mg_src_rutea_villas_4
+mg_route_ens_villas_4_catalog,mg_ens_point_23d8b1a8a060,Buena Vista - Ensenada — punto 120,93,-116.60321,31.84395,4.56,mapped_boarding_point,mg_src_rutea_villas_4
+mg_route_ens_villas_4_catalog,mg_ens_point_df0a30654ba0,Buena Vista - Ensenada — punto 120,94,-116.6046,31.85128,11.38,mapped_boarding_point,mg_src_rutea_villas_4
+mg_route_ens_villas_4_catalog,mg_ens_point_d17d434c697c,Buena Vista - Ensenada — punto 121,95,-116.60558,31.85607,7.56,mapped_boarding_point,mg_src_rutea_villas_4
+mg_route_ens_villas_4_catalog,mg_ens_point_0281dd4bfdc9,Villas 4 — punto 96,96,-116.60811,31.85992,6.36,mapped_boarding_point,mg_src_rutea_villas_4
+mg_route_ens_villas_4_catalog,mg_ens_point_bada4be07078,Villas 4 — punto 97,97,-116.60824,31.86227,3.15,mapped_boarding_point,mg_src_rutea_villas_4
+mg_route_ens_villas_4_catalog,mg_ens_point_97f5a7fc2811,Villas 4 — punto 98,98,-116.60949,31.86287,4.64,mapped_boarding_point,mg_src_rutea_villas_4
+mg_route_ens_villas_4_catalog,mg_ens_point_420f9e3241e9,Villas 4 — punto 99,99,-116.61074,31.86333,5.2,mapped_boarding_point,mg_src_rutea_villas_4
+mg_route_ens_villas_4_catalog,mg_ens_point_6b63e7ec4783,Villas 4 — punto 100,100,-116.61193,31.86379,6.65,mapped_boarding_point,mg_src_rutea_villas_4
+mg_route_ens_villas_4_catalog,mg_ens_point_11f2b6c40ceb,Villas 4 — punto 101,101,-116.61313,31.86421,4.77,mapped_boarding_point,mg_src_rutea_villas_4
+mg_route_ens_villas_4_catalog,mg_ens_point_16afe9ac16e5,Villas 4 — punto 102,102,-116.61437,31.86465,6.2,mapped_boarding_point,mg_src_rutea_villas_4
+mg_route_ens_villas_4_catalog,mg_ens_point_01ae4134efb5,Villas 4 — punto 103,103,-116.61808,31.86602,4.97,mapped_boarding_point,mg_src_rutea_villas_4
+mg_route_ens_villas_4_catalog,mg_ens_point_042af3a23146,Villas 4 — punto 104,104,-116.61922,31.86644,5.29,mapped_boarding_point,mg_src_rutea_villas_4
+mg_route_ens_villas_4_catalog,mg_ens_point_328930bd58c3,Villas 4 — punto Inicio/Fin,105,-116.6219,31.86741,5.9,terminal,mg_src_rutea_villas_4

@@ -1,0 +1,3094 @@
+[
+  {
+    "id": "tj_acgoc1",
+    "name": "Ojo de Agua - Clinica 1 (IMSS)",
+    "features": [
+      [
+        0,
+        "Point",
+        {
+          "name": "Base1",
+          "description": ""
+        },
+        2
+      ],
+      [
+        1,
+        "Point",
+        {
+          "name": "Clinica1",
+          "description": ""
+        },
+        2
+      ],
+      [
+        2,
+        "LineString",
+        {
+          "name": "Ojo de Agua - Clinica 1 IMSS",
+          "description": "Length: 26.1 km (16.22 mi)"
+        },
+        500
+      ]
+    ]
+  },
+  {
+    "id": "tj_agact",
+    "name": "El Centro - Tecate por Carretera Libre (Suburbaja)",
+    "features": [
+      [
+        0,
+        "LineString",
+        {
+          "name": "Centro a Hongo por Libre",
+          "description": "Length: 84.71 km (52.63 mi)"
+        },
+        500
+      ],
+      [
+        1,
+        "LineString",
+        {
+          "name": "Hongo a Centro por Libre",
+          "description": "Length: 84.77 km (52.67 mi)"
+        },
+        500
+      ]
+    ]
+  },
+  {
+    "id": "tj_agactc",
+    "name": "El Centro - Tecate por Autopista (Suburbaja)",
+    "features": [
+      [
+        0,
+        "LineString",
+        {
+          "name": "Tecate a Tijuana Autopista",
+          "description": ""
+        },
+        750
+      ],
+      [
+        1,
+        "Point",
+        {
+          "name": "Base2",
+          "description": ""
+        },
+        3
+      ],
+      [
+        2,
+        "Point",
+        {
+          "name": "Base1",
+          "description": ""
+        },
+        3
+      ]
+    ]
+  },
+  {
+    "id": "tj_agatae",
+    "name": "Aeropuerto TJ - Tecate (Suburbaja)",
+    "features": [
+      [
+        0,
+        "Point",
+        {
+          "name": "Base2",
+          "description": ""
+        },
+        2
+      ],
+      [
+        1,
+        "Point",
+        {
+          "name": "Base1",
+          "description": ""
+        },
+        2
+      ],
+      [
+        2,
+        "LineString",
+        {
+          "name": "Tecate a Aeropuerto",
+          "description": "Length: 41.2 km (25.6 mi)"
+        },
+        500
+      ]
+    ]
+  },
+  {
+    "id": "tj_anb5ke",
+    "name": "5 y 10 - Homex (Ke Casas) por Pacifico",
+    "features": [
+      [
+        0,
+        "Point",
+        {
+          "name": "Base2",
+          "description": ""
+        },
+        2
+      ],
+      [
+        1,
+        "Point",
+        {
+          "name": "Base1",
+          "description": ""
+        },
+        2
+      ],
+      [
+        2,
+        "LineString",
+        {
+          "name": "5 y 10 a Delicias",
+          "description": "Length: 21.56 km (13.4 mi)"
+        },
+        500
+      ]
+    ]
+  },
+  {
+    "id": "tj_anb5pn",
+    "name": "5 y 10 - Natura por Pinos",
+    "features": [
+      [
+        0,
+        "Point",
+        {
+          "name": "Base1",
+          "description": ""
+        },
+        2
+      ],
+      [
+        1,
+        "LineString",
+        {
+          "name": "5 y 10 a Natura por Pinos",
+          "description": "Length: 24.24 km (15.06 mi)"
+        },
+        500
+      ]
+    ]
+  },
+  {
+    "id": "tj_anb5va",
+    "name": "5 y 10 - Villa del Alamo",
+    "features": [
+      [
+        0,
+        "Point",
+        {
+          "name": "Base1",
+          "description": ""
+        },
+        2
+      ],
+      [
+        1,
+        "LineString",
+        {
+          "name": "5 y 10 a Villa del Alamo",
+          "description": "Length: 12.53 km (7.787 mi)"
+        },
+        444
+      ]
+    ]
+  },
+  {
+    "id": "tj_anclp",
+    "name": "Ruta13 — Corredor Agua Caliente, Centro–Parque Esperanto",
+    "features": [
+      [
+        0,
+        "LineString",
+        {
+          "name": "Autobus Negro Aguacaliente",
+          "description": "Length: 34.8 km (21.62 mi)"
+        },
+        333
+      ],
+      [
+        1,
+        "Point",
+        {
+          "name": "Base1",
+          "description": ""
+        },
+        3
+      ],
+      [
+        2,
+        "Point",
+        {
+          "name": "Base2",
+          "description": ""
+        },
+        3
+      ]
+    ]
+  },
+  {
+    "id": "tj_arbci1",
+    "name": "SITT Ruta Troncal — Terminal Insurgentes–Terminal Centro",
+    "features": [
+      [
+        0,
+        "LineString",
+        {
+          "name": "Ruta SITT",
+          "description": "Length: 36.19 km (22.48 mi)"
+        },
+        553
+      ],
+      [
+        1,
+        "Point",
+        {
+          "name": "Parada SITT Insurgentes",
+          "description": ""
+        },
+        3
+      ],
+      [
+        2,
+        "Point",
+        {
+          "name": "Parque SITT Morelos",
+          "description": ""
+        },
+        3
+      ],
+      [
+        3,
+        "Point",
+        {
+          "name": "Parada SITT CEART",
+          "description": ""
+        },
+        3
+      ],
+      [
+        4,
+        "Point",
+        {
+          "name": "Parada SITT Mezzanine",
+          "description": ""
+        },
+        3
+      ],
+      [
+        5,
+        "Point",
+        {
+          "name": "Parada SITT Alamos",
+          "description": ""
+        },
+        3
+      ],
+      [
+        6,
+        "Point",
+        {
+          "name": "Parada SITT Alvaro Obregon",
+          "description": ""
+        },
+        3
+      ],
+      [
+        7,
+        "Point",
+        {
+          "name": "Parada SITT Juan Ojeda Robles",
+          "description": ""
+        },
+        3
+      ],
+      [
+        8,
+        "Point",
+        {
+          "name": "Parada SITT Hospital General",
+          "description": ""
+        },
+        3
+      ],
+      [
+        9,
+        "Point",
+        {
+          "name": "Parada SITT CREA",
+          "description": ""
+        },
+        3
+      ],
+      [
+        10,
+        "Point",
+        {
+          "name": "Parada SITT Palacio Municipal",
+          "description": ""
+        },
+        3
+      ],
+      [
+        11,
+        "Point",
+        {
+          "name": "Parada SITT Pueblo Amigo",
+          "description": ""
+        },
+        3
+      ],
+      [
+        12,
+        "Point",
+        {
+          "name": "Parada Garita Puerta Mexico",
+          "description": ""
+        },
+        3
+      ],
+      [
+        13,
+        "Point",
+        {
+          "name": "Parada SITT Amistad",
+          "description": ""
+        },
+        3
+      ],
+      [
+        14,
+        "Point",
+        {
+          "name": "Parada SITT Terminal Centro",
+          "description": ""
+        },
+        3
+      ],
+      [
+        15,
+        "Point",
+        {
+          "name": "Parada SITT Revolucion",
+          "description": ""
+        },
+        3
+      ],
+      [
+        16,
+        "Point",
+        {
+          "name": "Parada SITT Juan Sarabia",
+          "description": ""
+        },
+        3
+      ],
+      [
+        17,
+        "Point",
+        {
+          "name": "Parada SITT Telefonica",
+          "description": ""
+        },
+        3
+      ],
+      [
+        18,
+        "Point",
+        {
+          "name": "Parada SITT Cuahtemoc",
+          "description": ""
+        },
+        3
+      ],
+      [
+        19,
+        "Point",
+        {
+          "name": "Parada SITT Ignacio Zaragosa",
+          "description": ""
+        },
+        3
+      ],
+      [
+        20,
+        "Point",
+        {
+          "name": "Parada SITT Minarete",
+          "description": ""
+        },
+        3
+      ],
+      [
+        21,
+        "Point",
+        {
+          "name": "Parada SITT 20 de Noviembre",
+          "description": ""
+        },
+        3
+      ],
+      [
+        22,
+        "Point",
+        {
+          "name": "Parada SITT Americas",
+          "description": ""
+        },
+        3
+      ],
+      [
+        23,
+        "Point",
+        {
+          "name": "Parada SITT Unidad Deportiva",
+          "description": ""
+        },
+        3
+      ],
+      [
+        24,
+        "Point",
+        {
+          "name": "Parada SITT Ermita",
+          "description": ""
+        },
+        3
+      ],
+      [
+        25,
+        "Point",
+        {
+          "name": "Parada SITT Cruz Roja",
+          "description": ""
+        },
+        3
+      ],
+      [
+        26,
+        "Point",
+        {
+          "name": "Parada SITT Cienega",
+          "description": ""
+        },
+        3
+      ],
+      [
+        27,
+        "Point",
+        {
+          "name": "Parada Constitucion del 17",
+          "description": ""
+        },
+        3
+      ],
+      [
+        28,
+        "Point",
+        {
+          "name": "Parada Arboledas",
+          "description": ""
+        },
+        3
+      ],
+      [
+        29,
+        "Point",
+        {
+          "name": "Parada SITT Mexico Lindo",
+          "description": ""
+        },
+        3
+      ],
+      [
+        30,
+        "Point",
+        {
+          "name": "Parada Simon Bolivar Sur",
+          "description": ""
+        },
+        3
+      ],
+      [
+        31,
+        "Point",
+        {
+          "name": "Parada SITT Simon Bolivar Norte",
+          "description": ""
+        },
+        3
+      ],
+      [
+        32,
+        "Point",
+        {
+          "name": "Parada SITT Clinica 1",
+          "description": ""
+        },
+        3
+      ],
+      [
+        33,
+        "Point",
+        {
+          "name": "Parada SITT  Paseo de Guaycura",
+          "description": ""
+        },
+        3
+      ],
+      [
+        34,
+        "Point",
+        {
+          "name": "Parada SITT Templo",
+          "description": ""
+        },
+        3
+      ],
+      [
+        35,
+        "Point",
+        {
+          "name": "Parada Calle 8va",
+          "description": ""
+        },
+        3
+      ],
+      [
+        36,
+        "Point",
+        {
+          "name": "Parada Calle 5ta",
+          "description": ""
+        },
+        3
+      ],
+      [
+        37,
+        "Point",
+        {
+          "name": "Parada SITT Ferrocarril",
+          "description": ""
+        },
+        3
+      ],
+      [
+        38,
+        "Point",
+        {
+          "name": "Parada SITT Plaza Rio",
+          "description": ""
+        },
+        3
+      ],
+      [
+        39,
+        "Point",
+        {
+          "name": "Parada SITT Diana Cazadora",
+          "description": ""
+        },
+        3
+      ],
+      [
+        40,
+        "Point",
+        {
+          "name": "Parada SITT Buena Vista",
+          "description": ""
+        },
+        3
+      ],
+      [
+        41,
+        "Point",
+        {
+          "name": "Parada SITT Buena Vista",
+          "description": ""
+        },
+        3
+      ],
+      [
+        42,
+        "Point",
+        {
+          "name": "Parada SITT Centinela",
+          "description": ""
+        },
+        3
+      ]
+    ]
+  },
+  {
+    "id": "tj_arcbcv",
+    "name": "El Centro - Villa del Campo (El Hongo)",
+    "features": null
+  },
+  {
+    "id": "tj_aunn5hx",
+    "name": "5 y 10 - Homex (Ke Casas) por Pacifico",
+    "features": [
+      [
+        0,
+        "LineString",
+        {
+          "name": "5 y 10 a Homex por el Pacifico",
+          "description": ""
+        },
+        895
+      ],
+      [
+        1,
+        "Point",
+        {
+          "name": "Base1 5 y 10 a Delicias",
+          "description": ""
+        },
+        3
+      ],
+      [
+        2,
+        "Point",
+        {
+          "name": "Base2 5 y 10 blanco y naranja",
+          "description": ""
+        },
+        3
+      ]
+    ]
+  },
+  {
+    "id": "tj_avccca",
+    "name": "El Centro - Camino Verde / La Cañada",
+    "features": [
+      [
+        0,
+        "LineString",
+        {
+          "name": "Centro - Cañada Verde",
+          "description": "Length: 12.3 km (7.644 mi)"
+        },
+        85
+      ]
+    ]
+  },
+  {
+    "id": "tj_avcccb",
+    "name": "El Centro - Casas Beta",
+    "features": [
+      [
+        0,
+        "LineString",
+        {
+          "name": "Centro - Casas BETA",
+          "description": "Length: 54.93 km (34.13 mi)"
+        },
+        1238
+      ],
+      [
+        1,
+        "Point",
+        {
+          "name": "Base Casas Beta Dulfi 2000",
+          "description": ""
+        },
+        3
+      ]
+    ]
+  },
+  {
+    "id": "tj_avccmo",
+    "name": "El Centro - La Morita",
+    "features": [
+      [
+        0,
+        "LineString",
+        {
+          "name": "Centro - La Morita\n",
+          "description": "description: Length: 25.27 km (15.7 mi)<br>visited: <br>activity: "
+        },
+        500
+      ]
+    ]
+  },
+  {
+    "id": "tj_avcit",
+    "name": "El Centro - UABC Otay / ITT Tomas Aquino",
+    "features": [
+      [
+        0,
+        "LineString",
+        {
+          "name": "Ruta Centro - UABC, ITT",
+          "description": "Horario:5:00 am\t7:00 pm Pasa cada 15-30 minutos"
+        },
+        387
+      ]
+    ]
+  },
+  {
+    "id": "tj_avclp",
+    "name": "El Centro - La Presa",
+    "features": [
+      [
+        0,
+        "LineString",
+        {
+          "name": "Ruta Centro - Presa",
+          "description": "Length: 34.66 km (21.53 mi)"
+        },
+        306
+      ]
+    ]
+  },
+  {
+    "id": "tj_avcna",
+    "name": "El Centro - Natura",
+    "features": null
+  },
+  {
+    "id": "tj_avlit",
+    "name": "La Presa - UABC Otay / ITT Tomas Aquino",
+    "features": [
+      [
+        0,
+        "LineString",
+        {
+          "name": "Ruta a UABC, ITT",
+          "description": "Length: 19.31 km (12 mi)"
+        },
+        286
+      ]
+    ]
+  },
+  {
+    "id": "tj_cbfachl",
+    "name": "Centro - San Martin / Hacienda Los Laureles",
+    "features": [
+      [
+        0,
+        "Point",
+        {
+          "name": "Base1",
+          "description": ""
+        },
+        2
+      ],
+      [
+        1,
+        "Point",
+        {
+          "name": "Base2",
+          "description": ""
+        },
+        2
+      ],
+      [
+        2,
+        "LineString",
+        {
+          "name": "SEGUNDA VIA PARA IR HACIA H. L LAURELES",
+          "description": "Length: 0.957 km (0.594 mi)"
+        },
+        47
+      ],
+      [
+        3,
+        "LineString",
+        {
+          "name": "Centro - Hacienda Los Laureles",
+          "description": "Length: 20.75 km (12.9 mi)"
+        },
+        500
+      ]
+    ]
+  },
+  {
+    "id": "tj_ccr5al",
+    "name": "5 y 10 - Altiplano",
+    "features": [
+      [
+        0,
+        "LineString",
+        {
+          "name": "5y10-Altiplano",
+          "description": "Length: 14.35 km (8.916 mi)"
+        },
+        135
+      ]
+    ]
+  },
+  {
+    "id": "tj_ccr5an",
+    "name": "5 y 10 - El Florido por el Cucapah",
+    "features": [
+      [
+        0,
+        "Point",
+        {
+          "name": "Base1",
+          "description": ""
+        },
+        2
+      ],
+      [
+        1,
+        "Point",
+        {
+          "name": "Base2",
+          "description": ""
+        },
+        2
+      ],
+      [
+        2,
+        "LineString",
+        {
+          "name": "5 y 10 a El Florido por Cucapah",
+          "description": "Length: 15.01 km (9.326 mi)"
+        },
+        500
+      ],
+      [
+        3,
+        "LineString",
+        {
+          "name": "El Florido a 5 y 10 por Cucapah",
+          "description": "Length: 18.57 km (11.54 mi)"
+        },
+        500
+      ]
+    ]
+  },
+  {
+    "id": "tj_ccr5c1",
+    "name": "Plaza Las Brisas - Clinica 1 (IMSS) por Sanchez Taboada",
+    "features": [
+      [
+        0,
+        "LineString",
+        {
+          "name": "Las Brisas a Clínica 1",
+          "description": ""
+        },
+        613
+      ],
+      [
+        1,
+        "Point",
+        {
+          "name": "Blvd. Gustavo Díaz Ordaz 14910-Loc 213, Las Brisas, 22115 Tijuana, B.C., Mexico",
+          "description": ""
+        },
+        3
+      ],
+      [
+        2,
+        "Point",
+        {
+          "name": "P.º del Río 16850, Río Tijuana 3a. Etapa, Niños Heroes, 22226 Tijuana, B.C., Mexico",
+          "description": ""
+        },
+        3
+      ]
+    ]
+  },
+  {
+    "id": "tj_ccr5cc",
+    "name": "5 y 10 - Azteca / Cerro Colorado",
+    "features": [
+      [
+        0,
+        "LineString",
+        {
+          "name": "5y10-Insurgente-Azteca/Cerro Colorado",
+          "description": "Length: 10.85 km (6.741 mi)"
+        },
+        90
+      ]
+    ]
+  },
+  {
+    "id": "tj_ccr5el",
+    "name": "5 y 10 - El Lago",
+    "features": [
+      [
+        0,
+        "LineString",
+        {
+          "name": "5y10-El Lago",
+          "description": "Length: 5.049 km (3.137 mi)"
+        },
+        49
+      ]
+    ]
+  },
+  {
+    "id": "tj_ccr5om",
+    "name": "5 y 10 - El Murua / Otay Módulos (Este)",
+    "features": [
+      [
+        0,
+        "LineString",
+        {
+          "name": "5y10-Central-Murua-Otay",
+          "description": "Length: 11.01 km (6.839 mi)"
+        },
+        69
+      ]
+    ]
+  },
+  {
+    "id": "tj_ccr5pa",
+    "name": "5 y 10 - Panamericano",
+    "features": [
+      [
+        0,
+        "Point",
+        {
+          "name": "32.498208, -116.967280",
+          "description": ""
+        },
+        2
+      ],
+      [
+        1,
+        "LineString",
+        {
+          "name": "Calafia 5 y 10 a Panamericano",
+          "description": "Length: 7.441 km (4.624 mi)"
+        },
+        296
+      ],
+      [
+        2,
+        "LineString",
+        {
+          "name": "5 y 10 a Panamericano",
+          "description": "Length: 8.89 km (5.524 mi)"
+        },
+        391
+      ]
+    ]
+  },
+  {
+    "id": "tj_ccr5sf",
+    "name": "5 y 10 - El Pípila / Real de San Francisco",
+    "features": [
+      [
+        0,
+        "LineString",
+        {
+          "name": "5y10-Pípila-Real de San Francisco",
+          "description": "Length: 14.38 km (8.935 mi)"
+        },
+        130
+      ]
+    ]
+  },
+  {
+    "id": "tj_ccr5tv",
+    "name": "5 y 10 - Terrazas del Valle",
+    "features": [
+      [
+        0,
+        "LineString",
+        {
+          "name": "5y10-Villa-Terrazas del Valle",
+          "description": "Length: 20.29 km (12.61 mi)"
+        },
+        148
+      ]
+    ]
+  },
+  {
+    "id": "tj_ccr5vb",
+    "name": "5 y 10 - Villas de BC",
+    "features": [
+      [
+        0,
+        "LineString",
+        {
+          "name": "5y10-Villas de BC",
+          "description": "Length: 10.1 km (6.276 mi)"
+        },
+        81
+      ]
+    ]
+  },
+  {
+    "id": "tj_ccr5vv",
+    "name": "5 y 10 - Valle Verde",
+    "features": [
+      [
+        0,
+        "LineString",
+        {
+          "name": "5y10- Valle Verde",
+          "description": "Length: 24.99 km (15.53 mi)"
+        },
+        370
+      ]
+    ]
+  },
+  {
+    "id": "tj_ccrcpr",
+    "name": "Clinica 27 - Presidentes",
+    "features": [
+      [
+        0,
+        "LineString",
+        {
+          "name": "Clínica 27-Presidentes",
+          "description": "Length: 8.38 km (5.207 mi)"
+        },
+        83
+      ]
+    ]
+  },
+  {
+    "id": "tj_ccroan",
+    "name": "Otay Módulos (Este) - Anabel / El Florido",
+    "features": [
+      [
+        0,
+        "LineString",
+        {
+          "name": "Otay-Mariano-Anabel",
+          "description": "Length: 11.44 km (7.107 mi)"
+        },
+        76
+      ]
+    ]
+  },
+  {
+    "id": "tj_ccrovv",
+    "name": "Otay Modulos (Este) - Valle Verde",
+    "features": [
+      [
+        0,
+        "LineString",
+        {
+          "name": "Valle Verde- Otay",
+          "description": "Length: 12.68 km (7.881 mi)"
+        },
+        97
+      ]
+    ]
+  },
+  {
+    "id": "tj_taacni1",
+    "name": "Carrusel - Fracc. El Niño (Por Los Pinos)",
+    "features": [
+      [
+        0,
+        "Point",
+        {
+          "name": "Base1",
+          "description": ""
+        },
+        2
+      ],
+      [
+        1,
+        "LineString",
+        {
+          "name": "Las Brisas a El Nino / Margaritas",
+          "description": "Length: 27.41 km (17.03 mi)"
+        },
+        500
+      ]
+    ]
+  },
+  {
+    "id": "tj_taacni2",
+    "name": "Carrusel - Fracc. El Niño (Por Insurgentes)",
+    "features": [
+      [
+        0,
+        "LineString",
+        {
+          "name": "Incomplete taxi amarillo y azul carrusel el nino",
+          "description": "Length: 61.42 km (38.17 mi)"
+        },
+        716
+      ]
+    ]
+  },
+  {
+    "id": "tj_tabfr5l",
+    "name": "5 y 10 - Camino Verde / La Cañada",
+    "features": [
+      [
+        0,
+        "Point",
+        {
+          "name": "Base1",
+          "description": ""
+        },
+        2
+      ],
+      [
+        1,
+        "LineString",
+        {
+          "name": "5 y 10 a canada verde",
+          "description": "Length: 8.888 km (5.523 mi)"
+        },
+        403
+      ]
+    ]
+  },
+  {
+    "id": "tj_tafbsvu",
+    "name": "Siglo XXI - Villa Urrutia",
+    "features": [
+      [
+        0,
+        "LineString",
+        {
+          "name": "Swap Meet XXI-3 de Octubre-Villa Urrieta",
+          "description": "Length: 14.9 km (9.258 mi)"
+        },
+        319
+      ],
+      [
+        1,
+        "Point",
+        {
+          "name": "Base1",
+          "description": ""
+        },
+        3
+      ],
+      [
+        2,
+        "Point",
+        {
+          "name": "Base2",
+          "description": ""
+        },
+        3
+      ]
+    ]
+  },
+  {
+    "id": "tj_tanra5o",
+    "name": "5 y 10 - Garita de Otay por el Murua",
+    "features": [
+      [
+        0,
+        "LineString",
+        {
+          "name": "69ced8c0451e9",
+          "description": ""
+        },
+        730
+      ]
+    ]
+  },
+  {
+    "id": "tj_tanra5s",
+    "name": "5 y 10 - Santa Fe (3ra y 5ta Sección)",
+    "features": [
+      [
+        0,
+        "LineString",
+        {
+          "name": "TANRA5S",
+          "description": ""
+        },
+        1000
+      ]
+    ]
+  },
+  {
+    "id": "tj_tanraor",
+    "name": "Garita de Otay - Residencial del Bosque por Gato Bronco",
+    "features": [
+      [
+        0,
+        "LineString",
+        {
+          "name": "1026232811-38208",
+          "description": ""
+        },
+        1000
+      ]
+    ]
+  },
+  {
+    "id": "tj_tba7so",
+    "name": "Centro Urbano 70-76 - Soler",
+    "features": [
+      [
+        0,
+        "LineString",
+        {
+          "name": "Soler-Libertad-70-76",
+          "description": "Length: 15.75 km (9.787 mi)"
+        },
+        170
+      ]
+    ]
+  },
+  {
+    "id": "tj_tbac10",
+    "name": "El Centro - 10 de Mayo",
+    "features": [
+      [
+        0,
+        "LineString",
+        {
+          "name": "Centro - 10 de Mayo",
+          "description": ""
+        },
+        951
+      ],
+      [
+        1,
+        "Point",
+        {
+          "name": "Base1c",
+          "description": ""
+        },
+        3
+      ],
+      [
+        2,
+        "Point",
+        {
+          "name": "Base2c",
+          "description": ""
+        },
+        3
+      ]
+    ]
+  },
+  {
+    "id": "tj_tbacke",
+    "name": "El Centro - Delicias / Homex (Ke Casas)",
+    "features": [
+      [
+        0,
+        "LineString",
+        {
+          "name": "Centro a Homex por 2000 blanco y azul",
+          "description": ""
+        },
+        977
+      ],
+      [
+        1,
+        "Point",
+        {
+          "name": "Base 1 Centro a Homex blanco azul",
+          "description": ""
+        },
+        3
+      ],
+      [
+        2,
+        "Point",
+        {
+          "name": "Av. de las Palmas 4A, Delicias, 22457 ติฮัวนา B.C., Mexico",
+          "description": ""
+        },
+        3
+      ]
+    ]
+  },
+  {
+    "id": "tj_tbaclc",
+    "name": "El Centro - Col. Lazaro Cardenas",
+    "features": [
+      [
+        0,
+        "LineString",
+        {
+          "name": "El Centro - Col. Lazaro Cardenas",
+          "description": ""
+        },
+        338
+      ],
+      [
+        1,
+        "Point",
+        {
+          "name": "Base2",
+          "description": ""
+        },
+        3
+      ],
+      [
+        2,
+        "Point",
+        {
+          "name": "Base1",
+          "description": ""
+        },
+        3
+      ]
+    ]
+  },
+  {
+    "id": "tj_tbacna",
+    "name": "El Centro - UABC Otay / Natura",
+    "features": [
+      [
+        0,
+        "LineString",
+        {
+          "name": "Centro-Venados-Natura",
+          "description": "Length: 48.49 km (30.13 mi)"
+        },
+        420
+      ]
+    ]
+  },
+  {
+    "id": "tj_tbacni",
+    "name": "El Centro - Nido de las Aguilas",
+    "features": [
+      [
+        0,
+        "LineString",
+        {
+          "name": "Centro-Lomas Taurinas-Nido de las Águilas",
+          "description": "Length: 21.33 km (13.25 mi)"
+        },
+        161
+      ]
+    ]
+  },
+  {
+    "id": "tj_tbacnm",
+    "name": "El Centro - Nuevo Milenio",
+    "features": [
+      [
+        0,
+        "LineString",
+        {
+          "name": "R17: N. Milenio - Artesanal- Centro",
+          "description": "Length: 9.812 km (6.097 mi)"
+        },
+        59
+      ]
+    ]
+  },
+  {
+    "id": "tj_tbacom",
+    "name": "El Centro - Aeropuerto / Otay Modulos (Este)",
+    "features": [
+      [
+        0,
+        "LineString",
+        {
+          "name": "Centro-Aeropuerto-Modulos",
+          "description": "Length: 14.16 km (8.8 mi)"
+        },
+        123
+      ]
+    ]
+  },
+  {
+    "id": "tj_tbacpl",
+    "name": "El Centro - Playas de Tijuana",
+    "features": [
+      [
+        0,
+        "LineString",
+        {
+          "name": "Playas-Centro (Ruta 2)",
+          "description": "Length: 12.02 km (7.469 mi)"
+        },
+        104
+      ]
+    ]
+  },
+  {
+    "id": "tj_tbacr1",
+    "name": "El Centro - Rosarito",
+    "features": [
+      [
+        0,
+        "LineString",
+        {
+          "name": "Centro rosarito r1",
+          "description": "Length: 55.56 km (34.52 mi)"
+        },
+        926
+      ]
+    ]
+  },
+  {
+    "id": "tj_tbacre",
+    "name": "El Centro - El Refugio",
+    "features": [
+      [
+        0,
+        "LineString",
+        {
+          "name": "El Centro - El Refugio",
+          "description": "Length: 34.38 km (21.36 mi)"
+        },
+        500
+      ],
+      [
+        1,
+        "LineString",
+        {
+          "name": "El Refugio - Centro",
+          "description": "Length: 36.22 km (22.51 mi)"
+        },
+        500
+      ]
+    ]
+  },
+  {
+    "id": "tj_tbacsl",
+    "name": "El Centro - Salvatierra",
+    "features": [
+      [
+        0,
+        "LineString",
+        {
+          "name": "R17: N. Milenio - Artesanal- Centro",
+          "description": "Length: 9.812 km (6.097 mi)"
+        },
+        59
+      ]
+    ]
+  },
+  {
+    "id": "tj_tbaomi",
+    "name": "Otay Modulos (Este) - Miramar",
+    "features": [
+      [
+        0,
+        "LineString",
+        {
+          "name": "Miramar-Otay",
+          "description": "Length: 28.91 km (17.96 mi)"
+        },
+        288
+      ]
+    ]
+  },
+  {
+    "id": "tj_tbapin",
+    "name": "Playas de Tijuana - Los Alamos / Insurgentes",
+    "features": [
+      [
+        0,
+        "LineString",
+        {
+          "name": "Playas-Centro-Buena Vista- Insurgentes",
+          "description": "Length: 23.67 km (14.71 mi)"
+        },
+        293
+      ]
+    ]
+  },
+  {
+    "id": "tj_tbapsf2",
+    "name": "Playas de Tijuana - Santa Fe por Nodo Morelos",
+    "features": [
+      [
+        0,
+        "LineString",
+        {
+          "name": "Playas a Santa Fe por Nodo Morelos",
+          "description": "Length: 25.32 km (15.73 mi)"
+        },
+        500
+      ],
+      [
+        1,
+        "LineString",
+        {
+          "name": "Santa Fe a Playas por Nodo Morelos",
+          "description": "Length: 26.88 km (16.7 mi)"
+        },
+        500
+      ]
+    ]
+  },
+  {
+    "id": "tj_tbatc70",
+    "name": "El Centro - SAT / 70-76",
+    "features": [
+      [
+        0,
+        "LineString",
+        {
+          "name": "Centro - 70-76",
+          "description": "Length: 8.747 km (5.435 mi)"
+        },
+        312
+      ],
+      [
+        1,
+        "LineString",
+        {
+          "name": "70-76 a Centro",
+          "description": "Length: 8.264 km (5.135 mi)"
+        },
+        363
+      ]
+    ]
+  },
+  {
+    "id": "tj_tbatcal",
+    "name": "El Centro - El Soler / Los Altos",
+    "features": [
+      [
+        0,
+        "LineString",
+        {
+          "name": "Centro - Los Altos",
+          "description": "Length: 5.003 km (3.109 mi)"
+        },
+        200
+      ],
+      [
+        1,
+        "LineString",
+        {
+          "name": "Los Altos - Centro",
+          "description": "Length: 5.236 km (3.253 mi)"
+        },
+        160
+      ]
+    ]
+  },
+  {
+    "id": "tj_tbatcin",
+    "name": "El Centro - El Soler / INFONAVIT Lomas del Porvenir",
+    "features": [
+      [
+        0,
+        "LineString",
+        {
+          "name": "Línea 4",
+          "description": "Length: 10.35 km (6.431 mi)"
+        },
+        169
+      ]
+    ]
+  },
+  {
+    "id": "tj_tbatcoa",
+    "name": "El Centro - Otay Módulos (Este) por Aeropuerto",
+    "features": [
+      [
+        0,
+        "LineString",
+        {
+          "name": "taxi blanco y azul (turquesa) centro otay",
+          "description": "Length: 29.39 km (18.26 mi)"
+        },
+        386
+      ]
+    ]
+  },
+  {
+    "id": "tj_tbbcl",
+    "name": "El Centro - Los Laureles",
+    "features": null
+  },
+  {
+    "id": "tj_tbd5ma",
+    "name": "5 y 10 - Otay Módulos (Este) / 10 de Mayo",
+    "features": [
+      [
+        0,
+        "LineString",
+        {
+          "name": "5 y 10 a 10 de Mayo",
+          "description": "Length: 13.86 km (8.614 mi)"
+        },
+        500
+      ],
+      [
+        1,
+        "LineString",
+        {
+          "name": "10 de Mayo a 5 y 10",
+          "description": "Length: 14.78 km (9.186 mi)"
+        },
+        485
+      ]
+    ]
+  },
+  {
+    "id": "tj_tbd5na",
+    "name": "5 y 10 - Otay Módulos (Este) / Nido de las Águilas",
+    "features": [
+      [
+        0,
+        "LineString",
+        {
+          "name": "5 y 10 a Otay / Nido de las Aguilas",
+          "description": "Length: 16.06 km (9.98 mi)"
+        },
+        500
+      ],
+      [
+        1,
+        "LineString",
+        {
+          "name": "Nido de las Aguilas a 5 y 10",
+          "description": "Length: 17.31 km (10.76 mi)"
+        },
+        500
+      ]
+    ]
+  },
+  {
+    "id": "tj_tbd5o1",
+    "name": "5 y 10 - Otay Modulos (Este) por Bellas Artes",
+    "features": null
+  },
+  {
+    "id": "tj_tbd5o2",
+    "name": "5 y 10 - Otay Modulos (Este) por Parque de la Amistad",
+    "features": null
+  },
+  {
+    "id": "tj_tbd5oo",
+    "name": "5 y 10 - UABC Otay (Oeste) / ITT Tomas Aquino",
+    "features": [
+      [
+        0,
+        "LineString",
+        {
+          "name": "5 Y 10 a UABC",
+          "description": "Length: 9.807 km (6.094 mi)"
+        },
+        407
+      ],
+      [
+        1,
+        "LineString",
+        {
+          "name": "UABC  a 5 y 10",
+          "description": "Length: 9.723 km (6.042 mi)"
+        },
+        359
+      ]
+    ]
+  },
+  {
+    "id": "tj_tbdco20",
+    "name": "El Centro - Otay Módulos (Este) por 20 de Noviembre",
+    "features": null
+  },
+  {
+    "id": "tj_tbdcop",
+    "name": "El Centro - Otay Modulos (Este) por La Postal",
+    "features": null
+  },
+  {
+    "id": "tj_tbdcrb",
+    "name": "El Centro - Ribera del bosque",
+    "features": [
+      [
+        0,
+        "LineString",
+        {
+          "name": "Centro - Ribera del Bosque",
+          "description": "Length: 21.02 km (13.06 mi)"
+        },
+        398
+      ]
+    ]
+  },
+  {
+    "id": "tj_tbdncal",
+    "name": "Carrusel - El Refugio / Laurel 2",
+    "features": [
+      [
+        0,
+        "LineString",
+        {
+          "name": "ruta carrusel el refugio laurel2",
+          "description": "Length: 40.74 km (25.31 mi)"
+        },
+        740
+      ],
+      [
+        1,
+        "Point",
+        {
+          "name": "Base1",
+          "description": ""
+        },
+        3
+      ]
+    ]
+  },
+  {
+    "id": "tj_tbdncan",
+    "name": "Carrusel - Natura",
+    "features": [
+      [
+        0,
+        "LineString",
+        {
+          "name": "Carrusel a Natura por Insurgentes",
+          "description": "Length: 30.79 km (19.13 mi)"
+        },
+        501
+      ]
+    ]
+  },
+  {
+    "id": "tj_tbdncat",
+    "name": "Carrusel - Terrazas del Valle",
+    "features": [
+      [
+        0,
+        "Point",
+        {
+          "name": "Base1",
+          "description": ""
+        },
+        2
+      ],
+      [
+        1,
+        "LineString",
+        {
+          "name": "Carrusel a Terrazas",
+          "description": "Length: 16.06 km (9.979 mi)"
+        },
+        500
+      ]
+    ]
+  },
+  {
+    "id": "tj_tbdncav",
+    "name": "Carrusel - Villa Fontana",
+    "features": [
+      [
+        0,
+        "LineString",
+        {
+          "name": "Carrusel - Villa del Sol",
+          "description": ""
+        },
+        514
+      ],
+      [
+        1,
+        "Point",
+        {
+          "name": "32.49584, -116.96104",
+          "description": ""
+        },
+        3
+      ],
+      [
+        2,
+        "Point",
+        {
+          "name": "32.50046600382164, -116.8497515101389",
+          "description": ""
+        },
+        3
+      ]
+    ]
+  },
+  {
+    "id": "tj_tbdnced",
+    "name": "El Centro - El Dorado",
+    "features": null
+  },
+  {
+    "id": "tj_tbdncel",
+    "name": "El Centro - El Refugio / Laurel 2",
+    "features": [
+      [
+        0,
+        "LineString",
+        {
+          "name": "track",
+          "description": "Length: 59.51 km (36.98 mi)"
+        },
+        500
+      ]
+    ]
+  },
+  {
+    "id": "tj_tbdncen",
+    "name": "El Centro - Natura",
+    "features": [
+      [
+        0,
+        "LineString",
+        {
+          "name": "Centro a Natura",
+          "description": ""
+        },
+        728
+      ],
+      [
+        1,
+        "Point",
+        {
+          "name": "32.53518208998304, -117.03366022440444",
+          "description": ""
+        },
+        3
+      ],
+      [
+        2,
+        "Point",
+        {
+          "name": "C. Amanecer 19991, 22165 Tijuana, B.C., Mexico",
+          "description": ""
+        },
+        3
+      ]
+    ]
+  },
+  {
+    "id": "tj_tbdncet",
+    "name": "El Centro - Terrazas del Valle",
+    "features": [
+      [
+        0,
+        "Point",
+        {
+          "name": "Base1",
+          "description": ""
+        },
+        2
+      ],
+      [
+        1,
+        "LineString",
+        {
+          "name": "Centro a Terrazas",
+          "description": "Length: 23.92 km (14.86 mi)"
+        },
+        500
+      ]
+    ]
+  },
+  {
+    "id": "tj_tbdncev",
+    "name": "El Centro - CETYS / Villa Fontana",
+    "features": [
+      [
+        0,
+        "LineString",
+        {
+          "name": "Centro - CETYS / Villa Fontana",
+          "description": ""
+        },
+        747
+      ],
+      [
+        1,
+        "Point",
+        {
+          "name": "32.53518208998304, -117.03366022440444",
+          "description": ""
+        },
+        3
+      ],
+      [
+        2,
+        "Point",
+        {
+          "name": "C. de las Aguas 24367, Delsol II, 22476, Delsol II, 22205 Tijuana, B.C., Mexico",
+          "description": ""
+        },
+        3
+      ]
+    ]
+  },
+  {
+    "id": "tj_tbdncex",
+    "name": "El Centro - Villa Fontana (Exprés)",
+    "features": [
+      [
+        0,
+        "LineString",
+        {
+          "name": "Centro - Villa Fontana Express",
+          "description": ""
+        },
+        613
+      ],
+      [
+        1,
+        "Point",
+        {
+          "name": "32.53518208998304, -117.03366022440444",
+          "description": ""
+        },
+        3
+      ],
+      [
+        2,
+        "Point",
+        {
+          "name": "C. de las Aguas 24367, Delsol II, 22476, Delsol II, 22205 Tijuana, B.C., Mexico",
+          "description": ""
+        },
+        3
+      ]
+    ]
+  },
+  {
+    "id": "tj_tbfaacm",
+    "name": "Carrusel - Mirador",
+    "features": null
+  },
+  {
+    "id": "tj_tbfaacs",
+    "name": "Carrusel - El Soler",
+    "features": [
+      [
+        0,
+        "Point",
+        {
+          "name": "Base2",
+          "description": ""
+        },
+        2
+      ],
+      [
+        1,
+        "Point",
+        {
+          "name": "Base1",
+          "description": ""
+        },
+        2
+      ],
+      [
+        2,
+        "LineString",
+        {
+          "name": "Carrusel a Soler",
+          "description": "Length: 18.44 km (11.46 mi)"
+        },
+        500
+      ],
+      [
+        3,
+        "LineString",
+        {
+          "name": "Soler a Carrusel",
+          "description": "Length: 18.18 km (11.29 mi)"
+        },
+        500
+      ]
+    ]
+  },
+  {
+    "id": "tj_tbfaacv",
+    "name": "Carrusel - Francisco Villa (La Villa)",
+    "features": null
+  },
+  {
+    "id": "tj_tbfaagr",
+    "name": "La Gloria / Santa Fe - Rosarito (Colonia Morelos)",
+    "features": [
+      [
+        0,
+        "Point",
+        {
+          "name": "Base1",
+          "description": ""
+        },
+        2
+      ],
+      [
+        1,
+        "Point",
+        {
+          "name": "Base2",
+          "description": ""
+        },
+        2
+      ],
+      [
+        2,
+        "LineString",
+        {
+          "name": "La Gloria a Rosarito / Colonia Morelos",
+          "description": "Length: 26.02 km (16.17 mi)"
+        },
+        500
+      ]
+    ]
+  },
+  {
+    "id": "tj_tbfacc",
+    "name": "El Centro - Santa Fe",
+    "features": null
+  },
+  {
+    "id": "tj_tbfagc1",
+    "name": "Carrusel - Residencial del Bosque",
+    "features": null
+  },
+  {
+    "id": "tj_tbfagce",
+    "name": "Carrusel - Ejido Matamoros",
+    "features": null
+  },
+  {
+    "id": "tj_tbfagcl",
+    "name": "Carrusel - Laurel 1",
+    "features": null
+  },
+  {
+    "id": "tj_tbfdjv",
+    "name": "Los Pinos - Villa del Prado 2 / 1",
+    "features": [
+      [
+        0,
+        "LineString",
+        {
+          "name": "",
+          "description": "Length: 17.39 km (10.81 mi)"
+        },
+        565
+      ]
+    ]
+  },
+  {
+    "id": "tj_tbfg5o",
+    "name": "5 y10 - Otay Modulos (Este)",
+    "features": null
+  },
+  {
+    "id": "tj_tbfgcf",
+    "name": "El Centro - Florido",
+    "features": null
+  },
+  {
+    "id": "tj_tbfgom",
+    "name": "Otay Modulos (Este) - La Morita",
+    "features": null
+  },
+  {
+    "id": "tj_tbfgor",
+    "name": "Otay Modulos (Este) - El Refugio",
+    "features": [
+      [
+        0,
+        "Point",
+        {
+          "name": "Base1",
+          "description": ""
+        },
+        2
+      ],
+      [
+        1,
+        "Point",
+        {
+          "name": "Base2",
+          "description": ""
+        },
+        2
+      ],
+      [
+        2,
+        "LineString",
+        {
+          "name": "Otay Garita a el Refugio",
+          "description": "Length: 43.13 km (26.8 mi)"
+        },
+        500
+      ]
+    ]
+  },
+  {
+    "id": "tj_tbfr5n",
+    "name": "5 y 10 - Fracc. El Niño / Margaritas",
+    "features": [
+      [
+        0,
+        "LineString",
+        {
+          "name": "5 y 10 a El Nino",
+          "description": "Length: 26.58 km (16.52 mi)"
+        },
+        500
+      ],
+      [
+        1,
+        "LineString",
+        {
+          "name": "El Nino a 5 y 10",
+          "description": "Length: 28.14 km (17.48 mi)"
+        },
+        500
+      ]
+    ]
+  },
+  {
+    "id": "tj_tbfr5v",
+    "name": "5 y 10 - Valle de San Pedro",
+    "features": null
+  },
+  {
+    "id": "tj_tbfrcm",
+    "name": "El Centro - Mariano Matamoros",
+    "features": null
+  },
+  {
+    "id": "tj_tbfrcn",
+    "name": "El Centro - Fracc. El Niño / Margaritas",
+    "features": null
+  },
+  {
+    "id": "tj_tbmbli",
+    "name": "Plaza Las Brisas - Linea San Ysidro",
+    "features": [
+      [
+        0,
+        "Point",
+        {
+          "name": "Base2",
+          "description": ""
+        },
+        2
+      ],
+      [
+        1,
+        "Point",
+        {
+          "name": "Base1",
+          "description": ""
+        },
+        2
+      ],
+      [
+        2,
+        "LineString",
+        {
+          "name": "Plaza Las Brisas - La Linea",
+          "description": "Length: 21.92 km (13.62 mi)"
+        },
+        500
+      ]
+    ]
+  },
+  {
+    "id": "tj_tbnn5et",
+    "name": "5 y 10 - El Tecolote (El Teco)",
+    "features": null
+  },
+  {
+    "id": "tj_tbnn5ha",
+    "name": "5 y 10 - Hacienda Agua Caliente / La Remosa",
+    "features": [
+      [
+        0,
+        "LineString",
+        {
+          "name": "Remosa a 5 y 10",
+          "description": "Length: 9.18 km (5.704 mi)"
+        },
+        461
+      ],
+      [
+        1,
+        "LineString",
+        {
+          "name": "5 y 10 a La Remosa",
+          "description": "Length: 8.661 km (5.382 mi)"
+        },
+        447
+      ]
+    ]
+  },
+  {
+    "id": "tj_tbnn5hx",
+    "name": "5 y 10 - Homex (Ke Casas) por Pinos",
+    "features": [
+      [
+        0,
+        "Point",
+        {
+          "name": "Base1",
+          "description": ""
+        },
+        2
+      ],
+      [
+        1,
+        "Point",
+        {
+          "name": "Base2",
+          "description": ""
+        },
+        2
+      ],
+      [
+        2,
+        "LineString",
+        {
+          "name": "5 y 10 a Homex Blanco y Naranja",
+          "description": "Length: 16.98 km (10.55 mi)"
+        },
+        500
+      ]
+    ]
+  },
+  {
+    "id": "tj_tbnn5na",
+    "name": "5 y 10 - Natura por Insurgentes",
+    "features": [
+      [
+        0,
+        "LineString",
+        {
+          "name": "5 y 10 - Natura por Insurgentes",
+          "description": "Length: 31.6 km (19.64 mi)"
+        },
+        500
+      ]
+    ]
+  },
+  {
+    "id": "tj_tbnn5sf",
+    "name": "5 y 10 - Santa Fe",
+    "features": [
+      [
+        0,
+        "Point",
+        {
+          "name": "Base1",
+          "description": ""
+        },
+        2
+      ],
+      [
+        1,
+        "Point",
+        {
+          "name": "Base2",
+          "description": ""
+        },
+        2
+      ],
+      [
+        2,
+        "LineString",
+        {
+          "name": "5 y 10 a Santa Fe",
+          "description": "Length: 16.48 km (10.24 mi)"
+        },
+        500
+      ]
+    ]
+  },
+  {
+    "id": "tj_tbnn5vs",
+    "name": "5 y 10 - Valle de San Pedro",
+    "features": [
+      [
+        0,
+        "Point",
+        {
+          "name": "Base1",
+          "description": ""
+        },
+        2
+      ],
+      [
+        1,
+        "Point",
+        {
+          "name": "Base2",
+          "description": ""
+        },
+        2
+      ],
+      [
+        2,
+        "LineString",
+        {
+          "name": "5 y 10 a San Pedro",
+          "description": "Length: 37.13 km (23.07 mi)"
+        },
+        560
+      ]
+    ]
+  },
+  {
+    "id": "tj_tbnn5vv",
+    "name": "5 y 10 - Valle de las Palmas",
+    "features": null
+  },
+  {
+    "id": "tj_tbnncv",
+    "name": "El Centro - Villa del Campo",
+    "features": [
+      [
+        0,
+        "LineString",
+        {
+          "name": "Centro a Villa del Campo",
+          "description": ""
+        },
+        687
+      ],
+      [
+        1,
+        "Point",
+        {
+          "name": "32.53490312277445,-117.04202168816799",
+          "description": ""
+        },
+        3
+      ],
+      [
+        2,
+        "Point",
+        {
+          "name": "32.51050572507696, -116.73410587710985",
+          "description": ""
+        },
+        3
+      ]
+    ]
+  },
+  {
+    "id": "tj_tbnnona",
+    "name": "Otay Modulos (Este) - Natura",
+    "features": null
+  },
+  {
+    "id": "tj_tbnnrv",
+    "name": "El Refugio - Valle de las Palmas",
+    "features": null
+  },
+  {
+    "id": "tj_tbnnvc",
+    "name": "El Refugio - Villa del Campo por El Niño",
+    "features": [
+      [
+        0,
+        "LineString",
+        {
+          "name": "Refugio - Villa del Campo",
+          "description": ""
+        },
+        615
+      ],
+      [
+        1,
+        "Point",
+        {
+          "name": "32.45558773859961, -116.83253160324142",
+          "description": ""
+        },
+        3
+      ],
+      [
+        2,
+        "Point",
+        {
+          "name": "32.5104618148769, -116.73402015766625",
+          "description": ""
+        },
+        3
+      ]
+    ]
+  },
+  {
+    "id": "tj_tbnnvcd",
+    "name": "El Refugio - Villa del Campo (Directo)",
+    "features": [
+      [
+        0,
+        "LineString",
+        {
+          "name": "Refugio - Villa del Campo (Directo)",
+          "description": ""
+        },
+        507
+      ],
+      [
+        1,
+        "Point",
+        {
+          "name": "32.45558773859961, -116.83253160324142",
+          "description": ""
+        },
+        3
+      ],
+      [
+        2,
+        "Point",
+        {
+          "name": "32.5104618148769, -116.73402015766625",
+          "description": ""
+        },
+        3
+      ]
+    ]
+  },
+  {
+    "id": "tj_tboa5pl",
+    "name": "5 y 10 - Playas de Tijuana",
+    "features": [
+      [
+        0,
+        "LineString",
+        {
+          "name": "5 y 10 a playas",
+          "description": ""
+        },
+        793
+      ],
+      [
+        1,
+        "Point",
+        {
+          "name": "32.498179726809695, -116.96835110674851",
+          "description": ""
+        },
+        3
+      ],
+      [
+        2,
+        "Point",
+        {
+          "name": "Moscú 3719, Playas de Tijuana, Costa, 22506 Tijuana, B.C., Mexico",
+          "description": ""
+        },
+        3
+      ]
+    ]
+  },
+  {
+    "id": "tj_tboacp1",
+    "name": "El Centro - Playas de Tijuana",
+    "features": [
+      [
+        0,
+        "LineString",
+        {
+          "name": "Centro a Playas de Tijuana",
+          "description": ""
+        },
+        786
+      ],
+      [
+        1,
+        "Point",
+        {
+          "name": "32.5338, -117.04119",
+          "description": ""
+        },
+        3
+      ],
+      [
+        2,
+        "Point",
+        {
+          "name": "Moscú 3719, Playas de Tijuana, Costa, 22506 Tijuana, B.C., Mexico",
+          "description": ""
+        },
+        3
+      ],
+      [
+        3,
+        "Point",
+        {
+          "name": "32.5338, -117.04119",
+          "description": ""
+        },
+        3
+      ]
+    ]
+  },
+  {
+    "id": "tj_tboafm",
+    "name": "El Centro - Soler / Salvatierra",
+    "features": [
+      [
+        0,
+        "Point",
+        {
+          "name": "Base1",
+          "description": ""
+        },
+        2
+      ],
+      [
+        1,
+        "LineString",
+        {
+          "name": "Centro a Salvatierra / Flores Magon",
+          "description": "Length: 14.28 km (8.871 mi)"
+        },
+        484
+      ]
+    ]
+  },
+  {
+    "id": "tj_tboasa",
+    "name": "El Centro - Soler / Salvatierra por San Angel",
+    "features": [
+      [
+        0,
+        "Point",
+        {
+          "name": "Base1",
+          "description": ""
+        },
+        2
+      ],
+      [
+        1,
+        "LineString",
+        {
+          "name": "Centro a Soler / Salvatierra por San Angel",
+          "description": "Length: 11.72 km (7.28 mi)"
+        },
+        469
+      ]
+    ]
+  },
+  {
+    "id": "tj_tbv5c",
+    "name": "5 y 10 - Las Cumbres / Salvatierra",
+    "features": [
+      [
+        0,
+        "Point",
+        {
+          "name": "Base1",
+          "description": ""
+        },
+        2
+      ],
+      [
+        1,
+        "LineString",
+        {
+          "name": "5 y 10 a Salvatierra / Jibarito",
+          "description": "Length: 11.81 km (7.336 mi)"
+        },
+        426
+      ]
+    ]
+  },
+  {
+    "id": "tj_tbv5v",
+    "name": "5 y 10 - Vista Encantada",
+    "features": null
+  },
+  {
+    "id": "tj_tcg5jd",
+    "name": "5 y 10 - Porticos del Lago / Jardin Dorado",
+    "features": [
+      [
+        0,
+        "LineString",
+        {
+          "name": "5 y 10 a CETYS - Jardin Dorado",
+          "description": ""
+        },
+        406
+      ],
+      [
+        1,
+        "Point",
+        {
+          "name": "32.49833457307055, -116.96730768686757",
+          "description": ""
+        },
+        3
+      ],
+      [
+        2,
+        "Point",
+        {
+          "name": "32.52320356965551, -116.89227222642774",
+          "description": ""
+        },
+        3
+      ]
+    ]
+  },
+  {
+    "id": "tj_tcg5na",
+    "name": "5 y 10 - Natura",
+    "features": [
+      [
+        0,
+        "Point",
+        {
+          "name": "32.49816, -116.9675",
+          "description": ""
+        },
+        2
+      ],
+      [
+        1,
+        "LineString",
+        {
+          "name": "5 y 10 a Natura",
+          "description": "Length: 26.55 km (16.5 mi)"
+        },
+        500
+      ]
+    ]
+  },
+  {
+    "id": "tj_tcg5ni",
+    "name": "5 y 10 - Fracc. El Nino / Margaritas",
+    "features": [
+      [
+        0,
+        "LineString",
+        {
+          "name": "5 y 10 a El Nino / Margaritas",
+          "description": ""
+        },
+        576
+      ],
+      [
+        1,
+        "Point",
+        {
+          "name": "Base1",
+          "description": ""
+        },
+        3
+      ],
+      [
+        2,
+        "Point",
+        {
+          "name": "Av. del Campo 4401, Margarita Residencial, 22335 Tijuana, B.C., Mexico",
+          "description": ""
+        },
+        3
+      ]
+    ]
+  },
+  {
+    "id": "tj_tcg5re",
+    "name": "5 y 10 - El Refugio",
+    "features": null
+  },
+  {
+    "id": "tj_tn5na",
+    "name": "5 y 10 - Natura por Insurgentes",
+    "features": [
+      [
+        0,
+        "LineString",
+        {
+          "name": "Directions from Blvd. Gustavo Díaz Ordaz 785-Interior 6, La Mesa, La Mesa Sur, 22105 Tijuana, B.C., Mexico to Blvd. Océano Atlántico 16118, Fracc. Natura, Sección Amanecer, 22165 Tijuana, B.C., Mexico",
+          "description": ""
+        },
+        740
+      ],
+      [
+        1,
+        "Point",
+        {
+          "name": "Blvd. Gustavo Díaz Ordaz 785-Interior 6, La Mesa, La Mesa Sur, 22105 Tijuana, B.C., Mexico",
+          "description": ""
+        },
+        3
+      ],
+      [
+        2,
+        "Point",
+        {
+          "name": "Blvd. Océano Atlántico 16118, Fracc. Natura, Sección Amanecer, 22165 Tijuana, B.C., Mexico",
+          "description": ""
+        },
+        3
+      ]
+    ]
+  },
+  {
+    "id": "tj_tnclp",
+    "name": "El Centro - Pinos",
+    "features": [
+      [
+        0,
+        "Point",
+        {
+          "name": "Base2",
+          "description": ""
+        },
+        2
+      ],
+      [
+        1,
+        "Point",
+        {
+          "name": "Base1",
+          "description": ""
+        },
+        2
+      ],
+      [
+        2,
+        "LineString",
+        {
+          "name": "Centro a Pinos",
+          "description": "Length: 29.5 km (18.33 mi)"
+        },
+        230
+      ]
+    ]
+  },
+  {
+    "id": "tj_tnfb5la",
+    "name": "5 y 10 - Hacienda Los Laureles (San Martin)",
+    "features": null
+  },
+  {
+    "id": "tj_tngfacc",
+    "name": "El Centro - Capistrano",
+    "features": null
+  },
+  {
+    "id": "tj_tngfacg",
+    "name": "El Centro - Ampliacion Guaycura",
+    "features": null
+  },
+  {
+    "id": "tj_tngfacp",
+    "name": "El Centro - Presidentes",
+    "features": null
+  },
+  {
+    "id": "tj_tngfacz",
+    "name": "El Centro - Azteca",
+    "features": [
+      [
+        0,
+        "Point",
+        {
+          "name": "Base1",
+          "description": ""
+        },
+        2
+      ],
+      [
+        1,
+        "LineString",
+        {
+          "name": "Centro - Azteca",
+          "description": "Length: 15.76 km (9.791 mi)"
+        },
+        500
+      ]
+    ]
+  },
+  {
+    "id": "tj_tnjvf",
+    "name": "Jardines de la Mesa - Villa Fontana",
+    "features": [
+      [
+        0,
+        "LineString",
+        {
+          "name": "Jardines de la Mesa a Villa Fontana",
+          "description": ""
+        },
+        764
+      ],
+      [
+        1,
+        "Point",
+        {
+          "name": "Blvd. Gustavo Díaz Ordaz 17239, Jardines de La Mesa, 22126 Tijuana, B.C., Mexico",
+          "description": ""
+        },
+        3
+      ],
+      [
+        2,
+        "Point",
+        {
+          "name": "Unidad deportiva la presa villa fontana, Calle de las Aguas, Villafontana, Tijuana, Baja California",
+          "description": ""
+        },
+        3
+      ]
+    ]
+  },
+  {
+    "id": "tj_tnr5c",
+    "name": "5 y 10 - Colinas de la Presa",
+    "features": [
+      [
+        0,
+        "LineString",
+        {
+          "name": "Taxi negro y rojo; 5 y 10 a Colinas y Terrazas de la Presa",
+          "description": ""
+        },
+        540
+      ],
+      [
+        1,
+        "Point",
+        {
+          "name": "Taxis negro y rojo 5 y 10 - Colinas  y Terrazas de la Presa",
+          "description": ""
+        },
+        3
+      ]
+    ]
+  },
+  {
+    "id": "tj_tnr5l",
+    "name": "5 y 10 - Refugio / Laurel 2 por La Presa",
+    "features": [
+      [
+        0,
+        "LineString",
+        {
+          "name": "Laurel 2 a 5 y 10 por Presa",
+          "description": "Length: 26.1 km (16.22 mi)"
+        },
+        500
+      ],
+      [
+        1,
+        "LineString",
+        {
+          "name": "5 y 10 a Laurel 2 por la Presa",
+          "description": "Length: 24.79 km (15.4 mi)"
+        },
+        500
+      ]
+    ]
+  },
+  {
+    "id": "tj_tnrcd",
+    "name": "El Centro - Durango / 5 y 10",
+    "features": [
+      [
+        0,
+        "Point",
+        {
+          "name": "Base1",
+          "description": ""
+        },
+        2
+      ],
+      [
+        1,
+        "Point",
+        {
+          "name": "Base2",
+          "description": ""
+        },
+        2
+      ],
+      [
+        2,
+        "LineString",
+        {
+          "name": "Centro a 5 y 10 / Durango",
+          "description": "Length: 11.59 km (7.204 mi)"
+        },
+        500
+      ],
+      [
+        3,
+        "LineString",
+        {
+          "name": "5 y 10 / Durango a Centro",
+          "description": "Length: 10.05 km (6.247 mi)"
+        },
+        500
+      ]
+    ]
+  },
+  {
+    "id": "tj_trbcm",
+    "name": "El Centro - Murua",
+    "features": [
+      [
+        0,
+        "LineString",
+        {
+          "name": "Centro al Murua",
+          "description": ""
+        },
+        394
+      ],
+      [
+        1,
+        "Point",
+        {
+          "name": "32.532429046069566,-117.04014282564604",
+          "description": ""
+        },
+        3
+      ],
+      [
+        2,
+        "Point",
+        {
+          "name": "32.52566359540614,-116.91775860678469",
+          "description": ""
+        },
+        3
+      ]
+    ]
+  },
+  {
+    "id": "tj_tvbclv",
+    "name": "El Centro - Lomas Verdes",
+    "features": [
+      [
+        0,
+        "Point",
+        {
+          "name": "Base1",
+          "description": ""
+        },
+        2
+      ],
+      [
+        1,
+        "Point",
+        {
+          "name": "Base2",
+          "description": ""
+        },
+        2
+      ],
+      [
+        2,
+        "Point",
+        {
+          "name": "Base3",
+          "description": ""
+        },
+        2
+      ],
+      [
+        3,
+        "LineString",
+        {
+          "name": "Taxis verdes y blanco lomas verdes centro",
+          "description": "Length: 33.7 km (20.94 mi)"
+        },
+        272
+      ]
+    ]
+  },
+  {
+    "id": "tj_tvc5vs",
+    "name": "5 y 10 - Valle del Sol",
+    "features": [
+      [
+        0,
+        "Point",
+        {
+          "name": "Base1",
+          "description": ""
+        },
+        2
+      ],
+      [
+        1,
+        "LineString",
+        {
+          "name": "5 y 10 a Valle del Sol",
+          "description": "Length: 21.29 km (13.23 mi)"
+        },
+        500
+      ],
+      [
+        2,
+        "LineString",
+        {
+          "name": "Valle del Sol a 5 y 10",
+          "description": "Length: 20.93 km (13.01 mi)"
+        },
+        500
+      ]
+    ]
+  },
+  {
+    "id": "tj_tvccmo",
+    "name": "El Centro - La Morita",
+    "features": null
+  },
+  {
+    "id": "tj_tvccpr",
+    "name": "El Centro - Presidentes",
+    "features": [
+      [
+        0,
+        "LineString",
+        {
+          "name": "Centro - Presidentes",
+          "description": ""
+        },
+        107
+      ]
+    ]
+  },
+  {
+    "id": "tj_tvfb5r1",
+    "name": "5 y 10 - Rosarito",
+    "features": [
+      [
+        0,
+        "LineString",
+        {
+          "name": "5 y 10 Rosarito UABC Tec",
+          "description": "description: Length: 63.94 km (39.73 mi)<br>styleUrl: #track<br>stroke-opacity: 1<br>stroke: #ff0000<br>stroke-width: 3"
+        },
+        323
+      ],
+      [
+        1,
+        "Point",
+        {
+          "name": "Base 5 y 10",
+          "description": "description: <br>styleUrl: <br>stroke-opacity: <br>stroke: <br>stroke-width: "
+        },
+        3
+      ],
+      [
+        2,
+        "Point",
+        {
+          "name": "Base Rosarito",
+          "description": "description: <br>styleUrl: <br>stroke-opacity: <br>stroke: <br>stroke-width: "
+        },
+        3
+      ]
+    ]
+  }
+]

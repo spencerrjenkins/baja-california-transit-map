@@ -1,0 +1,1399 @@
+[
+  {
+    "page": 10,
+    "row": 0,
+    "bounds": [
+      351,
+      396
+    ],
+    "source_id": "ID.\nRUTA",
+    "operator": "EMPRESA.",
+    "name": "NOMBRE DE LA RUTA"
+  },
+  {
+    "page": 10,
+    "row": 1,
+    "bounds": [
+      396,
+      460
+    ],
+    "source_id": "| 1",
+    "operator": "TRANSPORTES DE BAJA CALIFORNIA \"J.\nMAGALLANES\",\nS. ADE C. V. AZUL Y BLANCO.",
+    "name": "Pérticos ~ Centro - Linea"
+  },
+  {
+    "page": 10,
+    "row": 2,
+    "bounds": [
+      460,
+      524
+    ],
+    "source_id": "| 2",
+    "operator": "TRANSPORTES DE BAJA CALIFORNIA \"J.\nMAGALLANES\",\nS. ADEC. V. AZUL Y BLANCO",
+    "name": "Villa - Centro ~ Zona Rio - 20 de Noviembre ~ Otay\nDirecto"
+  },
+  {
+    "page": 10,
+    "row": 3,
+    "bounds": [
+      524,
+      587
+    ],
+    "source_id": ">",
+    "operator": "TRANSPORTES DE BAJA CALIFORNIA \"J,\nMAGALLANES’,\n$. ADEC. V. AZUL Y BLANCO",
+    "name": "Flores Mag6n ~ Jardin - Centro - Linea Internacional"
+  },
+  {
+    "page": 10,
+    "row": 4,
+    "bounds": [
+      587,
+      651
+    ],
+    "source_id": "| 4",
+    "operator": "TRANSPORTES DE BAJA CALIFORNIA \"J.\nMAGALLANES’,\nS. ADE C. V. AZUL Y BLANCO",
+    "name": "Flores Magén ~ Michoacan ~ Herrera ~ Centro"
+  },
+  {
+    "page": 10,
+    "row": 5,
+    "bounds": [
+      651,
+      714
+    ],
+    "source_id": "os",
+    "operator": "TRANSPORTES DE BAJA CALIFORNIA \"J.\nMAGALLANES’,\nS. ADE C. V. AZUL Y BLANCO.",
+    "name": "Lazaro Cardenas - Centro"
+  },
+  {
+    "page": 10,
+    "row": 6,
+    "bounds": [
+      714,
+      778
+    ],
+    "source_id": "| 6",
+    "operator": "TRANSPORTES DE BAJA CALIFORNIA \"J.\nMAGALLANES\",\nS. ADE C. V. AZUL Y BLANCO.",
+    "name": "Alamos ~ Central Camionera — Buena Vista - Linea ~\nCentro ~ Playas de Tijuana ~ Correo"
+  },
+  {
+    "page": 10,
+    "row": 7,
+    "bounds": [
+      778,
+      842
+    ],
+    "source_id": "a",
+    "operator": "TRANSPORTES DE BAJA CALIFORNIA \"J,\nMAGALLANES\",\nS. ADE C. V. AZUL Y BLANCO",
+    "name": "Ramirez ~ Obrera ~ Periférico - Centro"
+  },
+  {
+    "page": 10,
+    "row": 8,
+    "bounds": [
+      842,
+      905
+    ],
+    "source_id": "",
+    "operator": "TRANSPORTES DE BAJA CALIFORNIA \",\nMAGALLANES\",\nS. ADE C. V. AZUL Y BLANCO.",
+    "name": "“Villa del Prado | - Hacienda las\nDelicias | y Il ~ Blvd. Corredor 2000 - Otay ~ Aeropuerto\n= Centro — Miramar’,"
+  },
+  {
+    "page": 10,
+    "row": 9,
+    "bounds": [
+      905,
+      969
+    ],
+    "source_id": "| 9",
+    "operator": "TRANSPORTES DE BAJA CALIFORNIA \"J.\nMAGALLANES\",\nS. ADE C. V. AZUL Y BLANCO",
+    "name": "Altos ~ Infonavit ~ Centro — Linea ~ Libertad parte baja\nCentro Urbano 70- 76"
+  },
+  {
+    "page": 10,
+    "row": 10,
+    "bounds": [
+      969,
+      1032
+    ],
+    "source_id": "oo",
+    "operator": "TRANSPORTES DE BAJA CALIFORNIA \",\nMAGALLANES\",\nSADE CV AZUL Y BLANCO",
+    "name": "Alamos - Central Camionera — Buena Vista - Linea —\nCentro Playas de Tijuana - Linea (2)"
+  },
+  {
+    "page": 10,
+    "row": 11,
+    "bounds": [
+      1032,
+      1096
+    ],
+    "source_id": "oa",
+    "operator": "TRANSPORTES DE BAJA CALIFORNIA \"J.\nMAGALLANES\",\nS. ADE C. V. AZUL Y BLANCO",
+    "name": "Cumbres ~ Vista Encantada ~ Centro"
+  },
+  {
+    "page": 10,
+    "row": 12,
+    "bounds": [
+      1096,
+      1160
+    ],
+    "source_id": "c",
+    "operator": "TRANSPORTES DE BAJA CALIFORNIA “J,\nMAGALLANES\",\nS. ADE C. V. AZUL Y BLANCO",
+    "name": "Cumbres ~ Frace. San Bernardo - Divina Providencia ~\nCentro"
+  },
+  {
+    "page": 10,
+    "row": 13,
+    "bounds": [
+      1160,
+      1223
+    ],
+    "source_id": "oo",
+    "operator": "TRANSPORTES DE BAJA CALIFORNIA \"Y,\nMAGALLANES\",\nS. ADE C. V. AZUL Y BLANCO.",
+    "name": "Nido ~ Rinconada 2 ~ Frontera"
+  },
+  {
+    "page": 10,
+    "row": 14,
+    "bounds": [
+      1223,
+      1286
+    ],
+    "source_id": "ox",
+    "operator": "TRANSPORTES DE BAJA CALIFORNIA \"V,\nMAGALLANES\",\nS. ADE C. V. AZUL Y BLANCO.",
+    "name": "“Nido de las Aguilas - Rinconada 2 - Aguilén-\nInsurgentes -10 de Mayo- Otay\""
+  },
+  {
+    "page": 10,
+    "row": 15,
+    "bounds": [
+      1286,
+      1350
+    ],
+    "source_id": "os",
+    "operator": "TRANSPORTES DE BAJA CALIFORNIA \"J,\nMAGALLANES\",\nS. ADE C. V. AZUL Y BLANCO.",
+    "name": "Milenio - Pedregal - Villa - Centro"
+  },
+  {
+    "page": 10,
+    "row": 16,
+    "bounds": [
+      1350,
+      1414
+    ],
+    "source_id": "ou",
+    "operator": "TRANSPORTES DE BAJA CALIFORNIA \",\nMAGALLANES’,\nS. ADE C. V. AZUL Y BLANCO",
+    "name": "Milenio - Michoacan —Centro"
+  },
+  {
+    "page": 10,
+    "row": 17,
+    "bounds": [
+      1414,
+      1477
+    ],
+    "source_id": "",
+    "operator": "TRANSPORTES DE BAJA CALIFORNIA \"Y,\nMAGALLANES\",\nS. ADE C. V. AZUL Y BLANCO.",
+    "name": "Milenio — Artesanal - Centro"
+  },
+  {
+    "page": 11,
+    "row": 0,
+    "bounds": [
+      350,
+      429
+    ],
+    "source_id": "“|",
+    "operator": "TRANSPORTES DE BAJA CALIFORNIA \"J\nMAGALLANES\",\nS. ADE C. V. AZUL Y BLANCO",
+    "name": "“Hacienda Las Delicias 1ra secc. -\nPalma Real ra Secc. - Ciudad Natura ra Sece. ~\nRefugio - Bivd. 2000 — Villa Fontana ~ Otay ~ Postal ~\nLinea Internacional - Centro”"
+  },
+  {
+    "page": 11,
+    "row": 1,
+    "bounds": [
+      429,
+      489
+    ],
+    "source_id": "",
+    "operator": "TRANSPORTE URBANO Y\nSUBURBANO DE TIJUANA S.A. AMARILLO Y PERLA,",
+    "name": "Linea ~ Centro - Franco - Sanchez Diaz\n- Pérticos de Santa Fe - Vista Bella ~ Quinta del Cedro"
+  },
+  {
+    "page": 11,
+    "row": 2,
+    "bounds": [
+      489,
+      546
+    ],
+    "source_id": "» |",
+    "operator": "TRANSPORTE URBANO Y\nSUBURBANO DE TIJUANA S.A. AMARILLO Y PERLA",
+    "name": "Col. Francisco Villa - Centro ~ Linea ~\nHospital General - Blvd. Benitez - Alba Roja - Durango"
+  },
+  {
+    "page": 11,
+    "row": 3,
+    "bounds": [
+      546,
+      586
+    ],
+    "source_id": "a |",
+    "operator": "TRANSPORTE URBANO Y |\nSUBURBANO DE TIJUANA S.A, AMARILLO Y PERLA.",
+    "name": "Centro — Cafién Johnson ~ Colonia Obrera tra. Secc. |"
+  },
+  {
+    "page": 11,
+    "row": 4,
+    "bounds": [
+      586,
+      642
+    ],
+    "source_id": "",
+    "operator": "‘TRANSPORTE URBANO Y\nSUBURBANO DE TIJUANA S.A. AMARILLO Y PERLA,",
+    "name": "Centro ~ Aguaje de la Tuna\n~Panamericano ~ Tecolote ~ Lomas de San Martin\nEjido Lazaro Cardenas"
+  },
+  {
+    "page": 11,
+    "row": 5,
+    "bounds": [
+      642,
+      689
+    ],
+    "source_id": "a |",
+    "operator": "TRANSPORTE URBANO Y\nSUBURBANO DE TIJUANA S.A. AMARILLO Y PERLA",
+    "name": "Centro - Tejamen - Las Cruces"
+  },
+  {
+    "page": 11,
+    "row": 6,
+    "bounds": [
+      689,
+      737
+    ],
+    "source_id": "a |",
+    "operator": "TRANSPORTE URBANO Y\nSUBURBANO DE TIJUANA S.A. AMARILLO Y PERLA",
+    "name": "Colonia Francisco. Villa ~ Guerrero ~ Centro ~ Linea |"
+  },
+  {
+    "page": 11,
+    "row": 7,
+    "bounds": [
+      737,
+      811
+    ],
+    "source_id": "«|",
+    "operator": "AUTOTRANSPORTES DE PASAJEROS URBANOS Y\n‘SUB URBANOS “CALFIA® DE TIJUANA S.A.",
+    "name": "5 Y 10 - Diaz Ordaz - Cafién del Sainz -\nColonia Urbi Villas de! Prado 1ra y 2da seccién —\nndustrial Otay - Ciudad Natura - Hacienda Las Delicias\nIll = Valle Bonito"
+  },
+  {
+    "page": 11,
+    "row": 8,
+    "bounds": [
+      811,
+      888
+    ],
+    "source_id": "|",
+    "operator": "AUTOTRANSPORTES DE\nPASAJEROS URBANOS Y SUB URBANOS “CALFIA\"\nDE TNUANA S.A.",
+    "name": "LA GLORIA - EL TECOLOTE - 1RA. SECC DEL\nMARIANO MATAMOROS."
+  },
+  {
+    "page": 11,
+    "row": 9,
+    "bounds": [
+      888,
+      952
+    ],
+    "source_id": "» |",
+    "operator": "AUTOTRANSPORTES DE\nPASAJEROS URBANOS Y SUB URBANOS “CALFIA\"\nDE TWUANA S.A.",
+    "name": "PANAMERICANO - 5 Y 10 - PRESIDENTES - OTAY\nZONA INDUSTRIAL"
+  },
+  {
+    "page": 11,
+    "row": 10,
+    "bounds": [
+      952,
+      1013
+    ],
+    "source_id": "",
+    "operator": "AUTOTRANSPORTES DE\nPASAJEROS URBANOS Y SUB URBANOS “CALFIA\"\nDE TIJUANA S.A.",
+    "name": "CIRCUITO FRACCIONAMIENTO AGUAJE DE LA\nTUNA - EJIDO LAZARO CARDENAS."
+  },
+  {
+    "page": 11,
+    "row": 11,
+    "bounds": [
+      1013,
+      1079
+    ],
+    "source_id": "=|",
+    "operator": "‘AUTOTRANSPORTES DE\nPASAJEROS URBANOS Y SUB URBANOS “CALFIA\"\nDE TIJUANA S.A.",
+    "name": "BLVD. DIAZ ORDAZ - EJIOO MATAMOROS - 5 Y 10\nCLINICA 27 - CLINICA 1 - VILLAS DEL SOL"
+  },
+  {
+    "page": 11,
+    "row": 12,
+    "bounds": [
+      1079,
+      1143
+    ],
+    "source_id": "* |",
+    "operator": "AUTOTRANSPORTES DE\nPASAJEROS URBANOS Y SUB URBANOS “CALFIA\"\nDE TIJUANA S.A.",
+    "name": "“Clinica 27-Clinica 1-E1 Florido-Mariano Matamoros-\nVillas Del Sol Frac. El Laurel | - Clinica 18°"
+  },
+  {
+    "page": 11,
+    "row": 13,
+    "bounds": [
+      1143,
+      1206
+    ],
+    "source_id": "» |",
+    "operator": "AUTOTRANSPORTES DE\nPASAJEROS URBANOS Y SUB URBANOS “CALFIA\"\nDE TNUANA S.A.",
+    "name": "ANTES MERCADO YEE - MEXICO LINDO - AHORA\nMEXICO LINDO - 5 Y 10"
+  },
+  {
+    "page": 11,
+    "row": 14,
+    "bounds": [
+      1206,
+      1333
+    ],
+    "source_id": "32\n38",
+    "operator": "AUTOTRANSPORTES DE.\nPASAJEROS URBANOS Y SUB URBANOS “CALFIA\"\nDE TIJUANA S.A\nAUTOTRANSPORTES DE\nPASAJEROS URBANOS Y SUB URBANOS “CALFIA\"\nDE TIJUANA S.A.",
+    "name": "ANTES 5 Y 10 COL. SANCHEZ TABOADA, AHORA\nRUTA8 DENOMINADA 5 Y 10- VALLE VERDA -\nPLANICE\nIRCUITO 5 Y 10 - REACOMODO - NINO ARTILLERO\n- SANCHEZ TABOADA"
+  },
+  {
+    "page": 11,
+    "row": 15,
+    "bounds": [
+      1333,
+      1397
+    ],
+    "source_id": "“ |",
+    "operator": "AUTOTRANSPORTES DE\nPASAJEROS URBANOS Y SUB URBANOS “CALFIA\"\nDE TNUANA S.A.",
+    "name": "REFORMA CLINICA 27 - EL AGUILA - EJIDO.\nFRANCISCO VILLA - TERRAZAS DEL VALLE - LA.\nMORITA."
+  },
+  {
+    "page": 11,
+    "row": 16,
+    "bounds": [
+      1397,
+      1459
+    ],
+    "source_id": "",
+    "operator": "AUTOTRANSPORTES DE\nPASAJEROS URBANOS Y SUB URBANOS “CALFIA\"\nDE TIJUANA S.A.",
+    "name": "5 Y 10 - CETYS - PATRIA NUEVA - LOMA BONITA\nOTAY ZONA INDUSTRIAL"
+  },
+  {
+    "page": 12,
+    "row": 0,
+    "bounds": [
+      350,
+      414
+    ],
+    "source_id": "",
+    "operator": "AUTOTRANSPORTES DE\nPASAJEROS URBANOS Y SUB URBANOS “CALFIA\"\nDE TUANA S.A.",
+    "name": "20 Noviembre - Olivos - Lomas —\nPalmas - Lanzadera Salvador Rosas Magallén - Villas\nDe Baja California — Colinas de la Presa"
+  },
+  {
+    "page": 12,
+    "row": 1,
+    "bounds": [
+      414,
+      528
+    ],
+    "source_id": "-",
+    "operator": "AUTOTRANSPORTES DE PASAJEROS URBANOS Y\n‘SUB URBANOS “CALFIA\" DE TIJUANA S.A",
+    "name": "ANTES DENOMINADA 5 Y 10 - COL. AZTECA,\nAHORA DENOMINADA RUTA 13 MARIANO.\nMATAMOROS - BUENOS AIRES - GATO BRONCO -\nOTAY ZONA INDUSTRIAL CON MODIFICACION Y\nAMPLIACION HACIA LA COL. MATAMOROS -\nBUENOS AIRES - OTAY ZONA INDUSTRIAL."
+  },
+  {
+    "page": 12,
+    "row": 2,
+    "bounds": [
+      528,
+      608
+    ],
+    "source_id": "-|",
+    "operator": "AUTOTRANSPORTES DE\nPASAJEROS URBANOS Y SUB URBANOS “CALFIA\"\nDE TIJUANA S.A.",
+    "name": "BLVD. DIAZ ORDAZ- ERMITA SUR - CANADA\nVERDE"
+  },
+  {
+    "page": 12,
+    "row": 3,
+    "bounds": [
+      608,
+      672
+    ],
+    "source_id": "» |",
+    "operator": "AUTOTRANSPORTES DE\nPASAJEROS URBANOS Y SUB URBANOS “CALFIA\"\nDE TIJUANA S.A.",
+    "name": "5 Y 10 - EMPERADORES"
+  },
+  {
+    "page": 12,
+    "row": 4,
+    "bounds": [
+      672,
+      732
+    ],
+    "source_id": "",
+    "operator": "AUTOTRANSPORTES DE\nPASAJEROS URBANOS Y SUB URBANOS “CALFIA’\nDE TIJUANA S.A.",
+    "name": "CENTRAL DE AUTOBUSES - 5 Y 10"
+  },
+  {
+    "page": 12,
+    "row": 5,
+    "bounds": [
+      732,
+      838
+    ],
+    "source_id": "a",
+    "operator": "AUTOTRANSPORTES DE PASAJEROS URBANOS Y\nSUB URBANOS “CALFIA” DE TWJUANA S.A.",
+    "name": "Playas de Tijuana-Bivd. La Joya -\n‘Cumbres Flores Magén- Lanzadera Salvador Rosas\nfagall6n - Murua Chilpancingo - Otay Zona Industrial ~\nTern Terén — Ruta Independencia- Terrazas Del Valle\n- Lomas Del Valle ~ Girasoles - Colonia 10 de Mayo ~\nInsurgentes."
+  },
+  {
+    "page": 12,
+    "row": 6,
+    "bounds": [
+      838,
+      902
+    ],
+    "source_id": "a |",
+    "operator": "AUTOTRANSPORTES DE PASAJEROS URBANOS Y\nSUB URBANOS “CALFIA” DE TIJUANA S.A.",
+    "name": "BRISAS LOMAS CONJUNTO RESIDENCIAL -\nCLINICA 27 - CLINICA1 DEL IMSS - AMPLIACION\nGUAYCURA - PORTICOS -BUENOS AIRES NORTE"
+  },
+  {
+    "page": 12,
+    "row": 7,
+    "bounds": [
+      902,
+      996
+    ],
+    "source_id": "7",
+    "operator": "AUTOTRANSPORTES DE\nPASAJEROS URBANOS Y SUB URBANOS “CALFIAT\nDE TNUANA S.A",
+    "name": "ANZADERAS SALVADOR ROSAS MAGALLON - LAS\nBRISAS - ZAPATA - REFORMA CALLE 34 SUR DIAZ\nORDAZ"
+  },
+  {
+    "page": 12,
+    "row": 8,
+    "bounds": [
+      996,
+      1073
+    ],
+    "source_id": "oa",
+    "operator": "PASAJEROS URBANOS Y SUB URBANOS “CALFIA®\nDE TNUANA S.A.",
+    "name": "VALAZQUEZ - CIRCUITO LAS BRISAS - CETYS -\nBUENOS AIRES - FLORIDO - MARIANO."
+  },
+  {
+    "page": 12,
+    "row": 9,
+    "bounds": [
+      1073,
+      1137
+    ],
+    "source_id": "",
+    "operator": "AUTOTRANSPORTES DE\nPASAJEROS URBANOS Y SUB URBANOS “CALFIA™\nDE TIJUANA S.A.",
+    "name": "Y 10 - LOMA DE OTAY- ZONA INDUSTRIAL OTAY -\nLA MORITA II - TERRAZAS"
+  },
+  {
+    "page": 12,
+    "row": 10,
+    "bounds": [
+      1137,
+      1200
+    ],
+    "source_id": "«|",
+    "operator": "AUTOTRANSPORTES DE\nPASAJEROS URBANOS Y SUB URBANOS “CALFIA\nDE TNUANA S.A.",
+    "name": "5 y 10 - Ejido Francisco Villa ~ Terrazas del Valle — El\nLaurel ~ EL Refugio ~ Bivd.\n‘Simén Bolivar - Blvd. Diaz Ordaz"
+  },
+  {
+    "page": 12,
+    "row": 11,
+    "bounds": [
+      1200,
+      1264
+    ],
+    "source_id": "",
+    "operator": "AUTOTRANSPORTES DE\nPASAJEROS URBANOS Y SUB URBANOS “CALFIA™\nDE TIJUANA S.A.",
+    "name": "5 10-CAPISTRANO |"
+  },
+  {
+    "page": 12,
+    "row": 12,
+    "bounds": [
+      1264,
+      1327
+    ],
+    "source_id": "",
+    "operator": "AUTOTRANSPORTES DE PASAJEROS URBANOS Y\n‘SUB URBANOS \"CALFIA\" DE TIJUANA S.A.",
+    "name": "“5 y 10 - Villa Fontana — Villa del Real\n- Ejido Matamoros — Aliplano ~ Ejido Francisco Villa -\nBlvd. Corredor 2000 - Laure! | -Clinica 18\","
+  },
+  {
+    "page": 12,
+    "row": 13,
+    "bounds": [
+      1327,
+      1390
+    ],
+    "source_id": "° |",
+    "operator": "AUTOTRANSPORTES DE\nPASAJEROS URBANOS Y SUB URBANOS “CALFIA™\nDE TIJUANA S.A.",
+    "name": "JARDINES DEL GUAYCURA - AMPLIACION PIPILA\n5TASECCION."
+  },
+  {
+    "page": 12,
+    "row": 14,
+    "bounds": [
+      1390,
+      1468
+    ],
+    "source_id": "ey",
+    "operator": "AUTOTRANSPORTES DE\nPASAJEROS URBANOS Y SUB URBANOS “CALFIA™\nDE TNUANA S.A",
+    "name": "5 Y 10- FRACCIONAMIENTO - EL LAGO - EJIDO\nMATAMOROS - PLANICIE,"
+  },
+  {
+    "page": 13,
+    "row": 0,
+    "bounds": [
+      351,
+      414
+    ],
+    "source_id": "",
+    "operator": "AUTOTRANSPORTES DE\nPASAJEROS URBANOS Y SUB URBANOS “CALFIA\"\nDE TIJUANA S.A.",
+    "name": "5 Y 10- COLONIA AZTECA |"
+  },
+  {
+    "page": 13,
+    "row": 1,
+    "bounds": [
+      414,
+      478
+    ],
+    "source_id": "a |",
+    "operator": "AUTOTRANSPORTES DE\nPASAJEROS URBANOS Y SUB URBANOS “CALFIA*\nDE TIJUANA S.A.",
+    "name": "VILLAS DE BAJA CALIFORNIA - OTAY |"
+  },
+  {
+    "page": 13,
+    "row": 2,
+    "bounds": [
+      478,
+      541
+    ],
+    "source_id": "",
+    "operator": "AUTOTRANSPORTES DE\nPASAJEROS URBANOS Y SUB URBANOS “CALFIA”\nDE TIJUANA S.A.",
+    "name": "5 Y 10 - JAUJA- LOMAS DE LA AMISTAD\n- INFONAVIT CACHANILLAS"
+  },
+  {
+    "page": 13,
+    "row": 3,
+    "bounds": [
+      541,
+      604
+    ],
+    "source_id": "«|",
+    "operator": "AUTOTRANSPORTES DE\nPASAJEROS URBANOS Y SUB URBANOS “CALFIA\"\nDE TNUANA S.A.",
+    "name": "PLANICIE - BUENOS AIRES - OTAY |"
+  },
+  {
+    "page": 13,
+    "row": 4,
+    "bounds": [
+      604,
+      668
+    ],
+    "source_id": "",
+    "operator": "AUTOTRANSPORTES DE\nPASAJEROS URBANOS Y SUB URBANOS “CALFIA”\nDE TIJUANA S.A.",
+    "name": "VILLA FONTANA - VILLA DEL REAL - BLVD. MANUEL\nJ CLOUTHIER - OTAY"
+  },
+  {
+    "page": 13,
+    "row": 5,
+    "bounds": [
+      668,
+      732
+    ],
+    "source_id": "",
+    "operator": "AUTOTRANSPORTES DE.\nPASAJEROS URBANOS Y SUB URBANOS “CALFIA\"\nDE TIJUANA S.A.",
+    "name": "GIGANTA LAS BRISAS - PIPILA |"
+  },
+  {
+    "page": 13,
+    "row": 6,
+    "bounds": [
+      732,
+      800
+    ],
+    "source_id": "» |",
+    "operator": "AUTOTRANSPORTES DE\nPASAJEROS URBANOS Y SUB URBANOS “CALFIA\"\nDE TIJUANA S.A.",
+    "name": "5 Y 10 - EL FLORIDO- MARIANO MATAMOROS, |"
+  },
+  {
+    "page": 13,
+    "row": 7,
+    "bounds": [
+      800,
+      864
+    ],
+    "source_id": ". |",
+    "operator": "AUTOTRANSPORTES DE.\nPASAJEROS URBANOS Y SUB URBANOS “CALFIA”\nDE TIJUANA S.A.",
+    "name": "GIGANTE 5 Y 10 - LAS TORRES - FLORIDO. |"
+  },
+  {
+    "page": 13,
+    "row": 8,
+    "bounds": [
+      864,
+      928
+    ],
+    "source_id": "» |",
+    "operator": "AUTOTRANSPORTES DE\nPASAJEROS URBANOS Y SUB URBANOS “CALFIA\"\nDE TWUANA S.A.",
+    "name": "TERRAZAS DEL VALLE - EJIDO FRANCISCO VILLA -\nBLVD M.J. CLOUTHIER - OTAY."
+  },
+  {
+    "page": 13,
+    "row": 9,
+    "bounds": [
+      928,
+      990
+    ],
+    "source_id": "°",
+    "operator": "AUTOTRANSPORTES DE\nPASAJEROS URBANOS Y SUB URBANOS “CALFIA\"\nDE TIJUANA S.A.",
+    "name": "LAZARO CARDENAS - EL TECOLOTE -\nSANCHEZ TABOADA - CLINICA 27 - GATO BRONCO\n= OTAY - ZONA INDUSTRIAL"
+  },
+  {
+    "page": 13,
+    "row": 10,
+    "bounds": [
+      990,
+      1055
+    ],
+    "source_id": "+}",
+    "operator": "AUTOTRANSPORTES DE\n-PASAJEROS URBANOS-Y-SUB-URB/\nDE TIJUANA S.A.",
+    "name": "DEL SEGURO SOCIAL"
+  },
+  {
+    "page": 13,
+    "row": 11,
+    "bounds": [
+      1055,
+      1119
+    ],
+    "source_id": "",
+    "operator": "AUTOTRANSPORTES DE\nPASAJEROS URBANOS Y SUB URBANOS “CALFIA\"\nDE TIJUANA S.A.",
+    "name": "RESIDENCIAL DEL BOSQUE - VILLAS DEL SOL -\nCLINICA 1 - FEDERICO BENITEZ"
+  },
+  {
+    "page": 13,
+    "row": 12,
+    "bounds": [
+      1119,
+      1208
+    ],
+    "source_id": "-|",
+    "operator": "AUTOTRANSPORTES DE PASAJEROS URBANOS Y\n‘SUB URBANOS “CALFIA\" DE TIJUANA S.A.",
+    "name": "Lanzadera Salvador Rosas Magallén-\n\nBlvd. Diaz Ordaz — Blvd. Casa Blanca — Blvd. Corredor\n000 — Laurel | - Ampliacién Frac. El Dorado - Terrazas\ndel Valle — Margaritas - Parajes del Valle - Tijuana\nProgreso"
+  },
+  {
+    "page": 13,
+    "row": 13,
+    "bounds": [
+      1208,
+      1279
+    ],
+    "source_id": "“",
+    "operator": "AUTOTRANSPORTES DE\nPASAJEROS URBANOS Y SUB URBANOS “CALFIA\"\nDE TNJUANA S.A.",
+    "name": "LANZADERAS SALVADOR ROSAS\nMAGALLON - FLORIDO 3RA Y 4TA SECC LA.\nMORITA I Y Il - EJIDO MACLOVIO ROJAS"
+  },
+  {
+    "page": 13,
+    "row": 14,
+    "bounds": [
+      1279,
+      1358
+    ],
+    "source_id": "|",
+    "operator": "AUTOTRANSPORTES URBANOS Y SUBURBANOS\n\"LIBRES DE TIJUANA\", BAJA CALIFORNIA S. A DE C.\nV. MICROBUSES BLANCOS.",
+    "name": "Quinta del Cedro - Francisco Zarco ~ Pérticos de San\n\nAntonio - La Remosa — Colinas de Agua Caliente - 5 y\n\n10 - Nueva Tijuana ~ Industrial Otay - Blvd. La Joya -\nPlayas de Tijuana"
+  },
+  {
+    "page": 13,
+    "row": 15,
+    "bounds": [
+      1358,
+      1467
+    ],
+    "source_id": "",
+    "operator": "AUTOTRANSPORTES URBANOS Y SUBURBANOS\n\"LIBRES DE TIJUANA\", BAJA CALIFORNIA S. A DE C.\nV. MICROBUSES BLANCOS.",
+    "name": "Cd. Natura 1a Sec-Hacienda las Delicias 1a, 2a, 3a\nSec-Los Valles (Ke Casas)- Palma Real 1a Sec-Villas\nde Prado 1a, 2a sec-\\Villa del Alamo-Villas de BC\nLomas de la Presa-Jardines de la Presa- Colinas de la\nPresa-Bivd Federico Benitez-Clinica 27-5 y 10"
+  },
+  {
+    "page": 14,
+    "row": 0,
+    "bounds": [
+      351,
+      425
+    ],
+    "source_id": "je",
+    "operator": "AUTOTRANSPORTES URBANOS Y SUBURBANOS\n\"LIBRES DE TIJUANA\", BAJA CALIFORNIA S. A DE C.\nV. MICROBUSES BLANCOS.",
+    "name": "Ampliacion Ejide Lazaro Cardenas - La\nGloria - Lagunitas - Panamericano - Fracc. Barcelona\n= Pacifico ~ 5 y 10 ~ Otay - Valle de las Palmas - Villas\n‘del Campo"
+  },
+  {
+    "page": 14,
+    "row": 1,
+    "bounds": [
+      425,
+      518
+    ],
+    "source_id": "",
+    "operator": "AUTOTRANSPORTES URBANOS Y SUBURBANOS\n“LIBRES DE TIJUANA\", BAJA CALIFORNIA S. A DE C.\nV. MICROBUSES BLANCOS.",
+    "name": "El Triunfo-Grupo Pacifico-5y10"
+  },
+  {
+    "page": 14,
+    "row": 2,
+    "bounds": [
+      518,
+      642
+    ],
+    "source_id": "69",
+    "operator": "AUTOTRANSPORTES URBANOS Y SUBURBANOS\n\"LIBRES DE TIJUANA\", BAJA CALIFORNIA S. A DE C.\nV. MICROBUSES BLANCOS.",
+    "name": "Villa de Alamo - Hacienda las Delicias 1ra y 2da\nseccién - Hacienda los Venados - Corredor 2000 - Otay"
+  },
+  {
+    "page": 14,
+    "row": 3,
+    "bounds": [
+      642,
+      718
+    ],
+    "source_id": "70",
+    "operator": "TRANSPORTES URBANOS Y SUB\nURBANOS \"CALAFIA\" DE BAJA CALIFORNIA S. A DE\nC. V. MICROBUSES ROJO BLANCO Y AMARILLO.",
+    "name": "Ruta 1 “Centro ~ Hidalgo — Obrera ~ Francisco Villa ~\nLoma Blanca”"
+  },
+  {
+    "page": 14,
+    "row": 4,
+    "bounds": [
+      718,
+      796
+    ],
+    "source_id": "n",
+    "operator": "TRANSPORTES URBANOS Y SUB\nURBANOS \"CALAFIA\" DE BAJA CALIFORNIA S. A DE\nC. V, MICROBUSES ROJO BLANCO Y AMARILLO.",
+    "name": "Ruta 2 “Anexa Cafién Yucatan\""
+  },
+  {
+    "page": 14,
+    "row": 5,
+    "bounds": [
+      796,
+      872
+    ],
+    "source_id": "n",
+    "operator": "TRANSPORTES URBANOS Y SUB\nURBANOS \"CALAFIA\" DE BAJA CALIFORNIA S. A DE\nC. V. MICROBUSES ROJO BLANCO Y AMARILLO.",
+    "name": "Ruta 3 “Centro-Morelos-México”"
+  },
+  {
+    "page": 14,
+    "row": 6,
+    "bounds": [
+      872,
+      950
+    ],
+    "source_id": "7",
+    "operator": "TRANSPORTES URBANOS Y SUB\nURBANOS \"CALAFIA\" DE BAJA CALIFORNIA S. A DE\nC. V. MICROBUSES ROJO BLANCO Y AMARILLO,",
+    "name": "Ruta 4 “Centro- Independencia”"
+  },
+  {
+    "page": 14,
+    "row": 7,
+    "bounds": [
+      950,
+      1029
+    ],
+    "source_id": "a",
+    "operator": "TRANSPORTES URBANOS Y SUB\nURBANOS \"CALAFIA\" DE BAJA CALIFORNIA S. A DE\nC. V. MICROBUSES ROJO BLANCO Y AMARILLO.",
+    "name": "Ruta 5 “Col. Obrera-Col. Guadalajara- Centro”"
+  },
+  {
+    "page": 14,
+    "row": 8,
+    "bounds": [
+      1029,
+      1104
+    ],
+    "source_id": "7",
+    "operator": "TRANSPORTES URBANOS Y SUB\nURBANOS \"CALAFIA\" DE BAJA CALIFORNIA S. A DE\nC. V. MICROBUSES ROJO BLANCO Y AMARILLO.",
+    "name": "Ruta 6 “Loma Blanca - Gloria - Libertad\","
+  },
+  {
+    "page": 14,
+    "row": 9,
+    "bounds": [
+      1104,
+      1181
+    ],
+    "source_id": "-",
+    "operator": "TRANSPORTES URBANOS Y SUB\nURBANOS \"CALAFIA\" DE BAJA CALIFORNIA S. A DE\nC. V. MICROBUSES ROJO BLANCO Y AMARILLO.",
+    "name": "Ruta 7 “Loma Blanca -Villa Residencial - Terrazas de\nSan Angef”"
+  },
+  {
+    "page": 14,
+    "row": 10,
+    "bounds": [
+      1181,
+      1220
+    ],
+    "source_id": "nm |",
+    "operator": "LINEA DE TRANSPORTE URBANO\nY SUB URBANO DE B. C. S. A \"VERDE Y CREMA\".",
+    "name": "5 Y 10-GUAYCURA"
+  },
+  {
+    "page": 14,
+    "row": 11,
+    "bounds": [
+      1220,
+      1298
+    ],
+    "source_id": "a",
+    "operator": "LINEA DE TRANSPORTE URBANO\nY SUB URBANO DE B. C. S. A\"VERDE Y CREMA’.",
+    "name": "5 Y 10 - CASAS BETA PARTE ALTA"
+  },
+  {
+    "page": 14,
+    "row": 12,
+    "bounds": [
+      1298,
+      1375
+    ],
+    "source_id": "-",
+    "operator": "LINEA DE TRANSPORTE URBANO\nY SUB URBANO DE B.C. S. A\"VERDE Y CREMA\".",
+    "name": "5Y 10- MORITA"
+  },
+  {
+    "page": 14,
+    "row": 13,
+    "bounds": [
+      1375,
+      1453
+    ],
+    "source_id": "",
+    "operator": "LINEA DE TRANSPORTE URBANO\nY SUB URBANO DE B. C. S. A\"VERDE Y CREMA’.",
+    "name": "5 Y 10- OTAY MODULOS"
+  },
+  {
+    "page": 15,
+    "row": 0,
+    "bounds": [
+      352,
+      400
+    ],
+    "source_id": "a |",
+    "operator": "LINEA DE TRANSPORTE URBANO:\nYY SUB URBANO DE B. C. S. A\"VERDE Y CREMA\".",
+    "name": "5 Y 10- TECNOLOGICO"
+  },
+  {
+    "page": 15,
+    "row": 1,
+    "bounds": [
+      400,
+      447
+    ],
+    "source_id": "a |",
+    "operator": "LINEA DE TRANSPORTE URBANO\nYY SUB URBANO DE B. C. S. A\"VERDE Y CREMA\".",
+    "name": "BRISAS- SANCHEZ TABOADA"
+  },
+  {
+    "page": 15,
+    "row": 2,
+    "bounds": [
+      447,
+      495
+    ],
+    "source_id": "» |",
+    "operator": "LINEA DE TRANSPORTE URBANO\nYY SUB URBANO DE B. C. S. A\"VERDE Y CREMA’.",
+    "name": "CENTRO - ALAMOS |"
+  },
+  {
+    "page": 15,
+    "row": 3,
+    "bounds": [
+      495,
+      542
+    ],
+    "source_id": "|",
+    "operator": "LINEA DE TRANSPORTE URBANO\nYY SUB URBANO DE B. C. S. A \"VERDE Y CREMA\".",
+    "name": "CENTRO CANADAS"
+  },
+  {
+    "page": 15,
+    "row": 4,
+    "bounds": [
+      542,
+      590
+    ],
+    "source_id": "os |",
+    "operator": "LINEA DE TRANSPORTE URBANO.\nYY SUB URBANO DE B.C. S. A \"VERDE Y CREMA\".",
+    "name": "CENTRO - CASAS BETA PARTE ALTA |"
+  },
+  {
+    "page": 15,
+    "row": 5,
+    "bounds": [
+      590,
+      645
+    ],
+    "source_id": "ha |",
+    "operator": "LINEA DE TRANSPORTE URBANO.\nY SUB URBANO DE B. C. S. A \"VERDE Y CREMA.",
+    "name": "5 Y 10 - CASAS BETA PARTE BAJA |"
+  },
+  {
+    "page": 15,
+    "row": 6,
+    "bounds": [
+      645,
+      693
+    ],
+    "source_id": "» |",
+    "operator": "LINEA DE TRANSPORTE URBANO\nYY SUB URBANO DE B.C. S. A \"VERDE Y CREMA\".",
+    "name": "“Sy 10 - Casas Geo Parte Alta ~ Lomas del Refugio\" |"
+  },
+  {
+    "page": 15,
+    "row": 7,
+    "bounds": [
+      693,
+      741
+    ],
+    "source_id": "",
+    "operator": "LINEA DE TRANSPORTE URBANO\nY SUB URBANO DE B. C. S. A \"VERDE Y CREMA’.",
+    "name": "5 Y 10 - CASAS GEO PARTE BAJA |"
+  },
+  {
+    "page": 15,
+    "row": 8,
+    "bounds": [
+      741,
+      789
+    ],
+    "source_id": "= |",
+    "operator": "LINEA DE TRANSPORTE URBANO\nY SUB URBANO DE B. C. S. A \"VERDE Y CREMA\".",
+    "name": "‘Centro — Pinos - Presa - Palma Real ~ Ciudad Natura\n- Otay\""
+  },
+  {
+    "page": 15,
+    "row": 9,
+    "bounds": [
+      789,
+      836
+    ],
+    "source_id": "0",
+    "operator": "LINEA DE TRANSPORTE URBANO:\nY SUB URBANO DE 8. C. S. A \"VERDE Y CREMA’.",
+    "name": "“Centro - Presidentes - El Pipila” |"
+  },
+  {
+    "page": 15,
+    "row": 10,
+    "bounds": [
+      836,
+      884
+    ],
+    "source_id": "a |",
+    "operator": "LINEA DE TRANSPORTE URBANO\nY SUB URBANO DE B.C. S. A \"VERDE Y CREMA\".",
+    "name": "CENTRO - VILLA FONTANA |"
+  },
+  {
+    "page": 15,
+    "row": 11,
+    "bounds": [
+      884,
+      932
+    ],
+    "source_id": "a2 |",
+    "operator": "LINEA DE TRANSPORTE URBANO\nY SUB URBANO DE B. C. S. A\"VERDE Y CREMA\".",
+    "name": "CENTRO - ZAPATA - REFORMA"
+  },
+  {
+    "page": 15,
+    "row": 12,
+    "bounds": [
+      932,
+      983
+    ],
+    "source_id": "= |",
+    "operator": "LINEA DE TRANSPORTE URBANO\nY SUB URBANO DE B. C. S. A\"VERDE Y CREMA\".",
+    "name": "CENTRO - OTAY UNIVERSIDAD"
+  },
+  {
+    "page": 15,
+    "row": 13,
+    "bounds": [
+      983,
+      1035
+    ],
+    "source_id": "io |",
+    "operator": "LINEA DE TRANSPORTE URBANO",
+    "name": "CENTRO - GUAYCURA"
+  },
+  {
+    "page": 15,
+    "row": 14,
+    "bounds": [
+      1035,
+      1088
+    ],
+    "source_id": "8",
+    "operator": "LINEA DE TRANSPORTE URBANO\nY SUB URBANO DE B.C. S. A \"VERDE Y CREMA\"",
+    "name": "“Centro ~ La Morita - Rojo Gomez\""
+  },
+  {
+    "page": 15,
+    "row": 15,
+    "bounds": [
+      1088,
+      1136
+    ],
+    "source_id": "as |",
+    "operator": "LINEA DE TRANSPORTE URBANO\nY SUB URBANO DE B.C. S. A \"VERDE Y CREMA’.",
+    "name": "CENTRO - MURUA - FABRICAS DE OTAY"
+  },
+  {
+    "page": 15,
+    "row": 16,
+    "bounds": [
+      1136,
+      1197
+    ],
+    "source_id": "",
+    "operator": "AUTOTRANSPORTES URBANOS Y SUB URBANOS\n\"TMWUANENSES\"\nS.A. DE C. V. BLANCO FRANJA AMARILLA Y AZUL.",
+    "name": "_omas de San Martin - Cuauhtémoc - Pacifico ~ 5 y 10 |"
+  },
+  {
+    "page": 15,
+    "row": 17,
+    "bounds": [
+      1197,
+      1260
+    ],
+    "source_id": "* |",
+    "operator": "AUTOTRANSPORTES URBANOS Y SUB URBANOS.\n“TUANENSES\"\nS.A. DE C. V. BLANCO FRANJA AMARILLA Y AZUL.",
+    "name": "Granjas Familiares La Esperanza - El Rubi~ 5 y 10 |"
+  },
+  {
+    "page": 15,
+    "row": 18,
+    "bounds": [
+      1260,
+      1328
+    ],
+    "source_id": "” |",
+    "operator": "AUTOTRANSPORTES URBANOS Y SUB URBANOS\n“TMWUANENSES\"\nS.A. DE C, V. BLANCO FRANJA AMARILLA Y AZUL.",
+    "name": "Obrera -5 y 10 |"
+  },
+  {
+    "page": 15,
+    "row": 19,
+    "bounds": [
+      1328,
+      1394
+    ],
+    "source_id": "w |",
+    "operator": "AUTOTRANSPORTES URBANOS Y SUB URBANOS\n\"TIUANENSES\"\nS.A. DE C. V. BLANCO FRANJA AMARILLA Y AZUL.",
+    "name": "Lomas de San Martin ~ Villa Urrutia ~ 3 de Octubre ~\nRanchito 3 de octubre - Clinica 27"
+  },
+  {
+    "page": 15,
+    "row": 20,
+    "bounds": [
+      1394,
+      1474
+    ],
+    "source_id": "101\nP",
+    "operator": "UNION DE TRANSPORTISTAS\nINDEPENOIENTES MARIANO MATAMOROS \"UNTIMA\"\nS.ADE\nC. V. CREMA FRANJA AZUL",
+    "name": "Villa Fontana ~ Altiplano - Otay ~ Linea ~ Centro |"
+  },
+  {
+    "page": 16,
+    "row": 0,
+    "bounds": [
+      351,
+      432
+    ],
+    "source_id": "| 102",
+    "operator": "TRANSPORTES URBANOS Y SUB URBANOS \"24 DE\nFEBRERO’ S.A. DE C.V. MICROBUSES NARANJA Y\nGRIS",
+    "name": "“Centro - Benitez - Blvd. Manuel J.\nClouthier — Blvd. Insurgentes - Parque Industrial El\nFlorido — El Refugio - Palmillas ~ Laureles ~ El Gandul\n- Villa Del Campo”"
+  },
+  {
+    "page": 16,
+    "row": 1,
+    "bounds": [
+      432,
+      509
+    ],
+    "source_id": "| 103",
+    "operator": "TRANSPORTES URBANOS Y SUB URBANOS \"24 DE\nFEBRERO’ S.A. DE C.V. MICROBUSES NARANJA Y\nGRIS",
+    "name": "“Centro - Zona Rio - Vias Rapidas Ote Y Pte - Blvd.\nInsurgentes - Parque Industrial El Florido - La Morita —\nTerrazas Del Valle - Lomas Del Valle - Villa Del Campo\n\n£1 Gandul”"
+  },
+  {
+    "page": 16,
+    "row": 2,
+    "bounds": [
+      509,
+      586
+    ],
+    "source_id": "108",
+    "operator": "SOCIEDAD DE TRANSPORTISTAS URBANOS \"SIGLO\nXXt\", S.A. DE C.\nV. AMARILLO FRANJA AZUL.",
+    "name": "Villa del Campo - Parajes del Valle - El\nNifio ~ Ejido Maclovio Rojas ~ La Morita\n~ El Pipila — Lomas de Matamoros (Bivd. Cucapah) -\nRuta Vicente Guerrero"
+  },
+  {
+    "page": 16,
+    "row": 3,
+    "bounds": [
+      586,
+      679
+    ],
+    "source_id": "105",
+    "operator": "AUTOTRANSPORTES URBANOS\nY SUBURBANOS \"CORREDOR TIJUANA 2000\" S.A\nDE C. V. COLOR BLANCO FRANJAS AMARILLO Y\nGUINDA",
+    "name": "PLAZA MUNDO DIVERTIDO-PLAZA CARRUSEL-\nBLVD. CASA BLANCA-VILLA FONTANA- VILLAS DEL\n‘SOL - EJIDO MATAMOROS ~ ALTIPLANO"
+  },
+  {
+    "page": 16,
+    "row": 4,
+    "bounds": [
+      679,
+      777
+    ],
+    "source_id": "106",
+    "operator": "AUTOTRANSPORTES URBANOS\nY SUBURBANOS \"CORREDOR TIJUANA 2000\" S. A\nDE C. V. COLOR BLANCO FRANJAS AMARILLO Y\nGUINDA",
+    "name": "RESIDENCIAL DEL BOSQUE-DE LAS AGUAS- BLVD.\nINSURGENTES- CARRUSEL-LANZADERA"
+  },
+  {
+    "page": 16,
+    "row": 5,
+    "bounds": [
+      777,
+      854
+    ],
+    "source_id": "107",
+    "operator": "AUTOTRANSPORTES URBANOS\nY SUBURBANOS \"CORREDOR TIJUANA 2000\" S.A\nDE C. V. COLOR BLANCO FRANJAS AMARILLO Y\nGUINDA",
+    "name": "LAUREL 1RA. SECC.- PASEOS DEL VERGEL - REAL\nDE SAN FRANCISCO 2DA. SECC -EJIDO VILLA -\nCARRUSEL"
+  },
+  {
+    "page": 16,
+    "row": 6,
+    "bounds": [
+      854,
+      946
+    ],
+    "source_id": "“",
+    "operator": "AUTO TRANSPORTES DE\nTWUANA, S.A. DE C.V.",
+    "name": "Valle de las Palmas - Fraccionamiento El Refugio"
+  },
+  {
+    "page": 16,
+    "row": 7,
+    "bounds": [
+      946,
+      1028
+    ],
+    "source_id": "”",
+    "operator": "Operadora ATT, S.A de C.V.",
+    "name": "Centro - Fraccionamiento E! Refugio"
+  },
+  {
+    "page": 16,
+    "row": 8,
+    "bounds": [
+      1028,
+      1100
+    ],
+    "source_id": "110 |",
+    "operator": "El Hongo Autotransportes Urbanos y suburbano S.A. de\nCN.",
+    "name": "Fraccionamiento Villa del Campo 1ra y\n2da. Seccion - Carretera Libre Tijuana a Tecate"
+  },
+  {
+    "page": 16,
+    "row": 9,
+    "bounds": [
+      1100,
+      1142
+    ],
+    "source_id": "",
+    "operator": "TRANSPORTE AMARILLO Y BLANCO",
+    "name": "LAZARO CARDENAS ~ CENTRO"
+  },
+  {
+    "page": 16,
+    "row": 10,
+    "bounds": [
+      1142,
+      1210
+    ],
+    "source_id": "a2 |",
+    "operator": "TRANSPORTE AMARILLO Y BLANCO",
+    "name": "FLORES MAGON ~- CENTRO"
+  },
+  {
+    "page": 16,
+    "row": 11,
+    "bounds": [
+      1210,
+      1286
+    ],
+    "source_id": "113 |",
+    "operator": "TRANSPORTE AMARILLO Y BLANCO",
+    "name": "OSUNA MILLAN ~ CENTRO"
+  },
+  {
+    "page": 16,
+    "row": 12,
+    "bounds": [
+      1286,
+      1347
+    ],
+    "source_id": "us |",
+    "operator": "TRANSPORTE AMARILLO Y BLANCO",
+    "name": "ROBERTO YAHUACA~ CENTRO"
+  },
+  {
+    "page": 16,
+    "row": 13,
+    "bounds": [
+      1347,
+      1400
+    ],
+    "source_id": "",
+    "operator": "TRANSPORTE AMARILLO Y BLANCO",
+    "name": "MILENIO ~ 5 Y 10- MUNDO DIVERTIDO"
+  },
+  {
+    "page": 16,
+    "row": 14,
+    "bounds": [
+      1400,
+      1451
+    ],
+    "source_id": "",
+    "operator": "TRANSPORTE AMARILLO Y BLANCO",
+    "name": "PLAYAS DE TIJUANA ~ CENTRO"
+  },
+  {
+    "page": 17,
+    "row": 0,
+    "bounds": [
+      351,
+      394
+    ],
+    "source_id": "",
+    "operator": "TRANSPORTE BLANCO FRANJA VERDE",
+    "name": "CANON DEL PATO - CENTRO"
+  },
+  {
+    "page": 17,
+    "row": 1,
+    "bounds": [
+      394,
+      442
+    ],
+    "source_id": "",
+    "operator": "| TRANSPORTE BLANCO FRANJA AMARILLA",
+    "name": "COLINAS DEL SOL - CENTRO"
+  },
+  {
+    "page": 17,
+    "row": 2,
+    "bounds": [
+      442,
+      479
+    ],
+    "source_id": "",
+    "operator": "TRANSPORTE BLANCO FRANJA AMARILLA",
+    "name": "COLINAS DEL SOL- BRISAS"
+  },
+  {
+    "page": 17,
+    "row": 3,
+    "bounds": [
+      479,
+      525
+    ],
+    "source_id": "",
+    "operator": "| TRANSPORTE BLANCO FRANJA AMARILLA",
+    "name": "COLONIA RAMIREZ ~ BRISAS"
+  },
+  {
+    "page": 17,
+    "row": 4,
+    "bounds": [
+      525,
+      572
+    ],
+    "source_id": "| a",
+    "operator": "TRANSPORTE BLANCO FRANJA AMARILLA",
+    "name": "GRANJAS FAMILIARES ~ CENTRO"
+  },
+  {
+    "page": 17,
+    "row": 5,
+    "bounds": [
+      572,
+      667
+    ],
+    "source_id": "122\n123",
+    "operator": "TRANSPORTE AZUL Y AMARILLO\nTRANSPORTE BLANCO FRANJA AMARILLA",
+    "name": "VALLE REDONDO ~ ESTACION MATALUCOS ~ 5 Y\n10\nEJIDO LAZARO CARDENAS ~ 5 Y 10"
+  },
+  {
+    "page": 17,
+    "row": 6,
+    "bounds": [
+      667,
+      712
+    ],
+    "source_id": "} 24",
+    "operator": "TRANSPORTE BLANCO FRANJA AMARILLA",
+    "name": "VISTA BELLA ~ CENTRO"
+  },
+  {
+    "page": 17,
+    "row": 7,
+    "bounds": [
+      712,
+      800
+    ],
+    "source_id": "125\n126",
+    "operator": "TRANSPORTE BLANCO FRANJA AMARILLA,\nTRANSPORTE BLANCO FRANJA AMARILLA",
+    "name": "STA DE CEOROS - CENTRO\nVILLAS TIJUANA 20A SECCION ~ CENTRO."
+  },
+  {
+    "page": 17,
+    "row": 8,
+    "bounds": [
+      800,
+      842
+    ],
+    "source_id": "",
+    "operator": "TRANSPORTE BLANCO FRANJA AMARILLA",
+    "name": "XICOTENCATLLEYVA 2 ~ CENTRO"
+  },
+  {
+    "page": 17,
+    "row": 9,
+    "bounds": [
+      842,
+      893
+    ],
+    "source_id": "8",
+    "operator": "TRANSPORTE BLANCO FRANJA AMARILLA",
+    "name": "COLONIA EL TRIUNFO ~ CENTRO"
+  },
+  {
+    "page": 17,
+    "row": 10,
+    "bounds": [
+      893,
+      936
+    ],
+    "source_id": "129",
+    "operator": "TRANSPORTE BLANCO FRANJA AMARILLA",
+    "name": "PLAYAS DE TIJUANA 2DA SECCION ~ 5 Y 10-\nMUNDO DIVERTIDO 7"
+  }
+]

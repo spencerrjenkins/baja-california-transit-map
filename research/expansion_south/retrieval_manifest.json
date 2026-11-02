@@ -1,0 +1,122 @@
+[
+  {
+    "url": "https://ruteamx.app/rutas/ruta-violeta",
+    "path": "/Users/spencerrjenkins/Documents/vibe-coded/baja-california-transit/research/expansion_south/cache/rutea_ruta-violeta.html",
+    "sha256": "0efc910aa29f74dac4753c9c28c0eef1bedb07c3ca0b366c1855341f2758625d",
+    "retrieved_at": "2026-11-01",
+    "route_id": "mg_route_ens_ruta_violeta",
+    "pattern_id": "mg_route_ens_ruta_violeta_catalog",
+    "coordinate_count": 38,
+    "stop_count": 13
+  },
+  {
+    "url": "https://ruteamx.app/rutas/amp-indeco",
+    "path": "/Users/spencerrjenkins/Documents/vibe-coded/baja-california-transit/research/expansion_south/cache/rutea_amp-indeco.html",
+    "sha256": "d45e15b5bb9ae213f2119dece7c2121da37a1de25301ddcd2c97d397d7f4619d",
+    "retrieved_at": "2026-11-01",
+    "route_id": "mg_route_ens_amp_indeco",
+    "pattern_id": "mg_route_ens_amp_indeco_catalog",
+    "coordinate_count": 181,
+    "stop_count": 57
+  },
+  {
+    "url": "https://ruteamx.app/rutas/popular-juarez",
+    "path": "/Users/spencerrjenkins/Documents/vibe-coded/baja-california-transit/research/expansion_south/cache/rutea_popular-juarez.html",
+    "sha256": "0ef3dee0ebd7fae6b082522719f279996cf05a1c03048ee541d4466fae39f7b0",
+    "retrieved_at": "2026-11-01",
+    "route_id": "mg_route_ens_popular_juarez",
+    "pattern_id": "mg_route_ens_popular_juarez_catalog",
+    "coordinate_count": 544,
+    "stop_count": 42
+  },
+  {
+    "url": "https://ruteamx.app/rutas/6to-ayuntamiento",
+    "path": "/Users/spencerrjenkins/Documents/vibe-coded/baja-california-transit/research/expansion_south/cache/rutea_6to-ayuntamiento.html",
+    "sha256": "6fc06c5ba08d5ef0bddddbc91478cae2b98c8e5cb050a7a026cf04afdd6bcac0",
+    "retrieved_at": "2026-11-01",
+    "route_id": "mg_route_ens_6to_ayuntamiento",
+    "pattern_id": "mg_route_ens_6to_ayuntamiento_catalog",
+    "coordinate_count": 188,
+    "stop_count": 36
+  },
+  {
+    "url": "https://ruteamx.app/rutas/chapultepec",
+    "path": "/Users/spencerrjenkins/Documents/vibe-coded/baja-california-transit/research/expansion_south/cache/rutea_chapultepec.html",
+    "sha256": "56d8334911bc88ca764fcbc56936f82e616fbef708ca09465307db481124f99b",
+    "retrieved_at": "2026-11-01",
+    "route_id": "mg_route_ens_chapultepec",
+    "pattern_id": "mg_route_ens_chapultepec_catalog",
+    "coordinate_count": 131,
+    "stop_count": 46
+  },
+  {
+    "url": "https://ruteamx.app/rutas/aguilas-89",
+    "path": "/Users/spencerrjenkins/Documents/vibe-coded/baja-california-transit/research/expansion_south/cache/rutea_aguilas-89.html",
+    "sha256": "2df8e7b0f2a632fe3d2f434ce3251c0b78157e93f54d762c8f83ad834f74f6ff",
+    "retrieved_at": "2026-11-01",
+    "route_id": "mg_route_ens_aguilas_89",
+    "pattern_id": "mg_route_ens_aguilas_89_catalog",
+    "coordinate_count": 171,
+    "stop_count": 52
+  },
+  {
+    "url": "https://ruteamx.app/rutas/villas-4",
+    "path": "/Users/spencerrjenkins/Documents/vibe-coded/baja-california-transit/research/expansion_south/cache/rutea_villas-4.html",
+    "sha256": "b3f397af29863bde63f58f4cb61c96a2f886e02a8c644910fc7d67fdb321a277",
+    "retrieved_at": "2026-11-01",
+    "route_id": "mg_route_ens_villas_4",
+    "pattern_id": "mg_route_ens_villas_4_catalog",
+    "coordinate_count": 485,
+    "stop_count": 105
+  },
+  {
+    "url": "https://ruteamx.app/rutas/ensenada-sauzal",
+    "path": "/Users/spencerrjenkins/Documents/vibe-coded/baja-california-transit/research/expansion_south/cache/rutea_ensenada-sauzal.html",
+    "sha256": "5f810b5ef6635f0aa906892812ed4bef3f1de560437852a7d9551bfab332fbed",
+    "retrieved_at": "2026-11-01",
+    "route_id": "mg_route_ens_ensenada_sauzal",
+    "pattern_id": "mg_route_ens_ensenada_sauzal_catalog",
+    "coordinate_count": 290,
+    "stop_count": 44
+  },
+  {
+    "url": "https://ruteamx.app/rutas/buena-vista-ensenada",
+    "path": "/Users/spencerrjenkins/Documents/vibe-coded/baja-california-transit/research/expansion_south/cache/rutea_buena-vista-ensenada.html",
+    "sha256": "997567ade147c133bab15dc0ba757dc614848c6ee2d99ce1e1844578c2965ddd",
+    "retrieved_at": "2026-11-01",
+    "route_id": "mg_route_ens_buena_vista_ensenada",
+    "pattern_id": "mg_route_ens_buena_vista_ensenada_catalog",
+    "coordinate_count": 955,
+    "stop_count": 130
+  },
+  {
+    "url": "https://ruteamx.app/rutas/flores-paraiso",
+    "path": "/Users/spencerrjenkins/Documents/vibe-coded/baja-california-transit/research/expansion_south/cache/rutea_flores-paraiso.html",
+    "sha256": "f7b377478a334a424369dd0ed69db44ee13b5056359fe0e447d8c89c79bc86a5",
+    "retrieved_at": "2026-11-01",
+    "route_id": "mg_route_ens_flores_paraiso",
+    "pattern_id": "mg_route_ens_flores_paraiso_catalog",
+    "coordinate_count": 540,
+    "stop_count": 63
+  },
+  {
+    "url": "https://ruteamx.app/rutas/ensenada-san-miguel",
+    "path": "/Users/spencerrjenkins/Documents/vibe-coded/baja-california-transit/research/expansion_south/cache/rutea_ensenada-san-miguel.html",
+    "sha256": "906e59d540e789c46b498cec2b7e3b760b73673dd3a7579885b32560997ffa0d",
+    "retrieved_at": "2026-11-01",
+    "route_id": "mg_route_ens_ensenada_san_miguel",
+    "pattern_id": "mg_route_ens_ensenada_san_miguel_catalog",
+    "coordinate_count": 543,
+    "stop_count": 51
+  },
+  {
+    "url": "https://ruteamx.app/rutas/ensenada-buena-vista",
+    "path": "/Users/spencerrjenkins/Documents/vibe-coded/baja-california-transit/research/expansion_south/cache/rutea_ensenada-buena-vista.html",
+    "sha256": "1821d32331dd86461875af79d2b89db5678446a5a6521505cc96e1581937a3c4",
+    "retrieved_at": "2026-11-01",
+    "route_id": "mg_route_ens_ensenada_buena_vista",
+    "pattern_id": "mg_route_ens_ensenada_buena_vista_catalog",
+    "coordinate_count": 917,
+    "stop_count": 133
+  }
+]

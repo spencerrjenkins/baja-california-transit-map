@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title></title>
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+
+<body>
+    <script type="text/javascript">
+        let estado = 'BC';
+    let origenes = [{"id":"MXL","estado":"BC","value":"Mexicali B.c."},{"id":"SPC","estado":"BC","value":"Mexicali Plaza Cibeles"},{"id":"TIJ","estado":"BC","value":"Tijuana B.c."}];
+    console.log({
+        estado
+    });
+
+    var origenesSeleccionados = [];
+    var destinosSeleccionados = [];
+    var origenesFiltrados = origenes.filter(function(origen) {
+        return origen.estado === estado;
+    });
+
+    var estadoOrigen = 'BC'; // Estado de origen que se desea consultar
+
+
+    // Agregar la lista de destinos al cuerpo del  HTML
+    document.body.appendChild(div);
+
+    function cargaOrigenes() {
+        fetch("https://tap.com.mx/appTap5/origenes.json")
+            .then(response => {
+                return response.json();
+            })
+            .then(jsondata => {
+                mostrarOrigenes(jsondata);
+            });
+    }
+
+    function mostrarOrigenes() {
+        var estadosList = document.getElementById('estadosList');
+        estadosList.innerHTML = '';
+
+        for (var i = 0; i < origenesFiltrados.length; i++) {
+            var button = document.createElement('li');
+            button.textContent = origenesFiltrados[i].value;
+            button.className =
+                'bg-[#003368] text-white hover:bg-gray-600 hover:text-black text-white font-bold py-2 px-4 mr-2 w-11/12';
+            //button.setAttribute('onclick', 'mostrarDestinos("' + origenesFiltrados[i].estado + '")');
+            var li = document.createElement('li');
+            li.appendChild(button);
+            estadosList.appendChild(li);
+        }
+    }
+
+    mostrarOrigenes(jsondata);
+
+    var destinosSeleccionados = [];
+    // Variable para almacenar los destinos seleccionados
+    function cargaDestinos(origenId) {
+        fetch("https://tap.com.mx/appTap5/destinos3aa/" + origenId + ".json")
+            .then(response => {
+                return response.json();
+            })
+            .then(jsondata => {
+                mostrarDestinos(jsondata);
+            });
+    }
+
+    function actualizarDestinos(estadoOrigen) {
+        var destinosList = document.getElementById('destinosList');
+        destinosList.innerHTML = '';
+
+        for (var i = 0; i < origenes.length; i++) {
+            if (origenes[i].estado === estadoOrigen) {
+                var destino = origenes[i];
+                var button = document.createElement('li');
+                button.textContent = destino.value;
+                button.className = 'bg-[#003368] text-white p-2 mb-2 w-32';
+                destinosList.appendChild(button);
+                button.onclick = (function(destino) {
+                    return function() {
+                        cargaDestinos(destino.id);
+                        origenesSeleccionados.push(destino);
+                        console.log("Origen seleccionado:", destino);
+                        console.log("Origenes seleccionados:", origenesSeleccionados);
+                    };
+                })(destino);
+            }
+        }
+    }
+
+    // Función para mostrar los destinos al hacer clic en el botón de origen
+    function actualizarDestinos(estadoOrigen) {
+        var destinosList = document.getElementById('destinosList');
+        destinosList.innerHTML = '';
+
+        for (var i = 0; i < origenes.length; i++) {
+            if (origenes[i].estado === estadoOrigen) {
+                var destino = origenes[i];
+                var button = document.createElement('li');
+                button.textContent = destino.value;
+                button.className = 'bg-[#003368] text-white p-2 mb-2 w-32 cursor-pointer';
+                destinosList.appendChild(button);
+                button.onclick = (function(destino) {
+                    return function() {
+                        cargaDestinos(destino.id);
+                        origenesSeleccionados.push(destino);
+                        console.log("Origen seleccionado:", destino);
+                        console.log("Origenes seleccionados:", origenesSeleccionados);
+                        mostrarDestinos(estadoOrigen);
+                    };
+                })(destino);
+            }
+        }
+    }
+
+    function mostrarDestinos(destinos) {
+        var destinosList = document.getElementById('destinosList');
+        destinosList.innerHTML = '';
+
+        for (var i = 0; i < destinos.length; i++) {
+            var li = document.createElement('li');
+            li.textContent = destinos[i].value;
+            li.className =
+                'bg-gray-500 text-white hover:bg-[#003368] p-2 mb-2 w-32';
+            destinosList.appendChild(li);
+        }
+    }
+    if (origenesSeleccionados.length > 0) {
+        cargaDestinos(origenesSeleccionados[0].id);
+    }
+    </script>
+    <div class="flex flex-wrap w-full justify-between">
+        <div class="container ml-6 sm:ml-96 sm:mx-auto py-8 w-2/12">
+            <h2 class="text-xl font-bold mb-4">Orígenes</h2>
+                        <ol class="list-none pl-0 sm:w-full w-32">
+                                <li>
+                    <button class="bg-gray-500 text-white hover:bg-[#003368]  p-2 mb-2 w-full"
+                        onclick="cargaDestinos('MXL')">
+                        Mexicali B.c.                    </button>
+                </li>
+                                <li>
+                    <button class="bg-gray-500 text-white hover:bg-[#003368]  p-2 mb-2 w-full"
+                        onclick="cargaDestinos('SPC')">
+                        Mexicali Plaza Cibeles                    </button>
+                </li>
+                                <li>
+                    <button class="bg-gray-500 text-white hover:bg-[#003368]  p-2 mb-2 w-full"
+                        onclick="cargaDestinos('TIJ')">
+                        Tijuana B.c.                    </button>
+                </li>
+                            </ol>
+                    </div>
+        <div class="container mx-auto py-8 w-2/12">
+            <h2 class="text-xl font-bold mb-4">Destinos</h2>
+            <div id="destinosList" class="list-none cursor-pointer"></div>
+        </div>
+    </div>
+</body>
+
+</html>

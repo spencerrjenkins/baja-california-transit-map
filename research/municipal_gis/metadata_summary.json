@@ -1,0 +1,82 @@
+[
+  {
+    "layer": "transporte_25",
+    "url": "https://www.mexicali.gob.mx/sitioimip/geovisor/catalogue/csw?outputschema=http%3A%2F%2Fwww.isotc211.org%2F2005%2Fgmd&service=CSW&request=GetRecordById&version=2.0.2&elementsetname=full&id=0a5a7ece-a45d-11f0-beef-000c296e41f1",
+    "publication_date_and_type": [
+      "2025-10-08T10:39:00Z publication"
+    ],
+    "rights": [
+      "Not Specified: The original author did not specify a license."
+    ]
+  },
+  {
+    "layer": "mxli_rutas_taxi",
+    "url": "https://www.mexicali.gob.mx/sitioimip/geovisor/catalogue/csw?outputschema=http%3A%2F%2Fwww.isotc211.org%2F2005%2Fgmd&service=CSW&request=GetRecordById&version=2.0.2&elementsetname=full&id=4a330bea-14b8-11f0-86c8-000c296e41f1",
+    "publication_date_and_type": [
+      "2025-04-08T15:30:00Z publication"
+    ],
+    "rights": [
+      "Not Specified: The original author did not specify a license."
+    ]
+  },
+  {
+    "layer": "rutas_taxi26",
+    "url": "https://www.mexicali.gob.mx/sitioimip/geovisor/catalogue/csw?outputschema=http%3A%2F%2Fwww.isotc211.org%2F2005%2Fgmd&service=CSW&request=GetRecordById&version=2.0.2&elementsetname=full&id=c2af8646-06e5-11f1-93ec-000c296e41f1",
+    "publication_date_and_type": [
+      "2026-02-10T19:05:00Z publication"
+    ],
+    "rights": [
+      "Not Specified: The original author did not specify a license."
+    ]
+  },
+  {
+    "layer": "rutas_trans_pub_urb_oct25",
+    "url": "https://www.mexicali.gob.mx/sitioimip/geovisor/catalogue/csw?outputschema=http%3A%2F%2Fwww.isotc211.org%2F2005%2Fgmd&service=CSW&request=GetRecordById&version=2.0.2&elementsetname=full&id=813ccbb4-a098-11f0-beef-000c296e41f1",
+    "publication_date_and_type": [
+      "2025-10-03T15:35:00Z publication"
+    ],
+    "rights": [
+      "Not Specified: The original author did not specify a license."
+    ]
+  },
+  {
+    "layer": "rutas_masivo26",
+    "url": "https://www.mexicali.gob.mx/sitioimip/geovisor/catalogue/csw?outputschema=http%3A%2F%2Fwww.isotc211.org%2F2005%2Fgmd&service=CSW&request=GetRecordById&version=2.0.2&elementsetname=full&id=84468774-06e5-11f1-93ec-000c296e41f1",
+    "publication_date_and_type": [
+      "2026-02-10T19:03:00Z publication"
+    ],
+    "rights": [
+      "Not Specified: The original author did not specify a license."
+    ]
+  },
+  {
+    "layer": "mxli_rutas_suburbanas",
+    "url": "https://www.mexicali.gob.mx/sitioimip/geovisor/catalogue/csw?outputschema=http%3A%2F%2Fwww.isotc211.org%2F2005%2Fgmd&service=CSW&request=GetRecordById&version=2.0.2&elementsetname=full&id=cf222bf8-14d4-11f0-86c8-000c296e41f1",
+    "publication_date_and_type": [
+      "2025-04-08T18:54:00Z publication"
+    ],
+    "rights": [
+      "Not Specified: The original author did not specify a license."
+    ]
+  },
+  {
+    "layer": "ruta_tsu_vallemxl22",
+    "url": "https://www.mexicali.gob.mx/sitioimip/geovisor/catalogue/csw?outputschema=http%3A%2F%2Fwww.isotc211.org%2F2005%2Fgmd&service=CSW&request=GetRecordById&version=2.0.2&elementsetname=full&id=90907d2e-384d-11ed-9efd-000c296e41f1",
+    "publication_date_and_type": [
+      "2022-09-19T14:02:00Z publication"
+    ],
+    "rights": [
+      "Not Specified: The original author did not specify a license."
+    ]
+  },
+  {
+    "layer": "rutas_suburbanas26",
+    "url": "https://www.mexicali.gob.mx/sitioimip/geovisor/catalogue/csw?outputschema=http%3A%2F%2Fwww.isotc211.org%2F2005%2Fgmd&service=CSW&request=GetRecordById&version=2.0.2&elementsetname=full&id=aaa39b0a-06e5-11f1-93ec-000c296e41f1",
+    "publication_date_and_type": [
+      "2026-02-10T19:04:00Z publication"
+    ],
+    "rights": [
+      "Not Specified: The original author did not specify a license."
+    ]
+  }
+]

@@ -1,0 +1,1392 @@
+{
+  "Limousines": {
+    "LA": [
+      {
+        "location": "CROSS BORDER XPRESS",
+        "address": "2745 OTAY PACIFIC DRIVE SAN DIEGO, CA 92154",
+        "price": 0,
+        "nbSchedule": "-",
+        "sbSchedule": "-",
+        "nbTime": "0:30, 2:00, 3:30, 8:30, 9:30, 10:30, 11:30, 12:30, 13:30, 15:30, 17:30, 18:30, 20:30, 22:30",
+        "sbTime": "3:00, 4:45, 8:50, 11:20, 13:45, 16:30, 17:15, 19:40, 19:40, 20:25, 21:00, 22:00, 0:50, 2:50"
+      },
+      {
+        "location": "STOP 1 (Santa Ana)",
+        "address": "1000 E Santa Ana Blvd. CA 92701",
+        "price": 38,
+        "nbSchedule": "CBX - LA",
+        "sbSchedule": "LA - CBX",
+        "nbTime": "2:45, 4:00, 10:45, 12:00, 13:40, 15:45, 17:55, 19:45, 22:10, 0:05",
+        "sbTime": "6:25, 9:30, 11:50, 14:00, 14:45, 17:25, 18:35, 20:15, 23:15, 1:15"
+      },
+      {
+        "location": "STOP 2 (Anaheim)",
+        "address": "2626 E Katella Ave, Anaheim, CA 92806",
+        "price": 38,
+        "nbSchedule": "CBX - LA",
+        "sbSchedule": "LA - CBX",
+        "nbTime": "3:15, 4:10, 5:15, 11:00, 12:15, 12:30, 13:50, 16:15, 18:15, 20:00, 20:20, 22:30, 0:20",
+        "sbTime": "2:45, 6:10, 9:15, 11:25, 13:45, 14:30, 17:05, 18:20, 19:00, 20:00, 23:00, 1:00"
+      },
+      {
+        "location": "STOP 3 (Huntignton Park)",
+        "address": "2470 E Florence Ave, Huntington Park, CA 90255",
+        "price": 38,
+        "nbSchedule": "CBX - LA",
+        "sbSchedule": "LA - CBX",
+        "nbTime": "4:00, 11:45, 12:50, 14:45, 16:50, 19:05, 20:40, 21:15, 23:15, 1:00",
+        "sbTime": "2:15, 5:25, 8:30, 10:40, 13:00, 14:00, 16:05, 19:00, 21:50, 23:50"
+      },
+      {
+        "location": "STOP 4 (East LA)",
+        "address": "4287 E Olympic Blvd, Los Angeles, CA 90023",
+        "price": 38,
+        "nbSchedule": "CBX - LA",
+        "sbSchedule": "LA - CBX",
+        "nbTime": "4:40, 5:45, 13:15, 15:15",
+        "sbTime": "0:45, 16:30, 17:30, 18:50"
+      },
+      {
+        "location": "STOP 5 (Los Angeles)",
+        "address": "260 E 6th St, Los Angeles, CA 90014",
+        "price": 38,
+        "nbSchedule": "CBX - LA",
+        "sbSchedule": "LA - CBX",
+        "nbTime": "4:30, 5:00, 6:30, 12:00, 13:15, 14:15, 15:25, 16:10, 17:20, 19:35, 21:15, 21:30, 23:45, 1:25",
+        "sbTime": "0:15, 1:45, 5:00, 8:00, 10:00, 12:30, 13:30, 15:45, 15:45, 16:45, 18:10, 18:30, 21:30, 23:30"
+      }
+    ],
+    "Las Vegas": [
+      {
+        "location": "CROSS BORDER XPRESS",
+        "address": "2745 OTAY PACIFIC DRIVE SAN DIEGO, CA 92154",
+        "price": 0,
+        "nbSchedule": "-",
+        "sbSchedule": "-",
+        "nbTime": "10:45",
+        "sbTime": "20:40"
+      },
+      {
+        "location": "STOP  1 (Escondido)",
+        "address": "796 W Valley PKWY, Econdido CA",
+        "price": 47,
+        "nbSchedule": "CBX - LA - LAS",
+        "sbSchedule": "LAS - LA - CBX",
+        "nbTime": "11:45",
+        "sbTime": "19:30"
+      },
+      {
+        "location": "STOP 2 (Temecula)",
+        "address": "28266 Old Town Front St Temecula CA 92590",
+        "price": 47,
+        "nbSchedule": "CBX - LA - LAS",
+        "sbSchedule": "LAS - LA - CBX",
+        "nbTime": "12:15",
+        "sbTime": "19:00"
+      },
+      {
+        "location": "STOP 3 (Perris)",
+        "address": "511 E 4th St, Perris CA 92570",
+        "price": 47,
+        "nbSchedule": "CBX - LA - LAS",
+        "sbSchedule": "LAS - LA - CBX",
+        "nbTime": "12:45",
+        "sbTime": "18:30"
+      },
+      {
+        "location": "STOP 4 (Moreno Valley)",
+        "address": "2624 E Alessandro Blvd, Moreno Valley CA 92508",
+        "price": 47,
+        "nbSchedule": "CBX - LA - LAS",
+        "sbSchedule": "LAS - LA - CBX",
+        "nbTime": "13:00",
+        "sbTime": "18:15"
+      },
+      {
+        "location": "STOP 5 (Riverside)",
+        "address": "3956 University Ave Riverside CA 91501",
+        "price": 47,
+        "nbSchedule": "CBX - LA - LAS",
+        "sbSchedule": "LAS - LA - CBX",
+        "nbTime": "13:15",
+        "sbTime": "18:00"
+      },
+      {
+        "location": "STOP 6 (Fontana)",
+        "address": "16803 Valley Blvd, Fontana, CA 92335",
+        "price": 47,
+        "nbSchedule": "CBX - LA - LAS",
+        "sbSchedule": "LAS - LA - CBX",
+        "nbTime": "13:30",
+        "sbTime": "17:30"
+      },
+      {
+        "location": "STOP 8 (San Bernardino)",
+        "address": "620 W Mill St Suite A, San Bernardino, CA 92410",
+        "price": 47,
+        "nbSchedule": "CBX - LA - LAS",
+        "sbSchedule": "LAS - LA - CBX",
+        "nbTime": "14:15",
+        "sbTime": "17:10"
+      },
+      {
+        "location": "STOP 9 (Victorville)",
+        "address": "14717 Bear Valley Rd, Hesperia, CA 92345",
+        "price": 76,
+        "nbSchedule": "CBX - LA - LAS",
+        "sbSchedule": "LAS - LA - CBX",
+        "nbTime": "14:40",
+        "sbTime": "16:15"
+      },
+      {
+        "location": "STOP 10 (Barstow)",
+        "address": "2856 Lendwood Rd, Barstow, CA 92311",
+        "price": 76,
+        "nbSchedule": "CBX - LA - LAS",
+        "sbSchedule": "LAS - LA - CBX",
+        "nbTime": "15:05",
+        "sbTime": "15:45"
+      },
+      {
+        "location": "STOP 11 (Las Vegas)",
+        "address": "1718 S Industrial Rd, Las Vegas, NV 89102",
+        "price": 0,
+        "nbSchedule": "CBX - LA - LAS",
+        "sbSchedule": "LAS - LA - CBX",
+        "nbTime": "18:30",
+        "sbTime": "13:00"
+      }
+    ],
+    "El Paso": [
+      {
+        "location": "CROSS BORDER XPRESS",
+        "address": "2745 OTAY PACIFIC DRIVE SAN DIEGO, CA 92154",
+        "price": 0,
+        "nbSchedule": "-",
+        "sbSchedule": "-",
+        "nbTime": "11:45, 13:30, 16:30",
+        "sbTime": "3:00, 11:20, 13:45"
+      },
+      {
+        "location": "STOP 1 (Santa Ana)",
+        "address": "1000 E Santa Ana Blvd. CA 92701",
+        "price": 38,
+        "nbSchedule": "CBX - LA - PHX - EP",
+        "sbSchedule": "EP - PHX - LA - CBX",
+        "nbTime": "13:40, 15:45",
+        "sbTime": "9:30,\t11:50"
+      },
+      {
+        "location": "STOP 2 (Anaheim)",
+        "address": "2626 E Katella Ave, Anaheim, CA 92806",
+        "price": 38,
+        "nbSchedule": "CBX - LA - PHX - EP",
+        "sbSchedule": "EP - PHX - LA - CBX",
+        "nbTime": "13:50,\t16:15",
+        "sbTime": "9:15,\t11:25"
+      },
+      {
+        "location": "STOP 3 (Huntignton Park)",
+        "address": "2470 E Florence Ave, Huntington Park, CA 90255",
+        "price": 38,
+        "nbSchedule": "CBX - LA - PHX - EP",
+        "sbSchedule": "EP - PHX - LA - CBX",
+        "nbTime": "14:45,\t16:50",
+        "sbTime": "8:30,\t10:40"
+      },
+      {
+        "location": "STOP 4 (Los Angeles)",
+        "address": "260 E 6th St, Los Angeles, CA 90014",
+        "price": 38,
+        "nbSchedule": "CBX - LA - PHX - EP",
+        "sbSchedule": "EP - PHX - LA - CBX",
+        "nbTime": "16:00, 17:30",
+        "sbTime": "0:15,\t8:00,\t10:00"
+      },
+      {
+        "location": "STOP 5 (East LA)",
+        "address": "4287 E Olympic Blvd, Los Angeles, CA 90023",
+        "price": 38,
+        "nbSchedule": "CBX - LA - PHX - EP",
+        "sbSchedule": "EP - PHX - LA - CBX",
+        "nbTime": "16:35,\t18:05",
+        "sbTime": "-"
+      },
+      {
+        "location": "STOP 6 (El Monte)",
+        "address": "11723 E Garvey Ave Suite B, El Monte CA 91732",
+        "price": 47,
+        "nbSchedule": "CBX - LA - PHX - EP",
+        "sbSchedule": "EP - PHX - LA - CBX",
+        "nbTime": "17:00,\t18:35",
+        "sbTime": "23:20,\t6:15,\t8:36"
+      },
+      {
+        "location": "STOP 7 (Ontario)",
+        "address": "2000 E Convention Center Way, Ontario, CA 91764",
+        "price": 47,
+        "nbSchedule": "CBX - LA - PHX - EP",
+        "sbSchedule": "EP - PHX - LA - CBX",
+        "nbTime": "17:32",
+        "sbTime": "22:45,\t5:35,\t8:05"
+      },
+      {
+        "location": "STOP 8 (San Bernardino)",
+        "address": "620 W Mill St Suite A, San Bernardino, CA 92410",
+        "price": 47,
+        "nbSchedule": "CBX - LA - PHX - EP",
+        "sbSchedule": "EP - PHX - LA - CBX",
+        "nbTime": "18:05,\t19:45, 21:00",
+        "sbTime": "22:15,\t5:15,\t7:30"
+      },
+      {
+        "location": "STOP 9 (Indio)",
+        "address": "43501 Monroe St, Indio, CA 92201",
+        "price": 59,
+        "nbSchedule": "CBX - LA - PHX - EP",
+        "sbSchedule": "EP - PHX - LA - CBX",
+        "nbTime": "19:25,\t21:00,\t22:50",
+        "sbTime": "21:20,\t4:05,\t6:30"
+      },
+      {
+        "location": "STOP 10 (Blythe)",
+        "address": "191 S Lovekin Blvd, Blythe, CA 92225",
+        "price": 59,
+        "nbSchedule": "CBX - LA - PHX - EP",
+        "sbSchedule": "EP - PHX - LA - CBX",
+        "nbTime": "21:30,\t22:35,\t0:05",
+        "sbTime": "19:40,\t2:45,\t5:00"
+      },
+      {
+        "location": "STOP 11 (Phoenix)",
+        "address": "2426 E Jefferson St, Phoenix AZ 85034",
+        "price": 84,
+        "nbSchedule": "CBX - LA - PHX - EP",
+        "sbSchedule": "EP - PHX - LA - CBX",
+        "nbTime": "0:15,\t1:15,\t2:50",
+        "sbTime": "16:35,\t0:05,\t2:30"
+      },
+      {
+        "location": "STOP 12 (Tucson)",
+        "address": "5451 E Benson Hwy, Tucson, AZ 85756",
+        "price": 120,
+        "nbSchedule": "CBX - LA - PHX - EP",
+        "sbSchedule": "EP - PHX - LA - CBX",
+        "nbTime": "1:55,\t3:15,\t4:35",
+        "sbTime": "15:00,\t22:30, 0:09"
+      },
+      {
+        "location": "STOP 13 (Wilcox)",
+        "address": "1501 North, Fort Grant Rd, Willcox, AZ 85643",
+        "price": 120,
+        "nbSchedule": "CBX - LA - PHX - EP",
+        "sbSchedule": "EP - PHX - LA - CBX",
+        "nbTime": "3:00,\t4:35,\t5:50",
+        "sbTime": "13:45,\t21:00,\t22:51"
+      },
+      {
+        "location": "STOP 14 (Lordsburg)",
+        "address": "1105 S, Main St, Lordsburg, NM 88045",
+        "price": 120,
+        "nbSchedule": "CBX - LA - PHX - EP",
+        "sbSchedule": "EP - PHX - LA - CBX",
+        "nbTime": "-",
+        "sbTime": "13:40,\t20:00,\t22:50"
+      },
+      {
+        "location": "STOP 15 (Deming)",
+        "address": "721 W Pine St., Deming, NM 88030",
+        "price": 120,
+        "nbSchedule": "CBX - LA - PHX - EP",
+        "sbSchedule": "EP - PHX - LA - CBX",
+        "nbTime": "6:00,\t7:35,\t8:55",
+        "sbTime": "12:20,\t19:45,\t21:30"
+      },
+      {
+        "location": "STOP 16 (Las Cruces)",
+        "address": "555 S Valley Dr, Las Cruces, NM 88005",
+        "price": 120,
+        "nbSchedule": "CBX - LA - PHX - EP",
+        "sbSchedule": "EP - PHX - LA - CBX",
+        "nbTime": "7:00,\t8:30,\t9:30",
+        "sbTime": "11:10,\t18:30,\t20:30"
+      },
+      {
+        "location": "STOP 17 (Anthony)",
+        "address": "2125 Antonio St, Anthony, TX 79821",
+        "price": 120,
+        "nbSchedule": "CBX - LA - PHX - EP",
+        "sbSchedule": "EP - PHX - LA - CBX",
+        "nbTime": "7:20,\t9:00",
+        "sbTime": "-"
+      },
+      {
+        "location": "STOP 18 (El Paso)",
+        "address": "720 S Oregon St, El Paso, TX 79901",
+        "price": 120,
+        "nbSchedule": "CBX - LA - PHX - EP",
+        "sbSchedule": "EP - PHX - LA - CBX",
+        "nbTime": "7:45,\t9:30,\t10:30",
+        "sbTime": "10:15,\t17:30,\t19:30"
+      }
+    ],
+    "Phoenix": [
+      {
+        "location": "CROSS BORDER XPRESS",
+        "address": "2745 OTAY PACIFIC DRIVE SAN DIEGO, CA 92154",
+        "price": 0,
+        "nbSchedule": "-",
+        "sbSchedule": "-",
+        "nbTime": "11:45,\t13:30,\t16:30",
+        "sbTime": "3:00,\t11:20,\t13:45"
+      },
+      {
+        "location": "STOP 1 (Santa Ana)",
+        "address": "1000 E Santa Ana Blvd. CA 92701",
+        "price": 38,
+        "nbSchedule": "CBX - LA - PHX - EP",
+        "sbSchedule": "EP - PHX - LA - CBX",
+        "nbTime": "13:40,\t15:45",
+        "sbTime": "9:30,\t11:50"
+      },
+      {
+        "location": "STOP 2 (Anaheim)",
+        "address": "2626 E Katella Ave, Anaheim, CA 92806",
+        "price": 38,
+        "nbSchedule": "CBX - LA - PHX - EP",
+        "sbSchedule": "EP - PHX - LA - CBX",
+        "nbTime": "13:50,\t16:15",
+        "sbTime": "9:15,\t11:25"
+      },
+      {
+        "location": "STOP 3 (Huntignton Park)",
+        "address": "2470 E Florence Ave, Huntington Park, CA 90255",
+        "price": 38,
+        "nbSchedule": "CBX - LA - PHX - EP",
+        "sbSchedule": "EP - PHX - LA - CBX",
+        "nbTime": "14:45,\t16:50",
+        "sbTime": "8:30,\t10:40"
+      },
+      {
+        "location": "STOP 4 (Los Angeles)",
+        "address": "260 E 6th St, Los Angeles, CA 90014",
+        "price": 38,
+        "nbSchedule": "CBX - LA - PHX - EP",
+        "sbSchedule": "EP - PHX - LA - CBX",
+        "nbTime": "16:00, 17:30",
+        "sbTime": "0:15,\t8:00,\t10:00"
+      },
+      {
+        "location": "STOP 5 (East LA)",
+        "address": "4287 E Olympic Blvd, Los Angeles, CA 90023",
+        "price": 38,
+        "nbSchedule": "CBX - LA - PHX - EP",
+        "sbSchedule": "EP - PHX - LA - CBX",
+        "nbTime": "16:35,\t18:05",
+        "sbTime": "-"
+      },
+      {
+        "location": "STOP 6 (El Monte)",
+        "address": "11723 E Garvey Ave Suite B, El Monte CA 91732",
+        "price": 47,
+        "nbSchedule": "CBX - LA - PHX - EP",
+        "sbSchedule": "EP - PHX - LA - CBX",
+        "nbTime": "17:00,\t18:35",
+        "sbTime": "23:20,\t6:15,\t8:36"
+      },
+      {
+        "location": "STOP 7 (Ontario)",
+        "address": "2000 E Convention Center Way, Ontario, CA 91764",
+        "price": 47,
+        "nbSchedule": "CBX - LA - PHX - EP",
+        "sbSchedule": "EP - PHX - LA - CBX",
+        "nbTime": "17:32",
+        "sbTime": "22:45,\t5:35,\t8:05"
+      },
+      {
+        "location": "STOP 8 (San Bernardino)",
+        "address": "620 W Mill St Suite A, San Bernardino, CA 92410",
+        "price": 47,
+        "nbSchedule": "CBX - LA - PHX - EP",
+        "sbSchedule": "EP - PHX - LA - CBX",
+        "nbTime": "18:05,\t19:45,\t21:00",
+        "sbTime": "22:15,\t5:15,\t7:30"
+      },
+      {
+        "location": "STOP 9 (Indio)",
+        "address": "43501 Monroe St, Indio, CA 92201",
+        "price": 59,
+        "nbSchedule": "CBX - LA - PHX - EP",
+        "sbSchedule": "EP - PHX - LA - CBX",
+        "nbTime": "19:25,\t21:00,\t22:50",
+        "sbTime": "21:20,\t4:05,\t6:30"
+      },
+      {
+        "location": "STOP 10 (Blythe)",
+        "address": "191 S Lovekin Blvd, Blythe, CA 92225",
+        "price": 59,
+        "nbSchedule": "CBX - LA - PHX - EP",
+        "sbSchedule": "EP - PHX - LA - CBX",
+        "nbTime": "21:30,\t22:35,\t0:05",
+        "sbTime": "19:40,\t2:45,\t5:00"
+      },
+      {
+        "location": "STOP 11 (Phoenix)",
+        "address": "2426 E Jefferson St, Phoenix AZ 85034",
+        "price": 84,
+        "nbSchedule": "CBX - LA - PHX - EP",
+        "sbSchedule": "EP - PHX - LA - CBX",
+        "nbTime": "0:15,\t1:15,\t2:50",
+        "sbTime": "16:35,\t0:05,\t2:30"
+      }
+    ],
+    "Oxnard": [
+      {
+        "location": "CROSS BORDER XPRESS",
+        "address": "2745 OTAY PACIFIC DRIVE SAN DIEGO, CA 92154",
+        "price": 0,
+        "nbSchedule": "-",
+        "sbSchedule": "-",
+        "nbTime": "11:30,\t20:30",
+        "sbTime": "8:50,\t19:40"
+      },
+      {
+        "location": "STOP 1 (Santa Ana)",
+        "address": "1000 E Santa Ana Blvd. CA 92701",
+        "price": 38,
+        "nbSchedule": "CBX - OXN",
+        "sbSchedule": "OXN - CBX",
+        "nbTime": "13:40,\t22:10",
+        "sbTime": "6:25,\t17:50"
+      },
+      {
+        "location": "STOP 2 (Anaheim)",
+        "address": "2626 E Katella Ave, Anaheim, CA 92806",
+        "price": 38,
+        "nbSchedule": "CBX - OXN",
+        "sbSchedule": "OXN - CBX",
+        "nbTime": "13:50,\t22:30",
+        "sbTime": "6:10,\t17:35"
+      },
+      {
+        "location": "STOP 3 (Huntignton Park)",
+        "address": "2470 E Florence Ave, Huntington Park, CA 90255",
+        "price": 38,
+        "nbSchedule": "CBX - OXN",
+        "sbSchedule": "OXN - CBX",
+        "nbTime": "14:45,\t23:15",
+        "sbTime": "5:25"
+      },
+      {
+        "location": "STOP 4 (East LA)",
+        "address": "4287 E Olympic Blvd, Los Angeles, CA 90023",
+        "price": 38,
+        "nbSchedule": "CBX - OXN",
+        "sbSchedule": "OXN - CBX",
+        "nbTime": "15:05,\t23:45",
+        "sbTime": "5:10,\t16:45"
+      },
+      {
+        "location": "STOP 5 (Los Angeles)",
+        "address": "260 E 6th St, Los Angeles, CA 90014",
+        "price": 38,
+        "nbSchedule": "CBX - OXN",
+        "sbSchedule": "OXN - CBX",
+        "nbTime": "15:15,\t12:20",
+        "sbTime": "5:00,\t16:00"
+      },
+      {
+        "location": "STOP 6 (Oxnard)",
+        "address": "106 E 5th St, Oxnard, CA 93030",
+        "price": 65,
+        "nbSchedule": "CBX - OXN",
+        "sbSchedule": "OXN - CBX",
+        "nbTime": "17:30,\t1:45",
+        "sbTime": "3:00,\t14:00"
+      }
+    ]
+  },
+  "Mexicoach": {
+    "San Diego": [
+      {
+        "location": "CROSS BORDER XPRESS",
+        "address": "2745 OTAY PACIFIC DRIVE SAN DIEGO, CA 92154",
+        "price": 0,
+        "nbSchedule": "-",
+        "sbSchedule": "-",
+        "nbTime": "8:00, 10:00, 12:00, 14:00, 16:00, 18:00, 20:00",
+        "sbTime": "9:00, 11:00, 13:00, 15:00, 17:00, 19:00, 21:00"
+      },
+      {
+        "location": "STOP 1 (SAN T1)",
+        "address": "3355 Admiral Boland Way, San Diego, CA",
+        "price": 15,
+        "nbSchedule": "CBX - SAN",
+        "sbSchedule": "SAN - CBX",
+        "nbTime": "8:35, 10:35, 12:35, 14:35, 16:35, 18:35, 20:35",
+        "sbTime": "8:35, 10:35, 12:35, 14:35, 16:35, 18:35, 20:35"
+      },
+      {
+        "location": "STOP 2 (Santa Fe Depot)",
+        "address": "1050 Kettner Blvd, San Diego, CA 92101",
+        "price": 15,
+        "nbSchedule": "CBX - SAN",
+        "sbSchedule": "SAN - CBX",
+        "nbTime": "8:50, 10:50, 12:50, 14:50, 16:50, 18:50, 20:50",
+        "sbTime": "8:50, 10:50, 12:50, 14:50, 16:50, 18:50, 20:50"
+      }
+    ],
+    "El Monte": [
+      {
+        "location": "CROSS BORDER XPRESS",
+        "address": "2745 OTAY PACIFIC DRIVE SAN DIEGO, CA 92154",
+        "price": 0,
+        "nbSchedule": "-",
+        "sbSchedule": "-",
+        "nbTime": "8:45, 12:15, 14:15, 16:15, 20:15",
+        "sbTime": "9:50, 11:50, 13:40, 16:10, 21:40"
+      },
+      {
+        "location": "1 (Escondido)",
+        "address": "796 W Valley PKWY, Econdido CA",
+        "price": 44,
+        "nbSchedule": "CBX - ELM",
+        "sbSchedule": "CBX - ELM",
+        "nbTime": "9:30, 13:00, 15:10, 17:15, 21:00",
+        "sbTime": "8:40, 10:50, 12:40, 14:50, 20:40"
+      },
+      {
+        "location": "2 (Temecula)",
+        "address": "28266 Old Town Front St Temecula CA 92590",
+        "price": 44,
+        "nbSchedule": "CBX - ELM",
+        "sbSchedule": "CBX - ELM",
+        "nbTime": "10:00, 13:30, 15:40, 17:45, 21:30",
+        "sbTime": "8:10, 10:10, 12:00, 14:10, 20:10"
+      },
+      {
+        "location": "3 (Perris)",
+        "address": "511 E 4th St, Perris CA 92570",
+        "price": 55,
+        "nbSchedule": "CBX - ELM",
+        "sbSchedule": "CBX - ELM",
+        "nbTime": "10:30, 14:00, 16:10, 18:15, 22:00",
+        "sbTime": "9:50, 13:50"
+      },
+      {
+        "location": "4 (Moreno Valley)",
+        "address": "2624 E Alessandro Blvd, Moreno Valley CA 92508",
+        "price": 55,
+        "nbSchedule": "CBX - ELM",
+        "sbSchedule": "CBX - ELM",
+        "nbTime": "10:50, 14:30, 16:30, 18:35, 22:20",
+        "sbTime": "9:35, 13:35"
+      },
+      {
+        "location": "4 (Riverside)",
+        "address": "3956 University Ave Riverside CA 91501",
+        "price": 55,
+        "nbSchedule": "CBX - ELM",
+        "sbSchedule": "CBX - ELM",
+        "nbTime": "11:20, 14:50, 17:00, 19:05, 22:50",
+        "sbTime": "9:15, 13:15"
+      },
+      {
+        "location": "5 (Corona)",
+        "address": "685 E Grand Blvd Suite 106 Corona CA 92879",
+        "price": 55,
+        "nbSchedule": "CBX - ELM",
+        "sbSchedule": "CBX - ELM",
+        "nbTime": "11:40, 15:10, 17:20, 19:25, 23:10",
+        "sbTime": "7:15, 11:05, 19:15"
+      },
+      {
+        "location": "7 (Ontario)",
+        "address": "2430 S Euclid Ave Ontario CA 91762",
+        "price": 55,
+        "nbSchedule": "CBX - ELM",
+        "sbSchedule": "CBX - ELM",
+        "nbTime": "12:10, 15:40, 17:50, 19:55, 23:40",
+        "sbTime": "6:50, 8:50, 10:40, 12:50, 18:50"
+      },
+      {
+        "location": "7 (Pomona)",
+        "address": "2488 S Reservoir st, Pomona CA 91766",
+        "price": 55,
+        "nbSchedule": "CBX - ELM",
+        "sbSchedule": "CBX - ELM",
+        "nbTime": "12:25, 15:55, 18:10, 20:15, 23:55",
+        "sbTime": "6:40, 8:40, 10:30, 12:40, 18:40"
+      },
+      {
+        "location": "7 (Baldwin Park)",
+        "address": "13523 Francisquito Ave Suite F Baldwin Park CA 91706",
+        "price": 55,
+        "nbSchedule": "CBX - ELM",
+        "sbSchedule": "CBX - ELM",
+        "nbTime": "12:50, 16:15, 18:35, 20:40, 0:20",
+        "sbTime": "6:15, 8:15, 10:05, 12:15, 18:15"
+      },
+      {
+        "location": "8 (El Monte)",
+        "address": "11723 E Garvey Ave Suite B, El Monte CA 91732",
+        "price": 55,
+        "nbSchedule": "CBX - ELM",
+        "sbSchedule": "CBX - ELM",
+        "nbTime": "13:00, 16:30, 18:55, 21:00, 0:30",
+        "sbTime": "6:00, 8:00, 9:50, 12:00, 18:00"
+      }
+    ],
+    "San Ysidro": [
+      {
+        "location": "CROSS BORDER XPRESS",
+        "address": "2745 OTAY PACIFIC DRIVE SAN DIEGO, CA 92154",
+        "price": 0,
+        "nbSchedule": "-",
+        "sbSchedule": "-",
+        "nbTime": "9:00, 11:00, 13:00, 15:00, 17:00, 19:00, 21:00",
+        "sbTime": "9:45, 11:45, 13:45, 15:45, 17:45, 19:45, 21:45"
+      },
+      {
+        "location": "STOP 1 (Las Americas)",
+        "address": "415-499 Virginia Ave., San Diego, CA 92173",
+        "price": 10,
+        "nbSchedule": "CBX - SY",
+        "sbSchedule": "SY - CBX",
+        "nbTime": "9:15, 11:15, 13:15, 15:15, 17:15, 19:15, 21:15",
+        "sbTime": "9:15, 11:15, 13:15, 15:15, 17:15, 19:15, 21:15"
+      },
+      {
+        "location": "STOP 2 (San Ysidro)",
+        "address": "731 E San Ysidro Blvd, San Diego, CA 92173",
+        "price": 10,
+        "nbSchedule": "CBX - SY",
+        "sbSchedule": "SY - CBX",
+        "nbTime": "9:30, 11:30, 13:30, 15:30, 17:30, 19:30, 21:30",
+        "sbTime": "9:30, 11:30, 13:30, 15:30, 17:30, 19:30, 21:30"
+      }
+    ],
+    "Fontana": [
+      {
+        "location": "CROSS BORDER XPRESS",
+        "address": "2745 OTAY PACIFIC DRIVE SAN DIEGO, CA 92154",
+        "price": 0,
+        "nbSchedule": "-",
+        "sbSchedule": "-",
+        "nbTime": "16:30",
+        "sbTime": "22:30"
+      },
+      {
+        "location": "STOP 1 (Escondido)",
+        "address": "796 W Valley PKWY, Escondido CA",
+        "price": 47,
+        "nbSchedule": "CBX - FON",
+        "sbSchedule": "FON - CBX",
+        "nbTime": "17:45",
+        "sbTime": "21:25"
+      },
+      {
+        "location": "STOP 2 (Temecula)",
+        "address": "28266 Old Town Front St Temecula CA 92590",
+        "price": 47,
+        "nbSchedule": "CBX - FON",
+        "sbSchedule": "FON - CBX",
+        "nbTime": "18:15",
+        "sbTime": "20:55"
+      },
+      {
+        "location": "STOP 3 (Perris)",
+        "address": "511 E 4th St, Perris CA 92570",
+        "price": 47,
+        "nbSchedule": "CBX - FON",
+        "sbSchedule": "FON - CBX",
+        "nbTime": "18:45",
+        "sbTime": "20:30"
+      },
+      {
+        "location": "STOP 4 (Riverside)",
+        "address": "3956 University Ave Riverside CA 91501",
+        "price": 47,
+        "nbSchedule": "CBX - FON",
+        "sbSchedule": "FON - CBX",
+        "nbTime": "19:05",
+        "sbTime": "20:10"
+      },
+      {
+        "location": "STOP 5 (San Bernardino)",
+        "address": "620 W Mill St Suite A, San Bernardino, CA 92410",
+        "price": 47,
+        "nbSchedule": "CBX - FON",
+        "sbSchedule": "FON - CBX",
+        "nbTime": "19:15",
+        "sbTime": "19:15"
+      },
+      {
+        "location": "STOP 6 (Fontana)",
+        "address": "16803 Valley Blvd, Fontana, CA 92335",
+        "price": 47,
+        "nbSchedule": "CBX - FON",
+        "sbSchedule": "FON - CBX",
+        "nbTime": "19:30",
+        "sbTime": "19:30"
+      }
+    ]
+  },
+  "International": {
+    "Oxnard": [
+      {
+        "location": "CROSS BORDER XPRESS",
+        "address": "2745 OTAY PACIFIC DRIVE SAN DIEGO, CA 92154",
+        "price": 0,
+        "nbSchedule": "-",
+        "sbSchedule": "-",
+        "nbTime": "8:30",
+        "sbTime": "20:30"
+      },
+      {
+        "location": "STOP 1 (Anaheim)",
+        "address": "1440 S Anaheim Blvd, CA 92804",
+        "price": 35,
+        "nbSchedule": "CBX - OXN",
+        "sbSchedule": "OXN - CBX",
+        "nbTime": "10:30",
+        "sbTime": "-"
+      },
+      {
+        "location": "STOP 2 (East Los Angeles)",
+        "address": "1305 S Atlantic Boulevard, Los Angeles, CA 90022",
+        "price": 35,
+        "nbSchedule": "CBX - OXN",
+        "sbSchedule": "OXN - CBX",
+        "nbTime": "11:30",
+        "sbTime": "17:00"
+      },
+      {
+        "location": "STOP 3 (Los Angeles)",
+        "address": "260 E 6th St, Los Angeles, CA 90014",
+        "price": 35,
+        "nbSchedule": "CBX - OXN",
+        "sbSchedule": "OXN - CBX",
+        "nbTime": "12:00",
+        "sbTime": "16:30"
+      },
+      {
+        "location": "STOP 4 (Pacoima - San Fernando)",
+        "address": "9757 Laurel Canyon Boulevard, Pacoima, CA 91331",
+        "price": 43,
+        "nbSchedule": "CBX - OXN",
+        "sbSchedule": "OXN - CBX",
+        "nbTime": "-",
+        "sbTime": "15:30"
+      },
+      {
+        "location": "STOP 5 (Oxnard)",
+        "address": "106 E 5th St, Oxnard, CA 93030",
+        "price": 60,
+        "nbSchedule": "CBX - OXN",
+        "sbSchedule": "OXN - CBX",
+        "nbTime": "13:45",
+        "sbTime": "14:30"
+      }
+    ],
+    "Sacramento": [
+      {
+        "location": "CROSS BORDER XPRESS",
+        "address": "2745 OTAY PACIFIC DRIVE SAN DIEGO, CA 92154",
+        "price": 0,
+        "nbSchedule": "-",
+        "sbSchedule": "-",
+        "nbTime": "2:00",
+        "sbTime": "3:00"
+      },
+      {
+        "location": "STOP 1 (East LA)",
+        "address": "1305 S Atlantic Boulevard, Los Angeles, CA 90022",
+        "price": 35,
+        "nbSchedule": "CBX - LA - SAC",
+        "sbSchedule": "SAC - LA - CBX",
+        "nbTime": "15:15",
+        "sbTime": "0:30"
+      },
+      {
+        "location": "STOP 3 (Los Angeles)",
+        "address": "260 E 6th St, Los Angeles, CA 90014",
+        "price": 35,
+        "nbSchedule": "CBX - LA - SAC",
+        "sbSchedule": "SAC - LA - CBX",
+        "nbTime": "5:05",
+        "sbTime": "0:15"
+      },
+      {
+        "location": "STOP 4 (Pacoima / San Fernando)",
+        "address": "9757 Laurel Canyon Boulevard, Pacoima, CA 91331",
+        "price": 43,
+        "nbSchedule": "CBX - LA - SAC",
+        "sbSchedule": "SAC - LA - CBX",
+        "nbTime": "5:45",
+        "sbTime": "23:20"
+      },
+      {
+        "location": "STOP 5 (Bakersfield)",
+        "address": "1821 18th St, Bakersfield, CA 93241",
+        "price": 57,
+        "nbSchedule": "CBX - LA - SAC",
+        "sbSchedule": "SAC - LA - CBX",
+        "nbTime": "7:30",
+        "sbTime": "21:35"
+      },
+      {
+        "location": "STOP 6 (Delano)",
+        "address": "425 High St., Delano, CA 93215",
+        "price": 57,
+        "nbSchedule": "CBX - LA - SAC",
+        "sbSchedule": "SAC - LA - CBX",
+        "nbTime": "8:10",
+        "sbTime": "21:10"
+      },
+      {
+        "location": "STOP 7 (Tipton)",
+        "address": "683 N Thompson Rd, Tipton, California",
+        "price": 57,
+        "nbSchedule": "CBX - LA - SAC",
+        "sbSchedule": "SAC - LA - CBX",
+        "nbTime": "8:45",
+        "sbTime": "20:45"
+      },
+      {
+        "location": "STOP 8 (Tulare)",
+        "address": "6603 Betty Dr, Visalia, California, 93291",
+        "price": 57,
+        "nbSchedule": "CBX - LA - SAC",
+        "sbSchedule": "SAC - LA - CBX",
+        "nbTime": "9:05",
+        "sbTime": "20:30"
+      },
+      {
+        "location": "STOP 9 (Goshen)",
+        "address": "6603 Betty Dr, Visalia, California",
+        "price": 57,
+        "nbSchedule": "CBX - LA - SAC",
+        "sbSchedule": "SAC - LA - CBX",
+        "nbTime": "9:20",
+        "sbTime": "20:15"
+      },
+      {
+        "location": "STOP 10 (Selma)",
+        "address": "2813 Whitson St, Selma, CA 93662",
+        "price": 57,
+        "nbSchedule": "CBX - LA - SAC",
+        "sbSchedule": "SAC - LA - CBX",
+        "nbTime": "9:25",
+        "sbTime": "19:45"
+      },
+      {
+        "location": "STOP 11 (Fresno)",
+        "address": "1153 F St., Fresno, CA 93706",
+        "price": 60,
+        "nbSchedule": "CBX - LA - SAC",
+        "sbSchedule": "SAC - LA - CBX",
+        "nbTime": "9:45",
+        "sbTime": "19:15"
+      },
+      {
+        "location": "STOP 12 (Madera)",
+        "address": "208 S C St, Madera, CA 93638",
+        "price": 65,
+        "nbSchedule": "CBX - LA - SAC",
+        "sbSchedule": "SAC - LA - CBX",
+        "nbTime": "10:15",
+        "sbTime": "19:05"
+      },
+      {
+        "location": "STOP 13 (Merced)",
+        "address": "710 W 16th Street, Merced, CA 95350",
+        "price": 80,
+        "nbSchedule": "CBX - LA - SAC",
+        "sbSchedule": "SAC - LA - CBX",
+        "nbTime": "10:35",
+        "sbTime": "18:50"
+      },
+      {
+        "location": "STOP 14 (Atwater)",
+        "address": "1615 Bell Dr, Atwater, CA 95301",
+        "price": 80,
+        "nbSchedule": "CBX - LA - SAC",
+        "sbSchedule": "SAC - LA - CBX",
+        "nbTime": "10:50",
+        "sbTime": "18:30"
+      },
+      {
+        "location": "STOP 15 (Livinsgton)",
+        "address": "435 Winton Pkwy, Livingston, California, EE. UU.",
+        "price": 85,
+        "nbSchedule": "CBX - LA - SAC",
+        "sbSchedule": "SAC - LA - CBX",
+        "nbTime": "-",
+        "sbTime": "18:20"
+      },
+      {
+        "location": "STOP 15 (Turlock)",
+        "address": "2015 W Main St, Turlock, CA 95380",
+        "price": 85,
+        "nbSchedule": "CBX - LA - SAC",
+        "sbSchedule": "SAC - LA - CBX",
+        "nbTime": "11:05",
+        "sbTime": "18:15"
+      },
+      {
+        "location": "STOP 16 (Modesto)",
+        "address": "601 I Street, Modesto, CA 95354",
+        "price": 85,
+        "nbSchedule": "CBX - LA - SAC",
+        "sbSchedule": "SAC - LA - CBX",
+        "nbTime": "11:20",
+        "sbTime": "18:15"
+      },
+      {
+        "location": "STOP 17 (Manteca)",
+        "address": "1730 E Yosemite Ave, Manteca, CA 95336",
+        "price": 85,
+        "nbSchedule": "CBX - LA - SAC",
+        "sbSchedule": "SAC - LA - CBX",
+        "nbTime": "11:35",
+        "sbTime": "17:00"
+      },
+      {
+        "location": "STOP 18 (Stockton)",
+        "address": "17 E Sonora Street, Stockton, CA 95203",
+        "price": 85,
+        "nbSchedule": "CBX - LA - SAC",
+        "sbSchedule": "SAC - LA - CBX",
+        "nbTime": "11:55",
+        "sbTime": "16:30"
+      },
+      {
+        "location": "STOP 19 (Sacramento)",
+        "address": "6201 Franklin Blvd Suite E, Sacramento, CA 95824",
+        "price": 90,
+        "nbSchedule": "CBX - LA - SAC",
+        "sbSchedule": "SAC - LA - CBX",
+        "nbTime": "12:30",
+        "sbTime": "15:30"
+      }
+    ]
+  },
+  "Omnibus": {
+    "LA": [
+      {
+        "location": "CROSS BORDER XPRESS",
+        "address": "2745 OTAY PACIFIC DRIVE SAN DIEGO, CA 92154",
+        "price": 35,
+        "nbSchedule": "-",
+        "sbSchedule": "-",
+        "nbTime": "14:00, 18:00, 19:20",
+        "sbTime": "06:30, 18:20, 9:30"
+      },
+      {
+        "location": "Santa Ana",
+        "address": "BUS STOP NEXT TRAIN STATION 1000 E. Santa Ana Blvd. Santa Ana Ca. 92701",
+        "price": 35,
+        "nbSchedule": "CBX - SA",
+        "sbSchedule": "SA - CBX",
+        "nbTime": "21:20",
+        "sbTime": "07:15"
+      },
+      {
+        "location": "Anaheim",
+        "address": "MARKETPLACE PARKING 1440 S Anaheim Blvd. Anaheim Ca. 92805",
+        "price": 35,
+        "nbSchedule": "CBX - ANH",
+        "sbSchedule": "ANH - CBX",
+        "nbTime": "21:35",
+        "sbTime": "06:55"
+      },
+      {
+        "location": "Bell Flower",
+        "address": "17246 Lakewood blvd. Bellflower CA 90706",
+        "price": 35,
+        "nbSchedule": "CBX - BF",
+        "sbSchedule": "BF - CBX",
+        "nbTime": "21:50",
+        "sbTime": "06:40"
+      },
+      {
+        "location": "Huntington Park",
+        "address": "2625 E Florence Av. Suite A, Huntington Park, Ca 90255",
+        "price": 35,
+        "nbSchedule": "CBX - HP",
+        "sbSchedule": "HP - CBX",
+        "nbTime": "22:05",
+        "sbTime": "06:20"
+      },
+      {
+        "location": "Los Angeles",
+        "address": "Omnibus Express 612 Wall St., 90023",
+        "price": 35,
+        "nbSchedule": "CBX - LA",
+        "sbSchedule": "LA - CBX",
+        "nbTime": "17:00, 21:00",
+        "sbTime": "03:30, 15:20"
+      },
+      {
+        "location": "Los Angeles",
+        "address": "612 Wall St. Los Ángeles Ca. 90014",
+        "price": 35,
+        "nbSchedule": "CBX - LA",
+        "sbSchedule": "LA - CBX",
+        "nbTime": "22:25",
+        "sbTime": "06:00"
+      }
+    ],
+    "El Monte": [
+      {
+        "location": "CROSS BORDER XPRESS",
+        "address": "2745 OTAY PACIFIC DRIVE SAN DIEGO, CA 92154",
+        "price": 35,
+        "nbSchedule": "-",
+        "sbSchedule": "-",
+        "nbTime": "10:00",
+        "sbTime": "05:00, 16:45"
+      },
+      {
+        "location": "Fullerton",
+        "address": "Mobile Gas Station 8991 Orangethorpe Ave. 90621",
+        "price": 35,
+        "nbSchedule": "CBX - ELM",
+        "sbSchedule": "ELM - CBX",
+        "nbTime": "12:00",
+        "sbTime": "14:35"
+      },
+      {
+        "location": "Downey",
+        "address": "City Bus Stop 8813 Lakewood Blvd., 90240",
+        "price": 35,
+        "nbSchedule": "CBX-ELM",
+        "sbSchedule": "ELM - CBX",
+        "nbTime": "12:30",
+        "sbTime": "14:15"
+      },
+      {
+        "location": "East LA",
+        "address": "Omnibus Express 4425 East Olympic Blvd. 90023",
+        "price": 35,
+        "nbSchedule": "-",
+        "sbSchedule": "ELM - CBX",
+        "nbTime": "-",
+        "sbTime": "03:20"
+      },
+      {
+        "location": "El Monte",
+        "address": "11635 Valley Blvd. 91732",
+        "price": 35,
+        "nbSchedule": "CBX-ELM",
+        "sbSchedule": "ELM - CBX",
+        "nbTime": "13:00",
+        "sbTime": "02:50, 14:20"
+      }
+    ],
+    "Las Vegas": [
+      {
+        "location": "CROSS BORDER XPRESS",
+        "address": "2745 OTAY PACIFIC DRIVE SAN DIEGO, CA 92154",
+        "price": 79,
+        "nbSchedule": "-",
+        "sbSchedule": "-",
+        "nbTime": "11:00",
+        "sbTime": "05:00"
+      },
+      {
+        "location": "Colton",
+        "address": "Pilot Truck Stop 2300 E Steel Rd., unit E, Colton, Ca., 92324",
+        "price": 79,
+        "nbSchedule": "CBX-LAS",
+        "sbSchedule": "LAS-CBX",
+        "nbTime": "13:30",
+        "sbTime": "03:00"
+      },
+      {
+        "location": "Victorville",
+        "address": "14250 Bear Valley Rd. Victorville, Ca. 92392",
+        "price": 79,
+        "nbSchedule": "CBX-LAS",
+        "sbSchedule": "LAS-CBX",
+        "nbTime": "14:30",
+        "sbTime": "02:00"
+      },
+      {
+        "location": "North Las Vegas",
+        "address": "La Favorita Market 1000 N Rancho Dr. Las Vegas, NV 89106",
+        "price": 79,
+        "nbSchedule": "CBX - LAS",
+        "sbSchedule": "LAS - CBX",
+        "nbTime": "17:20",
+        "sbTime": "21:40"
+      },
+      {
+        "location": "Las Vegas",
+        "address": "Z's Supermarket La Favorita 4740 E. Owens Ave. Las Vegas, NV., 89110",
+        "price": 79,
+        "nbSchedule": "CBX - LAS",
+        "sbSchedule": "LAS - CBX",
+        "nbTime": "17:30",
+        "sbTime": "23:00"
+      },
+      {
+        "location": "Sunrise Manor",
+        "address": "3050 E Bonananza Rd., Suite #195, Las Vegas NV., 89101",
+        "price": 79,
+        "nbSchedule": "CBX - LAS",
+        "sbSchedule": "LAS - CBX",
+        "nbTime": "17:40",
+        "sbTime": "21:25"
+      },
+      {
+        "location": "Henderson",
+        "address": "Tres Amigos Mexican Grill 2381 E. Windmill Ln. #18, Las Vegas, NV.",
+        "price": 79,
+        "nbSchedule": "CBX - LAS",
+        "sbSchedule": "LAS - CBX",
+        "nbTime": "18:05",
+        "sbTime": "21:00"
+      }
+    ],
+    "Phoenix": [
+      {
+        "location": "CROSS BORDER XPRESS",
+        "address": "2745 Otay Pacific Drive, San Diego, CA 92154",
+        "price": 35,
+        "nbSchedule": "-",
+        "sbSchedule": "-",
+        "nbTime": "10:00",
+        "sbTime": "16:45"
+      },
+      {
+        "location": "Fullerton",
+        "address": "Mobile Gas Station 8991 Orangethorpe Ave. 90621",
+        "price": 107,
+        "nbSchedule": "CBX - PHX",
+        "sbSchedule": "PHX - CBX",
+        "nbTime": "12:00",
+        "sbTime": "14:15"
+      },
+      {
+        "location": "Downey",
+        "address": "City Bus Stop 8813 Lakewood Blvd., 90240",
+        "price": 107,
+        "nbSchedule": "CBX - PHX",
+        "sbSchedule": "PHX - CBX",
+        "nbTime": "12:30",
+        "sbTime": "14:35"
+      },
+      {
+        "location": "El Monte",
+        "address": "11635 Valley Blvd. 91732",
+        "price": 107,
+        "nbSchedule": "CBX - PHX",
+        "sbSchedule": "PHX - CBX",
+        "nbTime": "13:00",
+        "sbTime": "14:20"
+      },
+      {
+        "location": "El Monte (transfer)",
+        "address": "-",
+        "price": 107,
+        "nbSchedule": "CBX - PHX",
+        "sbSchedule": "PHX - CBX",
+        "nbTime": "13:30",
+        "sbTime": "-"
+      },
+      {
+        "location": "Phoenix",
+        "address": "2707 W. McDowell Ave. 85009",
+        "price": 107,
+        "nbSchedule": "CBX - PHX",
+        "sbSchedule": "PHX - CBX",
+        "nbTime": "20:00",
+        "sbTime": "08:15"
+      }
+    ],
+    "Sacramento": [
+      {
+        "location": "CROSS BORDER XPRESS",
+        "address": "2745 Otay Pacific Dr. San Diego Ca. 92154",
+        "price": 94,
+        "nbSchedule": "-",
+        "sbSchedule": "-",
+        "nbTime": "-",
+        "sbTime": "16:00"
+      },
+      {
+        "location": "East LA",
+        "address": "OMNIBUS EXPRESS 4425 E Olympic Blvd, Los Angeles, CA 90023",
+        "price": 94,
+        "nbSchedule": "-",
+        "sbSchedule": "-",
+        "nbTime": "-",
+        "sbTime": "14:00"
+      },
+      {
+        "location": "Lamont",
+        "address": "Chevron Gas Station /Subway ,1999 Taft Hwy, Bakersfield Ca 93313",
+        "price": 94,
+        "nbSchedule": "-",
+        "sbSchedule": "-",
+        "nbTime": "-",
+        "sbTime": "11:25"
+      },
+      {
+        "location": "Bakersfield",
+        "address": "MCDONALDS 1000 Real Rd, Bakersfield CA. 93309",
+        "price": 94,
+        "nbSchedule": "-",
+        "sbSchedule": "-",
+        "nbTime": "-",
+        "sbTime": "11:15"
+      },
+      {
+        "location": "Delano",
+        "address": "JUANITAS TRAVEL / MACARIOS TRAVEL 416 11th Ave., Delano, CA 93215",
+        "price": 94,
+        "nbSchedule": "-",
+        "sbSchedule": "-",
+        "nbTime": "-",
+        "sbTime": "10:45"
+      },
+      {
+        "location": "Tipton",
+        "address": "Chevron Gas Station: 683 N Thompson Rd. Tipton, CA 93272",
+        "price": 94,
+        "nbSchedule": "-",
+        "sbSchedule": "-",
+        "nbTime": "-",
+        "sbTime": "10:15"
+      },
+      {
+        "location": "Tulare",
+        "address": "LA BANCA, Leland Ave esq. Hillman St. Tulare 93274",
+        "price": 94,
+        "nbSchedule": "-",
+        "sbSchedule": "-",
+        "nbTime": "-",
+        "sbTime": "10:05"
+      },
+      {
+        "location": "Goshen",
+        "address": "GAS PARI MART ANTES SINCLAIR GAS 30821 CA-99 Goshen Ca 93227",
+        "price": 94,
+        "nbSchedule": "-",
+        "sbSchedule": "-",
+        "nbTime": "-",
+        "sbTime": "9:45"
+      },
+      {
+        "location": "Selma",
+        "address": "LATINOAMERICANA TRAVEL 2813 Whitson St., Selma, CA 93662",
+        "price": 94,
+        "nbSchedule": "-",
+        "sbSchedule": "-",
+        "nbTime": "-",
+        "sbTime": "9:25"
+      },
+      {
+        "location": "Fresno",
+        "address": "DALZHIRA MINI MARKET 1153 F st. Fresno California 93706",
+        "price": 94,
+        "nbSchedule": "-",
+        "sbSchedule": "-",
+        "nbTime": "-",
+        "sbTime": "9:05"
+      },
+      {
+        "location": "Madera",
+        "address": "MORENOS TACOS SHOP 208 S C St. Madera CA 93638",
+        "price": 94,
+        "nbSchedule": "-",
+        "sbSchedule": "-",
+        "nbTime": "-",
+        "sbTime": "8:35"
+      },
+      {
+        "location": "Merced",
+        "address": "VIAJES CALIFORNIA Station,710 W. 16th St., Merced, CA 95340",
+        "price": 94,
+        "nbSchedule": "-",
+        "sbSchedule": "-",
+        "nbTime": "-",
+        "sbTime": "7:40"
+      },
+      {
+        "location": "Atwater",
+        "address": "Arco Gas Station: 1615 Bell Dr., Atwater, CA 95301",
+        "price": 94,
+        "nbSchedule": "-",
+        "sbSchedule": "-",
+        "nbTime": "-",
+        "sbTime": "7:20"
+      },
+      {
+        "location": "Livingston",
+        "address": "Chevron Gas Station: 381 Joseph Gallo Dr., Livingston, CA",
+        "price": 94,
+        "nbSchedule": "-",
+        "sbSchedule": "-",
+        "nbTime": "-",
+        "sbTime": "7:05"
+      },
+      {
+        "location": "Turlock",
+        "address": "Arco Gas Station: 2015 W. Main St, Turlock, CA 95380",
+        "price": 94,
+        "nbSchedule": "-",
+        "sbSchedule": "-",
+        "nbTime": "-",
+        "sbTime": "6:50"
+      },
+      {
+        "location": "Modesto",
+        "address": "CENTRAL DE AUTOBUSES 601 I St, Modesto, CA 95354",
+        "price": 94,
+        "nbSchedule": "-",
+        "sbSchedule": "-",
+        "nbTime": "-",
+        "sbTime": "6:30"
+      },
+      {
+        "location": "Manteca",
+        "address": "El Pollo Loco 1730 E. Yosemite Ave, Manteca, CA 95336",
+        "price": 94,
+        "nbSchedule": "-",
+        "sbSchedule": "-",
+        "nbTime": "-",
+        "sbTime": "6:20"
+      },
+      {
+        "location": "Stockton",
+        "address": "AUTOZONE 1339 S Sutter St, Stockton, CA 95206",
+        "price": 94,
+        "nbSchedule": "-",
+        "sbSchedule": "-",
+        "nbTime": "-",
+        "sbTime": "6:05"
+      },
+      {
+        "location": "Lodi",
+        "address": "Chevron Gas Station 601 E. Kettleman Ln, Lodi, CA 95240",
+        "price": 94,
+        "nbSchedule": "-",
+        "sbSchedule": "-",
+        "nbTime": "-",
+        "sbTime": "5:40"
+      },
+      {
+        "location": "Sacramento",
+        "address": "AUTOZONE 3333 Fruitridge Rd Sacramento Ca 95820",
+        "price": 94,
+        "nbSchedule": "-",
+        "sbSchedule": "-",
+        "nbTime": "-",
+        "sbTime": "5:00"
+      }
+    ]
+  }
+}

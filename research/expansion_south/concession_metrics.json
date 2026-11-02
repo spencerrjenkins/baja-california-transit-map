@@ -1,0 +1,515 @@
+[
+  {
+    "operator": "rojo_blanco",
+    "number": "1",
+    "name": "MÁRQUEZ DE LEÓN",
+    "roads": 20,
+    "matched": 19,
+    "chains": 2,
+    "mapped_km": 6.73
+  },
+  {
+    "operator": "rojo_blanco",
+    "number": "2",
+    "name": "BUSTAMANTE – LÁZARO CÁRDENAS",
+    "roads": 34,
+    "matched": 31,
+    "chains": 5,
+    "mapped_km": 7.34
+  },
+  {
+    "operator": "rojo_blanco",
+    "number": "3",
+    "name": "DELANTE JALISCO",
+    "roads": 19,
+    "matched": 18,
+    "chains": 3,
+    "mapped_km": 8.11
+  },
+  {
+    "operator": "rojo_blanco",
+    "number": "4",
+    "name": "CORTEZ GALLO",
+    "roads": 29,
+    "matched": 27,
+    "chains": 4,
+    "mapped_km": 12.04
+  },
+  {
+    "operator": "rojo_blanco",
+    "number": "5",
+    "name": "VALLE DORADO INDUSTRIAL",
+    "roads": 49,
+    "matched": 42,
+    "chains": 3,
+    "mapped_km": 4.32
+  },
+  {
+    "operator": "rojo_blanco",
+    "number": "6",
+    "name": "PIEDRAS NEGRAS",
+    "roads": 31,
+    "matched": 26,
+    "chains": 3,
+    "mapped_km": 4.56
+  },
+  {
+    "operator": "rojo_blanco",
+    "number": "7",
+    "name": "POPULAR MIRAMAR",
+    "roads": 33,
+    "matched": 32,
+    "chains": 5,
+    "mapped_km": 4.04
+  },
+  {
+    "operator": "rojo_blanco",
+    "number": "8",
+    "name": "PÓRTICOS DEL MAR",
+    "roads": 19,
+    "matched": 15,
+    "chains": 3,
+    "mapped_km": 4.23
+  },
+  {
+    "operator": "rojo_blanco",
+    "number": "9",
+    "name": "CIRCUNVALACIÓN VALLE VERDE-VILLAS DEL SOL-LOMITAS-CORTEZCENTRO",
+    "roads": 49,
+    "matched": 44,
+    "chains": 3,
+    "mapped_km": 5.24
+  },
+  {
+    "operator": "rojo_blanco",
+    "number": "10",
+    "name": "CIRCUNVALACIÓN CORTEZ-LOMITAS-VILLAS DEL SOL-VALLE VERDE",
+    "roads": 49,
+    "matched": 42,
+    "chains": 5,
+    "mapped_km": 6.25
+  },
+  {
+    "operator": "rojo_blanco",
+    "number": "11",
+    "name": "BELLA VISTA-CENTRO",
+    "roads": 35,
+    "matched": 23,
+    "chains": 2,
+    "mapped_km": 1.9
+  },
+  {
+    "operator": "rojo_blanco",
+    "number": "12",
+    "name": "VALLE VERDE RUIZ CORTINEZ",
+    "roads": 35,
+    "matched": 32,
+    "chains": 3,
+    "mapped_km": 8.07
+  },
+  {
+    "operator": "rojo_blanco",
+    "number": "13",
+    "name": "POPULAR JUÁREZ",
+    "roads": 22,
+    "matched": 21,
+    "chains": 3,
+    "mapped_km": 10.38
+  },
+  {
+    "operator": "rojo_blanco",
+    "number": "14",
+    "name": "ONCE Y REFORMA",
+    "roads": 31,
+    "matched": 30,
+    "chains": 4,
+    "mapped_km": 6.6
+  },
+  {
+    "operator": "rojo_blanco",
+    "number": "15",
+    "name": "VILLA COLONIAL",
+    "roads": 28,
+    "matched": 26,
+    "chains": 4,
+    "mapped_km": 10.62
+  },
+  {
+    "operator": "rojo_blanco",
+    "number": "16",
+    "name": "INDECO",
+    "roads": 31,
+    "matched": 26,
+    "chains": 2,
+    "mapped_km": 6.86
+  },
+  {
+    "operator": "rojo_blanco",
+    "number": "17",
+    "name": "PUNTA BANDA",
+    "roads": 15,
+    "matched": 13,
+    "chains": 2,
+    "mapped_km": 0.81
+  },
+  {
+    "operator": "rojo_blanco",
+    "number": "18",
+    "name": "AMP. INDECO",
+    "roads": 48,
+    "matched": 40,
+    "chains": 5,
+    "mapped_km": 10.88
+  },
+  {
+    "operator": "rojo_blanco",
+    "number": "19",
+    "name": "CHAPULTEPEC",
+    "roads": 17,
+    "matched": 14,
+    "chains": 1,
+    "mapped_km": 0.59
+  },
+  {
+    "operator": "rojo_blanco",
+    "number": "20",
+    "name": "BRONCE-LOMITAS",
+    "roads": 16,
+    "matched": 15,
+    "chains": 1,
+    "mapped_km": 1.44
+  },
+  {
+    "operator": "rojo_blanco",
+    "number": "21",
+    "name": "CIUDAD DEPORTIVA",
+    "roads": 17,
+    "matched": 16,
+    "chains": 3,
+    "mapped_km": 3.23
+  },
+  {
+    "operator": "rojo_blanco",
+    "number": "22",
+    "name": "CBTIS POPULAR",
+    "roads": 21,
+    "matched": 20,
+    "chains": 4,
+    "mapped_km": 7.63
+  },
+  {
+    "operator": "rojo_blanco",
+    "number": "23",
+    "name": "BRONCE MARGARITAS",
+    "roads": 21,
+    "matched": 19,
+    "chains": 0,
+    "mapped_km": 0.0
+  },
+  {
+    "operator": "rojo_blanco",
+    "number": "24",
+    "name": "CHAPINGO",
+    "roads": 23,
+    "matched": 22,
+    "chains": 3,
+    "mapped_km": 3.87
+  },
+  {
+    "operator": "rojo_blanco",
+    "number": "25",
+    "name": "RAMPA LIENZO CHARRO",
+    "roads": 26,
+    "matched": 22,
+    "chains": 4,
+    "mapped_km": 4.0
+  },
+  {
+    "operator": "rojo_blanco",
+    "number": "26",
+    "name": "SEXTO AYUNTAMIENTO",
+    "roads": 26,
+    "matched": 22,
+    "chains": 3,
+    "mapped_km": 1.23
+  },
+  {
+    "operator": "rojo_blanco",
+    "number": "27",
+    "name": "CORTEZ SAN RAFAEL",
+    "roads": 20,
+    "matched": 17,
+    "chains": 0,
+    "mapped_km": 0.0
+  },
+  {
+    "operator": "rojo_blanco",
+    "number": "28",
+    "name": "CORTEZ MAGALLON",
+    "roads": 18,
+    "matched": 16,
+    "chains": 1,
+    "mapped_km": 0.34
+  },
+  {
+    "operator": "rojo_blanco",
+    "number": "29",
+    "name": "PRESA SAN RAFAEL",
+    "roads": 26,
+    "matched": 23,
+    "chains": 2,
+    "mapped_km": 8.91
+  },
+  {
+    "operator": "rojo_blanco",
+    "number": "30",
+    "name": "PRESA MAGALLON",
+    "roads": 26,
+    "matched": 22,
+    "chains": 2,
+    "mapped_km": 8.91
+  },
+  {
+    "operator": "rojo_blanco",
+    "number": "31",
+    "name": "PILAS, LOMA-LINDA-CENTRO",
+    "roads": 20,
+    "matched": 16,
+    "chains": 3,
+    "mapped_km": 2.06
+  },
+  {
+    "operator": "rojo_blanco",
+    "number": "32",
+    "name": "CIPRÉS SAN RAFAEL",
+    "roads": 32,
+    "matched": 25,
+    "chains": 3,
+    "mapped_km": 6.39
+  },
+  {
+    "operator": "rojo_blanco",
+    "number": "33",
+    "name": "CIPRÉS MAGALLON",
+    "roads": 22,
+    "matched": 18,
+    "chains": 1,
+    "mapped_km": 2.52
+  },
+  {
+    "operator": "rojo_blanco",
+    "number": "34",
+    "name": "ONCE Y MÉXICO – CBTIS",
+    "roads": 11,
+    "matched": 10,
+    "chains": 0,
+    "mapped_km": 0.0
+  },
+  {
+    "operator": "rojo_blanco",
+    "number": "35",
+    "name": "AMP. CHAPULTEPEC",
+    "roads": 19,
+    "matched": 15,
+    "chains": 1,
+    "mapped_km": 0.59
+  },
+  {
+    "operator": "rojo_blanco",
+    "number": "36",
+    "name": "LIBRAMIENTO",
+    "roads": 25,
+    "matched": 17,
+    "chains": 1,
+    "mapped_km": 0.66
+  },
+  {
+    "operator": "rojo_blanco",
+    "number": "37",
+    "name": "CAÑÓN- ENCINOS",
+    "roads": 9,
+    "matched": 7,
+    "chains": 0,
+    "mapped_km": 0.0
+  },
+  {
+    "operator": "amarillo_blanco",
+    "number": "1",
+    "name": "AEROPUERTO VILLAS DEL REAL 1-3",
+    "roads": 30,
+    "matched": 29,
+    "chains": 7,
+    "mapped_km": 7.15
+  },
+  {
+    "operator": "amarillo_blanco",
+    "number": "2",
+    "name": "ÁGUILAS 89",
+    "roads": 30,
+    "matched": 24,
+    "chains": 4,
+    "mapped_km": 5.23
+  },
+  {
+    "operator": "amarillo_blanco",
+    "number": "3",
+    "name": "AMPLIACIÓN INFONAVIT",
+    "roads": 29,
+    "matched": 27,
+    "chains": 4,
+    "mapped_km": 7.43
+  },
+  {
+    "operator": "amarillo_blanco",
+    "number": "4",
+    "name": "AMPLIACIÓN-CARRANZA CÁRCEL",
+    "roads": 52,
+    "matched": 47,
+    "chains": 6,
+    "mapped_km": 6.16
+  },
+  {
+    "operator": "amarillo_blanco",
+    "number": "5",
+    "name": "AZTECA",
+    "roads": 16,
+    "matched": 16,
+    "chains": 1,
+    "mapped_km": 0.51
+  },
+  {
+    "operator": "amarillo_blanco",
+    "number": "6",
+    "name": "CHAPULTEPEC-TODOS SANTOS",
+    "roads": 29,
+    "matched": 27,
+    "chains": 5,
+    "mapped_km": 5.87
+  },
+  {
+    "operator": "amarillo_blanco",
+    "number": "7",
+    "name": "ESCORPIÓN RESIDENCIAL VALLE DE CHAPULTEPEC",
+    "roads": 30,
+    "matched": 29,
+    "chains": 4,
+    "mapped_km": 6.64
+  },
+  {
+    "operator": "amarillo_blanco",
+    "number": "8",
+    "name": "ESPERANZA-VILLA BONITA",
+    "roads": 45,
+    "matched": 40,
+    "chains": 8,
+    "mapped_km": 8.36
+  },
+  {
+    "operator": "amarillo_blanco",
+    "number": "9",
+    "name": "GALLO",
+    "roads": 42,
+    "matched": 34,
+    "chains": 5,
+    "mapped_km": 6.99
+  },
+  {
+    "operator": "amarillo_blanco",
+    "number": "10",
+    "name": "GLOBOS CASETA-CÁRCEL",
+    "roads": 19,
+    "matched": 15,
+    "chains": 1,
+    "mapped_km": 2.41
+  },
+  {
+    "operator": "amarillo_blanco",
+    "number": "11",
+    "name": "GOMEZ MORÍN",
+    "roads": 40,
+    "matched": 32,
+    "chains": 5,
+    "mapped_km": 6.02
+  },
+  {
+    "operator": "amarillo_blanco",
+    "number": "12",
+    "name": "JOYITA",
+    "roads": 34,
+    "matched": 33,
+    "chains": 4,
+    "mapped_km": 5.82
+  },
+  {
+    "operator": "amarillo_blanco",
+    "number": "13",
+    "name": "LOMAS DEL PEDREGAL –CIPRES",
+    "roads": 13,
+    "matched": 11,
+    "chains": 1,
+    "mapped_km": 0.66
+  },
+  {
+    "operator": "amarillo_blanco",
+    "number": "14",
+    "name": "LOMAS DEL PEDREGAL",
+    "roads": 41,
+    "matched": 34,
+    "chains": 6,
+    "mapped_km": 5.51
+  },
+  {
+    "operator": "amarillo_blanco",
+    "number": "15",
+    "name": "LOMAS DEL SAUZAL",
+    "roads": 40,
+    "matched": 32,
+    "chains": 4,
+    "mapped_km": 2.96
+  },
+  {
+    "operator": "amarillo_blanco",
+    "number": "16",
+    "name": "PRADERAS DEL CIPRÉS",
+    "roads": 28,
+    "matched": 23,
+    "chains": 4,
+    "mapped_km": 4.1
+  },
+  {
+    "operator": "amarillo_blanco",
+    "number": "17",
+    "name": "ROBLE- 17 DE ABRIL-DIACO",
+    "roads": 34,
+    "matched": 26,
+    "chains": 1,
+    "mapped_km": 0.99
+  },
+  {
+    "operator": "amarillo_blanco",
+    "number": "18",
+    "name": "RUTA AEROPUERTO VILLAS 2-3 PALMAS",
+    "roads": 29,
+    "matched": 27,
+    "chains": 5,
+    "mapped_km": 7.93
+  },
+  {
+    "operator": "amarillo_blanco",
+    "number": "19",
+    "name": "VILLAS DEL REAL 4- DIACO",
+    "roads": 35,
+    "matched": 31,
+    "chains": 5,
+    "mapped_km": 5.4
+  },
+  {
+    "operator": "amarillo_blanco",
+    "number": "20",
+    "name": "VILLAS 6 Y 7",
+    "roads": 32,
+    "matched": 29,
+    "chains": 6,
+    "mapped_km": 8.4
+  }
+]
