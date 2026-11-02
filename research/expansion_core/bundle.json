@@ -481,40 +481,6 @@
       ],
       "verification_date": "2026-11-02",
       "notes": "Source-specific route family; legal carrier, detailed branch identity and operating calendar remain unverified."
-    },
-    {
-      "id": "enruta_route_5f4d0a14-9487-466c-94a2-097a70eec76c",
-      "name": "TAXI NEGRO Y ROJO PRESA",
-      "operator_id": "op_unknown_tijuana_shared_taxi",
-      "mode": "shared_taxi",
-      "municipalities": [
-        "Tijuana"
-      ],
-      "origin": "DELEGACIÓN LA PRESA",
-      "destination": "PRESA",
-      "service_status": "published_catalog_operational_status_unverified",
-      "source_ids": [
-        "enruta_source_5f4d0a14-9487-466c-94a2-097a70eec76c"
-      ],
-      "verification_date": "2026-11-02",
-      "notes": "Source-specific route family; legal carrier, detailed branch identity and operating calendar remain unverified."
-    },
-    {
-      "id": "enruta_route_e89e3e5b-0f0f-4885-bc9f-9bf9b147be0f",
-      "name": "TAXI NEGRO Y ROJO TERRAZAS DE LA PRESA",
-      "operator_id": "op_unknown_tijuana_shared_taxi",
-      "mode": "shared_taxi",
-      "municipalities": [
-        "Tijuana"
-      ],
-      "origin": "5Y10",
-      "destination": "TERRAZAS DE LA PRESA",
-      "service_status": "published_catalog_operational_status_unverified",
-      "source_ids": [
-        "enruta_source_e89e3e5b-0f0f-4885-bc9f-9bf9b147be0f"
-      ],
-      "verification_date": "2026-11-02",
-      "notes": "Source-specific route family; legal carrier, detailed branch identity and operating calendar remain unverified."
     }
   ],
   "patterns": [
@@ -48148,7 +48114,7 @@
     },
     {
       "id": "enruta_pattern_0d616493-373f-44f0-b962-086c7e3a7b04",
-      "route_id": "tec_hongo_2",
+      "route_id": "tec_hongo_3",
       "direction": "source trace; orientation and out/return segmentation unverified",
       "geometry": {
         "type": "LineString",
@@ -53929,7 +53895,7 @@
       "service_status": "published_catalog_operational_status_unverified",
       "default_visibility": false,
       "verification_date": "2026-11-02",
-      "notes": "Exact community-published coordinates. Supplemental source trace starts off to avoid overpainting better-established/source-specific shapes. Do not infer reverse service, street-side boarding or frequency from linework. Catalog start/end text: Inicio → Fin"
+      "notes": "Exact community-published coordinates. Supplemental source trace starts off to avoid overpainting better-established/source-specific shapes. Do not infer reverse service, street-side boarding or frequency from linework. Catalog start/end text: Inicio → Fin Catalog labels this Hongo Ruta2; actual extent is Tecate–La Rumorosa, corresponding to operator Ruta3. Numbering conflict retained."
     },
     {
       "id": "enruta_pattern_2cbf5601-c977-4d8d-aaf5-6c2d11f9fca4",
@@ -74253,7 +74219,7 @@
     },
     {
       "id": "enruta_pattern_5bca3d3f-23b8-4b2a-b2cc-e5e3dd6191e3",
-      "route_id": "tj_tvc5vs",
+      "route_id": "tj_tbdncav",
       "direction": "source trace; orientation and out/return segmentation unverified",
       "geometry": {
         "type": "LineString",
@@ -75774,7 +75740,7 @@
       "service_status": "published_catalog_operational_status_unverified",
       "default_visibility": false,
       "verification_date": "2026-11-02",
-      "notes": "Exact community-published coordinates. Supplemental source trace starts off to avoid overpainting better-established/source-specific shapes. Do not infer reverse service, street-side boarding or frequency from linework. Catalog start/end text: PLAZA CARRUSEL → VILLA DEL SOL"
+      "notes": "Exact community-published coordinates. Supplemental source trace starts off to avoid overpainting better-established/source-specific shapes. Do not infer reverse service, street-side boarding or frequency from linework. Catalog start/end text: PLAZA CARRUSEL → VILLA DEL SOL Catalog Villa del Sol wording conflicts with matching Carrusel–Villa Fontana trace; source-specific naming not independently resolved."
     },
     {
       "id": "enruta_pattern_5153cfdc-c523-4f2d-b41c-21d0a797104d",
@@ -79596,7 +79562,7 @@
     },
     {
       "id": "enruta_pattern_5f4d0a14-9487-466c-94a2-097a70eec76c",
-      "route_id": "enruta_route_5f4d0a14-9487-466c-94a2-097a70eec76c",
+      "route_id": "tj_tnjvf",
       "direction": "source trace; orientation and out/return segmentation unverified",
       "geometry": {
         "type": "LineString",
@@ -81407,13 +81373,14 @@
       "source_created_at": "2026-01-31T21:37:56.030406+00:00",
       "source_updated_at": "2026-04-08T05:54:12.612+00:00",
       "service_status": "published_catalog_operational_status_unverified",
-      "default_visibility": true,
+      "default_visibility": false,
       "verification_date": "2026-11-02",
-      "notes": "Exact community-published coordinates. Supplemental source trace starts off to avoid overpainting better-established/source-specific shapes. Do not infer reverse service, street-side boarding or frequency from linework. Catalog start/end text: DELEGACIÓN LA PRESA → PRESA"
+      "notes": "Exact community-published coordinates. Supplemental source trace starts off to avoid overpainting better-established/source-specific shapes. Do not infer reverse service, street-side boarding or frequency from linework. Catalog start/end text: DELEGACIÓN LA PRESA → PRESA Presa title conflicts with trace overlapping Jardines de la Mesa–Villa Fontana. Association retains a conflicting source record, not independently verified same-service identity.",
+      "quality_flag": "source_route_identity_conflict"
     },
     {
       "id": "enruta_pattern_e89e3e5b-0f0f-4885-bc9f-9bf9b147be0f",
-      "route_id": "enruta_route_e89e3e5b-0f0f-4885-bc9f-9bf9b147be0f",
+      "route_id": "tj_tnr5c",
       "direction": "source trace; orientation and out/return segmentation unverified",
       "geometry": {
         "type": "LineString",
@@ -82928,9 +82895,9 @@
       "source_created_at": "2026-01-31T09:31:17.295986+00:00",
       "source_updated_at": "2026-01-31T09:38:17.559+00:00",
       "service_status": "published_catalog_operational_status_unverified",
-      "default_visibility": true,
+      "default_visibility": false,
       "verification_date": "2026-11-02",
-      "notes": "Exact community-published coordinates. Supplemental source trace starts off to avoid overpainting better-established/source-specific shapes. Do not infer reverse service, street-side boarding or frequency from linework. Catalog start/end text: 5Y10 → TERRAZAS DE LA PRESA"
+      "notes": "Exact community-published coordinates. Supplemental source trace starts off to avoid overpainting better-established/source-specific shapes. Do not infer reverse service, street-side boarding or frequency from linework. Catalog start/end text: 5Y10 → TERRAZAS DE LA PRESA Catalog Terrazas de la Presa wording conflicts with identical 5y10–Colinas de la Presa trace; no additional family counted."
     },
     {
       "id": "enruta_pattern_a249dfe0-7c4e-492d-8748-04d811dfe0d5",
@@ -89020,7 +88987,7 @@
       "service_status": "published_catalog_operational_status_unverified",
       "default_visibility": false,
       "verification_date": "2026-11-02",
-      "notes": "Exact community-published coordinates. Supplemental source trace starts off to avoid overpainting better-established/source-specific shapes. Do not infer reverse service, street-side boarding or frequency from linework. Catalog start/end text: CASAS BETA → CENTRO"
+      "notes": "Exact community-published coordinates. Supplemental source trace starts off to avoid overpainting better-established/source-specific shapes. Do not infer reverse service, street-side boarding or frequency from linework. Catalog start/end text: CASAS BETA → CENTRO PARTIAL SOURCE EXTENT: trace covers only the eastern neighborhood/5y10 portion; advertised Centro continuation is absent and has not been drawn."
     },
     {
       "id": "enruta_pattern_6666ced9-bbae-4f0e-a48e-2a60d12baaa5",
@@ -90714,7 +90681,7 @@
       "service_status": "published_catalog_operational_status_unverified",
       "default_visibility": false,
       "verification_date": "2026-11-02",
-      "notes": "Exact community-published coordinates. Supplemental source trace starts off to avoid overpainting better-established/source-specific shapes. Do not infer reverse service, street-side boarding or frequency from linework. Catalog start/end text: CAÑADA VERDE → CENTRO"
+      "notes": "Exact community-published coordinates. Supplemental source trace starts off to avoid overpainting better-established/source-specific shapes. Do not infer reverse service, street-side boarding or frequency from linework. Catalog start/end text: CAÑADA VERDE → CENTRO PARTIAL SOURCE EXTENT: trace covers only the eastern neighborhood/5y10 portion; advertised Centro continuation is absent and has not been drawn."
     }
   ],
   "stops": [
@@ -93039,7 +93006,7 @@
     },
     {
       "id": "enruta_fare_5f4d0a14-9487-466c-94a2-097a70eec76c_normal_price",
-      "route_id": "enruta_route_5f4d0a14-9487-466c-94a2-097a70eec76c",
+      "route_id": "tj_tnjvf",
       "pattern_id": "enruta_pattern_5f4d0a14-9487-466c-94a2-097a70eec76c",
       "amount": 15,
       "currency": "MXN",
@@ -93238,7 +93205,7 @@
     },
     {
       "id": "enruta_gap_0d616493-373f-44f0-b962-086c7e3a7b04",
-      "route_id": "tec_hongo_2",
+      "route_id": "tec_hongo_3",
       "source_ids": [
         "enruta_source_0d616493-373f-44f0-b962-086c7e3a7b04"
       ],
@@ -93381,7 +93348,7 @@
     },
     {
       "id": "enruta_gap_5bca3d3f-23b8-4b2a-b2cc-e5e3dd6191e3",
-      "route_id": "tj_tvc5vs",
+      "route_id": "tj_tbdncav",
       "source_ids": [
         "enruta_source_5bca3d3f-23b8-4b2a-b2cc-e5e3dd6191e3"
       ],
@@ -93414,7 +93381,7 @@
     },
     {
       "id": "enruta_gap_5f4d0a14-9487-466c-94a2-097a70eec76c",
-      "route_id": "enruta_route_5f4d0a14-9487-466c-94a2-097a70eec76c",
+      "route_id": "tj_tnjvf",
       "source_ids": [
         "enruta_source_5f4d0a14-9487-466c-94a2-097a70eec76c"
       ],
@@ -93425,7 +93392,7 @@
     },
     {
       "id": "enruta_gap_e89e3e5b-0f0f-4885-bc9f-9bf9b147be0f",
-      "route_id": "enruta_route_e89e3e5b-0f0f-4885-bc9f-9bf9b147be0f",
+      "route_id": "tj_tnr5c",
       "source_ids": [
         "enruta_source_e89e3e5b-0f0f-4885-bc9f-9bf9b147be0f"
       ],
@@ -93613,7 +93580,7 @@
     },
     {
       "id": "enruta_match_0d616493-373f-44f0-b962-086c7e3a7b04",
-      "canonical_route_id": "tec_hongo_2",
+      "canonical_route_id": "tec_hongo_3",
       "source_record_id": "enruta_record_0d616493-373f-44f0-b962-086c7e3a7b04",
       "disposition": "source_specific_pattern_of_existing_family",
       "reason": "Explicit name, livery, municipality, endpoint and trace review; no assumed additional vehicle service."
@@ -93697,7 +93664,7 @@
     },
     {
       "id": "enruta_match_5bca3d3f-23b8-4b2a-b2cc-e5e3dd6191e3",
-      "canonical_route_id": "tj_tvc5vs",
+      "canonical_route_id": "tj_tbdncav",
       "source_record_id": "enruta_record_5bca3d3f-23b8-4b2a-b2cc-e5e3dd6191e3",
       "disposition": "source_specific_pattern_of_existing_family",
       "reason": "Explicit name, livery, municipality, endpoint and trace review; no assumed additional vehicle service."
@@ -93718,14 +93685,14 @@
     },
     {
       "id": "enruta_match_5f4d0a14-9487-466c-94a2-097a70eec76c",
-      "canonical_route_id": "enruta_route_5f4d0a14-9487-466c-94a2-097a70eec76c",
+      "canonical_route_id": "tj_tnjvf",
       "source_record_id": "enruta_record_5f4d0a14-9487-466c-94a2-097a70eec76c",
       "disposition": "source_specific_pattern_of_existing_family",
       "reason": "Explicit name, livery, municipality, endpoint and trace review; no assumed additional vehicle service."
     },
     {
       "id": "enruta_match_e89e3e5b-0f0f-4885-bc9f-9bf9b147be0f",
-      "canonical_route_id": "enruta_route_e89e3e5b-0f0f-4885-bc9f-9bf9b147be0f",
+      "canonical_route_id": "tj_tnr5c",
       "source_record_id": "enruta_record_e89e3e5b-0f0f-4885-bc9f-9bf9b147be0f",
       "disposition": "source_specific_pattern_of_existing_family",
       "reason": "Explicit name, livery, municipality, endpoint and trace review; no assumed additional vehicle service."
@@ -141879,7 +141846,7 @@
     },
     {
       "id": "enruta_record_0d616493-373f-44f0-b962-086c7e3a7b04",
-      "canonical_route_id": "tec_hongo_2",
+      "canonical_route_id": "tec_hongo_3",
       "source_route_id": "0d616493-373f-44f0-b962-086c7e3a7b04",
       "source_ids": [
         "enruta_source_0d616493-373f-44f0-b962-086c7e3a7b04"
@@ -169106,7 +169073,7 @@
     },
     {
       "id": "enruta_record_5bca3d3f-23b8-4b2a-b2cc-e5e3dd6191e3",
-      "canonical_route_id": "tj_tvc5vs",
+      "canonical_route_id": "tj_tbdncav",
       "source_route_id": "5bca3d3f-23b8-4b2a-b2cc-e5e3dd6191e3",
       "source_ids": [
         "enruta_source_5bca3d3f-23b8-4b2a-b2cc-e5e3dd6191e3"
@@ -174609,7 +174576,7 @@
     },
     {
       "id": "enruta_record_5f4d0a14-9487-466c-94a2-097a70eec76c",
-      "canonical_route_id": "enruta_route_5f4d0a14-9487-466c-94a2-097a70eec76c",
+      "canonical_route_id": "tj_tnjvf",
       "source_route_id": "5f4d0a14-9487-466c-94a2-097a70eec76c",
       "source_ids": [
         "enruta_source_5f4d0a14-9487-466c-94a2-097a70eec76c"
@@ -176460,7 +176427,7 @@
     },
     {
       "id": "enruta_record_e89e3e5b-0f0f-4885-bc9f-9bf9b147be0f",
-      "canonical_route_id": "enruta_route_e89e3e5b-0f0f-4885-bc9f-9bf9b147be0f",
+      "canonical_route_id": "tj_tnr5c",
       "source_route_id": "e89e3e5b-0f0f-4885-bc9f-9bf9b147be0f",
       "source_ids": [
         "enruta_source_e89e3e5b-0f0f-4885-bc9f-9bf9b147be0f"

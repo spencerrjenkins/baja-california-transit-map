@@ -129,6 +129,68 @@
       "locator": "Annex1,PDFpp10–17,routeIDs1–129; Annex2 repeats the roster under older-vehicle tariffs",
       "notes": "Scanned26-page document retrieved in full. Route table transcribed using OCR grid cells plus numbering continuity and visual checks; route125reads5TA DE CEDROS,notIsla de Cedros. Different tariffs/annexes are not extra routes.2017existence/authorisation does not establish2026operation.",
       "sha256": "f86f0b301c71249b0d6758fca8ffe213a1a7aac71e93955949c461d3c0d401df"
+    },
+    {
+      "id": "tjx_src_cedros_semar",
+      "url": "https://digaohm.semar.gob.mx/cuestionarios/cnarioIslacedros.pdf",
+      "title": "SEMAR port profile — historic Cedros airport/town ground transport",
+      "retrieved_at": "2026-11-02",
+      "publication_date": null,
+      "evidence_type": "official_historical_port_profile",
+      "status": "opened_full_content",
+      "rights": "Source retains its rights; no general open-data licence found. Attributed route facts and coordinates are included in this research compilation. No source HTML, images, logos, map tiles or complete creative map styling are redistributed. Do not assume unrestricted downstream reuse.",
+      "locator": "PDFp25,section8 Transporte",
+      "document_creation_metadata": "2013-07-01; file metadata only, not an operating effective date",
+      "notes": "Underlying25-page PDF opened. It describes public ground transport generally between the PuntaMorro airport and Cedros town, without naming carrier, vehicle, boarding point, fare or timetable. File metadata indicates2013; current operation and relation to the OSM bus lines remain unverified.",
+      "sha256": "70327b165d5b5695d5640b11ee2b4ae96e8450bf05c815d333127354189e378b"
+    },
+    {
+      "id": "tjx_src_cedros_employee_contract",
+      "url": "https://www.sindicato-salinero.org.mx/images/images-original/TRANSPORTE%20DE%20PERSONAL%20I.C.%282%29.pdf",
+      "title": "ESSA2021 contract — employee transportation Cedros town/MorroRedondo",
+      "retrieved_at": "2026-11-02",
+      "publication_date": null,
+      "evidence_type": "published_employer_transport_contract",
+      "status": "opened_full_content",
+      "rights": "Source retains its rights; no general open-data licence found. Attributed route facts and coordinates are included in this research compilation. No source HTML, images, logos, map tiles or complete creative map styling are redistributed. Do not assume unrestricted downstream reuse.",
+      "document_fact_year": 2021,
+      "locator": "PDFp3,contractESSA-GAA-007-2021,firstclause andshift-journeytable",
+      "notes": "Scanned contract retrieved and page3 visually read. Its object is carrying ESSA employees between Cedros town and the industrial MorroRedondo area, with journeys tied to work shifts. These are not public departure times or fares. The contract does not establish whether the OSM route is the same service or whether a separate public service exists.",
+      "sha256": "b3b6d2878f8965f71d034292c73a18d077996fd32158015eff0d81c7cb1cb0c4"
+    },
+    {
+      "id": "tjx_src_osm_cedros_3211507",
+      "url": "https://www.openstreetmap.org/relation/3211507",
+      "title": "OpenStreetMap bus relation — Ruta Secundaria",
+      "retrieved_at": "2026-11-02",
+      "publication_date": null,
+      "evidence_type": "community_transport_relation",
+      "status": "opened_full_content",
+      "rights": "© OpenStreetMap contributors. OSM coordinates/tags are available under the Open Database License1.0 (ODbL); https://www.openstreetmap.org/copyright . OSM source-specific conditions are retained; this does not license unrelated catalog inputs.",
+      "source_osm_relation_id": 3211507,
+      "source_osm_version": 2,
+      "source_osm_last_modified": "2014-12-20T21:14:09Z",
+      "geometry_snapshot": "2026-10-31T21:23:06Z",
+      "geometry_bulk_source": "https://download.geofabrik.de/north-america/mexico.html",
+      "notes": "Exact relation membership and source way coordinates from the public Mexico OSM snapshot. Relation edit dates are2014/2021 and are not evidence of current operation. A bus tag alone does not prove unrestricted public access.",
+      "sha256": "42b5011eca5589ac083a7e6ee15618d8d78b45a79d05a78093ef08833e5246a7"
+    },
+    {
+      "id": "tjx_src_osm_cedros_3215158",
+      "url": "https://www.openstreetmap.org/relation/3215158",
+      "title": "OpenStreetMap bus relation — Pueblo -Morro",
+      "retrieved_at": "2026-11-02",
+      "publication_date": null,
+      "evidence_type": "community_transport_relation",
+      "status": "opened_full_content",
+      "rights": "© OpenStreetMap contributors. OSM coordinates/tags are available under the Open Database License1.0 (ODbL); https://www.openstreetmap.org/copyright . OSM source-specific conditions are retained; this does not license unrelated catalog inputs.",
+      "source_osm_relation_id": 3215158,
+      "source_osm_version": 3,
+      "source_osm_last_modified": "2021-05-05T04:32:35Z",
+      "geometry_snapshot": "2026-10-31T21:23:06Z",
+      "geometry_bulk_source": "https://download.geofabrik.de/north-america/mexico.html",
+      "notes": "Exact relation membership and source way coordinates from the public Mexico OSM snapshot. Relation edit dates are2014/2021 and are not evidence of current operation. A bus tag alone does not prove unrestricted public access.",
+      "sha256": "6d98dd498cd88fe6403d5c22b9818fd51498bedfa45ce8bb8f8aae9f12f51c52"
     }
   ],
   "operators": [
@@ -210,6 +272,15 @@
       "source_ids": [
         "tjx_src_moovit_index",
         "tjx_src_ruta664_map"
+      ]
+    },
+    {
+      "id": "tjx_op_cedros_bus_unknown",
+      "name": "Operator unresolved — community-mapped Isla de Cedros bus relations",
+      "operator_identity_status": "unresolved; not automatically the ESSA employer/union contractor",
+      "timezone": "America/Tijuana",
+      "source_ids": [
+        "tjx_src_cedros_semar"
       ]
     }
   ],
@@ -1155,6 +1226,60 @@
       "eligibility": "Teachers and students only; current enrollment/registration rules unverified",
       "wheelchair_accessibility": "unknown",
       "notes": "Undated community map route, retained to expose a previously omitted service lead. Route identity is also listed in the currently accessible Moovit catalog where linked, but this does not establish current operation. Source-level timing and fare figures are undated and are not presented as current. Vehicle/operator group is a published livery classification, not a certified current concession holder."
+    },
+    {
+      "id": "tjx_cedros_osm_3211507",
+      "name": "Ruta Secundaria — Isla de Cedros (access/currentness unverified)",
+      "operator_id": "tjx_op_cedros_bus_unknown",
+      "mode": "local_bus",
+      "source_route_id": "3211507",
+      "source_route_ref": null,
+      "municipalities": [
+        "Ensenada"
+      ],
+      "origin": null,
+      "destination": null,
+      "source_ids": [
+        "tjx_src_osm_cedros_3211507",
+        "tjx_src_cedros_semar",
+        "tjx_src_cedros_employee_contract"
+      ],
+      "service_status": "existence_unresolved_public_access_unverified",
+      "status_as_of": null,
+      "geometry_class": "source_vector",
+      "eligibility": "Public boarding is not established. The same corridor also hosts ESSA employee transport; do not assume access to company buses.",
+      "wheelchair_accessibility": "unknown",
+      "fare_summary": null,
+      "schedule_evidence_type": "unknown",
+      "route_family_identity_status": "Two OSM source relations; they may be branches, older configurations or different services. No independent count of current island route families is established.",
+      "notes": "Community source explicitly tags bus, not shared taxi. Exact source geometry is retained off by default. Current operation, operator, public eligibility, boarding stops, schedules and fares are unknown. A historical SEMAR profile reports airport/town public ground transport but does not identify either exact OSM relation. A2021 employer-only transport contract creates a material public-access uncertainty; its work-shift table is not a public timetable."
+    },
+    {
+      "id": "tjx_cedros_osm_3215158",
+      "name": "Ruta002 — Pueblo–Morro, Isla de Cedros (access/currentness unverified)",
+      "operator_id": "tjx_op_cedros_bus_unknown",
+      "mode": "local_bus",
+      "source_route_id": "3215158",
+      "source_route_ref": "002",
+      "municipalities": [
+        "Ensenada"
+      ],
+      "origin": "Pueblo de Cedros",
+      "destination": "Morro, source wording",
+      "source_ids": [
+        "tjx_src_osm_cedros_3215158",
+        "tjx_src_cedros_semar",
+        "tjx_src_cedros_employee_contract"
+      ],
+      "service_status": "existence_unresolved_public_access_unverified",
+      "status_as_of": null,
+      "geometry_class": "source_vector",
+      "eligibility": "Public boarding is not established. The same corridor also hosts ESSA employee transport; do not assume access to company buses.",
+      "wheelchair_accessibility": "unknown",
+      "fare_summary": null,
+      "schedule_evidence_type": "unknown",
+      "route_family_identity_status": "Two OSM source relations; they may be branches, older configurations or different services. No independent count of current island route families is established.",
+      "notes": "Community source explicitly tags bus, not shared taxi. Exact source geometry is retained off by default. Current operation, operator, public eligibility, boarding stops, schedules and fares are unknown. A historical SEMAR profile reports airport/town public ground transport but does not identify either exact OSM relation. A2021 employer-only transport contract creates a material public-access uncertainty; its work-shift table is not a public timetable."
     }
   ],
   "patterns": [
@@ -60160,6 +60285,919 @@
       "service_status": "historical_or_currentness_unresolved",
       "notes": "Undated Ruta 664 trace. Retained as a source-specific variant; do not infer that all published variants run concurrently or that a closed line is a one-way journey. Undated historic fare/hour labels require fresh operator verification.",
       "shape_length_km": 37.327
+    },
+    {
+      "id": "tjx_cedros_osm_3211507_source_members",
+      "route_id": "tjx_cedros_osm_3211507",
+      "direction": "OSM relation membership; direction/order of vehicle travel unverified",
+      "geometry": {
+        "type": "MultiLineString",
+        "coordinates": [
+          [
+            [
+              -115.1970792,
+              28.0885469
+            ],
+            [
+              -115.1970187,
+              28.0885596
+            ],
+            [
+              -115.1969558,
+              28.0885741
+            ],
+            [
+              -115.1968619,
+              28.0886238
+            ],
+            [
+              -115.1968083,
+              28.0886829
+            ],
+            [
+              -115.1965052,
+              28.0890982
+            ],
+            [
+              -115.1964408,
+              28.0891574
+            ],
+            [
+              -115.1957636,
+              28.0895123
+            ],
+            [
+              -115.1956683,
+              28.089549
+            ],
+            [
+              -115.1955436,
+              28.0895703
+            ],
+            [
+              -115.1954135,
+              28.0895762
+            ],
+            [
+              -115.194916,
+              28.0894981
+            ],
+            [
+              -115.1947899,
+              28.0895029
+            ],
+            [
+              -115.1939718,
+              28.0897229
+            ],
+            [
+              -115.1935346,
+              28.0898791
+            ],
+            [
+              -115.1933992,
+              28.0899572
+            ],
+            [
+              -115.1932624,
+              28.0901086
+            ],
+            [
+              -115.1929432,
+              28.0905452
+            ],
+            [
+              -115.1928252,
+              28.0906316
+            ],
+            [
+              -115.1926509,
+              28.0907014
+            ],
+            [
+              -115.1924872,
+              28.0907428
+            ],
+            [
+              -115.1921895,
+              28.0907688
+            ],
+            [
+              -115.1920018,
+              28.0908138
+            ],
+            [
+              -115.1914385,
+              28.0910397
+            ],
+            [
+              -115.1912802,
+              28.0911415
+            ],
+            [
+              -115.1911488,
+              28.0913994
+            ],
+            [
+              -115.1909879,
+              28.0917851
+            ],
+            [
+              -115.1908726,
+              28.0919957
+            ],
+            [
+              -115.1907465,
+              28.0923246
+            ],
+            [
+              -115.1907036,
+              28.0923956
+            ],
+            [
+              -115.1905882,
+              28.092508
+            ],
+            [
+              -115.1905346,
+              28.0925411
+            ],
+            [
+              -115.1904716,
+              28.0925577
+            ],
+            [
+              -115.1902771,
+              28.0925458
+            ],
+            [
+              -115.1900679,
+              28.0925127
+            ],
+            [
+              -115.1899606,
+              28.0925092
+            ],
+            [
+              -115.1898694,
+              28.0925387
+            ],
+            [
+              -115.1895636,
+              28.0929061
+            ],
+            [
+              -115.1894952,
+              28.0929883
+            ],
+            [
+              -115.1894295,
+              28.0930404
+            ],
+            [
+              -115.1893578,
+              28.0930528
+            ],
+            [
+              -115.1892773,
+              28.0930368
+            ],
+            [
+              -115.1890607,
+              28.0929517
+            ],
+            [
+              -115.1889709,
+              28.0929517
+            ],
+            [
+              -115.1886503,
+              28.0930451
+            ],
+            [
+              -115.1886021,
+              28.0930759
+            ],
+            [
+              -115.1884934,
+              28.0932178
+            ],
+            [
+              -115.1884418,
+              28.0932581
+            ],
+            [
+              -115.1883499,
+              28.0933095
+            ],
+            [
+              -115.18824,
+              28.0933539
+            ],
+            [
+              -115.1876754,
+              28.0936935
+            ]
+          ],
+          [
+            [
+              -115.1876754,
+              28.0936935
+            ],
+            [
+              -115.1873079,
+              28.0936461
+            ],
+            [
+              -115.1867621,
+              28.0935692
+            ],
+            [
+              -115.1865663,
+              28.0935326
+            ],
+            [
+              -115.186457,
+              28.0935136
+            ]
+          ]
+        ]
+      },
+      "geometry_class": "source_vector",
+      "source_ids": [
+        "tjx_src_osm_cedros_3211507"
+      ],
+      "source_feature_id": "OSMrelation3211507;ways238278454,318132977",
+      "source_member_way_ids": [
+        238278454,
+        318132977
+      ],
+      "geometry_confidence": "Exact OSM way coordinates; bus operations and public access unverified.",
+      "geometry_extent": "All listed relation-member ways, without invented connectors. Relation completeness for a full vehicle journey is unknown. No airport-terminal turn or boarding stop is inferred.",
+      "service_status": "existence_unresolved_public_access_unverified",
+      "default_visibility": false,
+      "shape_length_km": 1.308,
+      "notes": "Every source vertex is retained in separate member-way segments. No way was reversed, connected across a gap, simplified or extended to an airport/locality point. This is a mapped claim requiring operational/public-access confirmation."
+    },
+    {
+      "id": "tjx_cedros_osm_3215158_source_members",
+      "route_id": "tjx_cedros_osm_3215158",
+      "direction": "OSM relation membership; direction/order of vehicle travel unverified",
+      "geometry": {
+        "type": "MultiLineString",
+        "coordinates": [
+          [
+            [
+              -115.190493,
+              28.0445483
+            ],
+            [
+              -115.1904139,
+              28.0441021
+            ],
+            [
+              -115.1902731,
+              28.0435742
+            ],
+            [
+              -115.18975,
+              28.0419123
+            ],
+            [
+              -115.1895328,
+              28.0414661
+            ],
+            [
+              -115.1893196,
+              28.0411216
+            ],
+            [
+              -115.1890607,
+              28.0407665
+            ],
+            [
+              -115.1885363,
+              28.0401925
+            ]
+          ],
+          [
+            [
+              -115.1904877,
+              28.0455082
+            ],
+            [
+              -115.190493,
+              28.0445483
+            ]
+          ],
+          [
+            [
+              -115.1854144,
+              28.0976089
+            ],
+            [
+              -115.1856816,
+              28.0975871
+            ],
+            [
+              -115.1857544,
+              28.097575
+            ],
+            [
+              -115.1859476,
+              28.0975427
+            ],
+            [
+              -115.1860942,
+              28.0975183
+            ],
+            [
+              -115.1862699,
+              28.0974769
+            ],
+            [
+              -115.186585,
+              28.0973965
+            ],
+            [
+              -115.1868935,
+              28.0973243
+            ],
+            [
+              -115.1871753,
+              28.0972554
+            ],
+            [
+              -115.1872851,
+              28.0972214
+            ],
+            [
+              -115.1880227,
+              28.0970983
+            ],
+            [
+              -115.188472,
+              28.0970203
+            ],
+            [
+              -115.1891264,
+              28.0969055
+            ],
+            [
+              -115.1900759,
+              28.0967931
+            ],
+            [
+              -115.1907519,
+              28.0967434
+            ],
+            [
+              -115.1909275,
+              28.0967304
+            ],
+            [
+              -115.1912132,
+              28.0966299
+            ],
+            [
+              -115.1914506,
+              28.0965317
+            ],
+            [
+              -115.1916705,
+              28.0963968
+            ],
+            [
+              -115.1918583,
+              28.0962572
+            ],
+            [
+              -115.1920232,
+              28.0961495
+            ],
+            [
+              -115.1920366,
+              28.0961424
+            ],
+            [
+              -115.1925235,
+              28.0958455
+            ],
+            [
+              -115.1927233,
+              28.0956917
+            ],
+            [
+              -115.1928909,
+              28.0955249
+            ],
+            [
+              -115.1930143,
+              28.0953237
+            ],
+            [
+              -115.1930948,
+              28.0951262
+            ],
+            [
+              -115.1932061,
+              28.0947393
+            ],
+            [
+              -115.1932718,
+              28.0945891
+            ],
+            [
+              -115.1934032,
+              28.0943998
+            ],
+            [
+              -115.1934971,
+              28.0942945
+            ],
+            [
+              -115.1936049,
+              28.094177
+            ],
+            [
+              -115.1936892,
+              28.0940823
+            ],
+            [
+              -115.1937573,
+              28.0940058
+            ],
+            [
+              -115.1939276,
+              28.0938307
+            ],
+            [
+              -115.1944278,
+              28.0933539
+            ],
+            [
+              -115.1948731,
+              28.0929919
+            ],
+            [
+              -115.1949764,
+              28.0928925
+            ],
+            [
+              -115.1950313,
+              28.0928453
+            ],
+            [
+              -115.1951262,
+              28.0927532
+            ],
+            [
+              -115.1952419,
+              28.092644
+            ],
+            [
+              -115.1954538,
+              28.092424
+            ],
+            [
+              -115.1955543,
+              28.092308
+            ],
+            [
+              -115.1956804,
+              28.0921365
+            ],
+            [
+              -115.1957729,
+              28.0919709
+            ],
+            [
+              -115.1958816,
+              28.0917401
+            ],
+            [
+              -115.1958988,
+              28.091683
+            ],
+            [
+              -115.1959902,
+              28.0913793
+            ],
+            [
+              -115.1960064,
+              28.0912894
+            ],
+            [
+              -115.1960962,
+              28.090796
+            ],
+            [
+              -115.1961645,
+              28.0905203
+            ],
+            [
+              -115.1962329,
+              28.0903358
+            ],
+            [
+              -115.1963094,
+              28.0901926
+            ],
+            [
+              -115.1964428,
+              28.0899962
+            ],
+            [
+              -115.1964683,
+              28.0899562
+            ],
+            [
+              -115.1965603,
+              28.0898116
+            ],
+            [
+              -115.1966634,
+              28.0896496
+            ],
+            [
+              -115.1968244,
+              28.0893372
+            ],
+            [
+              -115.1969437,
+              28.0890012
+            ],
+            [
+              -115.1970792,
+              28.0885469
+            ],
+            [
+              -115.1971733,
+              28.088185
+            ],
+            [
+              -115.197212,
+              28.0880216
+            ],
+            [
+              -115.1973434,
+              28.0875128
+            ],
+            [
+              -115.1974292,
+              28.0872182
+            ],
+            [
+              -115.1974842,
+              28.0870289
+            ],
+            [
+              -115.1975401,
+              28.0868485
+            ],
+            [
+              -115.1975553,
+              28.0867993
+            ],
+            [
+              -115.1976062,
+              28.0865438
+            ],
+            [
+              -115.1977015,
+              28.0856777
+            ],
+            [
+              -115.1978141,
+              28.0849666
+            ],
+            [
+              -115.1978731,
+              28.0846767
+            ],
+            [
+              -115.1979549,
+              28.0844259
+            ],
+            [
+              -115.1980662,
+              28.0842117
+            ],
+            [
+              -115.1982446,
+              28.0839514
+            ],
+            [
+              -115.1984578,
+              28.0836923
+            ],
+            [
+              -115.1987663,
+              28.0834
+            ],
+            [
+              -115.1990841,
+              28.0830971
+            ],
+            [
+              -115.1992866,
+              28.082896
+            ],
+            [
+              -115.199465,
+              28.0826795
+            ],
+            [
+              -115.1996139,
+              28.0824641
+            ],
+            [
+              -115.1997453,
+              28.0822429
+            ],
+            [
+              -115.1999183,
+              28.0819222
+            ],
+            [
+              -115.2000859,
+              28.081656
+            ],
+            [
+              -115.2002402,
+              28.0814797
+            ],
+            [
+              -115.2004936,
+              28.0812099
+            ],
+            [
+              -115.2006814,
+              28.0809898
+            ],
+            [
+              -115.2008235,
+              28.0807863
+            ],
+            [
+              -115.2009416,
+              28.0805508
+            ],
+            [
+              -115.2010649,
+              28.0802077
+            ],
+            [
+              -115.2012178,
+              28.0795439
+            ],
+            [
+              -115.2012956,
+              28.0790316
+            ],
+            [
+              -115.2013238,
+              28.0787026
+            ],
+            [
+              -115.2013251,
+              28.0784873
+            ],
+            [
+              -115.2012929,
+              28.0782636
+            ],
+            [
+              -115.2012312,
+              28.078021
+            ],
+            [
+              -115.2008678,
+              28.0772093
+            ],
+            [
+              -115.2005982,
+              28.0767135
+            ],
+            [
+              -115.2003595,
+              28.0762189
+            ],
+            [
+              -115.1994288,
+              28.0739375
+            ],
+            [
+              -115.198313,
+              28.0712455
+            ],
+            [
+              -115.1981145,
+              28.0707425
+            ],
+            [
+              -115.1975137,
+              28.0689344
+            ],
+            [
+              -115.1973796,
+              28.0686042
+            ],
+            [
+              -115.1972616,
+              28.0683356
+            ],
+            [
+              -115.1971757,
+              28.0681368
+            ],
+            [
+              -115.1970926,
+              28.0678516
+            ],
+            [
+              -115.1966869,
+              28.066038
+            ],
+            [
+              -115.1962705,
+              28.0640682
+            ],
+            [
+              -115.1959097,
+              28.0625641
+            ],
+            [
+              -115.1958011,
+              28.0621961
+            ],
+            [
+              -115.1957005,
+              28.0619322
+            ],
+            [
+              -115.1955959,
+              28.0617286
+            ],
+            [
+              -115.1954135,
+              28.0614517
+            ],
+            [
+              -115.1951815,
+              28.0611712
+            ],
+            [
+              -115.1948825,
+              28.0607854
+            ],
+            [
+              -115.1942548,
+              28.0600445
+            ],
+            [
+              -115.1925288,
+              28.0580397
+            ],
+            [
+              -115.1906955,
+              28.0558053
+            ],
+            [
+              -115.1904327,
+              28.0554976
+            ],
+            [
+              -115.1900893,
+              28.0550313
+            ],
+            [
+              -115.1899593,
+              28.0548017
+            ],
+            [
+              -115.1898506,
+              28.0545957
+            ],
+            [
+              -115.1897997,
+              28.0544419
+            ],
+            [
+              -115.1897796,
+              28.054249
+            ],
+            [
+              -115.1897822,
+              28.0540844
+            ],
+            [
+              -115.1898171,
+              28.0539306
+            ],
+            [
+              -115.1898895,
+              28.053759
+            ],
+            [
+              -115.1900022,
+              28.0535779
+            ],
+            [
+              -115.1906633,
+              28.0527329
+            ],
+            [
+              -115.1907934,
+              28.0525458
+            ],
+            [
+              -115.1908886,
+              28.0523754
+            ],
+            [
+              -115.1909477,
+              28.0522121
+            ],
+            [
+              -115.1909892,
+              28.0519316
+            ],
+            [
+              -115.1910496,
+              28.0513445
+            ],
+            [
+              -115.1912735,
+              28.0496935
+            ],
+            [
+              -115.1913728,
+              28.0488129
+            ],
+            [
+              -115.1913607,
+              28.0486862
+            ],
+            [
+              -115.1913124,
+              28.0485418
+            ],
+            [
+              -115.1912145,
+              28.0483856
+            ],
+            [
+              -115.1911233,
+              28.0482448
+            ],
+            [
+              -115.1907344,
+              28.0477038
+            ],
+            [
+              -115.1906016,
+              28.0474849
+            ],
+            [
+              -115.1905239,
+              28.0472671
+            ],
+            [
+              -115.1904836,
+              28.0470422
+            ],
+            [
+              -115.1904354,
+              28.0462729
+            ],
+            [
+              -115.1904394,
+              28.0459059
+            ],
+            [
+              -115.1904877,
+              28.0455082
+            ]
+          ]
+        ]
+      },
+      "geometry_class": "source_vector",
+      "source_ids": [
+        "tjx_src_osm_cedros_3215158"
+      ],
+      "source_feature_id": "OSMrelation3215158;ways768257433,939148130,118250812",
+      "source_member_way_ids": [
+        768257433,
+        939148130,
+        118250812
+      ],
+      "geometry_confidence": "Exact OSM way coordinates; bus operations and public access unverified.",
+      "geometry_extent": "All listed relation-member ways, without invented connectors. Relation completeness for a full vehicle journey is unknown. No airport-terminal turn or boarding stop is inferred.",
+      "service_status": "existence_unresolved_public_access_unverified",
+      "default_visibility": false,
+      "shape_length_km": 7.524,
+      "notes": "Every source vertex is retained in separate member-way segments. No way was reversed, connected across a gap, simplified or extended to an airport/locality point. This is a mapped claim requiring operational/public-access confirmation."
     }
   ],
   "stops": [
@@ -61381,6 +62419,19 @@
       ]
     },
     {
+      "id": "tjx_gap_cedros_bus_public_access",
+      "scope": "Isla de Cedros OSM bus relations3215158 and3211507",
+      "status": "conflicting_public_access_and_currentness_unresolved",
+      "source_ids": [
+        "tjx_src_osm_cedros_3215158",
+        "tjx_src_osm_cedros_3211507",
+        "tjx_src_cedros_semar",
+        "tjx_src_cedros_employee_contract"
+      ],
+      "missing": "OSM lists two bus relations edited in2021/2014, while a2021 contract covers closed ESSA employee trips on the Pueblo–Morro corridor. A historic SEMAR profile mentions public airport/town ground transport without identifying its carrier or either OSM line. Current public boarding and operating status remain unverified.",
+      "action": "Seek a current public operator timetable, fare/boarding notice or local authority roster. Keep both source geometries in the uncertain layer; exclude the employee contract from public schedules and fares. Do not claim two confirmed public bus services."
+    },
+    {
       "id": "tjx_gap_stop_alignment",
       "scope": "Tijuana public catalog boarding/landmark associations",
       "status": "unresolved",
@@ -61418,6 +62469,23 @@
       "denominator_basis": "Numbered tariff-table entries1–129,Annex1; Annex2 is a duplicate vehicle-age tariff version.",
       "status": "historical_denominator_only",
       "notes": "Cannot compare raw totals with the135Pasajero mix of taxis,buses,branches and program services, or claim current completeness. All129historicentries are individually retained as dated leads without fabricated geometry."
+    },
+    {
+      "id": "tjx_coverage_cedros_local_bus_claims",
+      "municipality": "Ensenada",
+      "locality": "Isla de Cedros",
+      "mode": "local_bus_and_airport_ground_transport",
+      "source_ids": [
+        "tjx_src_osm_cedros_3215158",
+        "tjx_src_osm_cedros_3211507",
+        "tjx_src_cedros_semar",
+        "tjx_src_cedros_employee_contract"
+      ],
+      "checked_at": "2026-11-02",
+      "source_relations_with_geometry": 2,
+      "verified_current_public_bus_services": 0,
+      "status": "source_claims_mapped_public_access_unresolved",
+      "notes": "Spatially screened all2526Mexico transport relations. Two Cedros bus relations retain every member-way vertex. Source dates/public-access limitations are explicit; employee contract is separately excluded. Current public operating denominator is unknown."
     },
     {
       "id": "tjx_coverage_geometry_recovery",
@@ -114793,6 +115861,18 @@
       "source_locator": "Annex1/PDFp17/route129",
       "missing": "Current identity/concession/operation; variant/alias correspondence with current catalogs; geometry and passenger information if stilloperating.",
       "notes": "Historical tariff-route entry, not a current operating certification. Annex2 repeats the roster for older vehicle tariffs and is not counted as extra routes. No geometry, stop or future timetable inferred."
+    },
+    {
+      "id": "tjx_lead_cedros_airport_town_ground",
+      "name": "Cedros airport–town public ground transport in historic SEMAR profile",
+      "municipality": "Ensenada",
+      "status": "historical_public_transport_report_currentness_unresolved",
+      "source_ids": [
+        "tjx_src_cedros_semar"
+      ],
+      "source_locator": "PDFp25/section8 Transporte",
+      "missing": "Current carrier, vehicle type, booking/public-access conditions, airport/town boarding positions, timetable and fares. Relationship to OSM Pueblo–Morro bus relation is unverified.",
+      "notes": "Do not invent airport pickup coordinates, a terminal bus turn, a fixed route or on-demand operating model from this brief historical statement."
     }
   ],
   "updates": {
@@ -333235,9 +334315,23 @@
       }
     ]
   },
+  "exclusions": [
+    {
+      "id": "tjx_exclusion_cedros_essa_employee2021",
+      "name": "ESSA employee-shift transport, Cedros town–industrial MorroRedondo",
+      "status": "excluded_closed_employee_transport_contract",
+      "source_ids": [
+        "tjx_src_cedros_employee_contract"
+      ],
+      "source_locator": "contractESSA-GAA-007-2021/PDFp3",
+      "reason": "The2021 contract expressly carries ESSA staff on work-shift journeys. It is excluded from the unrestricted public network. This does not prove that either OSM bus relation is that same service or that separate public transport is absent.",
+      "public_schedule_exported": false,
+      "public_fare_exported": false
+    }
+  ],
   "metadata": {
     "cutoff": "2026-11-02",
-    "scope": "Tijuana geometry recovery and additional community-map route inventory",
+    "scope": "Tijuana geometry recovery, community-map route inventory and uncertain Isla de Cedros bus relations",
     "exhaustive": false,
     "rights_policy": "Source retains its rights; no general open-data licence found. Attributed route facts and coordinates are included in this research compilation. No source HTML, images, logos, map tiles or complete creative map styling are redistributed. Do not assume unrestricted downstream reuse.",
     "recovery_counts": {

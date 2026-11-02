@@ -4,6 +4,12 @@ An exhaustive claim is not justified. The dated 534-route report has not been re
 
 The exact machine-readable registers are `tables/gaps_and_conflicts.csv`, `tables/inventory_leads.csv`, `tables/booking_queries.csv` and `tables/reconciliation.csv`. `audits/service_inventory.csv` accounts for retained routes; the municipality/mode/operator and boundary/operator/direction audits expose coverage gaps. Unknown or inaccessible cells are not confirmed absence of service.
 
+## Expanded revision completed on November 2
+
+The initial export was materially incomplete. The expanded revision restores the 121 published Pasajero line parts and all 12 located Rutea MX paths, corrects contemporary catalog layer placement, and makes dense stop labels appear on selection/hover. The Ensenada alignment audit checked 772 source associations: 770 within 30 metres and two within 78 metres; original coordinates were retained.
+
+Additional research reads all 33 public Tijuana en Ruta detail records, reconciles the Ruta664 catalog, recovers official Ensenada street itineraries, and adds dated coach offers and approximate evidenced highway sections. Older concession lines remain historical; marketed offers do not become independent vehicle runs. These additions address omissions in the initial map, while the work below remains necessary for a defensible exhaustive claim. See research revision checkpoints and the machine-readable gap register for source-specific dispositions.
+
 ## Work required for stronger claims
 
 1. **Establish the current statewide inventory.** Obtain the IMOS roster for all seven municipalities, with legal operator, concession and route IDs, active/inactive amendments, branches, directions and an explicit definition of what a route total counts. Reconcile the 534-route benchmark against its actual date and scope. Obtain digital derroteros in their original CRS and written reuse conditions. Do not create missing lines to reach a target count.

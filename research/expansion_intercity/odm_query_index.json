@@ -92,6 +92,29 @@
     "notes": "Ordinary anonymous public initial search only. No trip selected, seat map opened, hold/reservation/purchase or traveler profile created. Source zero/default rows are not service. Seat-count field0 conflicts with displayed fare cards and is not interpreted as seats available or sold out."
   },
   {
+    "id": "ei_tap_query_02dd6cdfa55b88c6",
+    "operator_id": "ei_odm",
+    "origin_code": "TLI",
+    "destination_code": "TIJ",
+    "origin": "Tren Ligero Tlaquepaque",
+    "destination": "Tijuana B.c.",
+    "service_date": "2026-11-08",
+    "requested_service_date": "2026-11-08",
+    "retrieved_at": "2026-11-02",
+    "request_start_utc": "2026-11-02T16:10:18.503243+00:00",
+    "request_end_utc": "2026-11-02T16:10:21.795258+00:00",
+    "url": "https://tap.com.mx/",
+    "public_query_endpoint": "https://venta.odm.com.mx/odm/PASO1/RecuperaCorridas.aspx",
+    "source_ids": [
+      "ei_odm_public_dated_queries"
+    ],
+    "status": "dated_schedule_price_offers_returned_availability_unverified",
+    "returned_offer_count": 4,
+    "ignored_placeholder_rows": 0,
+    "response_sha256": "74cbebe403b1bf3a1fe77efee64ce3ada9f1bd4171e7fb7fc6a1a203b40bfe9b",
+    "notes": "Ordinary anonymous public initial search only. No trip selected, seat map opened, hold/reservation/purchase or traveler profile created. Source zero/default rows are not service. Seat-count field0 conflicts with displayed fare cards and is not interpreted as seats available or sold out."
+  },
+  {
     "id": "ei_tap_query_030db7bc6f8a648b",
     "operator_id": "ei_odm",
     "origin_code": "MXL",
@@ -365,6 +388,29 @@
     "returned_offer_count": 5,
     "ignored_placeholder_rows": 0,
     "response_sha256": "a9baaddb1bd3d6286c6de8cf379588dfc1109d6b296cb6b1dddd57b38acdaecf",
+    "notes": "Ordinary anonymous public initial search only. No trip selected, seat map opened, hold/reservation/purchase or traveler profile created. Source zero/default rows are not service. Seat-count field0 conflicts with displayed fare cards and is not interpreted as seats available or sold out."
+  },
+  {
+    "id": "ei_tap_query_07e549e43ffef020",
+    "operator_id": "ei_odm",
+    "origin_code": "TIJ",
+    "destination_code": "NAV",
+    "origin": "Tijuana B.c.",
+    "destination": "Navojoa Sonora",
+    "service_date": "2026-11-08",
+    "requested_service_date": "2026-11-08",
+    "retrieved_at": "2026-11-02",
+    "request_start_utc": "2026-11-02T16:09:33.043674+00:00",
+    "request_end_utc": "2026-11-02T16:09:36.946212+00:00",
+    "url": "https://tap.com.mx/",
+    "public_query_endpoint": "https://venta.odm.com.mx/odm/PASO1/RecuperaCorridas.aspx",
+    "source_ids": [
+      "ei_odm_public_dated_queries"
+    ],
+    "status": "dated_schedule_price_offers_returned_availability_unverified",
+    "returned_offer_count": 2,
+    "ignored_placeholder_rows": 0,
+    "response_sha256": "223660bfe0d3d2cd4a0ef9294d588c1478fc7525801c28a56e15a320e6a74cd4",
     "notes": "Ordinary anonymous public initial search only. No trip selected, seat map opened, hold/reservation/purchase or traveler profile created. Source zero/default rows are not service. Seat-count field0 conflicts with displayed fare cards and is not interpreted as seats available or sold out."
   },
   {
@@ -989,6 +1035,29 @@
     "notes": "Ordinary anonymous public initial search only. No trip selected, seat map opened, hold/reservation/purchase or traveler profile created. Source zero/default rows are not service. Seat-count field0 conflicts with displayed fare cards and is not interpreted as seats available or sold out."
   },
   {
+    "id": "ei_tap_query_162abef396905092",
+    "operator_id": "ei_odm",
+    "origin_code": "TIJ",
+    "destination_code": "TPZ",
+    "origin": "Tijuana B.c.",
+    "destination": "Tepotzotlan Edomex",
+    "service_date": "2026-11-08",
+    "requested_service_date": "2026-11-08",
+    "retrieved_at": "2026-11-02",
+    "request_start_utc": "2026-11-02T16:10:03.389940+00:00",
+    "request_end_utc": "2026-11-02T16:10:07.598319+00:00",
+    "url": "https://tap.com.mx/",
+    "public_query_endpoint": "https://venta.odm.com.mx/odm/PASO1/RecuperaCorridas.aspx",
+    "source_ids": [
+      "ei_odm_public_dated_queries"
+    ],
+    "status": "dated_schedule_price_offers_returned_availability_unverified",
+    "returned_offer_count": 6,
+    "ignored_placeholder_rows": 0,
+    "response_sha256": "fc72f2f2cce30ec101481a6ad504d6404fc7efef5de3bd95573b254c20b9513f",
+    "notes": "Ordinary anonymous public initial search only. No trip selected, seat map opened, hold/reservation/purchase or traveler profile created. Source zero/default rows are not service. Seat-count field0 conflicts with displayed fare cards and is not interpreted as seats available or sold out."
+  },
+  {
     "id": "ei_tap_query_163a62e93d09d5ca",
     "operator_id": "ei_odm",
     "origin_code": "SPC",
@@ -1055,6 +1124,29 @@
     "returned_offer_count": 8,
     "ignored_placeholder_rows": 0,
     "response_sha256": "be49397b3975ae99f162f23048e84ebd770da4afc726055a0f2beccc360a3771",
+    "notes": "Ordinary anonymous public initial search only. No trip selected, seat map opened, hold/reservation/purchase or traveler profile created. Source zero/default rows are not service. Seat-count field0 conflicts with displayed fare cards and is not interpreted as seats available or sold out."
+  },
+  {
+    "id": "ei_tap_query_181c74805eaf509d",
+    "operator_id": "ei_odm",
+    "origin_code": "TIJ",
+    "destination_code": "SPC",
+    "origin": "Tijuana B.c.",
+    "destination": "Mexicali Plaza Cibeles",
+    "service_date": "2026-11-08",
+    "requested_service_date": "2026-11-08",
+    "retrieved_at": "2026-11-02",
+    "request_start_utc": "2026-11-02T16:09:55.584060+00:00",
+    "request_end_utc": "2026-11-02T16:10:01.508577+00:00",
+    "url": "https://tap.com.mx/",
+    "public_query_endpoint": "https://venta.odm.com.mx/odm/PASO1/RecuperaCorridas.aspx",
+    "source_ids": [
+      "ei_odm_public_dated_queries"
+    ],
+    "status": "dated_schedule_price_offers_returned_availability_unverified",
+    "returned_offer_count": 11,
+    "ignored_placeholder_rows": 0,
+    "response_sha256": "ab3129b678c4ca61ab32822845e272045b85788b148984c36b16fc156d8aef4b",
     "notes": "Ordinary anonymous public initial search only. No trip selected, seat map opened, hold/reservation/purchase or traveler profile created. Source zero/default rows are not service. Seat-count field0 conflicts with displayed fare cards and is not interpreted as seats available or sold out."
   },
   {
@@ -1426,6 +1518,29 @@
     "notes": "Ordinary anonymous public initial search only. No trip selected, seat map opened, hold/reservation/purchase or traveler profile created. Source zero/default rows are not service. Seat-count field0 conflicts with displayed fare cards and is not interpreted as seats available or sold out."
   },
   {
+    "id": "ei_tap_query_1c79ec0d68e6587e",
+    "operator_id": "ei_odm",
+    "origin_code": "TIJ",
+    "destination_code": "SON",
+    "origin": "Tijuana B.c.",
+    "destination": "Sonoyta Sonora",
+    "service_date": "2026-11-08",
+    "requested_service_date": "2026-11-08",
+    "retrieved_at": "2026-11-02",
+    "request_start_utc": "2026-11-02T16:09:54.814840+00:00",
+    "request_end_utc": "2026-11-02T16:10:00.358418+00:00",
+    "url": "https://tap.com.mx/",
+    "public_query_endpoint": "https://venta.odm.com.mx/odm/PASO1/RecuperaCorridas.aspx",
+    "source_ids": [
+      "ei_odm_public_dated_queries"
+    ],
+    "status": "dated_schedule_price_offers_returned_availability_unverified",
+    "returned_offer_count": 15,
+    "ignored_placeholder_rows": 0,
+    "response_sha256": "14e99380aeaacfb4f9cc1c9f5b8126ca17f58a899eb74d41b8439d65c5d4328a",
+    "notes": "Ordinary anonymous public initial search only. No trip selected, seat map opened, hold/reservation/purchase or traveler profile created. Source zero/default rows are not service. Seat-count field0 conflicts with displayed fare cards and is not interpreted as seats available or sold out."
+  },
+  {
     "id": "ei_tap_query_1c85cc83da1f05fa",
     "operator_id": "ei_odm",
     "origin_code": "GYM",
@@ -1748,6 +1863,52 @@
     "notes": "Ordinary anonymous public initial search only. No trip selected, seat map opened, hold/reservation/purchase or traveler profile created. Source zero/default rows are not service. Seat-count field0 conflicts with displayed fare cards and is not interpreted as seats available or sold out."
   },
   {
+    "id": "ei_tap_query_245577b787e972e5",
+    "operator_id": "ei_odm",
+    "origin_code": "TIJ",
+    "destination_code": "ANM",
+    "origin": "Tijuana B.c.",
+    "destination": "Angamacutiro Mich.",
+    "service_date": "2026-11-08",
+    "requested_service_date": "2026-11-08",
+    "retrieved_at": "2026-11-02",
+    "request_start_utc": "2026-11-02T16:08:43.864562+00:00",
+    "request_end_utc": "2026-11-02T16:08:47.788402+00:00",
+    "url": "https://tap.com.mx/",
+    "public_query_endpoint": "https://venta.odm.com.mx/odm/PASO1/RecuperaCorridas.aspx",
+    "source_ids": [
+      "ei_odm_public_dated_queries"
+    ],
+    "status": "dated_schedule_price_offers_returned_availability_unverified",
+    "returned_offer_count": 1,
+    "ignored_placeholder_rows": 0,
+    "response_sha256": "47756d03577f040227e8e8f1d4f4e5a1a2543190a77c04bfa769bd36642452a5",
+    "notes": "Ordinary anonymous public initial search only. No trip selected, seat map opened, hold/reservation/purchase or traveler profile created. Source zero/default rows are not service. Seat-count field0 conflicts with displayed fare cards and is not interpreted as seats available or sold out."
+  },
+  {
+    "id": "ei_tap_query_24a174653dbf18b9",
+    "operator_id": "ei_odm",
+    "origin_code": "TIJ",
+    "destination_code": "UPN",
+    "origin": "Tijuana B.c.",
+    "destination": "Uruapan Michoacan",
+    "service_date": "2026-11-08",
+    "requested_service_date": "2026-11-08",
+    "retrieved_at": "2026-11-02",
+    "request_start_utc": "2026-11-02T16:10:07.853821+00:00",
+    "request_end_utc": "2026-11-02T16:10:11.466724+00:00",
+    "url": "https://tap.com.mx/",
+    "public_query_endpoint": "https://venta.odm.com.mx/odm/PASO1/RecuperaCorridas.aspx",
+    "source_ids": [
+      "ei_odm_public_dated_queries"
+    ],
+    "status": "dated_schedule_price_offers_returned_availability_unverified",
+    "returned_offer_count": 1,
+    "ignored_placeholder_rows": 0,
+    "response_sha256": "e0213f85502e796c32904c949122bf3c5f68e9cae49c27aab6100187d1354b57",
+    "notes": "Ordinary anonymous public initial search only. No trip selected, seat map opened, hold/reservation/purchase or traveler profile created. Source zero/default rows are not service. Seat-count field0 conflicts with displayed fare cards and is not interpreted as seats available or sold out."
+  },
+  {
     "id": "ei_tap_query_25919ea8af2ad90a",
     "operator_id": "ei_odm",
     "origin_code": "MZT",
@@ -1814,6 +1975,29 @@
     "returned_offer_count": 6,
     "ignored_placeholder_rows": 0,
     "response_sha256": "d111a60d24959f411b2e43fd66558fd6d2e8374a71229ef17c5876f6230cc4b0",
+    "notes": "Ordinary anonymous public initial search only. No trip selected, seat map opened, hold/reservation/purchase or traveler profile created. Source zero/default rows are not service. Seat-count field0 conflicts with displayed fare cards and is not interpreted as seats available or sold out."
+  },
+  {
+    "id": "ei_tap_query_26377d53fc2f2108",
+    "operator_id": "ei_odm",
+    "origin_code": "TIJ",
+    "destination_code": "SMX",
+    "origin": "Tijuana B.c.",
+    "destination": "Salamanca, Gto.",
+    "service_date": "2026-11-08",
+    "requested_service_date": "2026-11-08",
+    "retrieved_at": "2026-11-02",
+    "request_start_utc": "2026-11-02T16:09:53.532822+00:00",
+    "request_end_utc": "2026-11-02T16:09:55.329912+00:00",
+    "url": "https://tap.com.mx/",
+    "public_query_endpoint": "https://venta.odm.com.mx/odm/PASO1/RecuperaCorridas.aspx",
+    "source_ids": [
+      "ei_odm_public_dated_queries"
+    ],
+    "status": "no_valid_offer_returned_not_absence_of_service",
+    "returned_offer_count": 0,
+    "ignored_placeholder_rows": 1,
+    "response_sha256": "40debbdc2ae782b6cdb90525b93d138911f14acddbe608914a8f67cd8d4439a2",
     "notes": "Ordinary anonymous public initial search only. No trip selected, seat map opened, hold/reservation/purchase or traveler profile created. Source zero/default rows are not service. Seat-count field0 conflicts with displayed fare cards and is not interpreted as seats available or sold out."
   },
   {
@@ -1920,6 +2104,29 @@
     "retrieved_at": "2026-11-02",
     "request_start_utc": "2026-11-02T15:56:29.403125+00:00",
     "request_end_utc": "2026-11-02T15:56:31.504237+00:00",
+    "url": "https://tap.com.mx/",
+    "public_query_endpoint": "https://venta.odm.com.mx/odm/PASO1/RecuperaCorridas.aspx",
+    "source_ids": [
+      "ei_odm_public_dated_queries"
+    ],
+    "status": "no_valid_offer_returned_not_absence_of_service",
+    "returned_offer_count": 0,
+    "ignored_placeholder_rows": 1,
+    "response_sha256": "40debbdc2ae782b6cdb90525b93d138911f14acddbe608914a8f67cd8d4439a2",
+    "notes": "Ordinary anonymous public initial search only. No trip selected, seat map opened, hold/reservation/purchase or traveler profile created. Source zero/default rows are not service. Seat-count field0 conflicts with displayed fare cards and is not interpreted as seats available or sold out."
+  },
+  {
+    "id": "ei_tap_query_2945b2e0b2c9c4f9",
+    "operator_id": "ei_odm",
+    "origin_code": "TIJ",
+    "destination_code": "PNY",
+    "origin": "Tijuana B.c.",
+    "destination": "Peñas Nayarit",
+    "service_date": "2026-11-08",
+    "requested_service_date": "2026-11-08",
+    "retrieved_at": "2026-11-02",
+    "request_start_utc": "2026-11-02T16:09:43.540397+00:00",
+    "request_end_utc": "2026-11-02T16:09:45.057943+00:00",
     "url": "https://tap.com.mx/",
     "public_query_endpoint": "https://venta.odm.com.mx/odm/PASO1/RecuperaCorridas.aspx",
     "source_ids": [
@@ -2159,6 +2366,29 @@
     "returned_offer_count": 9,
     "ignored_placeholder_rows": 0,
     "response_sha256": "20ebc25e37aeed022e302d6b87c64619a960fe8a321298e7ced541f78eb49668",
+    "notes": "Ordinary anonymous public initial search only. No trip selected, seat map opened, hold/reservation/purchase or traveler profile created. Source zero/default rows are not service. Seat-count field0 conflicts with displayed fare cards and is not interpreted as seats available or sold out."
+  },
+  {
+    "id": "ei_tap_query_2cd8060d8721b9d2",
+    "operator_id": "ei_odm",
+    "origin_code": "TIJ",
+    "destination_code": "CAC",
+    "origin": "Tijuana B.c.",
+    "destination": "Culiacan Sinaloa",
+    "service_date": "2026-11-08",
+    "requested_service_date": "2026-11-08",
+    "retrieved_at": "2026-11-02",
+    "request_start_utc": "2026-11-02T16:08:48.043843+00:00",
+    "request_end_utc": "2026-11-02T16:08:52.849883+00:00",
+    "url": "https://tap.com.mx/",
+    "public_query_endpoint": "https://venta.odm.com.mx/odm/PASO1/RecuperaCorridas.aspx",
+    "source_ids": [
+      "ei_odm_public_dated_queries"
+    ],
+    "status": "dated_schedule_price_offers_returned_availability_unverified",
+    "returned_offer_count": 10,
+    "ignored_placeholder_rows": 0,
+    "response_sha256": "917b065488f8c7aadfd5fcbd0796a7d80560e21b826229b429a275e6b1b5ffea",
     "notes": "Ordinary anonymous public initial search only. No trip selected, seat map opened, hold/reservation/purchase or traveler profile created. Source zero/default rows are not service. Seat-count field0 conflicts with displayed fare cards and is not interpreted as seats available or sold out."
   },
   {
@@ -2576,6 +2806,29 @@
     "notes": "Ordinary anonymous public initial search only. No trip selected, seat map opened, hold/reservation/purchase or traveler profile created. Source zero/default rows are not service. Seat-count field0 conflicts with displayed fare cards and is not interpreted as seats available or sold out."
   },
   {
+    "id": "ei_tap_query_37fe4e7fff99950b",
+    "operator_id": "ei_odm",
+    "origin_code": "TIJ",
+    "destination_code": "ZLO",
+    "origin": "Tijuana B.c.",
+    "destination": "Manzanillo Col",
+    "service_date": "2026-11-08",
+    "requested_service_date": "2026-11-08",
+    "retrieved_at": "2026-11-02",
+    "request_start_utc": "2026-11-02T16:10:12.801786+00:00",
+    "request_end_utc": "2026-11-02T16:10:13.923467+00:00",
+    "url": "https://tap.com.mx/",
+    "public_query_endpoint": "https://venta.odm.com.mx/odm/PASO1/RecuperaCorridas.aspx",
+    "source_ids": [
+      "ei_odm_public_dated_queries"
+    ],
+    "status": "no_valid_offer_returned_not_absence_of_service",
+    "returned_offer_count": 0,
+    "ignored_placeholder_rows": 1,
+    "response_sha256": "40debbdc2ae782b6cdb90525b93d138911f14acddbe608914a8f67cd8d4439a2",
+    "notes": "Ordinary anonymous public initial search only. No trip selected, seat map opened, hold/reservation/purchase or traveler profile created. Source zero/default rows are not service. Seat-count field0 conflicts with displayed fare cards and is not interpreted as seats available or sold out."
+  },
+  {
     "id": "ei_tap_query_389563cf9411c891",
     "operator_id": "ei_odm",
     "origin_code": "SPC",
@@ -2987,6 +3240,29 @@
     "returned_offer_count": 0,
     "ignored_placeholder_rows": 1,
     "response_sha256": "40debbdc2ae782b6cdb90525b93d138911f14acddbe608914a8f67cd8d4439a2",
+    "notes": "Ordinary anonymous public initial search only. No trip selected, seat map opened, hold/reservation/purchase or traveler profile created. Source zero/default rows are not service. Seat-count field0 conflicts with displayed fare cards and is not interpreted as seats available or sold out."
+  },
+  {
+    "id": "ei_tap_query_3e0949bdf8e588dc",
+    "operator_id": "ei_odm",
+    "origin_code": "TIJ",
+    "destination_code": "NOG",
+    "origin": "Tijuana B.c.",
+    "destination": "Nogales Sonora",
+    "service_date": "2026-11-08",
+    "requested_service_date": "2026-11-08",
+    "retrieved_at": "2026-11-02",
+    "request_start_utc": "2026-11-02T16:09:37.200652+00:00",
+    "request_end_utc": "2026-11-02T16:09:41.269421+00:00",
+    "url": "https://tap.com.mx/",
+    "public_query_endpoint": "https://venta.odm.com.mx/odm/PASO1/RecuperaCorridas.aspx",
+    "source_ids": [
+      "ei_odm_public_dated_queries"
+    ],
+    "status": "dated_schedule_price_offers_returned_availability_unverified",
+    "returned_offer_count": 2,
+    "ignored_placeholder_rows": 0,
+    "response_sha256": "16612d4cf74e88367fa3704c3bc829cb54dfddc44be1e5e842e608cddf685ac4",
     "notes": "Ordinary anonymous public initial search only. No trip selected, seat map opened, hold/reservation/purchase or traveler profile created. Source zero/default rows are not service. Seat-count field0 conflicts with displayed fare cards and is not interpreted as seats available or sold out."
   },
   {
@@ -3473,6 +3749,29 @@
     "notes": "Ordinary anonymous public initial search only. No trip selected, seat map opened, hold/reservation/purchase or traveler profile created. Source zero/default rows are not service. Seat-count field0 conflicts with displayed fare cards and is not interpreted as seats available or sold out."
   },
   {
+    "id": "ei_tap_query_49385def3a109695",
+    "operator_id": "ei_odm",
+    "origin_code": "TIJ",
+    "destination_code": "IPO",
+    "origin": "Tijuana B.c.",
+    "destination": "Irapuato, Gto.",
+    "service_date": "2026-11-08",
+    "requested_service_date": "2026-11-08",
+    "retrieved_at": "2026-11-02",
+    "request_start_utc": "2026-11-02T16:09:17.229090+00:00",
+    "request_end_utc": "2026-11-02T16:09:18.412731+00:00",
+    "url": "https://tap.com.mx/",
+    "public_query_endpoint": "https://venta.odm.com.mx/odm/PASO1/RecuperaCorridas.aspx",
+    "source_ids": [
+      "ei_odm_public_dated_queries"
+    ],
+    "status": "no_valid_offer_returned_not_absence_of_service",
+    "returned_offer_count": 0,
+    "ignored_placeholder_rows": 1,
+    "response_sha256": "40debbdc2ae782b6cdb90525b93d138911f14acddbe608914a8f67cd8d4439a2",
+    "notes": "Ordinary anonymous public initial search only. No trip selected, seat map opened, hold/reservation/purchase or traveler profile created. Source zero/default rows are not service. Seat-count field0 conflicts with displayed fare cards and is not interpreted as seats available or sold out."
+  },
+  {
     "id": "ei_tap_query_499406ffe0ec936b",
     "operator_id": "ei_odm",
     "origin_code": "TIJ",
@@ -3634,6 +3933,29 @@
     "notes": "Ordinary anonymous public initial search only. No trip selected, seat map opened, hold/reservation/purchase or traveler profile created. Source zero/default rows are not service. Seat-count field0 conflicts with displayed fare cards and is not interpreted as seats available or sold out."
   },
   {
+    "id": "ei_tap_query_4e54724aaf613d49",
+    "operator_id": "ei_odm",
+    "origin_code": "TNY",
+    "destination_code": "MXL",
+    "origin": "Tepic Nayarit",
+    "destination": "Mexicali B.c.",
+    "service_date": "2026-11-08",
+    "requested_service_date": "2026-11-08",
+    "retrieved_at": "2026-11-02",
+    "request_start_utc": "2026-11-02T16:10:18.639104+00:00",
+    "request_end_utc": "2026-11-02T16:10:23.035387+00:00",
+    "url": "https://tap.com.mx/",
+    "public_query_endpoint": "https://venta.odm.com.mx/odm/PASO1/RecuperaCorridas.aspx",
+    "source_ids": [
+      "ei_odm_public_dated_queries"
+    ],
+    "status": "dated_schedule_price_offers_returned_availability_unverified",
+    "returned_offer_count": 7,
+    "ignored_placeholder_rows": 0,
+    "response_sha256": "1ceb4dad4e8ce1571632f51f52d95712f4204a8d67821fa2bf85cbcbb2767aa4",
+    "notes": "Ordinary anonymous public initial search only. No trip selected, seat map opened, hold/reservation/purchase or traveler profile created. Source zero/default rows are not service. Seat-count field0 conflicts with displayed fare cards and is not interpreted as seats available or sold out."
+  },
+  {
     "id": "ei_tap_query_4e6780a772669980",
     "operator_id": "ei_odm",
     "origin_code": "MXL",
@@ -3749,6 +4071,29 @@
     "notes": "Ordinary anonymous public initial search only. No trip selected, seat map opened, hold/reservation/purchase or traveler profile created. Source zero/default rows are not service. Seat-count field0 conflicts with displayed fare cards and is not interpreted as seats available or sold out."
   },
   {
+    "id": "ei_tap_query_50bfab089e494d82",
+    "operator_id": "ei_odm",
+    "origin_code": "SPC",
+    "destination_code": "TNY",
+    "origin": "Mexicali Plaza Cibeles",
+    "destination": "Tepic Nayarit",
+    "service_date": "2026-11-08",
+    "requested_service_date": "2026-11-08",
+    "retrieved_at": "2026-11-02",
+    "request_start_utc": "2026-11-02T16:08:30.986121+00:00",
+    "request_end_utc": "2026-11-02T16:08:34.456093+00:00",
+    "url": "https://tap.com.mx/",
+    "public_query_endpoint": "https://venta.odm.com.mx/odm/PASO1/RecuperaCorridas.aspx",
+    "source_ids": [
+      "ei_odm_public_dated_queries"
+    ],
+    "status": "dated_schedule_price_offers_returned_availability_unverified",
+    "returned_offer_count": 6,
+    "ignored_placeholder_rows": 0,
+    "response_sha256": "41eb9f85f6d179c0fc6df1b80629707c4df835e1798111d0fce1f1486c746a3d",
+    "notes": "Ordinary anonymous public initial search only. No trip selected, seat map opened, hold/reservation/purchase or traveler profile created. Source zero/default rows are not service. Seat-count field0 conflicts with displayed fare cards and is not interpreted as seats available or sold out."
+  },
+  {
     "id": "ei_tap_query_50f56fcfed86a8a5",
     "operator_id": "ei_odm",
     "origin_code": "SPC",
@@ -3792,6 +4137,29 @@
     "returned_offer_count": 0,
     "ignored_placeholder_rows": 1,
     "response_sha256": "40debbdc2ae782b6cdb90525b93d138911f14acddbe608914a8f67cd8d4439a2",
+    "notes": "Ordinary anonymous public initial search only. No trip selected, seat map opened, hold/reservation/purchase or traveler profile created. Source zero/default rows are not service. Seat-count field0 conflicts with displayed fare cards and is not interpreted as seats available or sold out."
+  },
+  {
+    "id": "ei_tap_query_51c25b72e719a40a",
+    "operator_id": "ei_odm",
+    "origin_code": "TIJ",
+    "destination_code": "CAB",
+    "origin": "Tijuana B.c.",
+    "destination": "Caborca Sonora",
+    "service_date": "2026-11-08",
+    "requested_service_date": "2026-11-08",
+    "retrieved_at": "2026-11-02",
+    "request_start_utc": "2026-11-02T16:08:43.935970+00:00",
+    "request_end_utc": "2026-11-02T16:08:50.419122+00:00",
+    "url": "https://tap.com.mx/",
+    "public_query_endpoint": "https://venta.odm.com.mx/odm/PASO1/RecuperaCorridas.aspx",
+    "source_ids": [
+      "ei_odm_public_dated_queries"
+    ],
+    "status": "dated_schedule_price_offers_returned_availability_unverified",
+    "returned_offer_count": 14,
+    "ignored_placeholder_rows": 0,
+    "response_sha256": "2de7752a975128f1230f618e19129df1de754ebef53d5056754bbd679dc3daae",
     "notes": "Ordinary anonymous public initial search only. No trip selected, seat map opened, hold/reservation/purchase or traveler profile created. Source zero/default rows are not service. Seat-count field0 conflicts with displayed fare cards and is not interpreted as seats available or sold out."
   },
   {
@@ -4301,6 +4669,29 @@
     "notes": "Ordinary anonymous public initial search only. No trip selected, seat map opened, hold/reservation/purchase or traveler profile created. Source zero/default rows are not service. Seat-count field0 conflicts with displayed fare cards and is not interpreted as seats available or sold out."
   },
   {
+    "id": "ei_tap_query_5c019a254fa98372",
+    "operator_id": "ei_odm",
+    "origin_code": "SPC",
+    "destination_code": "TPZ",
+    "origin": "Mexicali Plaza Cibeles",
+    "destination": "Tepotzotlan Edomex",
+    "service_date": "2026-11-08",
+    "requested_service_date": "2026-11-08",
+    "retrieved_at": "2026-11-02",
+    "request_start_utc": "2026-11-02T16:08:31.396984+00:00",
+    "request_end_utc": "2026-11-02T16:08:34.919699+00:00",
+    "url": "https://tap.com.mx/",
+    "public_query_endpoint": "https://venta.odm.com.mx/odm/PASO1/RecuperaCorridas.aspx",
+    "source_ids": [
+      "ei_odm_public_dated_queries"
+    ],
+    "status": "dated_schedule_price_offers_returned_availability_unverified",
+    "returned_offer_count": 4,
+    "ignored_placeholder_rows": 0,
+    "response_sha256": "72a9b4e6e6c707ec1ca653ef5e12ad8f400feb47023d9675e223a849037c0337",
+    "notes": "Ordinary anonymous public initial search only. No trip selected, seat map opened, hold/reservation/purchase or traveler profile created. Source zero/default rows are not service. Seat-count field0 conflicts with displayed fare cards and is not interpreted as seats available or sold out."
+  },
+  {
     "id": "ei_tap_query_5c01c034a84ced70",
     "operator_id": "ei_odm",
     "origin_code": "CLO",
@@ -4462,6 +4853,29 @@
     "notes": "Ordinary anonymous public initial search only. No trip selected, seat map opened, hold/reservation/purchase or traveler profile created. Source zero/default rows are not service. Seat-count field0 conflicts with displayed fare cards and is not interpreted as seats available or sold out."
   },
   {
+    "id": "ei_tap_query_60aa7bba2f548842",
+    "operator_id": "ei_odm",
+    "origin_code": "SPC",
+    "destination_code": "UAC",
+    "origin": "Mexicali Plaza Cibeles",
+    "destination": "San Luis Rio Colorado So",
+    "service_date": "2026-11-08",
+    "requested_service_date": "2026-11-08",
+    "retrieved_at": "2026-11-02",
+    "request_start_utc": "2026-11-02T16:08:34.711971+00:00",
+    "request_end_utc": "2026-11-02T16:08:38.969760+00:00",
+    "url": "https://tap.com.mx/",
+    "public_query_endpoint": "https://venta.odm.com.mx/odm/PASO1/RecuperaCorridas.aspx",
+    "source_ids": [
+      "ei_odm_public_dated_queries"
+    ],
+    "status": "dated_schedule_price_offers_returned_availability_unverified",
+    "returned_offer_count": 11,
+    "ignored_placeholder_rows": 0,
+    "response_sha256": "3cb8f74f0808592f58310c823b901b8936ea97626675da846e890a363c0ffcb0",
+    "notes": "Ordinary anonymous public initial search only. No trip selected, seat map opened, hold/reservation/purchase or traveler profile created. Source zero/default rows are not service. Seat-count field0 conflicts with displayed fare cards and is not interpreted as seats available or sold out."
+  },
+  {
     "id": "ei_tap_query_61451db864b85d2f",
     "operator_id": "ei_odm",
     "origin_code": "SPC",
@@ -4577,6 +4991,29 @@
     "notes": "Ordinary anonymous public initial search only. No trip selected, seat map opened, hold/reservation/purchase or traveler profile created. Source zero/default rows are not service. Seat-count field0 conflicts with displayed fare cards and is not interpreted as seats available or sold out."
   },
   {
+    "id": "ei_tap_query_65b71946cb28048c",
+    "operator_id": "ei_odm",
+    "origin_code": "TIJ",
+    "destination_code": "QET",
+    "origin": "Tijuana B.c.",
+    "destination": "Querétaro, Qro.",
+    "service_date": "2026-11-08",
+    "requested_service_date": "2026-11-08",
+    "retrieved_at": "2026-11-02",
+    "request_start_utc": "2026-11-02T16:09:52.707441+00:00",
+    "request_end_utc": "2026-11-02T16:09:54.559140+00:00",
+    "url": "https://tap.com.mx/",
+    "public_query_endpoint": "https://venta.odm.com.mx/odm/PASO1/RecuperaCorridas.aspx",
+    "source_ids": [
+      "ei_odm_public_dated_queries"
+    ],
+    "status": "no_valid_offer_returned_not_absence_of_service",
+    "returned_offer_count": 0,
+    "ignored_placeholder_rows": 1,
+    "response_sha256": "40debbdc2ae782b6cdb90525b93d138911f14acddbe608914a8f67cd8d4439a2",
+    "notes": "Ordinary anonymous public initial search only. No trip selected, seat map opened, hold/reservation/purchase or traveler profile created. Source zero/default rows are not service. Seat-count field0 conflicts with displayed fare cards and is not interpreted as seats available or sold out."
+  },
+  {
     "id": "ei_tap_query_65eca686397a7cb8",
     "operator_id": "ei_odm",
     "origin_code": "MXL",
@@ -4620,6 +5057,29 @@
     "returned_offer_count": 6,
     "ignored_placeholder_rows": 0,
     "response_sha256": "67da00e4c4467ac19814066a28ae945c629acd1e62e1870ed409c2754bc75caa",
+    "notes": "Ordinary anonymous public initial search only. No trip selected, seat map opened, hold/reservation/purchase or traveler profile created. Source zero/default rows are not service. Seat-count field0 conflicts with displayed fare cards and is not interpreted as seats available or sold out."
+  },
+  {
+    "id": "ei_tap_query_668f208b53183c3b",
+    "operator_id": "ei_odm",
+    "origin_code": "TIJ",
+    "destination_code": "CYA",
+    "origin": "Tijuana B.c.",
+    "destination": "Celaya, Gto.",
+    "service_date": "2026-11-08",
+    "requested_service_date": "2026-11-08",
+    "retrieved_at": "2026-11-02",
+    "request_start_utc": "2026-11-02T16:08:59.765047+00:00",
+    "request_end_utc": "2026-11-02T16:09:02.430348+00:00",
+    "url": "https://tap.com.mx/",
+    "public_query_endpoint": "https://venta.odm.com.mx/odm/PASO1/RecuperaCorridas.aspx",
+    "source_ids": [
+      "ei_odm_public_dated_queries"
+    ],
+    "status": "no_valid_offer_returned_not_absence_of_service",
+    "returned_offer_count": 0,
+    "ignored_placeholder_rows": 1,
+    "response_sha256": "40debbdc2ae782b6cdb90525b93d138911f14acddbe608914a8f67cd8d4439a2",
     "notes": "Ordinary anonymous public initial search only. No trip selected, seat map opened, hold/reservation/purchase or traveler profile created. Source zero/default rows are not service. Seat-count field0 conflicts with displayed fare cards and is not interpreted as seats available or sold out."
   },
   {
@@ -4715,6 +5175,29 @@
     "notes": "Ordinary anonymous public initial search only. No trip selected, seat map opened, hold/reservation/purchase or traveler profile created. Source zero/default rows are not service. Seat-count field0 conflicts with displayed fare cards and is not interpreted as seats available or sold out."
   },
   {
+    "id": "ei_tap_query_693ad75325c48785",
+    "operator_id": "ei_odm",
+    "origin_code": "TIJ",
+    "destination_code": "TNY",
+    "origin": "Tijuana B.c.",
+    "destination": "Tepic Nayarit",
+    "service_date": "2026-11-08",
+    "requested_service_date": "2026-11-08",
+    "retrieved_at": "2026-11-02",
+    "request_start_utc": "2026-11-02T16:10:01.764924+00:00",
+    "request_end_utc": "2026-11-02T16:10:07.240765+00:00",
+    "url": "https://tap.com.mx/",
+    "public_query_endpoint": "https://venta.odm.com.mx/odm/PASO1/RecuperaCorridas.aspx",
+    "source_ids": [
+      "ei_odm_public_dated_queries"
+    ],
+    "status": "dated_schedule_price_offers_returned_availability_unverified",
+    "returned_offer_count": 9,
+    "ignored_placeholder_rows": 0,
+    "response_sha256": "d0074705e43e5ce62ee75610e0e2aa927a215febf3a2585f21fc98569791d230",
+    "notes": "Ordinary anonymous public initial search only. No trip selected, seat map opened, hold/reservation/purchase or traveler profile created. Source zero/default rows are not service. Seat-count field0 conflicts with displayed fare cards and is not interpreted as seats available or sold out."
+  },
+  {
     "id": "ei_tap_query_69d5bdf9fd432d3d",
     "operator_id": "ei_odm",
     "origin_code": "TIJ",
@@ -4804,6 +5287,29 @@
     "returned_offer_count": 8,
     "ignored_placeholder_rows": 0,
     "response_sha256": "f6eacd9935690fbe2d76d57a8b2520d950867392b17989606a3998fefbe15c27",
+    "notes": "Ordinary anonymous public initial search only. No trip selected, seat map opened, hold/reservation/purchase or traveler profile created. Source zero/default rows are not service. Seat-count field0 conflicts with displayed fare cards and is not interpreted as seats available or sold out."
+  },
+  {
+    "id": "ei_tap_query_6aaabd3a26d5f3c8",
+    "operator_id": "ei_odm",
+    "origin_code": "TIJ",
+    "destination_code": "GSV",
+    "origin": "Tijuana B.c.",
+    "destination": "Guasave Sinaloa",
+    "service_date": "2026-11-08",
+    "requested_service_date": "2026-11-08",
+    "retrieved_at": "2026-11-02",
+    "request_start_utc": "2026-11-02T16:09:06.877424+00:00",
+    "request_end_utc": "2026-11-02T16:09:11.423025+00:00",
+    "url": "https://tap.com.mx/",
+    "public_query_endpoint": "https://venta.odm.com.mx/odm/PASO1/RecuperaCorridas.aspx",
+    "source_ids": [
+      "ei_odm_public_dated_queries"
+    ],
+    "status": "dated_schedule_price_offers_returned_availability_unverified",
+    "returned_offer_count": 4,
+    "ignored_placeholder_rows": 0,
+    "response_sha256": "3bc72f1b3dd5c893d432f80715c1b7739b92580a45e37f924342670831e92fdc",
     "notes": "Ordinary anonymous public initial search only. No trip selected, seat map opened, hold/reservation/purchase or traveler profile created. Source zero/default rows are not service. Seat-count field0 conflicts with displayed fare cards and is not interpreted as seats available or sold out."
   },
   {
@@ -5635,6 +6141,52 @@
     "notes": "Ordinary anonymous public initial search only. No trip selected, seat map opened, hold/reservation/purchase or traveler profile created. Source zero/default rows are not service. Seat-count field0 conflicts with displayed fare cards and is not interpreted as seats available or sold out."
   },
   {
+    "id": "ei_tap_query_786a056756ef79e5",
+    "operator_id": "ei_odm",
+    "origin_code": "TIJ",
+    "destination_code": "LMM",
+    "origin": "Tijuana B.c.",
+    "destination": "Los Mochis Sinaloa",
+    "service_date": "2026-11-08",
+    "requested_service_date": "2026-11-08",
+    "retrieved_at": "2026-11-02",
+    "request_start_utc": "2026-11-02T16:09:18.669021+00:00",
+    "request_end_utc": "2026-11-02T16:09:23.166276+00:00",
+    "url": "https://tap.com.mx/",
+    "public_query_endpoint": "https://venta.odm.com.mx/odm/PASO1/RecuperaCorridas.aspx",
+    "source_ids": [
+      "ei_odm_public_dated_queries"
+    ],
+    "status": "dated_schedule_price_offers_returned_availability_unverified",
+    "returned_offer_count": 10,
+    "ignored_placeholder_rows": 0,
+    "response_sha256": "62ca4bd6570073558139c1613eb6b0190aaff2dd8005518c2331fa5efb14a07a",
+    "notes": "Ordinary anonymous public initial search only. No trip selected, seat map opened, hold/reservation/purchase or traveler profile created. Source zero/default rows are not service. Seat-count field0 conflicts with displayed fare cards and is not interpreted as seats available or sold out."
+  },
+  {
+    "id": "ei_tap_query_78abf66797d47a04",
+    "operator_id": "ei_odm",
+    "origin_code": "TIJ",
+    "destination_code": "LPI",
+    "origin": "Tijuana B.c.",
+    "destination": "La Piedad Michoacan",
+    "service_date": "2026-11-08",
+    "requested_service_date": "2026-11-08",
+    "retrieved_at": "2026-11-02",
+    "request_start_utc": "2026-11-02T16:09:21.439028+00:00",
+    "request_end_utc": "2026-11-02T16:09:24.613252+00:00",
+    "url": "https://tap.com.mx/",
+    "public_query_endpoint": "https://venta.odm.com.mx/odm/PASO1/RecuperaCorridas.aspx",
+    "source_ids": [
+      "ei_odm_public_dated_queries"
+    ],
+    "status": "dated_schedule_price_offers_returned_availability_unverified",
+    "returned_offer_count": 1,
+    "ignored_placeholder_rows": 0,
+    "response_sha256": "2c30eb37a78985613b491312bfb5c4fc8c086fe334c2322271c80e6af4f4d3e3",
+    "notes": "Ordinary anonymous public initial search only. No trip selected, seat map opened, hold/reservation/purchase or traveler profile created. Source zero/default rows are not service. Seat-count field0 conflicts with displayed fare cards and is not interpreted as seats available or sold out."
+  },
+  {
     "id": "ei_tap_query_79ba60d6c3ddd88c",
     "operator_id": "ei_odm",
     "origin_code": "SPC",
@@ -5888,6 +6440,29 @@
     "notes": "Ordinary anonymous public initial search only. No trip selected, seat map opened, hold/reservation/purchase or traveler profile created. Source zero/default rows are not service. Seat-count field0 conflicts with displayed fare cards and is not interpreted as seats available or sold out."
   },
   {
+    "id": "ei_tap_query_7ef95eec8e3b7a7f",
+    "operator_id": "ei_odm",
+    "origin_code": "TIJ",
+    "destination_code": "CEN",
+    "origin": "Tijuana B.c.",
+    "destination": "Cd. Obregon Sonora",
+    "service_date": "2026-11-08",
+    "requested_service_date": "2026-11-08",
+    "retrieved_at": "2026-11-02",
+    "request_start_utc": "2026-11-02T16:08:50.674902+00:00",
+    "request_end_utc": "2026-11-02T16:08:56.835977+00:00",
+    "url": "https://tap.com.mx/",
+    "public_query_endpoint": "https://venta.odm.com.mx/odm/PASO1/RecuperaCorridas.aspx",
+    "source_ids": [
+      "ei_odm_public_dated_queries"
+    ],
+    "status": "dated_schedule_price_offers_returned_availability_unverified",
+    "returned_offer_count": 11,
+    "ignored_placeholder_rows": 0,
+    "response_sha256": "0a97a179321edab63c116dfea6db6707287fca971e6abed24b299d631167e8a8",
+    "notes": "Ordinary anonymous public initial search only. No trip selected, seat map opened, hold/reservation/purchase or traveler profile created. Source zero/default rows are not service. Seat-count field0 conflicts with displayed fare cards and is not interpreted as seats available or sold out."
+  },
+  {
     "id": "ei_tap_query_7f71cb37131e5da5",
     "operator_id": "ei_odm",
     "origin_code": "ANM",
@@ -5954,6 +6529,29 @@
     "returned_offer_count": 1,
     "ignored_placeholder_rows": 0,
     "response_sha256": "faef063a1d5054c7568ddc903658f24db3b89ab57829c3cf4bbeb4fad687a656",
+    "notes": "Ordinary anonymous public initial search only. No trip selected, seat map opened, hold/reservation/purchase or traveler profile created. Source zero/default rows are not service. Seat-count field0 conflicts with displayed fare cards and is not interpreted as seats available or sold out."
+  },
+  {
+    "id": "ei_tap_query_8152fc4bd75316c5",
+    "operator_id": "ei_odm",
+    "origin_code": "TIJ",
+    "destination_code": "HET",
+    "origin": "Tijuana B.c.",
+    "destination": "Hermosillo Terminal",
+    "service_date": "2026-11-08",
+    "requested_service_date": "2026-11-08",
+    "retrieved_at": "2026-11-02",
+    "request_start_utc": "2026-11-02T16:09:11.678727+00:00",
+    "request_end_utc": "2026-11-02T16:09:16.439785+00:00",
+    "url": "https://tap.com.mx/",
+    "public_query_endpoint": "https://venta.odm.com.mx/odm/PASO1/RecuperaCorridas.aspx",
+    "source_ids": [
+      "ei_odm_public_dated_queries"
+    ],
+    "status": "dated_schedule_price_offers_returned_availability_unverified",
+    "returned_offer_count": 11,
+    "ignored_placeholder_rows": 0,
+    "response_sha256": "2b359c4de9e699d45f562953f54eb1d8a6ff5389750cc60be1053389126ecba2",
     "notes": "Ordinary anonymous public initial search only. No trip selected, seat map opened, hold/reservation/purchase or traveler profile created. Source zero/default rows are not service. Seat-count field0 conflicts with displayed fare cards and is not interpreted as seats available or sold out."
   },
   {
@@ -6164,6 +6762,29 @@
     "notes": "Ordinary anonymous public initial search only. No trip selected, seat map opened, hold/reservation/purchase or traveler profile created. Source zero/default rows are not service. Seat-count field0 conflicts with displayed fare cards and is not interpreted as seats available or sold out."
   },
   {
+    "id": "ei_tap_query_85c3d7728a05e2dc",
+    "operator_id": "ei_odm",
+    "origin_code": "TIJ",
+    "destination_code": "CLO",
+    "origin": "Tijuana B.c.",
+    "destination": "Colosio Nayarit",
+    "service_date": "2026-11-08",
+    "requested_service_date": "2026-11-08",
+    "retrieved_at": "2026-11-02",
+    "request_start_utc": "2026-11-02T16:08:55.098569+00:00",
+    "request_end_utc": "2026-11-02T16:09:00.541290+00:00",
+    "url": "https://tap.com.mx/",
+    "public_query_endpoint": "https://venta.odm.com.mx/odm/PASO1/RecuperaCorridas.aspx",
+    "source_ids": [
+      "ei_odm_public_dated_queries"
+    ],
+    "status": "dated_schedule_price_offers_returned_availability_unverified",
+    "returned_offer_count": 9,
+    "ignored_placeholder_rows": 0,
+    "response_sha256": "a3f5b8e3c723420d688e6287a6a0d127c05521b0ec61ad4283017e6623c578ef",
+    "notes": "Ordinary anonymous public initial search only. No trip selected, seat map opened, hold/reservation/purchase or traveler profile created. Source zero/default rows are not service. Seat-count field0 conflicts with displayed fare cards and is not interpreted as seats available or sold out."
+  },
+  {
     "id": "ei_tap_query_85e57767d01a4c3b",
     "operator_id": "ei_odm",
     "origin_code": "GDL",
@@ -6184,6 +6805,29 @@
     "returned_offer_count": 6,
     "ignored_placeholder_rows": 0,
     "response_sha256": "61330d631998756a07d5c3ea2eaff8f5ce861ab48bbe4584e800e78a220cac8b",
+    "notes": "Ordinary anonymous public initial search only. No trip selected, seat map opened, hold/reservation/purchase or traveler profile created. Source zero/default rows are not service. Seat-count field0 conflicts with displayed fare cards and is not interpreted as seats available or sold out."
+  },
+  {
+    "id": "ei_tap_query_865bc8374c50c7d9",
+    "operator_id": "ei_odm",
+    "origin_code": "TIJ",
+    "destination_code": "UAC",
+    "origin": "Tijuana B.c.",
+    "destination": "San Luis Rio Colorado So",
+    "service_date": "2026-11-08",
+    "requested_service_date": "2026-11-08",
+    "retrieved_at": "2026-11-02",
+    "request_start_utc": "2026-11-02T16:10:07.496245+00:00",
+    "request_end_utc": "2026-11-02T16:10:12.549510+00:00",
+    "url": "https://tap.com.mx/",
+    "public_query_endpoint": "https://venta.odm.com.mx/odm/PASO1/RecuperaCorridas.aspx",
+    "source_ids": [
+      "ei_odm_public_dated_queries"
+    ],
+    "status": "dated_schedule_price_offers_returned_availability_unverified",
+    "returned_offer_count": 15,
+    "ignored_placeholder_rows": 0,
+    "response_sha256": "cc1f246e9840ab668d4d0ef133c027b593e0ae17c92082103759e530cadd0c66",
     "notes": "Ordinary anonymous public initial search only. No trip selected, seat map opened, hold/reservation/purchase or traveler profile created. Source zero/default rows are not service. Seat-count field0 conflicts with displayed fare cards and is not interpreted as seats available or sold out."
   },
   {
@@ -6417,6 +7061,29 @@
     "notes": "Ordinary anonymous public initial search only. No trip selected, seat map opened, hold/reservation/purchase or traveler profile created. Source zero/default rows are not service. Seat-count field0 conflicts with displayed fare cards and is not interpreted as seats available or sold out."
   },
   {
+    "id": "ei_tap_query_8bb47db96138de0e",
+    "operator_id": "ei_odm",
+    "origin_code": "TIJ",
+    "destination_code": "COL",
+    "origin": "Tijuana B.c.",
+    "destination": "Colima Col.",
+    "service_date": "2026-11-08",
+    "requested_service_date": "2026-11-08",
+    "retrieved_at": "2026-11-02",
+    "request_start_utc": "2026-11-02T16:08:57.090341+00:00",
+    "request_end_utc": "2026-11-02T16:08:59.511567+00:00",
+    "url": "https://tap.com.mx/",
+    "public_query_endpoint": "https://venta.odm.com.mx/odm/PASO1/RecuperaCorridas.aspx",
+    "source_ids": [
+      "ei_odm_public_dated_queries"
+    ],
+    "status": "no_valid_offer_returned_not_absence_of_service",
+    "returned_offer_count": 0,
+    "ignored_placeholder_rows": 1,
+    "response_sha256": "40debbdc2ae782b6cdb90525b93d138911f14acddbe608914a8f67cd8d4439a2",
+    "notes": "Ordinary anonymous public initial search only. No trip selected, seat map opened, hold/reservation/purchase or traveler profile created. Source zero/default rows are not service. Seat-count field0 conflicts with displayed fare cards and is not interpreted as seats available or sold out."
+  },
+  {
     "id": "ei_tap_query_8bf5f3800110d8b4",
     "operator_id": "ei_odm",
     "origin_code": "ZLO",
@@ -6509,6 +7176,29 @@
     "notes": "Ordinary anonymous public initial search only. No trip selected, seat map opened, hold/reservation/purchase or traveler profile created. Source zero/default rows are not service. Seat-count field0 conflicts with displayed fare cards and is not interpreted as seats available or sold out."
   },
   {
+    "id": "ei_tap_query_8d7f704de903856a",
+    "operator_id": "ei_odm",
+    "origin_code": "TIJ",
+    "destination_code": "PJM",
+    "origin": "Tijuana B.c.",
+    "destination": "Pénjamo, Gto.",
+    "service_date": "2026-11-08",
+    "requested_service_date": "2026-11-08",
+    "retrieved_at": "2026-11-02",
+    "request_start_utc": "2026-11-02T16:09:41.523906+00:00",
+    "request_end_utc": "2026-11-02T16:09:43.279787+00:00",
+    "url": "https://tap.com.mx/",
+    "public_query_endpoint": "https://venta.odm.com.mx/odm/PASO1/RecuperaCorridas.aspx",
+    "source_ids": [
+      "ei_odm_public_dated_queries"
+    ],
+    "status": "no_valid_offer_returned_not_absence_of_service",
+    "returned_offer_count": 0,
+    "ignored_placeholder_rows": 1,
+    "response_sha256": "40debbdc2ae782b6cdb90525b93d138911f14acddbe608914a8f67cd8d4439a2",
+    "notes": "Ordinary anonymous public initial search only. No trip selected, seat map opened, hold/reservation/purchase or traveler profile created. Source zero/default rows are not service. Seat-count field0 conflicts with displayed fare cards and is not interpreted as seats available or sold out."
+  },
+  {
     "id": "ei_tap_query_8e55476e3fb2adea",
     "operator_id": "ei_odm",
     "origin_code": "SPC",
@@ -6552,6 +7242,29 @@
     "returned_offer_count": 0,
     "ignored_placeholder_rows": 1,
     "response_sha256": "40debbdc2ae782b6cdb90525b93d138911f14acddbe608914a8f67cd8d4439a2",
+    "notes": "Ordinary anonymous public initial search only. No trip selected, seat map opened, hold/reservation/purchase or traveler profile created. Source zero/default rows are not service. Seat-count field0 conflicts with displayed fare cards and is not interpreted as seats available or sold out."
+  },
+  {
+    "id": "ei_tap_query_8ead87583e2b3f27",
+    "operator_id": "ei_odm",
+    "origin_code": "TLI",
+    "destination_code": "MXL",
+    "origin": "Tren Ligero Tlaquepaque",
+    "destination": "Mexicali B.c.",
+    "service_date": "2026-11-08",
+    "requested_service_date": "2026-11-08",
+    "retrieved_at": "2026-11-02",
+    "request_start_utc": "2026-11-02T16:10:14.179269+00:00",
+    "request_end_utc": "2026-11-02T16:10:18.246929+00:00",
+    "url": "https://tap.com.mx/",
+    "public_query_endpoint": "https://venta.odm.com.mx/odm/PASO1/RecuperaCorridas.aspx",
+    "source_ids": [
+      "ei_odm_public_dated_queries"
+    ],
+    "status": "dated_schedule_price_offers_returned_availability_unverified",
+    "returned_offer_count": 4,
+    "ignored_placeholder_rows": 0,
+    "response_sha256": "c03a201a6cb3e41eae68a91ba790c80a1feaf5658153c491066bd9aa26bec154",
     "notes": "Ordinary anonymous public initial search only. No trip selected, seat map opened, hold/reservation/purchase or traveler profile created. Source zero/default rows are not service. Seat-count field0 conflicts with displayed fare cards and is not interpreted as seats available or sold out."
   },
   {
@@ -6612,6 +7325,29 @@
     "retrieved_at": "2026-11-02",
     "request_start_utc": "2026-11-02T16:03:09.199437+00:00",
     "request_end_utc": "2026-11-02T16:03:11.853115+00:00",
+    "url": "https://tap.com.mx/",
+    "public_query_endpoint": "https://venta.odm.com.mx/odm/PASO1/RecuperaCorridas.aspx",
+    "source_ids": [
+      "ei_odm_public_dated_queries"
+    ],
+    "status": "no_valid_offer_returned_not_absence_of_service",
+    "returned_offer_count": 0,
+    "ignored_placeholder_rows": 1,
+    "response_sha256": "40debbdc2ae782b6cdb90525b93d138911f14acddbe608914a8f67cd8d4439a2",
+    "notes": "Ordinary anonymous public initial search only. No trip selected, seat map opened, hold/reservation/purchase or traveler profile created. Source zero/default rows are not service. Seat-count field0 conflicts with displayed fare cards and is not interpreted as seats available or sold out."
+  },
+  {
+    "id": "ei_tap_query_9126a6bed56b1f1a",
+    "operator_id": "ei_odm",
+    "origin_code": "TIJ",
+    "destination_code": "CGZ",
+    "origin": "Tijuana B.c.",
+    "destination": "Ciudad Guzman",
+    "service_date": "2026-11-08",
+    "requested_service_date": "2026-11-08",
+    "retrieved_at": "2026-11-02",
+    "request_start_utc": "2026-11-02T16:08:53.105670+00:00",
+    "request_end_utc": "2026-11-02T16:08:54.846281+00:00",
     "url": "https://tap.com.mx/",
     "public_query_endpoint": "https://venta.odm.com.mx/odm/PASO1/RecuperaCorridas.aspx",
     "source_ids": [
@@ -7429,6 +8165,29 @@
     "notes": "Ordinary anonymous public initial search only. No trip selected, seat map opened, hold/reservation/purchase or traveler profile created. Source zero/default rows are not service. Seat-count field0 conflicts with displayed fare cards and is not interpreted as seats available or sold out."
   },
   {
+    "id": "ei_tap_query_a2a1088534599312",
+    "operator_id": "ei_odm",
+    "origin_code": "TIJ",
+    "destination_code": "ANA",
+    "origin": "Tijuana B.c.",
+    "destination": "Santa Ana Sonora",
+    "service_date": "2026-11-08",
+    "requested_service_date": "2026-11-08",
+    "retrieved_at": "2026-11-02",
+    "request_start_utc": "2026-11-02T16:08:40.088225+00:00",
+    "request_end_utc": "2026-11-02T16:08:43.680066+00:00",
+    "url": "https://tap.com.mx/",
+    "public_query_endpoint": "https://venta.odm.com.mx/odm/PASO1/RecuperaCorridas.aspx",
+    "source_ids": [
+      "ei_odm_public_dated_queries"
+    ],
+    "status": "dated_schedule_price_offers_returned_availability_unverified",
+    "returned_offer_count": 4,
+    "ignored_placeholder_rows": 0,
+    "response_sha256": "3e1541714fe710e3c5f3d6e2d2e838642c9b353223d0dddc84be995b650e7d9d",
+    "notes": "Ordinary anonymous public initial search only. No trip selected, seat map opened, hold/reservation/purchase or traveler profile created. Source zero/default rows are not service. Seat-count field0 conflicts with displayed fare cards and is not interpreted as seats available or sold out."
+  },
+  {
     "id": "ei_tap_query_a3187c0f1ee65d2f",
     "operator_id": "ei_odm",
     "origin_code": "SPC",
@@ -7472,6 +8231,29 @@
     "returned_offer_count": 0,
     "ignored_placeholder_rows": 1,
     "response_sha256": "40debbdc2ae782b6cdb90525b93d138911f14acddbe608914a8f67cd8d4439a2",
+    "notes": "Ordinary anonymous public initial search only. No trip selected, seat map opened, hold/reservation/purchase or traveler profile created. Source zero/default rows are not service. Seat-count field0 conflicts with displayed fare cards and is not interpreted as seats available or sold out."
+  },
+  {
+    "id": "ei_tap_query_a341b7f6c6bdc5ab",
+    "operator_id": "ei_odm",
+    "origin_code": "TIJ",
+    "destination_code": "GYM",
+    "origin": "Tijuana B.c.",
+    "destination": "Guaymas Sonora",
+    "service_date": "2026-11-08",
+    "requested_service_date": "2026-11-08",
+    "retrieved_at": "2026-11-02",
+    "request_start_utc": "2026-11-02T16:09:11.360036+00:00",
+    "request_end_utc": "2026-11-02T16:09:15.541987+00:00",
+    "url": "https://tap.com.mx/",
+    "public_query_endpoint": "https://venta.odm.com.mx/odm/PASO1/RecuperaCorridas.aspx",
+    "source_ids": [
+      "ei_odm_public_dated_queries"
+    ],
+    "status": "dated_schedule_price_offers_returned_availability_unverified",
+    "returned_offer_count": 5,
+    "ignored_placeholder_rows": 0,
+    "response_sha256": "300c51049e7f52a43324f729a1c47f14d1b07cf8233e4e8299883343ca8b0280",
     "notes": "Ordinary anonymous public initial search only. No trip selected, seat map opened, hold/reservation/purchase or traveler profile created. Source zero/default rows are not service. Seat-count field0 conflicts with displayed fare cards and is not interpreted as seats available or sold out."
   },
   {
@@ -7541,6 +8323,52 @@
     "returned_offer_count": 9,
     "ignored_placeholder_rows": 0,
     "response_sha256": "d34ed3beea6d6756d96f8e242729d73348dfd8f2cd95f6e4a90b6d016ee75677",
+    "notes": "Ordinary anonymous public initial search only. No trip selected, seat map opened, hold/reservation/purchase or traveler profile created. Source zero/default rows are not service. Seat-count field0 conflicts with displayed fare cards and is not interpreted as seats available or sold out."
+  },
+  {
+    "id": "ei_tap_query_a52cdb5fd9fb5353",
+    "operator_id": "ei_odm",
+    "origin_code": "TIJ",
+    "destination_code": "TEC",
+    "origin": "Tijuana B.c.",
+    "destination": "Tecoman Col.",
+    "service_date": "2026-11-08",
+    "requested_service_date": "2026-11-08",
+    "retrieved_at": "2026-11-02",
+    "request_start_utc": "2026-11-02T16:10:00.609837+00:00",
+    "request_end_utc": "2026-11-02T16:10:03.129194+00:00",
+    "url": "https://tap.com.mx/",
+    "public_query_endpoint": "https://venta.odm.com.mx/odm/PASO1/RecuperaCorridas.aspx",
+    "source_ids": [
+      "ei_odm_public_dated_queries"
+    ],
+    "status": "no_valid_offer_returned_not_absence_of_service",
+    "returned_offer_count": 0,
+    "ignored_placeholder_rows": 1,
+    "response_sha256": "40debbdc2ae782b6cdb90525b93d138911f14acddbe608914a8f67cd8d4439a2",
+    "notes": "Ordinary anonymous public initial search only. No trip selected, seat map opened, hold/reservation/purchase or traveler profile created. Source zero/default rows are not service. Seat-count field0 conflicts with displayed fare cards and is not interpreted as seats available or sold out."
+  },
+  {
+    "id": "ei_tap_query_a56bc1c50dae4a87",
+    "operator_id": "ei_odm",
+    "origin_code": "TIJ",
+    "destination_code": "MZT",
+    "origin": "Tijuana B.c.",
+    "destination": "Mazatlan Sinaloa",
+    "service_date": "2026-11-08",
+    "requested_service_date": "2026-11-08",
+    "retrieved_at": "2026-11-02",
+    "request_start_utc": "2026-11-02T16:09:28.475008+00:00",
+    "request_end_utc": "2026-11-02T16:09:32.787636+00:00",
+    "url": "https://tap.com.mx/",
+    "public_query_endpoint": "https://venta.odm.com.mx/odm/PASO1/RecuperaCorridas.aspx",
+    "source_ids": [
+      "ei_odm_public_dated_queries"
+    ],
+    "status": "dated_schedule_price_offers_returned_availability_unverified",
+    "returned_offer_count": 10,
+    "ignored_placeholder_rows": 0,
+    "response_sha256": "a2288d2a3e1589f6a6258ff8c83ea30ae849148077a6aff0f743e8417b94b9ad",
     "notes": "Ordinary anonymous public initial search only. No trip selected, seat map opened, hold/reservation/purchase or traveler profile created. Source zero/default rows are not service. Seat-count field0 conflicts with displayed fare cards and is not interpreted as seats available or sold out."
   },
   {
@@ -7725,6 +8553,29 @@
     "returned_offer_count": 0,
     "ignored_placeholder_rows": 1,
     "response_sha256": "40debbdc2ae782b6cdb90525b93d138911f14acddbe608914a8f67cd8d4439a2",
+    "notes": "Ordinary anonymous public initial search only. No trip selected, seat map opened, hold/reservation/purchase or traveler profile created. Source zero/default rows are not service. Seat-count field0 conflicts with displayed fare cards and is not interpreted as seats available or sold out."
+  },
+  {
+    "id": "ei_tap_query_a886d069df3ebf91",
+    "operator_id": "ei_odm",
+    "origin_code": "SPC",
+    "destination_code": "ZPP",
+    "origin": "Mexicali Plaza Cibeles",
+    "destination": "Zapopan Jalisco",
+    "service_date": "2026-11-08",
+    "requested_service_date": "2026-11-08",
+    "retrieved_at": "2026-11-02",
+    "request_start_utc": "2026-11-02T16:08:39.225967+00:00",
+    "request_end_utc": "2026-11-02T16:08:43.608442+00:00",
+    "url": "https://tap.com.mx/",
+    "public_query_endpoint": "https://venta.odm.com.mx/odm/PASO1/RecuperaCorridas.aspx",
+    "source_ids": [
+      "ei_odm_public_dated_queries"
+    ],
+    "status": "dated_schedule_price_offers_returned_availability_unverified",
+    "returned_offer_count": 6,
+    "ignored_placeholder_rows": 0,
+    "response_sha256": "8325c9a77e036744dcda0a676a099aef11e48c3e3f146028e8e48986fd44d7fc",
     "notes": "Ordinary anonymous public initial search only. No trip selected, seat map opened, hold/reservation/purchase or traveler profile created. Source zero/default rows are not service. Seat-count field0 conflicts with displayed fare cards and is not interpreted as seats available or sold out."
   },
   {
@@ -8153,6 +9004,29 @@
     "retrieved_at": "2026-11-02",
     "request_start_utc": "2026-11-02T15:53:44.192189+00:00",
     "request_end_utc": "2026-11-02T15:53:46.645512+00:00",
+    "url": "https://tap.com.mx/",
+    "public_query_endpoint": "https://venta.odm.com.mx/odm/PASO1/RecuperaCorridas.aspx",
+    "source_ids": [
+      "ei_odm_public_dated_queries"
+    ],
+    "status": "no_valid_offer_returned_not_absence_of_service",
+    "returned_offer_count": 0,
+    "ignored_placeholder_rows": 1,
+    "response_sha256": "40debbdc2ae782b6cdb90525b93d138911f14acddbe608914a8f67cd8d4439a2",
+    "notes": "Ordinary anonymous public initial search only. No trip selected, seat map opened, hold/reservation/purchase or traveler profile created. Source zero/default rows are not service. Seat-count field0 conflicts with displayed fare cards and is not interpreted as seats available or sold out."
+  },
+  {
+    "id": "ei_tap_query_b08c9f3104adf812",
+    "operator_id": "ei_odm",
+    "origin_code": "TIJ",
+    "destination_code": "ZAM",
+    "origin": "Tijuana B.c.",
+    "destination": "Zamora Michoacan",
+    "service_date": "2026-11-08",
+    "requested_service_date": "2026-11-08",
+    "retrieved_at": "2026-11-02",
+    "request_start_utc": "2026-11-02T16:10:11.723748+00:00",
+    "request_end_utc": "2026-11-02T16:10:13.923190+00:00",
     "url": "https://tap.com.mx/",
     "public_query_endpoint": "https://venta.odm.com.mx/odm/PASO1/RecuperaCorridas.aspx",
     "source_ids": [
@@ -8993,6 +9867,52 @@
     "notes": "Ordinary anonymous public initial search only. No trip selected, seat map opened, hold/reservation/purchase or traveler profile created. Source zero/default rows are not service. Seat-count field0 conflicts with displayed fare cards and is not interpreted as seats available or sold out."
   },
   {
+    "id": "ei_tap_query_c23402c17a0d0eaf",
+    "operator_id": "ei_odm",
+    "origin_code": "TIJ",
+    "destination_code": "GCH",
+    "origin": "Tijuana B.c.",
+    "destination": "Guamuchil Sinaloa",
+    "service_date": "2026-11-08",
+    "requested_service_date": "2026-11-08",
+    "retrieved_at": "2026-11-02",
+    "request_start_utc": "2026-11-02T16:09:02.681500+00:00",
+    "request_end_utc": "2026-11-02T16:09:06.622040+00:00",
+    "url": "https://tap.com.mx/",
+    "public_query_endpoint": "https://venta.odm.com.mx/odm/PASO1/RecuperaCorridas.aspx",
+    "source_ids": [
+      "ei_odm_public_dated_queries"
+    ],
+    "status": "dated_schedule_price_offers_returned_availability_unverified",
+    "returned_offer_count": 1,
+    "ignored_placeholder_rows": 0,
+    "response_sha256": "4082fc2eb235a313cbf58eb9940651143de28a47ec210e1fca9c10c9fcbdef77",
+    "notes": "Ordinary anonymous public initial search only. No trip selected, seat map opened, hold/reservation/purchase or traveler profile created. Source zero/default rows are not service. Seat-count field0 conflicts with displayed fare cards and is not interpreted as seats available or sold out."
+  },
+  {
+    "id": "ei_tap_query_c269e0d237bb9b75",
+    "operator_id": "ei_odm",
+    "origin_code": "SPC",
+    "destination_code": "ZLO",
+    "origin": "Mexicali Plaza Cibeles",
+    "destination": "Manzanillo Col",
+    "service_date": "2026-11-08",
+    "requested_service_date": "2026-11-08",
+    "retrieved_at": "2026-11-02",
+    "request_start_utc": "2026-11-02T16:08:38.590897+00:00",
+    "request_end_utc": "2026-11-02T16:08:39.832632+00:00",
+    "url": "https://tap.com.mx/",
+    "public_query_endpoint": "https://venta.odm.com.mx/odm/PASO1/RecuperaCorridas.aspx",
+    "source_ids": [
+      "ei_odm_public_dated_queries"
+    ],
+    "status": "no_valid_offer_returned_not_absence_of_service",
+    "returned_offer_count": 0,
+    "ignored_placeholder_rows": 1,
+    "response_sha256": "40debbdc2ae782b6cdb90525b93d138911f14acddbe608914a8f67cd8d4439a2",
+    "notes": "Ordinary anonymous public initial search only. No trip selected, seat map opened, hold/reservation/purchase or traveler profile created. Source zero/default rows are not service. Seat-count field0 conflicts with displayed fare cards and is not interpreted as seats available or sold out."
+  },
+  {
     "id": "ei_tap_query_c368b997241c83e2",
     "operator_id": "ei_odm",
     "origin_code": "TIJ",
@@ -9105,6 +10025,52 @@
     "returned_offer_count": 8,
     "ignored_placeholder_rows": 0,
     "response_sha256": "ee671a44fe17a168430d968b296be4b26c4b8c78f7430cdc604468bb4a93f4e6",
+    "notes": "Ordinary anonymous public initial search only. No trip selected, seat map opened, hold/reservation/purchase or traveler profile created. Source zero/default rows are not service. Seat-count field0 conflicts with displayed fare cards and is not interpreted as seats available or sold out."
+  },
+  {
+    "id": "ei_tap_query_c474503cd7fd0f5f",
+    "operator_id": "ei_odm",
+    "origin_code": "TIJ",
+    "destination_code": "GD1",
+    "origin": "Tijuana B.c.",
+    "destination": "Guadalajara Mod. 1 1/2",
+    "service_date": "2026-11-08",
+    "requested_service_date": "2026-11-08",
+    "retrieved_at": "2026-11-02",
+    "request_start_utc": "2026-11-02T16:09:05.952521+00:00",
+    "request_end_utc": "2026-11-02T16:09:11.103897+00:00",
+    "url": "https://tap.com.mx/",
+    "public_query_endpoint": "https://venta.odm.com.mx/odm/PASO1/RecuperaCorridas.aspx",
+    "source_ids": [
+      "ei_odm_public_dated_queries"
+    ],
+    "status": "dated_schedule_price_offers_returned_availability_unverified",
+    "returned_offer_count": 9,
+    "ignored_placeholder_rows": 0,
+    "response_sha256": "40742e0888905e907bb3edc9ddf1a3eedb68c80777ec67c4d24863f33a0ba7be",
+    "notes": "Ordinary anonymous public initial search only. No trip selected, seat map opened, hold/reservation/purchase or traveler profile created. Source zero/default rows are not service. Seat-count field0 conflicts with displayed fare cards and is not interpreted as seats available or sold out."
+  },
+  {
+    "id": "ei_tap_query_c4a3037e8a76b530",
+    "operator_id": "ei_odm",
+    "origin_code": "TIJ",
+    "destination_code": "PTC",
+    "origin": "Tijuana B.c.",
+    "destination": "Patzcuaro, Mich.",
+    "service_date": "2026-11-08",
+    "requested_service_date": "2026-11-08",
+    "retrieved_at": "2026-11-02",
+    "request_start_utc": "2026-11-02T16:09:45.314801+00:00",
+    "request_end_utc": "2026-11-02T16:09:48.770303+00:00",
+    "url": "https://tap.com.mx/",
+    "public_query_endpoint": "https://venta.odm.com.mx/odm/PASO1/RecuperaCorridas.aspx",
+    "source_ids": [
+      "ei_odm_public_dated_queries"
+    ],
+    "status": "dated_schedule_price_offers_returned_availability_unverified",
+    "returned_offer_count": 1,
+    "ignored_placeholder_rows": 0,
+    "response_sha256": "bd5ee338c30043de6560e798a937e47e1cf7d2c6b4e6db4e766cb79617ff48ac",
     "notes": "Ordinary anonymous public initial search only. No trip selected, seat map opened, hold/reservation/purchase or traveler profile created. Source zero/default rows are not service. Seat-count field0 conflicts with displayed fare cards and is not interpreted as seats available or sold out."
   },
   {
@@ -9407,6 +10373,29 @@
     "notes": "Ordinary anonymous public initial search only. No trip selected, seat map opened, hold/reservation/purchase or traveler profile created. Source zero/default rows are not service. Seat-count field0 conflicts with displayed fare cards and is not interpreted as seats available or sold out."
   },
   {
+    "id": "ei_tap_query_cb12e7cec6f93ee0",
+    "operator_id": "ei_odm",
+    "origin_code": "TIJ",
+    "destination_code": "HMG",
+    "origin": "Tijuana B.c.",
+    "destination": "Hermosillo Gallo",
+    "service_date": "2026-11-08",
+    "requested_service_date": "2026-11-08",
+    "retrieved_at": "2026-11-02",
+    "request_start_utc": "2026-11-02T16:09:15.797835+00:00",
+    "request_end_utc": "2026-11-02T16:09:16.973771+00:00",
+    "url": "https://tap.com.mx/",
+    "public_query_endpoint": "https://venta.odm.com.mx/odm/PASO1/RecuperaCorridas.aspx",
+    "source_ids": [
+      "ei_odm_public_dated_queries"
+    ],
+    "status": "no_valid_offer_returned_not_absence_of_service",
+    "returned_offer_count": 0,
+    "ignored_placeholder_rows": 1,
+    "response_sha256": "40debbdc2ae782b6cdb90525b93d138911f14acddbe608914a8f67cd8d4439a2",
+    "notes": "Ordinary anonymous public initial search only. No trip selected, seat map opened, hold/reservation/purchase or traveler profile created. Source zero/default rows are not service. Seat-count field0 conflicts with displayed fare cards and is not interpreted as seats available or sold out."
+  },
+  {
     "id": "ei_tap_query_cc98b8ee48199e3a",
     "operator_id": "ei_odm",
     "origin_code": "GDL",
@@ -9499,6 +10488,29 @@
     "notes": "Ordinary anonymous public initial search only. No trip selected, seat map opened, hold/reservation/purchase or traveler profile created. Source zero/default rows are not service. Seat-count field0 conflicts with displayed fare cards and is not interpreted as seats available or sold out."
   },
   {
+    "id": "ei_tap_query_cdfe3b8a73532ea2",
+    "operator_id": "ei_odm",
+    "origin_code": "TIJ",
+    "destination_code": "ZPP",
+    "origin": "Tijuana B.c.",
+    "destination": "Zapopan Jalisco",
+    "service_date": "2026-11-08",
+    "requested_service_date": "2026-11-08",
+    "retrieved_at": "2026-11-02",
+    "request_start_utc": "2026-11-02T16:10:14.179079+00:00",
+    "request_end_utc": "2026-11-02T16:10:18.383298+00:00",
+    "url": "https://tap.com.mx/",
+    "public_query_endpoint": "https://venta.odm.com.mx/odm/PASO1/RecuperaCorridas.aspx",
+    "source_ids": [
+      "ei_odm_public_dated_queries"
+    ],
+    "status": "dated_schedule_price_offers_returned_availability_unverified",
+    "returned_offer_count": 9,
+    "ignored_placeholder_rows": 0,
+    "response_sha256": "4e4836cfbfc882ae63d52b56621cfbe8372d8ecfab915ae30fe5464678763dc6",
+    "notes": "Ordinary anonymous public initial search only. No trip selected, seat map opened, hold/reservation/purchase or traveler profile created. Source zero/default rows are not service. Seat-count field0 conflicts with displayed fare cards and is not interpreted as seats available or sold out."
+  },
+  {
     "id": "ei_tap_query_ce4727b73c0e8167",
     "operator_id": "ei_odm",
     "origin_code": "PTC",
@@ -9522,6 +10534,29 @@
     "notes": "Ordinary anonymous public initial search only. No trip selected, seat map opened, hold/reservation/purchase or traveler profile created. Source zero/default rows are not service. Seat-count field0 conflicts with displayed fare cards and is not interpreted as seats available or sold out."
   },
   {
+    "id": "ei_tap_query_cee79d961496cfd6",
+    "operator_id": "ei_odm",
+    "origin_code": "TIJ",
+    "destination_code": "MLM",
+    "origin": "Tijuana B.c.",
+    "destination": "Morelia Michoacan",
+    "service_date": "2026-11-08",
+    "requested_service_date": "2026-11-08",
+    "retrieved_at": "2026-11-02",
+    "request_start_utc": "2026-11-02T16:09:24.869127+00:00",
+    "request_end_utc": "2026-11-02T16:09:28.219632+00:00",
+    "url": "https://tap.com.mx/",
+    "public_query_endpoint": "https://venta.odm.com.mx/odm/PASO1/RecuperaCorridas.aspx",
+    "source_ids": [
+      "ei_odm_public_dated_queries"
+    ],
+    "status": "dated_schedule_price_offers_returned_availability_unverified",
+    "returned_offer_count": 1,
+    "ignored_placeholder_rows": 0,
+    "response_sha256": "e2d1d56cc431f53ebe3e911eb9569d55c7def7f3a84abdc1ea95e09e8728c731",
+    "notes": "Ordinary anonymous public initial search only. No trip selected, seat map opened, hold/reservation/purchase or traveler profile created. Source zero/default rows are not service. Seat-count field0 conflicts with displayed fare cards and is not interpreted as seats available or sold out."
+  },
+  {
     "id": "ei_tap_query_d0c8dfe6ebd46e2d",
     "operator_id": "ei_odm",
     "origin_code": "SPC",
@@ -9542,6 +10577,29 @@
     "returned_offer_count": 7,
     "ignored_placeholder_rows": 0,
     "response_sha256": "1d4cf592cdf09cde0a74a40b589c6bca91018f58dde9608aeaf564e0bac086c7",
+    "notes": "Ordinary anonymous public initial search only. No trip selected, seat map opened, hold/reservation/purchase or traveler profile created. Source zero/default rows are not service. Seat-count field0 conflicts with displayed fare cards and is not interpreted as seats available or sold out."
+  },
+  {
+    "id": "ei_tap_query_d0f02cacb7093716",
+    "operator_id": "ei_odm",
+    "origin_code": "TIJ",
+    "destination_code": "MEX",
+    "origin": "Tijuana B.c.",
+    "destination": "Mexico Cdmx",
+    "service_date": "2026-11-08",
+    "requested_service_date": "2026-11-08",
+    "retrieved_at": "2026-11-02",
+    "request_start_utc": "2026-11-02T16:09:23.422145+00:00",
+    "request_end_utc": "2026-11-02T16:09:27.315839+00:00",
+    "url": "https://tap.com.mx/",
+    "public_query_endpoint": "https://venta.odm.com.mx/odm/PASO1/RecuperaCorridas.aspx",
+    "source_ids": [
+      "ei_odm_public_dated_queries"
+    ],
+    "status": "dated_schedule_price_offers_returned_availability_unverified",
+    "returned_offer_count": 6,
+    "ignored_placeholder_rows": 0,
+    "response_sha256": "3b8c571d2590ead308e7c1b0b2d16d4f2f2343cc12ee7460cdca48dfa0a1afe4",
     "notes": "Ordinary anonymous public initial search only. No trip selected, seat map opened, hold/reservation/purchase or traveler profile created. Source zero/default rows are not service. Seat-count field0 conflicts with displayed fare cards and is not interpreted as seats available or sold out."
   },
   {
@@ -9841,6 +10899,29 @@
     "returned_offer_count": 15,
     "ignored_placeholder_rows": 0,
     "response_sha256": "4b047b57156a64214c7ab6f79fd004a4ccb51983288b0f273bb367e1b255af90",
+    "notes": "Ordinary anonymous public initial search only. No trip selected, seat map opened, hold/reservation/purchase or traveler profile created. Source zero/default rows are not service. Seat-count field0 conflicts with displayed fare cards and is not interpreted as seats available or sold out."
+  },
+  {
+    "id": "ei_tap_query_d7c95f7b364b9e4d",
+    "operator_id": "ei_odm",
+    "origin_code": "TIJ",
+    "destination_code": "MXL",
+    "origin": "Tijuana B.c.",
+    "destination": "Mexicali B.c.",
+    "service_date": "2026-11-08",
+    "requested_service_date": "2026-11-08",
+    "retrieved_at": "2026-11-02",
+    "request_start_utc": "2026-11-02T16:09:27.572269+00:00",
+    "request_end_utc": "2026-11-02T16:09:53.281184+00:00",
+    "url": "https://tap.com.mx/",
+    "public_query_endpoint": "https://venta.odm.com.mx/odm/PASO1/RecuperaCorridas.aspx",
+    "source_ids": [
+      "ei_odm_public_dated_queries"
+    ],
+    "status": "dated_schedule_price_offers_returned_availability_unverified",
+    "returned_offer_count": 15,
+    "ignored_placeholder_rows": 0,
+    "response_sha256": "cce5fa3b87a2ba53c963035b0727a99b849ced24bebc25a28a46dec47a3c0eac",
     "notes": "Ordinary anonymous public initial search only. No trip selected, seat map opened, hold/reservation/purchase or traveler profile created. Source zero/default rows are not service. Seat-count field0 conflicts with displayed fare cards and is not interpreted as seats available or sold out."
   },
   {
@@ -10232,6 +11313,29 @@
     "returned_offer_count": 3,
     "ignored_placeholder_rows": 0,
     "response_sha256": "95a8384a7bc83b3ba0f166efa89af7d207ef1256791d0b2a6de3e76a6a18b7b3",
+    "notes": "Ordinary anonymous public initial search only. No trip selected, seat map opened, hold/reservation/purchase or traveler profile created. Source zero/default rows are not service. Seat-count field0 conflicts with displayed fare cards and is not interpreted as seats available or sold out."
+  },
+  {
+    "id": "ei_tap_query_e0a44ec19555ec1f",
+    "operator_id": "ei_odm",
+    "origin_code": "SPC",
+    "destination_code": "UPN",
+    "origin": "Mexicali Plaza Cibeles",
+    "destination": "Uruapan Michoacan",
+    "service_date": "2026-11-08",
+    "requested_service_date": "2026-11-08",
+    "retrieved_at": "2026-11-02",
+    "request_start_utc": "2026-11-02T16:08:35.172289+00:00",
+    "request_end_utc": "2026-11-02T16:08:38.336459+00:00",
+    "url": "https://tap.com.mx/",
+    "public_query_endpoint": "https://venta.odm.com.mx/odm/PASO1/RecuperaCorridas.aspx",
+    "source_ids": [
+      "ei_odm_public_dated_queries"
+    ],
+    "status": "dated_schedule_price_offers_returned_availability_unverified",
+    "returned_offer_count": 1,
+    "ignored_placeholder_rows": 0,
+    "response_sha256": "fb88e54adea7533f8ffaa562811a6c593a6ecda26ce5cdfdac1e8e4959607458",
     "notes": "Ordinary anonymous public initial search only. No trip selected, seat map opened, hold/reservation/purchase or traveler profile created. Source zero/default rows are not service. Seat-count field0 conflicts with displayed fare cards and is not interpreted as seats available or sold out."
   },
   {
@@ -11201,6 +12305,29 @@
     "notes": "Ordinary anonymous public initial search only. No trip selected, seat map opened, hold/reservation/purchase or traveler profile created. Source zero/default rows are not service. Seat-count field0 conflicts with displayed fare cards and is not interpreted as seats available or sold out."
   },
   {
+    "id": "ei_tap_query_f59fe97c727508f0",
+    "operator_id": "ei_odm",
+    "origin_code": "TIJ",
+    "destination_code": "EML",
+    "origin": "Tijuana B.c.",
+    "destination": "Empalme Sonora",
+    "service_date": "2026-11-08",
+    "requested_service_date": "2026-11-08",
+    "retrieved_at": "2026-11-02",
+    "request_start_utc": "2026-11-02T16:09:00.796822+00:00",
+    "request_end_utc": "2026-11-02T16:09:05.699090+00:00",
+    "url": "https://tap.com.mx/",
+    "public_query_endpoint": "https://venta.odm.com.mx/odm/PASO1/RecuperaCorridas.aspx",
+    "source_ids": [
+      "ei_odm_public_dated_queries"
+    ],
+    "status": "dated_schedule_price_offers_returned_availability_unverified",
+    "returned_offer_count": 4,
+    "ignored_placeholder_rows": 0,
+    "response_sha256": "4aa7ed51380223fcf053dd124e23a1d9e5719fa9396374e1d0d469725e78e0c9",
+    "notes": "Ordinary anonymous public initial search only. No trip selected, seat map opened, hold/reservation/purchase or traveler profile created. Source zero/default rows are not service. Seat-count field0 conflicts with displayed fare cards and is not interpreted as seats available or sold out."
+  },
+  {
     "id": "ei_tap_query_f65b895bf50f3fb3",
     "operator_id": "ei_odm",
     "origin_code": "NAV",
@@ -11313,6 +12440,29 @@
     "returned_offer_count": 5,
     "ignored_placeholder_rows": 0,
     "response_sha256": "096095fb60ba5e1f04683780bac67aaea99e03dda3abe692922cb768f5354987",
+    "notes": "Ordinary anonymous public initial search only. No trip selected, seat map opened, hold/reservation/purchase or traveler profile created. Source zero/default rows are not service. Seat-count field0 conflicts with displayed fare cards and is not interpreted as seats available or sold out."
+  },
+  {
+    "id": "ei_tap_query_f93304d2a525056b",
+    "operator_id": "ei_odm",
+    "origin_code": "TIJ",
+    "destination_code": "PUR",
+    "origin": "Tijuana B.c.",
+    "destination": "Puruandiro Michoacan",
+    "service_date": "2026-11-08",
+    "requested_service_date": "2026-11-08",
+    "retrieved_at": "2026-11-02",
+    "request_start_utc": "2026-11-02T16:09:49.024383+00:00",
+    "request_end_utc": "2026-11-02T16:09:52.451878+00:00",
+    "url": "https://tap.com.mx/",
+    "public_query_endpoint": "https://venta.odm.com.mx/odm/PASO1/RecuperaCorridas.aspx",
+    "source_ids": [
+      "ei_odm_public_dated_queries"
+    ],
+    "status": "dated_schedule_price_offers_returned_availability_unverified",
+    "returned_offer_count": 1,
+    "ignored_placeholder_rows": 0,
+    "response_sha256": "d1c8971f6e7412401d316cfc0dfbf4f2ac0a1c1f9d194b89871bfa6dbb13bdb2",
     "notes": "Ordinary anonymous public initial search only. No trip selected, seat map opened, hold/reservation/purchase or traveler profile created. Source zero/default rows are not service. Seat-count field0 conflicts with displayed fare cards and is not interpreted as seats available or sold out."
   },
   {
@@ -11612,6 +12762,29 @@
     "returned_offer_count": 2,
     "ignored_placeholder_rows": 0,
     "response_sha256": "1b933745cef3587d88170c3a4509c4ee70eaeaddbb7d2af6da4d3ee357d09439",
+    "notes": "Ordinary anonymous public initial search only. No trip selected, seat map opened, hold/reservation/purchase or traveler profile created. Source zero/default rows are not service. Seat-count field0 conflicts with displayed fare cards and is not interpreted as seats available or sold out."
+  },
+  {
+    "id": "ei_tap_query_fdc7524d7292eb5d",
+    "operator_id": "ei_odm",
+    "origin_code": "TIJ",
+    "destination_code": "HMO",
+    "origin": "Tijuana B.c.",
+    "destination": "Hermosillo C. Autobuses",
+    "service_date": "2026-11-08",
+    "requested_service_date": "2026-11-08",
+    "retrieved_at": "2026-11-02",
+    "request_start_utc": "2026-11-02T16:09:16.695178+00:00",
+    "request_end_utc": "2026-11-02T16:09:21.182713+00:00",
+    "url": "https://tap.com.mx/",
+    "public_query_endpoint": "https://venta.odm.com.mx/odm/PASO1/RecuperaCorridas.aspx",
+    "source_ids": [
+      "ei_odm_public_dated_queries"
+    ],
+    "status": "dated_schedule_price_offers_returned_availability_unverified",
+    "returned_offer_count": 11,
+    "ignored_placeholder_rows": 0,
+    "response_sha256": "2f132c2a16101048cb83cee9063db4d60c25fb45da9a9dc36acee61a70076d26",
     "notes": "Ordinary anonymous public initial search only. No trip selected, seat map opened, hold/reservation/purchase or traveler profile created. Source zero/default rows are not service. Seat-count field0 conflicts with displayed fare cards and is not interpreted as seats available or sold out."
   },
   {

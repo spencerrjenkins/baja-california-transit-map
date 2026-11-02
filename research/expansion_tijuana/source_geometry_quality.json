@@ -1590,5 +1590,30 @@
     "maximum_source_segment_m": 830.9,
     "endpoint_separation_m": 14.1,
     "trace_form": "closed_or_near_closed_source_trace"
+  },
+  {
+    "pattern_id": "tjx_cedros_osm_3211507_source_members",
+    "route_id": "tjx_cedros_osm_3211507",
+    "source_member_way_ids": [
+      238278454,
+      318132977
+    ],
+    "length_km": 1.308,
+    "maximum_source_segment_m": 84.0,
+    "geometry_type": "MultiLineString",
+    "geometry_vertex_policy": "all source vertices retained; no connectors added"
+  },
+  {
+    "pattern_id": "tjx_cedros_osm_3215158_source_members",
+    "route_id": "tjx_cedros_osm_3215158",
+    "source_member_way_ids": [
+      768257433,
+      939148130,
+      118250812
+    ],
+    "length_km": 7.524,
+    "maximum_source_segment_m": 317.9,
+    "geometry_type": "MultiLineString",
+    "geometry_vertex_policy": "all source vertices retained; no connectors added"
   }
 ]

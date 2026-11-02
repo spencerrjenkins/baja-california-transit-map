@@ -20,8 +20,8 @@ Research ownership:
   shared mobility, INEGI geography, evidence synthesis and reproducible build.
 
 Preserve original source IDs and facts. Third-party raw HTML/PDF/images and
-proprietary bulk geometry are research caches and must not be included in the
-redistributable ZIP. Source-specific rights must remain explicit. Public
+creative map assets are research caches and must not be included in the
+ZIP. Extracted coordinate facts retain explicit source-specific rights. Source-specific rights must remain explicit. Public
 availability is not a blanket open license.
 
 Current findings: Mexicali exposes 2026 bus/taxi/rural WFS vectors. Some taxi
@@ -41,7 +41,7 @@ reconciled current denominator is actually obtained.
 
 ## Delivery checkpoint
 
-All three research bundles are frozen. The canonical assembled checkpoint has
+The initial research checkpoint contained the following counts; it has been superseded by the expansion bundles described below. The canonical assembled checkpoint has
 425 route inventory records, 594 patterns (177 with source vectors, 74 with
 schematic connection geometry), 2,281 named stop/reference records (1,746
 located), 254 sources and 263 explicit gap/conflict records. These are inventory
@@ -74,11 +74,45 @@ producer URL/checksum and validation report remain. No realtime feed is claimed.
 
 Eighteen passenger scenario audits identify actual source legs, local clocks,
 costs and unresolved end-to-end essentials. They are not promised itineraries.
-ASG had 168 executed dated searches over November 1–28; other planned booking
-probes are explicitly marked unexecuted. No holds, purchases, paid acquisition
+ASG had 168 executed dated searches over November 1–28; additional coach booking searches are now executed in expansion_intercity; original unexecuted leads retain their historical state. No holds, purchases, paid acquisition
 or third-party contact occurred.
 
 Final packaging uses `scripts/package_delivery.py` and includes reproducibility
 inputs without proprietary/raw caches, browser data or the virtual environment.
 Before delivery, record the clean offline rebuild and final viewer limits,
 refresh validation, then create/check the ZIP and checksum manifest.
+
+## Expansion in progress — November 2, 2026
+
+The user's visual review identified major omissions in the first export. The
+research was resumed; do not treat the old counts above as the current release.
+The current canonical file and output/summary.json provide assembled counts.
+
+- expansion_tijuana: 121 Pasajero line parts restored; Ruta664 route-family and
+  geometry reconciliation, four-family Tijuana Violeta reconciliation, current
+  and historical source-specific variants, 2017 tariff roster leads, and exact
+  source stop facts. Existing same-ID records use explicit update patches.
+- expansion_south: twelve Ensenada source paths and 613 stop/endpoint refinements;
+  all 772 associations audited; 53 historical partial reconstructions from exact
+  2018 street itineraries; a reported Vigía Highway 3 corridor section. Historical
+  authorization does not establish present operation.
+- expansion_intercity: dated TUFESA/ACN seller searches, full ODM booking offers
+  reached through the ordinary TAP form, exact terminal/address facts, both
+  directions, dates, source-run reconciliation, original fares and clock conflicts.
+  Approximate evidenced highway geometry preserves unknown extents.
+- expansion_core: all 33 public Tijuana en Ruta detail records, reviewed identity
+  matches and partial-extent/conflict flags; licensed Mexico OSM road reference
+  data. Roads alone never establish passenger services. Raw country PBF and
+  website assets are not packaged.
+
+Google Earth Pro is being reviewed through actual camera navigation and window
+captures in research/expansion_core/viewer_audit. An accessibility-tree query
+triggered a Google Earth crash (NSAccessibility stack); the app was reopened.
+Avoid recursively enumerating its accessibility tree. Ordinary stop labels now
+use a normal/highlight StyleMap; oversized Places snippets are suppressed.
+Historical patterns remain off independently of current source patterns sharing
+one family. Source currentness remains separate from geometry confidence.
+
+Expansion inputs remain immutable relative to original checkpoint bundles.
+assemble.py applies explicit updates with target validation and a revision audit.
+Rebuild, validate, review actual viewer, refresh docs and package before delivery.

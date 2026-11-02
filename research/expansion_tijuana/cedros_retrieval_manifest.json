@@ -1,0 +1,34 @@
+[
+  {
+    "file": "cedros_employee_contract2021.pdf",
+    "url": "https://www.sindicato-salinero.org.mx/images/images-original/TRANSPORTE%20DE%20PERSONAL%20I.C.%282%29.pdf",
+    "http_status": 200,
+    "bytes": 2182042,
+    "sha256": "b3b6d2878f8965f71d034292c73a18d077996fd32158015eff0d81c7cb1cb0c4",
+    "retrieved_at": "2026-11-02"
+  },
+  {
+    "file": "cedros_semar_port_profile.pdf",
+    "url": "https://digaohm.semar.gob.mx/cuestionarios/cnarioIslacedros.pdf",
+    "http_status": 200,
+    "bytes": 1941356,
+    "sha256": "70327b165d5b5695d5640b11ee2b4ae96e8450bf05c815d333127354189e378b",
+    "retrieved_at": "2026-11-02"
+  },
+  {
+    "file": "osm_cedros_3215158.json",
+    "url": "https://www.openstreetmap.org/api/0.6/relation/3215158.json",
+    "http_status": 200,
+    "bytes": 607,
+    "sha256": "6d98dd498cd88fe6403d5c22b9818fd51498bedfa45ce8bb8f8aae9f12f51c52",
+    "retrieved_at": "2026-11-02"
+  },
+  {
+    "file": "osm_cedros_3211507.json",
+    "url": "https://www.openstreetmap.org/api/0.6/relation/3211507.json",
+    "http_status": 200,
+    "bytes": 553,
+    "sha256": "42b5011eca5589ac083a7e6ee15618d8d78b45a79d05a78093ef08833e5246a7",
+    "retrieved_at": "2026-11-02"
+  }
+]
