@@ -1,0 +1,10 @@
+{
+  "queries": 508,
+  "market_offers": 2165,
+  "dated_source_run_keys": 127,
+  "canonical_corridor_families": 8,
+  "patterns": 14,
+  "located_used_office_points": 29,
+  "unlocated_terminal_codes": 4,
+  "source_clock_conflicts": 0
+}

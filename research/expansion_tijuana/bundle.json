@@ -61293,6 +61293,54 @@
       "eligibility": "Women and accompanying children under12; age12 wording conflicts with the independent catalog. Confirm with IMOS.",
       "payment_method": "free service; no fare purchase",
       "notes": "Explicit official free-fare policy; zero is a supported fare, not an unknown default. Route-specific access and operating availability still require confirmation."
+    },
+    {
+      "id": "tjx_fare_suburbaja_tijuana_elrefugio",
+      "route_id": "tj_agact",
+      "amount": 20,
+      "currency": "MXN",
+      "category": "CentroTijuana→ElRefugio (reported segment fare)",
+      "fare_type": "reported_segment",
+      "origin": "Centro Tijuana",
+      "destination": "ElRefugio",
+      "source_ids": [
+        "src_pasajero_agact"
+      ],
+      "evidence_type": "reported",
+      "payment_method": "unknown",
+      "notes": "Segment fare explicitly stated in the independent catalog description. Undated report, not a current operator quotation. Endpoint applicability is retained; do not apply the local20MXN fare to the entire ElHongo journey."
+    },
+    {
+      "id": "tjx_fare_suburbaja_tijuana_tecate",
+      "route_id": "tj_agact",
+      "amount": 40,
+      "currency": "MXN",
+      "category": "CentroTijuana→Tecate (reported segment fare)",
+      "fare_type": "reported_segment",
+      "origin": "Centro Tijuana",
+      "destination": "Tecate",
+      "source_ids": [
+        "src_pasajero_agact"
+      ],
+      "evidence_type": "reported",
+      "payment_method": "unknown",
+      "notes": "Segment fare explicitly stated in the independent catalog description. Undated report, not a current operator quotation. Endpoint applicability is retained; do not apply the local20MXN fare to the entire ElHongo journey."
+    },
+    {
+      "id": "tjx_fare_suburbaja_tijuana_elhongo",
+      "route_id": "tj_agact",
+      "amount": 80,
+      "currency": "MXN",
+      "category": "CentroTijuana→ElHongo (reported segment fare)",
+      "fare_type": "reported_segment",
+      "origin": "Centro Tijuana",
+      "destination": "ElHongo",
+      "source_ids": [
+        "src_pasajero_agact"
+      ],
+      "evidence_type": "reported",
+      "payment_method": "unknown",
+      "notes": "Segment fare explicitly stated in the independent catalog description. Undated report, not a current operator quotation. Endpoint applicability is retained; do not apply the local20MXN fare to the entire ElHongo journey."
     }
   ],
   "gaps": [
@@ -61398,6 +61446,18 @@
         "core_violeta_pdf",
         "tjx_src_violeta_map",
         "tjx_src_violeta_launch",
+        "tjx_src_state_report2025"
+      ]
+    },
+    {
+      "id": "tjx_alias_violeta_centro_presa",
+      "alias_route_id": "tj_avclp",
+      "canonical_route_id": "core_violeta_tijuana1",
+      "disposition": "same_service_different_publications",
+      "reason": "Both sources explicitly identify the women-oriented Centro–LaPresa corridor viaAguaCaliente/DiazOrdaz. Pasajero title omitsVioleta, so the older name-only automatic matcher missed this duplicate. Patterns and source calendars remain separate.",
+      "source_ids": [
+        "core_violeta_pdf",
+        "src_pasajero_avclp",
         "tjx_src_state_report2025"
       ]
     }
@@ -114753,7 +114813,18 @@
         "geometry_available_at_source": true,
         "geometry_retrieved_at": "2026-11-01",
         "geometry_source_currentness": "Independent catalog trace; retrieval is not operational confirmation.",
-        "geometry_rights": "Source retains its rights; no general open-data licence found. Attributed route facts and coordinates are included in this research compilation. No source HTML, images, logos, map tiles or complete creative map styling are redistributed. Do not assume unrestricted downstream reuse."
+        "geometry_rights": "Source retains its rights; no general open-data licence found. Attributed route facts and coordinates are included in this research compilation. No source HTML, images, logos, map tiles or complete creative map styling are redistributed. Do not assume unrestricted downstream reuse.",
+        "name": "Suburbaja — Centro Tijuana–Tecate–El Hongo por carretera libre",
+        "aliases": [
+          "El Centro - Tecate por Carretera Libre (Suburbaja)"
+        ],
+        "origin": "Centro Tijuana",
+        "destination": "El Hongo, via Tecate",
+        "via_points": [
+          "El Refugio",
+          "Tecate"
+        ],
+        "notes": "Independent catalog report; no field observation. De Tijuana a El Refugio $20, de Tijuana a Tecate $40 y de Tijuana hasta el Hongo $80. The source fare description explicitly continues beyondTecate toElHongo, and both published traces extendthere. The abbreviated catalog title endingTecate must not truncate the advertised extent. Dated operation and precise short-turn patterns remain unverified."
       },
       {
         "id": "tj_agactc",
@@ -116044,7 +116115,14 @@
         ],
         "secondary_source_names": [
           "Rosarito-5y10-Tec/UABC"
-        ]
+        ],
+        "name": "Taxis verdes — Rosarito–5 y 10–UABC Otay / Tecnológico",
+        "aliases": [
+          "5 y 10 - Rosarito"
+        ],
+        "origin": "Rosarito",
+        "destination": "UABC Otay / Tecnológico (source-listed full extent)",
+        "notes": "Independent catalog report; no field observation.  Ruta664/Moovit list the fullRosarito–5y10–Tec/UABCextent, also represented by the source circuit. Preserve this continuation rather than truncating the family name at5y10; endpoint-specific departures and short workings remain unknown."
       },
       {
         "id": "tj_altisa_delicias_5y10",
@@ -333130,7 +333208,7 @@
             "source_name": "Parada SITT Revolucion"
           }
         ],
-        "notes": "Official diagram name/sequence. OSM location does not certify station is presently usable. No freeway walking connection inferred. The author Violeta map independently places the same named SITT intersection/boarding position within1m. Its exact source point is retained in source_location_variants. No street-side merge based only on proximity was used."
+        "notes": "Official diagram name/sequence. OSM location does not certify station is presently usable. No freeway walking connection inferred. The author Violeta map supplies a matching coordinate for the same named SITT intersection/boarding position within1m. Its exact source point is retained in source_location_variants. No street-side merge based only on proximity was used."
       },
       {
         "id": "pasajero_stop_841",
@@ -333153,7 +333231,7 @@
             "source_name": "Parada Calle 8va"
           }
         ],
-        "notes": "Catalog may mix a formal stop, street segment, locality and landmark; individual boarding status unverified. The author Violeta map independently places the same named SITT intersection/boarding position within1m. Its exact source point is retained in source_location_variants. No street-side merge based only on proximity was used."
+        "notes": "Catalog may mix a formal stop, street segment, locality and landmark; individual boarding status unverified. The author Violeta map supplies a matching coordinate for the same named SITT intersection/boarding position within1m. Its exact source point is retained in source_location_variants. No street-side merge based only on proximity was used."
       }
     ]
   },

@@ -1,0 +1,138 @@
+[
+  {
+    "id": "ei_tap_query_000c4cc7eb67d15b",
+    "reason": "Exploratory request used a displayed name where a code was required; not valid service/date evidence."
+  },
+  {
+    "id": "ei_tap_query_029b42a608e9b47f",
+    "reason": "Exploratory request used a displayed name where a code was required; not valid service/date evidence."
+  },
+  {
+    "id": "ei_tap_query_0940bd2959663ab5",
+    "reason": "Exploratory request used a displayed name where a code was required; not valid service/date evidence."
+  },
+  {
+    "id": "ei_tap_query_1938ae81f699003b",
+    "reason": "Exploratory request used a displayed name where a code was required; not valid service/date evidence."
+  },
+  {
+    "id": "ei_tap_query_194d060b9a9ec5aa",
+    "reason": "Exploratory request used a displayed name where a code was required; not valid service/date evidence."
+  },
+  {
+    "id": "ei_tap_query_1a864a27af13fa5a",
+    "reason": "Exploratory request used a displayed name where a code was required; not valid service/date evidence."
+  },
+  {
+    "id": "ei_tap_query_1d26b960e30b838f",
+    "reason": "Exploratory request used a displayed name where a code was required; not valid service/date evidence."
+  },
+  {
+    "id": "ei_tap_query_2391155ad57e9065",
+    "reason": "Exploratory request used a displayed name where a code was required; not valid service/date evidence."
+  },
+  {
+    "id": "ei_tap_query_289cfdaf48bff81d",
+    "reason": "Exploratory request used a displayed name where a code was required; not valid service/date evidence."
+  },
+  {
+    "id": "ei_tap_query_3476b855c9213cef",
+    "reason": "Exploratory request used a displayed name where a code was required; not valid service/date evidence."
+  },
+  {
+    "id": "ei_tap_query_3f488c55a0f692e7",
+    "reason": "Exploratory request used a displayed name where a code was required; not valid service/date evidence."
+  },
+  {
+    "id": "ei_tap_query_450f3430548dee2c",
+    "reason": "Exploratory request used a displayed name where a code was required; not valid service/date evidence."
+  },
+  {
+    "id": "ei_tap_query_4ccba0e5fdb0092b",
+    "reason": "Exploratory request used a displayed name where a code was required; not valid service/date evidence."
+  },
+  {
+    "id": "ei_tap_query_52e5b2504273d2eb",
+    "reason": "Exploratory request used a displayed name where a code was required; not valid service/date evidence."
+  },
+  {
+    "id": "ei_tap_query_58d08f57c7746447",
+    "reason": "Exploratory request used a displayed name where a code was required; not valid service/date evidence."
+  },
+  {
+    "id": "ei_tap_query_6b7aad8b6f126869",
+    "reason": "Exploratory request used a displayed name where a code was required; not valid service/date evidence."
+  },
+  {
+    "id": "ei_tap_query_7d6e7629aa45a89a",
+    "reason": "Exploratory request used a displayed name where a code was required; not valid service/date evidence."
+  },
+  {
+    "id": "ei_tap_query_81cea21a62f05ef8",
+    "reason": "Exploratory request used a displayed name where a code was required; not valid service/date evidence."
+  },
+  {
+    "id": "ei_tap_query_9a8c31183cd34ed2",
+    "reason": "Exploratory request used a displayed name where a code was required; not valid service/date evidence."
+  },
+  {
+    "id": "ei_tap_query_a0c695d1c7983327",
+    "reason": "Exploratory request used a displayed name where a code was required; not valid service/date evidence."
+  },
+  {
+    "id": "ei_tap_query_a39ad8bf2515e8ce",
+    "reason": "Exploratory request used a displayed name where a code was required; not valid service/date evidence."
+  },
+  {
+    "id": "ei_tap_query_a5e833a626e322b4",
+    "reason": "Exploratory request used a displayed name where a code was required; not valid service/date evidence."
+  },
+  {
+    "id": "ei_tap_query_c112f725ba60be50",
+    "reason": "Exploratory request used a displayed name where a code was required; not valid service/date evidence."
+  },
+  {
+    "id": "ei_tap_query_c211519ecec484bf",
+    "reason": "Exploratory request used a displayed name where a code was required; not valid service/date evidence."
+  },
+  {
+    "id": "ei_tap_query_d44ff42480c295a8",
+    "reason": "Exploratory request used a displayed name where a code was required; not valid service/date evidence."
+  },
+  {
+    "id": "ei_tap_query_d7a469b5e0934cf6",
+    "reason": "Exploratory request used a displayed name where a code was required; not valid service/date evidence."
+  },
+  {
+    "id": "ei_tap_query_dc49ac462b3ebb3b",
+    "reason": "Exploratory request used a displayed name where a code was required; not valid service/date evidence."
+  },
+  {
+    "id": "ei_tap_query_dd16ff709b172854",
+    "reason": "Exploratory request used a displayed name where a code was required; not valid service/date evidence."
+  },
+  {
+    "id": "ei_tap_query_de18bbee7e736747",
+    "reason": "Exploratory request used a displayed name where a code was required; not valid service/date evidence."
+  },
+  {
+    "id": "ei_tap_query_deb126e9bd3112e1",
+    "reason": "Exploratory request used a displayed name where a code was required; not valid service/date evidence."
+  },
+  {
+    "id": "ei_tap_query_e2c99da36e45335a",
+    "reason": "Exploratory request used a displayed name where a code was required; not valid service/date evidence."
+  },
+  {
+    "id": "ei_tap_query_e7c742dfa5b21806",
+    "reason": "Exploratory request used a displayed name where a code was required; not valid service/date evidence."
+  },
+  {
+    "id": "ei_tap_query_f433d65a0bc4acbc",
+    "reason": "Exploratory request used a displayed name where a code was required; not valid service/date evidence."
+  },
+  {
+    "id": "ei_tap_query_fc412a35462a1354",
+    "reason": "Exploratory request used a displayed name where a code was required; not valid service/date evidence."
+  }
+]

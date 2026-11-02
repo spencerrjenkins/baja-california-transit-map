@@ -14,7 +14,7 @@ for rid in ['tj_avclp','tj_avcna']:
  if rid not in routes:routes[rid]={'id':rid,'name':rid}
 shapes=[]
 for p in pats.values():
- if p.get('geometry') and p['geometry']['type'] in ['LineString','MultiLineString']:
+ if not p['id'].startswith('enruta_') and p.get('geometry') and p['geometry']['type'] in ['LineString','MultiLineString']:
   g=transform(T,shape(p['geometry']));shapes.append((p['route_id'],p['id'],g,g.buffer(75)))
 order=json.loads((R/'research/expansion_core/cache/enruta_routes.routes.json').read_text());facts=json.loads((R/'research/expansion_core/cache/enruta_route_facts.json').read_text());a=ast.parse((R/'research/expansion_core/build_enruta.py').read_text());targets=next(ast.literal_eval(n.value) for n in a.body if isinstance(n,ast.Assign) and any(isinstance(x,ast.Name) and x.id=='TARGETS' for x in n.targets));out=[]
 for i,(o,target) in enumerate(zip(order,targets)):

@@ -2,7 +2,7 @@
 
 This compilation has **no blanket open-data license**. Each source retains its own rights and terms, recorded in `tables/sources.csv` and the canonical data. Public visibility does not establish permission to redistribute an entire third-party database. This delivery attributes extracted passenger facts and does not imply broader permission than the original source grants.
 
-Copyrighted source HTML, PDFs and map images are research caches and are not included in the release. Bulk proprietary independent-catalog road polylines without a located reuse license are withheld. Source references, retrieval instructions, locators and checksums support inspection of the originals.
+Copyrighted source HTML, PDFs and map images are research caches and are not included in the release. Attributed factual route coordinate sequences are included where extracted for this research compilation, with source-specific rights and uncertainty retained. Their inclusion does not grant a general license to redistribute the source catalog or its creative assets. Source references, retrieval instructions, locators and checksums support inspection of the originals.
 
 ## Source attribution
 
@@ -17,7 +17,7 @@ Copyrighted source HTML, PDFs and map images are research caches and are not inc
 | Mexicali IMIP/IMOS and other government publications | Source-specific rights remain recorded. Mexicali CSW metadata reports the license as not specified. No blanket Creative Commons license is assigned to these vectors or to the combined network. |
 | COMUNDER and other operator publications | Route, stop and timetable facts are attributed to the source. Their publication does not automatically establish an open-data license, present operation or accuracy of every record. |
 | Operator-linked public My Maps exports | Trace provenance and the deliberate public export URL are retained. A public export is not a general open-data license; creator rights remain distinct. No Google basemap imagery or software is redistributed. |
-| Pasajero, Rutea MX and other local catalogs | Factual route identities, passenger-information summaries and source references are retained. Bulk proprietary road traces without a located reuse license are excluded. Catalog coverage is not an official statewide roster. |
+| Pasajero, Rutea MX and other local catalogs | Factual route identities, passenger-information summaries and source references are retained. Extracted route-coordinate facts are attributed to their specific public route pages; author sharing permission is applied only to the explicitly authorized Violeta map. No blanket open-data permission is claimed for either catalog. Catalog coverage is not an official statewide roster. |
 | FlightConnections and air/operator booking sources | Factual endpoints and date-specific booking evidence are attributed. Schematic links use separately referenced airport positions; they do not copy flight tracks or establish traffic rights or operating calendars. |
 | News publishers | Short factual summaries identify the publisher, date and original article. Articles, photographs and press-release repetitions are not presented as separate operating observations. |
 

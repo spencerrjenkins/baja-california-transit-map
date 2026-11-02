@@ -1,0 +1,117 @@
+[
+  {
+    "id": 2255713,
+    "tags": {
+      "name": "Valle Dorado",
+      "route": "bus",
+      "type": "route"
+    },
+    "members": [
+      {
+        "type": "w",
+        "ref": 789353599,
+        "role": ""
+      },
+      {
+        "type": "w",
+        "ref": 788699327,
+        "role": ""
+      },
+      {
+        "type": "w",
+        "ref": 788699326,
+        "role": ""
+      },
+      {
+        "type": "w",
+        "ref": 944454780,
+        "role": ""
+      },
+      {
+        "type": "w",
+        "ref": 30614611,
+        "role": ""
+      }
+    ]
+  },
+  {
+    "id": 3211507,
+    "tags": {
+      "name": "Ruta Secundaria",
+      "route": "bus",
+      "type": "route"
+    },
+    "members": [
+      {
+        "type": "w",
+        "ref": 238278454,
+        "role": ""
+      },
+      {
+        "type": "w",
+        "ref": 318132977,
+        "role": ""
+      }
+    ]
+  },
+  {
+    "id": 3215158,
+    "tags": {
+      "name": "Pueblo -Morro",
+      "ref": "002",
+      "route": "bus",
+      "type": "route"
+    },
+    "members": [
+      {
+        "type": "w",
+        "ref": 768257433,
+        "role": ""
+      },
+      {
+        "type": "w",
+        "ref": 939148130,
+        "role": ""
+      },
+      {
+        "type": "w",
+        "ref": 118250812,
+        "role": ""
+      }
+    ]
+  },
+  {
+    "id": 16929761,
+    "tags": {
+      "route": "bus",
+      "type": "route"
+    },
+    "members": [
+      {
+        "type": "w",
+        "ref": 1236493636,
+        "role": ""
+      },
+      {
+        "type": "w",
+        "ref": 1250200343,
+        "role": ""
+      },
+      {
+        "type": "w",
+        "ref": 1250200344,
+        "role": ""
+      },
+      {
+        "type": "w",
+        "ref": 1250200345,
+        "role": ""
+      },
+      {
+        "type": "w",
+        "ref": 1250200342,
+        "role": ""
+      }
+    ]
+  }
+]

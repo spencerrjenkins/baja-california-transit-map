@@ -1,0 +1,167 @@
+{
+  "source_url": "https://download.geofabrik.de/north-america/mexico.html",
+  "snapshot": "2026-10-31T21:23:06Z",
+  "relation_count_screened": 2526,
+  "baja_reference_road_way_count": 118526,
+  "baja_reference_named_node_count": 942,
+  "spatial_matches": [
+    {
+      "osm_relation_id": 2255713,
+      "tags": {
+        "name": "Valle Dorado",
+        "route": "bus",
+        "type": "route"
+      },
+      "matched_baja_named_node_ids": [],
+      "matched_baja_road_way_count": 5,
+      "already_in_inventory": false
+    },
+    {
+      "osm_relation_id": 3211507,
+      "tags": {
+        "name": "Ruta Secundaria",
+        "route": "bus",
+        "type": "route"
+      },
+      "matched_baja_named_node_ids": [],
+      "matched_baja_road_way_count": 2,
+      "already_in_inventory": false
+    },
+    {
+      "osm_relation_id": 3215158,
+      "tags": {
+        "name": "Pueblo -Morro",
+        "ref": "002",
+        "route": "bus",
+        "type": "route"
+      },
+      "matched_baja_named_node_ids": [],
+      "matched_baja_road_way_count": 3,
+      "already_in_inventory": false
+    },
+    {
+      "osm_relation_id": 8903260,
+      "tags": {
+        "name": "SITT T102",
+        "network": "SITT",
+        "operator": "Sistema Integral de Transporte de Tijuana",
+        "public_transport:version": "1",
+        "ref": "T102",
+        "route": "bus",
+        "type": "route"
+      },
+      "matched_baja_named_node_ids": [
+        6047459149,
+        6047459148,
+        6047459147,
+        6047459152,
+        6047459153,
+        6047459156,
+        6047459157,
+        6047459158,
+        6047459160,
+        6047459145,
+        6047469094,
+        4467189334,
+        6047459173,
+        5253386081,
+        5253386080,
+        5253386089,
+        5253386093,
+        5253386092,
+        5253386094,
+        4163961696,
+        5253386099,
+        5253386101,
+        6047469093,
+        4392415126,
+        5253386110,
+        6047469092,
+        6047459170,
+        6047459169,
+        6047459146,
+        4392415159
+      ],
+      "matched_baja_road_way_count": 147,
+      "already_in_inventory": true
+    },
+    {
+      "osm_relation_id": 8903261,
+      "tags": {
+        "name": "SITT T101",
+        "network": "SITT",
+        "operator": "Sistema Integral de Transporte de Tijuana",
+        "public_transport:version": "1",
+        "ref": "T101",
+        "route": "bus",
+        "type": "route"
+      },
+      "matched_baja_named_node_ids": [
+        6047459145,
+        6047469094,
+        4467189334,
+        5253386298,
+        5253386113,
+        6047459178,
+        5253386112,
+        6047459151,
+        6047459174,
+        6047459158,
+        6047459157,
+        6047459173,
+        5253386081,
+        5253386080,
+        5253386089,
+        6047459150,
+        5253386093,
+        5253386092,
+        5253386094,
+        4163961696,
+        5253386099,
+        5253386101,
+        6047469093,
+        4392415126,
+        6047459155,
+        5253386111,
+        5253386110,
+        6047459156,
+        6047459160,
+        6047469092,
+        6047459170,
+        6047459154,
+        6047459169,
+        6047459146,
+        4392415159,
+        6047459177
+      ],
+      "matched_baja_road_way_count": 152,
+      "already_in_inventory": true
+    },
+    {
+      "osm_relation_id": 8903262,
+      "tags": {
+        "name": "SITT A405",
+        "network": "SITT",
+        "operator": "Sistema Integral de Transporte de Tijuana",
+        "public_transport:version": "1",
+        "ref": "A405",
+        "route": "bus",
+        "type": "route"
+      },
+      "matched_baja_named_node_ids": [],
+      "matched_baja_road_way_count": 99,
+      "already_in_inventory": true
+    },
+    {
+      "osm_relation_id": 16929761,
+      "tags": {
+        "route": "bus",
+        "type": "route"
+      },
+      "matched_baja_named_node_ids": [],
+      "matched_baja_road_way_count": 5,
+      "already_in_inventory": false
+    }
+  ],
+  "limitations": "Reference-way extract includes allBaja major/localroads subjecttoitsfilter; this screen is not a claim that all public transport is mapped inOSM. Relations consisting solely of ways omitted by the roadfilter could be missed. Place-name matches elsewhere inMexico were excluded spatially. Road existence is notbus-service evidence."
+}

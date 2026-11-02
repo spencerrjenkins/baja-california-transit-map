@@ -1,6 +1,6 @@
 # Baja California passenger transport evidence inventory
 
-**Research cutoff:** November 1, 2026, in America/Los_Angeles. **Target service window:** November 1–28, 2026, inclusive. **Seasonal research horizon:** November 1, 2027.
+**Research cutoff:** November 1, 2026, in America/Los_Angeles. **Target service window:** November 1–28, 2026, inclusive. **Seasonal research horizon:** November 1, 2027. **Expanded research revision:** November 2, 2026; the original service window is retained.
 
 This delivery contains **{route_inventory_records} route inventory records assembled from public sources**. It is non-exhaustive. These records include historical services, source-specific variants, unresolved operator identities and services whose current operation has not been confirmed. They are not a count of distinct active route families. The statewide denominator is unknown; the dated report of 534 routes is a discovery benchmark, not a completeness denominator.
 
@@ -30,7 +30,7 @@ Expand the numbered folders and a route's operator group. Select its **Info** en
 | 13 | Uncertain, suspended, historical and proposed services |
 | 14 | INEGI reference geography |
 
-Air, eligibility-based services, uncertain and historical records, reference boundaries and the dense stop subfolder generally start off. Some source-conflicting patterns are individually hidden. Turn these on deliberately; an empty-looking default layer does not mean no service exists. Each geometry has one canonical home, with secondary geographic memberships in the tables.
+Air, eligibility-based services, uncertain and historical records, reference boundaries and the dense stop subfolder generally start off. Some source-conflicting patterns are individually hidden. Turn these on deliberately; an empty-looking default layer does not mean no service exists. Each geometry has one canonical home, with secondary geographic memberships in the tables. Ordinary stop names appear on hover or selection; major terminals retain modest labels. This keeps the map readable when dense stops are enabled.
 
 Other viewers may omit folder controls, HTML tables, local links or ExtendedData. Their behavior is not a substitute for a Google Earth Pro viewer test. Essential facts are embedded in the map; full long tables remain in the companion data.
 
@@ -56,9 +56,11 @@ All seven municipalities are represented. Counts below overlap for intermunicipa
 
 ## Coverage and material limits
 
-Mexicali includes official 2026 WFS route vectors, with inactive and older records kept distinct. Northern catalogs reveal many shared taxi and calafia services, but legal operators, duplicate families and current calendars remain incompletely reconciled. Bulk proprietary independent-catalog road shapes without a located reuse license are withheld. Source-linked factual route records remain available. Southern rural and informal transport is a major outstanding area.
+Mexicali includes official 2026 WFS route vectors, with inactive and older records kept distinct. Northern catalogs reveal many shared taxi and calafia services, but legal operators, duplicate families and current calendars remain incompletely reconciled. The expanded revision restores the public source coordinate facts from Pasajero and all twelve located Rutea MX routes, adds reconciled Ruta664 and Tijuana en Ruta patterns, and retains source-specific rights. Contemporary reported routes appear in their mode layers with currentness notes. Historical variants and source-conflicting traces start off. Southern rural and informal transport is a major outstanding area.
 
 The school transport source identifies 44 COMUNDER routes. School-term applicability, missing 404/405 evening records and source time/coordinate conflicts require confirmation. Violeta sources have different ages and route definitions; unresolved overlaps do not establish additional active routes. Eligibility and wheelchair access must be checked for the actual service and boarding location.
+
+Dated public coach booking searches now retain actual terminal pairs, operating company, source dates, arrival dates and quoted fares. Marketed origin–destination offers are distinguished from full vehicle runs; overlapping ODM offers are reconciled by the source run identifier. Highway reconstructions are explicitly approximate and retain missing extents.
 
 External inventory includes useful California and Arizona feeder services, US-side CBX corridors, Mexican coach links to Sonora and more distant destinations, and air connection records reaching other Mexican states and China. Full advertised endpoints are retained where found; external shapes, intermediate jurisdictions, stopping patterns, directness and calendars often remain incomplete. MTS, IVT and YCAT feeders do not become buses crossing into Mexico. US-side CBX buses and the flight-restricted pedestrian bridge are separate services. Unknown legal walking paths are not drawn, and border waits are not vehicle running times.
 
@@ -80,7 +82,7 @@ Blank/null means unknown or not supplied, never a zero fare, wait, duration or h
 - `sources/input_feeds/` and `validation/gtfs/`: provenance-preserving official GTFS subset extracts and their validator reports.
 - `scripts/`, dependency files and build manifests: reproducible export and update tools.
 
-Programmatic checks cover KML XML/schema conformance, unique IDs, styles, packaged assets, canonical relationships, coordinate plausibility, schedule quantities, CSV reimport and available Fiona/GDAL/SQLite imports. Read the report for actual passes, warnings, failures and unavailable drivers. Graphical Google Earth Pro and QGIS tests were not performed; no viewer certification or operational reliability is implied.
+Programmatic checks cover KML XML/schema conformance, unique IDs, styles, packaged assets, canonical relationships, coordinate plausibility, schedule quantities, CSV reimport and available Fiona/GDAL/SQLite imports. Read the report for actual passes, warnings, failures and unavailable drivers. Google Earth Pro was actually opened and navigated; separate viewer captures and findings identify the views inspected and limits. This review exposed missing Ensenada lines, hidden contemporary Tijuana routes, stop-label clutter and oversized sidebar snippets, which were corrected. QGIS GUI testing was not performed; no operational reliability is implied.
 
 The official MTS, IVT and YCAT research input extracts were checked with the canonical GTFS validator **v8.0.1**, with **zero errors**. MTS and IVT extracts are included under their producer terms. YCAT's raw extract is withheld because explicit redistribution permission was not established; its attributed facts, producer URL/checksum and validation report remain. Warnings and informational notices are retained, including calendar and stop/shape issues. This validates those extracts, not an exhaustive Baja California GTFS network or every source claim. No reconstructed Mexican GTFS product or GTFS-Realtime feed is claimed.
 
