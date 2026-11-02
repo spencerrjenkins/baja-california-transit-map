@@ -1,0 +1,1292 @@
+[
+  {
+    "source_route_id": "1",
+    "name": "Pórticos–Centro–Línea",
+    "operator_name_as_published_group": "Transportes de Baja California J. Magallanes — Azul y Blanco",
+    "source_pdf_page": 10,
+    "source_table": "Annex1, route-specific tariff table",
+    "service_fact_date": "2017-07-12",
+    "status": "historical_roster_current_identity_unreconciled",
+    "notes": "Historical tariff-route entry, not a current operating certification. Annex2 repeats the roster for older vehicle tariffs and is not counted as extra routes. No geometry, stop or future timetable inferred."
+  },
+  {
+    "source_route_id": "2",
+    "name": "Villa–Centro–Zona Río–20 de Noviembre–Otay Directo",
+    "operator_name_as_published_group": "Transportes de Baja California J. Magallanes — Azul y Blanco",
+    "source_pdf_page": 10,
+    "source_table": "Annex1, route-specific tariff table",
+    "service_fact_date": "2017-07-12",
+    "status": "historical_roster_current_identity_unreconciled",
+    "notes": "Historical tariff-route entry, not a current operating certification. Annex2 repeats the roster for older vehicle tariffs and is not counted as extra routes. No geometry, stop or future timetable inferred."
+  },
+  {
+    "source_route_id": "3",
+    "name": "Flores Magón–Jardín–Centro–Línea Internacional",
+    "operator_name_as_published_group": "Transportes de Baja California J. Magallanes — Azul y Blanco",
+    "source_pdf_page": 10,
+    "source_table": "Annex1, route-specific tariff table",
+    "service_fact_date": "2017-07-12",
+    "status": "historical_roster_current_identity_unreconciled",
+    "notes": "Historical tariff-route entry, not a current operating certification. Annex2 repeats the roster for older vehicle tariffs and is not counted as extra routes. No geometry, stop or future timetable inferred."
+  },
+  {
+    "source_route_id": "4",
+    "name": "Flores Magón–Michoacán–Herrera–Centro",
+    "operator_name_as_published_group": "Transportes de Baja California J. Magallanes — Azul y Blanco",
+    "source_pdf_page": 10,
+    "source_table": "Annex1, route-specific tariff table",
+    "service_fact_date": "2017-07-12",
+    "status": "historical_roster_current_identity_unreconciled",
+    "notes": "Historical tariff-route entry, not a current operating certification. Annex2 repeats the roster for older vehicle tariffs and is not counted as extra routes. No geometry, stop or future timetable inferred."
+  },
+  {
+    "source_route_id": "5",
+    "name": "Lázaro Cárdenas–Centro",
+    "operator_name_as_published_group": "Transportes de Baja California J. Magallanes — Azul y Blanco",
+    "source_pdf_page": 10,
+    "source_table": "Annex1, route-specific tariff table",
+    "service_fact_date": "2017-07-12",
+    "status": "historical_roster_current_identity_unreconciled",
+    "notes": "Historical tariff-route entry, not a current operating certification. Annex2 repeats the roster for older vehicle tariffs and is not counted as extra routes. No geometry, stop or future timetable inferred."
+  },
+  {
+    "source_route_id": "6",
+    "name": "Álamos–Central Camionera–Buena Vista–Línea–Centro–Playas de Tijuana–Correo",
+    "operator_name_as_published_group": "Transportes de Baja California J. Magallanes — Azul y Blanco",
+    "source_pdf_page": 10,
+    "source_table": "Annex1, route-specific tariff table",
+    "service_fact_date": "2017-07-12",
+    "status": "historical_roster_current_identity_unreconciled",
+    "notes": "Historical tariff-route entry, not a current operating certification. Annex2 repeats the roster for older vehicle tariffs and is not counted as extra routes. No geometry, stop or future timetable inferred."
+  },
+  {
+    "source_route_id": "7",
+    "name": "Ramírez–Obrera–Periférico–Centro",
+    "operator_name_as_published_group": "Transportes de Baja California J. Magallanes — Azul y Blanco",
+    "source_pdf_page": 10,
+    "source_table": "Annex1, route-specific tariff table",
+    "service_fact_date": "2017-07-12",
+    "status": "historical_roster_current_identity_unreconciled",
+    "notes": "Historical tariff-route entry, not a current operating certification. Annex2 repeats the roster for older vehicle tariffs and is not counted as extra routes. No geometry, stop or future timetable inferred."
+  },
+  {
+    "source_route_id": "8",
+    "name": "Villa del Prado I–Hacienda las Delicias I y II–Blvd. Corredor 2000–Otay–Aeropuerto–Centro–Miramar",
+    "operator_name_as_published_group": "Transportes de Baja California J. Magallanes — Azul y Blanco",
+    "source_pdf_page": 10,
+    "source_table": "Annex1, route-specific tariff table",
+    "service_fact_date": "2017-07-12",
+    "status": "historical_roster_current_identity_unreconciled",
+    "notes": "Historical tariff-route entry, not a current operating certification. Annex2 repeats the roster for older vehicle tariffs and is not counted as extra routes. No geometry, stop or future timetable inferred."
+  },
+  {
+    "source_route_id": "9",
+    "name": "Altos–Infonavit–Centro–Línea–Libertad parte baja–Centro Urbano70-76",
+    "operator_name_as_published_group": "Transportes de Baja California J. Magallanes — Azul y Blanco",
+    "source_pdf_page": 10,
+    "source_table": "Annex1, route-specific tariff table",
+    "service_fact_date": "2017-07-12",
+    "status": "historical_roster_current_identity_unreconciled",
+    "notes": "Historical tariff-route entry, not a current operating certification. Annex2 repeats the roster for older vehicle tariffs and is not counted as extra routes. No geometry, stop or future timetable inferred."
+  },
+  {
+    "source_route_id": "10",
+    "name": "Álamos–Central Camionera–Buena Vista–Línea–Centro–Playas de Tijuana–Línea(2)",
+    "operator_name_as_published_group": "Transportes de Baja California J. Magallanes — Azul y Blanco",
+    "source_pdf_page": 10,
+    "source_table": "Annex1, route-specific tariff table",
+    "service_fact_date": "2017-07-12",
+    "status": "historical_roster_current_identity_unreconciled",
+    "notes": "Historical tariff-route entry, not a current operating certification. Annex2 repeats the roster for older vehicle tariffs and is not counted as extra routes. No geometry, stop or future timetable inferred."
+  },
+  {
+    "source_route_id": "11",
+    "name": "Cumbres–Vista Encantada–Centro",
+    "operator_name_as_published_group": "Transportes de Baja California J. Magallanes — Azul y Blanco",
+    "source_pdf_page": 10,
+    "source_table": "Annex1, route-specific tariff table",
+    "service_fact_date": "2017-07-12",
+    "status": "historical_roster_current_identity_unreconciled",
+    "notes": "Historical tariff-route entry, not a current operating certification. Annex2 repeats the roster for older vehicle tariffs and is not counted as extra routes. No geometry, stop or future timetable inferred."
+  },
+  {
+    "source_route_id": "12",
+    "name": "Cumbres–Fracc. San Bernardo–Divina Providencia–Centro",
+    "operator_name_as_published_group": "Transportes de Baja California J. Magallanes — Azul y Blanco",
+    "source_pdf_page": 10,
+    "source_table": "Annex1, route-specific tariff table",
+    "service_fact_date": "2017-07-12",
+    "status": "historical_roster_current_identity_unreconciled",
+    "notes": "Historical tariff-route entry, not a current operating certification. Annex2 repeats the roster for older vehicle tariffs and is not counted as extra routes. No geometry, stop or future timetable inferred."
+  },
+  {
+    "source_route_id": "13",
+    "name": "Nido–Rinconada2–Frontera",
+    "operator_name_as_published_group": "Transportes de Baja California J. Magallanes — Azul y Blanco",
+    "source_pdf_page": 10,
+    "source_table": "Annex1, route-specific tariff table",
+    "service_fact_date": "2017-07-12",
+    "status": "historical_roster_current_identity_unreconciled",
+    "notes": "Historical tariff-route entry, not a current operating certification. Annex2 repeats the roster for older vehicle tariffs and is not counted as extra routes. No geometry, stop or future timetable inferred."
+  },
+  {
+    "source_route_id": "14",
+    "name": "Nido de las Águilas–Rinconada2–Aguilón–Insurgentes–10 de Mayo–Otay",
+    "operator_name_as_published_group": "Transportes de Baja California J. Magallanes — Azul y Blanco",
+    "source_pdf_page": 10,
+    "source_table": "Annex1, route-specific tariff table",
+    "service_fact_date": "2017-07-12",
+    "status": "historical_roster_current_identity_unreconciled",
+    "notes": "Historical tariff-route entry, not a current operating certification. Annex2 repeats the roster for older vehicle tariffs and is not counted as extra routes. No geometry, stop or future timetable inferred."
+  },
+  {
+    "source_route_id": "15",
+    "name": "Milenio–Pedregal–Villa–Centro",
+    "operator_name_as_published_group": "Transportes de Baja California J. Magallanes — Azul y Blanco",
+    "source_pdf_page": 10,
+    "source_table": "Annex1, route-specific tariff table",
+    "service_fact_date": "2017-07-12",
+    "status": "historical_roster_current_identity_unreconciled",
+    "notes": "Historical tariff-route entry, not a current operating certification. Annex2 repeats the roster for older vehicle tariffs and is not counted as extra routes. No geometry, stop or future timetable inferred."
+  },
+  {
+    "source_route_id": "16",
+    "name": "Milenio–Michoacán–Centro",
+    "operator_name_as_published_group": "Transportes de Baja California J. Magallanes — Azul y Blanco",
+    "source_pdf_page": 10,
+    "source_table": "Annex1, route-specific tariff table",
+    "service_fact_date": "2017-07-12",
+    "status": "historical_roster_current_identity_unreconciled",
+    "notes": "Historical tariff-route entry, not a current operating certification. Annex2 repeats the roster for older vehicle tariffs and is not counted as extra routes. No geometry, stop or future timetable inferred."
+  },
+  {
+    "source_route_id": "17",
+    "name": "Milenio–Artesanal–Centro",
+    "operator_name_as_published_group": "Transportes de Baja California J. Magallanes — Azul y Blanco",
+    "source_pdf_page": 10,
+    "source_table": "Annex1, route-specific tariff table",
+    "service_fact_date": "2017-07-12",
+    "status": "historical_roster_current_identity_unreconciled",
+    "notes": "Historical tariff-route entry, not a current operating certification. Annex2 repeats the roster for older vehicle tariffs and is not counted as extra routes. No geometry, stop or future timetable inferred."
+  },
+  {
+    "source_route_id": "18",
+    "name": "Hacienda Las Delicias1ra–Palma Real1ra–Ciudad Natura1ra–Refugio–Blvd.2000–Villa Fontana–Otay–Postal–Línea Internacional–Centro",
+    "operator_name_as_published_group": "Transportes de Baja California J. Magallanes — Azul y Blanco",
+    "source_pdf_page": 11,
+    "source_table": "Annex1, route-specific tariff table",
+    "service_fact_date": "2017-07-12",
+    "status": "historical_roster_current_identity_unreconciled",
+    "notes": "Historical tariff-route entry, not a current operating certification. Annex2 repeats the roster for older vehicle tariffs and is not counted as extra routes. No geometry, stop or future timetable inferred."
+  },
+  {
+    "source_route_id": "19",
+    "name": "Línea–Centro–Franco–Sánchez Díaz–Pórticos de Santa Fe–Vista Bella–Quinta del Cedro",
+    "operator_name_as_published_group": "Transporte Urbano y Suburbano de Tijuana — Amarillo y Perla",
+    "source_pdf_page": 11,
+    "source_table": "Annex1, route-specific tariff table",
+    "service_fact_date": "2017-07-12",
+    "status": "historical_roster_current_identity_unreconciled",
+    "notes": "Historical tariff-route entry, not a current operating certification. Annex2 repeats the roster for older vehicle tariffs and is not counted as extra routes. No geometry, stop or future timetable inferred."
+  },
+  {
+    "source_route_id": "20",
+    "name": "Col. Francisco Villa–Centro–Línea–Hospital General–Blvd. Benítez–Alba Roja–Durango",
+    "operator_name_as_published_group": "Transporte Urbano y Suburbano de Tijuana — Amarillo y Perla",
+    "source_pdf_page": 11,
+    "source_table": "Annex1, route-specific tariff table",
+    "service_fact_date": "2017-07-12",
+    "status": "historical_roster_current_identity_unreconciled",
+    "notes": "Historical tariff-route entry, not a current operating certification. Annex2 repeats the roster for older vehicle tariffs and is not counted as extra routes. No geometry, stop or future timetable inferred."
+  },
+  {
+    "source_route_id": "21",
+    "name": "Centro–Cañón Johnson–Colonia Obrera1ra",
+    "operator_name_as_published_group": "Transporte Urbano y Suburbano de Tijuana — Amarillo y Perla",
+    "source_pdf_page": 11,
+    "source_table": "Annex1, route-specific tariff table",
+    "service_fact_date": "2017-07-12",
+    "status": "historical_roster_current_identity_unreconciled",
+    "notes": "Historical tariff-route entry, not a current operating certification. Annex2 repeats the roster for older vehicle tariffs and is not counted as extra routes. No geometry, stop or future timetable inferred."
+  },
+  {
+    "source_route_id": "22",
+    "name": "Centro–Aguaje de la Tuna–Panamericano–Tecolote–Lomas de San Martín–Ejido Lázaro Cárdenas",
+    "operator_name_as_published_group": "Transporte Urbano y Suburbano de Tijuana — Amarillo y Perla",
+    "source_pdf_page": 11,
+    "source_table": "Annex1, route-specific tariff table",
+    "service_fact_date": "2017-07-12",
+    "status": "historical_roster_current_identity_unreconciled",
+    "notes": "Historical tariff-route entry, not a current operating certification. Annex2 repeats the roster for older vehicle tariffs and is not counted as extra routes. No geometry, stop or future timetable inferred."
+  },
+  {
+    "source_route_id": "23",
+    "name": "Centro–Tejamen–Las Cruces",
+    "operator_name_as_published_group": "Transporte Urbano y Suburbano de Tijuana — Amarillo y Perla",
+    "source_pdf_page": 11,
+    "source_table": "Annex1, route-specific tariff table",
+    "service_fact_date": "2017-07-12",
+    "status": "historical_roster_current_identity_unreconciled",
+    "notes": "Historical tariff-route entry, not a current operating certification. Annex2 repeats the roster for older vehicle tariffs and is not counted as extra routes. No geometry, stop or future timetable inferred."
+  },
+  {
+    "source_route_id": "24",
+    "name": "Colonia Francisco Villa–Guerrero–Centro–Línea",
+    "operator_name_as_published_group": "Transporte Urbano y Suburbano de Tijuana — Amarillo y Perla",
+    "source_pdf_page": 11,
+    "source_table": "Annex1, route-specific tariff table",
+    "service_fact_date": "2017-07-12",
+    "status": "historical_roster_current_identity_unreconciled",
+    "notes": "Historical tariff-route entry, not a current operating certification. Annex2 repeats the roster for older vehicle tariffs and is not counted as extra routes. No geometry, stop or future timetable inferred."
+  },
+  {
+    "source_route_id": "25",
+    "name": "5y10–Díaz Ordaz–Cañón del Sainz–Urbi Villas del Prado1ra y2da–Industrial Otay–Ciudad Natura–Hacienda Las DeliciasIII–Valle Bonito",
+    "operator_name_as_published_group": "Autotransportes de Pasajeros Urbanos y Suburbanos CALFIA de Tijuana",
+    "source_pdf_page": 11,
+    "source_table": "Annex1, route-specific tariff table",
+    "service_fact_date": "2017-07-12",
+    "status": "historical_roster_current_identity_unreconciled",
+    "notes": "Historical tariff-route entry, not a current operating certification. Annex2 repeats the roster for older vehicle tariffs and is not counted as extra routes. No geometry, stop or future timetable inferred."
+  },
+  {
+    "source_route_id": "26",
+    "name": "La Gloria–El Tecolote–1ra Secc. del Mariano Matamoros",
+    "operator_name_as_published_group": "Autotransportes de Pasajeros Urbanos y Suburbanos CALFIA de Tijuana",
+    "source_pdf_page": 11,
+    "source_table": "Annex1, route-specific tariff table",
+    "service_fact_date": "2017-07-12",
+    "status": "historical_roster_current_identity_unreconciled",
+    "notes": "Historical tariff-route entry, not a current operating certification. Annex2 repeats the roster for older vehicle tariffs and is not counted as extra routes. No geometry, stop or future timetable inferred."
+  },
+  {
+    "source_route_id": "27",
+    "name": "Panamericano–5y10–Presidentes–Otay Zona Industrial",
+    "operator_name_as_published_group": "Autotransportes de Pasajeros Urbanos y Suburbanos CALFIA de Tijuana",
+    "source_pdf_page": 11,
+    "source_table": "Annex1, route-specific tariff table",
+    "service_fact_date": "2017-07-12",
+    "status": "historical_roster_current_identity_unreconciled",
+    "notes": "Historical tariff-route entry, not a current operating certification. Annex2 repeats the roster for older vehicle tariffs and is not counted as extra routes. No geometry, stop or future timetable inferred."
+  },
+  {
+    "source_route_id": "28",
+    "name": "Circuito Fraccionamiento Aguaje de la Tuna–Ejido Lázaro Cárdenas",
+    "operator_name_as_published_group": "Autotransportes de Pasajeros Urbanos y Suburbanos CALFIA de Tijuana",
+    "source_pdf_page": 11,
+    "source_table": "Annex1, route-specific tariff table",
+    "service_fact_date": "2017-07-12",
+    "status": "historical_roster_current_identity_unreconciled",
+    "notes": "Historical tariff-route entry, not a current operating certification. Annex2 repeats the roster for older vehicle tariffs and is not counted as extra routes. No geometry, stop or future timetable inferred."
+  },
+  {
+    "source_route_id": "29",
+    "name": "Blvd. Díaz Ordaz–Ejido Matamoros–5y10–Clínica27–Clínica1–Villas del Sol",
+    "operator_name_as_published_group": "Autotransportes de Pasajeros Urbanos y Suburbanos CALFIA de Tijuana",
+    "source_pdf_page": 11,
+    "source_table": "Annex1, route-specific tariff table",
+    "service_fact_date": "2017-07-12",
+    "status": "historical_roster_current_identity_unreconciled",
+    "notes": "Historical tariff-route entry, not a current operating certification. Annex2 repeats the roster for older vehicle tariffs and is not counted as extra routes. No geometry, stop or future timetable inferred."
+  },
+  {
+    "source_route_id": "30",
+    "name": "Clínica27–Clínica1–El Florido–Mariano Matamoros–Villas del Sol–Fracc. El LaurelI–Clínica18",
+    "operator_name_as_published_group": "Autotransportes de Pasajeros Urbanos y Suburbanos CALFIA de Tijuana",
+    "source_pdf_page": 11,
+    "source_table": "Annex1, route-specific tariff table",
+    "service_fact_date": "2017-07-12",
+    "status": "historical_roster_current_identity_unreconciled",
+    "notes": "Historical tariff-route entry, not a current operating certification. Annex2 repeats the roster for older vehicle tariffs and is not counted as extra routes. No geometry, stop or future timetable inferred."
+  },
+  {
+    "source_route_id": "31",
+    "name": "Antes Mercado Yee–México Lindo; ahora México Lindo–5y10",
+    "operator_name_as_published_group": "Autotransportes de Pasajeros Urbanos y Suburbanos CALFIA de Tijuana",
+    "source_pdf_page": 11,
+    "source_table": "Annex1, route-specific tariff table",
+    "service_fact_date": "2017-07-12",
+    "status": "historical_roster_current_identity_unreconciled",
+    "notes": "Historical tariff-route entry, not a current operating certification. Annex2 repeats the roster for older vehicle tariffs and is not counted as extra routes. No geometry, stop or future timetable inferred."
+  },
+  {
+    "source_route_id": "32",
+    "name": "Antes5y10–Col. Sánchez Taboada; ahora Ruta8,5y10–Valle Verde–Planicie",
+    "operator_name_as_published_group": "Autotransportes de Pasajeros Urbanos y Suburbanos CALFIA de Tijuana",
+    "source_pdf_page": 11,
+    "source_table": "Annex1, route-specific tariff table",
+    "service_fact_date": "2017-07-12",
+    "status": "historical_roster_current_identity_unreconciled",
+    "notes": "Historical tariff-route entry, not a current operating certification. Annex2 repeats the roster for older vehicle tariffs and is not counted as extra routes. No geometry, stop or future timetable inferred."
+  },
+  {
+    "source_route_id": "33",
+    "name": "Circuito5y10–Reacomodo–Niño Artillero–Sánchez Taboada",
+    "operator_name_as_published_group": "Autotransportes de Pasajeros Urbanos y Suburbanos CALFIA de Tijuana",
+    "source_pdf_page": 11,
+    "source_table": "Annex1, route-specific tariff table",
+    "service_fact_date": "2017-07-12",
+    "status": "historical_roster_current_identity_unreconciled",
+    "notes": "Historical tariff-route entry, not a current operating certification. Annex2 repeats the roster for older vehicle tariffs and is not counted as extra routes. No geometry, stop or future timetable inferred."
+  },
+  {
+    "source_route_id": "34",
+    "name": "Reforma–Clínica27–El Águila–Ejido Francisco Villa–Terrazas del Valle–La Morita",
+    "operator_name_as_published_group": "Autotransportes de Pasajeros Urbanos y Suburbanos CALFIA de Tijuana",
+    "source_pdf_page": 11,
+    "source_table": "Annex1, route-specific tariff table",
+    "service_fact_date": "2017-07-12",
+    "status": "historical_roster_current_identity_unreconciled",
+    "notes": "Historical tariff-route entry, not a current operating certification. Annex2 repeats the roster for older vehicle tariffs and is not counted as extra routes. No geometry, stop or future timetable inferred."
+  },
+  {
+    "source_route_id": "35",
+    "name": "5y10–CETYS–Patria Nueva–Loma Bonita–Otay Zona Industrial",
+    "operator_name_as_published_group": "Autotransportes de Pasajeros Urbanos y Suburbanos CALFIA de Tijuana",
+    "source_pdf_page": 11,
+    "source_table": "Annex1, route-specific tariff table",
+    "service_fact_date": "2017-07-12",
+    "status": "historical_roster_current_identity_unreconciled",
+    "notes": "Historical tariff-route entry, not a current operating certification. Annex2 repeats the roster for older vehicle tariffs and is not counted as extra routes. No geometry, stop or future timetable inferred."
+  },
+  {
+    "source_route_id": "36",
+    "name": "20 Noviembre–Olivos–Lomas–Palmas–Lanzadera Salvador Rosas Magallón–Villas de Baja California–Colinas de la Presa",
+    "operator_name_as_published_group": "Autotransportes de Pasajeros Urbanos y Suburbanos CALFIA de Tijuana",
+    "source_pdf_page": 12,
+    "source_table": "Annex1, route-specific tariff table",
+    "service_fact_date": "2017-07-12",
+    "status": "historical_roster_current_identity_unreconciled",
+    "notes": "Historical tariff-route entry, not a current operating certification. Annex2 repeats the roster for older vehicle tariffs and is not counted as extra routes. No geometry, stop or future timetable inferred."
+  },
+  {
+    "source_route_id": "37",
+    "name": "Antes5y10–Col. Azteca; ahora Ruta13 Mariano Matamoros–Buenos Aires–Gato Bronco–Otay Zona Industrial",
+    "operator_name_as_published_group": "Autotransportes de Pasajeros Urbanos y Suburbanos CALFIA de Tijuana",
+    "source_pdf_page": 12,
+    "source_table": "Annex1, route-specific tariff table",
+    "service_fact_date": "2017-07-12",
+    "status": "historical_roster_current_identity_unreconciled",
+    "notes": "Historical tariff-route entry, not a current operating certification. Annex2 repeats the roster for older vehicle tariffs and is not counted as extra routes. No geometry, stop or future timetable inferred."
+  },
+  {
+    "source_route_id": "38",
+    "name": "Blvd. Díaz Ordaz–Ermita Sur–Cañada Verde",
+    "operator_name_as_published_group": "Autotransportes de Pasajeros Urbanos y Suburbanos CALFIA de Tijuana",
+    "source_pdf_page": 12,
+    "source_table": "Annex1, route-specific tariff table",
+    "service_fact_date": "2017-07-12",
+    "status": "historical_roster_current_identity_unreconciled",
+    "notes": "Historical tariff-route entry, not a current operating certification. Annex2 repeats the roster for older vehicle tariffs and is not counted as extra routes. No geometry, stop or future timetable inferred."
+  },
+  {
+    "source_route_id": "39",
+    "name": "5y10–Emperadores",
+    "operator_name_as_published_group": "Autotransportes de Pasajeros Urbanos y Suburbanos CALFIA de Tijuana",
+    "source_pdf_page": 12,
+    "source_table": "Annex1, route-specific tariff table",
+    "service_fact_date": "2017-07-12",
+    "status": "historical_roster_current_identity_unreconciled",
+    "notes": "Historical tariff-route entry, not a current operating certification. Annex2 repeats the roster for older vehicle tariffs and is not counted as extra routes. No geometry, stop or future timetable inferred."
+  },
+  {
+    "source_route_id": "40",
+    "name": "Central de Autobuses–5y10",
+    "operator_name_as_published_group": "Autotransportes de Pasajeros Urbanos y Suburbanos CALFIA de Tijuana",
+    "source_pdf_page": 12,
+    "source_table": "Annex1, route-specific tariff table",
+    "service_fact_date": "2017-07-12",
+    "status": "historical_roster_current_identity_unreconciled",
+    "notes": "Historical tariff-route entry, not a current operating certification. Annex2 repeats the roster for older vehicle tariffs and is not counted as extra routes. No geometry, stop or future timetable inferred."
+  },
+  {
+    "source_route_id": "41",
+    "name": "Playas de Tijuana–Blvd. La Joya–Cumbres Flores Magón–Lanzadera Salvador Rosas Magallón–Murúa Chilpancingo–Otay Zona Industrial–Terán Terán–Ruta Independencia–Terrazas del Valle–Lomas del Valle–Girasoles–Colonia10 de Mayo–Insurgentes",
+    "operator_name_as_published_group": "Autotransportes de Pasajeros Urbanos y Suburbanos CALFIA de Tijuana",
+    "source_pdf_page": 12,
+    "source_table": "Annex1, route-specific tariff table",
+    "service_fact_date": "2017-07-12",
+    "status": "historical_roster_current_identity_unreconciled",
+    "notes": "Historical tariff-route entry, not a current operating certification. Annex2 repeats the roster for older vehicle tariffs and is not counted as extra routes. No geometry, stop or future timetable inferred."
+  },
+  {
+    "source_route_id": "42",
+    "name": "Brisas Lomas Conjunto Residencial–Clínica27–Clínica1IMSS–Ampliación Guaycura–Pórticos–Buenos Aires Norte",
+    "operator_name_as_published_group": "Autotransportes de Pasajeros Urbanos y Suburbanos CALFIA de Tijuana",
+    "source_pdf_page": 12,
+    "source_table": "Annex1, route-specific tariff table",
+    "service_fact_date": "2017-07-12",
+    "status": "historical_roster_current_identity_unreconciled",
+    "notes": "Historical tariff-route entry, not a current operating certification. Annex2 repeats the roster for older vehicle tariffs and is not counted as extra routes. No geometry, stop or future timetable inferred."
+  },
+  {
+    "source_route_id": "43",
+    "name": "Lanzaderas Salvador Rosas Magallón–Las Brisas–Zapata–Reforma–Calle34Sur–Díaz Ordaz",
+    "operator_name_as_published_group": "Autotransportes de Pasajeros Urbanos y Suburbanos CALFIA de Tijuana",
+    "source_pdf_page": 12,
+    "source_table": "Annex1, route-specific tariff table",
+    "service_fact_date": "2017-07-12",
+    "status": "historical_roster_current_identity_unreconciled",
+    "notes": "Historical tariff-route entry, not a current operating certification. Annex2 repeats the roster for older vehicle tariffs and is not counted as extra routes. No geometry, stop or future timetable inferred."
+  },
+  {
+    "source_route_id": "44",
+    "name": "Centro Habitacional Fidel Velázquez–Circuito Las Brisas–CETYS–Buenos Aires–Florido–Mariano",
+    "operator_name_as_published_group": "Autotransportes de Pasajeros Urbanos y Suburbanos CALFIA de Tijuana",
+    "source_pdf_page": 12,
+    "source_table": "Annex1, route-specific tariff table",
+    "service_fact_date": "2017-07-12",
+    "status": "historical_roster_current_identity_unreconciled",
+    "notes": "Historical tariff-route entry, not a current operating certification. Annex2 repeats the roster for older vehicle tariffs and is not counted as extra routes. No geometry, stop or future timetable inferred."
+  },
+  {
+    "source_route_id": "45",
+    "name": "5y10–Loma de Otay–Zona Industrial Otay–La MoritaII–Terrazas",
+    "operator_name_as_published_group": "Autotransportes de Pasajeros Urbanos y Suburbanos CALFIA de Tijuana",
+    "source_pdf_page": 12,
+    "source_table": "Annex1, route-specific tariff table",
+    "service_fact_date": "2017-07-12",
+    "status": "historical_roster_current_identity_unreconciled",
+    "notes": "Historical tariff-route entry, not a current operating certification. Annex2 repeats the roster for older vehicle tariffs and is not counted as extra routes. No geometry, stop or future timetable inferred."
+  },
+  {
+    "source_route_id": "46",
+    "name": "5y10–Ejido Francisco Villa–Terrazas del Valle–El Laurel–El Refugio–Blvd. Simón Bolívar–Blvd. Díaz Ordaz",
+    "operator_name_as_published_group": "Autotransportes de Pasajeros Urbanos y Suburbanos CALFIA de Tijuana",
+    "source_pdf_page": 12,
+    "source_table": "Annex1, route-specific tariff table",
+    "service_fact_date": "2017-07-12",
+    "status": "historical_roster_current_identity_unreconciled",
+    "notes": "Historical tariff-route entry, not a current operating certification. Annex2 repeats the roster for older vehicle tariffs and is not counted as extra routes. No geometry, stop or future timetable inferred."
+  },
+  {
+    "source_route_id": "47",
+    "name": "5y10–Capistrano",
+    "operator_name_as_published_group": "Autotransportes de Pasajeros Urbanos y Suburbanos CALFIA de Tijuana",
+    "source_pdf_page": 12,
+    "source_table": "Annex1, route-specific tariff table",
+    "service_fact_date": "2017-07-12",
+    "status": "historical_roster_current_identity_unreconciled",
+    "notes": "Historical tariff-route entry, not a current operating certification. Annex2 repeats the roster for older vehicle tariffs and is not counted as extra routes. No geometry, stop or future timetable inferred."
+  },
+  {
+    "source_route_id": "48",
+    "name": "5y10–Villa Fontana–Villa del Real–Ejido Matamoros–Altiplano–Ejido Francisco Villa–Blvd. Corredor2000–LaurelI–Clínica18",
+    "operator_name_as_published_group": "Autotransportes de Pasajeros Urbanos y Suburbanos CALFIA de Tijuana",
+    "source_pdf_page": 12,
+    "source_table": "Annex1, route-specific tariff table",
+    "service_fact_date": "2017-07-12",
+    "status": "historical_roster_current_identity_unreconciled",
+    "notes": "Historical tariff-route entry, not a current operating certification. Annex2 repeats the roster for older vehicle tariffs and is not counted as extra routes. No geometry, stop or future timetable inferred."
+  },
+  {
+    "source_route_id": "49",
+    "name": "Jardines del Guaycura–Ampliación Pípila5ta Sección",
+    "operator_name_as_published_group": "Autotransportes de Pasajeros Urbanos y Suburbanos CALFIA de Tijuana",
+    "source_pdf_page": 12,
+    "source_table": "Annex1, route-specific tariff table",
+    "service_fact_date": "2017-07-12",
+    "status": "historical_roster_current_identity_unreconciled",
+    "notes": "Historical tariff-route entry, not a current operating certification. Annex2 repeats the roster for older vehicle tariffs and is not counted as extra routes. No geometry, stop or future timetable inferred."
+  },
+  {
+    "source_route_id": "50",
+    "name": "5y10–Fraccionamiento El Lago–Ejido Matamoros–Planicie",
+    "operator_name_as_published_group": "Autotransportes de Pasajeros Urbanos y Suburbanos CALFIA de Tijuana",
+    "source_pdf_page": 12,
+    "source_table": "Annex1, route-specific tariff table",
+    "service_fact_date": "2017-07-12",
+    "status": "historical_roster_current_identity_unreconciled",
+    "notes": "Historical tariff-route entry, not a current operating certification. Annex2 repeats the roster for older vehicle tariffs and is not counted as extra routes. No geometry, stop or future timetable inferred."
+  },
+  {
+    "source_route_id": "51",
+    "name": "5y10–Colonia Azteca",
+    "operator_name_as_published_group": "Autotransportes de Pasajeros Urbanos y Suburbanos CALFIA de Tijuana",
+    "source_pdf_page": 13,
+    "source_table": "Annex1, route-specific tariff table",
+    "service_fact_date": "2017-07-12",
+    "status": "historical_roster_current_identity_unreconciled",
+    "notes": "Historical tariff-route entry, not a current operating certification. Annex2 repeats the roster for older vehicle tariffs and is not counted as extra routes. No geometry, stop or future timetable inferred."
+  },
+  {
+    "source_route_id": "52",
+    "name": "Villas de Baja California–Otay",
+    "operator_name_as_published_group": "Autotransportes de Pasajeros Urbanos y Suburbanos CALFIA de Tijuana",
+    "source_pdf_page": 13,
+    "source_table": "Annex1, route-specific tariff table",
+    "service_fact_date": "2017-07-12",
+    "status": "historical_roster_current_identity_unreconciled",
+    "notes": "Historical tariff-route entry, not a current operating certification. Annex2 repeats the roster for older vehicle tariffs and is not counted as extra routes. No geometry, stop or future timetable inferred."
+  },
+  {
+    "source_route_id": "53",
+    "name": "5y10–Jauja–Lomas de la Amistad–Infonavit Cachanillas",
+    "operator_name_as_published_group": "Autotransportes de Pasajeros Urbanos y Suburbanos CALFIA de Tijuana",
+    "source_pdf_page": 13,
+    "source_table": "Annex1, route-specific tariff table",
+    "service_fact_date": "2017-07-12",
+    "status": "historical_roster_current_identity_unreconciled",
+    "notes": "Historical tariff-route entry, not a current operating certification. Annex2 repeats the roster for older vehicle tariffs and is not counted as extra routes. No geometry, stop or future timetable inferred."
+  },
+  {
+    "source_route_id": "54",
+    "name": "Planicie–Buenos Aires–Otay",
+    "operator_name_as_published_group": "Autotransportes de Pasajeros Urbanos y Suburbanos CALFIA de Tijuana",
+    "source_pdf_page": 13,
+    "source_table": "Annex1, route-specific tariff table",
+    "service_fact_date": "2017-07-12",
+    "status": "historical_roster_current_identity_unreconciled",
+    "notes": "Historical tariff-route entry, not a current operating certification. Annex2 repeats the roster for older vehicle tariffs and is not counted as extra routes. No geometry, stop or future timetable inferred."
+  },
+  {
+    "source_route_id": "55",
+    "name": "Villa Fontana–Villa del Real–Blvd. Manuel J. Clouthier–Otay",
+    "operator_name_as_published_group": "Autotransportes de Pasajeros Urbanos y Suburbanos CALFIA de Tijuana",
+    "source_pdf_page": 13,
+    "source_table": "Annex1, route-specific tariff table",
+    "service_fact_date": "2017-07-12",
+    "status": "historical_roster_current_identity_unreconciled",
+    "notes": "Historical tariff-route entry, not a current operating certification. Annex2 repeats the roster for older vehicle tariffs and is not counted as extra routes. No geometry, stop or future timetable inferred."
+  },
+  {
+    "source_route_id": "56",
+    "name": "Giganta Las Brisas–Pípila",
+    "operator_name_as_published_group": "Autotransportes de Pasajeros Urbanos y Suburbanos CALFIA de Tijuana",
+    "source_pdf_page": 13,
+    "source_table": "Annex1, route-specific tariff table",
+    "service_fact_date": "2017-07-12",
+    "status": "historical_roster_current_identity_unreconciled",
+    "notes": "Historical tariff-route entry, not a current operating certification. Annex2 repeats the roster for older vehicle tariffs and is not counted as extra routes. No geometry, stop or future timetable inferred."
+  },
+  {
+    "source_route_id": "57",
+    "name": "5y10–El Florido–Mariano Matamoros",
+    "operator_name_as_published_group": "Autotransportes de Pasajeros Urbanos y Suburbanos CALFIA de Tijuana",
+    "source_pdf_page": 13,
+    "source_table": "Annex1, route-specific tariff table",
+    "service_fact_date": "2017-07-12",
+    "status": "historical_roster_current_identity_unreconciled",
+    "notes": "Historical tariff-route entry, not a current operating certification. Annex2 repeats the roster for older vehicle tariffs and is not counted as extra routes. No geometry, stop or future timetable inferred."
+  },
+  {
+    "source_route_id": "58",
+    "name": "Gigante5y10–Las Torres–Florido",
+    "operator_name_as_published_group": "Autotransportes de Pasajeros Urbanos y Suburbanos CALFIA de Tijuana",
+    "source_pdf_page": 13,
+    "source_table": "Annex1, route-specific tariff table",
+    "service_fact_date": "2017-07-12",
+    "status": "historical_roster_current_identity_unreconciled",
+    "notes": "Historical tariff-route entry, not a current operating certification. Annex2 repeats the roster for older vehicle tariffs and is not counted as extra routes. No geometry, stop or future timetable inferred."
+  },
+  {
+    "source_route_id": "59",
+    "name": "Terrazas del Valle–Ejido Francisco Villa–Blvd. M.J. Clouthier–Otay",
+    "operator_name_as_published_group": "Autotransportes de Pasajeros Urbanos y Suburbanos CALFIA de Tijuana",
+    "source_pdf_page": 13,
+    "source_table": "Annex1, route-specific tariff table",
+    "service_fact_date": "2017-07-12",
+    "status": "historical_roster_current_identity_unreconciled",
+    "notes": "Historical tariff-route entry, not a current operating certification. Annex2 repeats the roster for older vehicle tariffs and is not counted as extra routes. No geometry, stop or future timetable inferred."
+  },
+  {
+    "source_route_id": "60",
+    "name": "Lázaro Cárdenas–El Tecolote–Sánchez Taboada–Clínica27–Gato Bronco–Otay–Zona Industrial",
+    "operator_name_as_published_group": "Autotransportes de Pasajeros Urbanos y Suburbanos CALFIA de Tijuana",
+    "source_pdf_page": 13,
+    "source_table": "Annex1, route-specific tariff table",
+    "service_fact_date": "2017-07-12",
+    "status": "historical_roster_current_identity_unreconciled",
+    "notes": "Historical tariff-route entry, not a current operating certification. Annex2 repeats the roster for older vehicle tariffs and is not counted as extra routes. No geometry, stop or future timetable inferred."
+  },
+  {
+    "source_route_id": "61",
+    "name": "Ejido Matamoros–El Barretal–Clínica1del Seguro Social",
+    "operator_name_as_published_group": "Autotransportes de Pasajeros Urbanos y Suburbanos CALFIA de Tijuana",
+    "source_pdf_page": 13,
+    "source_table": "Annex1, route-specific tariff table",
+    "service_fact_date": "2017-07-12",
+    "status": "historical_roster_current_identity_unreconciled",
+    "notes": "Historical tariff-route entry, not a current operating certification. Annex2 repeats the roster for older vehicle tariffs and is not counted as extra routes. No geometry, stop or future timetable inferred."
+  },
+  {
+    "source_route_id": "62",
+    "name": "Residencial del Bosque–Villas del Sol–Clínica1–Federico Benítez",
+    "operator_name_as_published_group": "Autotransportes de Pasajeros Urbanos y Suburbanos CALFIA de Tijuana",
+    "source_pdf_page": 13,
+    "source_table": "Annex1, route-specific tariff table",
+    "service_fact_date": "2017-07-12",
+    "status": "historical_roster_current_identity_unreconciled",
+    "notes": "Historical tariff-route entry, not a current operating certification. Annex2 repeats the roster for older vehicle tariffs and is not counted as extra routes. No geometry, stop or future timetable inferred."
+  },
+  {
+    "source_route_id": "63",
+    "name": "Lanzadera Salvador Rosas Magallón–Blvd. Díaz Ordaz–Blvd. Casa Blanca–Blvd. Corredor2000–LaurelI–Ampliación Fracc. El Dorado–Terrazas del Valle–Margaritas–Parajes del Valle–Tijuana Progreso",
+    "operator_name_as_published_group": "Autotransportes de Pasajeros Urbanos y Suburbanos CALFIA de Tijuana",
+    "source_pdf_page": 13,
+    "source_table": "Annex1, route-specific tariff table",
+    "service_fact_date": "2017-07-12",
+    "status": "historical_roster_current_identity_unreconciled",
+    "notes": "Historical tariff-route entry, not a current operating certification. Annex2 repeats the roster for older vehicle tariffs and is not counted as extra routes. No geometry, stop or future timetable inferred."
+  },
+  {
+    "source_route_id": "64",
+    "name": "Lanzaderas Salvador Rosas Magallón–Florido3ra y4ta–La MoritaI yII–Ejido Maclovio Rojas",
+    "operator_name_as_published_group": "Autotransportes de Pasajeros Urbanos y Suburbanos CALFIA de Tijuana",
+    "source_pdf_page": 13,
+    "source_table": "Annex1, route-specific tariff table",
+    "service_fact_date": "2017-07-12",
+    "status": "historical_roster_current_identity_unreconciled",
+    "notes": "Historical tariff-route entry, not a current operating certification. Annex2 repeats the roster for older vehicle tariffs and is not counted as extra routes. No geometry, stop or future timetable inferred."
+  },
+  {
+    "source_route_id": "65",
+    "name": "Quinta del Cedro–Francisco Zarco–Pórticos de San Antonio–La Remosa–Colinas de Agua Caliente–5y10–Nueva Tijuana–Industrial Otay–Blvd. La Joya–Playas de Tijuana",
+    "operator_name_as_published_group": "Autotransportes Urbanos y Suburbanos Libres de Tijuana — microbuses blancos",
+    "source_pdf_page": 13,
+    "source_table": "Annex1, route-specific tariff table",
+    "service_fact_date": "2017-07-12",
+    "status": "historical_roster_current_identity_unreconciled",
+    "notes": "Historical tariff-route entry, not a current operating certification. Annex2 repeats the roster for older vehicle tariffs and is not counted as extra routes. No geometry, stop or future timetable inferred."
+  },
+  {
+    "source_route_id": "66",
+    "name": "Cd. Natura1ra–Hacienda Las Delicias1ra,2da,3ra–Los Valles(Ke Casas)–Palma Real1ra–Villas del Prado1ra,2da–Villa del Álamo–Villas deBC–Lomas de la Presa–Jardines de la Presa–Colinas de la Presa–Federico Benítez–Clínica27–5y10",
+    "operator_name_as_published_group": "Autotransportes Urbanos y Suburbanos Libres de Tijuana — microbuses blancos",
+    "source_pdf_page": 13,
+    "source_table": "Annex1, route-specific tariff table",
+    "service_fact_date": "2017-07-12",
+    "status": "historical_roster_current_identity_unreconciled",
+    "notes": "Historical tariff-route entry, not a current operating certification. Annex2 repeats the roster for older vehicle tariffs and is not counted as extra routes. No geometry, stop or future timetable inferred."
+  },
+  {
+    "source_route_id": "67",
+    "name": "Ampliación Ejido Lázaro Cárdenas–La Gloria–Lagunitas–Panamericano–Fracc. Barcelona–Pacífico–5y10–Otay–Valle de las Palmas–Villas del Campo",
+    "operator_name_as_published_group": "Autotransportes Urbanos y Suburbanos Libres de Tijuana — microbuses blancos",
+    "source_pdf_page": 14,
+    "source_table": "Annex1, route-specific tariff table",
+    "service_fact_date": "2017-07-12",
+    "status": "historical_roster_current_identity_unreconciled",
+    "notes": "Historical tariff-route entry, not a current operating certification. Annex2 repeats the roster for older vehicle tariffs and is not counted as extra routes. No geometry, stop or future timetable inferred."
+  },
+  {
+    "source_route_id": "68",
+    "name": "El Triunfo–Grupo Pacífico–5y10",
+    "operator_name_as_published_group": "Autotransportes Urbanos y Suburbanos Libres de Tijuana — microbuses blancos",
+    "source_pdf_page": 14,
+    "source_table": "Annex1, route-specific tariff table",
+    "service_fact_date": "2017-07-12",
+    "status": "historical_roster_current_identity_unreconciled",
+    "notes": "Historical tariff-route entry, not a current operating certification. Annex2 repeats the roster for older vehicle tariffs and is not counted as extra routes. No geometry, stop or future timetable inferred."
+  },
+  {
+    "source_route_id": "69",
+    "name": "Villa del Álamo–Hacienda Las Delicias1ra y2da–Hacienda Los Venados–Corredor2000–Otay",
+    "operator_name_as_published_group": "Autotransportes Urbanos y Suburbanos Libres de Tijuana — microbuses blancos",
+    "source_pdf_page": 14,
+    "source_table": "Annex1, route-specific tariff table",
+    "service_fact_date": "2017-07-12",
+    "status": "historical_roster_current_identity_unreconciled",
+    "notes": "Historical tariff-route entry, not a current operating certification. Annex2 repeats the roster for older vehicle tariffs and is not counted as extra routes. No geometry, stop or future timetable inferred."
+  },
+  {
+    "source_route_id": "70",
+    "name": "Ruta1 Centro–Hidalgo–Obrera–Francisco Villa–Loma Blanca",
+    "operator_name_as_published_group": "Transportes Urbanos y Suburbanos CALAFIA de Baja California — rojo/blanco/amarillo",
+    "source_pdf_page": 14,
+    "source_table": "Annex1, route-specific tariff table",
+    "service_fact_date": "2017-07-12",
+    "status": "historical_roster_current_identity_unreconciled",
+    "notes": "Historical tariff-route entry, not a current operating certification. Annex2 repeats the roster for older vehicle tariffs and is not counted as extra routes. No geometry, stop or future timetable inferred."
+  },
+  {
+    "source_route_id": "71",
+    "name": "Ruta2 Anexa Cañón Yucatán",
+    "operator_name_as_published_group": "Transportes Urbanos y Suburbanos CALAFIA de Baja California — rojo/blanco/amarillo",
+    "source_pdf_page": 14,
+    "source_table": "Annex1, route-specific tariff table",
+    "service_fact_date": "2017-07-12",
+    "status": "historical_roster_current_identity_unreconciled",
+    "notes": "Historical tariff-route entry, not a current operating certification. Annex2 repeats the roster for older vehicle tariffs and is not counted as extra routes. No geometry, stop or future timetable inferred."
+  },
+  {
+    "source_route_id": "72",
+    "name": "Ruta3 Centro–Morelos–México",
+    "operator_name_as_published_group": "Transportes Urbanos y Suburbanos CALAFIA de Baja California — rojo/blanco/amarillo",
+    "source_pdf_page": 14,
+    "source_table": "Annex1, route-specific tariff table",
+    "service_fact_date": "2017-07-12",
+    "status": "historical_roster_current_identity_unreconciled",
+    "notes": "Historical tariff-route entry, not a current operating certification. Annex2 repeats the roster for older vehicle tariffs and is not counted as extra routes. No geometry, stop or future timetable inferred."
+  },
+  {
+    "source_route_id": "73",
+    "name": "Ruta4 Centro–Independencia",
+    "operator_name_as_published_group": "Transportes Urbanos y Suburbanos CALAFIA de Baja California — rojo/blanco/amarillo",
+    "source_pdf_page": 14,
+    "source_table": "Annex1, route-specific tariff table",
+    "service_fact_date": "2017-07-12",
+    "status": "historical_roster_current_identity_unreconciled",
+    "notes": "Historical tariff-route entry, not a current operating certification. Annex2 repeats the roster for older vehicle tariffs and is not counted as extra routes. No geometry, stop or future timetable inferred."
+  },
+  {
+    "source_route_id": "74",
+    "name": "Ruta5 Col. Obrera–Col. Guadalajara–Centro",
+    "operator_name_as_published_group": "Transportes Urbanos y Suburbanos CALAFIA de Baja California — rojo/blanco/amarillo",
+    "source_pdf_page": 14,
+    "source_table": "Annex1, route-specific tariff table",
+    "service_fact_date": "2017-07-12",
+    "status": "historical_roster_current_identity_unreconciled",
+    "notes": "Historical tariff-route entry, not a current operating certification. Annex2 repeats the roster for older vehicle tariffs and is not counted as extra routes. No geometry, stop or future timetable inferred."
+  },
+  {
+    "source_route_id": "75",
+    "name": "Ruta6 Loma Blanca–Gloria–Libertad",
+    "operator_name_as_published_group": "Transportes Urbanos y Suburbanos CALAFIA de Baja California — rojo/blanco/amarillo",
+    "source_pdf_page": 14,
+    "source_table": "Annex1, route-specific tariff table",
+    "service_fact_date": "2017-07-12",
+    "status": "historical_roster_current_identity_unreconciled",
+    "notes": "Historical tariff-route entry, not a current operating certification. Annex2 repeats the roster for older vehicle tariffs and is not counted as extra routes. No geometry, stop or future timetable inferred."
+  },
+  {
+    "source_route_id": "76",
+    "name": "Ruta7 Loma Blanca–Villa Residencial–Terrazas de San Ángel",
+    "operator_name_as_published_group": "Transportes Urbanos y Suburbanos CALAFIA de Baja California — rojo/blanco/amarillo",
+    "source_pdf_page": 14,
+    "source_table": "Annex1, route-specific tariff table",
+    "service_fact_date": "2017-07-12",
+    "status": "historical_roster_current_identity_unreconciled",
+    "notes": "Historical tariff-route entry, not a current operating certification. Annex2 repeats the roster for older vehicle tariffs and is not counted as extra routes. No geometry, stop or future timetable inferred."
+  },
+  {
+    "source_route_id": "77",
+    "name": "5y10–Guaycura",
+    "operator_name_as_published_group": "Línea de Transporte Urbano y Suburbano de BC — Verde y Crema",
+    "source_pdf_page": 14,
+    "source_table": "Annex1, route-specific tariff table",
+    "service_fact_date": "2017-07-12",
+    "status": "historical_roster_current_identity_unreconciled",
+    "notes": "Historical tariff-route entry, not a current operating certification. Annex2 repeats the roster for older vehicle tariffs and is not counted as extra routes. No geometry, stop or future timetable inferred."
+  },
+  {
+    "source_route_id": "78",
+    "name": "5y10–Casas Beta parte alta",
+    "operator_name_as_published_group": "Línea de Transporte Urbano y Suburbano de BC — Verde y Crema",
+    "source_pdf_page": 14,
+    "source_table": "Annex1, route-specific tariff table",
+    "service_fact_date": "2017-07-12",
+    "status": "historical_roster_current_identity_unreconciled",
+    "notes": "Historical tariff-route entry, not a current operating certification. Annex2 repeats the roster for older vehicle tariffs and is not counted as extra routes. No geometry, stop or future timetable inferred."
+  },
+  {
+    "source_route_id": "79",
+    "name": "5y10–Morita",
+    "operator_name_as_published_group": "Línea de Transporte Urbano y Suburbano de BC — Verde y Crema",
+    "source_pdf_page": 14,
+    "source_table": "Annex1, route-specific tariff table",
+    "service_fact_date": "2017-07-12",
+    "status": "historical_roster_current_identity_unreconciled",
+    "notes": "Historical tariff-route entry, not a current operating certification. Annex2 repeats the roster for older vehicle tariffs and is not counted as extra routes. No geometry, stop or future timetable inferred."
+  },
+  {
+    "source_route_id": "80",
+    "name": "5y10–Otay Módulos",
+    "operator_name_as_published_group": "Línea de Transporte Urbano y Suburbano de BC — Verde y Crema",
+    "source_pdf_page": 14,
+    "source_table": "Annex1, route-specific tariff table",
+    "service_fact_date": "2017-07-12",
+    "status": "historical_roster_current_identity_unreconciled",
+    "notes": "Historical tariff-route entry, not a current operating certification. Annex2 repeats the roster for older vehicle tariffs and is not counted as extra routes. No geometry, stop or future timetable inferred."
+  },
+  {
+    "source_route_id": "81",
+    "name": "5y10–Tecnológico",
+    "operator_name_as_published_group": "Línea de Transporte Urbano y Suburbano de BC — Verde y Crema",
+    "source_pdf_page": 15,
+    "source_table": "Annex1, route-specific tariff table",
+    "service_fact_date": "2017-07-12",
+    "status": "historical_roster_current_identity_unreconciled",
+    "notes": "Historical tariff-route entry, not a current operating certification. Annex2 repeats the roster for older vehicle tariffs and is not counted as extra routes. No geometry, stop or future timetable inferred."
+  },
+  {
+    "source_route_id": "82",
+    "name": "Brisas–Sánchez Taboada",
+    "operator_name_as_published_group": "Línea de Transporte Urbano y Suburbano de BC — Verde y Crema",
+    "source_pdf_page": 15,
+    "source_table": "Annex1, route-specific tariff table",
+    "service_fact_date": "2017-07-12",
+    "status": "historical_roster_current_identity_unreconciled",
+    "notes": "Historical tariff-route entry, not a current operating certification. Annex2 repeats the roster for older vehicle tariffs and is not counted as extra routes. No geometry, stop or future timetable inferred."
+  },
+  {
+    "source_route_id": "83",
+    "name": "Centro–Álamos",
+    "operator_name_as_published_group": "Línea de Transporte Urbano y Suburbano de BC — Verde y Crema",
+    "source_pdf_page": 15,
+    "source_table": "Annex1, route-specific tariff table",
+    "service_fact_date": "2017-07-12",
+    "status": "historical_roster_current_identity_unreconciled",
+    "notes": "Historical tariff-route entry, not a current operating certification. Annex2 repeats the roster for older vehicle tariffs and is not counted as extra routes. No geometry, stop or future timetable inferred."
+  },
+  {
+    "source_route_id": "84",
+    "name": "Centro–Cañadas",
+    "operator_name_as_published_group": "Línea de Transporte Urbano y Suburbano de BC — Verde y Crema",
+    "source_pdf_page": 15,
+    "source_table": "Annex1, route-specific tariff table",
+    "service_fact_date": "2017-07-12",
+    "status": "historical_roster_current_identity_unreconciled",
+    "notes": "Historical tariff-route entry, not a current operating certification. Annex2 repeats the roster for older vehicle tariffs and is not counted as extra routes. No geometry, stop or future timetable inferred."
+  },
+  {
+    "source_route_id": "85",
+    "name": "Centro–Casas Beta parte alta",
+    "operator_name_as_published_group": "Línea de Transporte Urbano y Suburbano de BC — Verde y Crema",
+    "source_pdf_page": 15,
+    "source_table": "Annex1, route-specific tariff table",
+    "service_fact_date": "2017-07-12",
+    "status": "historical_roster_current_identity_unreconciled",
+    "notes": "Historical tariff-route entry, not a current operating certification. Annex2 repeats the roster for older vehicle tariffs and is not counted as extra routes. No geometry, stop or future timetable inferred."
+  },
+  {
+    "source_route_id": "86",
+    "name": "5y10–Casas Beta parte baja",
+    "operator_name_as_published_group": "Línea de Transporte Urbano y Suburbano de BC — Verde y Crema",
+    "source_pdf_page": 15,
+    "source_table": "Annex1, route-specific tariff table",
+    "service_fact_date": "2017-07-12",
+    "status": "historical_roster_current_identity_unreconciled",
+    "notes": "Historical tariff-route entry, not a current operating certification. Annex2 repeats the roster for older vehicle tariffs and is not counted as extra routes. No geometry, stop or future timetable inferred."
+  },
+  {
+    "source_route_id": "87",
+    "name": "5y10–Casas Geo parte alta–Lomas del Refugio",
+    "operator_name_as_published_group": "Línea de Transporte Urbano y Suburbano de BC — Verde y Crema",
+    "source_pdf_page": 15,
+    "source_table": "Annex1, route-specific tariff table",
+    "service_fact_date": "2017-07-12",
+    "status": "historical_roster_current_identity_unreconciled",
+    "notes": "Historical tariff-route entry, not a current operating certification. Annex2 repeats the roster for older vehicle tariffs and is not counted as extra routes. No geometry, stop or future timetable inferred."
+  },
+  {
+    "source_route_id": "88",
+    "name": "5y10–Casas Geo parte baja",
+    "operator_name_as_published_group": "Línea de Transporte Urbano y Suburbano de BC — Verde y Crema",
+    "source_pdf_page": 15,
+    "source_table": "Annex1, route-specific tariff table",
+    "service_fact_date": "2017-07-12",
+    "status": "historical_roster_current_identity_unreconciled",
+    "notes": "Historical tariff-route entry, not a current operating certification. Annex2 repeats the roster for older vehicle tariffs and is not counted as extra routes. No geometry, stop or future timetable inferred."
+  },
+  {
+    "source_route_id": "89",
+    "name": "Centro–Pinos–Presa–Palma Real–Ciudad Natura–Otay",
+    "operator_name_as_published_group": "Línea de Transporte Urbano y Suburbano de BC — Verde y Crema",
+    "source_pdf_page": 15,
+    "source_table": "Annex1, route-specific tariff table",
+    "service_fact_date": "2017-07-12",
+    "status": "historical_roster_current_identity_unreconciled",
+    "notes": "Historical tariff-route entry, not a current operating certification. Annex2 repeats the roster for older vehicle tariffs and is not counted as extra routes. No geometry, stop or future timetable inferred."
+  },
+  {
+    "source_route_id": "90",
+    "name": "Centro–Presidentes–El Pípila",
+    "operator_name_as_published_group": "Línea de Transporte Urbano y Suburbano de BC — Verde y Crema",
+    "source_pdf_page": 15,
+    "source_table": "Annex1, route-specific tariff table",
+    "service_fact_date": "2017-07-12",
+    "status": "historical_roster_current_identity_unreconciled",
+    "notes": "Historical tariff-route entry, not a current operating certification. Annex2 repeats the roster for older vehicle tariffs and is not counted as extra routes. No geometry, stop or future timetable inferred."
+  },
+  {
+    "source_route_id": "91",
+    "name": "Centro–Villa Fontana",
+    "operator_name_as_published_group": "Línea de Transporte Urbano y Suburbano de BC — Verde y Crema",
+    "source_pdf_page": 15,
+    "source_table": "Annex1, route-specific tariff table",
+    "service_fact_date": "2017-07-12",
+    "status": "historical_roster_current_identity_unreconciled",
+    "notes": "Historical tariff-route entry, not a current operating certification. Annex2 repeats the roster for older vehicle tariffs and is not counted as extra routes. No geometry, stop or future timetable inferred."
+  },
+  {
+    "source_route_id": "92",
+    "name": "Centro–Zapata–Reforma",
+    "operator_name_as_published_group": "Línea de Transporte Urbano y Suburbano de BC — Verde y Crema",
+    "source_pdf_page": 15,
+    "source_table": "Annex1, route-specific tariff table",
+    "service_fact_date": "2017-07-12",
+    "status": "historical_roster_current_identity_unreconciled",
+    "notes": "Historical tariff-route entry, not a current operating certification. Annex2 repeats the roster for older vehicle tariffs and is not counted as extra routes. No geometry, stop or future timetable inferred."
+  },
+  {
+    "source_route_id": "93",
+    "name": "Centro–Otay Universidad",
+    "operator_name_as_published_group": "Línea de Transporte Urbano y Suburbano de BC — Verde y Crema",
+    "source_pdf_page": 15,
+    "source_table": "Annex1, route-specific tariff table",
+    "service_fact_date": "2017-07-12",
+    "status": "historical_roster_current_identity_unreconciled",
+    "notes": "Historical tariff-route entry, not a current operating certification. Annex2 repeats the roster for older vehicle tariffs and is not counted as extra routes. No geometry, stop or future timetable inferred."
+  },
+  {
+    "source_route_id": "94",
+    "name": "Centro–Guaycura",
+    "operator_name_as_published_group": "Línea de Transporte Urbano y Suburbano de BC — Verde y Crema",
+    "source_pdf_page": 15,
+    "source_table": "Annex1, route-specific tariff table",
+    "service_fact_date": "2017-07-12",
+    "status": "historical_roster_current_identity_unreconciled",
+    "notes": "Historical tariff-route entry, not a current operating certification. Annex2 repeats the roster for older vehicle tariffs and is not counted as extra routes. No geometry, stop or future timetable inferred."
+  },
+  {
+    "source_route_id": "95",
+    "name": "Centro–La Morita–Rojo Gómez",
+    "operator_name_as_published_group": "Línea de Transporte Urbano y Suburbano de BC — Verde y Crema",
+    "source_pdf_page": 15,
+    "source_table": "Annex1, route-specific tariff table",
+    "service_fact_date": "2017-07-12",
+    "status": "historical_roster_current_identity_unreconciled",
+    "notes": "Historical tariff-route entry, not a current operating certification. Annex2 repeats the roster for older vehicle tariffs and is not counted as extra routes. No geometry, stop or future timetable inferred."
+  },
+  {
+    "source_route_id": "96",
+    "name": "Centro–Murúa–Fábricas de Otay",
+    "operator_name_as_published_group": "Línea de Transporte Urbano y Suburbano de BC — Verde y Crema",
+    "source_pdf_page": 15,
+    "source_table": "Annex1, route-specific tariff table",
+    "service_fact_date": "2017-07-12",
+    "status": "historical_roster_current_identity_unreconciled",
+    "notes": "Historical tariff-route entry, not a current operating certification. Annex2 repeats the roster for older vehicle tariffs and is not counted as extra routes. No geometry, stop or future timetable inferred."
+  },
+  {
+    "source_route_id": "97",
+    "name": "Lomas de San Martín–Cuauhtémoc–Pacífico–5y10",
+    "operator_name_as_published_group": "Autotransportes Urbanos y Suburbanos Tijuanenses — blanco/franja amarilla y azul",
+    "source_pdf_page": 15,
+    "source_table": "Annex1, route-specific tariff table",
+    "service_fact_date": "2017-07-12",
+    "status": "historical_roster_current_identity_unreconciled",
+    "notes": "Historical tariff-route entry, not a current operating certification. Annex2 repeats the roster for older vehicle tariffs and is not counted as extra routes. No geometry, stop or future timetable inferred."
+  },
+  {
+    "source_route_id": "98",
+    "name": "Granjas Familiares La Esperanza–El Rubí–5y10",
+    "operator_name_as_published_group": "Autotransportes Urbanos y Suburbanos Tijuanenses — blanco/franja amarilla y azul",
+    "source_pdf_page": 15,
+    "source_table": "Annex1, route-specific tariff table",
+    "service_fact_date": "2017-07-12",
+    "status": "historical_roster_current_identity_unreconciled",
+    "notes": "Historical tariff-route entry, not a current operating certification. Annex2 repeats the roster for older vehicle tariffs and is not counted as extra routes. No geometry, stop or future timetable inferred."
+  },
+  {
+    "source_route_id": "99",
+    "name": "Obrera–5y10",
+    "operator_name_as_published_group": "Autotransportes Urbanos y Suburbanos Tijuanenses — blanco/franja amarilla y azul",
+    "source_pdf_page": 15,
+    "source_table": "Annex1, route-specific tariff table",
+    "service_fact_date": "2017-07-12",
+    "status": "historical_roster_current_identity_unreconciled",
+    "notes": "Historical tariff-route entry, not a current operating certification. Annex2 repeats the roster for older vehicle tariffs and is not counted as extra routes. No geometry, stop or future timetable inferred."
+  },
+  {
+    "source_route_id": "100",
+    "name": "Lomas de San Martín–Villa Urrutia–3de Octubre–Ranchito3de Octubre–Clínica27",
+    "operator_name_as_published_group": "Autotransportes Urbanos y Suburbanos Tijuanenses — blanco/franja amarilla y azul",
+    "source_pdf_page": 15,
+    "source_table": "Annex1, route-specific tariff table",
+    "service_fact_date": "2017-07-12",
+    "status": "historical_roster_current_identity_unreconciled",
+    "notes": "Historical tariff-route entry, not a current operating certification. Annex2 repeats the roster for older vehicle tariffs and is not counted as extra routes. No geometry, stop or future timetable inferred."
+  },
+  {
+    "source_route_id": "101",
+    "name": "Villa Fontana–Altiplano–Otay–Línea–Centro",
+    "operator_name_as_published_group": "UNTIMA — crema/franja azul",
+    "source_pdf_page": 15,
+    "source_table": "Annex1, route-specific tariff table",
+    "service_fact_date": "2017-07-12",
+    "status": "historical_roster_current_identity_unreconciled",
+    "notes": "Historical tariff-route entry, not a current operating certification. Annex2 repeats the roster for older vehicle tariffs and is not counted as extra routes. No geometry, stop or future timetable inferred."
+  },
+  {
+    "source_route_id": "102",
+    "name": "Centro–Benítez–Blvd. Manuel J. Clouthier–Blvd. Insurgentes–Parque Industrial El Florido–El Refugio–Palmillas–Laureles–El Gandul–Villa del Campo",
+    "operator_name_as_published_group": "Transportes Urbanos y Suburbanos24deFebrero — naranja y gris",
+    "source_pdf_page": 16,
+    "source_table": "Annex1, route-specific tariff table",
+    "service_fact_date": "2017-07-12",
+    "status": "historical_roster_current_identity_unreconciled",
+    "notes": "Historical tariff-route entry, not a current operating certification. Annex2 repeats the roster for older vehicle tariffs and is not counted as extra routes. No geometry, stop or future timetable inferred."
+  },
+  {
+    "source_route_id": "103",
+    "name": "Centro–Zona Río–Vías Rápidas Oriente/Poniente–Blvd. Insurgentes–Parque Industrial El Florido–La Morita–Terrazas del Valle–Lomas del Valle–Villa del Campo–El Gandul",
+    "operator_name_as_published_group": "Transportes Urbanos y Suburbanos24deFebrero — naranja y gris",
+    "source_pdf_page": 16,
+    "source_table": "Annex1, route-specific tariff table",
+    "service_fact_date": "2017-07-12",
+    "status": "historical_roster_current_identity_unreconciled",
+    "notes": "Historical tariff-route entry, not a current operating certification. Annex2 repeats the roster for older vehicle tariffs and is not counted as extra routes. No geometry, stop or future timetable inferred."
+  },
+  {
+    "source_route_id": "104",
+    "name": "Villa del Campo–Parajes del Valle–El Niño–Ejido Maclovio Rojas–La Morita–El Pípila–Lomas de Matamoros(Blvd. Cucapah)–Ruta Vicente Guerrero",
+    "operator_name_as_published_group": "Sociedad de Transportistas Urbanos SigloXXI — amarillo/franja azul",
+    "source_pdf_page": 16,
+    "source_table": "Annex1, route-specific tariff table",
+    "service_fact_date": "2017-07-12",
+    "status": "historical_roster_current_identity_unreconciled",
+    "notes": "Historical tariff-route entry, not a current operating certification. Annex2 repeats the roster for older vehicle tariffs and is not counted as extra routes. No geometry, stop or future timetable inferred."
+  },
+  {
+    "source_route_id": "105",
+    "name": "Plaza Mundo Divertido–Plaza Carrusel–Blvd. Casa Blanca–Villa Fontana–Villas del Sol–Ejido Matamoros–Altiplano",
+    "operator_name_as_published_group": "Autotransportes Urbanos y Suburbanos Corredor Tijuana2000 — blanco/franjas amarillo y guinda",
+    "source_pdf_page": 16,
+    "source_table": "Annex1, route-specific tariff table",
+    "service_fact_date": "2017-07-12",
+    "status": "historical_roster_current_identity_unreconciled",
+    "notes": "Historical tariff-route entry, not a current operating certification. Annex2 repeats the roster for older vehicle tariffs and is not counted as extra routes. No geometry, stop or future timetable inferred."
+  },
+  {
+    "source_route_id": "106",
+    "name": "Residencial del Bosque–De las Aguas–Blvd. Insurgentes–Carrusel–Lanzadera",
+    "operator_name_as_published_group": "Autotransportes Urbanos y Suburbanos Corredor Tijuana2000 — blanco/franjas amarillo y guinda",
+    "source_pdf_page": 16,
+    "source_table": "Annex1, route-specific tariff table",
+    "service_fact_date": "2017-07-12",
+    "status": "historical_roster_current_identity_unreconciled",
+    "notes": "Historical tariff-route entry, not a current operating certification. Annex2 repeats the roster for older vehicle tariffs and is not counted as extra routes. No geometry, stop or future timetable inferred."
+  },
+  {
+    "source_route_id": "107",
+    "name": "Laurel1ra–Paseos del Vergel–Real de San Francisco2da–Ejido Villa–Carrusel",
+    "operator_name_as_published_group": "Autotransportes Urbanos y Suburbanos Corredor Tijuana2000 — blanco/franjas amarillo y guinda",
+    "source_pdf_page": 16,
+    "source_table": "Annex1, route-specific tariff table",
+    "service_fact_date": "2017-07-12",
+    "status": "historical_roster_current_identity_unreconciled",
+    "notes": "Historical tariff-route entry, not a current operating certification. Annex2 repeats the roster for older vehicle tariffs and is not counted as extra routes. No geometry, stop or future timetable inferred."
+  },
+  {
+    "source_route_id": "108",
+    "name": "Valle de las Palmas–Fraccionamiento El Refugio",
+    "operator_name_as_published_group": "Autotransportes de Tijuana",
+    "source_pdf_page": 16,
+    "source_table": "Annex1, route-specific tariff table",
+    "service_fact_date": "2017-07-12",
+    "status": "historical_roster_current_identity_unreconciled",
+    "notes": "Historical tariff-route entry, not a current operating certification. Annex2 repeats the roster for older vehicle tariffs and is not counted as extra routes. No geometry, stop or future timetable inferred."
+  },
+  {
+    "source_route_id": "109",
+    "name": "Centro–Fraccionamiento El Refugio",
+    "operator_name_as_published_group": "Operadora ATT",
+    "source_pdf_page": 16,
+    "source_table": "Annex1, route-specific tariff table",
+    "service_fact_date": "2017-07-12",
+    "status": "historical_roster_current_identity_unreconciled",
+    "notes": "Historical tariff-route entry, not a current operating certification. Annex2 repeats the roster for older vehicle tariffs and is not counted as extra routes. No geometry, stop or future timetable inferred."
+  },
+  {
+    "source_route_id": "110",
+    "name": "Fraccionamiento Villa del Campo1ra y2da–Carretera Libre Tijuana a Tecate",
+    "operator_name_as_published_group": "El Hongo Autotransportes Urbanos y Suburbanos",
+    "source_pdf_page": 16,
+    "source_table": "Annex1, route-specific tariff table",
+    "service_fact_date": "2017-07-12",
+    "status": "historical_roster_current_identity_unreconciled",
+    "notes": "Historical tariff-route entry, not a current operating certification. Annex2 repeats the roster for older vehicle tariffs and is not counted as extra routes. No geometry, stop or future timetable inferred."
+  },
+  {
+    "source_route_id": "111",
+    "name": "Lázaro Cárdenas–Centro",
+    "operator_name_as_published_group": "Transporte Amarillo y Blanco",
+    "source_pdf_page": 16,
+    "source_table": "Annex1, route-specific tariff table",
+    "service_fact_date": "2017-07-12",
+    "status": "historical_roster_current_identity_unreconciled",
+    "notes": "Historical tariff-route entry, not a current operating certification. Annex2 repeats the roster for older vehicle tariffs and is not counted as extra routes. No geometry, stop or future timetable inferred."
+  },
+  {
+    "source_route_id": "112",
+    "name": "Flores Magón–Centro",
+    "operator_name_as_published_group": "Transporte Amarillo y Blanco",
+    "source_pdf_page": 16,
+    "source_table": "Annex1, route-specific tariff table",
+    "service_fact_date": "2017-07-12",
+    "status": "historical_roster_current_identity_unreconciled",
+    "notes": "Historical tariff-route entry, not a current operating certification. Annex2 repeats the roster for older vehicle tariffs and is not counted as extra routes. No geometry, stop or future timetable inferred."
+  },
+  {
+    "source_route_id": "113",
+    "name": "Osuna Millán–Centro",
+    "operator_name_as_published_group": "Transporte Amarillo y Blanco",
+    "source_pdf_page": 16,
+    "source_table": "Annex1, route-specific tariff table",
+    "service_fact_date": "2017-07-12",
+    "status": "historical_roster_current_identity_unreconciled",
+    "notes": "Historical tariff-route entry, not a current operating certification. Annex2 repeats the roster for older vehicle tariffs and is not counted as extra routes. No geometry, stop or future timetable inferred."
+  },
+  {
+    "source_route_id": "114",
+    "name": "Roberto Yahuaca–Centro",
+    "operator_name_as_published_group": "Transporte Amarillo y Blanco",
+    "source_pdf_page": 16,
+    "source_table": "Annex1, route-specific tariff table",
+    "service_fact_date": "2017-07-12",
+    "status": "historical_roster_current_identity_unreconciled",
+    "notes": "Historical tariff-route entry, not a current operating certification. Annex2 repeats the roster for older vehicle tariffs and is not counted as extra routes. No geometry, stop or future timetable inferred."
+  },
+  {
+    "source_route_id": "115",
+    "name": "Milenio–5y10–Mundo Divertido",
+    "operator_name_as_published_group": "Transporte Amarillo y Blanco",
+    "source_pdf_page": 16,
+    "source_table": "Annex1, route-specific tariff table",
+    "service_fact_date": "2017-07-12",
+    "status": "historical_roster_current_identity_unreconciled",
+    "notes": "Historical tariff-route entry, not a current operating certification. Annex2 repeats the roster for older vehicle tariffs and is not counted as extra routes. No geometry, stop or future timetable inferred."
+  },
+  {
+    "source_route_id": "116",
+    "name": "Playas de Tijuana–Centro",
+    "operator_name_as_published_group": "Transporte Amarillo y Blanco",
+    "source_pdf_page": 16,
+    "source_table": "Annex1, route-specific tariff table",
+    "service_fact_date": "2017-07-12",
+    "status": "historical_roster_current_identity_unreconciled",
+    "notes": "Historical tariff-route entry, not a current operating certification. Annex2 repeats the roster for older vehicle tariffs and is not counted as extra routes. No geometry, stop or future timetable inferred."
+  },
+  {
+    "source_route_id": "117",
+    "name": "Cañón del Pato–Centro",
+    "operator_name_as_published_group": "Transporte Blanco franja Verde",
+    "source_pdf_page": 17,
+    "source_table": "Annex1, route-specific tariff table",
+    "service_fact_date": "2017-07-12",
+    "status": "historical_roster_current_identity_unreconciled",
+    "notes": "Historical tariff-route entry, not a current operating certification. Annex2 repeats the roster for older vehicle tariffs and is not counted as extra routes. No geometry, stop or future timetable inferred."
+  },
+  {
+    "source_route_id": "118",
+    "name": "Colinas del Sol–Centro",
+    "operator_name_as_published_group": "Transporte Blanco franja Amarilla",
+    "source_pdf_page": 17,
+    "source_table": "Annex1, route-specific tariff table",
+    "service_fact_date": "2017-07-12",
+    "status": "historical_roster_current_identity_unreconciled",
+    "notes": "Historical tariff-route entry, not a current operating certification. Annex2 repeats the roster for older vehicle tariffs and is not counted as extra routes. No geometry, stop or future timetable inferred."
+  },
+  {
+    "source_route_id": "119",
+    "name": "Colinas del Sol–Brisas",
+    "operator_name_as_published_group": "Transporte Blanco franja Amarilla",
+    "source_pdf_page": 17,
+    "source_table": "Annex1, route-specific tariff table",
+    "service_fact_date": "2017-07-12",
+    "status": "historical_roster_current_identity_unreconciled",
+    "notes": "Historical tariff-route entry, not a current operating certification. Annex2 repeats the roster for older vehicle tariffs and is not counted as extra routes. No geometry, stop or future timetable inferred."
+  },
+  {
+    "source_route_id": "120",
+    "name": "Colonia Ramírez–Brisas",
+    "operator_name_as_published_group": "Transporte Blanco franja Amarilla",
+    "source_pdf_page": 17,
+    "source_table": "Annex1, route-specific tariff table",
+    "service_fact_date": "2017-07-12",
+    "status": "historical_roster_current_identity_unreconciled",
+    "notes": "Historical tariff-route entry, not a current operating certification. Annex2 repeats the roster for older vehicle tariffs and is not counted as extra routes. No geometry, stop or future timetable inferred."
+  },
+  {
+    "source_route_id": "121",
+    "name": "Granjas Familiares–Centro",
+    "operator_name_as_published_group": "Transporte Blanco franja Amarilla",
+    "source_pdf_page": 17,
+    "source_table": "Annex1, route-specific tariff table",
+    "service_fact_date": "2017-07-12",
+    "status": "historical_roster_current_identity_unreconciled",
+    "notes": "Historical tariff-route entry, not a current operating certification. Annex2 repeats the roster for older vehicle tariffs and is not counted as extra routes. No geometry, stop or future timetable inferred."
+  },
+  {
+    "source_route_id": "122",
+    "name": "Valle Redondo–Estación Matalucos–5y10",
+    "operator_name_as_published_group": "Transporte Azul y Amarillo",
+    "source_pdf_page": 17,
+    "source_table": "Annex1, route-specific tariff table",
+    "service_fact_date": "2017-07-12",
+    "status": "historical_roster_current_identity_unreconciled",
+    "notes": "Historical tariff-route entry, not a current operating certification. Annex2 repeats the roster for older vehicle tariffs and is not counted as extra routes. No geometry, stop or future timetable inferred."
+  },
+  {
+    "source_route_id": "123",
+    "name": "Ejido Lázaro Cárdenas–5y10",
+    "operator_name_as_published_group": "Transporte Blanco franja Amarilla",
+    "source_pdf_page": 17,
+    "source_table": "Annex1, route-specific tariff table",
+    "service_fact_date": "2017-07-12",
+    "status": "historical_roster_current_identity_unreconciled",
+    "notes": "Historical tariff-route entry, not a current operating certification. Annex2 repeats the roster for older vehicle tariffs and is not counted as extra routes. No geometry, stop or future timetable inferred."
+  },
+  {
+    "source_route_id": "124",
+    "name": "Vista Bella–Centro",
+    "operator_name_as_published_group": "Transporte Blanco franja Amarilla",
+    "source_pdf_page": 17,
+    "source_table": "Annex1, route-specific tariff table",
+    "service_fact_date": "2017-07-12",
+    "status": "historical_roster_current_identity_unreconciled",
+    "notes": "Historical tariff-route entry, not a current operating certification. Annex2 repeats the roster for older vehicle tariffs and is not counted as extra routes. No geometry, stop or future timetable inferred."
+  },
+  {
+    "source_route_id": "125",
+    "name": "5ta de Cedros–Centro",
+    "operator_name_as_published_group": "Transporte Blanco franja Amarilla",
+    "source_pdf_page": 17,
+    "source_table": "Annex1, route-specific tariff table",
+    "service_fact_date": "2017-07-12",
+    "status": "historical_roster_current_identity_unreconciled",
+    "notes": "Historical tariff-route entry, not a current operating certification. Annex2 repeats the roster for older vehicle tariffs and is not counted as extra routes. No geometry, stop or future timetable inferred. Visually checked: printed5TA DE CEDROS is a Tijuana neighborhood reference; it does not mean Isla de Cedros."
+  },
+  {
+    "source_route_id": "126",
+    "name": "Villas Tijuana2da Sección–Centro",
+    "operator_name_as_published_group": "Transporte Blanco franja Amarilla",
+    "source_pdf_page": 17,
+    "source_table": "Annex1, route-specific tariff table",
+    "service_fact_date": "2017-07-12",
+    "status": "historical_roster_current_identity_unreconciled",
+    "notes": "Historical tariff-route entry, not a current operating certification. Annex2 repeats the roster for older vehicle tariffs and is not counted as extra routes. No geometry, stop or future timetable inferred."
+  },
+  {
+    "source_route_id": "127",
+    "name": "Xicoténcatl Leyva2–Centro",
+    "operator_name_as_published_group": "Transporte Blanco franja Amarilla",
+    "source_pdf_page": 17,
+    "source_table": "Annex1, route-specific tariff table",
+    "service_fact_date": "2017-07-12",
+    "status": "historical_roster_current_identity_unreconciled",
+    "notes": "Historical tariff-route entry, not a current operating certification. Annex2 repeats the roster for older vehicle tariffs and is not counted as extra routes. No geometry, stop or future timetable inferred."
+  },
+  {
+    "source_route_id": "128",
+    "name": "Colonia El Triunfo–Centro",
+    "operator_name_as_published_group": "Transporte Blanco franja Amarilla",
+    "source_pdf_page": 17,
+    "source_table": "Annex1, route-specific tariff table",
+    "service_fact_date": "2017-07-12",
+    "status": "historical_roster_current_identity_unreconciled",
+    "notes": "Historical tariff-route entry, not a current operating certification. Annex2 repeats the roster for older vehicle tariffs and is not counted as extra routes. No geometry, stop or future timetable inferred."
+  },
+  {
+    "source_route_id": "129",
+    "name": "Playas de Tijuana2da Sección–5y10–Mundo Divertido",
+    "operator_name_as_published_group": "Transporte Blanco franja Amarilla",
+    "source_pdf_page": 17,
+    "source_table": "Annex1, route-specific tariff table",
+    "service_fact_date": "2017-07-12",
+    "status": "historical_roster_current_identity_unreconciled",
+    "notes": "Historical tariff-route entry, not a current operating certification. Annex2 repeats the roster for older vehicle tariffs and is not counted as extra routes. No geometry, stop or future timetable inferred."
+  }
+]

@@ -14,8 +14,9 @@ def main():
         r['status']='resolved_geometry_restored_source_rights_retained'
         r['required_action']='No geometry acquisition remains for this catalog pattern. Keep copyright and attribution; currentness/calendar/boarding validation remain separate unresolved questions.'
     b['coverage'].append(dict(id='sx_coverage_ensenada_catalog_vectors',municipality='Ensenada',mode='urban_bus_and_eligibility_bus',inventory_source_ids=[s['id'] for s in e['sources']],checked_at='2026-11-02',known_records=12,mapped_route_shapes=12,with_catalog_stops=12,denominator_known=False,status='found',notes=f"All 12 discovered Rutea MX paths restored with exact source coordinates; {len(e['stops'])} existing source-mapped boarding/endpoint points retained. 772 ordered stop-pattern associations audited:770 within30m,2 within78m. This observation supersedes prior geometry-withheld catalog counts; current operation, street side and calendar remain unverified. Not a complete Ensenada roster."))
-    extra=D/'additional_services.json'
-    if extra.exists():
+    for filename in ['additional_services.json','rural_corridor_bundle.json']:
+        extra=D/filename
+        if not extra.exists():continue
         x=json.loads(extra.read_text())
         for k,rows in x.items():
             if k in b and isinstance(rows,list):b[k].extend(rows)

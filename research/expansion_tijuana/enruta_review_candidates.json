@@ -1,0 +1,1850 @@
+[
+  {
+    "source_index": 0,
+    "source_id": "e42bc4f1-666d-42f1-8946-ff8a80d1f27b",
+    "source_name": "AZUL Y BLANCO CENTRO-UABC-VILLA FONTANA-EL REFUGIO",
+    "source_transport_type": "Autobús",
+    "current_target_route_id": "tj_tbacre",
+    "current_target_name": "El Centro - El Refugio",
+    "source_coordinate_bounds": [
+      -117.03859371592449,
+      32.45415072708444,
+      -116.82689057514364,
+      32.544862049285285
+    ],
+    "candidates": [
+      {
+        "route_id": "tj_tbacre",
+        "route_name": "El Centro - El Refugio",
+        "pattern_id": "enruta_pattern_e42bc4f1-666d-42f1-8946-ff8a80d1f27b",
+        "harmonic_overlap_within75m": 1.0,
+        "enruta_fraction_near_shape": 1.0,
+        "existing_fraction_near_enruta": 1.0
+      },
+      {
+        "route_id": "tj_tbacre",
+        "route_name": "El Centro - El Refugio",
+        "pattern_id": "tj_tbacre_catalog_pattern",
+        "harmonic_overlap_within75m": 0.98,
+        "enruta_fraction_near_shape": 0.965,
+        "existing_fraction_near_enruta": 0.995
+      },
+      {
+        "route_id": "tj_tbacre",
+        "route_name": "El Centro - El Refugio",
+        "pattern_id": "tj_tbacre_catalog_line_1",
+        "harmonic_overlap_within75m": 0.951,
+        "enruta_fraction_near_shape": 0.966,
+        "existing_fraction_near_enruta": 0.937
+      },
+      {
+        "route_id": "tj_tbac10",
+        "route_name": "El Centro - 10 de Mayo",
+        "pattern_id": "tjx_r664_pattern_0_7",
+        "harmonic_overlap_within75m": 0.664,
+        "enruta_fraction_near_shape": 0.525,
+        "existing_fraction_near_enruta": 0.903
+      },
+      {
+        "route_id": "tj_tbac10",
+        "route_name": "El Centro - 10 de Mayo",
+        "pattern_id": "tj_tbac10_catalog_pattern",
+        "harmonic_overlap_within75m": 0.659,
+        "enruta_fraction_near_shape": 0.529,
+        "existing_fraction_near_enruta": 0.876
+      }
+    ]
+  },
+  {
+    "source_index": 1,
+    "source_id": "1f221ba7-16c7-40cb-9322-f84c1e17348e",
+    "source_name": "AZUL Y BLANCO PLAYAS-CENTRO (RUTA 2)",
+    "source_transport_type": "Autobús",
+    "current_target_route_id": "tj_tbacpl",
+    "current_target_name": "El Centro - Playas de Tijuana",
+    "source_coordinate_bounds": [
+      -117.12147854998649,
+      32.49945907117065,
+      -117.04002758237746,
+      32.536495499020276
+    ],
+    "candidates": [
+      {
+        "route_id": "tj_tbacpl",
+        "route_name": "El Centro - Playas de Tijuana",
+        "pattern_id": "enruta_pattern_1f221ba7-16c7-40cb-9322-f84c1e17348e",
+        "harmonic_overlap_within75m": 1.0,
+        "enruta_fraction_near_shape": 1.0,
+        "existing_fraction_near_enruta": 1.0
+      },
+      {
+        "route_id": "tj_tbacpl",
+        "route_name": "El Centro - Playas de Tijuana",
+        "pattern_id": "tj_tbacpl_catalog_pattern",
+        "harmonic_overlap_within75m": 0.992,
+        "enruta_fraction_near_shape": 1.0,
+        "existing_fraction_near_enruta": 0.984
+      },
+      {
+        "route_id": "tj_tboacp1",
+        "route_name": "El Centro - Playas de Tijuana",
+        "pattern_id": "tj_tboacp1_catalog_pattern",
+        "harmonic_overlap_within75m": 0.645,
+        "enruta_fraction_near_shape": 0.721,
+        "existing_fraction_near_enruta": 0.584
+      },
+      {
+        "route_id": "tj_tbaclc",
+        "route_name": "El Centro - Col. Lazaro Cardenas",
+        "pattern_id": "tj_tbaclc_catalog_pattern",
+        "harmonic_overlap_within75m": 0.589,
+        "enruta_fraction_near_shape": 0.501,
+        "existing_fraction_near_enruta": 0.716
+      },
+      {
+        "route_id": "tj_tbapin",
+        "route_name": "Playas de Tijuana - Los Alamos / Insurgentes",
+        "pattern_id": "tj_tbapin_catalog_pattern",
+        "harmonic_overlap_within75m": 0.493,
+        "enruta_fraction_near_shape": 0.732,
+        "existing_fraction_near_enruta": 0.371
+      }
+    ]
+  },
+  {
+    "source_index": 2,
+    "source_id": "c2f83929-d5fb-4e72-9640-1636c0ed5cf9",
+    "source_name": "CALFIA 5y10 - Natura",
+    "source_transport_type": "Autobús",
+    "current_target_route_id": "tj_anb5pn",
+    "current_target_name": "5 y 10 - Natura por Pinos",
+    "source_coordinate_bounds": [
+      -116.96991909263431,
+      32.362216563882384,
+      -116.91448097228096,
+      32.50510416247461
+    ],
+    "candidates": [
+      {
+        "route_id": "tj_anb5pn",
+        "route_name": "5 y 10 - Natura por Pinos",
+        "pattern_id": "enruta_pattern_c2f83929-d5fb-4e72-9640-1636c0ed5cf9",
+        "harmonic_overlap_within75m": 1.0,
+        "enruta_fraction_near_shape": 1.0,
+        "existing_fraction_near_enruta": 1.0
+      },
+      {
+        "route_id": "tj_tcg5na",
+        "route_name": "5 y 10 - Natura",
+        "pattern_id": "tj_tcg5na_catalog_pattern",
+        "harmonic_overlap_within75m": 0.602,
+        "enruta_fraction_near_shape": 0.595,
+        "existing_fraction_near_enruta": 0.608
+      },
+      {
+        "route_id": "tj_tbfdjv",
+        "route_name": "Los Pinos - Villa del Prado 2 / 1",
+        "pattern_id": "tj_tbfdjv_catalog_pattern",
+        "harmonic_overlap_within75m": 0.464,
+        "enruta_fraction_near_shape": 0.304,
+        "existing_fraction_near_enruta": 0.978
+      },
+      {
+        "route_id": "tjx_r664_1_17",
+        "route_name": "Villa del Prado-Los Pinos-5y10",
+        "pattern_id": "tjx_r664_pattern_1_17",
+        "harmonic_overlap_within75m": 0.384,
+        "enruta_fraction_near_shape": 0.292,
+        "existing_fraction_near_enruta": 0.563
+      },
+      {
+        "route_id": "tjx_r664_1_19",
+        "route_name": "Urbi Del Prado-Insurgentes-Otay",
+        "pattern_id": "tjx_r664_pattern_1_19",
+        "harmonic_overlap_within75m": 0.357,
+        "enruta_fraction_near_shape": 0.302,
+        "existing_fraction_near_enruta": 0.438
+      }
+    ]
+  },
+  {
+    "source_index": 3,
+    "source_id": "fa1f9436-cdf3-4ccc-b269-c71875726eed",
+    "source_name": "CALFIA CETYS - PORTICOS - 5Y10",
+    "source_transport_type": "Autobús",
+    "current_target_route_id": "tj_tcg5jd",
+    "current_target_name": "5 y 10 - Porticos del Lago / Jardin Dorado",
+    "source_coordinate_bounds": [
+      -116.97047223239898,
+      32.494821428094,
+      -116.89128630248854,
+      32.523503536653536
+    ],
+    "candidates": [
+      {
+        "route_id": "tj_tcg5jd",
+        "route_name": "5 y 10 - Porticos del Lago / Jardin Dorado",
+        "pattern_id": "enruta_pattern_fa1f9436-cdf3-4ccc-b269-c71875726eed",
+        "harmonic_overlap_within75m": 1.0,
+        "enruta_fraction_near_shape": 1.0,
+        "existing_fraction_near_enruta": 1.0
+      },
+      {
+        "route_id": "tj_tcg5jd",
+        "route_name": "5 y 10 - Porticos del Lago / Jardin Dorado",
+        "pattern_id": "tj_tcg5jd_catalog_pattern",
+        "harmonic_overlap_within75m": 0.952,
+        "enruta_fraction_near_shape": 0.909,
+        "existing_fraction_near_enruta": 1.0
+      },
+      {
+        "route_id": "tjx_r664_1_11",
+        "route_name": "5y10-Buenos Aires Norte-Jardín Dorado",
+        "pattern_id": "tjx_r664_pattern_1_11",
+        "harmonic_overlap_within75m": 0.896,
+        "enruta_fraction_near_shape": 0.85,
+        "existing_fraction_near_enruta": 0.947
+      },
+      {
+        "route_id": "tj_ccr5vv",
+        "route_name": "5 y 10 - Valle Verde",
+        "pattern_id": "tj_ccr5vv_catalog_pattern",
+        "harmonic_overlap_within75m": 0.495,
+        "enruta_fraction_near_shape": 0.499,
+        "existing_fraction_near_enruta": 0.491
+      },
+      {
+        "route_id": "tj_ccr5an",
+        "route_name": "5 y 10 - El Florido por el Cucapah",
+        "pattern_id": "tj_ccr5an_catalog_line_3",
+        "harmonic_overlap_within75m": 0.49,
+        "enruta_fraction_near_shape": 0.549,
+        "existing_fraction_near_enruta": 0.443
+      }
+    ]
+  },
+  {
+    "source_index": 4,
+    "source_id": "b7b4ec57-b6c9-489d-b110-ed98a3566a0d",
+    "source_name": "Carrousel -Macroplaza -Plaza Monarca-  UTT",
+    "source_transport_type": "Taxi",
+    "current_target_route_id": null,
+    "current_target_name": null,
+    "source_coordinate_bounds": [
+      -116.9161031652597,
+      32.45906641183628,
+      -116.81970438777547,
+      32.5025364073881
+    ],
+    "candidates": [
+      {
+        "route_id": "enruta_route_b7b4ec57-b6c9-489d-b110-ed98a3566a0d",
+        "route_name": "Carrousel -Macroplaza -Plaza Monarca-  UTT",
+        "pattern_id": "enruta_pattern_b7b4ec57-b6c9-489d-b110-ed98a3566a0d",
+        "harmonic_overlap_within75m": 1.0,
+        "enruta_fraction_near_shape": 1.0,
+        "existing_fraction_near_enruta": 1.0
+      },
+      {
+        "route_id": "tj_tbdncal",
+        "route_name": "Carrusel - El Refugio / Laurel 2",
+        "pattern_id": "tj_tbdncal_catalog_pattern",
+        "harmonic_overlap_within75m": 0.613,
+        "enruta_fraction_near_shape": 0.813,
+        "existing_fraction_near_enruta": 0.492
+      },
+      {
+        "route_id": "tj_tbdncal",
+        "route_name": "Carrusel - El Refugio / Laurel 2",
+        "pattern_id": "enruta_pattern_5153cfdc-c523-4f2d-b41c-21d0a797104d",
+        "harmonic_overlap_within75m": 0.595,
+        "enruta_fraction_near_shape": 0.721,
+        "existing_fraction_near_enruta": 0.506
+      },
+      {
+        "route_id": "tj_tbdncel",
+        "route_name": "El Centro - El Refugio / Laurel 2",
+        "pattern_id": "tj_tbdncel_catalog_pattern",
+        "harmonic_overlap_within75m": 0.476,
+        "enruta_fraction_near_shape": 0.813,
+        "existing_fraction_near_enruta": 0.337
+      },
+      {
+        "route_id": "tj_ccr5sf",
+        "route_name": "5 y 10 - El Pípila / Real de San Francisco",
+        "pattern_id": "tj_ccr5sf_catalog_pattern",
+        "harmonic_overlap_within75m": 0.456,
+        "enruta_fraction_near_shape": 0.495,
+        "existing_fraction_near_enruta": 0.422
+      }
+    ]
+  },
+  {
+    "source_index": 5,
+    "source_id": "99d3ed76-69d4-4c71-86c1-965a031d1d47",
+    "source_name": "Centro - 10 De Mayo",
+    "source_transport_type": "Autobús",
+    "current_target_route_id": "tj_tbac10",
+    "current_target_name": "El Centro - 10 de Mayo",
+    "source_coordinate_bounds": [
+      -116.9879011,
+      32.528631,
+      -116.8720309,
+      32.5445806
+    ],
+    "candidates": [
+      {
+        "route_id": "tj_tbac10",
+        "route_name": "El Centro - 10 de Mayo",
+        "pattern_id": "enruta_pattern_99d3ed76-69d4-4c71-86c1-965a031d1d47",
+        "harmonic_overlap_within75m": 1.0,
+        "enruta_fraction_near_shape": 1.0,
+        "existing_fraction_near_enruta": 1.0
+      },
+      {
+        "route_id": "tj_tbac10",
+        "route_name": "El Centro - 10 de Mayo",
+        "pattern_id": "enruta_pattern_51f9eb11-8294-4cb0-bb79-d720f732c69c",
+        "harmonic_overlap_within75m": 0.75,
+        "enruta_fraction_near_shape": 0.936,
+        "existing_fraction_near_enruta": 0.626
+      },
+      {
+        "route_id": "tjx_r664_7_29",
+        "route_name": "Centro-UABC-10 de Mayo",
+        "pattern_id": "tjx_r664_pattern_7_29",
+        "harmonic_overlap_within75m": 0.619,
+        "enruta_fraction_near_shape": 0.741,
+        "existing_fraction_near_enruta": 0.532
+      },
+      {
+        "route_id": "tj_tbac10",
+        "route_name": "El Centro - 10 de Mayo",
+        "pattern_id": "tjx_r664_pattern_0_7",
+        "harmonic_overlap_within75m": 0.574,
+        "enruta_fraction_near_shape": 0.728,
+        "existing_fraction_near_enruta": 0.474
+      },
+      {
+        "route_id": "tj_tbac10",
+        "route_name": "El Centro - 10 de Mayo",
+        "pattern_id": "tj_tbac10_catalog_pattern",
+        "harmonic_overlap_within75m": 0.536,
+        "enruta_fraction_near_shape": 0.7,
+        "existing_fraction_near_enruta": 0.434
+      }
+    ]
+  },
+  {
+    "source_index": 6,
+    "source_id": "829f3429-f028-416e-8d29-73eaf58be9b9",
+    "source_name": "Centro - Nido",
+    "source_transport_type": "Autobús",
+    "current_target_route_id": "tj_tbacni",
+    "current_target_name": "El Centro - Nido de las Aguilas",
+    "source_coordinate_bounds": [
+      -117.02539007718939,
+      32.524962702645574,
+      -116.88400107589739,
+      32.554328085308974
+    ],
+    "candidates": [
+      {
+        "route_id": "tj_tbacni",
+        "route_name": "El Centro - Nido de las Aguilas",
+        "pattern_id": "enruta_pattern_829f3429-f028-416e-8d29-73eaf58be9b9",
+        "harmonic_overlap_within75m": 1.0,
+        "enruta_fraction_near_shape": 1.0,
+        "existing_fraction_near_enruta": 1.0
+      },
+      {
+        "route_id": "tj_tbacni",
+        "route_name": "El Centro - Nido de las Aguilas",
+        "pattern_id": "tj_tbacni_catalog_pattern",
+        "harmonic_overlap_within75m": 0.642,
+        "enruta_fraction_near_shape": 0.654,
+        "existing_fraction_near_enruta": 0.631
+      },
+      {
+        "route_id": "tjx_r664_7_29",
+        "route_name": "Centro-UABC-10 de Mayo",
+        "pattern_id": "tjx_r664_pattern_7_29",
+        "harmonic_overlap_within75m": 0.438,
+        "enruta_fraction_near_shape": 0.431,
+        "existing_fraction_near_enruta": 0.446
+      },
+      {
+        "route_id": "tj_tbac10",
+        "route_name": "El Centro - 10 de Mayo",
+        "pattern_id": "enruta_pattern_99d3ed76-69d4-4c71-86c1-965a031d1d47",
+        "harmonic_overlap_within75m": 0.412,
+        "enruta_fraction_near_shape": 0.348,
+        "existing_fraction_near_enruta": 0.504
+      },
+      {
+        "route_id": "tj_tbdcrb",
+        "route_name": "El Centro - Ribera del bosque",
+        "pattern_id": "tjx_r664_pattern_7_11",
+        "harmonic_overlap_within75m": 0.406,
+        "enruta_fraction_near_shape": 0.43,
+        "existing_fraction_near_enruta": 0.384
+      }
+    ]
+  },
+  {
+    "source_index": 7,
+    "source_id": "90c04669-f3a6-4829-9514-1dafd5fab536",
+    "source_name": "CENTRO - RIBERA DEL BOSQUE",
+    "source_transport_type": "Taxi",
+    "current_target_route_id": "tj_tbdcrb",
+    "current_target_name": "El Centro - Ribera del bosque",
+    "source_coordinate_bounds": [
+      -117.03859070539991,
+      32.523502462447425,
+      -116.86405299364594,
+      32.54387838924691
+    ],
+    "candidates": [
+      {
+        "route_id": "tj_tbdcrb",
+        "route_name": "El Centro - Ribera del bosque",
+        "pattern_id": "enruta_pattern_90c04669-f3a6-4829-9514-1dafd5fab536",
+        "harmonic_overlap_within75m": 1.0,
+        "enruta_fraction_near_shape": 1.0,
+        "existing_fraction_near_enruta": 1.0
+      },
+      {
+        "route_id": "tj_tbdcrb",
+        "route_name": "El Centro - Ribera del bosque",
+        "pattern_id": "tj_tbdcrb_catalog_pattern",
+        "harmonic_overlap_within75m": 0.947,
+        "enruta_fraction_near_shape": 0.899,
+        "existing_fraction_near_enruta": 1.0
+      },
+      {
+        "route_id": "tj_tbdcrb",
+        "route_name": "El Centro - Ribera del bosque",
+        "pattern_id": "tjx_r664_pattern_7_11",
+        "harmonic_overlap_within75m": 0.805,
+        "enruta_fraction_near_shape": 0.791,
+        "existing_fraction_near_enruta": 0.819
+      },
+      {
+        "route_id": "tjx_r664_3_2",
+        "route_name": "Centro-UABC-Altiplano",
+        "pattern_id": "tjx_r664_pattern_3_2",
+        "harmonic_overlap_within75m": 0.649,
+        "enruta_fraction_near_shape": 0.641,
+        "existing_fraction_near_enruta": 0.657
+      },
+      {
+        "route_id": "tjx_r664_3_1",
+        "route_name": "Centro-UABC-Cucapah-Villa del Sol",
+        "pattern_id": "tjx_r664_pattern_3_1",
+        "harmonic_overlap_within75m": 0.648,
+        "enruta_fraction_near_shape": 0.642,
+        "existing_fraction_near_enruta": 0.654
+      }
+    ]
+  },
+  {
+    "source_index": 8,
+    "source_id": "0cceb226-a1fc-49fe-b5e8-16175b52cc73",
+    "source_name": "Centro Rosario- Centro Tijuana Naranja Blanco",
+    "source_transport_type": "Taxi",
+    "current_target_route_id": "tj_tbacr1",
+    "current_target_name": "El Centro - Rosarito",
+    "source_coordinate_bounds": [
+      -117.06076765041009,
+      32.33570186586829,
+      -117.00959307864112,
+      32.533693694016314
+    ],
+    "candidates": [
+      {
+        "route_id": "tj_tbacr1",
+        "route_name": "El Centro - Rosarito",
+        "pattern_id": "enruta_pattern_0cceb226-a1fc-49fe-b5e8-16175b52cc73",
+        "harmonic_overlap_within75m": 1.0,
+        "enruta_fraction_near_shape": 1.0,
+        "existing_fraction_near_enruta": 1.0
+      },
+      {
+        "route_id": "tj_tbacr1",
+        "route_name": "El Centro - Rosarito",
+        "pattern_id": "tj_tbacr1_catalog_pattern",
+        "harmonic_overlap_within75m": 0.945,
+        "enruta_fraction_near_shape": 1.0,
+        "existing_fraction_near_enruta": 0.895
+      },
+      {
+        "route_id": "tj_tvfb5r1",
+        "route_name": "5 y 10 - Rosarito",
+        "pattern_id": "tjx_r664_pattern_7_0",
+        "harmonic_overlap_within75m": 0.577,
+        "enruta_fraction_near_shape": 0.654,
+        "existing_fraction_near_enruta": 0.517
+      },
+      {
+        "route_id": "tj_tvfb5r1",
+        "route_name": "5 y 10 - Rosarito",
+        "pattern_id": "tj_tvfb5r1_catalog_pattern",
+        "harmonic_overlap_within75m": 0.545,
+        "enruta_fraction_near_shape": 0.65,
+        "existing_fraction_near_enruta": 0.469
+      },
+      {
+        "route_id": "tj_tvfb5r1",
+        "route_name": "5 y 10 - Rosarito",
+        "pattern_id": "enruta_pattern_a249dfe0-7c4e-492d-8748-04d811dfe0d5",
+        "harmonic_overlap_within75m": 0.545,
+        "enruta_fraction_near_shape": 0.65,
+        "existing_fraction_near_enruta": 0.469
+      }
+    ]
+  },
+  {
+    "source_index": 9,
+    "source_id": "51f9eb11-8294-4cb0-bb79-d720f732c69c",
+    "source_name": "Colonia 10 De Mayo - Zona Centro",
+    "source_transport_type": "Autobús",
+    "current_target_route_id": "tj_tbac10",
+    "current_target_name": "El Centro - 10 de Mayo",
+    "source_coordinate_bounds": [
+      -117.0384649,
+      32.5239885,
+      -116.8719654,
+      32.5450955
+    ],
+    "candidates": [
+      {
+        "route_id": "tj_tbac10",
+        "route_name": "El Centro - 10 de Mayo",
+        "pattern_id": "enruta_pattern_51f9eb11-8294-4cb0-bb79-d720f732c69c",
+        "harmonic_overlap_within75m": 1.0,
+        "enruta_fraction_near_shape": 1.0,
+        "existing_fraction_near_enruta": 1.0
+      },
+      {
+        "route_id": "tjx_r664_7_29",
+        "route_name": "Centro-UABC-10 de Mayo",
+        "pattern_id": "tjx_r664_pattern_7_29",
+        "harmonic_overlap_within75m": 0.758,
+        "enruta_fraction_near_shape": 0.73,
+        "existing_fraction_near_enruta": 0.787
+      },
+      {
+        "route_id": "tj_tbac10",
+        "route_name": "El Centro - 10 de Mayo",
+        "pattern_id": "enruta_pattern_99d3ed76-69d4-4c71-86c1-965a031d1d47",
+        "harmonic_overlap_within75m": 0.75,
+        "enruta_fraction_near_shape": 0.626,
+        "existing_fraction_near_enruta": 0.936
+      },
+      {
+        "route_id": "tj_tbac10",
+        "route_name": "El Centro - 10 de Mayo",
+        "pattern_id": "tjx_r664_pattern_0_7",
+        "harmonic_overlap_within75m": 0.643,
+        "enruta_fraction_near_shape": 0.644,
+        "existing_fraction_near_enruta": 0.641
+      },
+      {
+        "route_id": "tj_tbdcrb",
+        "route_name": "El Centro - Ribera del bosque",
+        "pattern_id": "tjx_r664_pattern_7_11",
+        "harmonic_overlap_within75m": 0.63,
+        "enruta_fraction_near_shape": 0.653,
+        "existing_fraction_near_enruta": 0.608
+      }
+    ]
+  },
+  {
+    "source_index": 10,
+    "source_id": "7be871c4-15e6-44de-a434-4910c2584822",
+    "source_name": "CORREDOR AGUACALIENTE",
+    "source_transport_type": "Autobús",
+    "current_target_route_id": "tj_anclp",
+    "current_target_name": "Ruta13 — Corredor Agua Caliente, Centro–Parque Esperanto",
+    "source_coordinate_bounds": [
+      -117.03827600409073,
+      32.4487140825517,
+      -116.90907211413548,
+      32.53291841609881
+    ],
+    "candidates": [
+      {
+        "route_id": "tj_anclp",
+        "route_name": "Ruta13 — Corredor Agua Caliente, Centro–Parque Esperanto",
+        "pattern_id": "enruta_pattern_7be871c4-15e6-44de-a434-4910c2584822",
+        "harmonic_overlap_within75m": 1.0,
+        "enruta_fraction_near_shape": 1.0,
+        "existing_fraction_near_enruta": 1.0
+      },
+      {
+        "route_id": "tj_anclp",
+        "route_name": "Ruta13 — Corredor Agua Caliente, Centro–Parque Esperanto",
+        "pattern_id": "tj_anclp_catalog_pattern",
+        "harmonic_overlap_within75m": 0.985,
+        "enruta_fraction_near_shape": 0.992,
+        "existing_fraction_near_enruta": 0.977
+      },
+      {
+        "route_id": "tj_avclp",
+        "route_name": "El Centro - La Presa",
+        "pattern_id": "tj_avclp_catalog_pattern",
+        "harmonic_overlap_within75m": 0.979,
+        "enruta_fraction_near_shape": 0.983,
+        "existing_fraction_near_enruta": 0.975
+      },
+      {
+        "route_id": "core_violeta_tijuana1",
+        "route_name": "Ruta Violeta Tijuana 1",
+        "pattern_id": "enruta_pattern_3741e808-3827-4fba-aa0e-fa076b37adad",
+        "harmonic_overlap_within75m": 0.976,
+        "enruta_fraction_near_shape": 0.981,
+        "existing_fraction_near_enruta": 0.971
+      },
+      {
+        "route_id": "tj_tnclp",
+        "route_name": "El Centro - Pinos",
+        "pattern_id": "tj_tnclp_catalog_pattern",
+        "harmonic_overlap_within75m": 0.924,
+        "enruta_fraction_near_shape": 0.864,
+        "existing_fraction_near_enruta": 0.991
+      }
+    ]
+  },
+  {
+    "source_index": 11,
+    "source_id": "d02c4b58-96bc-4dfa-8411-fe4844f96f8d",
+    "source_name": "EL HONGO RUTA 1",
+    "source_transport_type": "Autobús",
+    "current_target_route_id": "tec_hongo_1",
+    "current_target_name": "Ruta1 — Tecate–Col. Luis Echeverría–CERESO El Hongo",
+    "source_coordinate_bounds": [
+      -116.62461179984548,
+      32.486750926586836,
+      -116.24584640828564,
+      32.5753249524102
+    ],
+    "candidates": [
+      {
+        "route_id": "tec_hongo_1",
+        "route_name": "Ruta1 — Tecate–Col. Luis Echeverría–CERESO El Hongo",
+        "pattern_id": "enruta_pattern_d02c4b58-96bc-4dfa-8411-fe4844f96f8d",
+        "harmonic_overlap_within75m": 1.0,
+        "enruta_fraction_near_shape": 1.0,
+        "existing_fraction_near_enruta": 1.0
+      },
+      {
+        "route_id": "tec_hongo_1",
+        "route_name": "Ruta1 — Tecate–Col. Luis Echeverría–CERESO El Hongo",
+        "pattern_id": "tec_hongo_1_public_map_full_circuit",
+        "harmonic_overlap_within75m": 0.731,
+        "enruta_fraction_near_shape": 0.958,
+        "existing_fraction_near_enruta": 0.591
+      },
+      {
+        "route_id": "tec_hongo_2",
+        "route_name": "Ruta2 — Col. Luis Echeverría–Ejido Jacumé",
+        "pattern_id": "enruta_pattern_0d616493-373f-44f0-b962-086c7e3a7b04",
+        "harmonic_overlap_within75m": 0.672,
+        "enruta_fraction_near_shape": 0.796,
+        "existing_fraction_near_enruta": 0.582
+      },
+      {
+        "route_id": "tec_hongo_3",
+        "route_name": "Ruta3 — Tecate–La Rumorosa",
+        "pattern_id": "tec_hongo_3_public_map_full_circuit",
+        "harmonic_overlap_within75m": 0.476,
+        "enruta_fraction_near_shape": 0.796,
+        "existing_fraction_near_enruta": 0.34
+      },
+      {
+        "route_id": "tj_agact",
+        "route_name": "El Centro - Tecate por Carretera Libre (Suburbaja)",
+        "pattern_id": "tj_agact_catalog_line_1",
+        "harmonic_overlap_within75m": 0.141,
+        "enruta_fraction_near_shape": 0.191,
+        "existing_fraction_near_enruta": 0.112
+      }
+    ]
+  },
+  {
+    "source_index": 12,
+    "source_id": "0d616493-373f-44f0-b962-086c7e3a7b04",
+    "source_name": "EL HONGO RUTA 2",
+    "source_transport_type": "Autobús",
+    "current_target_route_id": "tec_hongo_2",
+    "current_target_name": "Ruta2 — Col. Luis Echeverría–Ejido Jacumé",
+    "source_coordinate_bounds": [
+      -116.62461179984548,
+      32.47498140531981,
+      -116.0400337492234,
+      32.5753249524102
+    ],
+    "candidates": [
+      {
+        "route_id": "tec_hongo_2",
+        "route_name": "Ruta2 — Col. Luis Echeverría–Ejido Jacumé",
+        "pattern_id": "enruta_pattern_0d616493-373f-44f0-b962-086c7e3a7b04",
+        "harmonic_overlap_within75m": 1.0,
+        "enruta_fraction_near_shape": 1.0,
+        "existing_fraction_near_enruta": 1.0
+      },
+      {
+        "route_id": "tec_hongo_3",
+        "route_name": "Ruta3 — Tecate–La Rumorosa",
+        "pattern_id": "tec_hongo_3_public_map_full_circuit",
+        "harmonic_overlap_within75m": 0.744,
+        "enruta_fraction_near_shape": 1.0,
+        "existing_fraction_near_enruta": 0.593
+      },
+      {
+        "route_id": "tec_hongo_1",
+        "route_name": "Ruta1 — Tecate–Col. Luis Echeverría–CERESO El Hongo",
+        "pattern_id": "enruta_pattern_d02c4b58-96bc-4dfa-8411-fe4844f96f8d",
+        "harmonic_overlap_within75m": 0.672,
+        "enruta_fraction_near_shape": 0.582,
+        "existing_fraction_near_enruta": 0.796
+      },
+      {
+        "route_id": "tec_hongo_1",
+        "route_name": "Ruta1 — Tecate–Col. Luis Echeverría–CERESO El Hongo",
+        "pattern_id": "tec_hongo_1_public_map_full_circuit",
+        "harmonic_overlap_within75m": 0.544,
+        "enruta_fraction_near_shape": 0.582,
+        "existing_fraction_near_enruta": 0.511
+      },
+      {
+        "route_id": "tj_agact",
+        "route_name": "El Centro - Tecate por Carretera Libre (Suburbaja)",
+        "pattern_id": "tj_agact_catalog_line_1",
+        "harmonic_overlap_within75m": 0.125,
+        "enruta_fraction_near_shape": 0.141,
+        "existing_fraction_near_enruta": 0.112
+      }
+    ]
+  },
+  {
+    "source_index": 13,
+    "source_id": "2cbf5601-c977-4d8d-aaf5-6c2d11f9fca4",
+    "source_name": "Ruta 302",
+    "source_transport_type": "Autobús",
+    "current_target_route_id": "core_comunder_29",
+    "current_target_name": "RUTA 302 TECATE-VDP",
+    "source_coordinate_bounds": [
+      -116.73034,
+      32.43393,
+      -116.62477,
+      32.57378
+    ],
+    "candidates": [
+      {
+        "route_id": "core_comunder_29",
+        "route_name": "RUTA 302 TECATE-VDP",
+        "pattern_id": "core_comunder_29_matutino",
+        "harmonic_overlap_within75m": 1.0,
+        "enruta_fraction_near_shape": 1.0,
+        "existing_fraction_near_enruta": 1.0
+      },
+      {
+        "route_id": "core_comunder_29",
+        "route_name": "RUTA 302 TECATE-VDP",
+        "pattern_id": "core_comunder_29_vespertino",
+        "harmonic_overlap_within75m": 1.0,
+        "enruta_fraction_near_shape": 1.0,
+        "existing_fraction_near_enruta": 1.0
+      },
+      {
+        "route_id": "core_comunder_29",
+        "route_name": "RUTA 302 TECATE-VDP",
+        "pattern_id": "enruta_pattern_2cbf5601-c977-4d8d-aaf5-6c2d11f9fca4",
+        "harmonic_overlap_within75m": 1.0,
+        "enruta_fraction_near_shape": 1.0,
+        "existing_fraction_near_enruta": 1.0
+      },
+      {
+        "route_id": "tjx_r664_8_0",
+        "route_name": "Tecate-Villa del Campo",
+        "pattern_id": "tjx_r664_pattern_8_0",
+        "harmonic_overlap_within75m": 0.59,
+        "enruta_fraction_near_shape": 0.505,
+        "existing_fraction_near_enruta": 0.71
+      },
+      {
+        "route_id": "tj_agact",
+        "route_name": "El Centro - Tecate por Carretera Libre (Suburbaja)",
+        "pattern_id": "enruta_pattern_f4342deb-8d09-4013-b8ed-78d411eab7f7",
+        "harmonic_overlap_within75m": 0.381,
+        "enruta_fraction_near_shape": 0.602,
+        "existing_fraction_near_enruta": 0.279
+      }
+    ]
+  },
+  {
+    "source_index": 14,
+    "source_id": "9e7680a7-951d-4ec0-b729-156f7a01d8c0",
+    "source_name": "Ruta 401",
+    "source_transport_type": "Autobús",
+    "current_target_route_id": "core_comunder_25",
+    "current_target_name": "RUTA 401: ALFREDO V. BONFIL - PUNTA COLONET",
+    "source_coordinate_bounds": [
+      -116.06031922576797,
+      30.650795333408908,
+      -115.96495054648915,
+      30.83940734931936
+    ],
+    "candidates": [
+      {
+        "route_id": "core_comunder_25",
+        "route_name": "RUTA 401: ALFREDO V. BONFIL - PUNTA COLONET",
+        "pattern_id": "enruta_pattern_9e7680a7-951d-4ec0-b729-156f7a01d8c0",
+        "harmonic_overlap_within75m": 1.0,
+        "enruta_fraction_near_shape": 1.0,
+        "existing_fraction_near_enruta": 1.0
+      },
+      {
+        "route_id": "core_comunder_43",
+        "route_name": "RUTA 404: LAZARO CARDENAS-CBTA 307",
+        "pattern_id": "core_comunder_43_matutino",
+        "harmonic_overlap_within75m": 0.731,
+        "enruta_fraction_near_shape": 0.966,
+        "existing_fraction_near_enruta": 0.588
+      },
+      {
+        "route_id": "core_comunder_32",
+        "route_name": "RUTA 402 - PUNTA COLONET-COBACH CAMALU-CBTA 146",
+        "pattern_id": "core_comunder_32_matutino",
+        "harmonic_overlap_within75m": 0.566,
+        "enruta_fraction_near_shape": 0.913,
+        "existing_fraction_near_enruta": 0.41
+      },
+      {
+        "route_id": "core_comunder_42",
+        "route_name": "RUTA 403: DIAZ ORDAZ-CBTA 308",
+        "pattern_id": "core_comunder_42_matutino",
+        "harmonic_overlap_within75m": 0.377,
+        "enruta_fraction_near_shape": 0.421,
+        "existing_fraction_near_enruta": 0.341
+      },
+      {
+        "route_id": "core_comunder_44",
+        "route_name": "RUTA 405: EJIDO NUEVA ODISEA-UABC-CETMAR 42",
+        "pattern_id": "core_comunder_44_matutino",
+        "harmonic_overlap_within75m": 0.013,
+        "enruta_fraction_near_shape": 0.025,
+        "existing_fraction_near_enruta": 0.009
+      }
+    ]
+  },
+  {
+    "source_index": 15,
+    "source_id": "520040b3-86f3-405a-a679-e4284ce7051d",
+    "source_name": "Ruta 601",
+    "source_transport_type": "Autobús",
+    "current_target_route_id": "core_comunder_27",
+    "current_target_name": "RUTA 601 (UABC CENTRAL MEXICALI)",
+    "source_coordinate_bounds": [
+      -115.44618,
+      31.028612017615757,
+      -114.85231825729451,
+      32.63139
+    ],
+    "candidates": [
+      {
+        "route_id": "core_comunder_27",
+        "route_name": "RUTA 601 (UABC CENTRAL MEXICALI)",
+        "pattern_id": "core_comunder_27_matutino",
+        "harmonic_overlap_within75m": 1.0,
+        "enruta_fraction_near_shape": 1.0,
+        "existing_fraction_near_enruta": 1.0
+      },
+      {
+        "route_id": "core_comunder_27",
+        "route_name": "RUTA 601 (UABC CENTRAL MEXICALI)",
+        "pattern_id": "core_comunder_27_vespertino",
+        "harmonic_overlap_within75m": 1.0,
+        "enruta_fraction_near_shape": 1.0,
+        "existing_fraction_near_enruta": 1.0
+      },
+      {
+        "route_id": "core_comunder_27",
+        "route_name": "RUTA 601 (UABC CENTRAL MEXICALI)",
+        "pattern_id": "enruta_pattern_520040b3-86f3-405a-a679-e4284ce7051d",
+        "harmonic_overlap_within75m": 1.0,
+        "enruta_fraction_near_shape": 1.0,
+        "existing_fraction_near_enruta": 1.0
+      },
+      {
+        "route_id": "core_comunder_11",
+        "route_name": "RUTA 111 (UABC MEXICALI)",
+        "pattern_id": "core_comunder_11_vespertino",
+        "harmonic_overlap_within75m": 0.326,
+        "enruta_fraction_near_shape": 0.217,
+        "existing_fraction_near_enruta": 0.656
+      },
+      {
+        "route_id": "core_comunder_11",
+        "route_name": "RUTA 111 (UABC MEXICALI)",
+        "pattern_id": "core_comunder_11_matutino",
+        "harmonic_overlap_within75m": 0.3,
+        "enruta_fraction_near_shape": 0.216,
+        "existing_fraction_near_enruta": 0.486
+      }
+    ]
+  },
+  {
+    "source_index": 16,
+    "source_id": "06262746-2719-418b-a2d1-b672290a08c5",
+    "source_name": "Ruta 701",
+    "source_transport_type": "Autobús",
+    "current_target_route_id": "core_comunder_33",
+    "current_target_name": "Ruta 701",
+    "source_coordinate_bounds": [
+      -116.66759,
+      31.70185,
+      -116.55627,
+      31.86751
+    ],
+    "candidates": [
+      {
+        "route_id": "core_comunder_33",
+        "route_name": "Ruta 701",
+        "pattern_id": "enruta_pattern_06262746-2719-418b-a2d1-b672290a08c5",
+        "harmonic_overlap_within75m": 0.99,
+        "enruta_fraction_near_shape": 0.99,
+        "existing_fraction_near_enruta": 0.99
+      },
+      {
+        "route_id": "core_comunder_33",
+        "route_name": "Ruta 701",
+        "pattern_id": "core_comunder_33_matutino",
+        "harmonic_overlap_within75m": 0.989,
+        "enruta_fraction_near_shape": 0.99,
+        "existing_fraction_near_enruta": 0.988
+      },
+      {
+        "route_id": "core_comunder_41",
+        "route_name": "Ruta 702: ENSENADA VESPERTINA/NOCTURNA",
+        "pattern_id": "core_comunder_41_vespertino",
+        "harmonic_overlap_within75m": 0.989,
+        "enruta_fraction_near_shape": 0.99,
+        "existing_fraction_near_enruta": 0.988
+      },
+      {
+        "route_id": "core_comunder_41",
+        "route_name": "Ruta 702: ENSENADA VESPERTINA/NOCTURNA",
+        "pattern_id": "core_comunder_41_nocturno",
+        "harmonic_overlap_within75m": 0.907,
+        "enruta_fraction_near_shape": 0.869,
+        "existing_fraction_near_enruta": 0.949
+      },
+      {
+        "route_id": "mg_route_ens_ensenada_buena_vista",
+        "route_name": "Ensenada - Buena Vista",
+        "pattern_id": "mg_route_ens_ensenada_buena_vista_catalog",
+        "harmonic_overlap_within75m": 0.692,
+        "enruta_fraction_near_shape": 0.712,
+        "existing_fraction_near_enruta": 0.673
+      }
+    ]
+  },
+  {
+    "source_index": 17,
+    "source_id": "3741e808-3827-4fba-aa0e-fa076b37adad",
+    "source_name": "RUTA VIOLETA 1",
+    "source_transport_type": "Autobús",
+    "current_target_route_id": "core_violeta_tijuana1",
+    "current_target_name": "Ruta Violeta Tijuana 1",
+    "source_coordinate_bounds": [
+      -117.03858409158991,
+      32.44928388445727,
+      -116.90907145772795,
+      32.535560619297115
+    ],
+    "candidates": [
+      {
+        "route_id": "core_violeta_tijuana1",
+        "route_name": "Ruta Violeta Tijuana 1",
+        "pattern_id": "enruta_pattern_3741e808-3827-4fba-aa0e-fa076b37adad",
+        "harmonic_overlap_within75m": 1.0,
+        "enruta_fraction_near_shape": 1.0,
+        "existing_fraction_near_enruta": 1.0
+      },
+      {
+        "route_id": "tj_avclp",
+        "route_name": "El Centro - La Presa",
+        "pattern_id": "tj_avclp_catalog_pattern",
+        "harmonic_overlap_within75m": 0.994,
+        "enruta_fraction_near_shape": 0.993,
+        "existing_fraction_near_enruta": 0.996
+      },
+      {
+        "route_id": "tj_anclp",
+        "route_name": "Ruta13 — Corredor Agua Caliente, Centro–Parque Esperanto",
+        "pattern_id": "tj_anclp_catalog_pattern",
+        "harmonic_overlap_within75m": 0.977,
+        "enruta_fraction_near_shape": 0.978,
+        "existing_fraction_near_enruta": 0.976
+      },
+      {
+        "route_id": "tj_anclp",
+        "route_name": "Ruta13 — Corredor Agua Caliente, Centro–Parque Esperanto",
+        "pattern_id": "enruta_pattern_7be871c4-15e6-44de-a434-4910c2584822",
+        "harmonic_overlap_within75m": 0.976,
+        "enruta_fraction_near_shape": 0.971,
+        "existing_fraction_near_enruta": 0.981
+      },
+      {
+        "route_id": "tj_tnclp",
+        "route_name": "El Centro - Pinos",
+        "pattern_id": "tj_tnclp_catalog_pattern",
+        "harmonic_overlap_within75m": 0.924,
+        "enruta_fraction_near_shape": 0.863,
+        "existing_fraction_near_enruta": 0.995
+      }
+    ]
+  },
+  {
+    "source_index": 18,
+    "source_id": "aae81bb9-a3c5-4803-80e0-1725bfefccf2",
+    "source_name": "RUTA VIOLETA CENTRO - 5Y10 - UABC - TEC",
+    "source_transport_type": "Autobús",
+    "current_target_route_id": "tj_avcit",
+    "current_target_name": "El Centro - UABC Otay / ITT Tomas Aquino",
+    "source_coordinate_bounds": [
+      -117.03859588255257,
+      32.49911723222337,
+      -116.94830036429164,
+      32.535421693831836
+    ],
+    "candidates": [
+      {
+        "route_id": "tj_avcit",
+        "route_name": "El Centro - UABC Otay / ITT Tomas Aquino",
+        "pattern_id": "enruta_pattern_aae81bb9-a3c5-4803-80e0-1725bfefccf2",
+        "harmonic_overlap_within75m": 1.0,
+        "enruta_fraction_near_shape": 1.0,
+        "existing_fraction_near_enruta": 1.0
+      },
+      {
+        "route_id": "tj_avcit",
+        "route_name": "El Centro - UABC Otay / ITT Tomas Aquino",
+        "pattern_id": "tj_avcit_catalog_pattern",
+        "harmonic_overlap_within75m": 0.994,
+        "enruta_fraction_near_shape": 1.0,
+        "existing_fraction_near_enruta": 0.987
+      },
+      {
+        "route_id": "tj_avlit",
+        "route_name": "La Presa - UABC Otay / ITT Tomas Aquino",
+        "pattern_id": "tj_avlit_catalog_pattern",
+        "harmonic_overlap_within75m": 0.65,
+        "enruta_fraction_near_shape": 0.504,
+        "existing_fraction_near_enruta": 0.917
+      },
+      {
+        "route_id": "tj_tbd5oo",
+        "route_name": "5 y 10 - UABC Otay (Oeste) / ITT Tomas Aquino",
+        "pattern_id": "tj_tbd5oo_catalog_pattern",
+        "harmonic_overlap_within75m": 0.601,
+        "enruta_fraction_near_shape": 0.437,
+        "existing_fraction_near_enruta": 0.962
+      },
+      {
+        "route_id": "tj_tbd5oo",
+        "route_name": "5 y 10 - UABC Otay (Oeste) / ITT Tomas Aquino",
+        "pattern_id": "tj_tbd5oo_catalog_line_1",
+        "harmonic_overlap_within75m": 0.551,
+        "enruta_fraction_near_shape": 0.406,
+        "existing_fraction_near_enruta": 0.854
+      }
+    ]
+  },
+  {
+    "source_index": 19,
+    "source_id": "aec8a066-6f42-453e-9e43-f05181241bc6",
+    "source_name": "RUTA VIOLETA ENSENADA",
+    "source_transport_type": "Autobús",
+    "current_target_route_id": "core_violeta_ensenada",
+    "current_target_name": "Ruta Violeta Ensenada",
+    "source_coordinate_bounds": [
+      -116.62244269717041,
+      31.807512560347092,
+      -116.59605420538489,
+      31.864601300576695
+    ],
+    "candidates": [
+      {
+        "route_id": "core_violeta_ensenada",
+        "route_name": "Ruta Violeta Ensenada",
+        "pattern_id": "enruta_pattern_aec8a066-6f42-453e-9e43-f05181241bc6",
+        "harmonic_overlap_within75m": 1.0,
+        "enruta_fraction_near_shape": 1.0,
+        "existing_fraction_near_enruta": 1.0
+      },
+      {
+        "route_id": "core_violeta_ensenada",
+        "route_name": "Ruta Violeta Ensenada",
+        "pattern_id": "mg_route_ens_ruta_violeta_catalog",
+        "harmonic_overlap_within75m": 0.997,
+        "enruta_fraction_near_shape": 0.994,
+        "existing_fraction_near_enruta": 1.0
+      },
+      {
+        "route_id": "mg_route_ens_chapultepec",
+        "route_name": "Chapultepec",
+        "pattern_id": "mg_route_ens_chapultepec_catalog",
+        "harmonic_overlap_within75m": 0.582,
+        "enruta_fraction_near_shape": 0.728,
+        "existing_fraction_near_enruta": 0.485
+      },
+      {
+        "route_id": "mg_route_ens_villas_4",
+        "route_name": "Villas 4",
+        "pattern_id": "mg_route_ens_villas_4_catalog",
+        "harmonic_overlap_within75m": 0.539,
+        "enruta_fraction_near_shape": 0.759,
+        "existing_fraction_near_enruta": 0.418
+      },
+      {
+        "route_id": "mg_route_ens_ensenada_buena_vista",
+        "route_name": "Ensenada - Buena Vista",
+        "pattern_id": "mg_route_ens_ensenada_buena_vista_catalog",
+        "harmonic_overlap_within75m": 0.388,
+        "enruta_fraction_near_shape": 0.798,
+        "existing_fraction_near_enruta": 0.256
+      }
+    ]
+  },
+  {
+    "source_index": 20,
+    "source_id": "30eef66a-4672-409d-b573-86be98610817",
+    "source_name": "RUTA VIOLETA MEXICALI 1",
+    "source_transport_type": "Autobús",
+    "current_target_route_id": "core_violeta_mexicali1",
+    "current_target_name": "Ruta Violeta Mexicali 1",
+    "source_coordinate_bounds": [
+      -115.48364149098782,
+      32.62365315548469,
+      -115.3750282475134,
+      32.66227034997834
+    ],
+    "candidates": [
+      {
+        "route_id": "core_violeta_mexicali1",
+        "route_name": "Ruta Violeta Mexicali 1",
+        "pattern_id": "mg_route_rutas_masivo26_6_published",
+        "harmonic_overlap_within75m": 1.0,
+        "enruta_fraction_near_shape": 1.0,
+        "existing_fraction_near_enruta": 1.0
+      },
+      {
+        "route_id": "core_violeta_mexicali1",
+        "route_name": "Ruta Violeta Mexicali 1",
+        "pattern_id": "enruta_pattern_30eef66a-4672-409d-b573-86be98610817",
+        "harmonic_overlap_within75m": 1.0,
+        "enruta_fraction_near_shape": 1.0,
+        "existing_fraction_near_enruta": 1.0
+      },
+      {
+        "route_id": "mg_route_rutas_taxi26_6",
+        "route_name": "Ruta 2 Pro Hogar - Calz. Independencia - Centro Cívico - Centro",
+        "pattern_id": "mg_route_rutas_taxi26_6_published",
+        "harmonic_overlap_within75m": 0.534,
+        "enruta_fraction_near_shape": 0.451,
+        "existing_fraction_near_enruta": 0.654
+      },
+      {
+        "route_id": "mg_route_rutas_trans_pub_urb_oct25_13",
+        "route_name": "Col. San Fernando - Portales - Justo Sierra - Centro Cívico - Centro - Wisteria (Oriente)",
+        "pattern_id": "mg_route_rutas_trans_pub_urb_oct25_13_published",
+        "harmonic_overlap_within75m": 0.308,
+        "enruta_fraction_near_shape": 0.354,
+        "existing_fraction_near_enruta": 0.272
+      },
+      {
+        "route_id": "mg_route_rutas_masivo26_11",
+        "route_name": "Valle de las Misiones - San Miguel - Col . Esperanza - Centro - Centro Cívico - Calz. Independencia -  UABC Central",
+        "pattern_id": "mg_route_rutas_masivo26_11_published",
+        "harmonic_overlap_within75m": 0.3,
+        "enruta_fraction_near_shape": 0.351,
+        "existing_fraction_near_enruta": 0.262
+      }
+    ]
+  },
+  {
+    "source_index": 21,
+    "source_id": "43c94337-4f7b-4b75-881d-16a5c2e8ae05",
+    "source_name": "SITT Ruta 1",
+    "source_transport_type": "Autobús",
+    "current_target_route_id": "tj_arbci1",
+    "current_target_name": "SITT Ruta Troncal — Terminal Insurgentes–Terminal Centro",
+    "source_coordinate_bounds": [
+      -117.03752769184729,
+      32.46440706963233,
+      -116.91307359846405,
+      32.54116082196532
+    ],
+    "candidates": [
+      {
+        "route_id": "tj_arbci1",
+        "route_name": "SITT Ruta Troncal — Terminal Insurgentes–Terminal Centro",
+        "pattern_id": "tj_arbci1_catalog_pattern",
+        "harmonic_overlap_within75m": 1.0,
+        "enruta_fraction_near_shape": 1.0,
+        "existing_fraction_near_enruta": 1.0
+      },
+      {
+        "route_id": "tj_arbci1",
+        "route_name": "SITT Ruta Troncal — Terminal Insurgentes–Terminal Centro",
+        "pattern_id": "enruta_pattern_43c94337-4f7b-4b75-881d-16a5c2e8ae05",
+        "harmonic_overlap_within75m": 1.0,
+        "enruta_fraction_near_shape": 1.0,
+        "existing_fraction_near_enruta": 1.0
+      },
+      {
+        "route_id": "tj_arbci1",
+        "route_name": "SITT Ruta Troncal — Terminal Insurgentes–Terminal Centro",
+        "pattern_id": "sitt_t101_source_loop",
+        "harmonic_overlap_within75m": 0.972,
+        "enruta_fraction_near_shape": 0.977,
+        "existing_fraction_near_enruta": 0.968
+      },
+      {
+        "route_id": "tj_arbci1",
+        "route_name": "SITT Ruta Troncal — Terminal Insurgentes–Terminal Centro",
+        "pattern_id": "sitt_t102_osm_unresolved",
+        "harmonic_overlap_within75m": 0.864,
+        "enruta_fraction_near_shape": 0.861,
+        "existing_fraction_near_enruta": 0.866
+      },
+      {
+        "route_id": "tj_arbci1",
+        "route_name": "SITT Ruta Troncal — Terminal Insurgentes–Terminal Centro",
+        "pattern_id": "enruta_pattern_a9a69fc2-4a05-45fa-8e87-3f547257abad",
+        "harmonic_overlap_within75m": 0.539,
+        "enruta_fraction_near_shape": 0.404,
+        "existing_fraction_near_enruta": 0.808
+      }
+    ]
+  },
+  {
+    "source_index": 22,
+    "source_id": "a9a69fc2-4a05-45fa-8e87-3f547257abad",
+    "source_name": "SITT Ruta 2",
+    "source_transport_type": "Autobús",
+    "current_target_route_id": "tj_arbci1",
+    "current_target_name": "SITT Ruta Troncal — Terminal Insurgentes–Terminal Centro",
+    "source_coordinate_bounds": [
+      -117.03631059926441,
+      32.46442629764604,
+      -116.91317185111674,
+      32.52952235548071
+    ],
+    "candidates": [
+      {
+        "route_id": "tj_arbci1",
+        "route_name": "SITT Ruta Troncal — Terminal Insurgentes–Terminal Centro",
+        "pattern_id": "enruta_pattern_a9a69fc2-4a05-45fa-8e87-3f547257abad",
+        "harmonic_overlap_within75m": 1.0,
+        "enruta_fraction_near_shape": 1.0,
+        "existing_fraction_near_enruta": 1.0
+      },
+      {
+        "route_id": "tj_arbci1",
+        "route_name": "SITT Ruta Troncal — Terminal Insurgentes–Terminal Centro",
+        "pattern_id": "sitt_t102_osm_unresolved",
+        "harmonic_overlap_within75m": 0.673,
+        "enruta_fraction_near_shape": 1.0,
+        "existing_fraction_near_enruta": 0.508
+      },
+      {
+        "route_id": "tj_arbci1",
+        "route_name": "SITT Ruta Troncal — Terminal Insurgentes–Terminal Centro",
+        "pattern_id": "enruta_pattern_43c94337-4f7b-4b75-881d-16a5c2e8ae05",
+        "harmonic_overlap_within75m": 0.539,
+        "enruta_fraction_near_shape": 0.808,
+        "existing_fraction_near_enruta": 0.404
+      },
+      {
+        "route_id": "tj_arbci1",
+        "route_name": "SITT Ruta Troncal — Terminal Insurgentes–Terminal Centro",
+        "pattern_id": "tj_arbci1_catalog_pattern",
+        "harmonic_overlap_within75m": 0.536,
+        "enruta_fraction_near_shape": 0.808,
+        "existing_fraction_near_enruta": 0.401
+      },
+      {
+        "route_id": "tj_arbci1",
+        "route_name": "SITT Ruta Troncal — Terminal Insurgentes–Terminal Centro",
+        "pattern_id": "sitt_t101_source_loop",
+        "harmonic_overlap_within75m": 0.53,
+        "enruta_fraction_near_shape": 0.818,
+        "existing_fraction_near_enruta": 0.392
+      }
+    ]
+  },
+  {
+    "source_index": 23,
+    "source_id": "f4342deb-8d09-4013-b8ed-78d411eab7f7",
+    "source_name": "SUBURBAJA CENTRO - TECATE",
+    "source_transport_type": "Autobús",
+    "current_target_route_id": "tj_agact",
+    "current_target_name": "El Centro - Tecate por Carretera Libre (Suburbaja)",
+    "source_coordinate_bounds": [
+      -117.03618922116888,
+      32.442112227489176,
+      -116.62450568110901,
+      32.57377205239162
+    ],
+    "candidates": [
+      {
+        "route_id": "tj_agact",
+        "route_name": "El Centro - Tecate por Carretera Libre (Suburbaja)",
+        "pattern_id": "enruta_pattern_f4342deb-8d09-4013-b8ed-78d411eab7f7",
+        "harmonic_overlap_within75m": 1.0,
+        "enruta_fraction_near_shape": 1.0,
+        "existing_fraction_near_enruta": 1.0
+      },
+      {
+        "route_id": "tj_agact",
+        "route_name": "El Centro - Tecate por Carretera Libre (Suburbaja)",
+        "pattern_id": "tj_agact_catalog_pattern",
+        "harmonic_overlap_within75m": 0.767,
+        "enruta_fraction_near_shape": 1.0,
+        "existing_fraction_near_enruta": 0.622
+      },
+      {
+        "route_id": "tj_agact",
+        "route_name": "El Centro - Tecate por Carretera Libre (Suburbaja)",
+        "pattern_id": "tj_agact_catalog_line_1",
+        "harmonic_overlap_within75m": 0.73,
+        "enruta_fraction_near_shape": 0.953,
+        "existing_fraction_near_enruta": 0.591
+      },
+      {
+        "route_id": "tjx_r664_8_11",
+        "route_name": "RIDE R1: 5y10- Refugio - UABC Valle de las Palmas",
+        "pattern_id": "tjx_r664_pattern_8_11",
+        "harmonic_overlap_within75m": 0.478,
+        "enruta_fraction_near_shape": 0.405,
+        "existing_fraction_near_enruta": 0.583
+      },
+      {
+        "route_id": "tjx_r664_5_4",
+        "route_name": "Centro-Villa del Campo",
+        "pattern_id": "tjx_r664_pattern_5_4",
+        "harmonic_overlap_within75m": 0.476,
+        "enruta_fraction_near_shape": 0.425,
+        "existing_fraction_near_enruta": 0.539
+      }
+    ]
+  },
+  {
+    "source_index": 24,
+    "source_id": "5bca3d3f-23b8-4b2a-b2cc-e5e3dd6191e3",
+    "source_name": "TAXI BLANCO CARRUSEL - VILLA DEL SOL",
+    "source_transport_type": "Taxi",
+    "current_target_route_id": "tj_tvc5vs",
+    "current_target_name": "5 y 10 - Valle del Sol",
+    "source_coordinate_bounds": [
+      -116.96138336928509,
+      32.48853460293762,
+      -116.85089541911881,
+      32.513923326395044
+    ],
+    "candidates": [
+      {
+        "route_id": "tj_tvc5vs",
+        "route_name": "5 y 10 - Valle del Sol",
+        "pattern_id": "enruta_pattern_5bca3d3f-23b8-4b2a-b2cc-e5e3dd6191e3",
+        "harmonic_overlap_within75m": 1.0,
+        "enruta_fraction_near_shape": 1.0,
+        "existing_fraction_near_enruta": 1.0
+      },
+      {
+        "route_id": "tj_tbdncav",
+        "route_name": "Carrusel - Villa Fontana",
+        "pattern_id": "tj_tbdncav_catalog_pattern",
+        "harmonic_overlap_within75m": 0.999,
+        "enruta_fraction_near_shape": 1.0,
+        "existing_fraction_near_enruta": 0.998
+      },
+      {
+        "route_id": "tjx_r664_1_18",
+        "route_name": "5y10-Gato Bronco-Residencial del Bosque",
+        "pattern_id": "tjx_r664_pattern_1_18",
+        "harmonic_overlap_within75m": 0.573,
+        "enruta_fraction_near_shape": 0.599,
+        "existing_fraction_near_enruta": 0.549
+      },
+      {
+        "route_id": "tjx_r664_2_1",
+        "route_name": "Carroussel-Guaycura-Residencial del Bosque",
+        "pattern_id": "tjx_r664_pattern_2_1",
+        "harmonic_overlap_within75m": 0.515,
+        "enruta_fraction_near_shape": 0.531,
+        "existing_fraction_near_enruta": 0.499
+      },
+      {
+        "route_id": "tjx_r664_2_0",
+        "route_name": "Carroussel-Pípila-2000",
+        "pattern_id": "tjx_r664_pattern_2_0",
+        "harmonic_overlap_within75m": 0.414,
+        "enruta_fraction_near_shape": 0.379,
+        "existing_fraction_near_enruta": 0.456
+      }
+    ]
+  },
+  {
+    "source_index": 25,
+    "source_id": "5153cfdc-c523-4f2d-b41c-21d0a797104d",
+    "source_name": "TAXI BLANCO Y NEGRO REFUGIO",
+    "source_transport_type": "Taxi",
+    "current_target_route_id": "tj_tbdncal",
+    "current_target_name": "Carrusel - El Refugio / Laurel 2",
+    "source_coordinate_bounds": [
+      -116.96138786496881,
+      32.45414800099026,
+      -116.82688657402001,
+      32.50231535806145
+    ],
+    "candidates": [
+      {
+        "route_id": "tj_tbdncal",
+        "route_name": "Carrusel - El Refugio / Laurel 2",
+        "pattern_id": "enruta_pattern_5153cfdc-c523-4f2d-b41c-21d0a797104d",
+        "harmonic_overlap_within75m": 1.0,
+        "enruta_fraction_near_shape": 1.0,
+        "existing_fraction_near_enruta": 1.0
+      },
+      {
+        "route_id": "tj_tbdncal",
+        "route_name": "Carrusel - El Refugio / Laurel 2",
+        "pattern_id": "tj_tbdncal_catalog_pattern",
+        "harmonic_overlap_within75m": 0.911,
+        "enruta_fraction_near_shape": 1.0,
+        "existing_fraction_near_enruta": 0.836
+      },
+      {
+        "route_id": "tjx_r664_2_0",
+        "route_name": "Carroussel-Pípila-2000",
+        "pattern_id": "tjx_r664_pattern_2_0",
+        "harmonic_overlap_within75m": 0.737,
+        "enruta_fraction_near_shape": 0.633,
+        "existing_fraction_near_enruta": 0.884
+      },
+      {
+        "route_id": "tj_tbdncat",
+        "route_name": "Carrusel - Terrazas del Valle",
+        "pattern_id": "tj_tbdncat_catalog_pattern",
+        "harmonic_overlap_within75m": 0.705,
+        "enruta_fraction_near_shape": 0.67,
+        "existing_fraction_near_enruta": 0.743
+      },
+      {
+        "route_id": "tjx_r664_2_2",
+        "route_name": "Carroussel-Los Lobos-2000",
+        "pattern_id": "tjx_r664_pattern_2_2",
+        "harmonic_overlap_within75m": 0.687,
+        "enruta_fraction_near_shape": 0.598,
+        "existing_fraction_near_enruta": 0.806
+      }
+    ]
+  },
+  {
+    "source_index": 26,
+    "source_id": "47064e86-a063-42ef-9d18-3736c6d998df",
+    "source_name": "TAXI BLANCO Y NEGRO TERRAZAS",
+    "source_transport_type": "Taxi",
+    "current_target_route_id": "tj_tbdncat",
+    "current_target_name": "Carrusel - Terrazas del Valle",
+    "source_coordinate_bounds": [
+      -116.96138786496881,
+      32.48073196631921,
+      -116.82037297992417,
+      32.50231535806145
+    ],
+    "candidates": [
+      {
+        "route_id": "tj_tbdncat",
+        "route_name": "Carrusel - Terrazas del Valle",
+        "pattern_id": "enruta_pattern_47064e86-a063-42ef-9d18-3736c6d998df",
+        "harmonic_overlap_within75m": 1.0,
+        "enruta_fraction_near_shape": 1.0,
+        "existing_fraction_near_enruta": 1.0
+      },
+      {
+        "route_id": "tj_tbdncat",
+        "route_name": "Carrusel - Terrazas del Valle",
+        "pattern_id": "tj_tbdncat_catalog_pattern",
+        "harmonic_overlap_within75m": 0.986,
+        "enruta_fraction_near_shape": 0.986,
+        "existing_fraction_near_enruta": 0.986
+      },
+      {
+        "route_id": "tjx_r664_2_0",
+        "route_name": "Carroussel-Pípila-2000",
+        "pattern_id": "tjx_r664_pattern_2_0",
+        "harmonic_overlap_within75m": 0.665,
+        "enruta_fraction_near_shape": 0.545,
+        "existing_fraction_near_enruta": 0.853
+      },
+      {
+        "route_id": "tj_tbdncet",
+        "route_name": "El Centro - Terrazas del Valle",
+        "pattern_id": "tj_tbdncet_catalog_pattern",
+        "harmonic_overlap_within75m": 0.663,
+        "enruta_fraction_near_shape": 0.841,
+        "existing_fraction_near_enruta": 0.548
+      },
+      {
+        "route_id": "tj_tbdncal",
+        "route_name": "Carrusel - El Refugio / Laurel 2",
+        "pattern_id": "enruta_pattern_5153cfdc-c523-4f2d-b41c-21d0a797104d",
+        "harmonic_overlap_within75m": 0.648,
+        "enruta_fraction_near_shape": 0.614,
+        "existing_fraction_near_enruta": 0.685
+      }
+    ]
+  },
+  {
+    "source_index": 27,
+    "source_id": "5f4d0a14-9487-466c-94a2-097a70eec76c",
+    "source_name": "TAXI NEGRO Y ROJO PRESA",
+    "source_transport_type": "Taxi",
+    "current_target_route_id": null,
+    "current_target_name": null,
+    "source_coordinate_bounds": [
+      -116.92876224744113,
+      32.440924057545345,
+      -116.86465842134075,
+      32.51476525181947
+    ],
+    "candidates": [
+      {
+        "route_id": "enruta_route_5f4d0a14-9487-466c-94a2-097a70eec76c",
+        "route_name": "TAXI NEGRO Y ROJO PRESA",
+        "pattern_id": "enruta_pattern_5f4d0a14-9487-466c-94a2-097a70eec76c",
+        "harmonic_overlap_within75m": 1.0,
+        "enruta_fraction_near_shape": 1.0,
+        "existing_fraction_near_enruta": 1.0
+      },
+      {
+        "route_id": "tj_tnjvf",
+        "route_name": "Jardines de la Mesa - Villa Fontana",
+        "pattern_id": "tj_tnjvf_catalog_pattern",
+        "harmonic_overlap_within75m": 0.971,
+        "enruta_fraction_near_shape": 0.969,
+        "existing_fraction_near_enruta": 0.974
+      },
+      {
+        "route_id": "tjx_r664_4_0",
+        "route_name": "Centro-La Presa-Villa Fontana",
+        "pattern_id": "tjx_r664_pattern_4_0",
+        "harmonic_overlap_within75m": 0.677,
+        "enruta_fraction_near_shape": 0.929,
+        "existing_fraction_near_enruta": 0.532
+      },
+      {
+        "route_id": "tj_ccr5an",
+        "route_name": "5 y 10 - El Florido por el Cucapah",
+        "pattern_id": "tjx_r664_pattern_1_0",
+        "harmonic_overlap_within75m": 0.365,
+        "enruta_fraction_near_shape": 0.326,
+        "existing_fraction_near_enruta": 0.414
+      },
+      {
+        "route_id": "tj_ccr5an",
+        "route_name": "5 y 10 - El Florido por el Cucapah",
+        "pattern_id": "tj_ccr5an_catalog_line_3",
+        "harmonic_overlap_within75m": 0.332,
+        "enruta_fraction_near_shape": 0.32,
+        "existing_fraction_near_enruta": 0.346
+      }
+    ]
+  },
+  {
+    "source_index": 28,
+    "source_id": "e89e3e5b-0f0f-4885-bc9f-9bf9b147be0f",
+    "source_name": "TAXI NEGRO Y ROJO TERRAZAS DE LA PRESA",
+    "source_transport_type": "Taxi",
+    "current_target_route_id": null,
+    "current_target_name": null,
+    "source_coordinate_bounds": [
+      -116.97249011071898,
+      32.45894277032491,
+      -116.91934213410897,
+      32.5148501173438
+    ],
+    "candidates": [
+      {
+        "route_id": "tj_tnr5c",
+        "route_name": "5 y 10 - Colinas de la Presa",
+        "pattern_id": "tj_tnr5c_catalog_pattern",
+        "harmonic_overlap_within75m": 1.0,
+        "enruta_fraction_near_shape": 1.0,
+        "existing_fraction_near_enruta": 1.0
+      },
+      {
+        "route_id": "enruta_route_e89e3e5b-0f0f-4885-bc9f-9bf9b147be0f",
+        "route_name": "TAXI NEGRO Y ROJO TERRAZAS DE LA PRESA",
+        "pattern_id": "enruta_pattern_e89e3e5b-0f0f-4885-bc9f-9bf9b147be0f",
+        "harmonic_overlap_within75m": 1.0,
+        "enruta_fraction_near_shape": 1.0,
+        "existing_fraction_near_enruta": 1.0
+      },
+      {
+        "route_id": "tj_ccr5cc",
+        "route_name": "5 y 10 - Azteca / Cerro Colorado",
+        "pattern_id": "tj_ccr5cc_catalog_pattern",
+        "harmonic_overlap_within75m": 0.399,
+        "enruta_fraction_near_shape": 0.367,
+        "existing_fraction_near_enruta": 0.437
+      },
+      {
+        "route_id": "tjx_r664_1_8",
+        "route_name": "5y10-Capistrano",
+        "pattern_id": "tjx_r664_pattern_1_8",
+        "harmonic_overlap_within75m": 0.394,
+        "enruta_fraction_near_shape": 0.306,
+        "existing_fraction_near_enruta": 0.553
+      },
+      {
+        "route_id": "tj_tnr5l",
+        "route_name": "5 y 10 - Refugio / Laurel 2 por La Presa",
+        "pattern_id": "tj_tnr5l_catalog_pattern",
+        "harmonic_overlap_within75m": 0.352,
+        "enruta_fraction_near_shape": 0.527,
+        "existing_fraction_near_enruta": 0.265
+      }
+    ]
+  },
+  {
+    "source_index": 29,
+    "source_id": "a249dfe0-7c4e-492d-8748-04d811dfe0d5",
+    "source_name": "TAXI VERDE ROSARITO - 5Y10 - UABC",
+    "source_transport_type": "Taxi",
+    "current_target_route_id": "tj_tvfb5r1",
+    "current_target_name": "5 y 10 - Rosarito",
+    "source_coordinate_bounds": [
+      -117.06097079184589,
+      32.338823614098985,
+      -116.94829358462161,
+      32.53394673485313
+    ],
+    "candidates": [
+      {
+        "route_id": "tj_tvfb5r1",
+        "route_name": "5 y 10 - Rosarito",
+        "pattern_id": "tj_tvfb5r1_catalog_pattern",
+        "harmonic_overlap_within75m": 1.0,
+        "enruta_fraction_near_shape": 1.0,
+        "existing_fraction_near_enruta": 1.0
+      },
+      {
+        "route_id": "tj_tvfb5r1",
+        "route_name": "5 y 10 - Rosarito",
+        "pattern_id": "enruta_pattern_a249dfe0-7c4e-492d-8748-04d811dfe0d5",
+        "harmonic_overlap_within75m": 1.0,
+        "enruta_fraction_near_shape": 1.0,
+        "existing_fraction_near_enruta": 1.0
+      },
+      {
+        "route_id": "tj_tvfb5r1",
+        "route_name": "5 y 10 - Rosarito",
+        "pattern_id": "tjx_r664_pattern_7_0",
+        "harmonic_overlap_within75m": 0.921,
+        "enruta_fraction_near_shape": 0.861,
+        "existing_fraction_near_enruta": 0.991
+      },
+      {
+        "route_id": "core_comunder_28",
+        "route_name": "RUTA 501 ROSARITO-UABC OTAY",
+        "pattern_id": "core_comunder_28_matutino",
+        "harmonic_overlap_within75m": 0.719,
+        "enruta_fraction_near_shape": 0.664,
+        "existing_fraction_near_enruta": 0.785
+      },
+      {
+        "route_id": "core_comunder_28",
+        "route_name": "RUTA 501 ROSARITO-UABC OTAY",
+        "pattern_id": "core_comunder_28_vespertino",
+        "harmonic_overlap_within75m": 0.719,
+        "enruta_fraction_near_shape": 0.664,
+        "existing_fraction_near_enruta": 0.785
+      }
+    ]
+  },
+  {
+    "source_index": 30,
+    "source_id": "711a4cc8-a194-4ed9-ad57-402038107393",
+    "source_name": "VERDE CREMA",
+    "source_transport_type": "Autobús",
+    "current_target_route_id": "tj_avcccb",
+    "current_target_name": "El Centro - Casas Beta",
+    "source_coordinate_bounds": [
+      -116.86273392354019,
+      32.46076866259597,
+      -116.84711466981152,
+      32.46923195533502
+    ],
+    "candidates": [
+      {
+        "route_id": "tj_avcccb",
+        "route_name": "El Centro - Casas Beta",
+        "pattern_id": "enruta_pattern_711a4cc8-a194-4ed9-ad57-402038107393",
+        "harmonic_overlap_within75m": 1.0,
+        "enruta_fraction_near_shape": 1.0,
+        "existing_fraction_near_enruta": 1.0
+      },
+      {
+        "route_id": "tj_avcccb",
+        "route_name": "El Centro - Casas Beta",
+        "pattern_id": "tj_avcccb_catalog_pattern",
+        "harmonic_overlap_within75m": 0.177,
+        "enruta_fraction_near_shape": 1.0,
+        "existing_fraction_near_enruta": 0.097
+      },
+      {
+        "route_id": "tjx_r664_4_5",
+        "route_name": "Laurel-Azteca-Clínica 27-5y10",
+        "pattern_id": "tjx_r664_pattern_4_5",
+        "harmonic_overlap_within75m": 0.07,
+        "enruta_fraction_near_shape": 0.273,
+        "existing_fraction_near_enruta": 0.04
+      },
+      {
+        "route_id": "tjx_r664_8_6",
+        "route_name": "Estación Insurgentes-Morita",
+        "pattern_id": "tjx_r664_pattern_8_6",
+        "harmonic_overlap_within75m": 0.055,
+        "enruta_fraction_near_shape": 0.133,
+        "existing_fraction_near_enruta": 0.035
+      },
+      {
+        "route_id": "tj_tbdncal",
+        "route_name": "Carrusel - El Refugio / Laurel 2",
+        "pattern_id": "enruta_pattern_5153cfdc-c523-4f2d-b41c-21d0a797104d",
+        "harmonic_overlap_within75m": 0.007,
+        "enruta_fraction_near_shape": 0.008,
+        "existing_fraction_near_enruta": 0.006
+      }
+    ]
+  },
+  {
+    "source_index": 31,
+    "source_id": "6666ced9-bbae-4f0e-a48e-2a60d12baaa5",
+    "source_name": "VERDE CREMA",
+    "source_transport_type": "Autobús",
+    "current_target_route_id": "tj_tvccpr",
+    "current_target_name": "El Centro - Presidentes",
+    "source_coordinate_bounds": [
+      -117.03810211719687,
+      32.4862705821631,
+      -116.90531390095485,
+      32.531360308111516
+    ],
+    "candidates": [
+      {
+        "route_id": "tj_tvccpr",
+        "route_name": "El Centro - Presidentes",
+        "pattern_id": "tj_tvccpr_catalog_pattern",
+        "harmonic_overlap_within75m": 1.0,
+        "enruta_fraction_near_shape": 1.0,
+        "existing_fraction_near_enruta": 1.0
+      },
+      {
+        "route_id": "tj_tvccpr",
+        "route_name": "El Centro - Presidentes",
+        "pattern_id": "enruta_pattern_6666ced9-bbae-4f0e-a48e-2a60d12baaa5",
+        "harmonic_overlap_within75m": 1.0,
+        "enruta_fraction_near_shape": 1.0,
+        "existing_fraction_near_enruta": 1.0
+      },
+      {
+        "route_id": "tj_avccca",
+        "route_name": "El Centro - Camino Verde / La Cañada",
+        "pattern_id": "tj_avccca_catalog_pattern",
+        "harmonic_overlap_within75m": 0.568,
+        "enruta_fraction_near_shape": 0.493,
+        "existing_fraction_near_enruta": 0.671
+      },
+      {
+        "route_id": "tj_avccmo",
+        "route_name": "El Centro - La Morita",
+        "pattern_id": "tj_avccmo_catalog_pattern",
+        "harmonic_overlap_within75m": 0.554,
+        "enruta_fraction_near_shape": 0.692,
+        "existing_fraction_near_enruta": 0.461
+      },
+      {
+        "route_id": "tj_avcit",
+        "route_name": "El Centro - UABC Otay / ITT Tomas Aquino",
+        "pattern_id": "enruta_pattern_aae81bb9-a3c5-4803-80e0-1725bfefccf2",
+        "harmonic_overlap_within75m": 0.535,
+        "enruta_fraction_near_shape": 0.578,
+        "existing_fraction_near_enruta": 0.498
+      }
+    ]
+  },
+  {
+    "source_index": 32,
+    "source_id": "b49ac116-7010-42aa-b1ca-64ed231532c1",
+    "source_name": "VERDE CREMA",
+    "source_transport_type": "Autobús",
+    "current_target_route_id": "tj_avccca",
+    "current_target_name": "El Centro - Camino Verde / La Cañada",
+    "source_coordinate_bounds": [
+      -116.98379554438935,
+      32.46822831423843,
+      -116.96713522063311,
+      32.498785821563445
+    ],
+    "candidates": [
+      {
+        "route_id": "tj_avccca",
+        "route_name": "El Centro - Camino Verde / La Cañada",
+        "pattern_id": "enruta_pattern_b49ac116-7010-42aa-b1ca-64ed231532c1",
+        "harmonic_overlap_within75m": 1.0,
+        "enruta_fraction_near_shape": 1.0,
+        "existing_fraction_near_enruta": 1.0
+      },
+      {
+        "route_id": "tj_tabfr5l",
+        "route_name": "5 y 10 - Camino Verde / La Cañada",
+        "pattern_id": "tj_tabfr5l_catalog_pattern",
+        "harmonic_overlap_within75m": 0.792,
+        "enruta_fraction_near_shape": 0.945,
+        "existing_fraction_near_enruta": 0.681
+      },
+      {
+        "route_id": "tj_avccca",
+        "route_name": "El Centro - Camino Verde / La Cañada",
+        "pattern_id": "tj_avccca_catalog_pattern",
+        "harmonic_overlap_within75m": 0.504,
+        "enruta_fraction_near_shape": 1.0,
+        "existing_fraction_near_enruta": 0.337
+      },
+      {
+        "route_id": "tj_tbd5oo",
+        "route_name": "5 y 10 - UABC Otay (Oeste) / ITT Tomas Aquino",
+        "pattern_id": "tj_tbd5oo_catalog_line_1",
+        "harmonic_overlap_within75m": 0.14,
+        "enruta_fraction_near_shape": 0.155,
+        "existing_fraction_near_enruta": 0.128
+      },
+      {
+        "route_id": "tj_ccr5vb",
+        "route_name": "5 y 10 - Villas de BC",
+        "pattern_id": "tj_ccr5vb_catalog_pattern",
+        "harmonic_overlap_within75m": 0.133,
+        "enruta_fraction_near_shape": 0.155,
+        "existing_fraction_near_enruta": 0.117
+      }
+    ]
+  }
+]

@@ -1,0 +1,38 @@
+{
+  "pattern_ids": [
+    "ts_aguila_reported_tijuana_la_paz_outbound",
+    "ts_aguila_reported_tijuana_la_paz_inbound",
+    "ts_abc_reported_ensenada_la_paz_outbound",
+    "ts_abc_reported_ensenada_la_paz_inbound",
+    "ts_abc_reported_ensenada_guerrero_negro_outbound",
+    "ts_abc_reported_ensenada_guerrero_negro_inbound",
+    "ts_abc_reported_ensenada_santa_rosal_a_outbound",
+    "ts_abc_reported_ensenada_santa_rosal_a_inbound",
+    "ts_abc_reported_ensenada_san_quint_n_outbound",
+    "ts_abc_reported_ensenada_san_quint_n_inbound",
+    "ts_abc_reported_ensenada_cabo_san_lucas_outbound",
+    "ts_abc_reported_ensenada_cabo_san_lucas_inbound",
+    "ts_abc_reported_mexicali_san_felipe_outbound",
+    "ts_abc_reported_mexicali_san_felipe_inbound",
+    "ts_abc_reported_ensenada_tecate_outbound",
+    "ts_abc_reported_ensenada_tecate_inbound",
+    "ts_abc_reported_mexicali_tecate_outbound",
+    "ts_abc_reported_mexicali_tecate_inbound",
+    "ts_abc_reported_mexicali_tijuana_outbound",
+    "ts_abc_reported_mexicali_tijuana_inbound"
+  ],
+  "terminal_ids": [
+    "ts_terminal_ensenada",
+    "ts_terminal_san_felipe",
+    "ts_terminal_la_paz",
+    "ts_terminal_cabo_san_lucas",
+    "ts_terminal_santa_rosal_a",
+    "ts_terminal_tecate"
+  ],
+  "method": "source-established highway corridors on directed OSM graph, approximate only",
+  "source_ids": [
+    "ei_osm_road_reference",
+    "ei_wikivoyage_peninsula_hwy",
+    "ei_bc_tourism_road_corridors"
+  ]
+}

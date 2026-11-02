@@ -15395,7 +15395,7 @@
       "source_created_at": "2026-08-20T03:21:46.478491+00:00",
       "source_updated_at": "2026-08-20T03:21:46.478491+00:00",
       "service_status": "published_catalog_operational_status_unverified",
-      "default_visibility": false,
+      "default_visibility": true,
       "verification_date": "2026-11-02",
       "notes": "Exact community-published coordinates. Supplemental source trace starts off to avoid overpainting better-established/source-specific shapes. Do not infer reverse service, street-side boarding or frequency from linework. Catalog start/end text: 32.498053748966576,-116.9161031652597 → 32.46720994360043,-116.82020380172582"
     },
@@ -57935,7 +57935,7 @@
     },
     {
       "id": "enruta_pattern_aae81bb9-a3c5-4803-80e0-1725bfefccf2",
-      "route_id": "core_violeta_tijuana2",
+      "route_id": "tj_avcit",
       "direction": "source trace; orientation and out/return segmentation unverified",
       "geometry": {
         "type": "LineString",
@@ -81407,7 +81407,7 @@
       "source_created_at": "2026-01-31T21:37:56.030406+00:00",
       "source_updated_at": "2026-04-08T05:54:12.612+00:00",
       "service_status": "published_catalog_operational_status_unverified",
-      "default_visibility": false,
+      "default_visibility": true,
       "verification_date": "2026-11-02",
       "notes": "Exact community-published coordinates. Supplemental source trace starts off to avoid overpainting better-established/source-specific shapes. Do not infer reverse service, street-side boarding or frequency from linework. Catalog start/end text: DELEGACIÓN LA PRESA → PRESA"
     },
@@ -82928,7 +82928,7 @@
       "source_created_at": "2026-01-31T09:31:17.295986+00:00",
       "source_updated_at": "2026-01-31T09:38:17.559+00:00",
       "service_status": "published_catalog_operational_status_unverified",
-      "default_visibility": false,
+      "default_visibility": true,
       "verification_date": "2026-11-02",
       "notes": "Exact community-published coordinates. Supplemental source trace starts off to avoid overpainting better-established/source-specific shapes. Do not infer reverse service, street-side boarding or frequency from linework. Catalog start/end text: 5Y10 → TERRAZAS DE LA PRESA"
     },
@@ -92883,7 +92883,7 @@
     },
     {
       "id": "enruta_fare_aae81bb9-a3c5-4803-80e0-1725bfefccf2_normal_price",
-      "route_id": "core_violeta_tijuana2",
+      "route_id": "tj_avcit",
       "pattern_id": "enruta_pattern_aae81bb9-a3c5-4803-80e0-1725bfefccf2",
       "amount": 0,
       "currency": "MXN",
@@ -93315,7 +93315,7 @@
     },
     {
       "id": "enruta_gap_aae81bb9-a3c5-4803-80e0-1725bfefccf2",
-      "route_id": "core_violeta_tijuana2",
+      "route_id": "tj_avcit",
       "source_ids": [
         "enruta_source_aae81bb9-a3c5-4803-80e0-1725bfefccf2"
       ],
@@ -93559,7 +93559,7 @@
       "id": "enruta_match_b7b4ec57-b6c9-489d-b110-ed98a3566a0d",
       "canonical_route_id": "enruta_route_b7b4ec57-b6c9-489d-b110-ed98a3566a0d",
       "source_record_id": "enruta_record_b7b4ec57-b6c9-489d-b110-ed98a3566a0d",
-      "disposition": "additional_catalog_family_identity_unverified",
+      "disposition": "source_specific_pattern_of_existing_family",
       "reason": "Explicit name, livery, municipality, endpoint and trace review; no assumed additional vehicle service."
     },
     {
@@ -93655,7 +93655,7 @@
     },
     {
       "id": "enruta_match_aae81bb9-a3c5-4803-80e0-1725bfefccf2",
-      "canonical_route_id": "core_violeta_tijuana2",
+      "canonical_route_id": "tj_avcit",
       "source_record_id": "enruta_record_aae81bb9-a3c5-4803-80e0-1725bfefccf2",
       "disposition": "source_specific_pattern_of_existing_family",
       "reason": "Explicit name, livery, municipality, endpoint and trace review; no assumed additional vehicle service."
@@ -93720,14 +93720,14 @@
       "id": "enruta_match_5f4d0a14-9487-466c-94a2-097a70eec76c",
       "canonical_route_id": "enruta_route_5f4d0a14-9487-466c-94a2-097a70eec76c",
       "source_record_id": "enruta_record_5f4d0a14-9487-466c-94a2-097a70eec76c",
-      "disposition": "additional_catalog_family_identity_unverified",
+      "disposition": "source_specific_pattern_of_existing_family",
       "reason": "Explicit name, livery, municipality, endpoint and trace review; no assumed additional vehicle service."
     },
     {
       "id": "enruta_match_e89e3e5b-0f0f-4885-bc9f-9bf9b147be0f",
       "canonical_route_id": "enruta_route_e89e3e5b-0f0f-4885-bc9f-9bf9b147be0f",
       "source_record_id": "enruta_record_e89e3e5b-0f0f-4885-bc9f-9bf9b147be0f",
-      "disposition": "additional_catalog_family_identity_unverified",
+      "disposition": "source_specific_pattern_of_existing_family",
       "reason": "Explicit name, livery, municipality, endpoint and trace review; no assumed additional vehicle service."
     },
     {
@@ -151863,7 +151863,7 @@
     },
     {
       "id": "enruta_record_aae81bb9-a3c5-4803-80e0-1725bfefccf2",
-      "canonical_route_id": "core_violeta_tijuana2",
+      "canonical_route_id": "tj_avcit",
       "source_route_id": "aae81bb9-a3c5-4803-80e0-1725bfefccf2",
       "source_ids": [
         "enruta_source_aae81bb9-a3c5-4803-80e0-1725bfefccf2"

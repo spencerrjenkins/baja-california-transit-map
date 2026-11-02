@@ -1395,15 +1395,6 @@
     "trace_form": "open_source_trace"
   },
   {
-    "pattern_id": "tjx_r664_pattern_7_2",
-    "route_id": "tjx_r664_7_2",
-    "source_feature_id": "folder[7]/Placemark[2]",
-    "length_km": 17.041,
-    "maximum_source_segment_m": 740.1,
-    "endpoint_separation_m": 15137.4,
-    "trace_form": "open_source_trace"
-  },
-  {
     "pattern_id": "tjx_r664_pattern_7_3",
     "route_id": "tjx_r664_7_3",
     "source_feature_id": "folder[7]/Placemark[3]",
@@ -1590,15 +1581,6 @@
     "length_km": 37.327,
     "maximum_source_segment_m": 2373.8,
     "endpoint_separation_m": 27898.3,
-    "trace_form": "open_source_trace"
-  },
-  {
-    "pattern_id": "tjx_r664_pattern_8_14",
-    "route_id": "tec_hongo_3",
-    "source_feature_id": "folder[8]/Placemark[14]",
-    "length_km": 59.954,
-    "maximum_source_segment_m": 8277.4,
-    "endpoint_separation_m": 52804.5,
     "trace_form": "open_source_trace"
   },
   {

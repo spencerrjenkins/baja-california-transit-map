@@ -1,0 +1,1142 @@
+[
+  {
+    "origin_code": "ANA",
+    "destination_code": "MXL",
+    "origin": "Santa Ana Sonora",
+    "destination": "Mexicali B.c."
+  },
+  {
+    "origin_code": "ANA",
+    "destination_code": "TIJ",
+    "origin": "Santa Ana Sonora",
+    "destination": "Tijuana B.c."
+  },
+  {
+    "origin_code": "ANM",
+    "destination_code": "MXL",
+    "origin": "Angamacutiro Mich.",
+    "destination": "Mexicali B.c."
+  },
+  {
+    "origin_code": "ANM",
+    "destination_code": "TIJ",
+    "origin": "Angamacutiro Mich.",
+    "destination": "Tijuana B.c."
+  },
+  {
+    "origin_code": "CAB",
+    "destination_code": "MXL",
+    "origin": "Caborca Sonora",
+    "destination": "Mexicali B.c."
+  },
+  {
+    "origin_code": "CAB",
+    "destination_code": "TIJ",
+    "origin": "Caborca Sonora",
+    "destination": "Tijuana B.c."
+  },
+  {
+    "origin_code": "CAC",
+    "destination_code": "MXL",
+    "origin": "Culiacan Sinaloa",
+    "destination": "Mexicali B.c."
+  },
+  {
+    "origin_code": "CAC",
+    "destination_code": "TIJ",
+    "origin": "Culiacan Sinaloa",
+    "destination": "Tijuana B.c."
+  },
+  {
+    "origin_code": "CEN",
+    "destination_code": "MXL",
+    "origin": "Cd. Obregon Sonora",
+    "destination": "Mexicali B.c."
+  },
+  {
+    "origin_code": "CEN",
+    "destination_code": "TIJ",
+    "origin": "Cd. Obregon Sonora",
+    "destination": "Tijuana B.c."
+  },
+  {
+    "origin_code": "CLO",
+    "destination_code": "MXL",
+    "origin": "Colosio Nayarit",
+    "destination": "Mexicali B.c."
+  },
+  {
+    "origin_code": "CLO",
+    "destination_code": "TIJ",
+    "origin": "Colosio Nayarit",
+    "destination": "Tijuana B.c."
+  },
+  {
+    "origin_code": "CYA",
+    "destination_code": "MXL",
+    "origin": "Celaya, Gto.",
+    "destination": "Mexicali B.c."
+  },
+  {
+    "origin_code": "CYA",
+    "destination_code": "TIJ",
+    "origin": "Celaya, Gto.",
+    "destination": "Tijuana B.c."
+  },
+  {
+    "origin_code": "EML",
+    "destination_code": "MXL",
+    "origin": "Empalme Sonora",
+    "destination": "Mexicali B.c."
+  },
+  {
+    "origin_code": "EML",
+    "destination_code": "TIJ",
+    "origin": "Empalme Sonora",
+    "destination": "Tijuana B.c."
+  },
+  {
+    "origin_code": "GCH",
+    "destination_code": "MXL",
+    "origin": "Guamuchil Sinaloa",
+    "destination": "Mexicali B.c."
+  },
+  {
+    "origin_code": "GCH",
+    "destination_code": "TIJ",
+    "origin": "Guamuchil Sinaloa",
+    "destination": "Tijuana B.c."
+  },
+  {
+    "origin_code": "GD1",
+    "destination_code": "MXL",
+    "origin": "Guadalajara Mod. 1 1/2",
+    "destination": "Mexicali B.c."
+  },
+  {
+    "origin_code": "GD1",
+    "destination_code": "TIJ",
+    "origin": "Guadalajara Mod. 1 1/2",
+    "destination": "Tijuana B.c."
+  },
+  {
+    "origin_code": "GDL",
+    "destination_code": "MXL",
+    "origin": "Guadalajara Jal.",
+    "destination": "Mexicali B.c."
+  },
+  {
+    "origin_code": "GDL",
+    "destination_code": "TIJ",
+    "origin": "Guadalajara Jal.",
+    "destination": "Tijuana B.c."
+  },
+  {
+    "origin_code": "GSV",
+    "destination_code": "MXL",
+    "origin": "Guasave Sinaloa",
+    "destination": "Mexicali B.c."
+  },
+  {
+    "origin_code": "GSV",
+    "destination_code": "TIJ",
+    "origin": "Guasave Sinaloa",
+    "destination": "Tijuana B.c."
+  },
+  {
+    "origin_code": "GYM",
+    "destination_code": "MXL",
+    "origin": "Guaymas Sonora",
+    "destination": "Mexicali B.c."
+  },
+  {
+    "origin_code": "GYM",
+    "destination_code": "TIJ",
+    "origin": "Guaymas Sonora",
+    "destination": "Tijuana B.c."
+  },
+  {
+    "origin_code": "HET",
+    "destination_code": "MXL",
+    "origin": "Hermosillo Terminal",
+    "destination": "Mexicali B.c."
+  },
+  {
+    "origin_code": "HET",
+    "destination_code": "TIJ",
+    "origin": "Hermosillo Terminal",
+    "destination": "Tijuana B.c."
+  },
+  {
+    "origin_code": "HMO",
+    "destination_code": "MXL",
+    "origin": "Hermosillo C. Autobuses",
+    "destination": "Mexicali B.c."
+  },
+  {
+    "origin_code": "HMO",
+    "destination_code": "TIJ",
+    "origin": "Hermosillo C. Autobuses",
+    "destination": "Tijuana B.c."
+  },
+  {
+    "origin_code": "IPO",
+    "destination_code": "MXL",
+    "origin": "Irapuato, Gto.",
+    "destination": "Mexicali B.c."
+  },
+  {
+    "origin_code": "IPO",
+    "destination_code": "TIJ",
+    "origin": "Irapuato, Gto.",
+    "destination": "Tijuana B.c."
+  },
+  {
+    "origin_code": "LMM",
+    "destination_code": "MXL",
+    "origin": "Los Mochis Sinaloa",
+    "destination": "Mexicali B.c."
+  },
+  {
+    "origin_code": "LMM",
+    "destination_code": "TIJ",
+    "origin": "Los Mochis Sinaloa",
+    "destination": "Tijuana B.c."
+  },
+  {
+    "origin_code": "LPI",
+    "destination_code": "MXL",
+    "origin": "La Piedad Michoacan",
+    "destination": "Mexicali B.c."
+  },
+  {
+    "origin_code": "LPI",
+    "destination_code": "TIJ",
+    "origin": "La Piedad Michoacan",
+    "destination": "Tijuana B.c."
+  },
+  {
+    "origin_code": "MEX",
+    "destination_code": "MXL",
+    "origin": "Mexico Cdmx",
+    "destination": "Mexicali B.c."
+  },
+  {
+    "origin_code": "MEX",
+    "destination_code": "TIJ",
+    "origin": "Mexico Cdmx",
+    "destination": "Tijuana B.c."
+  },
+  {
+    "origin_code": "MLM",
+    "destination_code": "MXL",
+    "origin": "Morelia Michoacan",
+    "destination": "Mexicali B.c."
+  },
+  {
+    "origin_code": "MLM",
+    "destination_code": "TIJ",
+    "origin": "Morelia Michoacan",
+    "destination": "Tijuana B.c."
+  },
+  {
+    "origin_code": "MXL",
+    "destination_code": "ANA",
+    "origin": "Mexicali B.c.",
+    "destination": "Santa Ana Sonora"
+  },
+  {
+    "origin_code": "MXL",
+    "destination_code": "ANM",
+    "origin": "Mexicali B.c.",
+    "destination": "Angamacutiro Mich."
+  },
+  {
+    "origin_code": "MXL",
+    "destination_code": "CAB",
+    "origin": "Mexicali B.c.",
+    "destination": "Caborca Sonora"
+  },
+  {
+    "origin_code": "MXL",
+    "destination_code": "CAC",
+    "origin": "Mexicali B.c.",
+    "destination": "Culiacan Sinaloa"
+  },
+  {
+    "origin_code": "MXL",
+    "destination_code": "CEN",
+    "origin": "Mexicali B.c.",
+    "destination": "Cd. Obregon Sonora"
+  },
+  {
+    "origin_code": "MXL",
+    "destination_code": "CGZ",
+    "origin": "Mexicali B.c.",
+    "destination": "Ciudad Guzman"
+  },
+  {
+    "origin_code": "MXL",
+    "destination_code": "CLO",
+    "origin": "Mexicali B.c.",
+    "destination": "Colosio Nayarit"
+  },
+  {
+    "origin_code": "MXL",
+    "destination_code": "COL",
+    "origin": "Mexicali B.c.",
+    "destination": "Colima Col."
+  },
+  {
+    "origin_code": "MXL",
+    "destination_code": "CYA",
+    "origin": "Mexicali B.c.",
+    "destination": "Celaya, Gto."
+  },
+  {
+    "origin_code": "MXL",
+    "destination_code": "EML",
+    "origin": "Mexicali B.c.",
+    "destination": "Empalme Sonora"
+  },
+  {
+    "origin_code": "MXL",
+    "destination_code": "GCH",
+    "origin": "Mexicali B.c.",
+    "destination": "Guamuchil Sinaloa"
+  },
+  {
+    "origin_code": "MXL",
+    "destination_code": "GD1",
+    "origin": "Mexicali B.c.",
+    "destination": "Guadalajara Mod. 1 1/2"
+  },
+  {
+    "origin_code": "MXL",
+    "destination_code": "GSV",
+    "origin": "Mexicali B.c.",
+    "destination": "Guasave Sinaloa"
+  },
+  {
+    "origin_code": "MXL",
+    "destination_code": "GYM",
+    "origin": "Mexicali B.c.",
+    "destination": "Guaymas Sonora"
+  },
+  {
+    "origin_code": "MXL",
+    "destination_code": "HET",
+    "origin": "Mexicali B.c.",
+    "destination": "Hermosillo Terminal"
+  },
+  {
+    "origin_code": "MXL",
+    "destination_code": "HMG",
+    "origin": "Mexicali B.c.",
+    "destination": "Hermosillo Gallo"
+  },
+  {
+    "origin_code": "MXL",
+    "destination_code": "HMO",
+    "origin": "Mexicali B.c.",
+    "destination": "Hermosillo C. Autobuses"
+  },
+  {
+    "origin_code": "MXL",
+    "destination_code": "IPO",
+    "origin": "Mexicali B.c.",
+    "destination": "Irapuato, Gto."
+  },
+  {
+    "origin_code": "MXL",
+    "destination_code": "LMM",
+    "origin": "Mexicali B.c.",
+    "destination": "Los Mochis Sinaloa"
+  },
+  {
+    "origin_code": "MXL",
+    "destination_code": "LPI",
+    "origin": "Mexicali B.c.",
+    "destination": "La Piedad Michoacan"
+  },
+  {
+    "origin_code": "MXL",
+    "destination_code": "MEX",
+    "origin": "Mexicali B.c.",
+    "destination": "Mexico Cdmx"
+  },
+  {
+    "origin_code": "MXL",
+    "destination_code": "MLM",
+    "origin": "Mexicali B.c.",
+    "destination": "Morelia Michoacan"
+  },
+  {
+    "origin_code": "MXL",
+    "destination_code": "MZT",
+    "origin": "Mexicali B.c.",
+    "destination": "Mazatlan Sinaloa"
+  },
+  {
+    "origin_code": "MXL",
+    "destination_code": "NAV",
+    "origin": "Mexicali B.c.",
+    "destination": "Navojoa Sonora"
+  },
+  {
+    "origin_code": "MXL",
+    "destination_code": "NOG",
+    "origin": "Mexicali B.c.",
+    "destination": "Nogales Sonora"
+  },
+  {
+    "origin_code": "MXL",
+    "destination_code": "PJM",
+    "origin": "Mexicali B.c.",
+    "destination": "Pénjamo, Gto."
+  },
+  {
+    "origin_code": "MXL",
+    "destination_code": "PNY",
+    "origin": "Mexicali B.c.",
+    "destination": "Peñas Nayarit"
+  },
+  {
+    "origin_code": "MXL",
+    "destination_code": "PTC",
+    "origin": "Mexicali B.c.",
+    "destination": "Patzcuaro, Mich."
+  },
+  {
+    "origin_code": "MXL",
+    "destination_code": "PUR",
+    "origin": "Mexicali B.c.",
+    "destination": "Puruandiro Michoacan"
+  },
+  {
+    "origin_code": "MXL",
+    "destination_code": "QET",
+    "origin": "Mexicali B.c.",
+    "destination": "Querétaro, Qro."
+  },
+  {
+    "origin_code": "MXL",
+    "destination_code": "SMX",
+    "origin": "Mexicali B.c.",
+    "destination": "Salamanca, Gto."
+  },
+  {
+    "origin_code": "MXL",
+    "destination_code": "SON",
+    "origin": "Mexicali B.c.",
+    "destination": "Sonoyta Sonora"
+  },
+  {
+    "origin_code": "MXL",
+    "destination_code": "SPC",
+    "origin": "Mexicali B.c.",
+    "destination": "Mexicali Plaza Cibeles"
+  },
+  {
+    "origin_code": "MXL",
+    "destination_code": "TEC",
+    "origin": "Mexicali B.c.",
+    "destination": "Tecoman Col."
+  },
+  {
+    "origin_code": "MXL",
+    "destination_code": "TIJ",
+    "origin": "Mexicali B.c.",
+    "destination": "Tijuana B.c."
+  },
+  {
+    "origin_code": "MXL",
+    "destination_code": "TNY",
+    "origin": "Mexicali B.c.",
+    "destination": "Tepic Nayarit"
+  },
+  {
+    "origin_code": "MXL",
+    "destination_code": "TPZ",
+    "origin": "Mexicali B.c.",
+    "destination": "Tepotzotlan Edomex"
+  },
+  {
+    "origin_code": "MXL",
+    "destination_code": "UAC",
+    "origin": "Mexicali B.c.",
+    "destination": "San Luis Rio Colorado So"
+  },
+  {
+    "origin_code": "MXL",
+    "destination_code": "UPN",
+    "origin": "Mexicali B.c.",
+    "destination": "Uruapan Michoacan"
+  },
+  {
+    "origin_code": "MXL",
+    "destination_code": "ZAM",
+    "origin": "Mexicali B.c.",
+    "destination": "Zamora Michoacan"
+  },
+  {
+    "origin_code": "MXL",
+    "destination_code": "ZLO",
+    "origin": "Mexicali B.c.",
+    "destination": "Manzanillo Col"
+  },
+  {
+    "origin_code": "MXL",
+    "destination_code": "ZPP",
+    "origin": "Mexicali B.c.",
+    "destination": "Zapopan Jalisco"
+  },
+  {
+    "origin_code": "MZT",
+    "destination_code": "MXL",
+    "origin": "Mazatlan Sinaloa",
+    "destination": "Mexicali B.c."
+  },
+  {
+    "origin_code": "MZT",
+    "destination_code": "TIJ",
+    "origin": "Mazatlan Sinaloa",
+    "destination": "Tijuana B.c."
+  },
+  {
+    "origin_code": "NAV",
+    "destination_code": "MXL",
+    "origin": "Navojoa Sonora",
+    "destination": "Mexicali B.c."
+  },
+  {
+    "origin_code": "NAV",
+    "destination_code": "TIJ",
+    "origin": "Navojoa Sonora",
+    "destination": "Tijuana B.c."
+  },
+  {
+    "origin_code": "NOG",
+    "destination_code": "MXL",
+    "origin": "Nogales Sonora",
+    "destination": "Mexicali B.c."
+  },
+  {
+    "origin_code": "NOG",
+    "destination_code": "TIJ",
+    "origin": "Nogales Sonora",
+    "destination": "Tijuana B.c."
+  },
+  {
+    "origin_code": "PJM",
+    "destination_code": "MXL",
+    "origin": "Pénjamo, Gto.",
+    "destination": "Mexicali B.c."
+  },
+  {
+    "origin_code": "PJM",
+    "destination_code": "TIJ",
+    "origin": "Pénjamo, Gto.",
+    "destination": "Tijuana B.c."
+  },
+  {
+    "origin_code": "PNY",
+    "destination_code": "MXL",
+    "origin": "Peñas Nayarit",
+    "destination": "Mexicali B.c."
+  },
+  {
+    "origin_code": "PNY",
+    "destination_code": "TIJ",
+    "origin": "Peñas Nayarit",
+    "destination": "Tijuana B.c."
+  },
+  {
+    "origin_code": "PTC",
+    "destination_code": "MXL",
+    "origin": "Patzcuaro, Mich.",
+    "destination": "Mexicali B.c."
+  },
+  {
+    "origin_code": "PTC",
+    "destination_code": "TIJ",
+    "origin": "Patzcuaro, Mich.",
+    "destination": "Tijuana B.c."
+  },
+  {
+    "origin_code": "PUR",
+    "destination_code": "MXL",
+    "origin": "Puruandiro Michoacan",
+    "destination": "Mexicali B.c."
+  },
+  {
+    "origin_code": "PUR",
+    "destination_code": "TIJ",
+    "origin": "Puruandiro Michoacan",
+    "destination": "Tijuana B.c."
+  },
+  {
+    "origin_code": "QET",
+    "destination_code": "MXL",
+    "origin": "Querétaro, Qro.",
+    "destination": "Mexicali B.c."
+  },
+  {
+    "origin_code": "QET",
+    "destination_code": "TIJ",
+    "origin": "Querétaro, Qro.",
+    "destination": "Tijuana B.c."
+  },
+  {
+    "origin_code": "SMX",
+    "destination_code": "MXL",
+    "origin": "Salamanca, Gto.",
+    "destination": "Mexicali B.c."
+  },
+  {
+    "origin_code": "SMX",
+    "destination_code": "TIJ",
+    "origin": "Salamanca, Gto.",
+    "destination": "Tijuana B.c."
+  },
+  {
+    "origin_code": "SON",
+    "destination_code": "MXL",
+    "origin": "Sonoyta Sonora",
+    "destination": "Mexicali B.c."
+  },
+  {
+    "origin_code": "SON",
+    "destination_code": "TIJ",
+    "origin": "Sonoyta Sonora",
+    "destination": "Tijuana B.c."
+  },
+  {
+    "origin_code": "SPC",
+    "destination_code": "ANA",
+    "origin": "Mexicali Plaza Cibeles",
+    "destination": "Santa Ana Sonora"
+  },
+  {
+    "origin_code": "SPC",
+    "destination_code": "ANM",
+    "origin": "Mexicali Plaza Cibeles",
+    "destination": "Angamacutiro Mich."
+  },
+  {
+    "origin_code": "SPC",
+    "destination_code": "CAB",
+    "origin": "Mexicali Plaza Cibeles",
+    "destination": "Caborca Sonora"
+  },
+  {
+    "origin_code": "SPC",
+    "destination_code": "CAC",
+    "origin": "Mexicali Plaza Cibeles",
+    "destination": "Culiacan Sinaloa"
+  },
+  {
+    "origin_code": "SPC",
+    "destination_code": "CEN",
+    "origin": "Mexicali Plaza Cibeles",
+    "destination": "Cd. Obregon Sonora"
+  },
+  {
+    "origin_code": "SPC",
+    "destination_code": "CGZ",
+    "origin": "Mexicali Plaza Cibeles",
+    "destination": "Ciudad Guzman"
+  },
+  {
+    "origin_code": "SPC",
+    "destination_code": "CLO",
+    "origin": "Mexicali Plaza Cibeles",
+    "destination": "Colosio Nayarit"
+  },
+  {
+    "origin_code": "SPC",
+    "destination_code": "COL",
+    "origin": "Mexicali Plaza Cibeles",
+    "destination": "Colima Col."
+  },
+  {
+    "origin_code": "SPC",
+    "destination_code": "EML",
+    "origin": "Mexicali Plaza Cibeles",
+    "destination": "Empalme Sonora"
+  },
+  {
+    "origin_code": "SPC",
+    "destination_code": "GCH",
+    "origin": "Mexicali Plaza Cibeles",
+    "destination": "Guamuchil Sinaloa"
+  },
+  {
+    "origin_code": "SPC",
+    "destination_code": "GSV",
+    "origin": "Mexicali Plaza Cibeles",
+    "destination": "Guasave Sinaloa"
+  },
+  {
+    "origin_code": "SPC",
+    "destination_code": "GYM",
+    "origin": "Mexicali Plaza Cibeles",
+    "destination": "Guaymas Sonora"
+  },
+  {
+    "origin_code": "SPC",
+    "destination_code": "HET",
+    "origin": "Mexicali Plaza Cibeles",
+    "destination": "Hermosillo Terminal"
+  },
+  {
+    "origin_code": "SPC",
+    "destination_code": "HMG",
+    "origin": "Mexicali Plaza Cibeles",
+    "destination": "Hermosillo Gallo"
+  },
+  {
+    "origin_code": "SPC",
+    "destination_code": "HMO",
+    "origin": "Mexicali Plaza Cibeles",
+    "destination": "Hermosillo C. Autobuses"
+  },
+  {
+    "origin_code": "SPC",
+    "destination_code": "LMM",
+    "origin": "Mexicali Plaza Cibeles",
+    "destination": "Los Mochis Sinaloa"
+  },
+  {
+    "origin_code": "SPC",
+    "destination_code": "LPI",
+    "origin": "Mexicali Plaza Cibeles",
+    "destination": "La Piedad Michoacan"
+  },
+  {
+    "origin_code": "SPC",
+    "destination_code": "MEX",
+    "origin": "Mexicali Plaza Cibeles",
+    "destination": "Mexico Cdmx"
+  },
+  {
+    "origin_code": "SPC",
+    "destination_code": "MLM",
+    "origin": "Mexicali Plaza Cibeles",
+    "destination": "Morelia Michoacan"
+  },
+  {
+    "origin_code": "SPC",
+    "destination_code": "MZT",
+    "origin": "Mexicali Plaza Cibeles",
+    "destination": "Mazatlan Sinaloa"
+  },
+  {
+    "origin_code": "SPC",
+    "destination_code": "NAV",
+    "origin": "Mexicali Plaza Cibeles",
+    "destination": "Navojoa Sonora"
+  },
+  {
+    "origin_code": "SPC",
+    "destination_code": "NOG",
+    "origin": "Mexicali Plaza Cibeles",
+    "destination": "Nogales Sonora"
+  },
+  {
+    "origin_code": "SPC",
+    "destination_code": "PNY",
+    "origin": "Mexicali Plaza Cibeles",
+    "destination": "Peñas Nayarit"
+  },
+  {
+    "origin_code": "SPC",
+    "destination_code": "PUR",
+    "origin": "Mexicali Plaza Cibeles",
+    "destination": "Puruandiro Michoacan"
+  },
+  {
+    "origin_code": "SPC",
+    "destination_code": "SON",
+    "origin": "Mexicali Plaza Cibeles",
+    "destination": "Sonoyta Sonora"
+  },
+  {
+    "origin_code": "SPC",
+    "destination_code": "TEC",
+    "origin": "Mexicali Plaza Cibeles",
+    "destination": "Tecoman Col."
+  },
+  {
+    "origin_code": "SPC",
+    "destination_code": "TNY",
+    "origin": "Mexicali Plaza Cibeles",
+    "destination": "Tepic Nayarit"
+  },
+  {
+    "origin_code": "SPC",
+    "destination_code": "TPZ",
+    "origin": "Mexicali Plaza Cibeles",
+    "destination": "Tepotzotlan Edomex"
+  },
+  {
+    "origin_code": "SPC",
+    "destination_code": "UAC",
+    "origin": "Mexicali Plaza Cibeles",
+    "destination": "San Luis Rio Colorado So"
+  },
+  {
+    "origin_code": "SPC",
+    "destination_code": "UPN",
+    "origin": "Mexicali Plaza Cibeles",
+    "destination": "Uruapan Michoacan"
+  },
+  {
+    "origin_code": "SPC",
+    "destination_code": "ZLO",
+    "origin": "Mexicali Plaza Cibeles",
+    "destination": "Manzanillo Col"
+  },
+  {
+    "origin_code": "SPC",
+    "destination_code": "ZPP",
+    "origin": "Mexicali Plaza Cibeles",
+    "destination": "Zapopan Jalisco"
+  },
+  {
+    "origin_code": "TIJ",
+    "destination_code": "ANA",
+    "origin": "Tijuana B.c.",
+    "destination": "Santa Ana Sonora"
+  },
+  {
+    "origin_code": "TIJ",
+    "destination_code": "ANM",
+    "origin": "Tijuana B.c.",
+    "destination": "Angamacutiro Mich."
+  },
+  {
+    "origin_code": "TIJ",
+    "destination_code": "CAB",
+    "origin": "Tijuana B.c.",
+    "destination": "Caborca Sonora"
+  },
+  {
+    "origin_code": "TIJ",
+    "destination_code": "CAC",
+    "origin": "Tijuana B.c.",
+    "destination": "Culiacan Sinaloa"
+  },
+  {
+    "origin_code": "TIJ",
+    "destination_code": "CEN",
+    "origin": "Tijuana B.c.",
+    "destination": "Cd. Obregon Sonora"
+  },
+  {
+    "origin_code": "TIJ",
+    "destination_code": "CGZ",
+    "origin": "Tijuana B.c.",
+    "destination": "Ciudad Guzman"
+  },
+  {
+    "origin_code": "TIJ",
+    "destination_code": "CLO",
+    "origin": "Tijuana B.c.",
+    "destination": "Colosio Nayarit"
+  },
+  {
+    "origin_code": "TIJ",
+    "destination_code": "COL",
+    "origin": "Tijuana B.c.",
+    "destination": "Colima Col."
+  },
+  {
+    "origin_code": "TIJ",
+    "destination_code": "CYA",
+    "origin": "Tijuana B.c.",
+    "destination": "Celaya, Gto."
+  },
+  {
+    "origin_code": "TIJ",
+    "destination_code": "EML",
+    "origin": "Tijuana B.c.",
+    "destination": "Empalme Sonora"
+  },
+  {
+    "origin_code": "TIJ",
+    "destination_code": "GCH",
+    "origin": "Tijuana B.c.",
+    "destination": "Guamuchil Sinaloa"
+  },
+  {
+    "origin_code": "TIJ",
+    "destination_code": "GD1",
+    "origin": "Tijuana B.c.",
+    "destination": "Guadalajara Mod. 1 1/2"
+  },
+  {
+    "origin_code": "TIJ",
+    "destination_code": "GSV",
+    "origin": "Tijuana B.c.",
+    "destination": "Guasave Sinaloa"
+  },
+  {
+    "origin_code": "TIJ",
+    "destination_code": "GYM",
+    "origin": "Tijuana B.c.",
+    "destination": "Guaymas Sonora"
+  },
+  {
+    "origin_code": "TIJ",
+    "destination_code": "HET",
+    "origin": "Tijuana B.c.",
+    "destination": "Hermosillo Terminal"
+  },
+  {
+    "origin_code": "TIJ",
+    "destination_code": "HMG",
+    "origin": "Tijuana B.c.",
+    "destination": "Hermosillo Gallo"
+  },
+  {
+    "origin_code": "TIJ",
+    "destination_code": "HMO",
+    "origin": "Tijuana B.c.",
+    "destination": "Hermosillo C. Autobuses"
+  },
+  {
+    "origin_code": "TIJ",
+    "destination_code": "IPO",
+    "origin": "Tijuana B.c.",
+    "destination": "Irapuato, Gto."
+  },
+  {
+    "origin_code": "TIJ",
+    "destination_code": "LMM",
+    "origin": "Tijuana B.c.",
+    "destination": "Los Mochis Sinaloa"
+  },
+  {
+    "origin_code": "TIJ",
+    "destination_code": "LPI",
+    "origin": "Tijuana B.c.",
+    "destination": "La Piedad Michoacan"
+  },
+  {
+    "origin_code": "TIJ",
+    "destination_code": "MEX",
+    "origin": "Tijuana B.c.",
+    "destination": "Mexico Cdmx"
+  },
+  {
+    "origin_code": "TIJ",
+    "destination_code": "MLM",
+    "origin": "Tijuana B.c.",
+    "destination": "Morelia Michoacan"
+  },
+  {
+    "origin_code": "TIJ",
+    "destination_code": "MXL",
+    "origin": "Tijuana B.c.",
+    "destination": "Mexicali B.c."
+  },
+  {
+    "origin_code": "TIJ",
+    "destination_code": "MZT",
+    "origin": "Tijuana B.c.",
+    "destination": "Mazatlan Sinaloa"
+  },
+  {
+    "origin_code": "TIJ",
+    "destination_code": "NAV",
+    "origin": "Tijuana B.c.",
+    "destination": "Navojoa Sonora"
+  },
+  {
+    "origin_code": "TIJ",
+    "destination_code": "NOG",
+    "origin": "Tijuana B.c.",
+    "destination": "Nogales Sonora"
+  },
+  {
+    "origin_code": "TIJ",
+    "destination_code": "PJM",
+    "origin": "Tijuana B.c.",
+    "destination": "Pénjamo, Gto."
+  },
+  {
+    "origin_code": "TIJ",
+    "destination_code": "PNY",
+    "origin": "Tijuana B.c.",
+    "destination": "Peñas Nayarit"
+  },
+  {
+    "origin_code": "TIJ",
+    "destination_code": "PTC",
+    "origin": "Tijuana B.c.",
+    "destination": "Patzcuaro, Mich."
+  },
+  {
+    "origin_code": "TIJ",
+    "destination_code": "PUR",
+    "origin": "Tijuana B.c.",
+    "destination": "Puruandiro Michoacan"
+  },
+  {
+    "origin_code": "TIJ",
+    "destination_code": "QET",
+    "origin": "Tijuana B.c.",
+    "destination": "Querétaro, Qro."
+  },
+  {
+    "origin_code": "TIJ",
+    "destination_code": "SMX",
+    "origin": "Tijuana B.c.",
+    "destination": "Salamanca, Gto."
+  },
+  {
+    "origin_code": "TIJ",
+    "destination_code": "SON",
+    "origin": "Tijuana B.c.",
+    "destination": "Sonoyta Sonora"
+  },
+  {
+    "origin_code": "TIJ",
+    "destination_code": "SPC",
+    "origin": "Tijuana B.c.",
+    "destination": "Mexicali Plaza Cibeles"
+  },
+  {
+    "origin_code": "TIJ",
+    "destination_code": "TEC",
+    "origin": "Tijuana B.c.",
+    "destination": "Tecoman Col."
+  },
+  {
+    "origin_code": "TIJ",
+    "destination_code": "TNY",
+    "origin": "Tijuana B.c.",
+    "destination": "Tepic Nayarit"
+  },
+  {
+    "origin_code": "TIJ",
+    "destination_code": "TPZ",
+    "origin": "Tijuana B.c.",
+    "destination": "Tepotzotlan Edomex"
+  },
+  {
+    "origin_code": "TIJ",
+    "destination_code": "UAC",
+    "origin": "Tijuana B.c.",
+    "destination": "San Luis Rio Colorado So"
+  },
+  {
+    "origin_code": "TIJ",
+    "destination_code": "UPN",
+    "origin": "Tijuana B.c.",
+    "destination": "Uruapan Michoacan"
+  },
+  {
+    "origin_code": "TIJ",
+    "destination_code": "ZAM",
+    "origin": "Tijuana B.c.",
+    "destination": "Zamora Michoacan"
+  },
+  {
+    "origin_code": "TIJ",
+    "destination_code": "ZLO",
+    "origin": "Tijuana B.c.",
+    "destination": "Manzanillo Col"
+  },
+  {
+    "origin_code": "TIJ",
+    "destination_code": "ZPP",
+    "origin": "Tijuana B.c.",
+    "destination": "Zapopan Jalisco"
+  },
+  {
+    "origin_code": "TLI",
+    "destination_code": "MXL",
+    "origin": "Tren Ligero Tlaquepaque",
+    "destination": "Mexicali B.c."
+  },
+  {
+    "origin_code": "TLI",
+    "destination_code": "TIJ",
+    "origin": "Tren Ligero Tlaquepaque",
+    "destination": "Tijuana B.c."
+  },
+  {
+    "origin_code": "TNY",
+    "destination_code": "MXL",
+    "origin": "Tepic Nayarit",
+    "destination": "Mexicali B.c."
+  },
+  {
+    "origin_code": "TNY",
+    "destination_code": "TIJ",
+    "origin": "Tepic Nayarit",
+    "destination": "Tijuana B.c."
+  },
+  {
+    "origin_code": "TPZ",
+    "destination_code": "MXL",
+    "origin": "Tepotzotlan Edomex",
+    "destination": "Mexicali B.c."
+  },
+  {
+    "origin_code": "TPZ",
+    "destination_code": "TIJ",
+    "origin": "Tepotzotlan Edomex",
+    "destination": "Tijuana B.c."
+  },
+  {
+    "origin_code": "UAC",
+    "destination_code": "MXL",
+    "origin": "San Luis Rio Colorado So",
+    "destination": "Mexicali B.c."
+  },
+  {
+    "origin_code": "UAC",
+    "destination_code": "TIJ",
+    "origin": "San Luis Rio Colorado So",
+    "destination": "Tijuana B.c."
+  },
+  {
+    "origin_code": "UPN",
+    "destination_code": "MXL",
+    "origin": "Uruapan Michoacan",
+    "destination": "Mexicali B.c."
+  },
+  {
+    "origin_code": "UPN",
+    "destination_code": "TIJ",
+    "origin": "Uruapan Michoacan",
+    "destination": "Tijuana B.c."
+  },
+  {
+    "origin_code": "ZLO",
+    "destination_code": "MXL",
+    "origin": "Manzanillo Col",
+    "destination": "Mexicali B.c."
+  },
+  {
+    "origin_code": "ZLO",
+    "destination_code": "TIJ",
+    "origin": "Manzanillo Col",
+    "destination": "Tijuana B.c."
+  },
+  {
+    "origin_code": "ZPP",
+    "destination_code": "MXL",
+    "origin": "Zapopan Jalisco",
+    "destination": "Mexicali B.c."
+  },
+  {
+    "origin_code": "ZPP",
+    "destination_code": "TIJ",
+    "origin": "Zapopan Jalisco",
+    "destination": "Tijuana B.c."
+  }
+]

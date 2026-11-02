@@ -1,0 +1,1052 @@
+[
+  {
+    "id": "tjx_violeta_boarding_3_0",
+    "name": "Parada SITT Revolucion",
+    "source_stop_id": "Violeta/folder[3]/Placemark[0]",
+    "lon": -117.03693,
+    "lat": 32.534768,
+    "location_type": "source_reported_boarding_location",
+    "location_precision": "exact_source_point; agency verification and street-side boarding conditions unknown",
+    "source_ids": [
+      "tjx_src_violeta_map",
+      "tjx_src_violeta_sharing"
+    ],
+    "wheelchair_accessibility": "unknown",
+    "notes": "Community author labels this as an official Violeta stop; it is not independently agency-verified. Source folder does not assign every point to an individual route or direction, so membership/order is not invented. Opposite sides with the same name remain separate. Confirm current boarding with operator."
+  },
+  {
+    "id": "tjx_violeta_boarding_3_1",
+    "name": "Parada Soriana Capistrano",
+    "source_stop_id": "Violeta/folder[3]/Placemark[1]",
+    "lon": -116.921541,
+    "lat": 32.477112,
+    "location_type": "source_reported_boarding_location",
+    "location_precision": "exact_source_point; agency verification and street-side boarding conditions unknown",
+    "source_ids": [
+      "tjx_src_violeta_map",
+      "tjx_src_violeta_sharing"
+    ],
+    "wheelchair_accessibility": "unknown",
+    "notes": "Community author labels this as an official Violeta stop; it is not independently agency-verified. Source folder does not assign every point to an individual route or direction, so membership/order is not invented. Opposite sides with the same name remain separate. Confirm current boarding with operator."
+  },
+  {
+    "id": "tjx_violeta_boarding_3_2",
+    "name": "Parada Soriana Capistrano",
+    "source_stop_id": "Violeta/folder[3]/Placemark[2]",
+    "lon": -116.921262,
+    "lat": 32.477332,
+    "location_type": "source_reported_boarding_location",
+    "location_precision": "exact_source_point; agency verification and street-side boarding conditions unknown",
+    "source_ids": [
+      "tjx_src_violeta_map",
+      "tjx_src_violeta_sharing"
+    ],
+    "wheelchair_accessibility": "unknown",
+    "notes": "Community author labels this as an official Violeta stop; it is not independently agency-verified. Source folder does not assign every point to an individual route or direction, so membership/order is not invented. Opposite sides with the same name remain separate. Confirm current boarding with operator."
+  },
+  {
+    "id": "tjx_violeta_boarding_3_3",
+    "name": "Parada Smart and Final Insurgentes",
+    "source_stop_id": "Violeta/folder[3]/Placemark[3]",
+    "lon": -116.9252727,
+    "lat": 32.4877666,
+    "location_type": "source_reported_boarding_location",
+    "location_precision": "exact_source_point; agency verification and street-side boarding conditions unknown",
+    "source_ids": [
+      "tjx_src_violeta_map",
+      "tjx_src_violeta_sharing"
+    ],
+    "wheelchair_accessibility": "unknown",
+    "notes": "Community author labels this as an official Violeta stop; it is not independently agency-verified. Source folder does not assign every point to an individual route or direction, so membership/order is not invented. Opposite sides with the same name remain separate. Confirm current boarding with operator."
+  },
+  {
+    "id": "tjx_violeta_boarding_3_4",
+    "name": "Parada Estación SITT Insurgentes",
+    "source_stop_id": "Violeta/folder[3]/Placemark[4]",
+    "lon": -116.9147351,
+    "lat": 32.4651425,
+    "location_type": "source_reported_boarding_location",
+    "location_precision": "exact_source_point; agency verification and street-side boarding conditions unknown",
+    "source_ids": [
+      "tjx_src_violeta_map",
+      "tjx_src_violeta_sharing"
+    ],
+    "wheelchair_accessibility": "unknown",
+    "notes": "Community author labels this as an official Violeta stop; it is not independently agency-verified. Source folder does not assign every point to an individual route or direction, so membership/order is not invented. Opposite sides with the same name remain separate. Confirm current boarding with operator."
+  },
+  {
+    "id": "tjx_violeta_boarding_3_5",
+    "name": "Parada Parque Industrial Florido",
+    "source_stop_id": "Violeta/folder[3]/Placemark[5]",
+    "lon": -116.8854533,
+    "lat": 32.4490143,
+    "location_type": "source_reported_boarding_location",
+    "location_precision": "exact_source_point; agency verification and street-side boarding conditions unknown",
+    "source_ids": [
+      "tjx_src_violeta_map",
+      "tjx_src_violeta_sharing"
+    ],
+    "wheelchair_accessibility": "unknown",
+    "notes": "Community author labels this as an official Violeta stop; it is not independently agency-verified. Source folder does not assign every point to an individual route or direction, so membership/order is not invented. Opposite sides with the same name remain separate. Confirm current boarding with operator."
+  },
+  {
+    "id": "tjx_violeta_boarding_3_6",
+    "name": "Parada ?",
+    "source_stop_id": "Violeta/folder[3]/Placemark[6]",
+    "lon": -116.9141528,
+    "lat": 32.4113995,
+    "location_type": "source_reported_boarding_location",
+    "location_precision": "exact_source_point; agency verification and street-side boarding conditions unknown",
+    "source_ids": [
+      "tjx_src_violeta_map",
+      "tjx_src_violeta_sharing"
+    ],
+    "wheelchair_accessibility": "unknown",
+    "notes": "Community author labels this as an official Violeta stop; it is not independently agency-verified. Source folder does not assign every point to an individual route or direction, so membership/order is not invented. Opposite sides with the same name remain separate. Confirm current boarding with operator."
+  },
+  {
+    "id": "tjx_violeta_boarding_3_7",
+    "name": "Parada ?",
+    "source_stop_id": "Violeta/folder[3]/Placemark[7]",
+    "lon": -116.9139812,
+    "lat": 32.4108777,
+    "location_type": "source_reported_boarding_location",
+    "location_precision": "exact_source_point; agency verification and street-side boarding conditions unknown",
+    "source_ids": [
+      "tjx_src_violeta_map",
+      "tjx_src_violeta_sharing"
+    ],
+    "wheelchair_accessibility": "unknown",
+    "notes": "Community author labels this as an official Violeta stop; it is not independently agency-verified. Source folder does not assign every point to an individual route or direction, so membership/order is not invented. Opposite sides with the same name remain separate. Confirm current boarding with operator."
+  },
+  {
+    "id": "tjx_violeta_boarding_3_8",
+    "name": "Parada SITT Juan Sarabia",
+    "source_stop_id": "Violeta/folder[3]/Placemark[8]",
+    "lon": -117.032311,
+    "lat": 32.525847,
+    "location_type": "source_reported_boarding_location",
+    "location_precision": "exact_source_point; agency verification and street-side boarding conditions unknown",
+    "source_ids": [
+      "tjx_src_violeta_map",
+      "tjx_src_violeta_sharing"
+    ],
+    "wheelchair_accessibility": "unknown",
+    "notes": "Community author labels this as an official Violeta stop; it is not independently agency-verified. Source folder does not assign every point to an individual route or direction, so membership/order is not invented. Opposite sides with the same name remain separate. Confirm current boarding with operator."
+  },
+  {
+    "id": "tjx_violeta_boarding_3_9",
+    "name": "Parada SITT Insurgentes",
+    "source_stop_id": "Violeta/folder[3]/Placemark[9]",
+    "lon": -116.913119,
+    "lat": 32.464499,
+    "location_type": "source_reported_boarding_location",
+    "location_precision": "exact_source_point; agency verification and street-side boarding conditions unknown",
+    "source_ids": [
+      "tjx_src_violeta_map",
+      "tjx_src_violeta_sharing"
+    ],
+    "wheelchair_accessibility": "unknown",
+    "notes": "Community author labels this as an official Violeta stop; it is not independently agency-verified. Source folder does not assign every point to an individual route or direction, so membership/order is not invented. Opposite sides with the same name remain separate. Confirm current boarding with operator."
+  },
+  {
+    "id": "tjx_violeta_boarding_3_10",
+    "name": "Parada Jardines de la Mesa",
+    "source_stop_id": "Violeta/folder[3]/Placemark[10]",
+    "lon": -116.930534,
+    "lat": 32.465229,
+    "location_type": "source_reported_boarding_location",
+    "location_precision": "exact_source_point; agency verification and street-side boarding conditions unknown",
+    "source_ids": [
+      "tjx_src_violeta_map",
+      "tjx_src_violeta_sharing"
+    ],
+    "wheelchair_accessibility": "unknown",
+    "notes": "Community author labels this as an official Violeta stop; it is not independently agency-verified. Source folder does not assign every point to an individual route or direction, so membership/order is not invented. Opposite sides with the same name remain separate. Confirm current boarding with operator."
+  },
+  {
+    "id": "tjx_violeta_boarding_3_11",
+    "name": "Parada Calle 8va",
+    "source_stop_id": "Violeta/folder[3]/Placemark[11]",
+    "lon": -117.034753,
+    "lat": 32.528791,
+    "location_type": "source_reported_boarding_location",
+    "location_precision": "exact_source_point; agency verification and street-side boarding conditions unknown",
+    "source_ids": [
+      "tjx_src_violeta_map",
+      "tjx_src_violeta_sharing"
+    ],
+    "wheelchair_accessibility": "unknown",
+    "notes": "Community author labels this as an official Violeta stop; it is not independently agency-verified. Source folder does not assign every point to an individual route or direction, so membership/order is not invented. Opposite sides with the same name remain separate. Confirm current boarding with operator."
+  },
+  {
+    "id": "tjx_violeta_boarding_3_12",
+    "name": "Parada Calle 5ta",
+    "source_stop_id": "Violeta/folder[3]/Placemark[12]",
+    "lon": -117.035414,
+    "lat": 32.532918,
+    "location_type": "source_reported_boarding_location",
+    "location_precision": "exact_source_point; agency verification and street-side boarding conditions unknown",
+    "source_ids": [
+      "tjx_src_violeta_map",
+      "tjx_src_violeta_sharing"
+    ],
+    "wheelchair_accessibility": "unknown",
+    "notes": "Community author labels this as an official Violeta stop; it is not independently agency-verified. Source folder does not assign every point to an individual route or direction, so membership/order is not invented. Opposite sides with the same name remain separate. Confirm current boarding with operator."
+  },
+  {
+    "id": "tjx_violeta_boarding_3_13",
+    "name": "Parada Tacuba Autozone",
+    "source_stop_id": "Violeta/folder[3]/Placemark[13]",
+    "lon": -116.972969,
+    "lat": 32.502505,
+    "location_type": "source_reported_boarding_location",
+    "location_precision": "exact_source_point; agency verification and street-side boarding conditions unknown",
+    "source_ids": [
+      "tjx_src_violeta_map",
+      "tjx_src_violeta_sharing"
+    ],
+    "wheelchair_accessibility": "unknown",
+    "notes": "Community author labels this as an official Violeta stop; it is not independently agency-verified. Source folder does not assign every point to an individual route or direction, so membership/order is not invented. Opposite sides with the same name remain separate. Confirm current boarding with operator."
+  },
+  {
+    "id": "tjx_violeta_boarding_3_14",
+    "name": "Parada Simon Bolivar",
+    "source_stop_id": "Violeta/folder[3]/Placemark[14]",
+    "lon": -116.925692,
+    "lat": 32.460336,
+    "location_type": "source_reported_boarding_location",
+    "location_precision": "exact_source_point; agency verification and street-side boarding conditions unknown",
+    "source_ids": [
+      "tjx_src_violeta_map",
+      "tjx_src_violeta_sharing"
+    ],
+    "wheelchair_accessibility": "unknown",
+    "notes": "Community author labels this as an official Violeta stop; it is not independently agency-verified. Source folder does not assign every point to an individual route or direction, so membership/order is not invented. Opposite sides with the same name remain separate. Confirm current boarding with operator."
+  },
+  {
+    "id": "tjx_violeta_boarding_3_15",
+    "name": "Parada Toreo",
+    "source_stop_id": "Violeta/folder[3]/Placemark[15]",
+    "lon": -117.018267,
+    "lat": 32.518726,
+    "location_type": "source_reported_boarding_location",
+    "location_precision": "exact_source_point; agency verification and street-side boarding conditions unknown",
+    "source_ids": [
+      "tjx_src_violeta_map",
+      "tjx_src_violeta_sharing"
+    ],
+    "wheelchair_accessibility": "unknown",
+    "notes": "Community author labels this as an official Violeta stop; it is not independently agency-verified. Source folder does not assign every point to an individual route or direction, so membership/order is not invented. Opposite sides with the same name remain separate. Confirm current boarding with operator."
+  },
+  {
+    "id": "tjx_violeta_boarding_3_16",
+    "name": "Parada Colima",
+    "source_stop_id": "Violeta/folder[3]/Placemark[16]",
+    "lon": -117.029368,
+    "lat": 32.522948,
+    "location_type": "source_reported_boarding_location",
+    "location_precision": "exact_source_point; agency verification and street-side boarding conditions unknown",
+    "source_ids": [
+      "tjx_src_violeta_map",
+      "tjx_src_violeta_sharing"
+    ],
+    "wheelchair_accessibility": "unknown",
+    "notes": "Community author labels this as an official Violeta stop; it is not independently agency-verified. Source folder does not assign every point to an individual route or direction, so membership/order is not invented. Opposite sides with the same name remain separate. Confirm current boarding with operator."
+  },
+  {
+    "id": "tjx_violeta_boarding_3_17",
+    "name": "Parada Guanajuato",
+    "source_stop_id": "Violeta/folder[3]/Placemark[17]",
+    "lon": -117.026132,
+    "lat": 32.5225,
+    "location_type": "source_reported_boarding_location",
+    "location_precision": "exact_source_point; agency verification and street-side boarding conditions unknown",
+    "source_ids": [
+      "tjx_src_violeta_map",
+      "tjx_src_violeta_sharing"
+    ],
+    "wheelchair_accessibility": "unknown",
+    "notes": "Community author labels this as an official Violeta stop; it is not independently agency-verified. Source folder does not assign every point to an individual route or direction, so membership/order is not invented. Opposite sides with the same name remain separate. Confirm current boarding with operator."
+  },
+  {
+    "id": "tjx_violeta_boarding_3_18",
+    "name": "Parada Los Arboles",
+    "source_stop_id": "Violeta/folder[3]/Placemark[18]",
+    "lon": -116.960929,
+    "lat": 32.495348,
+    "location_type": "source_reported_boarding_location",
+    "location_precision": "exact_source_point; agency verification and street-side boarding conditions unknown",
+    "source_ids": [
+      "tjx_src_violeta_map",
+      "tjx_src_violeta_sharing"
+    ],
+    "wheelchair_accessibility": "unknown",
+    "notes": "Community author labels this as an official Violeta stop; it is not independently agency-verified. Source folder does not assign every point to an individual route or direction, so membership/order is not invented. Opposite sides with the same name remain separate. Confirm current boarding with operator."
+  },
+  {
+    "id": "tjx_violeta_boarding_3_19",
+    "name": "Parada Presa Morelos",
+    "source_stop_id": "Violeta/folder[3]/Placemark[19]",
+    "lon": -116.910782,
+    "lat": 32.452138,
+    "location_type": "source_reported_boarding_location",
+    "location_precision": "exact_source_point; agency verification and street-side boarding conditions unknown",
+    "source_ids": [
+      "tjx_src_violeta_map",
+      "tjx_src_violeta_sharing"
+    ],
+    "wheelchair_accessibility": "unknown",
+    "notes": "Community author labels this as an official Violeta stop; it is not independently agency-verified. Source folder does not assign every point to an individual route or direction, so membership/order is not invented. Opposite sides with the same name remain separate. Confirm current boarding with operator."
+  },
+  {
+    "id": "tjx_violeta_boarding_3_20",
+    "name": "Parada Simón Bolivar",
+    "source_stop_id": "Violeta/folder[3]/Placemark[20]",
+    "lon": -116.925803,
+    "lat": 32.460955,
+    "location_type": "source_reported_boarding_location",
+    "location_precision": "exact_source_point; agency verification and street-side boarding conditions unknown",
+    "source_ids": [
+      "tjx_src_violeta_map",
+      "tjx_src_violeta_sharing"
+    ],
+    "wheelchair_accessibility": "unknown",
+    "notes": "Community author labels this as an official Violeta stop; it is not independently agency-verified. Source folder does not assign every point to an individual route or direction, so membership/order is not invented. Opposite sides with the same name remain separate. Confirm current boarding with operator."
+  },
+  {
+    "id": "tjx_violeta_boarding_3_21",
+    "name": "Parada De las Presas",
+    "source_stop_id": "Violeta/folder[3]/Placemark[21]",
+    "lon": -116.920031,
+    "lat": 32.455473,
+    "location_type": "source_reported_boarding_location",
+    "location_precision": "exact_source_point; agency verification and street-side boarding conditions unknown",
+    "source_ids": [
+      "tjx_src_violeta_map",
+      "tjx_src_violeta_sharing"
+    ],
+    "wheelchair_accessibility": "unknown",
+    "notes": "Community author labels this as an official Violeta stop; it is not independently agency-verified. Source folder does not assign every point to an individual route or direction, so membership/order is not invented. Opposite sides with the same name remain separate. Confirm current boarding with operator."
+  },
+  {
+    "id": "tjx_violeta_boarding_3_22",
+    "name": "Parada Rincon",
+    "source_stop_id": "Violeta/folder[3]/Placemark[22]",
+    "lon": -116.914046,
+    "lat": 32.455032,
+    "location_type": "source_reported_boarding_location",
+    "location_precision": "exact_source_point; agency verification and street-side boarding conditions unknown",
+    "source_ids": [
+      "tjx_src_violeta_map",
+      "tjx_src_violeta_sharing"
+    ],
+    "wheelchair_accessibility": "unknown",
+    "notes": "Community author labels this as an official Violeta stop; it is not independently agency-verified. Source folder does not assign every point to an individual route or direction, so membership/order is not invented. Opposite sides with the same name remain separate. Confirm current boarding with operator."
+  },
+  {
+    "id": "tjx_violeta_boarding_3_23",
+    "name": "Parada Torre Aguacaliente",
+    "source_stop_id": "Violeta/folder[3]/Placemark[23]",
+    "lon": -117.032718,
+    "lat": 32.522848,
+    "location_type": "source_reported_boarding_location",
+    "location_precision": "exact_source_point; agency verification and street-side boarding conditions unknown",
+    "source_ids": [
+      "tjx_src_violeta_map",
+      "tjx_src_violeta_sharing"
+    ],
+    "wheelchair_accessibility": "unknown",
+    "notes": "Community author labels this as an official Violeta stop; it is not independently agency-verified. Source folder does not assign every point to an individual route or direction, so membership/order is not invented. Opposite sides with the same name remain separate. Confirm current boarding with operator."
+  },
+  {
+    "id": "tjx_violeta_boarding_3_24",
+    "name": "Parada Ninos Heroes",
+    "source_stop_id": "Violeta/folder[3]/Placemark[24]",
+    "lon": -116.909192,
+    "lat": 32.450234,
+    "location_type": "source_reported_boarding_location",
+    "location_precision": "exact_source_point; agency verification and street-side boarding conditions unknown",
+    "source_ids": [
+      "tjx_src_violeta_map",
+      "tjx_src_violeta_sharing"
+    ],
+    "wheelchair_accessibility": "unknown",
+    "notes": "Community author labels this as an official Violeta stop; it is not independently agency-verified. Source folder does not assign every point to an individual route or direction, so membership/order is not invented. Opposite sides with the same name remain separate. Confirm current boarding with operator."
+  },
+  {
+    "id": "tjx_violeta_boarding_3_25",
+    "name": "Parada Puente Negro",
+    "source_stop_id": "Violeta/folder[3]/Placemark[25]",
+    "lon": -116.933947,
+    "lat": 32.472089,
+    "location_type": "source_reported_boarding_location",
+    "location_precision": "exact_source_point; agency verification and street-side boarding conditions unknown",
+    "source_ids": [
+      "tjx_src_violeta_map",
+      "tjx_src_violeta_sharing"
+    ],
+    "wheelchair_accessibility": "unknown",
+    "notes": "Community author labels this as an official Violeta stop; it is not independently agency-verified. Source folder does not assign every point to an individual route or direction, so membership/order is not invented. Opposite sides with the same name remain separate. Confirm current boarding with operator."
+  },
+  {
+    "id": "tjx_violeta_boarding_3_26",
+    "name": "Parada Siglo XXI",
+    "source_stop_id": "Violeta/folder[3]/Placemark[26]",
+    "lon": -116.944821,
+    "lat": 32.485709,
+    "location_type": "source_reported_boarding_location",
+    "location_precision": "exact_source_point; agency verification and street-side boarding conditions unknown",
+    "source_ids": [
+      "tjx_src_violeta_map",
+      "tjx_src_violeta_sharing"
+    ],
+    "wheelchair_accessibility": "unknown",
+    "notes": "Community author labels this as an official Violeta stop; it is not independently agency-verified. Source folder does not assign every point to an individual route or direction, so membership/order is not invented. Opposite sides with the same name remain separate. Confirm current boarding with operator."
+  },
+  {
+    "id": "tjx_violeta_boarding_3_27",
+    "name": "Parada Telefonica",
+    "source_stop_id": "Violeta/folder[3]/Placemark[27]",
+    "lon": -117.027679,
+    "lat": 32.522763,
+    "location_type": "source_reported_boarding_location",
+    "location_precision": "exact_source_point; agency verification and street-side boarding conditions unknown",
+    "source_ids": [
+      "tjx_src_violeta_map",
+      "tjx_src_violeta_sharing"
+    ],
+    "wheelchair_accessibility": "unknown",
+    "notes": "Community author labels this as an official Violeta stop; it is not independently agency-verified. Source folder does not assign every point to an individual route or direction, so membership/order is not invented. Opposite sides with the same name remain separate. Confirm current boarding with operator."
+  },
+  {
+    "id": "tjx_violeta_boarding_3_28",
+    "name": "Parada Plaza Villafloresta",
+    "source_stop_id": "Violeta/folder[3]/Placemark[28]",
+    "lon": -116.936818,
+    "lat": 32.478964,
+    "location_type": "source_reported_boarding_location",
+    "location_precision": "exact_source_point; agency verification and street-side boarding conditions unknown",
+    "source_ids": [
+      "tjx_src_violeta_map",
+      "tjx_src_violeta_sharing"
+    ],
+    "wheelchair_accessibility": "unknown",
+    "notes": "Community author labels this as an official Violeta stop; it is not independently agency-verified. Source folder does not assign every point to an individual route or direction, so membership/order is not invented. Opposite sides with the same name remain separate. Confirm current boarding with operator."
+  },
+  {
+    "id": "tjx_violeta_boarding_3_29",
+    "name": "Parada Ermita",
+    "source_stop_id": "Violeta/folder[3]/Placemark[29]",
+    "lon": -116.975714,
+    "lat": 32.504138,
+    "location_type": "source_reported_boarding_location",
+    "location_precision": "exact_source_point; agency verification and street-side boarding conditions unknown",
+    "source_ids": [
+      "tjx_src_violeta_map",
+      "tjx_src_violeta_sharing"
+    ],
+    "wheelchair_accessibility": "unknown",
+    "notes": "Community author labels this as an official Violeta stop; it is not independently agency-verified. Source folder does not assign every point to an individual route or direction, so membership/order is not invented. Opposite sides with the same name remain separate. Confirm current boarding with operator."
+  },
+  {
+    "id": "tjx_violeta_boarding_3_30",
+    "name": "Parada Walmart Diaz Ordaz",
+    "source_stop_id": "Violeta/folder[3]/Placemark[30]",
+    "lon": -116.946656,
+    "lat": 32.48665,
+    "location_type": "source_reported_boarding_location",
+    "location_precision": "exact_source_point; agency verification and street-side boarding conditions unknown",
+    "source_ids": [
+      "tjx_src_violeta_map",
+      "tjx_src_violeta_sharing"
+    ],
+    "wheelchair_accessibility": "unknown",
+    "notes": "Community author labels this as an official Violeta stop; it is not independently agency-verified. Source folder does not assign every point to an individual route or direction, so membership/order is not invented. Opposite sides with the same name remain separate. Confirm current boarding with operator."
+  },
+  {
+    "id": "tjx_violeta_boarding_3_31",
+    "name": "Parada Clínica 27",
+    "source_stop_id": "Violeta/folder[3]/Placemark[31]",
+    "lon": -116.940204,
+    "lat": 32.484389,
+    "location_type": "source_reported_boarding_location",
+    "location_precision": "exact_source_point; agency verification and street-side boarding conditions unknown",
+    "source_ids": [
+      "tjx_src_violeta_map",
+      "tjx_src_violeta_sharing"
+    ],
+    "wheelchair_accessibility": "unknown",
+    "notes": "Community author labels this as an official Violeta stop; it is not independently agency-verified. Source folder does not assign every point to an individual route or direction, so membership/order is not invented. Opposite sides with the same name remain separate. Confirm current boarding with operator."
+  },
+  {
+    "id": "tjx_violeta_boarding_3_32",
+    "name": "Parada Clinica 27",
+    "source_stop_id": "Violeta/folder[3]/Placemark[32]",
+    "lon": -116.940679,
+    "lat": 32.484296,
+    "location_type": "source_reported_boarding_location",
+    "location_precision": "exact_source_point; agency verification and street-side boarding conditions unknown",
+    "source_ids": [
+      "tjx_src_violeta_map",
+      "tjx_src_violeta_sharing"
+    ],
+    "wheelchair_accessibility": "unknown",
+    "notes": "Community author labels this as an official Violeta stop; it is not independently agency-verified. Source folder does not assign every point to an individual route or direction, so membership/order is not invented. Opposite sides with the same name remain separate. Confirm current boarding with operator."
+  },
+  {
+    "id": "tjx_violeta_boarding_3_33",
+    "name": "Parada Landmark",
+    "source_stop_id": "Violeta/folder[3]/Placemark[33]",
+    "lon": -117.014268,
+    "lat": 32.517022,
+    "location_type": "source_reported_boarding_location",
+    "location_precision": "exact_source_point; agency verification and street-side boarding conditions unknown",
+    "source_ids": [
+      "tjx_src_violeta_map",
+      "tjx_src_violeta_sharing"
+    ],
+    "wheelchair_accessibility": "unknown",
+    "notes": "Community author labels this as an official Violeta stop; it is not independently agency-verified. Source folder does not assign every point to an individual route or direction, so membership/order is not invented. Opposite sides with the same name remain separate. Confirm current boarding with operator."
+  },
+  {
+    "id": "tjx_violeta_boarding_3_34",
+    "name": "Parada Landmark",
+    "source_stop_id": "Violeta/folder[3]/Placemark[34]",
+    "lon": -117.014019,
+    "lat": 32.51729,
+    "location_type": "source_reported_boarding_location",
+    "location_precision": "exact_source_point; agency verification and street-side boarding conditions unknown",
+    "source_ids": [
+      "tjx_src_violeta_map",
+      "tjx_src_violeta_sharing"
+    ],
+    "wheelchair_accessibility": "unknown",
+    "notes": "Community author labels this as an official Violeta stop; it is not independently agency-verified. Source folder does not assign every point to an individual route or direction, so membership/order is not invented. Opposite sides with the same name remain separate. Confirm current boarding with operator."
+  },
+  {
+    "id": "tjx_violeta_boarding_3_35",
+    "name": "Parada Mercado de Todos",
+    "source_stop_id": "Violeta/folder[3]/Placemark[35]",
+    "lon": -116.97917,
+    "lat": 32.506169,
+    "location_type": "source_reported_boarding_location",
+    "location_precision": "exact_source_point; agency verification and street-side boarding conditions unknown",
+    "source_ids": [
+      "tjx_src_violeta_map",
+      "tjx_src_violeta_sharing"
+    ],
+    "wheelchair_accessibility": "unknown",
+    "notes": "Community author labels this as an official Violeta stop; it is not independently agency-verified. Source folder does not assign every point to an individual route or direction, so membership/order is not invented. Opposite sides with the same name remain separate. Confirm current boarding with operator."
+  },
+  {
+    "id": "tjx_violeta_boarding_3_36",
+    "name": "Parada Mercado de Todos",
+    "source_stop_id": "Violeta/folder[3]/Placemark[36]",
+    "lon": -116.978838,
+    "lat": 32.506301,
+    "location_type": "source_reported_boarding_location",
+    "location_precision": "exact_source_point; agency verification and street-side boarding conditions unknown",
+    "source_ids": [
+      "tjx_src_violeta_map",
+      "tjx_src_violeta_sharing"
+    ],
+    "wheelchair_accessibility": "unknown",
+    "notes": "Community author labels this as an official Violeta stop; it is not independently agency-verified. Source folder does not assign every point to an individual route or direction, so membership/order is not invented. Opposite sides with the same name remain separate. Confirm current boarding with operator."
+  },
+  {
+    "id": "tjx_violeta_boarding_3_37",
+    "name": "Parada Guadalajara / Plaza Las Brisas",
+    "source_stop_id": "Violeta/folder[3]/Placemark[37]",
+    "lon": -116.959489,
+    "lat": 32.494577,
+    "location_type": "source_reported_boarding_location",
+    "location_precision": "exact_source_point; agency verification and street-side boarding conditions unknown",
+    "source_ids": [
+      "tjx_src_violeta_map",
+      "tjx_src_violeta_sharing"
+    ],
+    "wheelchair_accessibility": "unknown",
+    "notes": "Community author labels this as an official Violeta stop; it is not independently agency-verified. Source folder does not assign every point to an individual route or direction, so membership/order is not invented. Opposite sides with the same name remain separate. Confirm current boarding with operator."
+  },
+  {
+    "id": "tjx_violeta_boarding_3_38",
+    "name": "Parada Guadalajara / Plaza Las Brisas",
+    "source_stop_id": "Violeta/folder[3]/Placemark[38]",
+    "lon": -116.95891,
+    "lat": 32.494535,
+    "location_type": "source_reported_boarding_location",
+    "location_precision": "exact_source_point; agency verification and street-side boarding conditions unknown",
+    "source_ids": [
+      "tjx_src_violeta_map",
+      "tjx_src_violeta_sharing"
+    ],
+    "wheelchair_accessibility": "unknown",
+    "notes": "Community author labels this as an official Violeta stop; it is not independently agency-verified. Source folder does not assign every point to an individual route or direction, so membership/order is not invented. Opposite sides with the same name remain separate. Confirm current boarding with operator."
+  },
+  {
+    "id": "tjx_violeta_boarding_3_39",
+    "name": "Parada Campestre",
+    "source_stop_id": "Violeta/folder[3]/Placemark[39]",
+    "lon": -117.001722,
+    "lat": 32.51226,
+    "location_type": "source_reported_boarding_location",
+    "location_precision": "exact_source_point; agency verification and street-side boarding conditions unknown",
+    "source_ids": [
+      "tjx_src_violeta_map",
+      "tjx_src_violeta_sharing"
+    ],
+    "wheelchair_accessibility": "unknown",
+    "notes": "Community author labels this as an official Violeta stop; it is not independently agency-verified. Source folder does not assign every point to an individual route or direction, so membership/order is not invented. Opposite sides with the same name remain separate. Confirm current boarding with operator."
+  },
+  {
+    "id": "tjx_violeta_boarding_3_40",
+    "name": "Parada Campestre",
+    "source_stop_id": "Violeta/folder[3]/Placemark[40]",
+    "lon": -117.001805,
+    "lat": 32.511954,
+    "location_type": "source_reported_boarding_location",
+    "location_precision": "exact_source_point; agency verification and street-side boarding conditions unknown",
+    "source_ids": [
+      "tjx_src_violeta_map",
+      "tjx_src_violeta_sharing"
+    ],
+    "wheelchair_accessibility": "unknown",
+    "notes": "Community author labels this as an official Violeta stop; it is not independently agency-verified. Source folder does not assign every point to an individual route or direction, so membership/order is not invented. Opposite sides with the same name remain separate. Confirm current boarding with operator."
+  },
+  {
+    "id": "tjx_violeta_boarding_3_41",
+    "name": "Parada Clinica 7",
+    "source_stop_id": "Violeta/folder[3]/Placemark[41]",
+    "lon": -117.009364,
+    "lat": 32.515325,
+    "location_type": "source_reported_boarding_location",
+    "location_precision": "exact_source_point; agency verification and street-side boarding conditions unknown",
+    "source_ids": [
+      "tjx_src_violeta_map",
+      "tjx_src_violeta_sharing"
+    ],
+    "wheelchair_accessibility": "unknown",
+    "notes": "Community author labels this as an official Violeta stop; it is not independently agency-verified. Source folder does not assign every point to an individual route or direction, so membership/order is not invented. Opposite sides with the same name remain separate. Confirm current boarding with operator."
+  },
+  {
+    "id": "tjx_violeta_boarding_3_42",
+    "name": "Parada Clinica 7",
+    "source_stop_id": "Violeta/folder[3]/Placemark[42]",
+    "lon": -117.010606,
+    "lat": 32.514084,
+    "location_type": "source_reported_boarding_location",
+    "location_precision": "exact_source_point; agency verification and street-side boarding conditions unknown",
+    "source_ids": [
+      "tjx_src_violeta_map",
+      "tjx_src_violeta_sharing"
+    ],
+    "wheelchair_accessibility": "unknown",
+    "notes": "Community author labels this as an official Violeta stop; it is not independently agency-verified. Source folder does not assign every point to an individual route or direction, so membership/order is not invented. Opposite sides with the same name remain separate. Confirm current boarding with operator."
+  },
+  {
+    "id": "tjx_violeta_boarding_3_43",
+    "name": "Parada Smart & Final Aguacaliente",
+    "source_stop_id": "Violeta/folder[3]/Placemark[43]",
+    "lon": -117.006313,
+    "lat": 32.514072,
+    "location_type": "source_reported_boarding_location",
+    "location_precision": "exact_source_point; agency verification and street-side boarding conditions unknown",
+    "source_ids": [
+      "tjx_src_violeta_map",
+      "tjx_src_violeta_sharing"
+    ],
+    "wheelchair_accessibility": "unknown",
+    "notes": "Community author labels this as an official Violeta stop; it is not independently agency-verified. Source folder does not assign every point to an individual route or direction, so membership/order is not invented. Opposite sides with the same name remain separate. Confirm current boarding with operator."
+  },
+  {
+    "id": "tjx_violeta_boarding_3_44",
+    "name": "Parada Galerias",
+    "source_stop_id": "Violeta/folder[3]/Placemark[44]",
+    "lon": -116.993206,
+    "lat": 32.509263,
+    "location_type": "source_reported_boarding_location",
+    "location_precision": "exact_source_point; agency verification and street-side boarding conditions unknown",
+    "source_ids": [
+      "tjx_src_violeta_map",
+      "tjx_src_violeta_sharing"
+    ],
+    "wheelchair_accessibility": "unknown",
+    "notes": "Community author labels this as an official Violeta stop; it is not independently agency-verified. Source folder does not assign every point to an individual route or direction, so membership/order is not invented. Opposite sides with the same name remain separate. Confirm current boarding with operator."
+  },
+  {
+    "id": "tjx_violeta_boarding_3_45",
+    "name": "Parada Galerias",
+    "source_stop_id": "Violeta/folder[3]/Placemark[45]",
+    "lon": -116.992683,
+    "lat": 32.509399,
+    "location_type": "source_reported_boarding_location",
+    "location_precision": "exact_source_point; agency verification and street-side boarding conditions unknown",
+    "source_ids": [
+      "tjx_src_violeta_map",
+      "tjx_src_violeta_sharing"
+    ],
+    "wheelchair_accessibility": "unknown",
+    "notes": "Community author labels this as an official Violeta stop; it is not independently agency-verified. Source folder does not assign every point to an individual route or direction, so membership/order is not invented. Opposite sides with the same name remain separate. Confirm current boarding with operator."
+  },
+  {
+    "id": "tjx_violeta_boarding_3_46",
+    "name": "Parada Auditorio",
+    "source_stop_id": "Violeta/folder[3]/Placemark[46]",
+    "lon": -116.989533,
+    "lat": 32.508862,
+    "location_type": "source_reported_boarding_location",
+    "location_precision": "exact_source_point; agency verification and street-side boarding conditions unknown",
+    "source_ids": [
+      "tjx_src_violeta_map",
+      "tjx_src_violeta_sharing"
+    ],
+    "wheelchair_accessibility": "unknown",
+    "notes": "Community author labels this as an official Violeta stop; it is not independently agency-verified. Source folder does not assign every point to an individual route or direction, so membership/order is not invented. Opposite sides with the same name remain separate. Confirm current boarding with operator."
+  },
+  {
+    "id": "tjx_violeta_boarding_3_47",
+    "name": "Parada Las Palmas",
+    "source_stop_id": "Violeta/folder[3]/Placemark[47]",
+    "lon": -116.984226,
+    "lat": 32.508602,
+    "location_type": "source_reported_boarding_location",
+    "location_precision": "exact_source_point; agency verification and street-side boarding conditions unknown",
+    "source_ids": [
+      "tjx_src_violeta_map",
+      "tjx_src_violeta_sharing"
+    ],
+    "wheelchair_accessibility": "unknown",
+    "notes": "Community author labels this as an official Violeta stop; it is not independently agency-verified. Source folder does not assign every point to an individual route or direction, so membership/order is not invented. Opposite sides with the same name remain separate. Confirm current boarding with operator."
+  },
+  {
+    "id": "tjx_violeta_boarding_3_48",
+    "name": "Parada 5 y 10 Norte",
+    "source_stop_id": "Violeta/folder[3]/Placemark[48]",
+    "lon": -116.969571,
+    "lat": 32.500476,
+    "location_type": "source_reported_boarding_location",
+    "location_precision": "exact_source_point; agency verification and street-side boarding conditions unknown",
+    "source_ids": [
+      "tjx_src_violeta_map",
+      "tjx_src_violeta_sharing"
+    ],
+    "wheelchair_accessibility": "unknown",
+    "notes": "Community author labels this as an official Violeta stop; it is not independently agency-verified. Source folder does not assign every point to an individual route or direction, so membership/order is not invented. Opposite sides with the same name remain separate. Confirm current boarding with operator."
+  },
+  {
+    "id": "tjx_violeta_boarding_3_49",
+    "name": "Parada 5 y 10 Norte",
+    "source_stop_id": "Violeta/folder[3]/Placemark[49]",
+    "lon": -116.96937,
+    "lat": 32.500717,
+    "location_type": "source_reported_boarding_location",
+    "location_precision": "exact_source_point; agency verification and street-side boarding conditions unknown",
+    "source_ids": [
+      "tjx_src_violeta_map",
+      "tjx_src_violeta_sharing"
+    ],
+    "wheelchair_accessibility": "unknown",
+    "notes": "Community author labels this as an official Violeta stop; it is not independently agency-verified. Source folder does not assign every point to an individual route or direction, so membership/order is not invented. Opposite sides with the same name remain separate. Confirm current boarding with operator."
+  },
+  {
+    "id": "tjx_violeta_boarding_3_50",
+    "name": "Parada 5 y 10 Sur",
+    "source_stop_id": "Violeta/folder[3]/Placemark[50]",
+    "lon": -116.964036,
+    "lat": 32.497233,
+    "location_type": "source_reported_boarding_location",
+    "location_precision": "exact_source_point; agency verification and street-side boarding conditions unknown",
+    "source_ids": [
+      "tjx_src_violeta_map",
+      "tjx_src_violeta_sharing"
+    ],
+    "wheelchair_accessibility": "unknown",
+    "notes": "Community author labels this as an official Violeta stop; it is not independently agency-verified. Source folder does not assign every point to an individual route or direction, so membership/order is not invented. Opposite sides with the same name remain separate. Confirm current boarding with operator."
+  },
+  {
+    "id": "tjx_violeta_boarding_3_51",
+    "name": "Parada 5 y 10 Sur",
+    "source_stop_id": "Violeta/folder[3]/Placemark[51]",
+    "lon": -116.96385,
+    "lat": 32.497427,
+    "location_type": "source_reported_boarding_location",
+    "location_precision": "exact_source_point; agency verification and street-side boarding conditions unknown",
+    "source_ids": [
+      "tjx_src_violeta_map",
+      "tjx_src_violeta_sharing"
+    ],
+    "wheelchair_accessibility": "unknown",
+    "notes": "Community author labels this as an official Violeta stop; it is not independently agency-verified. Source folder does not assign every point to an individual route or direction, so membership/order is not invented. Opposite sides with the same name remain separate. Confirm current boarding with operator."
+  },
+  {
+    "id": "tjx_violeta_boarding_3_52",
+    "name": "Parada Calimax Aguacaliente",
+    "source_stop_id": "Violeta/folder[3]/Placemark[52]",
+    "lon": -117.022749,
+    "lat": 32.521041,
+    "location_type": "source_reported_boarding_location",
+    "location_precision": "exact_source_point; agency verification and street-side boarding conditions unknown",
+    "source_ids": [
+      "tjx_src_violeta_map",
+      "tjx_src_violeta_sharing"
+    ],
+    "wheelchair_accessibility": "unknown",
+    "notes": "Community author labels this as an official Violeta stop; it is not independently agency-verified. Source folder does not assign every point to an individual route or direction, so membership/order is not invented. Opposite sides with the same name remain separate. Confirm current boarding with operator."
+  },
+  {
+    "id": "tjx_violeta_boarding_3_53",
+    "name": "Parada Calimax Aguacaliente",
+    "source_stop_id": "Violeta/folder[3]/Placemark[53]",
+    "lon": -117.022907,
+    "lat": 32.521371,
+    "location_type": "source_reported_boarding_location",
+    "location_precision": "exact_source_point; agency verification and street-side boarding conditions unknown",
+    "source_ids": [
+      "tjx_src_violeta_map",
+      "tjx_src_violeta_sharing"
+    ],
+    "wheelchair_accessibility": "unknown",
+    "notes": "Community author labels this as an official Violeta stop; it is not independently agency-verified. Source folder does not assign every point to an individual route or direction, so membership/order is not invented. Opposite sides with the same name remain separate. Confirm current boarding with operator."
+  },
+  {
+    "id": "tjx_violeta_boarding_3_54",
+    "name": "Parada Restaurante Mykasa",
+    "source_stop_id": "Violeta/folder[3]/Placemark[54]",
+    "lon": -116.955803,
+    "lat": 32.492306,
+    "location_type": "source_reported_boarding_location",
+    "location_precision": "exact_source_point; agency verification and street-side boarding conditions unknown",
+    "source_ids": [
+      "tjx_src_violeta_map",
+      "tjx_src_violeta_sharing"
+    ],
+    "wheelchair_accessibility": "unknown",
+    "notes": "Community author labels this as an official Violeta stop; it is not independently agency-verified. Source folder does not assign every point to an individual route or direction, so membership/order is not invented. Opposite sides with the same name remain separate. Confirm current boarding with operator."
+  },
+  {
+    "id": "tjx_violeta_boarding_3_55",
+    "name": "Parada Restaurante Mykasa",
+    "source_stop_id": "Violeta/folder[3]/Placemark[55]",
+    "lon": -116.95554,
+    "lat": 32.492457,
+    "location_type": "source_reported_boarding_location",
+    "location_precision": "exact_source_point; agency verification and street-side boarding conditions unknown",
+    "source_ids": [
+      "tjx_src_violeta_map",
+      "tjx_src_violeta_sharing"
+    ],
+    "wheelchair_accessibility": "unknown",
+    "notes": "Community author labels this as an official Violeta stop; it is not independently agency-verified. Source folder does not assign every point to an individual route or direction, so membership/order is not invented. Opposite sides with the same name remain separate. Confirm current boarding with operator."
+  },
+  {
+    "id": "tjx_violeta_boarding_3_56",
+    "name": "Parada Puente Negro",
+    "source_stop_id": "Violeta/folder[3]/Placemark[56]",
+    "lon": -116.933828,
+    "lat": 32.472502,
+    "location_type": "source_reported_boarding_location",
+    "location_precision": "exact_source_point; agency verification and street-side boarding conditions unknown",
+    "source_ids": [
+      "tjx_src_violeta_map",
+      "tjx_src_violeta_sharing"
+    ],
+    "wheelchair_accessibility": "unknown",
+    "notes": "Community author labels this as an official Violeta stop; it is not independently agency-verified. Source folder does not assign every point to an individual route or direction, so membership/order is not invented. Opposite sides with the same name remain separate. Confirm current boarding with operator."
+  },
+  {
+    "id": "tjx_violeta_boarding_3_57",
+    "name": "Parada Soriana México Lindo",
+    "source_stop_id": "Violeta/folder[3]/Placemark[57]",
+    "lon": -116.933076,
+    "lat": 32.470234,
+    "location_type": "source_reported_boarding_location",
+    "location_precision": "exact_source_point; agency verification and street-side boarding conditions unknown",
+    "source_ids": [
+      "tjx_src_violeta_map",
+      "tjx_src_violeta_sharing"
+    ],
+    "wheelchair_accessibility": "unknown",
+    "notes": "Community author labels this as an official Violeta stop; it is not independently agency-verified. Source folder does not assign every point to an individual route or direction, so membership/order is not invented. Opposite sides with the same name remain separate. Confirm current boarding with operator."
+  },
+  {
+    "id": "tjx_violeta_boarding_3_58",
+    "name": "Parada Soriana México Lindo",
+    "source_stop_id": "Violeta/folder[3]/Placemark[58]",
+    "lon": -116.932773,
+    "lat": 32.470199,
+    "location_type": "source_reported_boarding_location",
+    "location_precision": "exact_source_point; agency verification and street-side boarding conditions unknown",
+    "source_ids": [
+      "tjx_src_violeta_map",
+      "tjx_src_violeta_sharing"
+    ],
+    "wheelchair_accessibility": "unknown",
+    "notes": "Community author labels this as an official Violeta stop; it is not independently agency-verified. Source folder does not assign every point to an individual route or direction, so membership/order is not invented. Opposite sides with the same name remain separate. Confirm current boarding with operator."
+  },
+  {
+    "id": "tjx_violeta_boarding_3_59",
+    "name": "Telvista",
+    "source_stop_id": "Violeta/folder[3]/Placemark[59]",
+    "lon": -117.009038,
+    "lat": 32.513427,
+    "location_type": "source_reported_boarding_location",
+    "location_precision": "exact_source_point; agency verification and street-side boarding conditions unknown",
+    "source_ids": [
+      "tjx_src_violeta_map",
+      "tjx_src_violeta_sharing"
+    ],
+    "wheelchair_accessibility": "unknown",
+    "notes": "Community author labels this as an official Violeta stop; it is not independently agency-verified. Source folder does not assign every point to an individual route or direction, so membership/order is not invented. Opposite sides with the same name remain separate. Confirm current boarding with operator."
+  },
+  {
+    "id": "tjx_violeta_boarding_3_60",
+    "name": "Parada Las Torres",
+    "source_stop_id": "Violeta/folder[3]/Placemark[60]",
+    "lon": -117.0064,
+    "lat": 32.512918,
+    "location_type": "source_reported_boarding_location",
+    "location_precision": "exact_source_point; agency verification and street-side boarding conditions unknown",
+    "source_ids": [
+      "tjx_src_violeta_map",
+      "tjx_src_violeta_sharing"
+    ],
+    "wheelchair_accessibility": "unknown",
+    "notes": "Community author labels this as an official Violeta stop; it is not independently agency-verified. Source folder does not assign every point to an individual route or direction, so membership/order is not invented. Opposite sides with the same name remain separate. Confirm current boarding with operator."
+  },
+  {
+    "id": "tjx_violeta_boarding_3_61",
+    "name": "Parada Del Fuerte",
+    "source_stop_id": "Violeta/folder[3]/Placemark[61]",
+    "lon": -116.977965,
+    "lat": 32.505406,
+    "location_type": "source_reported_boarding_location",
+    "location_precision": "exact_source_point; agency verification and street-side boarding conditions unknown",
+    "source_ids": [
+      "tjx_src_violeta_map",
+      "tjx_src_violeta_sharing"
+    ],
+    "wheelchair_accessibility": "unknown",
+    "notes": "Community author labels this as an official Violeta stop; it is not independently agency-verified. Source folder does not assign every point to an individual route or direction, so membership/order is not invented. Opposite sides with the same name remain separate. Confirm current boarding with operator."
+  },
+  {
+    "id": "tjx_violeta_boarding_3_62",
+    "name": "Parada Las Cascadas",
+    "source_stop_id": "Violeta/folder[3]/Placemark[62]",
+    "lon": -116.950323,
+    "lat": 32.488628,
+    "location_type": "source_reported_boarding_location",
+    "location_precision": "exact_source_point; agency verification and street-side boarding conditions unknown",
+    "source_ids": [
+      "tjx_src_violeta_map",
+      "tjx_src_violeta_sharing"
+    ],
+    "wheelchair_accessibility": "unknown",
+    "notes": "Community author labels this as an official Violeta stop; it is not independently agency-verified. Source folder does not assign every point to an individual route or direction, so membership/order is not invented. Opposite sides with the same name remain separate. Confirm current boarding with operator."
+  },
+  {
+    "id": "tjx_violeta_boarding_3_63",
+    "name": "Parada 32 Sur",
+    "source_stop_id": "Violeta/folder[3]/Placemark[63]",
+    "lon": -116.946144,
+    "lat": 32.485826,
+    "location_type": "source_reported_boarding_location",
+    "location_precision": "exact_source_point; agency verification and street-side boarding conditions unknown",
+    "source_ids": [
+      "tjx_src_violeta_map",
+      "tjx_src_violeta_sharing"
+    ],
+    "wheelchair_accessibility": "unknown",
+    "notes": "Community author labels this as an official Violeta stop; it is not independently agency-verified. Source folder does not assign every point to an individual route or direction, so membership/order is not invented. Opposite sides with the same name remain separate. Confirm current boarding with operator."
+  },
+  {
+    "id": "tjx_violeta_boarding_3_64",
+    "name": "Parada 33 Sur",
+    "source_stop_id": "Violeta/folder[3]/Placemark[64]",
+    "lon": -116.944554,
+    "lat": 32.485315,
+    "location_type": "source_reported_boarding_location",
+    "location_precision": "exact_source_point; agency verification and street-side boarding conditions unknown",
+    "source_ids": [
+      "tjx_src_violeta_map",
+      "tjx_src_violeta_sharing"
+    ],
+    "wheelchair_accessibility": "unknown",
+    "notes": "Community author labels this as an official Violeta stop; it is not independently agency-verified. Source folder does not assign every point to an individual route or direction, so membership/order is not invented. Opposite sides with the same name remain separate. Confirm current boarding with operator."
+  },
+  {
+    "id": "tjx_violeta_boarding_3_65",
+    "name": "Parada 38 Sur",
+    "source_stop_id": "Violeta/folder[3]/Placemark[65]",
+    "lon": -116.941506,
+    "lat": 32.484504,
+    "location_type": "source_reported_boarding_location",
+    "location_precision": "exact_source_point; agency verification and street-side boarding conditions unknown",
+    "source_ids": [
+      "tjx_src_violeta_map",
+      "tjx_src_violeta_sharing"
+    ],
+    "wheelchair_accessibility": "unknown",
+    "notes": "Community author labels this as an official Violeta stop; it is not independently agency-verified. Source folder does not assign every point to an individual route or direction, so membership/order is not invented. Opposite sides with the same name remain separate. Confirm current boarding with operator."
+  },
+  {
+    "id": "tjx_violeta_boarding_3_66",
+    "name": "Parada Las Fuentes",
+    "source_stop_id": "Violeta/folder[3]/Placemark[66]",
+    "lon": -116.937696,
+    "lat": 32.480232,
+    "location_type": "source_reported_boarding_location",
+    "location_precision": "exact_source_point; agency verification and street-side boarding conditions unknown",
+    "source_ids": [
+      "tjx_src_violeta_map",
+      "tjx_src_violeta_sharing"
+    ],
+    "wheelchair_accessibility": "unknown",
+    "notes": "Community author labels this as an official Violeta stop; it is not independently agency-verified. Source folder does not assign every point to an individual route or direction, so membership/order is not invented. Opposite sides with the same name remain separate. Confirm current boarding with operator."
+  },
+  {
+    "id": "tjx_violeta_boarding_3_67",
+    "name": "Parada Lomas Verdes",
+    "source_stop_id": "Violeta/folder[3]/Placemark[67]",
+    "lon": -116.935911,
+    "lat": 32.476279,
+    "location_type": "source_reported_boarding_location",
+    "location_precision": "exact_source_point; agency verification and street-side boarding conditions unknown",
+    "source_ids": [
+      "tjx_src_violeta_map",
+      "tjx_src_violeta_sharing"
+    ],
+    "wheelchair_accessibility": "unknown",
+    "notes": "Community author labels this as an official Violeta stop; it is not independently agency-verified. Source folder does not assign every point to an individual route or direction, so membership/order is not invented. Opposite sides with the same name remain separate. Confirm current boarding with operator."
+  },
+  {
+    "id": "tjx_violeta_boarding_3_68",
+    "name": "Parada Hipodromo",
+    "source_stop_id": "Violeta/folder[3]/Placemark[68]",
+    "lon": -116.995987,
+    "lat": 32.509782,
+    "location_type": "source_reported_boarding_location",
+    "location_precision": "exact_source_point; agency verification and street-side boarding conditions unknown",
+    "source_ids": [
+      "tjx_src_violeta_map",
+      "tjx_src_violeta_sharing"
+    ],
+    "wheelchair_accessibility": "unknown",
+    "notes": "Community author labels this as an official Violeta stop; it is not independently agency-verified. Source folder does not assign every point to an individual route or direction, so membership/order is not invented. Opposite sides with the same name remain separate. Confirm current boarding with operator."
+  },
+  {
+    "id": "tjx_violeta_boarding_3_69",
+    "name": "Parada Macroplaza Carl's JR",
+    "source_stop_id": "Violeta/folder[3]/Placemark[69]",
+    "lon": -116.9305381,
+    "lat": 32.4929774,
+    "location_type": "source_reported_boarding_location",
+    "location_precision": "exact_source_point; agency verification and street-side boarding conditions unknown",
+    "source_ids": [
+      "tjx_src_violeta_map",
+      "tjx_src_violeta_sharing"
+    ],
+    "wheelchair_accessibility": "unknown",
+    "notes": "Community author labels this as an official Violeta stop; it is not independently agency-verified. Source folder does not assign every point to an individual route or direction, so membership/order is not invented. Opposite sides with the same name remain separate. Confirm current boarding with operator."
+  }
+]

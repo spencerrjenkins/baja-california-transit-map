@@ -517,7 +517,7 @@
     "source_name": "Centro-5y10-Presa",
     "canonical_route_id": "tjx_r664_7_2",
     "new_family": true,
-    "additional_pattern_mapped": true,
+    "additional_pattern_mapped": false,
     "matching_shape_min_overlap_60m": 0,
     "matching_pattern_id": null
   },
@@ -760,7 +760,7 @@
     "source_name": "El Hongo R2: Tecate - El Hongo - La Rumorosa",
     "canonical_route_id": "tec_hongo_3",
     "new_family": false,
-    "additional_pattern_mapped": true,
+    "additional_pattern_mapped": false,
     "matching_shape_min_overlap_60m": 0.465,
     "matching_pattern_id": "tec_hongo_3_public_map_full_circuit"
   }

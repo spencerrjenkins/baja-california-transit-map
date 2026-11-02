@@ -1,0 +1,129 @@
+1|Pórticos–Centro–Línea
+2|Villa–Centro–Zona Río–20 de Noviembre–Otay Directo
+3|Flores Magón–Jardín–Centro–Línea Internacional
+4|Flores Magón–Michoacán–Herrera–Centro
+5|Lázaro Cárdenas–Centro
+6|Álamos–Central Camionera–Buena Vista–Línea–Centro–Playas de Tijuana–Correo
+7|Ramírez–Obrera–Periférico–Centro
+8|Villa del Prado I–Hacienda las Delicias I y II–Blvd. Corredor 2000–Otay–Aeropuerto–Centro–Miramar
+9|Altos–Infonavit–Centro–Línea–Libertad parte baja–Centro Urbano70-76
+10|Álamos–Central Camionera–Buena Vista–Línea–Centro–Playas de Tijuana–Línea(2)
+11|Cumbres–Vista Encantada–Centro
+12|Cumbres–Fracc. San Bernardo–Divina Providencia–Centro
+13|Nido–Rinconada2–Frontera
+14|Nido de las Águilas–Rinconada2–Aguilón–Insurgentes–10 de Mayo–Otay
+15|Milenio–Pedregal–Villa–Centro
+16|Milenio–Michoacán–Centro
+17|Milenio–Artesanal–Centro
+18|Hacienda Las Delicias1ra–Palma Real1ra–Ciudad Natura1ra–Refugio–Blvd.2000–Villa Fontana–Otay–Postal–Línea Internacional–Centro
+19|Línea–Centro–Franco–Sánchez Díaz–Pórticos de Santa Fe–Vista Bella–Quinta del Cedro
+20|Col. Francisco Villa–Centro–Línea–Hospital General–Blvd. Benítez–Alba Roja–Durango
+21|Centro–Cañón Johnson–Colonia Obrera1ra
+22|Centro–Aguaje de la Tuna–Panamericano–Tecolote–Lomas de San Martín–Ejido Lázaro Cárdenas
+23|Centro–Tejamen–Las Cruces
+24|Colonia Francisco Villa–Guerrero–Centro–Línea
+25|5y10–Díaz Ordaz–Cañón del Sainz–Urbi Villas del Prado1ra y2da–Industrial Otay–Ciudad Natura–Hacienda Las DeliciasIII–Valle Bonito
+26|La Gloria–El Tecolote–1ra Secc. del Mariano Matamoros
+27|Panamericano–5y10–Presidentes–Otay Zona Industrial
+28|Circuito Fraccionamiento Aguaje de la Tuna–Ejido Lázaro Cárdenas
+29|Blvd. Díaz Ordaz–Ejido Matamoros–5y10–Clínica27–Clínica1–Villas del Sol
+30|Clínica27–Clínica1–El Florido–Mariano Matamoros–Villas del Sol–Fracc. El LaurelI–Clínica18
+31|Antes Mercado Yee–México Lindo; ahora México Lindo–5y10
+32|Antes5y10–Col. Sánchez Taboada; ahora Ruta8,5y10–Valle Verde–Planicie
+33|Circuito5y10–Reacomodo–Niño Artillero–Sánchez Taboada
+34|Reforma–Clínica27–El Águila–Ejido Francisco Villa–Terrazas del Valle–La Morita
+35|5y10–CETYS–Patria Nueva–Loma Bonita–Otay Zona Industrial
+36|20 Noviembre–Olivos–Lomas–Palmas–Lanzadera Salvador Rosas Magallón–Villas de Baja California–Colinas de la Presa
+37|Antes5y10–Col. Azteca; ahora Ruta13 Mariano Matamoros–Buenos Aires–Gato Bronco–Otay Zona Industrial
+38|Blvd. Díaz Ordaz–Ermita Sur–Cañada Verde
+39|5y10–Emperadores
+40|Central de Autobuses–5y10
+41|Playas de Tijuana–Blvd. La Joya–Cumbres Flores Magón–Lanzadera Salvador Rosas Magallón–Murúa Chilpancingo–Otay Zona Industrial–Terán Terán–Ruta Independencia–Terrazas del Valle–Lomas del Valle–Girasoles–Colonia10 de Mayo–Insurgentes
+42|Brisas Lomas Conjunto Residencial–Clínica27–Clínica1IMSS–Ampliación Guaycura–Pórticos–Buenos Aires Norte
+43|Lanzaderas Salvador Rosas Magallón–Las Brisas–Zapata–Reforma–Calle34Sur–Díaz Ordaz
+44|Centro Habitacional Fidel Velázquez–Circuito Las Brisas–CETYS–Buenos Aires–Florido–Mariano
+45|5y10–Loma de Otay–Zona Industrial Otay–La MoritaII–Terrazas
+46|5y10–Ejido Francisco Villa–Terrazas del Valle–El Laurel–El Refugio–Blvd. Simón Bolívar–Blvd. Díaz Ordaz
+47|5y10–Capistrano
+48|5y10–Villa Fontana–Villa del Real–Ejido Matamoros–Altiplano–Ejido Francisco Villa–Blvd. Corredor2000–LaurelI–Clínica18
+49|Jardines del Guaycura–Ampliación Pípila5ta Sección
+50|5y10–Fraccionamiento El Lago–Ejido Matamoros–Planicie
+51|5y10–Colonia Azteca
+52|Villas de Baja California–Otay
+53|5y10–Jauja–Lomas de la Amistad–Infonavit Cachanillas
+54|Planicie–Buenos Aires–Otay
+55|Villa Fontana–Villa del Real–Blvd. Manuel J. Clouthier–Otay
+56|Giganta Las Brisas–Pípila
+57|5y10–El Florido–Mariano Matamoros
+58|Gigante5y10–Las Torres–Florido
+59|Terrazas del Valle–Ejido Francisco Villa–Blvd. M.J. Clouthier–Otay
+60|Lázaro Cárdenas–El Tecolote–Sánchez Taboada–Clínica27–Gato Bronco–Otay–Zona Industrial
+61|Ejido Matamoros–El Barretal–Clínica1del Seguro Social
+62|Residencial del Bosque–Villas del Sol–Clínica1–Federico Benítez
+63|Lanzadera Salvador Rosas Magallón–Blvd. Díaz Ordaz–Blvd. Casa Blanca–Blvd. Corredor2000–LaurelI–Ampliación Fracc. El Dorado–Terrazas del Valle–Margaritas–Parajes del Valle–Tijuana Progreso
+64|Lanzaderas Salvador Rosas Magallón–Florido3ra y4ta–La MoritaI yII–Ejido Maclovio Rojas
+65|Quinta del Cedro–Francisco Zarco–Pórticos de San Antonio–La Remosa–Colinas de Agua Caliente–5y10–Nueva Tijuana–Industrial Otay–Blvd. La Joya–Playas de Tijuana
+66|Cd. Natura1ra–Hacienda Las Delicias1ra,2da,3ra–Los Valles(Ke Casas)–Palma Real1ra–Villas del Prado1ra,2da–Villa del Álamo–Villas deBC–Lomas de la Presa–Jardines de la Presa–Colinas de la Presa–Federico Benítez–Clínica27–5y10
+67|Ampliación Ejido Lázaro Cárdenas–La Gloria–Lagunitas–Panamericano–Fracc. Barcelona–Pacífico–5y10–Otay–Valle de las Palmas–Villas del Campo
+68|El Triunfo–Grupo Pacífico–5y10
+69|Villa del Álamo–Hacienda Las Delicias1ra y2da–Hacienda Los Venados–Corredor2000–Otay
+70|Ruta1 Centro–Hidalgo–Obrera–Francisco Villa–Loma Blanca
+71|Ruta2 Anexa Cañón Yucatán
+72|Ruta3 Centro–Morelos–México
+73|Ruta4 Centro–Independencia
+74|Ruta5 Col. Obrera–Col. Guadalajara–Centro
+75|Ruta6 Loma Blanca–Gloria–Libertad
+76|Ruta7 Loma Blanca–Villa Residencial–Terrazas de San Ángel
+77|5y10–Guaycura
+78|5y10–Casas Beta parte alta
+79|5y10–Morita
+80|5y10–Otay Módulos
+81|5y10–Tecnológico
+82|Brisas–Sánchez Taboada
+83|Centro–Álamos
+84|Centro–Cañadas
+85|Centro–Casas Beta parte alta
+86|5y10–Casas Beta parte baja
+87|5y10–Casas Geo parte alta–Lomas del Refugio
+88|5y10–Casas Geo parte baja
+89|Centro–Pinos–Presa–Palma Real–Ciudad Natura–Otay
+90|Centro–Presidentes–El Pípila
+91|Centro–Villa Fontana
+92|Centro–Zapata–Reforma
+93|Centro–Otay Universidad
+94|Centro–Guaycura
+95|Centro–La Morita–Rojo Gómez
+96|Centro–Murúa–Fábricas de Otay
+97|Lomas de San Martín–Cuauhtémoc–Pacífico–5y10
+98|Granjas Familiares La Esperanza–El Rubí–5y10
+99|Obrera–5y10
+100|Lomas de San Martín–Villa Urrutia–3de Octubre–Ranchito3de Octubre–Clínica27
+101|Villa Fontana–Altiplano–Otay–Línea–Centro
+102|Centro–Benítez–Blvd. Manuel J. Clouthier–Blvd. Insurgentes–Parque Industrial El Florido–El Refugio–Palmillas–Laureles–El Gandul–Villa del Campo
+103|Centro–Zona Río–Vías Rápidas Oriente/Poniente–Blvd. Insurgentes–Parque Industrial El Florido–La Morita–Terrazas del Valle–Lomas del Valle–Villa del Campo–El Gandul
+104|Villa del Campo–Parajes del Valle–El Niño–Ejido Maclovio Rojas–La Morita–El Pípila–Lomas de Matamoros(Blvd. Cucapah)–Ruta Vicente Guerrero
+105|Plaza Mundo Divertido–Plaza Carrusel–Blvd. Casa Blanca–Villa Fontana–Villas del Sol–Ejido Matamoros–Altiplano
+106|Residencial del Bosque–De las Aguas–Blvd. Insurgentes–Carrusel–Lanzadera
+107|Laurel1ra–Paseos del Vergel–Real de San Francisco2da–Ejido Villa–Carrusel
+108|Valle de las Palmas–Fraccionamiento El Refugio
+109|Centro–Fraccionamiento El Refugio
+110|Fraccionamiento Villa del Campo1ra y2da–Carretera Libre Tijuana a Tecate
+111|Lázaro Cárdenas–Centro
+112|Flores Magón–Centro
+113|Osuna Millán–Centro
+114|Roberto Yahuaca–Centro
+115|Milenio–5y10–Mundo Divertido
+116|Playas de Tijuana–Centro
+117|Cañón del Pato–Centro
+118|Colinas del Sol–Centro
+119|Colinas del Sol–Brisas
+120|Colonia Ramírez–Brisas
+121|Granjas Familiares–Centro
+122|Valle Redondo–Estación Matalucos–5y10
+123|Ejido Lázaro Cárdenas–5y10
+124|Vista Bella–Centro
+125|5ta de Cedros–Centro
+126|Villas Tijuana2da Sección–Centro
+127|Xicoténcatl Leyva2–Centro
+128|Colonia El Triunfo–Centro
+129|Playas de Tijuana2da Sección–5y10–Mundo Divertido

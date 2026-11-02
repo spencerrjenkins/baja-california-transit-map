@@ -1,0 +1,12 @@
+{
+  "checked_at": "2026-11-02",
+  "errors": [],
+  "new_route_families": 51,
+  "new_patterns": 58,
+  "mapped_new_patterns": 54,
+  "recovered_existing_patterns": 12,
+  "refined_existing_stops": 613,
+  "exact_osm_vertices_checked": 5106,
+  "bundle_sha256": "89bd79094218bee697848a3b8f33108f84ff0c1b146ecac1d0d2b4b47212fcca",
+  "notes": "New urban2018 patterns remain historical/currentness-unresolved. WGS84 geometry, dates, IDs and exact road vertices checked; not operation or actual viewer test."
+}
