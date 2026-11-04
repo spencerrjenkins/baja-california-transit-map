@@ -1,0 +1,125 @@
+{
+  "status": "pass",
+  "review_date": "2026-11-03",
+  "source_retrieval_date": "2026-11-02",
+  "bundle_sha256": "b8971e833b3c6dc5a33f403e9ddeb7b44b4dc55bf47f7199347d98fb54e9907f",
+  "counts": {
+    "sources": 7,
+    "operators": 1,
+    "routes": 12,
+    "patterns": 16,
+    "stops": 60,
+    "pattern_stops": 86,
+    "schedules": 1,
+    "fares": 0,
+    "service_calendars": 0,
+    "gaps": 13,
+    "coverage": 2,
+    "reconciliation": 0
+  },
+  "update_counts": {
+    "routes": 2,
+    "sources": 1,
+    "gaps": 1
+  },
+  "checks": [
+    {
+      "check": "unique_new_ids_and_update_targets_sources",
+      "rows": 7,
+      "passed": true
+    },
+    {
+      "check": "unique_new_ids_and_update_targets_operators",
+      "rows": 1,
+      "passed": true
+    },
+    {
+      "check": "unique_new_ids_and_update_targets_routes",
+      "rows": 12,
+      "passed": true
+    },
+    {
+      "check": "unique_new_ids_and_update_targets_patterns",
+      "rows": 16,
+      "passed": true
+    },
+    {
+      "check": "unique_new_ids_and_update_targets_stops",
+      "rows": 60,
+      "passed": true
+    },
+    {
+      "check": "unique_new_ids_and_update_targets_pattern_stops",
+      "rows": 86,
+      "passed": true
+    },
+    {
+      "check": "unique_new_ids_and_update_targets_schedules",
+      "rows": 1,
+      "passed": true
+    },
+    {
+      "check": "unique_new_ids_and_update_targets_gaps",
+      "rows": 13,
+      "passed": true
+    },
+    {
+      "check": "unique_new_ids_and_update_targets_coverage",
+      "rows": 2,
+      "passed": true
+    },
+    {
+      "check": "all_foreign_keys_and_source_references",
+      "passed": true
+    },
+    {
+      "check": "exact_source_vectors",
+      "patterns": 2,
+      "vertices": 675,
+      "passed": true
+    },
+    {
+      "check": "finite_wgs84_geometries",
+      "patterns": [
+        {
+          "pattern_id": "cn_amarillos_tecate_1_public_map_circuit",
+          "geometry_class": "source_vector",
+          "vertices": 256,
+          "length_metres": 8048.046,
+          "maximum_edge_metres": 179.583
+        },
+        {
+          "pattern_id": "cn_amarillos_tecate_2_public_map_circuit",
+          "geometry_class": "source_vector",
+          "vertices": 419,
+          "length_metres": 15308.045,
+          "maximum_edge_metres": 187.604
+        },
+        {
+          "pattern_id": "cn_ruta13_tecate_digitized_source_map",
+          "geometry_class": "digitized",
+          "vertices": 55,
+          "length_metres": 24025.225,
+          "maximum_edge_metres": 1389.443
+        }
+      ],
+      "passed": true
+    },
+    {
+      "check": "pilot_frequency_is_historical_without_current_calendar",
+      "passed": true
+    },
+    {
+      "check": "inaccessible_images_have_no_invented_suburbaja_clock_rows",
+      "image_404_count": 9,
+      "passed": true
+    }
+  ],
+  "errors": [],
+  "limits": [
+    "No field observation or current independent operating certification.",
+    "Twelve operator-listed families is the website denominator, not an exhaustive operating-network denominator.",
+    "Two exact source circuits retain source out/return branches without inferred direction splitting.",
+    "Digitized corridor has separate reference-fit and held-out checks; conservative250m display allowance is not measured bus-path accuracy."
+  ]
+}

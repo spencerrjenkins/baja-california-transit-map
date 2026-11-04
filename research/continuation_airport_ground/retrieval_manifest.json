@@ -1,0 +1,186 @@
+{
+  "retrieved_at": "2026-11-03",
+  "cache_files": [
+    {
+      "path": "cache/gap_mxl_notice.html",
+      "sha256": "9e4ed5859dbf3df674bc367b00d81d861de3998e8e2640913190dcae25342bae",
+      "bytes": 34571
+    },
+    {
+      "path": "cache/mas_product_zona1.html",
+      "sha256": "363da901c96fd9843dfd90c969b2dae414bfcb8f67d0faeaaf0edfee7445a4d4",
+      "bytes": 77080
+    },
+    {
+      "path": "cache/mas_product_zona4.html",
+      "sha256": "0c8f7b42e17d047b57f9cfce383f3833cd1bec8aae879aedc1a223e57e9e60f6",
+      "bytes": 74486
+    },
+    {
+      "path": "cache/mas_products_mxl.html",
+      "sha256": "0079ab0ff7db3c81a36f5a10f0802593bf11b3484ef22d8b73012627ea8bcffa",
+      "bytes": 44139
+    },
+    {
+      "path": "cache/mas_zonas_mxl.html",
+      "sha256": "d66d580386a5d1381469fc6db4a1c35dee5cc702af91604592bdaa276ae32100",
+      "bytes": 45130
+    },
+    {
+      "path": "cache/mastaxis.html",
+      "sha256": "c61f38ad4bf60e0dae6014176de8bce0bfbda577e19c3c7ce450b4fb7a343631",
+      "bytes": 45993
+    },
+    {
+      "path": "cache/mexicali_gap_1.html",
+      "sha256": "c528c5b9a574eafc4f8f5111e0e52ab1f9981fcdee936b8b7965f24fb6d82913",
+      "bytes": 40366
+    },
+    {
+      "path": "cache/mexicali_gap_2.html",
+      "sha256": "51997936cfdd14ea2654f6fd13376332ad2eb542c0072f3362e230647f40e1b9",
+      "bytes": 38648
+    },
+    {
+      "path": "cache/mxl_taxis_notice.pdf",
+      "sha256": "66bc6fa17ff0b6181fa0138d0c2e7369669059a8d1d55b567a239989cc834bab",
+      "bytes": 319392
+    },
+    {
+      "path": "cache/tarifas-foraneos-taxigap.jpg",
+      "sha256": "b28176647047bfc149f0e3a4d99f9003a8213801a03412804ab98ddf641c6517",
+      "bytes": 130063
+    },
+    {
+      "path": "cache/tarifas-foraneos-taxigap.ocr.txt",
+      "sha256": "b045946d56aea79a729094cb669d3dc35270091d27f08c1327871617c8053cf8",
+      "bytes": 490
+    },
+    {
+      "path": "cache/tarifas-hoteles-taxigap.jpg",
+      "sha256": "30029854f6a48615c7965ae1cb41b4a50876fb99c152c6464dc7f232a448e352",
+      "bytes": 144401
+    },
+    {
+      "path": "cache/tarifas-hoteles-taxigap.ocr.txt",
+      "sha256": "10da6a00b671afaff9edba6b779265b1e7dc950149945515e83646d52ed33710",
+      "bytes": 1016
+    },
+    {
+      "path": "cache/taxigap.html",
+      "sha256": "0052d4d46f03baa697d0f8b88f8a981578d62675a67ea0623c9db47da0331709",
+      "bytes": 49644
+    },
+    {
+      "path": "cache/taxigap_tarifas.html",
+      "sha256": "d94c8a34962b60deedf0c2d01fcf16f626c08ed17326562b0d0dad5d8f69eb9e",
+      "bytes": 22725
+    },
+    {
+      "path": "cache/taxigap_tarifas_en.html",
+      "sha256": "1fa6005796bcb15cc1eee44c5291b8c63e4e10ff639d255fe3f186fd65e85394",
+      "bytes": 15583
+    },
+    {
+      "path": "cache/tijuana_gap_1.html",
+      "sha256": "d7fe3a8f1ea6d6cfe6fff0554ee374f8d6ec5ba3da110d0a56767bba81dd4f8d",
+      "bytes": 44925
+    },
+    {
+      "path": "cache/tijuana_gap_2.html",
+      "sha256": "27d499cd97fe592c9bfb3e8efa53a19b44d5b14a15f1270b2e31070ab41d3583",
+      "bytes": 44929
+    },
+    {
+      "path": "cache/tijuana_gap_3.html",
+      "sha256": "8d2cfc30ed866cda7a98bcfc2254b85078a7436441b0bed61d82d9247fc0a9f3",
+      "bytes": 41435
+    },
+    {
+      "path": "cache/ttataxi.html",
+      "sha256": "80a265bed528211aa708dcd58f7a95db36eeb7f873c6fe4ddab0b3a1dc0973a4",
+      "bytes": 226
+    },
+    {
+      "path": "cache/zona1-taxigap.jpg",
+      "sha256": "7de1074e6fed86bb93c8c69610845e32192ffc89a2a1c5fa796b6637d2507a6b",
+      "bytes": 112044
+    },
+    {
+      "path": "cache/zona1-taxigap.ocr.txt",
+      "sha256": "75f94301db88f98814d3a04f694c4130391281f542e98868615c62a326f5b9b8",
+      "bytes": 863
+    },
+    {
+      "path": "cache/zona2-taxigap.jpg",
+      "sha256": "5cc866c36aebcecd8453ae2378ad246192ed7b14fb6283625bfaf2261849ee26",
+      "bytes": 101126
+    },
+    {
+      "path": "cache/zona2-taxigap.ocr.txt",
+      "sha256": "845d062a3cea806cc8d00dcd50e18a8fe84fc4a52371ed19314c7f98caa53435",
+      "bytes": 785
+    },
+    {
+      "path": "cache/zona3-taxigap.jpg",
+      "sha256": "5c866ecd5c57dba9757f3e54f70516400540005b18354aad9822193302b96f2b",
+      "bytes": 172316
+    },
+    {
+      "path": "cache/zona3-taxigap.ocr.txt",
+      "sha256": "36e22d85deb54912f8a2b664d1cefbe126380d372126ca0c834ef367a49693b4",
+      "bytes": 1621
+    },
+    {
+      "path": "cache/zona4-taxigap.jpg",
+      "sha256": "d6a210e371c8e1fe79ac5b69291feeabe3aeb327e91c7d601fdac07ce842f09e",
+      "bytes": 143016
+    },
+    {
+      "path": "cache/zona4-taxigap.ocr.txt",
+      "sha256": "ec664263d9b87823046ff99b667359bcd2bbcc91d24443ca4a0096c3b80666b1",
+      "bytes": 928
+    },
+    {
+      "path": "cache/zona5-taxigap.jpg",
+      "sha256": "01d6f939024f36ac79c3894ce4a41a576d5209c9792270d5247dcc52ccb60440",
+      "bytes": 138803
+    },
+    {
+      "path": "cache/zona5-taxigap.ocr.txt",
+      "sha256": "999ba570fb1dfe624c0fa636c42d05c557e3fa08c59d736f98f33d86d6b39cac",
+      "bytes": 925
+    },
+    {
+      "path": "cache/zona6-taxigap.jpg",
+      "sha256": "123feb27a78894575ef53bb202c6c5b7cd766426e7bd98dd8fc0fdf42356511c",
+      "bytes": 114995
+    },
+    {
+      "path": "cache/zona6-taxigap.ocr.txt",
+      "sha256": "662075800cdd880112baa1880916d3c7fccb96feec83c20ebc1015169bfb3415",
+      "bytes": 353
+    },
+    {
+      "path": "cache/zona7-taxigap.jpg",
+      "sha256": "9400d27a44cd47bab990d46aaca394546312cd00180860aa44fa8404df5cf9e0",
+      "bytes": 79580
+    },
+    {
+      "path": "cache/zona7-taxigap.ocr.txt",
+      "sha256": "7902b7bbc00889da45603f1c1113bc8c1a0a45fb4352d72608ec98b3b3e76210",
+      "bytes": 240
+    },
+    {
+      "path": "cache/zona8-taxigap.jpg",
+      "sha256": "7a077f56a639558d398c06814e1f42c1ad79d489967b575175e44e88efcad6d9",
+      "bytes": 82970
+    },
+    {
+      "path": "cache/zona8-taxigap.ocr.txt",
+      "sha256": "61e9de871a8b844f35c45c17b01e6eb5863cd19f15e7db10f9c0f9228c0d23ea",
+      "bytes": 196
+    }
+  ],
+  "notes": "Raw source artwork, HTML and OCR are verification cache only; no bookings/messages/purchases/holds or date/vehicle selections performed. Direct TTA HTTP rejection is explicitly separate from successful web reading."
+}

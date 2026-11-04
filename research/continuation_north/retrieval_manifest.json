@@ -1,0 +1,128 @@
+[
+  {
+    "url": "https://losamarillos.com.mx/",
+    "retrieved_at": "2026-11-02",
+    "http_status_direct_request": 200,
+    "sha256": "3037d41daf18d09890517940a4e9a7542a11aec5cc68f9c65050a092c85846ec",
+    "bytes": 27156,
+    "cache_file": "amarillos.html",
+    "cache_redistributed": false
+  },
+  {
+    "url": "https://www.google.com/maps/d/kml?mid=1HL6QhM20tKWdkQfEItmzPK5XVgn7yB9Z&forcekml=1",
+    "retrieved_at": "2026-11-02",
+    "http_status_direct_request": 200,
+    "sha256": "c47b2ee3068a22fb0afdf9bbbc1c5f98713a96f1985e0dd206b90afb24373df8",
+    "bytes": 26909,
+    "cache_file": "amarillos.kml",
+    "cache_redistributed": false
+  },
+  {
+    "url": "https://losamarillos.com.mx/prepago/",
+    "retrieved_at": "2026-11-02",
+    "http_status_direct_request": 200,
+    "sha256": "29399e3154923c8c87794915ac377eb06283558a2b35876c3a9a688c8176a937",
+    "bytes": 20745,
+    "cache_file": "amarillos_prepago.html",
+    "cache_redistributed": false
+  },
+  {
+    "url": "https://elhongo.com.mx/",
+    "retrieved_at": "2026-11-02",
+    "http_status_direct_request": 200,
+    "sha256": "e3cdd40e50ca49d9f6629a2f440ad3bcca4058111341d892b8f059af8a48da50",
+    "bytes": 22053,
+    "cache_file": "hongo.html",
+    "cache_redistributed": false
+  },
+  {
+    "url": "https://valledelaspalmas.com/",
+    "retrieved_at": "2026-11-02",
+    "http_status_direct_request": 200,
+    "sha256": "4e5682d8dfaa037e1bc249f51025e68a1d5e2060b7ea1f6d579e46004f64d6d4",
+    "bytes": 23719,
+    "cache_file": "valle.html",
+    "cache_redistributed": false
+  },
+  {
+    "url": "https://www.google.com/maps/d/kml?mid=1eOorLSJ5o2GIiKXU_dHYqhAo7qld7P6R&forcekml=1",
+    "retrieved_at": "2026-11-02",
+    "http_status_direct_request": 200,
+    "sha256": "5eda62764bd98ea9d1b057473481e2de28e095cdc31d386c76127d3b3d790d12",
+    "bytes": 91578,
+    "cache_file": "hongo.kml",
+    "cache_redistributed": false
+  },
+  {
+    "url": "https://www.google.com/maps/d/kml?mid=1k7QjmGTZ3vVnYHHbd7KA52peEmCGXemO&forcekml=1",
+    "retrieved_at": "2026-11-02",
+    "http_status_direct_request": 200,
+    "sha256": "ceb5fced5d977d521910fd032927cfc553fb65a62dd20af1be3ee6f6da7ca779",
+    "bytes": 60200,
+    "cache_file": "valle.kml",
+    "cache_redistributed": false
+  },
+  {
+    "url": "https://ruta-13.com/",
+    "retrieved_at": "2026-11-02",
+    "http_status_direct_request": 200,
+    "sha256": "a4ba1826b96cca448ecd4505d10bf7dcf418afbd8032094e0d9b09637d5183bd",
+    "bytes": 44220,
+    "cache_file": "ruta13.html",
+    "cache_redistributed": false
+  },
+  {
+    "url": "https://ruta-13.com/corredortecate.svg",
+    "retrieved_at": "2026-11-02",
+    "http_status_direct_request": 200,
+    "sha256": "4a11f6154c6e5a226ae2f302d503ddf8724444b0ef96fd32efb7455ac5583228",
+    "bytes": 302503,
+    "cache_file": "corredortecate.svg",
+    "cache_redistributed": false
+  },
+  {
+    "url": "https://ruta-13.com/corredor13.svg",
+    "retrieved_at": "2026-11-02",
+    "http_status_direct_request": 200,
+    "sha256": "9c5b954fbad1518e7d82acc16a9fa8f985aaf890ff38599e2d2b43599a80f8a3",
+    "bytes": 894144,
+    "cache_file": "corredor13.svg",
+    "cache_redistributed": false
+  },
+  {
+    "url": "https://verazinforma.com/inicia-operaciones-nueva-ruta-de-transporte-publico-para-cerro-azul/",
+    "retrieved_at": "2026-11-02",
+    "http_status_direct_request": 200,
+    "sha256": "72bc751c6f4f6c143eedb1284c0cc5b67fc290c1cdee20cc2660d01feb28ada1",
+    "bytes": 121161,
+    "cache_file": "cerro_azul_launch_veraz.html",
+    "cache_redistributed": false
+  },
+  {
+    "url": "https://www.findglocal.com/MX/Tecate/104909154424112/Suburbaja",
+    "retrieved_at": "2026-11-02",
+    "http_status_direct_request": 200,
+    "sha256": "e7823e1cf4a8eab72473b8d5c1d4c559db9ada74ba857cc1bbe2861fd54c7727",
+    "bytes": 88723,
+    "cache_file": "suburbaja_recent.html",
+    "cache_redistributed": false
+  },
+  {
+    "url": "https://afntijuana.info/informacion_general/174030_suburbaja_suspende_ruta_de_cuota_tecate_tijuana_sigue_en_la_libre",
+    "retrieved_at": "2026-11-02",
+    "http_status_direct_request": 200,
+    "sha256": "efa7d66d6d75deaca614c95ce813d906c3fa1a63aa4c6870a01da9dd99c3b9b4",
+    "bytes": 29182,
+    "cache_file": "suburbaja_suspension.html",
+    "cache_redistributed": false
+  },
+  {
+    "url": "https://semanariopuntoyaparte.com/inicia-operaciones-nueva-ruta-de-transporte-para-cerro-azul/",
+    "retrieved_at": "2026-11-02",
+    "http_status_direct_request": 406,
+    "sha256": "80a265bed528211aa708dcd58f7a95db36eeb7f873c6fe4ddab0b3a1dc0973a4",
+    "bytes": 226,
+    "cache_file": "cerro_azul_launch.html",
+    "cache_redistributed": false
+  }
+]

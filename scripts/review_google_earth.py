@@ -5,7 +5,7 @@ This records camera/capture evidence, not automatic visual approval. Open the
 current delivered KMZ in Earth before running. Screenshots must be inspected.
 No accessibility-tree recursion, desktop capture, settings reset or My Places edit.
 """
-import argparse,hashlib,json,subprocess,sys,time
+import argparse,hashlib,json,subprocess,sys,time,tempfile
 from datetime import datetime
 from pathlib import Path
 from zoneinfo import ZoneInfo
@@ -16,17 +16,24 @@ def command(lines):
  if r.returncode:raise RuntimeError(r.stderr.strip())
  return r.stdout.strip()
 def main():
- p=argparse.ArgumentParser(description=__doc__);p.add_argument('--start',type=int,default=0);p.add_argument('--end',type=int,default=len(VIEWS));p.add_argument('--output',type=Path,default=ROOT/'research/expansion_core/viewer_audit');a=p.parse_args();a.output.mkdir(parents=True,exist_ok=True)
+ p=argparse.ArgumentParser(description=__doc__);p.add_argument('--start',type=int,default=0);p.add_argument('--end',type=int,default=len(VIEWS));p.add_argument('--output',type=Path,default=ROOT/'research/expansion_core/viewer_audit');p.add_argument('--loaded-kmz-sha256',help='Hash of the container actually loaded, if a rebuild only changed ZIP timestamps');p.add_argument('--camera-method',choices=['native','kml'],default='native',help='Camera-only KML documents are a fallback when native Apple Events fail');a=p.parse_args();a.output.mkdir(parents=True,exist_ok=True)
  logpath=a.output/'camera_log.json';log=json.loads(logpath.read_text()) if logpath.exists() else []
- artifact=ROOT/'output/Baja_California_Transporte_Publico.kmz';sha=hashlib.sha256(artifact.read_bytes()).hexdigest()
+ artifact=ROOT/'output/Baja_California_Transporte_Publico.kmz';sha=a.loaded_kmz_sha256 or hashlib.sha256(artifact.read_bytes()).hexdigest()
+ kml_sha=hashlib.sha256((ROOT/'output/Baja_California_Transporte_Publico.kml').read_bytes()).hexdigest()
+ cameras=Path(tempfile.mkdtemp(prefix='bc_earth_qa_camera_')) if a.camera_method=='kml' else None
  for i,(name,lat,lon,dist) in enumerate(VIEWS[a.start:a.end],a.start):
   now=datetime.now(ZoneInfo('America/Los_Angeles')).isoformat()
-  command(['tell application "/Applications/Google Earth Pro.app"',f'SetViewInfo {{latitude:{lat}, longitude:{lon}, distance:{dist}, tilt:0, azimuth:0}} speed 6','end tell'])
-  time.sleep(4)
-  camera=command(['tell application "/Applications/Google Earth Pro.app"','GetViewInfo','end tell'])
-  progress=command(['tell application "/Applications/Google Earth Pro.app"','GetStreamingProgress','end tell'])
+  if a.camera_method=='native':
+   command(['tell application "/Applications/Google Earth Pro.app"',f'SetViewInfo {{latitude:{lat}, longitude:{lon}, distance:{dist}, tilt:0, azimuth:0}} speed 6','end tell'])
+  else:
+   control=cameras/f'{i:02}_{name}.kml'
+   control.write_text(f'<?xml version="1.0" encoding="UTF-8"?><kml xmlns="http://www.opengis.net/kml/2.2"><Document><name>QA camera only · {i:02} {name}</name><LookAt><longitude>{lon}</longitude><latitude>{lat}</latitude><altitude>0</altitude><heading>0</heading><tilt>0</tilt><range>{dist}</range><altitudeMode>relativeToGround</altitudeMode></LookAt></Document></kml>',encoding='utf-8')
+   subprocess.run(['open','-a','Google Earth Pro',str(control)],check=True)
+  time.sleep(5)
+  camera=command(['tell application "/Applications/Google Earth Pro.app"','GetViewInfo','end tell']) if a.camera_method=='native' else None
+  progress=command(['tell application "/Applications/Google Earth Pro.app"','GetStreamingProgress','end tell']) if a.camera_method=='native' else None
   shot=a.output/(f'view_{i:02}_{name}.png')
   subprocess.run([sys.executable,str(ROOT/'scripts/capture_google_earth.py'),'--output',str(shot)],check=True,capture_output=True)
-  row=dict(view=name,ordinal=i,captured_at=now,artifact_sha256=sha,requested_camera=dict(latitude=lat,longitude=lon,distance=dist,tilt=0,azimuth=0),actual_camera=camera,streaming_progress=progress,screenshot=shot.name,visual_review='pending human/model inspection; capture alone is not approval')
+  row=dict(view=name,ordinal=i,captured_at=now,artifact_sha256=sha,artifact_kml_sha256=kml_sha,navigation_method=a.camera_method,requested_camera=dict(latitude=lat,longitude=lon,distance=dist,tilt=0,azimuth=0),actual_camera=camera,streaming_progress=progress,screenshot=shot.name,visual_review='pending human/model inspection; capture alone is not approval')
   log.append(row);logpath.write_text(json.dumps(log,ensure_ascii=False,indent=2));print(json.dumps(dict(view=name,actual_camera=camera,streaming_progress=progress,screenshot=shot.name)),flush=True)
 if __name__=='__main__':main()

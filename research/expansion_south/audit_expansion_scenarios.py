@@ -6,7 +6,7 @@ new source bundle arrives reselects real dated offers and exact matching fare
 segments. No itinerary router, inferred connections, purchases or holds.
 """
 import argparse,collections,copy,datetime,hashlib,json,pathlib,re,unicodedata
-D=pathlib.Path(__file__).resolve().parent;ROOT=D.parents[1]
+D=pathlib.Path(__file__).resolve().parent;ROOT=D.parents[2] if D.parent.name=='checkpoints' else D.parents[1]
 def normalized(v):return re.sub('[^a-z0-9]','',unicodedata.normalize('NFKD',str(v)).encode('ascii','ignore').decode().lower())
 def unique(xs):return list(dict.fromkeys(x for x in xs if x is not None))
 
@@ -16,7 +16,9 @@ def main():
  R={r['id']:r for r in data['routes']};P={p['id']:p for p in data['route_patterns']};S={s['id']:s for s in data['stops']};C={s['id']:s for s in data['service_calendars']};SRC={s['id']:s for s in data['sources']};SCH={s['id']:s for s in data['departures_or_frequency_bands']};FARE={s['id']:s for s in data['fares']};PS=collections.defaultdict(list)
  for ps in data['pattern_stops']:PS[ps['pattern_id']].append(ps)
  for pid in PS:PS[pid].sort(key=lambda p:p.get('stop_sequence',p.get('sequence',0)) or 0)
- baseline_path=ROOT/'research/through_services/PASSENGER_SCENARIOS.json';base=json.loads(baseline_path.read_text());baseline={s['id']:s for s in base['scenarios']};rows=[]
+ baseline_path=ROOT/'research/through_services/PASSENGER_SCENARIOS.json'
+ if not baseline_path.exists():baseline_path=ROOT/'research/checkpoints/through_services/PASSENGER_SCENARIOS.json'
+ base=json.loads(baseline_path.read_text());baseline={s['id']:s for s in base['scenarios']};rows=[]
  def source_refs(ids):return [dict(id=i,title=SRC[i].get('title',i),url=SRC[i].get('url'),retrieved_at=SRC[i].get('retrieved_at'),publication_date=SRC[i].get('publication_date')) for i in unique(ids) if i in SRC]
  def citymatch(stop_id,city):
   st=S.get(stop_id,{})
@@ -48,12 +50,16 @@ def main():
   out=[]
   for f in FARE.values():
    if f.get('amount') is None or not f.get('currency'):continue
-   if f.get('journey_id')!=s.get('journey_id') and f.get('schedule_id')!=s['id'] and f.get('id') not in [s['id']+'_adult_fare',s['id']+'_fare']:continue
+   # Missing journey IDs are not a match. A fare needs a positive source-offer
+   # identity before the dated segment checks below can establish applicability.
+   linked_journey=bool(s.get('journey_id')) and f.get('journey_id')==s['journey_id']
+   if not linked_journey and f.get('schedule_id')!=s['id'] and f.get('id') not in [s['id']+'_adult_fare',s['id']+'_fare']:continue
    if f.get('route_id')!=s.get('route_id'):continue
    if f.get('pattern_id') and f['pattern_id']!=s.get('pattern_id'):continue
    if f.get('origin_stop_id') and f['origin_stop_id']!=s.get('origin_stop_id'):continue
    if f.get('destination_stop_id') and f['destination_stop_id']!=s.get('destination_stop_id'):continue
    if f.get('service_date') and f['service_date']!=s.get('service_date',s.get('date')):continue
+   if f.get('departure_time') and f['departure_time']!=s.get('departure_time'):continue
    category=str(f.get('category','')).lower()
    if any(v in category for v in ['child','student','senior']) and 'adult' not in category:continue
    out.append(f)

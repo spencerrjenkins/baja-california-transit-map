@@ -1,0 +1,3221 @@
+[
+  {
+    "id": "cs_seller_query_ef76dd12d94038e7",
+    "origin": "tijuana",
+    "destination": "oaxaca-de-juarez",
+    "date": "2026-11-03",
+    "evidence_type": "dated_booking_query",
+    "retrieved_at": "2026-11-02",
+    "request_start_utc": "2026-11-03T05:21:22.411111+00:00",
+    "payload": {
+      "origin": "tijuana",
+      "destination": "oaxaca-de-juarez",
+      "date": "03-11-2026",
+      "passengers": [
+        "adult"
+      ],
+      "way": "departure",
+      "round": false
+    },
+    "search_status": 200,
+    "result_file": "rs_ef76dd12d94038e7_result_0.json",
+    "result_status": 200,
+    "trip_count": 1,
+    "line_ids": [
+      "cdo"
+    ],
+    "source_completion_status": null,
+    "outcome": "returned_available_journeys",
+    "request_end_utc": "2026-11-03T05:21:23.873452+00:00",
+    "response_sha256": "4b04c4e88dd5bf1838d1a9d7410ce490d98c75c931e7fc000c5c848bbfabd53c"
+  },
+  {
+    "id": "cs_seller_query_bcc206cc3c8a82d8",
+    "origin": "tijuana",
+    "destination": "oaxaca-de-juarez",
+    "date": "2026-11-07",
+    "evidence_type": "dated_booking_query",
+    "retrieved_at": "2026-11-03",
+    "request_start_utc": "2026-11-03T08:06:53.414932+00:00",
+    "payload": {
+      "origin": "tijuana",
+      "destination": "oaxaca-de-juarez",
+      "date": "07-11-2026",
+      "passengers": [
+        "adult"
+      ],
+      "way": "departure",
+      "round": false
+    },
+    "search_status": 200,
+    "result_file": "rs_bcc206cc3c8a82d8_result_0.json",
+    "result_status": 200,
+    "trip_count": 1,
+    "line_ids": [
+      "cdo"
+    ],
+    "source_completion_status": "finished",
+    "returned_service_date": "2026-11-07",
+    "outcome": "returned_available_journeys",
+    "request_end_utc": "2026-11-03T08:06:54.572819+00:00",
+    "response_sha256": "95acfd2cc6b2fde236e3a19f62adad131d35bc71d85d5add085e8107f1e96d09"
+  },
+  {
+    "id": "cs_seller_query_f7606b1c3f232ee8",
+    "origin": "tijuana",
+    "destination": "oaxaca-de-juarez",
+    "date": "2026-11-08",
+    "evidence_type": "dated_booking_query",
+    "retrieved_at": "2026-11-03",
+    "request_start_utc": "2026-11-03T08:06:56.085227+00:00",
+    "payload": {
+      "origin": "tijuana",
+      "destination": "oaxaca-de-juarez",
+      "date": "08-11-2026",
+      "passengers": [
+        "adult"
+      ],
+      "way": "departure",
+      "round": false
+    },
+    "search_status": 200,
+    "result_file": "rs_f7606b1c3f232ee8_result_0.json",
+    "result_status": 200,
+    "trip_count": 1,
+    "line_ids": [
+      "cdo"
+    ],
+    "source_completion_status": "pending",
+    "returned_service_date": "2026-11-08",
+    "outcome": "returned_available_journeys",
+    "request_end_utc": "2026-11-03T08:06:57.130570+00:00",
+    "response_sha256": "6bd008e8f287bba44316071b09e7b23bbf651cbb1168d8c4e87415e868d8ca08"
+  },
+  {
+    "id": "cs_seller_query_aa6dbd2b39155d90",
+    "origin": "tijuana",
+    "destination": "oaxaca-de-juarez",
+    "date": "2026-11-09",
+    "evidence_type": "dated_booking_query",
+    "retrieved_at": "2026-11-03",
+    "request_start_utc": "2026-11-03T08:06:58.642525+00:00",
+    "payload": {
+      "origin": "tijuana",
+      "destination": "oaxaca-de-juarez",
+      "date": "09-11-2026",
+      "passengers": [
+        "adult"
+      ],
+      "way": "departure",
+      "round": false
+    },
+    "search_status": 200,
+    "result_file": "rs_aa6dbd2b39155d90_result_0.json",
+    "result_status": 200,
+    "trip_count": 1,
+    "line_ids": [
+      "cdo"
+    ],
+    "source_completion_status": "finished",
+    "returned_service_date": "2026-11-09",
+    "outcome": "returned_available_journeys",
+    "request_end_utc": "2026-11-03T08:06:59.581446+00:00",
+    "response_sha256": "2e0130d0752b6611c22ae84182ff9abf17bf90a01de199fd3eca6b516a1dc792"
+  },
+  {
+    "id": "cs_seller_query_a1e297eca675b731",
+    "origin": "tijuana",
+    "destination": "oaxaca-de-juarez",
+    "date": "2026-11-16",
+    "evidence_type": "dated_booking_query",
+    "retrieved_at": "2026-11-03",
+    "request_start_utc": "2026-11-03T08:07:01.093616+00:00",
+    "payload": {
+      "origin": "tijuana",
+      "destination": "oaxaca-de-juarez",
+      "date": "16-11-2026",
+      "passengers": [
+        "adult"
+      ],
+      "way": "departure",
+      "round": false
+    },
+    "search_status": 200,
+    "result_file": "rs_a1e297eca675b731_result_0.json",
+    "result_status": 200,
+    "trip_count": 1,
+    "line_ids": [
+      "cdo"
+    ],
+    "source_completion_status": "finished",
+    "returned_service_date": "2026-11-16",
+    "outcome": "returned_available_journeys",
+    "request_end_utc": "2026-11-03T08:07:02.076075+00:00",
+    "response_sha256": "2acf739dd208eb559c3f7fd42c446f23e628e7423edda519801551c48c8b6c7a"
+  },
+  {
+    "id": "cs_seller_query_e3eb7b4b779ccf73",
+    "origin": "tijuana",
+    "destination": "oaxaca-de-juarez",
+    "date": "2026-11-29",
+    "evidence_type": "dated_booking_query",
+    "retrieved_at": "2026-11-03",
+    "request_start_utc": "2026-11-03T08:07:03.587839+00:00",
+    "payload": {
+      "origin": "tijuana",
+      "destination": "oaxaca-de-juarez",
+      "date": "29-11-2026",
+      "passengers": [
+        "adult"
+      ],
+      "way": "departure",
+      "round": false
+    },
+    "search_status": 200,
+    "result_file": "rs_e3eb7b4b779ccf73_result_0.json",
+    "result_status": 200,
+    "trip_count": 1,
+    "line_ids": [
+      "cdo"
+    ],
+    "source_completion_status": "finished",
+    "returned_service_date": "2026-11-29",
+    "outcome": "returned_available_journeys",
+    "request_end_utc": "2026-11-03T08:07:04.469700+00:00",
+    "response_sha256": "f4c921ee1bcad9c9286649367275c610eab211ce1b550ae1ec0a88c30cd0e1f0"
+  },
+  {
+    "id": "cs_seller_query_81ba0ee619f132fb",
+    "origin": "oaxaca-de-juarez",
+    "destination": "tijuana",
+    "date": "2026-11-03",
+    "evidence_type": "dated_booking_query",
+    "retrieved_at": "2026-11-02",
+    "request_start_utc": "2026-11-03T05:21:25.383659+00:00",
+    "payload": {
+      "origin": "oaxaca-de-juarez",
+      "destination": "tijuana",
+      "date": "03-11-2026",
+      "passengers": [
+        "adult"
+      ],
+      "way": "departure",
+      "round": false
+    },
+    "search_status": 200,
+    "result_file": "rs_81ba0ee619f132fb_result_2.json",
+    "result_status": 200,
+    "trip_count": 0,
+    "line_ids": [],
+    "source_completion_status": null,
+    "outcome": "no_online_offer_not_service_absence",
+    "request_end_utc": "2026-11-03T05:21:29.840228+00:00",
+    "response_sha256": "4c188d901f2a84c3fe6879260f2a1d9d240b41976e8ba66e19ef8b273a8dc8de"
+  },
+  {
+    "id": "cs_seller_query_930f0598264a0066",
+    "origin": "oaxaca-de-juarez",
+    "destination": "tijuana",
+    "date": "2026-11-07",
+    "evidence_type": "dated_booking_query",
+    "retrieved_at": "2026-11-03",
+    "request_start_utc": "2026-11-03T08:07:05.983522+00:00",
+    "payload": {
+      "origin": "oaxaca-de-juarez",
+      "destination": "tijuana",
+      "date": "07-11-2026",
+      "passengers": [
+        "adult"
+      ],
+      "way": "departure",
+      "round": false
+    },
+    "search_status": 200,
+    "result_file": "rs_930f0598264a0066_result_0.json",
+    "result_status": 200,
+    "trip_count": 0,
+    "line_ids": [],
+    "source_completion_status": "finished",
+    "returned_service_date": "2026-11-07",
+    "outcome": "no_online_offer_not_service_absence",
+    "request_end_utc": "2026-11-03T08:07:06.851989+00:00",
+    "response_sha256": "fd11f031328bb9c16461db1fd3a5b72ef2a2a789d859cf8837d0731440c97704"
+  },
+  {
+    "id": "cs_seller_query_bcba9e93925f97fc",
+    "origin": "oaxaca-de-juarez",
+    "destination": "tijuana",
+    "date": "2026-11-08",
+    "evidence_type": "dated_booking_query",
+    "retrieved_at": "2026-11-03",
+    "request_start_utc": "2026-11-03T08:07:08.364019+00:00",
+    "payload": {
+      "origin": "oaxaca-de-juarez",
+      "destination": "tijuana",
+      "date": "08-11-2026",
+      "passengers": [
+        "adult"
+      ],
+      "way": "departure",
+      "round": false
+    },
+    "search_status": 200,
+    "result_file": "rs_bcba9e93925f97fc_result_0.json",
+    "result_status": 200,
+    "trip_count": 0,
+    "line_ids": [],
+    "source_completion_status": "finished",
+    "returned_service_date": "2026-11-08",
+    "outcome": "no_online_offer_not_service_absence",
+    "request_end_utc": "2026-11-03T08:07:09.506757+00:00",
+    "response_sha256": "cf71ed5a8275a0382a61d831660919cba09e3907efa8375130655b8f87d209e5"
+  },
+  {
+    "id": "cs_seller_query_d5fb701cf8181380",
+    "origin": "oaxaca-de-juarez",
+    "destination": "tijuana",
+    "date": "2026-11-09",
+    "evidence_type": "dated_booking_query",
+    "retrieved_at": "2026-11-03",
+    "request_start_utc": "2026-11-03T08:07:11.018734+00:00",
+    "payload": {
+      "origin": "oaxaca-de-juarez",
+      "destination": "tijuana",
+      "date": "09-11-2026",
+      "passengers": [
+        "adult"
+      ],
+      "way": "departure",
+      "round": false
+    },
+    "search_status": 200,
+    "result_file": "rs_d5fb701cf8181380_result_0.json",
+    "result_status": 200,
+    "trip_count": 0,
+    "line_ids": [],
+    "source_completion_status": "finished",
+    "returned_service_date": "2026-11-09",
+    "outcome": "no_online_offer_not_service_absence",
+    "request_end_utc": "2026-11-03T08:07:11.702523+00:00",
+    "response_sha256": "3a3dfc31aee6a7f4566b0671333cfa8487cfcb3707fdf0427e0eedefc1815261"
+  },
+  {
+    "id": "cs_seller_query_bb237c185a7b3e52",
+    "origin": "oaxaca-de-juarez",
+    "destination": "tijuana",
+    "date": "2026-11-16",
+    "evidence_type": "dated_booking_query",
+    "retrieved_at": "2026-11-03",
+    "request_start_utc": "2026-11-03T08:07:13.214782+00:00",
+    "payload": {
+      "origin": "oaxaca-de-juarez",
+      "destination": "tijuana",
+      "date": "16-11-2026",
+      "passengers": [
+        "adult"
+      ],
+      "way": "departure",
+      "round": false
+    },
+    "search_status": 200,
+    "result_file": "rs_bb237c185a7b3e52_result_0.json",
+    "result_status": 200,
+    "trip_count": 0,
+    "line_ids": [],
+    "source_completion_status": "finished",
+    "returned_service_date": "2026-11-16",
+    "outcome": "no_online_offer_not_service_absence",
+    "request_end_utc": "2026-11-03T08:07:14.053399+00:00",
+    "response_sha256": "3ea7727429eaad845b5c37daf5a0888d0df0cea6c52c731fff2bce63fb4cb3ea"
+  },
+  {
+    "id": "cs_seller_query_f6e559c5762125a7",
+    "origin": "oaxaca-de-juarez",
+    "destination": "tijuana",
+    "date": "2026-11-29",
+    "evidence_type": "dated_booking_query",
+    "retrieved_at": "2026-11-03",
+    "request_start_utc": "2026-11-03T08:07:15.566388+00:00",
+    "payload": {
+      "origin": "oaxaca-de-juarez",
+      "destination": "tijuana",
+      "date": "29-11-2026",
+      "passengers": [
+        "adult"
+      ],
+      "way": "departure",
+      "round": false
+    },
+    "search_status": 200,
+    "result_file": "rs_f6e559c5762125a7_result_0.json",
+    "result_status": 200,
+    "trip_count": 0,
+    "line_ids": [],
+    "source_completion_status": "finished",
+    "returned_service_date": "2026-11-29",
+    "outcome": "no_online_offer_not_service_absence",
+    "request_end_utc": "2026-11-03T08:07:16.277225+00:00",
+    "response_sha256": "3fee1e1bc3e7374dc2b6d79f3b19fb4cfd6f89aa2564bfe0c2452b864fbd185b"
+  },
+  {
+    "id": "cs_seller_query_0070fb36e53f44ea",
+    "origin": "san-quintin",
+    "destination": "oaxaca-de-juarez",
+    "date": "2026-11-03",
+    "evidence_type": "dated_booking_query",
+    "retrieved_at": "2026-11-02",
+    "request_start_utc": "2026-11-03T05:21:31.350476+00:00",
+    "payload": {
+      "origin": "san-quintin",
+      "destination": "oaxaca-de-juarez",
+      "date": "03-11-2026",
+      "passengers": [
+        "adult"
+      ],
+      "way": "departure",
+      "round": false
+    },
+    "search_status": 200,
+    "result_file": "rs_0070fb36e53f44ea_result_2.json",
+    "result_status": 200,
+    "trip_count": 0,
+    "line_ids": [],
+    "source_completion_status": null,
+    "outcome": "no_online_offer_not_service_absence",
+    "request_end_utc": "2026-11-03T05:21:35.693597+00:00",
+    "response_sha256": "5af578183d5824c95289f6ecfe376e37151601bd4b6aa2d652cad04d05a6b6d4"
+  },
+  {
+    "id": "cs_seller_query_16bccc35a8f22e92",
+    "origin": "san-quintin",
+    "destination": "oaxaca-de-juarez",
+    "date": "2026-11-07",
+    "evidence_type": "dated_booking_query",
+    "retrieved_at": "2026-11-03",
+    "request_start_utc": "2026-11-03T08:07:17.791069+00:00",
+    "payload": {
+      "origin": "san-quintin",
+      "destination": "oaxaca-de-juarez",
+      "date": "07-11-2026",
+      "passengers": [
+        "adult"
+      ],
+      "way": "departure",
+      "round": false
+    },
+    "search_status": 200,
+    "result_file": "rs_16bccc35a8f22e92_result_0.json",
+    "result_status": 200,
+    "trip_count": 0,
+    "line_ids": [],
+    "source_completion_status": "finished",
+    "returned_service_date": "2026-11-07",
+    "outcome": "no_online_offer_not_service_absence",
+    "request_end_utc": "2026-11-03T08:07:18.558491+00:00",
+    "response_sha256": "a6e41287abb9b8dff38fbb8e73fb72df983666ffe24474223c5201e74ba80387"
+  },
+  {
+    "id": "cs_seller_query_4e9b6bc1f3f072e6",
+    "origin": "san-quintin",
+    "destination": "oaxaca-de-juarez",
+    "date": "2026-11-08",
+    "evidence_type": "dated_booking_query",
+    "retrieved_at": "2026-11-03",
+    "request_start_utc": "2026-11-03T08:07:20.071963+00:00",
+    "payload": {
+      "origin": "san-quintin",
+      "destination": "oaxaca-de-juarez",
+      "date": "08-11-2026",
+      "passengers": [
+        "adult"
+      ],
+      "way": "departure",
+      "round": false
+    },
+    "search_status": 200,
+    "result_file": "rs_4e9b6bc1f3f072e6_result_0.json",
+    "result_status": 200,
+    "trip_count": 0,
+    "line_ids": [],
+    "source_completion_status": "finished",
+    "returned_service_date": "2026-11-08",
+    "outcome": "no_online_offer_not_service_absence",
+    "request_end_utc": "2026-11-03T08:07:20.842925+00:00",
+    "response_sha256": "06efa19555bb955a153a2db546e30835d56c614b0267d6420a7f327d88ea27df"
+  },
+  {
+    "id": "cs_seller_query_15fcf49e75f511b4",
+    "origin": "san-quintin",
+    "destination": "oaxaca-de-juarez",
+    "date": "2026-11-09",
+    "evidence_type": "dated_booking_query",
+    "retrieved_at": "2026-11-03",
+    "request_start_utc": "2026-11-03T08:07:22.356675+00:00",
+    "payload": {
+      "origin": "san-quintin",
+      "destination": "oaxaca-de-juarez",
+      "date": "09-11-2026",
+      "passengers": [
+        "adult"
+      ],
+      "way": "departure",
+      "round": false
+    },
+    "search_status": 200,
+    "result_file": "rs_15fcf49e75f511b4_result_0.json",
+    "result_status": 200,
+    "trip_count": 0,
+    "line_ids": [],
+    "source_completion_status": "finished",
+    "returned_service_date": "2026-11-09",
+    "outcome": "no_online_offer_not_service_absence",
+    "request_end_utc": "2026-11-03T08:07:23.184375+00:00",
+    "response_sha256": "548af2e6d1299de19bf7555b91882a7d161d385a4ed7133fe455e0cd077096a6"
+  },
+  {
+    "id": "cs_seller_query_818e839345cdeb0a",
+    "origin": "san-quintin",
+    "destination": "oaxaca-de-juarez",
+    "date": "2026-11-16",
+    "evidence_type": "dated_booking_query",
+    "retrieved_at": "2026-11-03",
+    "request_start_utc": "2026-11-03T08:07:24.697452+00:00",
+    "payload": {
+      "origin": "san-quintin",
+      "destination": "oaxaca-de-juarez",
+      "date": "16-11-2026",
+      "passengers": [
+        "adult"
+      ],
+      "way": "departure",
+      "round": false
+    },
+    "search_status": 200,
+    "result_file": "rs_818e839345cdeb0a_result_0.json",
+    "result_status": 200,
+    "trip_count": 0,
+    "line_ids": [],
+    "source_completion_status": "finished",
+    "returned_service_date": "2026-11-16",
+    "outcome": "no_online_offer_not_service_absence",
+    "request_end_utc": "2026-11-03T08:07:25.531310+00:00",
+    "response_sha256": "3bc3a7d68e995081a0d59b4a0f344cb083bbfa9f6124eccf9fb909f2200719f8"
+  },
+  {
+    "id": "cs_seller_query_cf0e86d4147a86a7",
+    "origin": "san-quintin",
+    "destination": "oaxaca-de-juarez",
+    "date": "2026-11-29",
+    "evidence_type": "dated_booking_query",
+    "retrieved_at": "2026-11-03",
+    "request_start_utc": "2026-11-03T08:07:27.043952+00:00",
+    "payload": {
+      "origin": "san-quintin",
+      "destination": "oaxaca-de-juarez",
+      "date": "29-11-2026",
+      "passengers": [
+        "adult"
+      ],
+      "way": "departure",
+      "round": false
+    },
+    "search_status": 200,
+    "result_file": "rs_cf0e86d4147a86a7_result_0.json",
+    "result_status": 200,
+    "trip_count": 0,
+    "line_ids": [],
+    "source_completion_status": "finished",
+    "returned_service_date": "2026-11-29",
+    "outcome": "no_online_offer_not_service_absence",
+    "request_end_utc": "2026-11-03T08:07:27.839778+00:00",
+    "response_sha256": "f0a7d46310c89edaf7f6e9e3c9ae4ca65231182dd9407c7ffbf9cec06fe8eb3d"
+  },
+  {
+    "id": "cs_seller_query_7de6b94ecb5ffe0b",
+    "origin": "oaxaca-de-juarez",
+    "destination": "san-quintin",
+    "date": "2026-11-03",
+    "evidence_type": "dated_booking_query",
+    "retrieved_at": "2026-11-02",
+    "request_start_utc": "2026-11-03T05:21:37.203897+00:00",
+    "payload": {
+      "origin": "oaxaca-de-juarez",
+      "destination": "san-quintin",
+      "date": "03-11-2026",
+      "passengers": [
+        "adult"
+      ],
+      "way": "departure",
+      "round": false
+    },
+    "search_status": 200,
+    "result_file": "rs_7de6b94ecb5ffe0b_result_2.json",
+    "result_status": 200,
+    "trip_count": 0,
+    "line_ids": [],
+    "source_completion_status": null,
+    "outcome": "no_online_offer_not_service_absence",
+    "request_end_utc": "2026-11-03T05:21:41.482851+00:00",
+    "response_sha256": "0f6e6234e91c6243315b4f6fbbc82861ac13dfa20f837e1dcefea89bd7437cae"
+  },
+  {
+    "id": "cs_seller_query_19519acb9449c155",
+    "origin": "oaxaca-de-juarez",
+    "destination": "san-quintin",
+    "date": "2026-11-07",
+    "evidence_type": "dated_booking_query",
+    "retrieved_at": "2026-11-03",
+    "request_start_utc": "2026-11-03T08:07:29.353222+00:00",
+    "payload": {
+      "origin": "oaxaca-de-juarez",
+      "destination": "san-quintin",
+      "date": "07-11-2026",
+      "passengers": [
+        "adult"
+      ],
+      "way": "departure",
+      "round": false
+    },
+    "search_status": 200,
+    "result_file": "rs_19519acb9449c155_result_0.json",
+    "result_status": 200,
+    "trip_count": 0,
+    "line_ids": [],
+    "source_completion_status": "finished",
+    "returned_service_date": "2026-11-07",
+    "outcome": "no_online_offer_not_service_absence",
+    "request_end_utc": "2026-11-03T08:07:30.098277+00:00",
+    "response_sha256": "9be264451bd54df7e2162d09a239e245bd8f637d588a8c439ce07e8b210153ea"
+  },
+  {
+    "id": "cs_seller_query_6521907be4c76c75",
+    "origin": "oaxaca-de-juarez",
+    "destination": "san-quintin",
+    "date": "2026-11-08",
+    "evidence_type": "dated_booking_query",
+    "retrieved_at": "2026-11-03",
+    "request_start_utc": "2026-11-03T08:07:31.607880+00:00",
+    "payload": {
+      "origin": "oaxaca-de-juarez",
+      "destination": "san-quintin",
+      "date": "08-11-2026",
+      "passengers": [
+        "adult"
+      ],
+      "way": "departure",
+      "round": false
+    },
+    "search_status": 200,
+    "result_file": "rs_6521907be4c76c75_result_0.json",
+    "result_status": 200,
+    "trip_count": 0,
+    "line_ids": [],
+    "source_completion_status": "finished",
+    "returned_service_date": "2026-11-08",
+    "outcome": "no_online_offer_not_service_absence",
+    "request_end_utc": "2026-11-03T08:07:32.307523+00:00",
+    "response_sha256": "dafdf08c6eb72ac2601ea9cd551ca486125199fec91ced5b3b250c92b3882494"
+  },
+  {
+    "id": "cs_seller_query_937e5eb55d7691c6",
+    "origin": "oaxaca-de-juarez",
+    "destination": "san-quintin",
+    "date": "2026-11-09",
+    "evidence_type": "dated_booking_query",
+    "retrieved_at": "2026-11-03",
+    "request_start_utc": "2026-11-03T08:07:33.812065+00:00",
+    "payload": {
+      "origin": "oaxaca-de-juarez",
+      "destination": "san-quintin",
+      "date": "09-11-2026",
+      "passengers": [
+        "adult"
+      ],
+      "way": "departure",
+      "round": false
+    },
+    "search_status": 200,
+    "result_file": "rs_937e5eb55d7691c6_result_0.json",
+    "result_status": 200,
+    "trip_count": 0,
+    "line_ids": [],
+    "source_completion_status": "finished",
+    "returned_service_date": "2026-11-09",
+    "outcome": "no_online_offer_not_service_absence",
+    "request_end_utc": "2026-11-03T08:07:34.397699+00:00",
+    "response_sha256": "f0ebf205aa7a3d406cc7a450338c588d00b9c4fc104897d1e5d6a2041a840839"
+  },
+  {
+    "id": "cs_seller_query_78d09b8b18d920aa",
+    "origin": "oaxaca-de-juarez",
+    "destination": "san-quintin",
+    "date": "2026-11-16",
+    "evidence_type": "dated_booking_query",
+    "retrieved_at": "2026-11-03",
+    "request_start_utc": "2026-11-03T08:07:35.912142+00:00",
+    "payload": {
+      "origin": "oaxaca-de-juarez",
+      "destination": "san-quintin",
+      "date": "16-11-2026",
+      "passengers": [
+        "adult"
+      ],
+      "way": "departure",
+      "round": false
+    },
+    "search_status": 200,
+    "result_file": "rs_78d09b8b18d920aa_result_0.json",
+    "result_status": 200,
+    "trip_count": 0,
+    "line_ids": [],
+    "source_completion_status": "finished",
+    "returned_service_date": "2026-11-16",
+    "outcome": "no_online_offer_not_service_absence",
+    "request_end_utc": "2026-11-03T08:07:36.670154+00:00",
+    "response_sha256": "f85f412252c4247bb7a85caecb6f80673f00925cc3a2045aa9efe333e841d626"
+  },
+  {
+    "id": "cs_seller_query_0bef6dfe3dab6fec",
+    "origin": "oaxaca-de-juarez",
+    "destination": "san-quintin",
+    "date": "2026-11-29",
+    "evidence_type": "dated_booking_query",
+    "retrieved_at": "2026-11-03",
+    "request_start_utc": "2026-11-03T08:07:38.182138+00:00",
+    "payload": {
+      "origin": "oaxaca-de-juarez",
+      "destination": "san-quintin",
+      "date": "29-11-2026",
+      "passengers": [
+        "adult"
+      ],
+      "way": "departure",
+      "round": false
+    },
+    "search_status": 200,
+    "result_file": "rs_0bef6dfe3dab6fec_result_0.json",
+    "result_status": 200,
+    "trip_count": 0,
+    "line_ids": [],
+    "source_completion_status": "finished",
+    "returned_service_date": "2026-11-29",
+    "outcome": "no_online_offer_not_service_absence",
+    "request_end_utc": "2026-11-03T08:07:38.716771+00:00",
+    "response_sha256": "d324c782d72e0dda6e01e0433a3725a3a54eb005fe9b6ba4753ad961223365cb"
+  },
+  {
+    "id": "cs_seller_query_8b9b8ce7c65207c9",
+    "origin": "tijuana",
+    "destination": "puebla",
+    "date": "2026-11-03",
+    "evidence_type": "dated_booking_query",
+    "retrieved_at": "2026-11-02",
+    "request_start_utc": "2026-11-03T05:21:42.993109+00:00",
+    "payload": {
+      "origin": "tijuana",
+      "destination": "puebla",
+      "date": "03-11-2026",
+      "passengers": [
+        "adult"
+      ],
+      "way": "departure",
+      "round": false
+    },
+    "search_status": 200,
+    "result_file": "rs_8b9b8ce7c65207c9_result_0.json",
+    "result_status": 200,
+    "trip_count": 1,
+    "line_ids": [
+      "cdo"
+    ],
+    "source_completion_status": null,
+    "outcome": "returned_available_journeys",
+    "request_end_utc": "2026-11-03T05:21:43.831152+00:00",
+    "response_sha256": "c8c71a76c4652ea81c724dc0b84983494123a4c56486494e38fb07ced37ddf0a"
+  },
+  {
+    "id": "cs_seller_query_3d041ecd9a1ba63d",
+    "origin": "tijuana",
+    "destination": "puebla",
+    "date": "2026-11-07",
+    "evidence_type": "dated_booking_query",
+    "retrieved_at": "2026-11-03",
+    "request_start_utc": "2026-11-03T08:07:40.223957+00:00",
+    "payload": {
+      "origin": "tijuana",
+      "destination": "puebla",
+      "date": "07-11-2026",
+      "passengers": [
+        "adult"
+      ],
+      "way": "departure",
+      "round": false
+    },
+    "search_status": 200,
+    "result_file": "rs_3d041ecd9a1ba63d_result_0.json",
+    "result_status": 200,
+    "trip_count": 1,
+    "line_ids": [
+      "cdo"
+    ],
+    "source_completion_status": "pending",
+    "returned_service_date": "2026-11-07",
+    "outcome": "returned_available_journeys",
+    "request_end_utc": "2026-11-03T08:07:41.177587+00:00",
+    "response_sha256": "a4920ca57607f35422a6a59709997d0627f4efde9c8b814ae1ad0187b5e87eaa"
+  },
+  {
+    "id": "cs_seller_query_1cff119f7ecc97ed",
+    "origin": "tijuana",
+    "destination": "puebla",
+    "date": "2026-11-08",
+    "evidence_type": "dated_booking_query",
+    "retrieved_at": "2026-11-03",
+    "request_start_utc": "2026-11-03T08:07:42.690451+00:00",
+    "payload": {
+      "origin": "tijuana",
+      "destination": "puebla",
+      "date": "08-11-2026",
+      "passengers": [
+        "adult"
+      ],
+      "way": "departure",
+      "round": false
+    },
+    "search_status": 200,
+    "result_file": "rs_1cff119f7ecc97ed_result_0.json",
+    "result_status": 200,
+    "trip_count": 1,
+    "line_ids": [
+      "cdo"
+    ],
+    "source_completion_status": "pending",
+    "returned_service_date": "2026-11-08",
+    "outcome": "returned_available_journeys",
+    "request_end_utc": "2026-11-03T08:07:43.814402+00:00",
+    "response_sha256": "1ae704044bc23393ba5c4a1f1a7c6d72c08b8ee00d36e6419bb539a3a11d6e8f"
+  },
+  {
+    "id": "cs_seller_query_7928af42a85994ee",
+    "origin": "tijuana",
+    "destination": "puebla",
+    "date": "2026-11-09",
+    "evidence_type": "dated_booking_query",
+    "retrieved_at": "2026-11-03",
+    "request_start_utc": "2026-11-03T08:07:45.327387+00:00",
+    "payload": {
+      "origin": "tijuana",
+      "destination": "puebla",
+      "date": "09-11-2026",
+      "passengers": [
+        "adult"
+      ],
+      "way": "departure",
+      "round": false
+    },
+    "search_status": 200,
+    "result_file": "rs_7928af42a85994ee_result_0.json",
+    "result_status": 200,
+    "trip_count": 1,
+    "line_ids": [
+      "cdo"
+    ],
+    "source_completion_status": "pending",
+    "returned_service_date": "2026-11-09",
+    "outcome": "returned_available_journeys",
+    "request_end_utc": "2026-11-03T08:07:46.089476+00:00",
+    "response_sha256": "34abc53e7cf0d2a6bab5bac993e2c449f9dd5ce91f3633fd86f8db2c9d015d9f"
+  },
+  {
+    "id": "cs_seller_query_d5b25a548fc86605",
+    "origin": "tijuana",
+    "destination": "puebla",
+    "date": "2026-11-16",
+    "evidence_type": "dated_booking_query",
+    "retrieved_at": "2026-11-03",
+    "request_start_utc": "2026-11-03T08:07:47.602637+00:00",
+    "payload": {
+      "origin": "tijuana",
+      "destination": "puebla",
+      "date": "16-11-2026",
+      "passengers": [
+        "adult"
+      ],
+      "way": "departure",
+      "round": false
+    },
+    "search_status": 200,
+    "result_file": "rs_d5b25a548fc86605_result_0.json",
+    "result_status": 200,
+    "trip_count": 1,
+    "line_ids": [
+      "cdo"
+    ],
+    "source_completion_status": "pending",
+    "returned_service_date": "2026-11-16",
+    "outcome": "returned_available_journeys",
+    "request_end_utc": "2026-11-03T08:07:48.544091+00:00",
+    "response_sha256": "7943e93ad08774936e050f11c814306b0f51057d501269c04b8f5b660e63407a"
+  },
+  {
+    "id": "cs_seller_query_6bffaf20857b96ce",
+    "origin": "tijuana",
+    "destination": "puebla",
+    "date": "2026-11-29",
+    "evidence_type": "dated_booking_query",
+    "retrieved_at": "2026-11-03",
+    "request_start_utc": "2026-11-03T08:07:50.056431+00:00",
+    "payload": {
+      "origin": "tijuana",
+      "destination": "puebla",
+      "date": "29-11-2026",
+      "passengers": [
+        "adult"
+      ],
+      "way": "departure",
+      "round": false
+    },
+    "search_status": 200,
+    "result_file": "rs_6bffaf20857b96ce_result_0.json",
+    "result_status": 200,
+    "trip_count": 1,
+    "line_ids": [
+      "cdo"
+    ],
+    "source_completion_status": "pending",
+    "returned_service_date": "2026-11-29",
+    "outcome": "returned_available_journeys",
+    "request_end_utc": "2026-11-03T08:07:51.017690+00:00",
+    "response_sha256": "54e1f0a5aed018115e20e07ec4d44f068d0cc0492a703f2c81427d0ef8ed7248"
+  },
+  {
+    "id": "cs_seller_query_cdef38cad8d36fba",
+    "origin": "puebla",
+    "destination": "tijuana",
+    "date": "2026-11-03",
+    "evidence_type": "dated_booking_query",
+    "retrieved_at": "2026-11-02",
+    "request_start_utc": "2026-11-03T05:21:45.338295+00:00",
+    "payload": {
+      "origin": "puebla",
+      "destination": "tijuana",
+      "date": "03-11-2026",
+      "passengers": [
+        "adult"
+      ],
+      "way": "departure",
+      "round": false
+    },
+    "search_status": 200,
+    "result_file": "rs_cdef38cad8d36fba_result_2.json",
+    "result_status": 200,
+    "trip_count": 0,
+    "line_ids": [],
+    "source_completion_status": null,
+    "outcome": "no_online_offer_not_service_absence",
+    "request_end_utc": "2026-11-03T05:21:50.204720+00:00",
+    "response_sha256": "642008f3be20fe3b08ec30f23cb92ed10ff58c512eedee8f9332f6cd226ce8d7"
+  },
+  {
+    "id": "cs_seller_query_353446dc1890c153",
+    "origin": "puebla",
+    "destination": "tijuana",
+    "date": "2026-11-07",
+    "evidence_type": "dated_booking_query",
+    "retrieved_at": "2026-11-03",
+    "request_start_utc": "2026-11-03T08:07:52.524152+00:00",
+    "payload": {
+      "origin": "puebla",
+      "destination": "tijuana",
+      "date": "07-11-2026",
+      "passengers": [
+        "adult"
+      ],
+      "way": "departure",
+      "round": false
+    },
+    "search_status": 200,
+    "result_file": "rs_353446dc1890c153_result_1.json",
+    "result_status": 200,
+    "trip_count": 0,
+    "line_ids": [],
+    "source_completion_status": "finished",
+    "returned_service_date": "2026-11-07",
+    "outcome": "no_online_offer_not_service_absence",
+    "request_end_utc": "2026-11-03T08:07:54.754092+00:00",
+    "response_sha256": "b6b8f732337219bbbe6a8ac1d90f125cad28b7736453046817f016cfd9b7719d"
+  },
+  {
+    "id": "cs_seller_query_45aa4148bfbe3cfc",
+    "origin": "puebla",
+    "destination": "tijuana",
+    "date": "2026-11-08",
+    "evidence_type": "dated_booking_query",
+    "retrieved_at": "2026-11-03",
+    "request_start_utc": "2026-11-03T08:07:56.260073+00:00",
+    "payload": {
+      "origin": "puebla",
+      "destination": "tijuana",
+      "date": "08-11-2026",
+      "passengers": [
+        "adult"
+      ],
+      "way": "departure",
+      "round": false
+    },
+    "search_status": 200,
+    "result_file": "rs_45aa4148bfbe3cfc_result_1.json",
+    "result_status": 200,
+    "trip_count": 0,
+    "line_ids": [],
+    "source_completion_status": "finished",
+    "returned_service_date": "2026-11-08",
+    "outcome": "no_online_offer_not_service_absence",
+    "request_end_utc": "2026-11-03T08:07:58.437927+00:00",
+    "response_sha256": "86713dc462850eb4c7ec5feef3f6a23d86d22d2fc3997ab02dcfa0ce8ba4b99e"
+  },
+  {
+    "id": "cs_seller_query_1ac34fa990d5cd35",
+    "origin": "puebla",
+    "destination": "tijuana",
+    "date": "2026-11-09",
+    "evidence_type": "dated_booking_query",
+    "retrieved_at": "2026-11-03",
+    "request_start_utc": "2026-11-03T08:07:59.951197+00:00",
+    "payload": {
+      "origin": "puebla",
+      "destination": "tijuana",
+      "date": "09-11-2026",
+      "passengers": [
+        "adult"
+      ],
+      "way": "departure",
+      "round": false
+    },
+    "search_status": 200,
+    "result_file": "rs_1ac34fa990d5cd35_result_1.json",
+    "result_status": 200,
+    "trip_count": 0,
+    "line_ids": [],
+    "source_completion_status": "finished",
+    "returned_service_date": "2026-11-09",
+    "outcome": "no_online_offer_not_service_absence",
+    "request_end_utc": "2026-11-03T08:08:02.078557+00:00",
+    "response_sha256": "3dd76934080bcb2617c6ca1691975471fb5778275d3be514ef5aafa06e968e18"
+  },
+  {
+    "id": "cs_seller_query_b07805794c6bad73",
+    "origin": "puebla",
+    "destination": "tijuana",
+    "date": "2026-11-16",
+    "evidence_type": "dated_booking_query",
+    "retrieved_at": "2026-11-03",
+    "request_start_utc": "2026-11-03T08:08:03.591176+00:00",
+    "payload": {
+      "origin": "puebla",
+      "destination": "tijuana",
+      "date": "16-11-2026",
+      "passengers": [
+        "adult"
+      ],
+      "way": "departure",
+      "round": false
+    },
+    "search_status": 200,
+    "result_file": "rs_b07805794c6bad73_result_1.json",
+    "result_status": 200,
+    "trip_count": 0,
+    "line_ids": [],
+    "source_completion_status": "finished",
+    "returned_service_date": "2026-11-16",
+    "outcome": "no_online_offer_not_service_absence",
+    "request_end_utc": "2026-11-03T08:08:05.877776+00:00",
+    "response_sha256": "df0e17f2926fd0b5610e84f552ea6dc99ffc5a42c614eaf2c94fc5fd2e8bc315"
+  },
+  {
+    "id": "cs_seller_query_efabbe65eb712786",
+    "origin": "puebla",
+    "destination": "tijuana",
+    "date": "2026-11-29",
+    "evidence_type": "dated_booking_query",
+    "retrieved_at": "2026-11-03",
+    "request_start_utc": "2026-11-03T08:08:07.392610+00:00",
+    "payload": {
+      "origin": "puebla",
+      "destination": "tijuana",
+      "date": "29-11-2026",
+      "passengers": [
+        "adult"
+      ],
+      "way": "departure",
+      "round": false
+    },
+    "search_status": 200,
+    "result_file": "rs_efabbe65eb712786_result_1.json",
+    "result_status": 200,
+    "trip_count": 0,
+    "line_ids": [],
+    "source_completion_status": "finished",
+    "returned_service_date": "2026-11-29",
+    "outcome": "no_online_offer_not_service_absence",
+    "request_end_utc": "2026-11-03T08:08:09.530352+00:00",
+    "response_sha256": "1f75f1463df9905817418854538aed23d8ef39ca4cee717acc7cdaf7c54d79a2"
+  },
+  {
+    "id": "cs_seller_query_a76cb5f0368b2a16",
+    "origin": "san-quintin",
+    "destination": "puebla",
+    "date": "2026-11-03",
+    "evidence_type": "dated_booking_query",
+    "retrieved_at": "2026-11-02",
+    "request_start_utc": "2026-11-03T05:21:51.714971+00:00",
+    "payload": {
+      "origin": "san-quintin",
+      "destination": "puebla",
+      "date": "03-11-2026",
+      "passengers": [
+        "adult"
+      ],
+      "way": "departure",
+      "round": false
+    },
+    "search_status": 200,
+    "result_file": "rs_a76cb5f0368b2a16_result_2.json",
+    "result_status": 200,
+    "trip_count": 0,
+    "line_ids": [],
+    "source_completion_status": null,
+    "outcome": "no_online_offer_not_service_absence",
+    "request_end_utc": "2026-11-03T05:21:56.386484+00:00",
+    "response_sha256": "a46bd86ddf535ac97c31b95d44a6ae9c58cdff4e6c5637681b953b17aadb9985"
+  },
+  {
+    "id": "cs_seller_query_c4a6fa23a3d0e18a",
+    "origin": "san-quintin",
+    "destination": "puebla",
+    "date": "2026-11-07",
+    "evidence_type": "dated_booking_query",
+    "retrieved_at": "2026-11-03",
+    "request_start_utc": "2026-11-03T08:08:11.045942+00:00",
+    "payload": {
+      "origin": "san-quintin",
+      "destination": "puebla",
+      "date": "07-11-2026",
+      "passengers": [
+        "adult"
+      ],
+      "way": "departure",
+      "round": false
+    },
+    "search_status": 200,
+    "result_file": "rs_c4a6fa23a3d0e18a_result_0.json",
+    "result_status": 200,
+    "trip_count": 0,
+    "line_ids": [],
+    "source_completion_status": "finished",
+    "returned_service_date": "2026-11-07",
+    "outcome": "no_online_offer_not_service_absence",
+    "request_end_utc": "2026-11-03T08:08:11.779597+00:00",
+    "response_sha256": "806fa5d6e825c3cb6ecb0ea1b57ad8e7a108cf910de6efae20d229f609b8baca"
+  },
+  {
+    "id": "cs_seller_query_96a296e6b9a952c0",
+    "origin": "san-quintin",
+    "destination": "puebla",
+    "date": "2026-11-08",
+    "evidence_type": "dated_booking_query",
+    "retrieved_at": "2026-11-03",
+    "request_start_utc": "2026-11-03T08:08:13.294929+00:00",
+    "payload": {
+      "origin": "san-quintin",
+      "destination": "puebla",
+      "date": "08-11-2026",
+      "passengers": [
+        "adult"
+      ],
+      "way": "departure",
+      "round": false
+    },
+    "search_status": 200,
+    "result_file": "rs_96a296e6b9a952c0_result_0.json",
+    "result_status": 200,
+    "trip_count": 0,
+    "line_ids": [],
+    "source_completion_status": "finished",
+    "returned_service_date": "2026-11-08",
+    "outcome": "no_online_offer_not_service_absence",
+    "request_end_utc": "2026-11-03T08:08:14.052302+00:00",
+    "response_sha256": "e707ace6203c911c8ca32107454ba11155b734940f43c2ac0b3f57fc993babbb"
+  },
+  {
+    "id": "cs_seller_query_012dde884978587b",
+    "origin": "san-quintin",
+    "destination": "puebla",
+    "date": "2026-11-09",
+    "evidence_type": "dated_booking_query",
+    "retrieved_at": "2026-11-03",
+    "request_start_utc": "2026-11-03T08:08:15.564694+00:00",
+    "payload": {
+      "origin": "san-quintin",
+      "destination": "puebla",
+      "date": "09-11-2026",
+      "passengers": [
+        "adult"
+      ],
+      "way": "departure",
+      "round": false
+    },
+    "search_status": 200,
+    "result_file": "rs_012dde884978587b_result_0.json",
+    "result_status": 200,
+    "trip_count": 0,
+    "line_ids": [],
+    "source_completion_status": "finished",
+    "returned_service_date": "2026-11-09",
+    "outcome": "no_online_offer_not_service_absence",
+    "request_end_utc": "2026-11-03T08:08:16.164749+00:00",
+    "response_sha256": "e0a8728f425d5ef4831472064488990119a3bcd6928c8846e6b12176cc8ae5a7"
+  },
+  {
+    "id": "cs_seller_query_37eb1aaf9980e1b5",
+    "origin": "san-quintin",
+    "destination": "puebla",
+    "date": "2026-11-16",
+    "evidence_type": "dated_booking_query",
+    "retrieved_at": "2026-11-03",
+    "request_start_utc": "2026-11-03T08:08:17.668164+00:00",
+    "payload": {
+      "origin": "san-quintin",
+      "destination": "puebla",
+      "date": "16-11-2026",
+      "passengers": [
+        "adult"
+      ],
+      "way": "departure",
+      "round": false
+    },
+    "search_status": 200,
+    "result_file": "rs_37eb1aaf9980e1b5_result_0.json",
+    "result_status": 200,
+    "trip_count": 0,
+    "line_ids": [],
+    "source_completion_status": "finished",
+    "returned_service_date": "2026-11-16",
+    "outcome": "no_online_offer_not_service_absence",
+    "request_end_utc": "2026-11-03T08:08:18.722274+00:00",
+    "response_sha256": "d8fff20214e09a8bf041c2e550c7be33025b4c1fe775fed0660bbfb6825e2f9e"
+  },
+  {
+    "id": "cs_seller_query_768b57edd7fe6557",
+    "origin": "san-quintin",
+    "destination": "puebla",
+    "date": "2026-11-29",
+    "evidence_type": "dated_booking_query",
+    "retrieved_at": "2026-11-03",
+    "request_start_utc": "2026-11-03T08:08:20.233463+00:00",
+    "payload": {
+      "origin": "san-quintin",
+      "destination": "puebla",
+      "date": "29-11-2026",
+      "passengers": [
+        "adult"
+      ],
+      "way": "departure",
+      "round": false
+    },
+    "search_status": 200,
+    "result_file": "rs_768b57edd7fe6557_result_0.json",
+    "result_status": 200,
+    "trip_count": 0,
+    "line_ids": [],
+    "source_completion_status": "finished",
+    "returned_service_date": "2026-11-29",
+    "outcome": "no_online_offer_not_service_absence",
+    "request_end_utc": "2026-11-03T08:08:21.018294+00:00",
+    "response_sha256": "e2d8e4f328fe80e354f1b09bdef9df31fb2c20907a8b83ecfd17a2917edeba89"
+  },
+  {
+    "id": "cs_seller_query_90ea2d136149427a",
+    "origin": "puebla",
+    "destination": "san-quintin",
+    "date": "2026-11-03",
+    "evidence_type": "dated_booking_query",
+    "retrieved_at": "2026-11-02",
+    "request_start_utc": "2026-11-03T05:21:57.896762+00:00",
+    "payload": {
+      "origin": "puebla",
+      "destination": "san-quintin",
+      "date": "03-11-2026",
+      "passengers": [
+        "adult"
+      ],
+      "way": "departure",
+      "round": false
+    },
+    "search_status": 200,
+    "result_file": "rs_90ea2d136149427a_result_2.json",
+    "result_status": 200,
+    "trip_count": 0,
+    "line_ids": [],
+    "source_completion_status": null,
+    "outcome": "no_online_offer_not_service_absence",
+    "request_end_utc": "2026-11-03T05:22:02.649866+00:00",
+    "response_sha256": "e48dd40d261804a5900da3e36458d3e3dc39150e432e467c9a2ae82f940a9786"
+  },
+  {
+    "id": "cs_seller_query_765beda065555738",
+    "origin": "puebla",
+    "destination": "san-quintin",
+    "date": "2026-11-07",
+    "evidence_type": "dated_booking_query",
+    "retrieved_at": "2026-11-03",
+    "request_start_utc": "2026-11-03T08:08:22.529350+00:00",
+    "payload": {
+      "origin": "puebla",
+      "destination": "san-quintin",
+      "date": "07-11-2026",
+      "passengers": [
+        "adult"
+      ],
+      "way": "departure",
+      "round": false
+    },
+    "search_status": 200,
+    "result_file": "rs_765beda065555738_result_0.json",
+    "result_status": 200,
+    "trip_count": 0,
+    "line_ids": [],
+    "source_completion_status": "finished",
+    "returned_service_date": "2026-11-07",
+    "outcome": "no_online_offer_not_service_absence",
+    "request_end_utc": "2026-11-03T08:08:23.384524+00:00",
+    "response_sha256": "9a0ac7fb299071a1370fc6135eca6a5a51c8cd14bc6b411410d8c19276994c5f"
+  },
+  {
+    "id": "cs_seller_query_e302d2c2301cfc37",
+    "origin": "puebla",
+    "destination": "san-quintin",
+    "date": "2026-11-08",
+    "evidence_type": "dated_booking_query",
+    "retrieved_at": "2026-11-03",
+    "request_start_utc": "2026-11-03T08:08:24.896653+00:00",
+    "payload": {
+      "origin": "puebla",
+      "destination": "san-quintin",
+      "date": "08-11-2026",
+      "passengers": [
+        "adult"
+      ],
+      "way": "departure",
+      "round": false
+    },
+    "search_status": 200,
+    "result_file": "rs_e302d2c2301cfc37_result_0.json",
+    "result_status": 200,
+    "trip_count": 0,
+    "line_ids": [],
+    "source_completion_status": "finished",
+    "returned_service_date": "2026-11-08",
+    "outcome": "no_online_offer_not_service_absence",
+    "request_end_utc": "2026-11-03T08:08:25.478158+00:00",
+    "response_sha256": "fa60d6491cdd6e19196fd28d242e6e8eb5987fd83f4f1300a0cadd6337e57d94"
+  },
+  {
+    "id": "cs_seller_query_76aa02c0ce4f4444",
+    "origin": "puebla",
+    "destination": "san-quintin",
+    "date": "2026-11-09",
+    "evidence_type": "dated_booking_query",
+    "retrieved_at": "2026-11-03",
+    "request_start_utc": "2026-11-03T08:08:26.979601+00:00",
+    "payload": {
+      "origin": "puebla",
+      "destination": "san-quintin",
+      "date": "09-11-2026",
+      "passengers": [
+        "adult"
+      ],
+      "way": "departure",
+      "round": false
+    },
+    "search_status": 200,
+    "result_file": "rs_76aa02c0ce4f4444_result_0.json",
+    "result_status": 200,
+    "trip_count": 0,
+    "line_ids": [],
+    "source_completion_status": "finished",
+    "returned_service_date": "2026-11-09",
+    "outcome": "no_online_offer_not_service_absence",
+    "request_end_utc": "2026-11-03T08:08:27.907013+00:00",
+    "response_sha256": "d9f3e771cdc679c356cfcfc365872a7b49ba0e326ce8fc74bb9cb52bdee30e3f"
+  },
+  {
+    "id": "cs_seller_query_3221bf9021141fc5",
+    "origin": "puebla",
+    "destination": "san-quintin",
+    "date": "2026-11-16",
+    "evidence_type": "dated_booking_query",
+    "retrieved_at": "2026-11-03",
+    "request_start_utc": "2026-11-03T08:08:29.419010+00:00",
+    "payload": {
+      "origin": "puebla",
+      "destination": "san-quintin",
+      "date": "16-11-2026",
+      "passengers": [
+        "adult"
+      ],
+      "way": "departure",
+      "round": false
+    },
+    "search_status": 200,
+    "result_file": "rs_3221bf9021141fc5_result_0.json",
+    "result_status": 200,
+    "trip_count": 0,
+    "line_ids": [],
+    "source_completion_status": "finished",
+    "returned_service_date": "2026-11-16",
+    "outcome": "no_online_offer_not_service_absence",
+    "request_end_utc": "2026-11-03T08:08:29.981630+00:00",
+    "response_sha256": "b5b2a7901a6d110c61f3b0232448dc35a60f5ad9a380a3fe14a2c94b9724c765"
+  },
+  {
+    "id": "cs_seller_query_d73c695dbe477760",
+    "origin": "puebla",
+    "destination": "san-quintin",
+    "date": "2026-11-29",
+    "evidence_type": "dated_booking_query",
+    "retrieved_at": "2026-11-03",
+    "request_start_utc": "2026-11-03T08:08:31.495920+00:00",
+    "payload": {
+      "origin": "puebla",
+      "destination": "san-quintin",
+      "date": "29-11-2026",
+      "passengers": [
+        "adult"
+      ],
+      "way": "departure",
+      "round": false
+    },
+    "search_status": 200,
+    "result_file": "rs_d73c695dbe477760_result_0.json",
+    "result_status": 200,
+    "trip_count": 0,
+    "line_ids": [],
+    "source_completion_status": "finished",
+    "returned_service_date": "2026-11-29",
+    "outcome": "no_online_offer_not_service_absence",
+    "request_end_utc": "2026-11-03T08:08:32.252866+00:00",
+    "response_sha256": "8f811df5dec54813d51366bef4af8425c4379c9cd9f50e45fb61a3159d7d7dda"
+  },
+  {
+    "id": "cs_seller_query_21b53e2642686f91",
+    "origin": "san-quintin",
+    "destination": "tijuana",
+    "date": "2026-11-03",
+    "evidence_type": "dated_booking_query",
+    "retrieved_at": "2026-11-02",
+    "request_start_utc": "2026-11-03T05:22:04.160127+00:00",
+    "payload": {
+      "origin": "san-quintin",
+      "destination": "tijuana",
+      "date": "03-11-2026",
+      "passengers": [
+        "adult"
+      ],
+      "way": "departure",
+      "round": false
+    },
+    "search_status": 200,
+    "result_file": "rs_21b53e2642686f91_result_2.json",
+    "result_status": 200,
+    "trip_count": 0,
+    "line_ids": [],
+    "source_completion_status": null,
+    "outcome": "no_online_offer_not_service_absence",
+    "request_end_utc": "2026-11-03T05:22:08.725822+00:00",
+    "response_sha256": "10109dd32f79eed866eec8cd9aa77666e0bb0006427534b928c05b03f589daa2"
+  },
+  {
+    "id": "cs_seller_query_4bd30a211ef33301",
+    "origin": "san-quintin",
+    "destination": "tijuana",
+    "date": "2026-11-07",
+    "evidence_type": "dated_booking_query",
+    "retrieved_at": "2026-11-03",
+    "request_start_utc": "2026-11-03T08:08:33.769267+00:00",
+    "payload": {
+      "origin": "san-quintin",
+      "destination": "tijuana",
+      "date": "07-11-2026",
+      "passengers": [
+        "adult"
+      ],
+      "way": "departure",
+      "round": false
+    },
+    "search_status": 200,
+    "result_file": "rs_4bd30a211ef33301_result_0.json",
+    "result_status": 200,
+    "trip_count": 0,
+    "line_ids": [],
+    "source_completion_status": "finished",
+    "returned_service_date": "2026-11-07",
+    "outcome": "no_online_offer_not_service_absence",
+    "request_end_utc": "2026-11-03T08:08:34.557829+00:00",
+    "response_sha256": "62f1c394834b678f0e28ff6c6a454ea015e628af7efecc559346ec122a266d72"
+  },
+  {
+    "id": "cs_seller_query_b244d4aeab7a845d",
+    "origin": "san-quintin",
+    "destination": "tijuana",
+    "date": "2026-11-08",
+    "evidence_type": "dated_booking_query",
+    "retrieved_at": "2026-11-03",
+    "request_start_utc": "2026-11-03T08:08:36.069657+00:00",
+    "payload": {
+      "origin": "san-quintin",
+      "destination": "tijuana",
+      "date": "08-11-2026",
+      "passengers": [
+        "adult"
+      ],
+      "way": "departure",
+      "round": false
+    },
+    "search_status": 200,
+    "result_file": "rs_b244d4aeab7a845d_result_0.json",
+    "result_status": 200,
+    "trip_count": 0,
+    "line_ids": [],
+    "source_completion_status": "finished",
+    "returned_service_date": "2026-11-08",
+    "outcome": "no_online_offer_not_service_absence",
+    "request_end_utc": "2026-11-03T08:08:36.777633+00:00",
+    "response_sha256": "f4975e0bfa96526ec2bce0d1579ad14f66d889db5eff11a0b57370c72c23ed69"
+  },
+  {
+    "id": "cs_seller_query_858010b2dc577885",
+    "origin": "san-quintin",
+    "destination": "tijuana",
+    "date": "2026-11-09",
+    "evidence_type": "dated_booking_query",
+    "retrieved_at": "2026-11-03",
+    "request_start_utc": "2026-11-03T08:08:38.292022+00:00",
+    "payload": {
+      "origin": "san-quintin",
+      "destination": "tijuana",
+      "date": "09-11-2026",
+      "passengers": [
+        "adult"
+      ],
+      "way": "departure",
+      "round": false
+    },
+    "search_status": 200,
+    "result_file": "rs_858010b2dc577885_result_0.json",
+    "result_status": 200,
+    "trip_count": 0,
+    "line_ids": [],
+    "source_completion_status": "finished",
+    "returned_service_date": "2026-11-09",
+    "outcome": "no_online_offer_not_service_absence",
+    "request_end_utc": "2026-11-03T08:08:39.080298+00:00",
+    "response_sha256": "76b88c5933f980e92051e700184c36d6806a5ff81f35344fccefef6021cced05"
+  },
+  {
+    "id": "cs_seller_query_8e73ccabef7a9b21",
+    "origin": "san-quintin",
+    "destination": "tijuana",
+    "date": "2026-11-16",
+    "evidence_type": "dated_booking_query",
+    "retrieved_at": "2026-11-03",
+    "request_start_utc": "2026-11-03T08:08:40.585707+00:00",
+    "payload": {
+      "origin": "san-quintin",
+      "destination": "tijuana",
+      "date": "16-11-2026",
+      "passengers": [
+        "adult"
+      ],
+      "way": "departure",
+      "round": false
+    },
+    "search_status": 200,
+    "result_file": "rs_8e73ccabef7a9b21_result_0.json",
+    "result_status": 200,
+    "trip_count": 0,
+    "line_ids": [],
+    "source_completion_status": "finished",
+    "returned_service_date": "2026-11-16",
+    "outcome": "no_online_offer_not_service_absence",
+    "request_end_utc": "2026-11-03T08:08:41.294058+00:00",
+    "response_sha256": "998a4108709198411f088437ea1bd36a1a3b86b4803d7ef1a6365f5e09422cf2"
+  },
+  {
+    "id": "cs_seller_query_212ac2c5d3547c70",
+    "origin": "san-quintin",
+    "destination": "tijuana",
+    "date": "2026-11-29",
+    "evidence_type": "dated_booking_query",
+    "retrieved_at": "2026-11-03",
+    "request_start_utc": "2026-11-03T08:08:42.810106+00:00",
+    "payload": {
+      "origin": "san-quintin",
+      "destination": "tijuana",
+      "date": "29-11-2026",
+      "passengers": [
+        "adult"
+      ],
+      "way": "departure",
+      "round": false
+    },
+    "search_status": 200,
+    "result_file": "rs_212ac2c5d3547c70_result_0.json",
+    "result_status": 200,
+    "trip_count": 0,
+    "line_ids": [],
+    "source_completion_status": "finished",
+    "returned_service_date": "2026-11-29",
+    "outcome": "no_online_offer_not_service_absence",
+    "request_end_utc": "2026-11-03T08:08:43.477199+00:00",
+    "response_sha256": "b0a15d0eac9c95890436e8efaacbd7b29d1fd70789ae5e30fefa19ab1fed270d"
+  },
+  {
+    "id": "cs_seller_query_1b13a21da2f646cc",
+    "origin": "tijuana",
+    "destination": "san-quintin",
+    "date": "2026-11-03",
+    "evidence_type": "dated_booking_query",
+    "retrieved_at": "2026-11-02",
+    "request_start_utc": "2026-11-03T05:22:10.236078+00:00",
+    "payload": {
+      "origin": "tijuana",
+      "destination": "san-quintin",
+      "date": "03-11-2026",
+      "passengers": [
+        "adult"
+      ],
+      "way": "departure",
+      "round": false
+    },
+    "search_status": 200,
+    "result_file": "rs_1b13a21da2f646cc_result_2.json",
+    "result_status": 200,
+    "trip_count": 0,
+    "line_ids": [],
+    "source_completion_status": null,
+    "outcome": "no_online_offer_not_service_absence",
+    "request_end_utc": "2026-11-03T05:22:14.540889+00:00",
+    "response_sha256": "286be34878b9c5c4bdf3082a03df1bbc4a343f8b31cac359a7da42f16c38a35c"
+  },
+  {
+    "id": "cs_seller_query_731225cd1db81cf8",
+    "origin": "tijuana",
+    "destination": "san-quintin",
+    "date": "2026-11-07",
+    "evidence_type": "dated_booking_query",
+    "retrieved_at": "2026-11-03",
+    "request_start_utc": "2026-11-03T08:08:44.992750+00:00",
+    "payload": {
+      "origin": "tijuana",
+      "destination": "san-quintin",
+      "date": "07-11-2026",
+      "passengers": [
+        "adult"
+      ],
+      "way": "departure",
+      "round": false
+    },
+    "search_status": 200,
+    "result_file": "rs_731225cd1db81cf8_result_0.json",
+    "result_status": 200,
+    "trip_count": 0,
+    "line_ids": [],
+    "source_completion_status": "finished",
+    "returned_service_date": "2026-11-07",
+    "outcome": "no_online_offer_not_service_absence",
+    "request_end_utc": "2026-11-03T08:08:45.773511+00:00",
+    "response_sha256": "e3bfc9bcc4e1a747b62426a4f9e0cff4ac6e544664cc3775e23a112481f08f1c"
+  },
+  {
+    "id": "cs_seller_query_14a2f76223926a5e",
+    "origin": "tijuana",
+    "destination": "san-quintin",
+    "date": "2026-11-08",
+    "evidence_type": "dated_booking_query",
+    "retrieved_at": "2026-11-03",
+    "request_start_utc": "2026-11-03T08:08:47.287029+00:00",
+    "payload": {
+      "origin": "tijuana",
+      "destination": "san-quintin",
+      "date": "08-11-2026",
+      "passengers": [
+        "adult"
+      ],
+      "way": "departure",
+      "round": false
+    },
+    "search_status": 200,
+    "result_file": "rs_14a2f76223926a5e_result_0.json",
+    "result_status": 200,
+    "trip_count": 0,
+    "line_ids": [],
+    "source_completion_status": "finished",
+    "returned_service_date": "2026-11-08",
+    "outcome": "no_online_offer_not_service_absence",
+    "request_end_utc": "2026-11-03T08:08:47.945128+00:00",
+    "response_sha256": "65db7b1c04edc388b6970d24087bf9bbd964a60dbd6f0fd1164ea9bc626022c7"
+  },
+  {
+    "id": "cs_seller_query_b7e349a06f7186a9",
+    "origin": "tijuana",
+    "destination": "san-quintin",
+    "date": "2026-11-09",
+    "evidence_type": "dated_booking_query",
+    "retrieved_at": "2026-11-03",
+    "request_start_utc": "2026-11-03T08:08:49.461400+00:00",
+    "payload": {
+      "origin": "tijuana",
+      "destination": "san-quintin",
+      "date": "09-11-2026",
+      "passengers": [
+        "adult"
+      ],
+      "way": "departure",
+      "round": false
+    },
+    "search_status": 200,
+    "result_file": "rs_b7e349a06f7186a9_result_0.json",
+    "result_status": 200,
+    "trip_count": 0,
+    "line_ids": [],
+    "source_completion_status": "finished",
+    "returned_service_date": "2026-11-09",
+    "outcome": "no_online_offer_not_service_absence",
+    "request_end_utc": "2026-11-03T08:08:50.133871+00:00",
+    "response_sha256": "4da1c6be6d6ece3937c9c9b360d77a99dc5f15b69b8b132ab3dd884280275e78"
+  },
+  {
+    "id": "cs_seller_query_bcf0650d63dd559f",
+    "origin": "tijuana",
+    "destination": "san-quintin",
+    "date": "2026-11-16",
+    "evidence_type": "dated_booking_query",
+    "retrieved_at": "2026-11-03",
+    "request_start_utc": "2026-11-03T08:08:51.650815+00:00",
+    "payload": {
+      "origin": "tijuana",
+      "destination": "san-quintin",
+      "date": "16-11-2026",
+      "passengers": [
+        "adult"
+      ],
+      "way": "departure",
+      "round": false
+    },
+    "search_status": 200,
+    "result_file": "rs_bcf0650d63dd559f_result_0.json",
+    "result_status": 200,
+    "trip_count": 0,
+    "line_ids": [],
+    "source_completion_status": "finished",
+    "returned_service_date": "2026-11-16",
+    "outcome": "no_online_offer_not_service_absence",
+    "request_end_utc": "2026-11-03T08:08:52.282352+00:00",
+    "response_sha256": "607304b965da8e1f800edfd9ebbb53db4ccfec3e9c446ebcc7e499da4be36e09"
+  },
+  {
+    "id": "cs_seller_query_13c9222c3ae38dbd",
+    "origin": "tijuana",
+    "destination": "san-quintin",
+    "date": "2026-11-29",
+    "evidence_type": "dated_booking_query",
+    "retrieved_at": "2026-11-03",
+    "request_start_utc": "2026-11-03T08:08:53.790084+00:00",
+    "payload": {
+      "origin": "tijuana",
+      "destination": "san-quintin",
+      "date": "29-11-2026",
+      "passengers": [
+        "adult"
+      ],
+      "way": "departure",
+      "round": false
+    },
+    "search_status": 200,
+    "result_file": "rs_13c9222c3ae38dbd_result_0.json",
+    "result_status": 200,
+    "trip_count": 0,
+    "line_ids": [],
+    "source_completion_status": "finished",
+    "returned_service_date": "2026-11-29",
+    "outcome": "no_online_offer_not_service_absence",
+    "request_end_utc": "2026-11-03T08:08:54.492491+00:00",
+    "response_sha256": "8accc9cc23c4954ebccf32ce527d327576df0e4a7fd454144374476f0715ab7a"
+  },
+  {
+    "id": "cs_seller_query_65768dfd627d3e3c",
+    "origin": "tijuana",
+    "destination": "miahuatlan",
+    "date": "2026-11-03",
+    "evidence_type": "dated_booking_query",
+    "retrieved_at": "2026-11-03",
+    "request_start_utc": "2026-11-03T08:08:56.000992+00:00",
+    "payload": {
+      "origin": "tijuana",
+      "destination": "miahuatlan",
+      "date": "03-11-2026",
+      "passengers": [
+        "adult"
+      ],
+      "way": "departure",
+      "round": false
+    },
+    "search_status": 200,
+    "result_file": "rs_65768dfd627d3e3c_result_0.json",
+    "result_status": 200,
+    "trip_count": 0,
+    "line_ids": [],
+    "source_completion_status": "finished",
+    "returned_service_date": "2026-11-03",
+    "outcome": "no_online_offer_not_service_absence",
+    "request_end_utc": "2026-11-03T08:08:56.647147+00:00",
+    "response_sha256": "f281ba654ba9f4ed5ba18cb94485aee31175c2dab7c195e4ce4a1c5045ac3c7c"
+  },
+  {
+    "id": "cs_seller_query_523fcd8bca7a1fa8",
+    "origin": "tijuana",
+    "destination": "miahuatlan",
+    "date": "2026-11-07",
+    "evidence_type": "dated_booking_query",
+    "retrieved_at": "2026-11-03",
+    "request_start_utc": "2026-11-03T08:08:58.158843+00:00",
+    "payload": {
+      "origin": "tijuana",
+      "destination": "miahuatlan",
+      "date": "07-11-2026",
+      "passengers": [
+        "adult"
+      ],
+      "way": "departure",
+      "round": false
+    },
+    "search_status": 200,
+    "result_file": "rs_523fcd8bca7a1fa8_result_0.json",
+    "result_status": 200,
+    "trip_count": 0,
+    "line_ids": [],
+    "source_completion_status": "finished",
+    "returned_service_date": "2026-11-07",
+    "outcome": "no_online_offer_not_service_absence",
+    "request_end_utc": "2026-11-03T08:08:58.867060+00:00",
+    "response_sha256": "8bec1c74cedf5666361a7e4155a39deffcd435371f4b1d2545abd30ee86e333b"
+  },
+  {
+    "id": "cs_seller_query_6ffbf93118370eef",
+    "origin": "tijuana",
+    "destination": "miahuatlan",
+    "date": "2026-11-08",
+    "evidence_type": "dated_booking_query",
+    "retrieved_at": "2026-11-03",
+    "request_start_utc": "2026-11-03T08:09:00.381526+00:00",
+    "payload": {
+      "origin": "tijuana",
+      "destination": "miahuatlan",
+      "date": "08-11-2026",
+      "passengers": [
+        "adult"
+      ],
+      "way": "departure",
+      "round": false
+    },
+    "search_status": 200,
+    "result_file": "rs_6ffbf93118370eef_result_0.json",
+    "result_status": 200,
+    "trip_count": 0,
+    "line_ids": [],
+    "source_completion_status": "finished",
+    "returned_service_date": "2026-11-08",
+    "outcome": "no_online_offer_not_service_absence",
+    "request_end_utc": "2026-11-03T08:09:01.026875+00:00",
+    "response_sha256": "d61c2168c2f912e441f031736c2c491ebf77d906fe2dcf14dcf51eff06bc7ff1"
+  },
+  {
+    "id": "cs_seller_query_501757b2c68c622f",
+    "origin": "tijuana",
+    "destination": "miahuatlan",
+    "date": "2026-11-09",
+    "evidence_type": "dated_booking_query",
+    "retrieved_at": "2026-11-03",
+    "request_start_utc": "2026-11-03T08:09:02.542072+00:00",
+    "payload": {
+      "origin": "tijuana",
+      "destination": "miahuatlan",
+      "date": "09-11-2026",
+      "passengers": [
+        "adult"
+      ],
+      "way": "departure",
+      "round": false
+    },
+    "search_status": 200,
+    "result_file": "rs_501757b2c68c622f_result_0.json",
+    "result_status": 200,
+    "trip_count": 0,
+    "line_ids": [],
+    "source_completion_status": "finished",
+    "returned_service_date": "2026-11-09",
+    "outcome": "no_online_offer_not_service_absence",
+    "request_end_utc": "2026-11-03T08:09:03.335479+00:00",
+    "response_sha256": "ca47d5c4ef339e744722cb77d0952a3ff25f34cf1bcfdbffe982de58338ed139"
+  },
+  {
+    "id": "cs_seller_query_7b18e0f1d56ac91f",
+    "origin": "tijuana",
+    "destination": "miahuatlan",
+    "date": "2026-11-16",
+    "evidence_type": "dated_booking_query",
+    "retrieved_at": "2026-11-03",
+    "request_start_utc": "2026-11-03T08:09:04.850119+00:00",
+    "payload": {
+      "origin": "tijuana",
+      "destination": "miahuatlan",
+      "date": "16-11-2026",
+      "passengers": [
+        "adult"
+      ],
+      "way": "departure",
+      "round": false
+    },
+    "search_status": 200,
+    "result_file": "rs_7b18e0f1d56ac91f_result_0.json",
+    "result_status": 200,
+    "trip_count": 0,
+    "line_ids": [],
+    "source_completion_status": "finished",
+    "returned_service_date": "2026-11-16",
+    "outcome": "no_online_offer_not_service_absence",
+    "request_end_utc": "2026-11-03T08:09:05.647228+00:00",
+    "response_sha256": "bf0ff4fe504c8a437b081403b9bb53d3cf83e5ff80fffc3d2ab0c332b4136721"
+  },
+  {
+    "id": "cs_seller_query_39f4d9f28cc873fe",
+    "origin": "tijuana",
+    "destination": "miahuatlan",
+    "date": "2026-11-29",
+    "evidence_type": "dated_booking_query",
+    "retrieved_at": "2026-11-03",
+    "request_start_utc": "2026-11-03T08:09:07.161102+00:00",
+    "payload": {
+      "origin": "tijuana",
+      "destination": "miahuatlan",
+      "date": "29-11-2026",
+      "passengers": [
+        "adult"
+      ],
+      "way": "departure",
+      "round": false
+    },
+    "search_status": 200,
+    "result_file": "rs_39f4d9f28cc873fe_result_0.json",
+    "result_status": 200,
+    "trip_count": 0,
+    "line_ids": [],
+    "source_completion_status": "finished",
+    "returned_service_date": "2026-11-29",
+    "outcome": "no_online_offer_not_service_absence",
+    "request_end_utc": "2026-11-03T08:09:07.838697+00:00",
+    "response_sha256": "8a81877f1fa8420acfa754c31d67be2a66c64fd12e75be1e156af1d87726d313"
+  },
+  {
+    "id": "cs_seller_query_a1a1f4a0bfb40d0a",
+    "origin": "miahuatlan",
+    "destination": "tijuana",
+    "date": "2026-11-03",
+    "evidence_type": "dated_booking_query",
+    "retrieved_at": "2026-11-03",
+    "request_start_utc": "2026-11-03T08:09:09.350300+00:00",
+    "payload": {
+      "origin": "miahuatlan",
+      "destination": "tijuana",
+      "date": "03-11-2026",
+      "passengers": [
+        "adult"
+      ],
+      "way": "departure",
+      "round": false
+    },
+    "search_status": 200,
+    "result_file": "rs_a1a1f4a0bfb40d0a_result_0.json",
+    "result_status": 200,
+    "trip_count": 0,
+    "line_ids": [],
+    "source_completion_status": "finished",
+    "returned_service_date": "2026-11-03",
+    "outcome": "no_online_offer_not_service_absence",
+    "request_end_utc": "2026-11-03T08:09:10.266974+00:00",
+    "response_sha256": "79bc4f72aff3aabeb577eed2b5224df0d24306db467634d485fdaafb6213be28"
+  },
+  {
+    "id": "cs_seller_query_bd5ab0c68c01bd25",
+    "origin": "miahuatlan",
+    "destination": "tijuana",
+    "date": "2026-11-07",
+    "evidence_type": "dated_booking_query",
+    "retrieved_at": "2026-11-03",
+    "request_start_utc": "2026-11-03T08:09:11.774390+00:00",
+    "payload": {
+      "origin": "miahuatlan",
+      "destination": "tijuana",
+      "date": "07-11-2026",
+      "passengers": [
+        "adult"
+      ],
+      "way": "departure",
+      "round": false
+    },
+    "search_status": 200,
+    "result_file": "rs_bd5ab0c68c01bd25_result_0.json",
+    "result_status": 200,
+    "trip_count": 0,
+    "line_ids": [],
+    "source_completion_status": "finished",
+    "returned_service_date": "2026-11-07",
+    "outcome": "no_online_offer_not_service_absence",
+    "request_end_utc": "2026-11-03T08:09:12.501365+00:00",
+    "response_sha256": "c311744e754a6fa93e21fe806b075fff1638394f6cda41697ec35506f543ffa3"
+  },
+  {
+    "id": "cs_seller_query_bf6d24ec66421b77",
+    "origin": "miahuatlan",
+    "destination": "tijuana",
+    "date": "2026-11-08",
+    "evidence_type": "dated_booking_query",
+    "retrieved_at": "2026-11-03",
+    "request_start_utc": "2026-11-03T08:09:14.017693+00:00",
+    "payload": {
+      "origin": "miahuatlan",
+      "destination": "tijuana",
+      "date": "08-11-2026",
+      "passengers": [
+        "adult"
+      ],
+      "way": "departure",
+      "round": false
+    },
+    "search_status": 200,
+    "result_file": "rs_bf6d24ec66421b77_result_0.json",
+    "result_status": 200,
+    "trip_count": 0,
+    "line_ids": [],
+    "source_completion_status": "finished",
+    "returned_service_date": "2026-11-08",
+    "outcome": "no_online_offer_not_service_absence",
+    "request_end_utc": "2026-11-03T08:09:14.798064+00:00",
+    "response_sha256": "88ef8d9488384c9edc7f12ca02740b565ad0bdfe9a6bba4ea13411c6b3145f8f"
+  },
+  {
+    "id": "cs_seller_query_d7a62f8476bf129a",
+    "origin": "miahuatlan",
+    "destination": "tijuana",
+    "date": "2026-11-09",
+    "evidence_type": "dated_booking_query",
+    "retrieved_at": "2026-11-03",
+    "request_start_utc": "2026-11-03T08:09:16.314188+00:00",
+    "payload": {
+      "origin": "miahuatlan",
+      "destination": "tijuana",
+      "date": "09-11-2026",
+      "passengers": [
+        "adult"
+      ],
+      "way": "departure",
+      "round": false
+    },
+    "search_status": 200,
+    "result_file": "rs_d7a62f8476bf129a_result_0.json",
+    "result_status": 200,
+    "trip_count": 0,
+    "line_ids": [],
+    "source_completion_status": "finished",
+    "returned_service_date": "2026-11-09",
+    "outcome": "no_online_offer_not_service_absence",
+    "request_end_utc": "2026-11-03T08:09:16.949644+00:00",
+    "response_sha256": "b822780cbd4857bbb92ac0916e4196ad025715fe6cc3b028f27e86e859490021"
+  },
+  {
+    "id": "cs_seller_query_4b1d8aa6ff94dc9a",
+    "origin": "miahuatlan",
+    "destination": "tijuana",
+    "date": "2026-11-16",
+    "evidence_type": "dated_booking_query",
+    "retrieved_at": "2026-11-03",
+    "request_start_utc": "2026-11-03T08:09:18.467187+00:00",
+    "payload": {
+      "origin": "miahuatlan",
+      "destination": "tijuana",
+      "date": "16-11-2026",
+      "passengers": [
+        "adult"
+      ],
+      "way": "departure",
+      "round": false
+    },
+    "search_status": 200,
+    "result_file": "rs_4b1d8aa6ff94dc9a_result_0.json",
+    "result_status": 200,
+    "trip_count": 0,
+    "line_ids": [],
+    "source_completion_status": "finished",
+    "returned_service_date": "2026-11-16",
+    "outcome": "no_online_offer_not_service_absence",
+    "request_end_utc": "2026-11-03T08:09:19.190608+00:00",
+    "response_sha256": "cad7efc4f3d630e6165e93576ade5fe3327c1e53048bf2f5f20eab3db1fd2d50"
+  },
+  {
+    "id": "cs_seller_query_b1c3daf1a481ecd5",
+    "origin": "miahuatlan",
+    "destination": "tijuana",
+    "date": "2026-11-29",
+    "evidence_type": "dated_booking_query",
+    "retrieved_at": "2026-11-03",
+    "request_start_utc": "2026-11-03T08:09:20.707999+00:00",
+    "payload": {
+      "origin": "miahuatlan",
+      "destination": "tijuana",
+      "date": "29-11-2026",
+      "passengers": [
+        "adult"
+      ],
+      "way": "departure",
+      "round": false
+    },
+    "search_status": 200,
+    "result_file": "rs_b1c3daf1a481ecd5_result_0.json",
+    "result_status": 200,
+    "trip_count": 0,
+    "line_ids": [],
+    "source_completion_status": "finished",
+    "returned_service_date": "2026-11-29",
+    "outcome": "no_online_offer_not_service_absence",
+    "request_end_utc": "2026-11-03T08:09:21.366017+00:00",
+    "response_sha256": "ae6b858b848509ba3b4b91a043b21725ff5dd77dd43f5258482904d0d6181529"
+  },
+  {
+    "id": "cs_seller_query_36780f84386fdf32",
+    "origin": "tijuana",
+    "destination": "nochixtlan",
+    "date": "2026-11-03",
+    "evidence_type": "dated_booking_query",
+    "retrieved_at": "2026-11-03",
+    "request_start_utc": "2026-11-03T08:09:22.882175+00:00",
+    "payload": {
+      "origin": "tijuana",
+      "destination": "nochixtlan",
+      "date": "03-11-2026",
+      "passengers": [
+        "adult"
+      ],
+      "way": "departure",
+      "round": false
+    },
+    "search_status": 502,
+    "outcome": "query_http_error_not_operating_status",
+    "request_end_utc": "2026-11-03T08:09:23.076984+00:00"
+  },
+  {
+    "id": "cs_seller_query_c23b137efc119f6c",
+    "origin": "tijuana",
+    "destination": "nochixtlan",
+    "date": "2026-11-07",
+    "evidence_type": "dated_booking_query",
+    "retrieved_at": "2026-11-03",
+    "request_start_utc": "2026-11-03T08:09:24.591452+00:00",
+    "payload": {
+      "origin": "tijuana",
+      "destination": "nochixtlan",
+      "date": "07-11-2026",
+      "passengers": [
+        "adult"
+      ],
+      "way": "departure",
+      "round": false
+    },
+    "search_status": 200,
+    "result_file": "rs_c23b137efc119f6c_result_0.json",
+    "result_status": 200,
+    "trip_count": 0,
+    "line_ids": [],
+    "source_completion_status": "finished",
+    "returned_service_date": "2026-11-07",
+    "outcome": "no_online_offer_not_service_absence",
+    "request_end_utc": "2026-11-03T08:09:25.311443+00:00",
+    "response_sha256": "5d4a4ec8fbcd2f89d1472bb6a273af3a6ca646351b65141de478ac462a896d67"
+  },
+  {
+    "id": "cs_seller_query_8ab6fa554792a06d",
+    "origin": "tijuana",
+    "destination": "nochixtlan",
+    "date": "2026-11-08",
+    "evidence_type": "dated_booking_query",
+    "retrieved_at": "2026-11-03",
+    "request_start_utc": "2026-11-03T08:09:26.827823+00:00",
+    "payload": {
+      "origin": "tijuana",
+      "destination": "nochixtlan",
+      "date": "08-11-2026",
+      "passengers": [
+        "adult"
+      ],
+      "way": "departure",
+      "round": false
+    },
+    "search_status": 200,
+    "result_file": "rs_8ab6fa554792a06d_result_0.json",
+    "result_status": 200,
+    "trip_count": 0,
+    "line_ids": [],
+    "source_completion_status": "finished",
+    "returned_service_date": "2026-11-08",
+    "outcome": "no_online_offer_not_service_absence",
+    "request_end_utc": "2026-11-03T08:09:27.545005+00:00",
+    "response_sha256": "297b4b4b96ca678058ad489bbd5818db93db1b94cf56709dbada6f3cf06ad65a"
+  },
+  {
+    "id": "cs_seller_query_a39fdba2df77508c",
+    "origin": "tijuana",
+    "destination": "nochixtlan",
+    "date": "2026-11-09",
+    "evidence_type": "dated_booking_query",
+    "retrieved_at": "2026-11-03",
+    "request_start_utc": "2026-11-03T08:09:29.059225+00:00",
+    "payload": {
+      "origin": "tijuana",
+      "destination": "nochixtlan",
+      "date": "09-11-2026",
+      "passengers": [
+        "adult"
+      ],
+      "way": "departure",
+      "round": false
+    },
+    "search_status": 200,
+    "result_file": "rs_a39fdba2df77508c_result_0.json",
+    "result_status": 200,
+    "trip_count": 0,
+    "line_ids": [],
+    "source_completion_status": "finished",
+    "returned_service_date": "2026-11-09",
+    "outcome": "no_online_offer_not_service_absence",
+    "request_end_utc": "2026-11-03T08:09:29.685005+00:00",
+    "response_sha256": "280ca88283e545729ff3b34d6890a16012c5c57a0f7e11b835a0deee016dc4dd"
+  },
+  {
+    "id": "cs_seller_query_472a2b4e90066392",
+    "origin": "tijuana",
+    "destination": "nochixtlan",
+    "date": "2026-11-16",
+    "evidence_type": "dated_booking_query",
+    "retrieved_at": "2026-11-03",
+    "request_start_utc": "2026-11-03T08:09:31.196650+00:00",
+    "payload": {
+      "origin": "tijuana",
+      "destination": "nochixtlan",
+      "date": "16-11-2026",
+      "passengers": [
+        "adult"
+      ],
+      "way": "departure",
+      "round": false
+    },
+    "search_status": 200,
+    "result_file": "rs_472a2b4e90066392_result_0.json",
+    "result_status": 200,
+    "trip_count": 0,
+    "line_ids": [],
+    "source_completion_status": "finished",
+    "returned_service_date": "2026-11-16",
+    "outcome": "no_online_offer_not_service_absence",
+    "request_end_utc": "2026-11-03T08:09:31.971286+00:00",
+    "response_sha256": "89bd9b3d03f47c9e40b11edb72bbd4561cafd2406f9c64145104c00586bd1ee2"
+  },
+  {
+    "id": "cs_seller_query_b029621a4ad6ed8e",
+    "origin": "tijuana",
+    "destination": "nochixtlan",
+    "date": "2026-11-29",
+    "evidence_type": "dated_booking_query",
+    "retrieved_at": "2026-11-03",
+    "request_start_utc": "2026-11-03T08:09:33.486162+00:00",
+    "payload": {
+      "origin": "tijuana",
+      "destination": "nochixtlan",
+      "date": "29-11-2026",
+      "passengers": [
+        "adult"
+      ],
+      "way": "departure",
+      "round": false
+    },
+    "search_status": 200,
+    "result_file": "rs_b029621a4ad6ed8e_result_0.json",
+    "result_status": 200,
+    "trip_count": 0,
+    "line_ids": [],
+    "source_completion_status": "finished",
+    "returned_service_date": "2026-11-29",
+    "outcome": "no_online_offer_not_service_absence",
+    "request_end_utc": "2026-11-03T08:09:34.181494+00:00",
+    "response_sha256": "df61a26bb11c6690343ced96b76b07913d1af65238b9b94006d3c80f4857aa24"
+  },
+  {
+    "id": "cs_seller_query_f92f0a0353f9ac0f",
+    "origin": "nochixtlan",
+    "destination": "tijuana",
+    "date": "2026-11-03",
+    "evidence_type": "dated_booking_query",
+    "retrieved_at": "2026-11-03",
+    "request_start_utc": "2026-11-03T08:09:35.698140+00:00",
+    "payload": {
+      "origin": "nochixtlan",
+      "destination": "tijuana",
+      "date": "03-11-2026",
+      "passengers": [
+        "adult"
+      ],
+      "way": "departure",
+      "round": false
+    },
+    "search_status": 200,
+    "result_file": "rs_f92f0a0353f9ac0f_result_0.json",
+    "result_status": 200,
+    "trip_count": 0,
+    "line_ids": [],
+    "source_completion_status": "finished",
+    "returned_service_date": "2026-11-03",
+    "outcome": "no_online_offer_not_service_absence",
+    "request_end_utc": "2026-11-03T08:09:36.437250+00:00",
+    "response_sha256": "01f128d1431bb58fcad4bcc840beb30a16381cdb1654de92fba81de14795f8a9"
+  },
+  {
+    "id": "cs_seller_query_e2e1da861b1e0877",
+    "origin": "nochixtlan",
+    "destination": "tijuana",
+    "date": "2026-11-07",
+    "evidence_type": "dated_booking_query",
+    "retrieved_at": "2026-11-03",
+    "request_start_utc": "2026-11-03T08:09:37.954360+00:00",
+    "payload": {
+      "origin": "nochixtlan",
+      "destination": "tijuana",
+      "date": "07-11-2026",
+      "passengers": [
+        "adult"
+      ],
+      "way": "departure",
+      "round": false
+    },
+    "search_status": 200,
+    "result_file": "rs_e2e1da861b1e0877_result_0.json",
+    "result_status": 200,
+    "trip_count": 0,
+    "line_ids": [],
+    "source_completion_status": "finished",
+    "returned_service_date": "2026-11-07",
+    "outcome": "no_online_offer_not_service_absence",
+    "request_end_utc": "2026-11-03T08:09:38.607674+00:00",
+    "response_sha256": "3b7c0f813b917a0fb555331fd996942fd0467d30c79fcc633a9fc8157b59cf67"
+  },
+  {
+    "id": "cs_seller_query_e9ca64cfe4c76fd6",
+    "origin": "nochixtlan",
+    "destination": "tijuana",
+    "date": "2026-11-08",
+    "evidence_type": "dated_booking_query",
+    "retrieved_at": "2026-11-03",
+    "request_start_utc": "2026-11-03T08:09:40.123634+00:00",
+    "payload": {
+      "origin": "nochixtlan",
+      "destination": "tijuana",
+      "date": "08-11-2026",
+      "passengers": [
+        "adult"
+      ],
+      "way": "departure",
+      "round": false
+    },
+    "search_status": 200,
+    "result_file": "rs_e9ca64cfe4c76fd6_result_0.json",
+    "result_status": 200,
+    "trip_count": 0,
+    "line_ids": [],
+    "source_completion_status": "finished",
+    "returned_service_date": "2026-11-08",
+    "outcome": "no_online_offer_not_service_absence",
+    "request_end_utc": "2026-11-03T08:09:40.813225+00:00",
+    "response_sha256": "544177ebc22b16a34575b3b1bfe1b939ca6c212f91ce983030982e79b12a606b"
+  },
+  {
+    "id": "cs_seller_query_77a1195003801037",
+    "origin": "nochixtlan",
+    "destination": "tijuana",
+    "date": "2026-11-09",
+    "evidence_type": "dated_booking_query",
+    "retrieved_at": "2026-11-03",
+    "request_start_utc": "2026-11-03T08:09:42.322299+00:00",
+    "payload": {
+      "origin": "nochixtlan",
+      "destination": "tijuana",
+      "date": "09-11-2026",
+      "passengers": [
+        "adult"
+      ],
+      "way": "departure",
+      "round": false
+    },
+    "search_status": 200,
+    "result_file": "rs_77a1195003801037_result_0.json",
+    "result_status": 200,
+    "trip_count": 0,
+    "line_ids": [],
+    "source_completion_status": "finished",
+    "returned_service_date": "2026-11-09",
+    "outcome": "no_online_offer_not_service_absence",
+    "request_end_utc": "2026-11-03T08:09:43.207560+00:00",
+    "response_sha256": "2ebd341d9e25367c4dbb1a81f17195e521a8094aba971d8fc8d98e3b7e4377ae"
+  },
+  {
+    "id": "cs_seller_query_aa381c8b8b2aea8f",
+    "origin": "nochixtlan",
+    "destination": "tijuana",
+    "date": "2026-11-16",
+    "evidence_type": "dated_booking_query",
+    "retrieved_at": "2026-11-03",
+    "request_start_utc": "2026-11-03T08:09:44.722930+00:00",
+    "payload": {
+      "origin": "nochixtlan",
+      "destination": "tijuana",
+      "date": "16-11-2026",
+      "passengers": [
+        "adult"
+      ],
+      "way": "departure",
+      "round": false
+    },
+    "search_status": 200,
+    "result_file": "rs_aa381c8b8b2aea8f_result_0.json",
+    "result_status": 200,
+    "trip_count": 0,
+    "line_ids": [],
+    "source_completion_status": "finished",
+    "returned_service_date": "2026-11-16",
+    "outcome": "no_online_offer_not_service_absence",
+    "request_end_utc": "2026-11-03T08:09:45.550414+00:00",
+    "response_sha256": "a80b66d28947b8ad52432c379eb8ec5a47f103c52087f15ce6185a1a7137787e"
+  },
+  {
+    "id": "cs_seller_query_8181f3ee68741985",
+    "origin": "nochixtlan",
+    "destination": "tijuana",
+    "date": "2026-11-29",
+    "evidence_type": "dated_booking_query",
+    "retrieved_at": "2026-11-03",
+    "request_start_utc": "2026-11-03T08:09:47.066914+00:00",
+    "payload": {
+      "origin": "nochixtlan",
+      "destination": "tijuana",
+      "date": "29-11-2026",
+      "passengers": [
+        "adult"
+      ],
+      "way": "departure",
+      "round": false
+    },
+    "search_status": 200,
+    "result_file": "rs_8181f3ee68741985_result_0.json",
+    "result_status": 200,
+    "trip_count": 0,
+    "line_ids": [],
+    "source_completion_status": "finished",
+    "returned_service_date": "2026-11-29",
+    "outcome": "no_online_offer_not_service_absence",
+    "request_end_utc": "2026-11-03T08:09:48.047723+00:00",
+    "response_sha256": "5780773600d51a51f85eca58849f10ca2b45feb6589eaf55f9394c47c4d2d3ac"
+  },
+  {
+    "id": "cs_seller_query_7b270692f75c33a6",
+    "origin": "tijuana",
+    "destination": "chalcatongo-de-hidalgo",
+    "date": "2026-11-03",
+    "evidence_type": "dated_booking_query",
+    "retrieved_at": "2026-11-03",
+    "request_start_utc": "2026-11-03T08:09:49.563227+00:00",
+    "payload": {
+      "origin": "tijuana",
+      "destination": "chalcatongo-de-hidalgo",
+      "date": "03-11-2026",
+      "passengers": [
+        "adult"
+      ],
+      "way": "departure",
+      "round": false
+    },
+    "search_status": 200,
+    "result_file": "rs_7b270692f75c33a6_result_0.json",
+    "result_status": 200,
+    "trip_count": 0,
+    "line_ids": [],
+    "source_completion_status": "finished",
+    "returned_service_date": "2026-11-03",
+    "outcome": "no_online_offer_not_service_absence",
+    "request_end_utc": "2026-11-03T08:09:50.271622+00:00",
+    "response_sha256": "015f6b7eaf82e5c92b03053dc8be24e2d833d63948066583b434bd178fbc08ca"
+  },
+  {
+    "id": "cs_seller_query_d2bca7c2a99b3884",
+    "origin": "tijuana",
+    "destination": "chalcatongo-de-hidalgo",
+    "date": "2026-11-07",
+    "evidence_type": "dated_booking_query",
+    "retrieved_at": "2026-11-03",
+    "request_start_utc": "2026-11-03T08:09:51.787340+00:00",
+    "payload": {
+      "origin": "tijuana",
+      "destination": "chalcatongo-de-hidalgo",
+      "date": "07-11-2026",
+      "passengers": [
+        "adult"
+      ],
+      "way": "departure",
+      "round": false
+    },
+    "search_status": 200,
+    "result_file": "rs_d2bca7c2a99b3884_result_0.json",
+    "result_status": 200,
+    "trip_count": 0,
+    "line_ids": [],
+    "source_completion_status": "finished",
+    "returned_service_date": "2026-11-07",
+    "outcome": "no_online_offer_not_service_absence",
+    "request_end_utc": "2026-11-03T08:09:52.509607+00:00",
+    "response_sha256": "9caab7d19f4f880a84acda030b739e1f847809d1c62beaa458e22e64e961854b"
+  },
+  {
+    "id": "cs_seller_query_3495788bbeed1a2c",
+    "origin": "tijuana",
+    "destination": "chalcatongo-de-hidalgo",
+    "date": "2026-11-08",
+    "evidence_type": "dated_booking_query",
+    "retrieved_at": "2026-11-03",
+    "request_start_utc": "2026-11-03T08:09:54.015980+00:00",
+    "payload": {
+      "origin": "tijuana",
+      "destination": "chalcatongo-de-hidalgo",
+      "date": "08-11-2026",
+      "passengers": [
+        "adult"
+      ],
+      "way": "departure",
+      "round": false
+    },
+    "search_status": 200,
+    "result_file": "rs_3495788bbeed1a2c_result_0.json",
+    "result_status": 200,
+    "trip_count": 0,
+    "line_ids": [],
+    "source_completion_status": "finished",
+    "returned_service_date": "2026-11-08",
+    "outcome": "no_online_offer_not_service_absence",
+    "request_end_utc": "2026-11-03T08:09:54.895446+00:00",
+    "response_sha256": "c8d565c93cd32fa69ae947f1347b1907c5d3dfdc3bbb52c6b6597dae920d0856"
+  },
+  {
+    "id": "cs_seller_query_4d77b1e629f90573",
+    "origin": "tijuana",
+    "destination": "chalcatongo-de-hidalgo",
+    "date": "2026-11-09",
+    "evidence_type": "dated_booking_query",
+    "retrieved_at": "2026-11-03",
+    "request_start_utc": "2026-11-03T08:09:56.409594+00:00",
+    "payload": {
+      "origin": "tijuana",
+      "destination": "chalcatongo-de-hidalgo",
+      "date": "09-11-2026",
+      "passengers": [
+        "adult"
+      ],
+      "way": "departure",
+      "round": false
+    },
+    "search_status": 200,
+    "result_file": "rs_4d77b1e629f90573_result_0.json",
+    "result_status": 200,
+    "trip_count": 0,
+    "line_ids": [],
+    "source_completion_status": "finished",
+    "returned_service_date": "2026-11-09",
+    "outcome": "no_online_offer_not_service_absence",
+    "request_end_utc": "2026-11-03T08:09:56.983767+00:00",
+    "response_sha256": "6788913dcfc180da0cc5c41fe5699c4695ada3b351641624265ad25c907acc02"
+  },
+  {
+    "id": "cs_seller_query_617648321b871156",
+    "origin": "tijuana",
+    "destination": "chalcatongo-de-hidalgo",
+    "date": "2026-11-16",
+    "evidence_type": "dated_booking_query",
+    "retrieved_at": "2026-11-03",
+    "request_start_utc": "2026-11-03T08:09:58.496428+00:00",
+    "payload": {
+      "origin": "tijuana",
+      "destination": "chalcatongo-de-hidalgo",
+      "date": "16-11-2026",
+      "passengers": [
+        "adult"
+      ],
+      "way": "departure",
+      "round": false
+    },
+    "search_status": 200,
+    "result_file": "rs_617648321b871156_result_0.json",
+    "result_status": 200,
+    "trip_count": 0,
+    "line_ids": [],
+    "source_completion_status": "finished",
+    "returned_service_date": "2026-11-16",
+    "outcome": "no_online_offer_not_service_absence",
+    "request_end_utc": "2026-11-03T08:09:59.084356+00:00",
+    "response_sha256": "83650bc988b891b0f184c04348b2019ba59c3c0cf0ff30efd3fd07fd7cf17c71"
+  },
+  {
+    "id": "cs_seller_query_9527412566461682",
+    "origin": "tijuana",
+    "destination": "chalcatongo-de-hidalgo",
+    "date": "2026-11-29",
+    "evidence_type": "dated_booking_query",
+    "retrieved_at": "2026-11-03",
+    "request_start_utc": "2026-11-03T08:10:00.596341+00:00",
+    "payload": {
+      "origin": "tijuana",
+      "destination": "chalcatongo-de-hidalgo",
+      "date": "29-11-2026",
+      "passengers": [
+        "adult"
+      ],
+      "way": "departure",
+      "round": false
+    },
+    "search_status": 200,
+    "result_file": "rs_9527412566461682_result_0.json",
+    "result_status": 200,
+    "trip_count": 0,
+    "line_ids": [],
+    "source_completion_status": "finished",
+    "returned_service_date": "2026-11-29",
+    "outcome": "no_online_offer_not_service_absence",
+    "request_end_utc": "2026-11-03T08:10:01.672759+00:00",
+    "response_sha256": "4284dcffd3d0d5c642d7d08db42ae62a837c4857b85f6981726f6d8b20ce25f8"
+  },
+  {
+    "id": "cs_seller_query_a66206d84f93c7ca",
+    "origin": "chalcatongo-de-hidalgo",
+    "destination": "tijuana",
+    "date": "2026-11-03",
+    "evidence_type": "dated_booking_query",
+    "retrieved_at": "2026-11-03",
+    "request_start_utc": "2026-11-03T08:10:03.189299+00:00",
+    "payload": {
+      "origin": "chalcatongo-de-hidalgo",
+      "destination": "tijuana",
+      "date": "03-11-2026",
+      "passengers": [
+        "adult"
+      ],
+      "way": "departure",
+      "round": false
+    },
+    "search_status": 200,
+    "result_file": "rs_a66206d84f93c7ca_result_0.json",
+    "result_status": 200,
+    "trip_count": 0,
+    "line_ids": [],
+    "source_completion_status": "finished",
+    "returned_service_date": "2026-11-03",
+    "outcome": "no_online_offer_not_service_absence",
+    "request_end_utc": "2026-11-03T08:10:04.126852+00:00",
+    "response_sha256": "bc95a4730cab66812b68c04d487f7851306e8cf9b3a98cbfc39c386e7177e1d3"
+  },
+  {
+    "id": "cs_seller_query_b3940ebbed9e8bfd",
+    "origin": "chalcatongo-de-hidalgo",
+    "destination": "tijuana",
+    "date": "2026-11-07",
+    "evidence_type": "dated_booking_query",
+    "retrieved_at": "2026-11-03",
+    "request_start_utc": "2026-11-03T08:10:05.640101+00:00",
+    "payload": {
+      "origin": "chalcatongo-de-hidalgo",
+      "destination": "tijuana",
+      "date": "07-11-2026",
+      "passengers": [
+        "adult"
+      ],
+      "way": "departure",
+      "round": false
+    },
+    "search_status": 200,
+    "result_file": "rs_b3940ebbed9e8bfd_result_0.json",
+    "result_status": 200,
+    "trip_count": 0,
+    "line_ids": [],
+    "source_completion_status": "finished",
+    "returned_service_date": "2026-11-07",
+    "outcome": "no_online_offer_not_service_absence",
+    "request_end_utc": "2026-11-03T08:10:06.402001+00:00",
+    "response_sha256": "52c75f1f13977912d278622687c47905137a50e8fa2d53fc6705a48f08b61337"
+  },
+  {
+    "id": "cs_seller_query_ab8adc8b14927261",
+    "origin": "chalcatongo-de-hidalgo",
+    "destination": "tijuana",
+    "date": "2026-11-08",
+    "evidence_type": "dated_booking_query",
+    "retrieved_at": "2026-11-03",
+    "request_start_utc": "2026-11-03T08:10:07.918621+00:00",
+    "payload": {
+      "origin": "chalcatongo-de-hidalgo",
+      "destination": "tijuana",
+      "date": "08-11-2026",
+      "passengers": [
+        "adult"
+      ],
+      "way": "departure",
+      "round": false
+    },
+    "search_status": 200,
+    "result_file": "rs_ab8adc8b14927261_result_0.json",
+    "result_status": 200,
+    "trip_count": 0,
+    "line_ids": [],
+    "source_completion_status": "finished",
+    "returned_service_date": "2026-11-08",
+    "outcome": "no_online_offer_not_service_absence",
+    "request_end_utc": "2026-11-03T08:10:08.827559+00:00",
+    "response_sha256": "dbb394c9597e69d692a695016002f1eb3d9aecfd539316422af2f4c969d1ff23"
+  },
+  {
+    "id": "cs_seller_query_21fc0dc7dcc02e59",
+    "origin": "chalcatongo-de-hidalgo",
+    "destination": "tijuana",
+    "date": "2026-11-09",
+    "evidence_type": "dated_booking_query",
+    "retrieved_at": "2026-11-03",
+    "request_start_utc": "2026-11-03T08:10:10.344287+00:00",
+    "payload": {
+      "origin": "chalcatongo-de-hidalgo",
+      "destination": "tijuana",
+      "date": "09-11-2026",
+      "passengers": [
+        "adult"
+      ],
+      "way": "departure",
+      "round": false
+    },
+    "search_status": 200,
+    "result_file": "rs_21fc0dc7dcc02e59_result_0.json",
+    "result_status": 200,
+    "trip_count": 0,
+    "line_ids": [],
+    "source_completion_status": "finished",
+    "returned_service_date": "2026-11-09",
+    "outcome": "no_online_offer_not_service_absence",
+    "request_end_utc": "2026-11-03T08:10:11.920491+00:00",
+    "response_sha256": "65ae71e91afe632b2306f62f5ea245c80c1f8d7390e0a2aa5fc5bf441b4df0df"
+  },
+  {
+    "id": "cs_seller_query_41088af37830d273",
+    "origin": "chalcatongo-de-hidalgo",
+    "destination": "tijuana",
+    "date": "2026-11-16",
+    "evidence_type": "dated_booking_query",
+    "retrieved_at": "2026-11-03",
+    "request_start_utc": "2026-11-03T08:10:13.431313+00:00",
+    "payload": {
+      "origin": "chalcatongo-de-hidalgo",
+      "destination": "tijuana",
+      "date": "16-11-2026",
+      "passengers": [
+        "adult"
+      ],
+      "way": "departure",
+      "round": false
+    },
+    "search_status": 200,
+    "result_file": "rs_41088af37830d273_result_0.json",
+    "result_status": 200,
+    "trip_count": 0,
+    "line_ids": [],
+    "source_completion_status": "finished",
+    "returned_service_date": "2026-11-16",
+    "outcome": "no_online_offer_not_service_absence",
+    "request_end_utc": "2026-11-03T08:10:14.322489+00:00",
+    "response_sha256": "a9c80cf03b04c27cd142793c501d4cd6a00b0d7dd1a30897c670ccb71e5eb10c"
+  },
+  {
+    "id": "cs_seller_query_d9ef0bfb8567b038",
+    "origin": "chalcatongo-de-hidalgo",
+    "destination": "tijuana",
+    "date": "2026-11-29",
+    "evidence_type": "dated_booking_query",
+    "retrieved_at": "2026-11-03",
+    "request_start_utc": "2026-11-03T08:10:15.839087+00:00",
+    "payload": {
+      "origin": "chalcatongo-de-hidalgo",
+      "destination": "tijuana",
+      "date": "29-11-2026",
+      "passengers": [
+        "adult"
+      ],
+      "way": "departure",
+      "round": false
+    },
+    "search_status": 200,
+    "result_file": "rs_d9ef0bfb8567b038_result_0.json",
+    "result_status": 200,
+    "trip_count": 0,
+    "line_ids": [],
+    "source_completion_status": "finished",
+    "returned_service_date": "2026-11-29",
+    "outcome": "no_online_offer_not_service_absence",
+    "request_end_utc": "2026-11-03T08:10:16.581038+00:00",
+    "response_sha256": "55ff51fb7eb2aba122e1ee722ea46085a3c33f5beeb86ec2f184a4b6b07f33c4"
+  },
+  {
+    "id": "cs_seller_query_a70517507ab965cf",
+    "origin": "mexicali",
+    "destination": "oaxaca-de-juarez",
+    "date": "2026-11-03",
+    "evidence_type": "dated_booking_query",
+    "retrieved_at": "2026-11-03",
+    "request_start_utc": "2026-11-03T08:10:18.086549+00:00",
+    "payload": {
+      "origin": "mexicali",
+      "destination": "oaxaca-de-juarez",
+      "date": "03-11-2026",
+      "passengers": [
+        "adult"
+      ],
+      "way": "departure",
+      "round": false
+    },
+    "search_status": 200,
+    "result_file": "rs_a70517507ab965cf_result_0.json",
+    "result_status": 200,
+    "trip_count": 0,
+    "line_ids": [],
+    "source_completion_status": "finished",
+    "returned_service_date": "2026-11-03",
+    "outcome": "no_online_offer_not_service_absence",
+    "request_end_utc": "2026-11-03T08:10:18.812529+00:00",
+    "response_sha256": "602a1f3c966bf5efd16c0082da0ad94124d458fd6d8b750810d7d893778ec2e6"
+  },
+  {
+    "id": "cs_seller_query_f2f0c30c021be413",
+    "origin": "mexicali",
+    "destination": "oaxaca-de-juarez",
+    "date": "2026-11-07",
+    "evidence_type": "dated_booking_query",
+    "retrieved_at": "2026-11-03",
+    "request_start_utc": "2026-11-03T08:10:20.328236+00:00",
+    "payload": {
+      "origin": "mexicali",
+      "destination": "oaxaca-de-juarez",
+      "date": "07-11-2026",
+      "passengers": [
+        "adult"
+      ],
+      "way": "departure",
+      "round": false
+    },
+    "search_status": 200,
+    "result_file": "rs_f2f0c30c021be413_result_0.json",
+    "result_status": 200,
+    "trip_count": 0,
+    "line_ids": [],
+    "source_completion_status": "finished",
+    "returned_service_date": "2026-11-07",
+    "outcome": "no_online_offer_not_service_absence",
+    "request_end_utc": "2026-11-03T08:10:21.037258+00:00",
+    "response_sha256": "80ec11f330ccc641f0aa7490a4332f0df00da5d44fac9d041599b1180d824d7b"
+  },
+  {
+    "id": "cs_seller_query_b18f644d53866034",
+    "origin": "mexicali",
+    "destination": "oaxaca-de-juarez",
+    "date": "2026-11-08",
+    "evidence_type": "dated_booking_query",
+    "retrieved_at": "2026-11-03",
+    "request_start_utc": "2026-11-03T08:10:22.553889+00:00",
+    "payload": {
+      "origin": "mexicali",
+      "destination": "oaxaca-de-juarez",
+      "date": "08-11-2026",
+      "passengers": [
+        "adult"
+      ],
+      "way": "departure",
+      "round": false
+    },
+    "search_status": 200,
+    "result_file": "rs_b18f644d53866034_result_0.json",
+    "result_status": 200,
+    "trip_count": 0,
+    "line_ids": [],
+    "source_completion_status": "finished",
+    "returned_service_date": "2026-11-08",
+    "outcome": "no_online_offer_not_service_absence",
+    "request_end_utc": "2026-11-03T08:10:23.281893+00:00",
+    "response_sha256": "ef40c23d7c1d15c9f11b5297f7cc753d943e038d352fbca10bd728644bd55de2"
+  },
+  {
+    "id": "cs_seller_query_c905c0375d168a19",
+    "origin": "mexicali",
+    "destination": "oaxaca-de-juarez",
+    "date": "2026-11-09",
+    "evidence_type": "dated_booking_query",
+    "retrieved_at": "2026-11-03",
+    "request_start_utc": "2026-11-03T08:10:24.797696+00:00",
+    "payload": {
+      "origin": "mexicali",
+      "destination": "oaxaca-de-juarez",
+      "date": "09-11-2026",
+      "passengers": [
+        "adult"
+      ],
+      "way": "departure",
+      "round": false
+    },
+    "search_status": 200,
+    "result_file": "rs_c905c0375d168a19_result_0.json",
+    "result_status": 200,
+    "trip_count": 0,
+    "line_ids": [],
+    "source_completion_status": "finished",
+    "returned_service_date": "2026-11-09",
+    "outcome": "no_online_offer_not_service_absence",
+    "request_end_utc": "2026-11-03T08:10:25.567173+00:00",
+    "response_sha256": "312fb51b51c3dd480c400098213b68de9b8ca2be0783d8728ca92f8bb6509d8f"
+  },
+  {
+    "id": "cs_seller_query_637ec9d53f407d3d",
+    "origin": "mexicali",
+    "destination": "oaxaca-de-juarez",
+    "date": "2026-11-16",
+    "evidence_type": "dated_booking_query",
+    "retrieved_at": "2026-11-03",
+    "request_start_utc": "2026-11-03T08:10:27.083165+00:00",
+    "payload": {
+      "origin": "mexicali",
+      "destination": "oaxaca-de-juarez",
+      "date": "16-11-2026",
+      "passengers": [
+        "adult"
+      ],
+      "way": "departure",
+      "round": false
+    },
+    "search_status": 200,
+    "result_file": "rs_637ec9d53f407d3d_result_0.json",
+    "result_status": 200,
+    "trip_count": 0,
+    "line_ids": [],
+    "source_completion_status": "finished",
+    "returned_service_date": "2026-11-16",
+    "outcome": "no_online_offer_not_service_absence",
+    "request_end_utc": "2026-11-03T08:10:27.602347+00:00",
+    "response_sha256": "16705c3f66c6d314c7cc690e83bed20345d6d8cbde6ee4054a8b9f93227c7916"
+  },
+  {
+    "id": "cs_seller_query_ace7021437a0dcd6",
+    "origin": "mexicali",
+    "destination": "oaxaca-de-juarez",
+    "date": "2026-11-29",
+    "evidence_type": "dated_booking_query",
+    "retrieved_at": "2026-11-03",
+    "request_start_utc": "2026-11-03T08:10:29.119718+00:00",
+    "payload": {
+      "origin": "mexicali",
+      "destination": "oaxaca-de-juarez",
+      "date": "29-11-2026",
+      "passengers": [
+        "adult"
+      ],
+      "way": "departure",
+      "round": false
+    },
+    "search_status": 200,
+    "result_file": "rs_ace7021437a0dcd6_result_0.json",
+    "result_status": 200,
+    "trip_count": 0,
+    "line_ids": [],
+    "source_completion_status": "finished",
+    "returned_service_date": "2026-11-29",
+    "outcome": "no_online_offer_not_service_absence",
+    "request_end_utc": "2026-11-03T08:10:29.919826+00:00",
+    "response_sha256": "7f7149c5b3df744bc0f1bf65e1d654255a27f7c7837f0acf342b3b24094d7e76"
+  },
+  {
+    "id": "cs_seller_query_daa43058316f2321",
+    "origin": "oaxaca-de-juarez",
+    "destination": "mexicali",
+    "date": "2026-11-03",
+    "evidence_type": "dated_booking_query",
+    "retrieved_at": "2026-11-03",
+    "request_start_utc": "2026-11-03T08:10:31.435685+00:00",
+    "payload": {
+      "origin": "oaxaca-de-juarez",
+      "destination": "mexicali",
+      "date": "03-11-2026",
+      "passengers": [
+        "adult"
+      ],
+      "way": "departure",
+      "round": false
+    },
+    "search_status": 200,
+    "result_file": "rs_daa43058316f2321_result_0.json",
+    "result_status": 200,
+    "trip_count": 0,
+    "line_ids": [],
+    "source_completion_status": "finished",
+    "returned_service_date": "2026-11-03",
+    "outcome": "no_online_offer_not_service_absence",
+    "request_end_utc": "2026-11-03T08:10:32.145832+00:00",
+    "response_sha256": "a116e9843287594671db9f1b16a1b7cb8c414c61121177cc60352f0b989d7548"
+  },
+  {
+    "id": "cs_seller_query_0a05a46794f88f64",
+    "origin": "oaxaca-de-juarez",
+    "destination": "mexicali",
+    "date": "2026-11-07",
+    "evidence_type": "dated_booking_query",
+    "retrieved_at": "2026-11-03",
+    "request_start_utc": "2026-11-03T08:10:33.661880+00:00",
+    "payload": {
+      "origin": "oaxaca-de-juarez",
+      "destination": "mexicali",
+      "date": "07-11-2026",
+      "passengers": [
+        "adult"
+      ],
+      "way": "departure",
+      "round": false
+    },
+    "search_status": 200,
+    "result_file": "rs_0a05a46794f88f64_result_0.json",
+    "result_status": 200,
+    "trip_count": 0,
+    "line_ids": [],
+    "source_completion_status": "finished",
+    "returned_service_date": "2026-11-07",
+    "outcome": "no_online_offer_not_service_absence",
+    "request_end_utc": "2026-11-03T08:10:34.329841+00:00",
+    "response_sha256": "6759a37e05025b747f2d43a4a9de0e13c7382f401a5f95d2d1538f10b88bb9e2"
+  },
+  {
+    "id": "cs_seller_query_dc2c3b3c103d6b28",
+    "origin": "oaxaca-de-juarez",
+    "destination": "mexicali",
+    "date": "2026-11-08",
+    "evidence_type": "dated_booking_query",
+    "retrieved_at": "2026-11-03",
+    "request_start_utc": "2026-11-03T08:10:35.839226+00:00",
+    "payload": {
+      "origin": "oaxaca-de-juarez",
+      "destination": "mexicali",
+      "date": "08-11-2026",
+      "passengers": [
+        "adult"
+      ],
+      "way": "departure",
+      "round": false
+    },
+    "search_status": 200,
+    "result_file": "rs_dc2c3b3c103d6b28_result_0.json",
+    "result_status": 200,
+    "trip_count": 0,
+    "line_ids": [],
+    "source_completion_status": "finished",
+    "returned_service_date": "2026-11-08",
+    "outcome": "no_online_offer_not_service_absence",
+    "request_end_utc": "2026-11-03T08:10:40.648785+00:00",
+    "response_sha256": "a313090d935baaacced540f64af47b8dc36fd1f97874aeeacb99ed76f61be22f"
+  },
+  {
+    "id": "cs_seller_query_a1c43ef279b050a1",
+    "origin": "oaxaca-de-juarez",
+    "destination": "mexicali",
+    "date": "2026-11-09",
+    "evidence_type": "dated_booking_query",
+    "retrieved_at": "2026-11-03",
+    "request_start_utc": "2026-11-03T08:10:42.167020+00:00",
+    "payload": {
+      "origin": "oaxaca-de-juarez",
+      "destination": "mexicali",
+      "date": "09-11-2026",
+      "passengers": [
+        "adult"
+      ],
+      "way": "departure",
+      "round": false
+    },
+    "search_status": 200,
+    "result_file": "rs_a1c43ef279b050a1_result_0.json",
+    "result_status": 200,
+    "trip_count": 0,
+    "line_ids": [],
+    "source_completion_status": "finished",
+    "returned_service_date": "2026-11-09",
+    "outcome": "no_online_offer_not_service_absence",
+    "request_end_utc": "2026-11-03T08:10:42.823329+00:00",
+    "response_sha256": "533110b39cca89e072cc2177c91df070f417541aa72ce9a20fb9551ca9252d26"
+  },
+  {
+    "id": "cs_seller_query_1742be89e079e7e4",
+    "origin": "oaxaca-de-juarez",
+    "destination": "mexicali",
+    "date": "2026-11-16",
+    "evidence_type": "dated_booking_query",
+    "retrieved_at": "2026-11-03",
+    "request_start_utc": "2026-11-03T08:10:44.340384+00:00",
+    "payload": {
+      "origin": "oaxaca-de-juarez",
+      "destination": "mexicali",
+      "date": "16-11-2026",
+      "passengers": [
+        "adult"
+      ],
+      "way": "departure",
+      "round": false
+    },
+    "search_status": 200,
+    "result_file": "rs_1742be89e079e7e4_result_0.json",
+    "result_status": 200,
+    "trip_count": 0,
+    "line_ids": [],
+    "source_completion_status": "finished",
+    "returned_service_date": "2026-11-16",
+    "outcome": "no_online_offer_not_service_absence",
+    "request_end_utc": "2026-11-03T08:10:44.954994+00:00",
+    "response_sha256": "32ab3d3c6ac94a2c272a75f2dd3c359f7dd8aefd77ff220caca1d03340f021de"
+  },
+  {
+    "id": "cs_seller_query_da68e94aef901b34",
+    "origin": "oaxaca-de-juarez",
+    "destination": "mexicali",
+    "date": "2026-11-29",
+    "evidence_type": "dated_booking_query",
+    "retrieved_at": "2026-11-03",
+    "request_start_utc": "2026-11-03T08:10:46.471129+00:00",
+    "payload": {
+      "origin": "oaxaca-de-juarez",
+      "destination": "mexicali",
+      "date": "29-11-2026",
+      "passengers": [
+        "adult"
+      ],
+      "way": "departure",
+      "round": false
+    },
+    "search_status": 200,
+    "result_file": "rs_da68e94aef901b34_result_0.json",
+    "result_status": 200,
+    "trip_count": 0,
+    "line_ids": [],
+    "source_completion_status": "finished",
+    "returned_service_date": "2026-11-29",
+    "outcome": "no_online_offer_not_service_absence",
+    "request_end_utc": "2026-11-03T08:10:47.122019+00:00",
+    "response_sha256": "20c5ee53700ca149e56b83fea3ae2d9ac24f47521ab1d1f1298018dc67f63410"
+  },
+  {
+    "id": "cs_seller_query_72d176b5c0bbbaa2",
+    "origin": "mexicali",
+    "destination": "puebla",
+    "date": "2026-11-03",
+    "evidence_type": "dated_booking_query",
+    "retrieved_at": "2026-11-03",
+    "request_start_utc": "2026-11-03T08:10:48.636784+00:00",
+    "payload": {
+      "origin": "mexicali",
+      "destination": "puebla",
+      "date": "03-11-2026",
+      "passengers": [
+        "adult"
+      ],
+      "way": "departure",
+      "round": false
+    },
+    "search_status": 200,
+    "result_file": "rs_72d176b5c0bbbaa2_result_1.json",
+    "result_status": 200,
+    "trip_count": 0,
+    "line_ids": [],
+    "source_completion_status": "finished",
+    "returned_service_date": "2026-11-03",
+    "outcome": "no_online_offer_not_service_absence",
+    "request_end_utc": "2026-11-03T08:10:50.957812+00:00",
+    "response_sha256": "b5c1dbec56767bf6516ea8df9d9a5ce0cda3c1bd97fec7fe77364b7ecd3a9265"
+  },
+  {
+    "id": "cs_seller_query_d38f3aa6485e75af",
+    "origin": "mexicali",
+    "destination": "puebla",
+    "date": "2026-11-07",
+    "evidence_type": "dated_booking_query",
+    "retrieved_at": "2026-11-03",
+    "request_start_utc": "2026-11-03T08:10:52.472936+00:00",
+    "payload": {
+      "origin": "mexicali",
+      "destination": "puebla",
+      "date": "07-11-2026",
+      "passengers": [
+        "adult"
+      ],
+      "way": "departure",
+      "round": false
+    },
+    "search_status": 200,
+    "result_file": "rs_d38f3aa6485e75af_result_1.json",
+    "result_status": 200,
+    "trip_count": 0,
+    "line_ids": [],
+    "source_completion_status": "finished",
+    "returned_service_date": "2026-11-07",
+    "outcome": "no_online_offer_not_service_absence",
+    "request_end_utc": "2026-11-03T08:10:54.575704+00:00",
+    "response_sha256": "5fc5320d51336dd9f99bafce5fb02faa7c3d90039e7d30d529f52a1768a585c4"
+  },
+  {
+    "id": "cs_seller_query_1612752376d72968",
+    "origin": "mexicali",
+    "destination": "puebla",
+    "date": "2026-11-08",
+    "evidence_type": "dated_booking_query",
+    "retrieved_at": "2026-11-03",
+    "request_start_utc": "2026-11-03T08:10:56.093783+00:00",
+    "payload": {
+      "origin": "mexicali",
+      "destination": "puebla",
+      "date": "08-11-2026",
+      "passengers": [
+        "adult"
+      ],
+      "way": "departure",
+      "round": false
+    },
+    "search_status": 429,
+    "outcome": "publisher_access_or_rate_limit_stop",
+    "request_end_utc": "2026-11-03T08:10:56.233648+00:00"
+  }
+]

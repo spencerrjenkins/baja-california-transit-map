@@ -1,0 +1,623 @@
+{
+  "public_route_numbers": 33,
+  "package1_public_route_groups": 20,
+  "website_routes_with_eligibility_updates": 44,
+  "award_actual_date": "2026-03-23",
+  "award_scope": "package1_only",
+  "records": [
+    {
+      "id": "cc_comunder_procurement_119",
+      "canonical_route_id": "core_comunder_19",
+      "source_route_id": "119",
+      "source_ids": [
+        "cc_src_comunder_2026_tender",
+        "cc_src_comunder_2026_award"
+      ],
+      "source_locator": "PDF pages6",
+      "source_origin": "Ejido Lázaro Cárdenas",
+      "source_destination": "COBACH Nuevo León",
+      "procurement_package": 1,
+      "procurement_planned_end_date": "2026-12-18",
+      "procurement_scope_status": "package1_awarded",
+      "contracted_provider_id": "cc_op_bajabus",
+      "source_effective_configuration": "February2026 specification; later website/September configurations retained separately",
+      "disposition": "related_program_public_route_number_with_source_specific_extent",
+      "notes": "Administrative award/specification facts, not an observed trip or current operating calendar. Exact endpoint wording differs across dated sources; route number alone does not override current geometry or clocks."
+    },
+    {
+      "id": "cc_comunder_procurement_120",
+      "canonical_route_id": "core_comunder_30",
+      "source_route_id": "120",
+      "source_ids": [
+        "cc_src_comunder_2026_tender",
+        "cc_src_comunder_2026_award"
+      ],
+      "source_locator": "PDF pages6",
+      "source_origin": "Ejido Durango",
+      "source_destination": "UABC Central",
+      "procurement_package": 1,
+      "procurement_planned_end_date": "2026-12-18",
+      "procurement_scope_status": "package1_awarded",
+      "contracted_provider_id": "cc_op_bajabus",
+      "source_effective_configuration": "February2026 specification; later website/September configurations retained separately",
+      "disposition": "related_program_public_route_number_with_source_specific_extent",
+      "notes": "Administrative award/specification facts, not an observed trip or current operating calendar. Exact endpoint wording differs across dated sources; route number alone does not override current geometry or clocks."
+    },
+    {
+      "id": "cc_comunder_procurement_122",
+      "canonical_route_id": "core_comunder_35",
+      "source_route_id": "122",
+      "source_ids": [
+        "cc_src_comunder_2026_tender",
+        "cc_src_comunder_2026_award"
+      ],
+      "source_locator": "PDF pages7,8",
+      "source_origin": "Bodega Aurrera Frontera",
+      "source_destination": "Hospital Materno Infantil (3 vueltas)",
+      "procurement_package": 1,
+      "procurement_planned_end_date": "2026-12-18",
+      "procurement_scope_status": "package1_awarded",
+      "contracted_provider_id": "cc_op_bajabus",
+      "source_effective_configuration": "February2026 specification; later website/September configurations retained separately",
+      "disposition": "related_program_public_route_number_with_source_specific_extent",
+      "notes": "Administrative award/specification facts, not an observed trip or current operating calendar. Exact endpoint wording differs across dated sources; route number alone does not override current geometry or clocks."
+    },
+    {
+      "id": "cc_comunder_procurement_123",
+      "canonical_route_id": "core_comunder_36",
+      "source_route_id": "123",
+      "source_ids": [
+        "cc_src_comunder_2026_tender",
+        "cc_src_comunder_2026_award"
+      ],
+      "source_locator": "PDF pages8",
+      "source_origin": "Parque Fraccionamiento Ángeles de Puebla",
+      "source_destination": "Centro Integrador del Bienestar (3 vueltas)",
+      "procurement_package": 1,
+      "procurement_planned_end_date": "2026-12-18",
+      "procurement_scope_status": "package1_awarded",
+      "contracted_provider_id": "cc_op_bajabus",
+      "source_effective_configuration": "February2026 specification; later website/September configurations retained separately",
+      "disposition": "related_program_public_route_number_with_source_specific_extent",
+      "notes": "Administrative award/specification facts, not an observed trip or current operating calendar. Exact endpoint wording differs across dated sources; route number alone does not override current geometry or clocks."
+    },
+    {
+      "id": "cc_comunder_procurement_201",
+      "canonical_route_id": "core_comunder_20",
+      "source_route_id": "201",
+      "source_ids": [
+        "cc_src_comunder_2026_tender",
+        "cc_src_comunder_2026_award"
+      ],
+      "source_locator": "PDF pages9,10",
+      "source_origin": "La Pantalla 5 y 10",
+      "source_destination": "UABC Valle de las Palmas",
+      "procurement_package": 1,
+      "procurement_planned_end_date": "2026-12-18",
+      "procurement_scope_status": "package1_awarded",
+      "contracted_provider_id": "cc_op_bajabus",
+      "source_effective_configuration": "February2026 specification; later website/September configurations retained separately",
+      "disposition": "related_program_public_route_number_with_source_specific_extent",
+      "notes": "Administrative award/specification facts, not an observed trip or current operating calendar. Exact endpoint wording differs across dated sources; route number alone does not override current geometry or clocks."
+    },
+    {
+      "id": "cc_comunder_procurement_202",
+      "canonical_route_id": "core_comunder_21",
+      "source_route_id": "202",
+      "source_ids": [
+        "cc_src_comunder_2026_tender",
+        "cc_src_comunder_2026_award"
+      ],
+      "source_locator": "PDF pages10",
+      "source_origin": "Macro Plaza",
+      "source_destination": "UABC Valle de las Palmas",
+      "procurement_package": 1,
+      "procurement_planned_end_date": "2026-12-18",
+      "procurement_scope_status": "package1_awarded",
+      "contracted_provider_id": "cc_op_bajabus",
+      "source_effective_configuration": "February2026 specification; later website/September configurations retained separately",
+      "disposition": "related_program_public_route_number_with_source_specific_extent",
+      "notes": "Administrative award/specification facts, not an observed trip or current operating calendar. Exact endpoint wording differs across dated sources; route number alone does not override current geometry or clocks."
+    },
+    {
+      "id": "cc_comunder_procurement_203",
+      "canonical_route_id": "core_comunder_22",
+      "source_route_id": "203",
+      "source_ids": [
+        "cc_src_comunder_2026_tender",
+        "cc_src_comunder_2026_award"
+      ],
+      "source_locator": "PDF pages10",
+      "source_origin": "La Pantalla 5 y 10",
+      "source_destination": "UABC Valle de las Palmas",
+      "procurement_package": 1,
+      "procurement_planned_end_date": "2026-12-18",
+      "procurement_scope_status": "package1_awarded",
+      "contracted_provider_id": "cc_op_bajabus",
+      "source_effective_configuration": "February2026 specification; later website/September configurations retained separately",
+      "disposition": "related_program_public_route_number_with_source_specific_extent",
+      "notes": "Administrative award/specification facts, not an observed trip or current operating calendar. Exact endpoint wording differs across dated sources; route number alone does not override current geometry or clocks."
+    },
+    {
+      "id": "cc_comunder_procurement_204",
+      "canonical_route_id": "core_comunder_23",
+      "source_route_id": "204",
+      "source_ids": [
+        "cc_src_comunder_2026_tender",
+        "cc_src_comunder_2026_award"
+      ],
+      "source_locator": "PDF pages10",
+      "source_origin": "DAX Calle 3ra",
+      "source_destination": "Universidad Tecnológica de Tijuana",
+      "procurement_package": 1,
+      "procurement_planned_end_date": "2026-12-18",
+      "procurement_scope_status": "package1_awarded",
+      "contracted_provider_id": "cc_op_bajabus",
+      "source_effective_configuration": "February2026 specification; later website/September configurations retained separately",
+      "disposition": "related_program_public_route_number_with_source_specific_extent",
+      "notes": "Administrative award/specification facts, not an observed trip or current operating calendar. Exact endpoint wording differs across dated sources; route number alone does not override current geometry or clocks."
+    },
+    {
+      "id": "cc_comunder_procurement_205",
+      "canonical_route_id": "core_comunder_37",
+      "source_route_id": "205",
+      "source_ids": [
+        "cc_src_comunder_2026_tender",
+        "cc_src_comunder_2026_award"
+      ],
+      "source_locator": "PDF pages10,11",
+      "source_origin": "La Pantalla 5 y 10",
+      "source_destination": "UABC Valle de las Palmas",
+      "procurement_package": 1,
+      "procurement_planned_end_date": "2026-12-18",
+      "procurement_scope_status": "package1_awarded",
+      "contracted_provider_id": "cc_op_bajabus",
+      "source_effective_configuration": "February2026 specification; later website/September configurations retained separately",
+      "disposition": "related_program_public_route_number_with_source_specific_extent",
+      "notes": "Administrative award/specification facts, not an observed trip or current operating calendar. Exact endpoint wording differs across dated sources; route number alone does not override current geometry or clocks."
+    },
+    {
+      "id": "cc_comunder_procurement_501",
+      "canonical_route_id": "core_comunder_28",
+      "source_route_id": "501",
+      "source_ids": [
+        "cc_src_comunder_2026_tender",
+        "cc_src_comunder_2026_award"
+      ],
+      "source_locator": "PDF pages12",
+      "source_origin": "Banorte Rosarito",
+      "source_destination": "UABC Otay",
+      "procurement_package": 1,
+      "procurement_planned_end_date": "2026-12-18",
+      "procurement_scope_status": "package1_awarded",
+      "contracted_provider_id": "cc_op_bajabus",
+      "source_effective_configuration": "February2026 specification; later website/September configurations retained separately",
+      "disposition": "related_program_public_route_number_with_source_specific_extent",
+      "notes": "Administrative award/specification facts, not an observed trip or current operating calendar. Exact endpoint wording differs across dated sources; route number alone does not override current geometry or clocks."
+    },
+    {
+      "id": "cc_comunder_procurement_301",
+      "canonical_route_id": "core_comunder_24",
+      "source_route_id": "301",
+      "source_ids": [
+        "cc_src_comunder_2026_tender",
+        "cc_src_comunder_2026_award"
+      ],
+      "source_locator": "PDF pages13",
+      "source_origin": "C4 Tecate",
+      "source_destination": "UABC Otay",
+      "procurement_package": 1,
+      "procurement_planned_end_date": "2026-12-18",
+      "procurement_scope_status": "package1_awarded",
+      "contracted_provider_id": "cc_op_bajabus",
+      "source_effective_configuration": "February2026 specification; later website/September configurations retained separately",
+      "disposition": "related_program_public_route_number_with_source_specific_extent",
+      "notes": "Administrative award/specification facts, not an observed trip or current operating calendar. Exact endpoint wording differs across dated sources; route number alone does not override current geometry or clocks."
+    },
+    {
+      "id": "cc_comunder_procurement_302",
+      "canonical_route_id": "core_comunder_29",
+      "source_route_id": "302",
+      "source_ids": [
+        "cc_src_comunder_2026_tender",
+        "cc_src_comunder_2026_award"
+      ],
+      "source_locator": "PDF pages14",
+      "source_origin": "Central de Autobuses Tecate",
+      "source_destination": "UABC Valle de las Palmas",
+      "procurement_package": 1,
+      "procurement_planned_end_date": "2026-12-18",
+      "procurement_scope_status": "package1_awarded",
+      "contracted_provider_id": "cc_op_bajabus",
+      "source_effective_configuration": "February2026 specification; later website/September configurations retained separately",
+      "disposition": "related_program_public_route_number_with_source_specific_extent",
+      "notes": "Administrative award/specification facts, not an observed trip or current operating calendar. Exact endpoint wording differs across dated sources; route number alone does not override current geometry or clocks."
+    },
+    {
+      "id": "cc_comunder_procurement_303",
+      "canonical_route_id": "core_comunder_38",
+      "source_route_id": "303",
+      "source_ids": [
+        "cc_src_comunder_2026_tender",
+        "cc_src_comunder_2026_award"
+      ],
+      "source_locator": "PDF pages14",
+      "source_origin": "C4 Tecate",
+      "source_destination": "UABC Otay (nocturna)",
+      "procurement_package": 1,
+      "procurement_planned_end_date": "2026-12-18",
+      "procurement_scope_status": "package1_awarded",
+      "contracted_provider_id": "cc_op_bajabus",
+      "source_effective_configuration": "February2026 specification; later website/September configurations retained separately",
+      "disposition": "related_program_public_route_number_with_source_specific_extent",
+      "notes": "Administrative award/specification facts, not an observed trip or current operating calendar. Exact endpoint wording differs across dated sources; route number alone does not override current geometry or clocks."
+    },
+    {
+      "id": "cc_comunder_procurement_304",
+      "canonical_route_id": "core_comunder_39",
+      "source_route_id": "304",
+      "source_ids": [
+        "cc_src_comunder_2026_tender",
+        "cc_src_comunder_2026_award"
+      ],
+      "source_locator": "PDF pages14",
+      "source_origin": "Central de Autobuses Tecate",
+      "source_destination": "UABC Otay; Otay–CUES shuttles; Tecate return",
+      "procurement_package": 1,
+      "procurement_planned_end_date": "2026-12-18",
+      "procurement_scope_status": "package1_awarded",
+      "contracted_provider_id": "cc_op_bajabus",
+      "source_effective_configuration": "February2026 specification; later website/September configurations retained separately",
+      "disposition": "related_program_public_route_number_with_source_specific_extent",
+      "notes": "Administrative award/specification facts, not an observed trip or current operating calendar. Exact endpoint wording differs across dated sources; route number alone does not override current geometry or clocks."
+    },
+    {
+      "id": "cc_comunder_procurement_305",
+      "canonical_route_id": "core_comunder_40",
+      "source_route_id": "305",
+      "source_ids": [
+        "cc_src_comunder_2026_tender",
+        "cc_src_comunder_2026_award"
+      ],
+      "source_locator": "PDF pages14",
+      "source_origin": "C4 Tecate",
+      "source_destination": "Otay (vespertina)",
+      "procurement_package": 1,
+      "procurement_planned_end_date": "2026-12-18",
+      "procurement_scope_status": "package1_awarded",
+      "contracted_provider_id": "cc_op_bajabus",
+      "source_effective_configuration": "February2026 specification; later website/September configurations retained separately",
+      "disposition": "related_program_public_route_number_with_source_specific_extent",
+      "notes": "Administrative award/specification facts, not an observed trip or current operating calendar. Exact endpoint wording differs across dated sources; route number alone does not override current geometry or clocks."
+    },
+    {
+      "id": "cc_comunder_procurement_701",
+      "canonical_route_id": "core_comunder_33",
+      "source_route_id": "701",
+      "source_ids": [
+        "cc_src_comunder_2026_tender",
+        "cc_src_comunder_2026_award"
+      ],
+      "source_locator": "PDF pages15",
+      "source_origin": "Puente Peatonal CBTA198",
+      "source_destination": "UABC El Sauzal (source El Zauzal)",
+      "procurement_package": 1,
+      "procurement_planned_end_date": "2026-12-18",
+      "procurement_scope_status": "package1_awarded",
+      "contracted_provider_id": "cc_op_bajabus",
+      "source_effective_configuration": "February2026 specification; later website/September configurations retained separately",
+      "disposition": "related_program_public_route_number_with_source_specific_extent",
+      "notes": "Administrative award/specification facts, not an observed trip or current operating calendar. Exact endpoint wording differs across dated sources; route number alone does not override current geometry or clocks."
+    },
+    {
+      "id": "cc_comunder_procurement_702",
+      "canonical_route_id": "core_comunder_41",
+      "source_route_id": "702",
+      "source_ids": [
+        "cc_src_comunder_2026_tender",
+        "cc_src_comunder_2026_award"
+      ],
+      "source_locator": "PDF pages15",
+      "source_origin": "Puente Peatonal CBTA198",
+      "source_destination": "UABC El Sauzal (vespertina)",
+      "procurement_package": 1,
+      "procurement_planned_end_date": "2026-12-18",
+      "procurement_scope_status": "package1_awarded",
+      "contracted_provider_id": "cc_op_bajabus",
+      "source_effective_configuration": "February2026 specification; later website/September configurations retained separately",
+      "disposition": "related_program_public_route_number_with_source_specific_extent",
+      "notes": "Administrative award/specification facts, not an observed trip or current operating calendar. Exact endpoint wording differs across dated sources; route number alone does not override current geometry or clocks."
+    },
+    {
+      "id": "cc_comunder_procurement_601",
+      "canonical_route_id": "core_comunder_27",
+      "source_route_id": "601",
+      "source_ids": [
+        "cc_src_comunder_2026_tender",
+        "cc_src_comunder_2026_award"
+      ],
+      "source_locator": "PDF pages17",
+      "source_origin": "UABC Central Mexicali / OXXO Los Arcos San Felipe",
+      "source_destination": "OXXO Los Arcos San Felipe / UABC Central Mexicali",
+      "procurement_package": 1,
+      "procurement_planned_end_date": "2026-12-18",
+      "procurement_scope_status": "package1_awarded",
+      "contracted_provider_id": "cc_op_bajabus",
+      "source_effective_configuration": "February2026 specification; later website/September configurations retained separately",
+      "disposition": "related_program_public_route_number_with_source_specific_extent",
+      "notes": "Administrative award/specification facts, not an observed trip or current operating calendar. Exact endpoint wording differs across dated sources; route number alone does not override current geometry or clocks."
+    },
+    {
+      "id": "cc_comunder_procurement_401",
+      "canonical_route_id": "core_comunder_25",
+      "source_route_id": "401",
+      "source_ids": [
+        "cc_src_comunder_2026_tender",
+        "cc_src_comunder_2026_award"
+      ],
+      "source_locator": "PDF pages17",
+      "source_origin": "Camalú",
+      "source_destination": "CBTA146",
+      "procurement_package": 1,
+      "procurement_planned_end_date": "2026-12-18",
+      "procurement_scope_status": "package1_awarded",
+      "contracted_provider_id": "cc_op_bajabus",
+      "source_effective_configuration": "February2026 specification; later website/September configurations retained separately",
+      "disposition": "reused_public_number_different_later_extent",
+      "notes": "Administrative award/specification facts, not an observed trip or current operating calendar. Exact endpoint wording differs across dated sources; route number alone does not override current geometry or clocks."
+    },
+    {
+      "id": "cc_comunder_procurement_402",
+      "canonical_route_id": "core_comunder_32",
+      "source_route_id": "402",
+      "source_ids": [
+        "cc_src_comunder_2026_tender",
+        "cc_src_comunder_2026_award"
+      ],
+      "source_locator": "PDF pages17",
+      "source_origin": "COBACH San Quintín",
+      "source_destination": "Ejido Nueva Odisea (nocturna)",
+      "procurement_package": 1,
+      "procurement_planned_end_date": "2026-12-18",
+      "procurement_scope_status": "package1_awarded",
+      "contracted_provider_id": "cc_op_bajabus",
+      "source_effective_configuration": "February2026 specification; later website/September configurations retained separately",
+      "disposition": "reused_public_number_different_later_extent",
+      "notes": "Administrative award/specification facts, not an observed trip or current operating calendar. Exact endpoint wording differs across dated sources; route number alone does not override current geometry or clocks."
+    },
+    {
+      "id": "cc_comunder_procurement_102",
+      "canonical_route_id": "core_comunder_2",
+      "source_route_id": "102",
+      "source_ids": [
+        "cc_src_comunder_2026_tender"
+      ],
+      "source_locator": "PDF pages19",
+      "source_origin": "Ejido Irapuato",
+      "source_destination": "COBACH Ciudad Morelos",
+      "procurement_package": 2,
+      "procurement_planned_end_date": "2026-12-18",
+      "procurement_scope_status": "package2_not_established_by_this_award",
+      "contracted_provider_id": null,
+      "source_effective_configuration": "February2026 specification; later website/September configurations retained separately",
+      "disposition": "related_program_public_route_number_with_source_specific_extent",
+      "notes": "Administrative award/specification facts, not an observed trip or current operating calendar. Exact endpoint wording differs across dated sources; route number alone does not override current geometry or clocks."
+    },
+    {
+      "id": "cc_comunder_procurement_103",
+      "canonical_route_id": "core_comunder_3",
+      "source_route_id": "103",
+      "source_ids": [
+        "cc_src_comunder_2026_tender"
+      ],
+      "source_locator": "PDF pages19",
+      "source_origin": "Ejido Paredones",
+      "source_destination": "UABC Artes",
+      "procurement_package": 2,
+      "procurement_planned_end_date": "2026-12-18",
+      "procurement_scope_status": "package2_not_established_by_this_award",
+      "contracted_provider_id": null,
+      "source_effective_configuration": "February2026 specification; later website/September configurations retained separately",
+      "disposition": "related_program_public_route_number_with_source_specific_extent",
+      "notes": "Administrative award/specification facts, not an observed trip or current operating calendar. Exact endpoint wording differs across dated sources; route number alone does not override current geometry or clocks."
+    },
+    {
+      "id": "cc_comunder_procurement_105",
+      "canonical_route_id": "core_comunder_5",
+      "source_route_id": "105",
+      "source_ids": [
+        "cc_src_comunder_2026_tender"
+      ],
+      "source_locator": "PDF pages19,20",
+      "source_origin": "Ejido Mezquital",
+      "source_destination": "COBACH Ciudad Morelos",
+      "procurement_package": 2,
+      "procurement_planned_end_date": "2026-12-18",
+      "procurement_scope_status": "package2_not_established_by_this_award",
+      "contracted_provider_id": null,
+      "source_effective_configuration": "February2026 specification; later website/September configurations retained separately",
+      "disposition": "related_program_public_route_number_with_source_specific_extent",
+      "notes": "Administrative award/specification facts, not an observed trip or current operating calendar. Exact endpoint wording differs across dated sources; route number alone does not override current geometry or clocks."
+    },
+    {
+      "id": "cc_comunder_procurement_106",
+      "canonical_route_id": "core_comunder_6",
+      "source_route_id": "106",
+      "source_ids": [
+        "cc_src_comunder_2026_tender"
+      ],
+      "source_locator": "PDF pages20",
+      "source_origin": "Km43",
+      "source_destination": "COBACH Nuevo León",
+      "procurement_package": 2,
+      "procurement_planned_end_date": "2026-12-18",
+      "procurement_scope_status": "package2_not_established_by_this_award",
+      "contracted_provider_id": null,
+      "source_effective_configuration": "February2026 specification; later website/September configurations retained separately",
+      "disposition": "related_program_public_route_number_with_source_specific_extent",
+      "notes": "Administrative award/specification facts, not an observed trip or current operating calendar. Exact endpoint wording differs across dated sources; route number alone does not override current geometry or clocks."
+    },
+    {
+      "id": "cc_comunder_procurement_107",
+      "canonical_route_id": "core_comunder_7",
+      "source_route_id": "107",
+      "source_ids": [
+        "cc_src_comunder_2026_tender"
+      ],
+      "source_locator": "PDF pages20",
+      "source_origin": "Ejido Colima",
+      "source_destination": "COBACH Nuevo León",
+      "procurement_package": 2,
+      "procurement_planned_end_date": "2026-12-18",
+      "procurement_scope_status": "package2_not_established_by_this_award",
+      "contracted_provider_id": null,
+      "source_effective_configuration": "February2026 specification; later website/September configurations retained separately",
+      "disposition": "related_program_public_route_number_with_source_specific_extent",
+      "notes": "Administrative award/specification facts, not an observed trip or current operating calendar. Exact endpoint wording differs across dated sources; route number alone does not override current geometry or clocks."
+    },
+    {
+      "id": "cc_comunder_procurement_108",
+      "canonical_route_id": "core_comunder_8",
+      "source_route_id": "108",
+      "source_ids": [
+        "cc_src_comunder_2026_tender"
+      ],
+      "source_locator": "PDF pages20",
+      "source_origin": "Ejido Quintana Roo",
+      "source_destination": "COBACH Nuevo León",
+      "procurement_package": 2,
+      "procurement_planned_end_date": "2026-12-18",
+      "procurement_scope_status": "package2_not_established_by_this_award",
+      "contracted_provider_id": null,
+      "source_effective_configuration": "February2026 specification; later website/September configurations retained separately",
+      "disposition": "related_program_public_route_number_with_source_specific_extent",
+      "notes": "Administrative award/specification facts, not an observed trip or current operating calendar. Exact endpoint wording differs across dated sources; route number alone does not override current geometry or clocks."
+    },
+    {
+      "id": "cc_comunder_procurement_110",
+      "canonical_route_id": "core_comunder_10",
+      "source_route_id": "110",
+      "source_ids": [
+        "cc_src_comunder_2026_tender"
+      ],
+      "source_locator": "PDF pages20,21",
+      "source_origin": "Km43",
+      "source_destination": "UABC Ciencias Administrativas",
+      "procurement_package": 2,
+      "procurement_planned_end_date": "2026-12-18",
+      "procurement_scope_status": "package2_not_established_by_this_award",
+      "contracted_provider_id": null,
+      "source_effective_configuration": "February2026 specification; later website/September configurations retained separately",
+      "disposition": "related_program_public_route_number_with_source_specific_extent",
+      "notes": "Administrative award/specification facts, not an observed trip or current operating calendar. Exact endpoint wording differs across dated sources; route number alone does not override current geometry or clocks."
+    },
+    {
+      "id": "cc_comunder_procurement_112",
+      "canonical_route_id": "core_comunder_12",
+      "source_route_id": "112",
+      "source_ids": [
+        "cc_src_comunder_2026_tender"
+      ],
+      "source_locator": "PDF pages21",
+      "source_origin": "Ejido Cucapah Mayor",
+      "source_destination": "COBACH Nuevo León",
+      "procurement_package": 2,
+      "procurement_planned_end_date": "2026-12-18",
+      "procurement_scope_status": "package2_not_established_by_this_award",
+      "contracted_provider_id": null,
+      "source_effective_configuration": "February2026 specification; later website/September configurations retained separately",
+      "disposition": "related_program_public_route_number_with_source_specific_extent",
+      "notes": "Administrative award/specification facts, not an observed trip or current operating calendar. Exact endpoint wording differs across dated sources; route number alone does not override current geometry or clocks."
+    },
+    {
+      "id": "cc_comunder_procurement_113",
+      "canonical_route_id": "core_comunder_13",
+      "source_route_id": "113",
+      "source_ids": [
+        "cc_src_comunder_2026_tender"
+      ],
+      "source_locator": "PDF pages21",
+      "source_origin": "Sansón Flores",
+      "source_destination": "Ejido Nayarit (COBACH)",
+      "procurement_package": 2,
+      "procurement_planned_end_date": "2026-12-18",
+      "procurement_scope_status": "package2_not_established_by_this_award",
+      "contracted_provider_id": null,
+      "source_effective_configuration": "February2026 specification; later website/September configurations retained separately",
+      "disposition": "related_program_public_route_number_with_source_specific_extent",
+      "notes": "Administrative award/specification facts, not an observed trip or current operating calendar. Exact endpoint wording differs across dated sources; route number alone does not override current geometry or clocks."
+    },
+    {
+      "id": "cc_comunder_procurement_114",
+      "canonical_route_id": "core_comunder_14",
+      "source_route_id": "114",
+      "source_ids": [
+        "cc_src_comunder_2026_tender"
+      ],
+      "source_locator": "PDF pages21,22",
+      "source_origin": "Ejido Puebla",
+      "source_destination": "COBACH Nuevo León / ICA / Normal Rafael Ramírez / Academia Comercial Morelos",
+      "procurement_package": 2,
+      "procurement_planned_end_date": "2026-12-18",
+      "procurement_scope_status": "package2_not_established_by_this_award",
+      "contracted_provider_id": null,
+      "source_effective_configuration": "February2026 specification; later website/September configurations retained separately",
+      "disposition": "related_program_public_route_number_with_source_specific_extent",
+      "notes": "Administrative award/specification facts, not an observed trip or current operating calendar. Exact endpoint wording differs across dated sources; route number alone does not override current geometry or clocks."
+    },
+    {
+      "id": "cc_comunder_procurement_115",
+      "canonical_route_id": "core_comunder_15",
+      "source_route_id": "115",
+      "source_ids": [
+        "cc_src_comunder_2026_tender"
+      ],
+      "source_locator": "PDF pages22",
+      "source_origin": "Pedregal (Medio Bote)",
+      "source_destination": "COBACH Nuevo León / ICA / Normal Rafael Ramírez / Academia Comercial Morelos / Ciudad Morelos",
+      "procurement_package": 2,
+      "procurement_planned_end_date": "2026-12-18",
+      "procurement_scope_status": "package2_not_established_by_this_award",
+      "contracted_provider_id": null,
+      "source_effective_configuration": "February2026 specification; later website/September configurations retained separately",
+      "disposition": "related_program_public_route_number_with_source_specific_extent",
+      "notes": "Administrative award/specification facts, not an observed trip or current operating calendar. Exact endpoint wording differs across dated sources; route number alone does not override current geometry or clocks."
+    },
+    {
+      "id": "cc_comunder_procurement_117",
+      "canonical_route_id": "core_comunder_17",
+      "source_route_id": "117",
+      "source_ids": [
+        "cc_src_comunder_2026_tender"
+      ],
+      "source_locator": "PDF pages22,23",
+      "source_origin": "Ejido Durango",
+      "source_destination": "Km43 (COBACH Guadalupe Victoria / CECYTE)",
+      "procurement_package": 2,
+      "procurement_planned_end_date": "2026-12-18",
+      "procurement_scope_status": "package2_not_established_by_this_award",
+      "contracted_provider_id": null,
+      "source_effective_configuration": "February2026 specification; later website/September configurations retained separately",
+      "disposition": "related_program_public_route_number_with_source_specific_extent",
+      "notes": "Administrative award/specification facts, not an observed trip or current operating calendar. Exact endpoint wording differs across dated sources; route number alone does not override current geometry or clocks."
+    },
+    {
+      "id": "cc_comunder_procurement_118",
+      "canonical_route_id": "core_comunder_18",
+      "source_route_id": "118",
+      "source_ids": [
+        "cc_src_comunder_2026_tender"
+      ],
+      "source_locator": "PDF pages23",
+      "source_origin": "Ejido Chiapas1",
+      "source_destination": "Km43 (COBACH Guadalupe Victoria)",
+      "procurement_package": 2,
+      "procurement_planned_end_date": "2026-12-18",
+      "procurement_scope_status": "package2_not_established_by_this_award",
+      "contracted_provider_id": null,
+      "source_effective_configuration": "February2026 specification; later website/September configurations retained separately",
+      "disposition": "related_program_public_route_number_with_source_specific_extent",
+      "notes": "Administrative award/specification facts, not an observed trip or current operating calendar. Exact endpoint wording differs across dated sources; route number alone does not override current geometry or clocks."
+    }
+  ]
+}

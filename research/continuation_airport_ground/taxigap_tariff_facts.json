@@ -1,0 +1,6791 @@
+{
+  "retrieved_at": "2026-11-03",
+  "method": "Full ten-image OCR followed by visual reading of every row and price; source spelling retained, not automatic geocoding.",
+  "image_count": 10,
+  "destination_rows": 184,
+  "individual_price_cells": 706,
+  "rows": [
+    {
+      "id": "ag_taxigap_tariff_zona_1_1",
+      "group": "Zona 1",
+      "source_id": "ag_src_taxigap_zona1",
+      "source_row": 1,
+      "destination_original": "70/76",
+      "prices": [
+        {
+          "vehicle_original": "Sedan",
+          "capacity_original": null,
+          "amount": 470,
+          "amount_original": "$470",
+          "currency": null
+        },
+        {
+          "vehicle_original": "Panel /Vagoneta",
+          "capacity_original": "1 A6 PERSONAS",
+          "amount": 670,
+          "amount_original": "$670",
+          "currency": null
+        },
+        {
+          "vehicle_original": "camioneta",
+          "capacity_original": "6 A10 PERSONAS",
+          "amount": 970,
+          "amount_original": "$970",
+          "currency": null
+        },
+        {
+          "vehicle_original": "camioneta",
+          "capacity_original": "10 A14 PERSONAS",
+          "amount": 1470,
+          "amount_original": "$1,470",
+          "currency": null
+        }
+      ],
+      "effective_date": null
+    },
+    {
+      "id": "ag_taxigap_tariff_zona_1_2",
+      "group": "Zona 1",
+      "source_id": "ag_src_taxigap_zona1",
+      "source_row": 2,
+      "destination_original": "Col. Libertad",
+      "prices": [
+        {
+          "vehicle_original": "Sedan",
+          "capacity_original": null,
+          "amount": 470,
+          "amount_original": "$470",
+          "currency": null
+        },
+        {
+          "vehicle_original": "Panel /Vagoneta",
+          "capacity_original": "1 A6 PERSONAS",
+          "amount": 670,
+          "amount_original": "$670",
+          "currency": null
+        },
+        {
+          "vehicle_original": "camioneta",
+          "capacity_original": "6 A10 PERSONAS",
+          "amount": 970,
+          "amount_original": "$970",
+          "currency": null
+        },
+        {
+          "vehicle_original": "camioneta",
+          "capacity_original": "10 A14 PERSONAS",
+          "amount": 1470,
+          "amount_original": "$1,470",
+          "currency": null
+        }
+      ],
+      "effective_date": null
+    },
+    {
+      "id": "ag_taxigap_tariff_zona_1_3",
+      "group": "Zona 1",
+      "source_id": "ag_src_taxigap_zona1",
+      "source_row": 3,
+      "destination_original": "Linea San Ysidro",
+      "prices": [
+        {
+          "vehicle_original": "Sedan",
+          "capacity_original": null,
+          "amount": 470,
+          "amount_original": "$470",
+          "currency": null
+        },
+        {
+          "vehicle_original": "Panel /Vagoneta",
+          "capacity_original": "1 A6 PERSONAS",
+          "amount": 670,
+          "amount_original": "$670",
+          "currency": null
+        },
+        {
+          "vehicle_original": "camioneta",
+          "capacity_original": "6 A10 PERSONAS",
+          "amount": 970,
+          "amount_original": "$970",
+          "currency": null
+        },
+        {
+          "vehicle_original": "camioneta",
+          "capacity_original": "10 A14 PERSONAS",
+          "amount": 1470,
+          "amount_original": "$1,470",
+          "currency": null
+        }
+      ],
+      "effective_date": null
+    },
+    {
+      "id": "ag_taxigap_tariff_zona_1_4",
+      "group": "Zona 1",
+      "source_id": "ag_src_taxigap_zona1",
+      "source_row": 4,
+      "destination_original": "Garita Otay",
+      "prices": [
+        {
+          "vehicle_original": "Sedan",
+          "capacity_original": null,
+          "amount": 470,
+          "amount_original": "$470",
+          "currency": null
+        },
+        {
+          "vehicle_original": "Panel /Vagoneta",
+          "capacity_original": "1 A6 PERSONAS",
+          "amount": 670,
+          "amount_original": "$670",
+          "currency": null
+        },
+        {
+          "vehicle_original": "camioneta",
+          "capacity_original": "6 A10 PERSONAS",
+          "amount": 970,
+          "amount_original": "$970",
+          "currency": null
+        },
+        {
+          "vehicle_original": "camioneta",
+          "capacity_original": "10 A14 PERSONAS",
+          "amount": 1470,
+          "amount_original": "$1,470",
+          "currency": null
+        }
+      ],
+      "effective_date": null
+    },
+    {
+      "id": "ag_taxigap_tariff_zona_1_5",
+      "group": "Zona 1",
+      "source_id": "ag_src_taxigap_zona1",
+      "source_row": 5,
+      "destination_original": "Linea Chaparral",
+      "prices": [
+        {
+          "vehicle_original": "Sedan",
+          "capacity_original": null,
+          "amount": 470,
+          "amount_original": "$470",
+          "currency": null
+        },
+        {
+          "vehicle_original": "Panel /Vagoneta",
+          "capacity_original": "1 A6 PERSONAS",
+          "amount": 670,
+          "amount_original": "$670",
+          "currency": null
+        },
+        {
+          "vehicle_original": "camioneta",
+          "capacity_original": "6 A10 PERSONAS",
+          "amount": 970,
+          "amount_original": "$970",
+          "currency": null
+        },
+        {
+          "vehicle_original": "camioneta",
+          "capacity_original": "10 A14 PERSONAS",
+          "amount": 1470,
+          "amount_original": "$1,470",
+          "currency": null
+        }
+      ],
+      "effective_date": null
+    },
+    {
+      "id": "ag_taxigap_tariff_zona_1_6",
+      "group": "Zona 1",
+      "source_id": "ag_src_taxigap_zona1",
+      "source_row": 6,
+      "destination_original": "Otay Modulos",
+      "prices": [
+        {
+          "vehicle_original": "Sedan",
+          "capacity_original": null,
+          "amount": 470,
+          "amount_original": "$470",
+          "currency": null
+        },
+        {
+          "vehicle_original": "Panel /Vagoneta",
+          "capacity_original": "1 A6 PERSONAS",
+          "amount": 670,
+          "amount_original": "$670",
+          "currency": null
+        },
+        {
+          "vehicle_original": "camioneta",
+          "capacity_original": "6 A10 PERSONAS",
+          "amount": 970,
+          "amount_original": "$970",
+          "currency": null
+        },
+        {
+          "vehicle_original": "camioneta",
+          "capacity_original": "10 A14 PERSONAS",
+          "amount": 1470,
+          "amount_original": "$1,470",
+          "currency": null
+        }
+      ],
+      "effective_date": null
+    },
+    {
+      "id": "ag_taxigap_tariff_zona_1_7",
+      "group": "Zona 1",
+      "source_id": "ag_src_taxigap_zona1",
+      "source_row": 7,
+      "destination_original": "Otay",
+      "prices": [
+        {
+          "vehicle_original": "Sedan",
+          "capacity_original": null,
+          "amount": 470,
+          "amount_original": "$470",
+          "currency": null
+        },
+        {
+          "vehicle_original": "Panel /Vagoneta",
+          "capacity_original": "1 A6 PERSONAS",
+          "amount": 670,
+          "amount_original": "$670",
+          "currency": null
+        },
+        {
+          "vehicle_original": "camioneta",
+          "capacity_original": "6 A10 PERSONAS",
+          "amount": 970,
+          "amount_original": "$970",
+          "currency": null
+        },
+        {
+          "vehicle_original": "camioneta",
+          "capacity_original": "10 A14 PERSONAS",
+          "amount": 1470,
+          "amount_original": "$1,470",
+          "currency": null
+        }
+      ],
+      "effective_date": null
+    },
+    {
+      "id": "ag_taxigap_tariff_zona_1_8",
+      "group": "Zona 1",
+      "source_id": "ag_src_taxigap_zona1",
+      "source_row": 8,
+      "destination_original": "Zona Rio",
+      "prices": [
+        {
+          "vehicle_original": "Sedan",
+          "capacity_original": null,
+          "amount": 470,
+          "amount_original": "$470",
+          "currency": null
+        },
+        {
+          "vehicle_original": "Panel /Vagoneta",
+          "capacity_original": "1 A6 PERSONAS",
+          "amount": 670,
+          "amount_original": "$670",
+          "currency": null
+        },
+        {
+          "vehicle_original": "camioneta",
+          "capacity_original": "6 A10 PERSONAS",
+          "amount": 970,
+          "amount_original": "$970",
+          "currency": null
+        },
+        {
+          "vehicle_original": "camioneta",
+          "capacity_original": "10 A14 PERSONAS",
+          "amount": 1470,
+          "amount_original": "$1,470",
+          "currency": null
+        }
+      ],
+      "effective_date": null
+    },
+    {
+      "id": "ag_taxigap_tariff_zona_1_9",
+      "group": "Zona 1",
+      "source_id": "ag_src_taxigap_zona1",
+      "source_row": 9,
+      "destination_original": "Centro",
+      "prices": [
+        {
+          "vehicle_original": "Sedan",
+          "capacity_original": null,
+          "amount": 470,
+          "amount_original": "$470",
+          "currency": null
+        },
+        {
+          "vehicle_original": "Panel /Vagoneta",
+          "capacity_original": "1 A6 PERSONAS",
+          "amount": 670,
+          "amount_original": "$670",
+          "currency": null
+        },
+        {
+          "vehicle_original": "camioneta",
+          "capacity_original": "6 A10 PERSONAS",
+          "amount": 970,
+          "amount_original": "$970",
+          "currency": null
+        },
+        {
+          "vehicle_original": "camioneta",
+          "capacity_original": "10 A14 PERSONAS",
+          "amount": 1470,
+          "amount_original": "$1,470",
+          "currency": null
+        }
+      ],
+      "effective_date": null
+    },
+    {
+      "id": "ag_taxigap_tariff_zona_1_10",
+      "group": "Zona 1",
+      "source_id": "ag_src_taxigap_zona1",
+      "source_row": 10,
+      "destination_original": "Cantral Camionera",
+      "prices": [
+        {
+          "vehicle_original": "Sedan",
+          "capacity_original": null,
+          "amount": 470,
+          "amount_original": "$470",
+          "currency": null
+        },
+        {
+          "vehicle_original": "Panel /Vagoneta",
+          "capacity_original": "1 A6 PERSONAS",
+          "amount": 670,
+          "amount_original": "$670",
+          "currency": null
+        },
+        {
+          "vehicle_original": "camioneta",
+          "capacity_original": "6 A10 PERSONAS",
+          "amount": 970,
+          "amount_original": "$970",
+          "currency": null
+        },
+        {
+          "vehicle_original": "camioneta",
+          "capacity_original": "10 A14 PERSONAS",
+          "amount": 1470,
+          "amount_original": "$1,470",
+          "currency": null
+        }
+      ],
+      "effective_date": null
+    },
+    {
+      "id": "ag_taxigap_tariff_zona_1_11",
+      "group": "Zona 1",
+      "source_id": "ag_src_taxigap_zona1",
+      "source_row": 11,
+      "destination_original": "Rinconada",
+      "prices": [
+        {
+          "vehicle_original": "Sedan",
+          "capacity_original": null,
+          "amount": 470,
+          "amount_original": "$470",
+          "currency": null
+        },
+        {
+          "vehicle_original": "Panel /Vagoneta",
+          "capacity_original": "1 A6 PERSONAS",
+          "amount": 670,
+          "amount_original": "$670",
+          "currency": null
+        },
+        {
+          "vehicle_original": "camioneta",
+          "capacity_original": "6 A10 PERSONAS",
+          "amount": 970,
+          "amount_original": "$970",
+          "currency": null
+        },
+        {
+          "vehicle_original": "camioneta",
+          "capacity_original": "10 A14 PERSONAS",
+          "amount": 1470,
+          "amount_original": "$1,470",
+          "currency": null
+        }
+      ],
+      "effective_date": null
+    },
+    {
+      "id": "ag_taxigap_tariff_zona_1_12",
+      "group": "Zona 1",
+      "source_id": "ag_src_taxigap_zona1",
+      "source_row": 12,
+      "destination_original": "Irt",
+      "prices": [
+        {
+          "vehicle_original": "Sedan",
+          "capacity_original": null,
+          "amount": 470,
+          "amount_original": "$470",
+          "currency": null
+        },
+        {
+          "vehicle_original": "Panel /Vagoneta",
+          "capacity_original": "1 A6 PERSONAS",
+          "amount": 670,
+          "amount_original": "$670",
+          "currency": null
+        },
+        {
+          "vehicle_original": "camioneta",
+          "capacity_original": "6 A10 PERSONAS",
+          "amount": 970,
+          "amount_original": "$970",
+          "currency": null
+        },
+        {
+          "vehicle_original": "camioneta",
+          "capacity_original": "10 A14 PERSONAS",
+          "amount": 1470,
+          "amount_original": "$1,470",
+          "currency": null
+        }
+      ],
+      "effective_date": null
+    },
+    {
+      "id": "ag_taxigap_tariff_zona_1_13",
+      "group": "Zona 1",
+      "source_id": "ag_src_taxigap_zona1",
+      "source_row": 13,
+      "destination_original": "Foviste",
+      "prices": [
+        {
+          "vehicle_original": "Sedan",
+          "capacity_original": null,
+          "amount": 470,
+          "amount_original": "$470",
+          "currency": null
+        },
+        {
+          "vehicle_original": "Panel /Vagoneta",
+          "capacity_original": "1 A6 PERSONAS",
+          "amount": 670,
+          "amount_original": "$670",
+          "currency": null
+        },
+        {
+          "vehicle_original": "camioneta",
+          "capacity_original": "6 A10 PERSONAS",
+          "amount": 970,
+          "amount_original": "$970",
+          "currency": null
+        },
+        {
+          "vehicle_original": "camioneta",
+          "capacity_original": "10 A14 PERSONAS",
+          "amount": 1470,
+          "amount_original": "$1,470",
+          "currency": null
+        }
+      ],
+      "effective_date": null
+    },
+    {
+      "id": "ag_taxigap_tariff_zona_1_14",
+      "group": "Zona 1",
+      "source_id": "ag_src_taxigap_zona1",
+      "source_row": 14,
+      "destination_original": "Tomas Aquino",
+      "prices": [
+        {
+          "vehicle_original": "Sedan",
+          "capacity_original": null,
+          "amount": 470,
+          "amount_original": "$470",
+          "currency": null
+        },
+        {
+          "vehicle_original": "Panel /Vagoneta",
+          "capacity_original": "1 A6 PERSONAS",
+          "amount": 670,
+          "amount_original": "$670",
+          "currency": null
+        },
+        {
+          "vehicle_original": "camioneta",
+          "capacity_original": "6 A10 PERSONAS",
+          "amount": 970,
+          "amount_original": "$970",
+          "currency": null
+        },
+        {
+          "vehicle_original": "camioneta",
+          "capacity_original": "10 A14 PERSONAS",
+          "amount": 1470,
+          "amount_original": "$1,470",
+          "currency": null
+        }
+      ],
+      "effective_date": null
+    },
+    {
+      "id": "ag_taxigap_tariff_zona_1_15",
+      "group": "Zona 1",
+      "source_id": "ag_src_taxigap_zona1",
+      "source_row": 15,
+      "destination_original": "Col. Postal",
+      "prices": [
+        {
+          "vehicle_original": "Sedan",
+          "capacity_original": null,
+          "amount": 470,
+          "amount_original": "$470",
+          "currency": null
+        },
+        {
+          "vehicle_original": "Panel /Vagoneta",
+          "capacity_original": "1 A6 PERSONAS",
+          "amount": 670,
+          "amount_original": "$670",
+          "currency": null
+        },
+        {
+          "vehicle_original": "camioneta",
+          "capacity_original": "6 A10 PERSONAS",
+          "amount": 970,
+          "amount_original": "$970",
+          "currency": null
+        },
+        {
+          "vehicle_original": "camioneta",
+          "capacity_original": "10 A14 PERSONAS",
+          "amount": 1470,
+          "amount_original": "$1,470",
+          "currency": null
+        }
+      ],
+      "effective_date": null
+    },
+    {
+      "id": "ag_taxigap_tariff_zona_1_16",
+      "group": "Zona 1",
+      "source_id": "ag_src_taxigap_zona1",
+      "source_row": 16,
+      "destination_original": "Col. Del Rio",
+      "prices": [
+        {
+          "vehicle_original": "Sedan",
+          "capacity_original": null,
+          "amount": 470,
+          "amount_original": "$470",
+          "currency": null
+        },
+        {
+          "vehicle_original": "Panel /Vagoneta",
+          "capacity_original": "1 A6 PERSONAS",
+          "amount": 670,
+          "amount_original": "$670",
+          "currency": null
+        },
+        {
+          "vehicle_original": "camioneta",
+          "capacity_original": "6 A10 PERSONAS",
+          "amount": 970,
+          "amount_original": "$970",
+          "currency": null
+        },
+        {
+          "vehicle_original": "camioneta",
+          "capacity_original": "10 A14 PERSONAS",
+          "amount": 1470,
+          "amount_original": "$1,470",
+          "currency": null
+        }
+      ],
+      "effective_date": null
+    },
+    {
+      "id": "ag_taxigap_tariff_zona_1_17",
+      "group": "Zona 1",
+      "source_id": "ag_src_taxigap_zona1",
+      "source_row": 17,
+      "destination_original": "Guadalupe Victoria",
+      "prices": [
+        {
+          "vehicle_original": "Sedan",
+          "capacity_original": null,
+          "amount": 470,
+          "amount_original": "$470",
+          "currency": null
+        },
+        {
+          "vehicle_original": "Panel /Vagoneta",
+          "capacity_original": "1 A6 PERSONAS",
+          "amount": 670,
+          "amount_original": "$670",
+          "currency": null
+        },
+        {
+          "vehicle_original": "camioneta",
+          "capacity_original": "6 A10 PERSONAS",
+          "amount": 970,
+          "amount_original": "$970",
+          "currency": null
+        },
+        {
+          "vehicle_original": "camioneta",
+          "capacity_original": "10 A14 PERSONAS",
+          "amount": 1470,
+          "amount_original": "$1,470",
+          "currency": null
+        }
+      ],
+      "effective_date": null
+    },
+    {
+      "id": "ag_taxigap_tariff_zona_1_18",
+      "group": "Zona 1",
+      "source_id": "ag_src_taxigap_zona1",
+      "source_row": 18,
+      "destination_original": "Otay Universidad",
+      "prices": [
+        {
+          "vehicle_original": "Sedan",
+          "capacity_original": null,
+          "amount": 470,
+          "amount_original": "$470",
+          "currency": null
+        },
+        {
+          "vehicle_original": "Panel /Vagoneta",
+          "capacity_original": "1 A6 PERSONAS",
+          "amount": 670,
+          "amount_original": "$670",
+          "currency": null
+        },
+        {
+          "vehicle_original": "camioneta",
+          "capacity_original": "6 A10 PERSONAS",
+          "amount": 970,
+          "amount_original": "$970",
+          "currency": null
+        },
+        {
+          "vehicle_original": "camioneta",
+          "capacity_original": "10 A14 PERSONAS",
+          "amount": 1470,
+          "amount_original": "$1,470",
+          "currency": null
+        }
+      ],
+      "effective_date": null
+    },
+    {
+      "id": "ag_taxigap_tariff_zona_1_19",
+      "group": "Zona 1",
+      "source_id": "ag_src_taxigap_zona1",
+      "source_row": 19,
+      "destination_original": "Lomas Taurinas",
+      "prices": [
+        {
+          "vehicle_original": "Sedan",
+          "capacity_original": null,
+          "amount": 470,
+          "amount_original": "$470",
+          "currency": null
+        },
+        {
+          "vehicle_original": "Panel /Vagoneta",
+          "capacity_original": "1 A6 PERSONAS",
+          "amount": 670,
+          "amount_original": "$670",
+          "currency": null
+        },
+        {
+          "vehicle_original": "camioneta",
+          "capacity_original": "6 A10 PERSONAS",
+          "amount": 970,
+          "amount_original": "$970",
+          "currency": null
+        },
+        {
+          "vehicle_original": "camioneta",
+          "capacity_original": "10 A14 PERSONAS",
+          "amount": 1470,
+          "amount_original": "$1,470",
+          "currency": null
+        }
+      ],
+      "effective_date": null
+    },
+    {
+      "id": "ag_taxigap_tariff_zona_1_20",
+      "group": "Zona 1",
+      "source_id": "ag_src_taxigap_zona1",
+      "source_row": 20,
+      "destination_original": "Col. Aeropuerto",
+      "prices": [
+        {
+          "vehicle_original": "Sedan",
+          "capacity_original": null,
+          "amount": 300,
+          "amount_original": "$300",
+          "currency": null
+        },
+        {
+          "vehicle_original": "Panel /Vagoneta",
+          "capacity_original": "1 A6 PERSONAS",
+          "amount": 670,
+          "amount_original": "$670",
+          "currency": null
+        },
+        {
+          "vehicle_original": "camioneta",
+          "capacity_original": "6 A10 PERSONAS",
+          "amount": 970,
+          "amount_original": "$970",
+          "currency": null
+        },
+        {
+          "vehicle_original": "camioneta",
+          "capacity_original": "10 A14 PERSONAS",
+          "amount": 1470,
+          "amount_original": "$1,470",
+          "currency": null
+        }
+      ],
+      "effective_date": null
+    },
+    {
+      "id": "ag_taxigap_tariff_zona_1_21",
+      "group": "Zona 1",
+      "source_id": "ag_src_taxigap_zona1",
+      "source_row": 21,
+      "destination_original": "Col. Buena Vista",
+      "prices": [
+        {
+          "vehicle_original": "Sedan",
+          "capacity_original": null,
+          "amount": 470,
+          "amount_original": "$470",
+          "currency": null
+        },
+        {
+          "vehicle_original": "Panel /Vagoneta",
+          "capacity_original": "1 A6 PERSONAS",
+          "amount": 670,
+          "amount_original": "$670",
+          "currency": null
+        },
+        {
+          "vehicle_original": "camioneta",
+          "capacity_original": "6 A10 PERSONAS",
+          "amount": 970,
+          "amount_original": "$970",
+          "currency": null
+        },
+        {
+          "vehicle_original": "camioneta",
+          "capacity_original": "10 A14 PERSONAS",
+          "amount": 1470,
+          "amount_original": "$1,470",
+          "currency": null
+        }
+      ],
+      "effective_date": null
+    },
+    {
+      "id": "ag_taxigap_tariff_zona_1_22",
+      "group": "Zona 1",
+      "source_id": "ag_src_taxigap_zona1",
+      "source_row": 22,
+      "destination_original": "Col. Ruiz Cortines",
+      "prices": [
+        {
+          "vehicle_original": "Sedan",
+          "capacity_original": null,
+          "amount": 470,
+          "amount_original": "$470",
+          "currency": null
+        },
+        {
+          "vehicle_original": "Panel /Vagoneta",
+          "capacity_original": "1 A6 PERSONAS",
+          "amount": 670,
+          "amount_original": "$670",
+          "currency": null
+        },
+        {
+          "vehicle_original": "camioneta",
+          "capacity_original": "6 A10 PERSONAS",
+          "amount": 970,
+          "amount_original": "$970",
+          "currency": null
+        },
+        {
+          "vehicle_original": "camioneta",
+          "capacity_original": "10 A14 PERSONAS",
+          "amount": 1470,
+          "amount_original": "$1,470",
+          "currency": null
+        }
+      ],
+      "effective_date": null
+    },
+    {
+      "id": "ag_taxigap_tariff_zona_2_1",
+      "group": "Zona 2",
+      "source_id": "ag_src_taxigap_zona2",
+      "source_row": 1,
+      "destination_original": "Buena Vista",
+      "prices": [
+        {
+          "vehicle_original": "Sedan",
+          "capacity_original": null,
+          "amount": 500,
+          "amount_original": "$500",
+          "currency": null
+        },
+        {
+          "vehicle_original": "Panel /Vagoneta",
+          "capacity_original": "1 A6 PERSONAS",
+          "amount": 770,
+          "amount_original": "$770",
+          "currency": null
+        },
+        {
+          "vehicle_original": "camioneta",
+          "capacity_original": "6 A10 PERSONAS",
+          "amount": 1170,
+          "amount_original": "$1,170",
+          "currency": null
+        },
+        {
+          "vehicle_original": "camioneta",
+          "capacity_original": "10 A14 PERSONAS",
+          "amount": 1570,
+          "amount_original": "$1,570",
+          "currency": null
+        }
+      ],
+      "effective_date": null
+    },
+    {
+      "id": "ag_taxigap_tariff_zona_2_2",
+      "group": "Zona 2",
+      "source_id": "ag_src_taxigap_zona2",
+      "source_row": 2,
+      "destination_original": "20 De Noviembre",
+      "prices": [
+        {
+          "vehicle_original": "Sedan",
+          "capacity_original": null,
+          "amount": 500,
+          "amount_original": "$500",
+          "currency": null
+        },
+        {
+          "vehicle_original": "Panel /Vagoneta",
+          "capacity_original": "1 A6 PERSONAS",
+          "amount": 770,
+          "amount_original": "$770",
+          "currency": null
+        },
+        {
+          "vehicle_original": "camioneta",
+          "capacity_original": "6 A10 PERSONAS",
+          "amount": 1170,
+          "amount_original": "$1,170",
+          "currency": null
+        },
+        {
+          "vehicle_original": "camioneta",
+          "capacity_original": "10 A14 PERSONAS",
+          "amount": 1570,
+          "amount_original": "$1,570",
+          "currency": null
+        }
+      ],
+      "effective_date": null
+    },
+    {
+      "id": "ag_taxigap_tariff_zona_2_3",
+      "group": "Zona 2",
+      "source_id": "ag_src_taxigap_zona2",
+      "source_row": 3,
+      "destination_original": "Alamos",
+      "prices": [
+        {
+          "vehicle_original": "Sedan",
+          "capacity_original": null,
+          "amount": 500,
+          "amount_original": "$500",
+          "currency": null
+        },
+        {
+          "vehicle_original": "Panel /Vagoneta",
+          "capacity_original": "1 A6 PERSONAS",
+          "amount": 770,
+          "amount_original": "$770",
+          "currency": null
+        },
+        {
+          "vehicle_original": "camioneta",
+          "capacity_original": "6 A10 PERSONAS",
+          "amount": 1170,
+          "amount_original": "$1,170",
+          "currency": null
+        },
+        {
+          "vehicle_original": "camioneta",
+          "capacity_original": "10 A14 PERSONAS",
+          "amount": 1570,
+          "amount_original": "$1,570",
+          "currency": null
+        }
+      ],
+      "effective_date": null
+    },
+    {
+      "id": "ag_taxigap_tariff_zona_2_4",
+      "group": "Zona 2",
+      "source_id": "ag_src_taxigap_zona2",
+      "source_row": 4,
+      "destination_original": "Alamar",
+      "prices": [
+        {
+          "vehicle_original": "Sedan",
+          "capacity_original": null,
+          "amount": 500,
+          "amount_original": "$500",
+          "currency": null
+        },
+        {
+          "vehicle_original": "Panel /Vagoneta",
+          "capacity_original": "1 A6 PERSONAS",
+          "amount": 770,
+          "amount_original": "$770",
+          "currency": null
+        },
+        {
+          "vehicle_original": "camioneta",
+          "capacity_original": "6 A10 PERSONAS",
+          "amount": 1170,
+          "amount_original": "$1,170",
+          "currency": null
+        },
+        {
+          "vehicle_original": "camioneta",
+          "capacity_original": "10 A14 PERSONAS",
+          "amount": 1570,
+          "amount_original": "$1,570",
+          "currency": null
+        }
+      ],
+      "effective_date": null
+    },
+    {
+      "id": "ag_taxigap_tariff_zona_2_5",
+      "group": "Zona 2",
+      "source_id": "ag_src_taxigap_zona2",
+      "source_row": 5,
+      "destination_original": "Murua",
+      "prices": [
+        {
+          "vehicle_original": "Sedan",
+          "capacity_original": null,
+          "amount": 500,
+          "amount_original": "$500",
+          "currency": null
+        },
+        {
+          "vehicle_original": "Panel /Vagoneta",
+          "capacity_original": "1 A6 PERSONAS",
+          "amount": 770,
+          "amount_original": "$770",
+          "currency": null
+        },
+        {
+          "vehicle_original": "camioneta",
+          "capacity_original": "6 A10 PERSONAS",
+          "amount": 1170,
+          "amount_original": "$1,170",
+          "currency": null
+        },
+        {
+          "vehicle_original": "camioneta",
+          "capacity_original": "10 A14 PERSONAS",
+          "amount": 1570,
+          "amount_original": "$1,570",
+          "currency": null
+        }
+      ],
+      "effective_date": null
+    },
+    {
+      "id": "ag_taxigap_tariff_zona_2_6",
+      "group": "Zona 2",
+      "source_id": "ag_src_taxigap_zona2",
+      "source_row": 6,
+      "destination_original": "Cilpancingo",
+      "prices": [
+        {
+          "vehicle_original": "Sedan",
+          "capacity_original": null,
+          "amount": 500,
+          "amount_original": "$500",
+          "currency": null
+        },
+        {
+          "vehicle_original": "Panel /Vagoneta",
+          "capacity_original": "1 A6 PERSONAS",
+          "amount": 770,
+          "amount_original": "$770",
+          "currency": null
+        },
+        {
+          "vehicle_original": "camioneta",
+          "capacity_original": "6 A10 PERSONAS",
+          "amount": 1170,
+          "amount_original": "$1,170",
+          "currency": null
+        },
+        {
+          "vehicle_original": "camioneta",
+          "capacity_original": "10 A14 PERSONAS",
+          "amount": 1570,
+          "amount_original": "$1,570",
+          "currency": null
+        }
+      ],
+      "effective_date": null
+    },
+    {
+      "id": "ag_taxigap_tariff_zona_2_7",
+      "group": "Zona 2",
+      "source_id": "ag_src_taxigap_zona2",
+      "source_row": 7,
+      "destination_original": "Volcan De Tuluca",
+      "prices": [
+        {
+          "vehicle_original": "Sedan",
+          "capacity_original": null,
+          "amount": 500,
+          "amount_original": "$500",
+          "currency": null
+        },
+        {
+          "vehicle_original": "Panel /Vagoneta",
+          "capacity_original": "1 A6 PERSONAS",
+          "amount": 770,
+          "amount_original": "$770",
+          "currency": null
+        },
+        {
+          "vehicle_original": "camioneta",
+          "capacity_original": "6 A10 PERSONAS",
+          "amount": 1170,
+          "amount_original": "$1,170",
+          "currency": null
+        },
+        {
+          "vehicle_original": "camioneta",
+          "capacity_original": "10 A14 PERSONAS",
+          "amount": 1570,
+          "amount_original": "$1,570",
+          "currency": null
+        }
+      ],
+      "effective_date": null
+    },
+    {
+      "id": "ag_taxigap_tariff_zona_2_8",
+      "group": "Zona 2",
+      "source_id": "ag_src_taxigap_zona2",
+      "source_row": 8,
+      "destination_original": "Zona Norte",
+      "prices": [
+        {
+          "vehicle_original": "Sedan",
+          "capacity_original": null,
+          "amount": 500,
+          "amount_original": "$500",
+          "currency": null
+        },
+        {
+          "vehicle_original": "Panel /Vagoneta",
+          "capacity_original": "1 A6 PERSONAS",
+          "amount": 770,
+          "amount_original": "$770",
+          "currency": null
+        },
+        {
+          "vehicle_original": "camioneta",
+          "capacity_original": "6 A10 PERSONAS",
+          "amount": 1170,
+          "amount_original": "$1,170",
+          "currency": null
+        },
+        {
+          "vehicle_original": "camioneta",
+          "capacity_original": "10 A14 PERSONAS",
+          "amount": 1570,
+          "amount_original": "$1,570",
+          "currency": null
+        }
+      ],
+      "effective_date": null
+    },
+    {
+      "id": "ag_taxigap_tariff_zona_2_9",
+      "group": "Zona 2",
+      "source_id": "ag_src_taxigap_zona2",
+      "source_row": 9,
+      "destination_original": "Col. Morelos",
+      "prices": [
+        {
+          "vehicle_original": "Sedan",
+          "capacity_original": null,
+          "amount": 500,
+          "amount_original": "$500",
+          "currency": null
+        },
+        {
+          "vehicle_original": "Panel /Vagoneta",
+          "capacity_original": "1 A6 PERSONAS",
+          "amount": 770,
+          "amount_original": "$770",
+          "currency": null
+        },
+        {
+          "vehicle_original": "camioneta",
+          "capacity_original": "6 A10 PERSONAS",
+          "amount": 1170,
+          "amount_original": "$1,170",
+          "currency": null
+        },
+        {
+          "vehicle_original": "camioneta",
+          "capacity_original": "10 A14 PERSONAS",
+          "amount": 1570,
+          "amount_original": "$1,570",
+          "currency": null
+        }
+      ],
+      "effective_date": null
+    },
+    {
+      "id": "ag_taxigap_tariff_zona_2_10",
+      "group": "Zona 2",
+      "source_id": "ag_src_taxigap_zona2",
+      "source_row": 10,
+      "destination_original": "Col. Hidalgo",
+      "prices": [
+        {
+          "vehicle_original": "Sedan",
+          "capacity_original": null,
+          "amount": 500,
+          "amount_original": "$500",
+          "currency": null
+        },
+        {
+          "vehicle_original": "Panel /Vagoneta",
+          "capacity_original": "1 A6 PERSONAS",
+          "amount": 770,
+          "amount_original": "$770",
+          "currency": null
+        },
+        {
+          "vehicle_original": "camioneta",
+          "capacity_original": "6 A10 PERSONAS",
+          "amount": 1170,
+          "amount_original": "$1,170",
+          "currency": null
+        },
+        {
+          "vehicle_original": "camioneta",
+          "capacity_original": "10 A14 PERSONAS",
+          "amount": 1570,
+          "amount_original": "$1,570",
+          "currency": null
+        }
+      ],
+      "effective_date": null
+    },
+    {
+      "id": "ag_taxigap_tariff_zona_2_11",
+      "group": "Zona 2",
+      "source_id": "ag_src_taxigap_zona2",
+      "source_row": 11,
+      "destination_original": "Col. Altamira",
+      "prices": [
+        {
+          "vehicle_original": "Sedan",
+          "capacity_original": null,
+          "amount": 500,
+          "amount_original": "$500",
+          "currency": null
+        },
+        {
+          "vehicle_original": "Panel /Vagoneta",
+          "capacity_original": "1 A6 PERSONAS",
+          "amount": 770,
+          "amount_original": "$770",
+          "currency": null
+        },
+        {
+          "vehicle_original": "camioneta",
+          "capacity_original": "6 A10 PERSONAS",
+          "amount": 1170,
+          "amount_original": "$1,170",
+          "currency": null
+        },
+        {
+          "vehicle_original": "camioneta",
+          "capacity_original": "10 A14 PERSONAS",
+          "amount": 1570,
+          "amount_original": "$1,570",
+          "currency": null
+        }
+      ],
+      "effective_date": null
+    },
+    {
+      "id": "ag_taxigap_tariff_zona_2_12",
+      "group": "Zona 2",
+      "source_id": "ag_src_taxigap_zona2",
+      "source_row": 12,
+      "destination_original": "Col. Castillo",
+      "prices": [
+        {
+          "vehicle_original": "Sedan",
+          "capacity_original": null,
+          "amount": 500,
+          "amount_original": "$500",
+          "currency": null
+        },
+        {
+          "vehicle_original": "Panel /Vagoneta",
+          "capacity_original": "1 A6 PERSONAS",
+          "amount": 770,
+          "amount_original": "$770",
+          "currency": null
+        },
+        {
+          "vehicle_original": "camioneta",
+          "capacity_original": "6 A10 PERSONAS",
+          "amount": 1170,
+          "amount_original": "$1,170",
+          "currency": null
+        },
+        {
+          "vehicle_original": "camioneta",
+          "capacity_original": "10 A14 PERSONAS",
+          "amount": 1570,
+          "amount_original": "$1,570",
+          "currency": null
+        }
+      ],
+      "effective_date": null
+    },
+    {
+      "id": "ag_taxigap_tariff_zona_2_13",
+      "group": "Zona 2",
+      "source_id": "ag_src_taxigap_zona2",
+      "source_row": 13,
+      "destination_original": "Col. Aleman",
+      "prices": [
+        {
+          "vehicle_original": "Sedan",
+          "capacity_original": null,
+          "amount": 500,
+          "amount_original": "$500",
+          "currency": null
+        },
+        {
+          "vehicle_original": "Panel /Vagoneta",
+          "capacity_original": "1 A6 PERSONAS",
+          "amount": 770,
+          "amount_original": "$770",
+          "currency": null
+        },
+        {
+          "vehicle_original": "camioneta",
+          "capacity_original": "6 A10 PERSONAS",
+          "amount": 1170,
+          "amount_original": "$1,170",
+          "currency": null
+        },
+        {
+          "vehicle_original": "camioneta",
+          "capacity_original": "10 A14 PERSONAS",
+          "amount": 1570,
+          "amount_original": "$1,570",
+          "currency": null
+        }
+      ],
+      "effective_date": null
+    },
+    {
+      "id": "ag_taxigap_tariff_zona_2_14",
+      "group": "Zona 2",
+      "source_id": "ag_src_taxigap_zona2",
+      "source_row": 14,
+      "destination_original": "Col. Cacho",
+      "prices": [
+        {
+          "vehicle_original": "Sedan",
+          "capacity_original": null,
+          "amount": 500,
+          "amount_original": "$500",
+          "currency": null
+        },
+        {
+          "vehicle_original": "Panel /Vagoneta",
+          "capacity_original": "1 A6 PERSONAS",
+          "amount": 770,
+          "amount_original": "$770",
+          "currency": null
+        },
+        {
+          "vehicle_original": "camioneta",
+          "capacity_original": "6 A10 PERSONAS",
+          "amount": 1170,
+          "amount_original": "$1,170",
+          "currency": null
+        },
+        {
+          "vehicle_original": "camioneta",
+          "capacity_original": "10 A14 PERSONAS",
+          "amount": 1570,
+          "amount_original": "$1,570",
+          "currency": null
+        }
+      ],
+      "effective_date": null
+    },
+    {
+      "id": "ag_taxigap_tariff_zona_2_15",
+      "group": "Zona 2",
+      "source_id": "ag_src_taxigap_zona2",
+      "source_row": 15,
+      "destination_original": "Col. Davila",
+      "prices": [
+        {
+          "vehicle_original": "Sedan",
+          "capacity_original": null,
+          "amount": 500,
+          "amount_original": "$500",
+          "currency": null
+        },
+        {
+          "vehicle_original": "Panel /Vagoneta",
+          "capacity_original": "1 A6 PERSONAS",
+          "amount": 770,
+          "amount_original": "$770",
+          "currency": null
+        },
+        {
+          "vehicle_original": "camioneta",
+          "capacity_original": "6 A10 PERSONAS",
+          "amount": 1170,
+          "amount_original": "$1,170",
+          "currency": null
+        },
+        {
+          "vehicle_original": "camioneta",
+          "capacity_original": "10 A14 PERSONAS",
+          "amount": 1570,
+          "amount_original": "$1,570",
+          "currency": null
+        }
+      ],
+      "effective_date": null
+    },
+    {
+      "id": "ag_taxigap_tariff_zona_2_16",
+      "group": "Zona 2",
+      "source_id": "ag_src_taxigap_zona2",
+      "source_row": 16,
+      "destination_original": "Col. Revulucion",
+      "prices": [
+        {
+          "vehicle_original": "Sedan",
+          "capacity_original": null,
+          "amount": 500,
+          "amount_original": "$500",
+          "currency": null
+        },
+        {
+          "vehicle_original": "Panel /Vagoneta",
+          "capacity_original": "1 A6 PERSONAS",
+          "amount": 770,
+          "amount_original": "$770",
+          "currency": null
+        },
+        {
+          "vehicle_original": "camioneta",
+          "capacity_original": "6 A10 PERSONAS",
+          "amount": 1170,
+          "amount_original": "$1,170",
+          "currency": null
+        },
+        {
+          "vehicle_original": "camioneta",
+          "capacity_original": "10 A14 PERSONAS",
+          "amount": 1570,
+          "amount_original": "$1,570",
+          "currency": null
+        }
+      ],
+      "effective_date": null
+    },
+    {
+      "id": "ag_taxigap_tariff_zona_2_17",
+      "group": "Zona 2",
+      "source_id": "ag_src_taxigap_zona2",
+      "source_row": 17,
+      "destination_original": "Col. Sepanal",
+      "prices": [
+        {
+          "vehicle_original": "Sedan",
+          "capacity_original": null,
+          "amount": 500,
+          "amount_original": "$500",
+          "currency": null
+        },
+        {
+          "vehicle_original": "Panel /Vagoneta",
+          "capacity_original": "1 A6 PERSONAS",
+          "amount": 770,
+          "amount_original": "$770",
+          "currency": null
+        },
+        {
+          "vehicle_original": "camioneta",
+          "capacity_original": "6 A10 PERSONAS",
+          "amount": 1170,
+          "amount_original": "$1,170",
+          "currency": null
+        },
+        {
+          "vehicle_original": "camioneta",
+          "capacity_original": "10 A14 PERSONAS",
+          "amount": 1570,
+          "amount_original": "$1,570",
+          "currency": null
+        }
+      ],
+      "effective_date": null
+    },
+    {
+      "id": "ag_taxigap_tariff_zona_2_18",
+      "group": "Zona 2",
+      "source_id": "ag_src_taxigap_zona2",
+      "source_row": 18,
+      "destination_original": "Soler",
+      "prices": [
+        {
+          "vehicle_original": "Sedan",
+          "capacity_original": null,
+          "amount": 500,
+          "amount_original": "$500",
+          "currency": null
+        },
+        {
+          "vehicle_original": "Panel /Vagoneta",
+          "capacity_original": "1 A6 PERSONAS",
+          "amount": 770,
+          "amount_original": "$770",
+          "currency": null
+        },
+        {
+          "vehicle_original": "camioneta",
+          "capacity_original": "6 A10 PERSONAS",
+          "amount": 1170,
+          "amount_original": "$1,170",
+          "currency": null
+        },
+        {
+          "vehicle_original": "camioneta",
+          "capacity_original": "10 A14 PERSONAS",
+          "amount": 1570,
+          "amount_original": "$1,570",
+          "currency": null
+        }
+      ],
+      "effective_date": null
+    },
+    {
+      "id": "ag_taxigap_tariff_zona_2_19",
+      "group": "Zona 2",
+      "source_id": "ag_src_taxigap_zona2",
+      "source_row": 19,
+      "destination_original": "Plaza Peninsula",
+      "prices": [
+        {
+          "vehicle_original": "Sedan",
+          "capacity_original": null,
+          "amount": 500,
+          "amount_original": "$500",
+          "currency": null
+        },
+        {
+          "vehicle_original": "Panel /Vagoneta",
+          "capacity_original": "1 A6 PERSONAS",
+          "amount": 770,
+          "amount_original": "$770",
+          "currency": null
+        },
+        {
+          "vehicle_original": "camioneta",
+          "capacity_original": "6 A10 PERSONAS",
+          "amount": 1170,
+          "amount_original": "$1,170",
+          "currency": null
+        },
+        {
+          "vehicle_original": "camioneta",
+          "capacity_original": "10 A14 PERSONAS",
+          "amount": 1570,
+          "amount_original": "$1,570",
+          "currency": null
+        }
+      ],
+      "effective_date": null
+    },
+    {
+      "id": "ag_taxigap_tariff_zona_3_1",
+      "group": "Zona 3",
+      "source_id": "ag_src_taxigap_zona3",
+      "source_row": 1,
+      "destination_original": "Hipodromo",
+      "prices": [
+        {
+          "vehicle_original": "Sedan",
+          "capacity_original": null,
+          "amount": 600,
+          "amount_original": "$600",
+          "currency": null
+        },
+        {
+          "vehicle_original": "Panel /Vagoneta",
+          "capacity_original": "1 A6 PERSONAS",
+          "amount": 870,
+          "amount_original": "$870",
+          "currency": null
+        },
+        {
+          "vehicle_original": "camioneta",
+          "capacity_original": "6 A10 PERSONAS",
+          "amount": 1270,
+          "amount_original": "$1,270",
+          "currency": null
+        },
+        {
+          "vehicle_original": "camioneta",
+          "capacity_original": "10 A14 PERSONAS",
+          "amount": 1670,
+          "amount_original": "$1,670",
+          "currency": null
+        }
+      ],
+      "effective_date": null
+    },
+    {
+      "id": "ag_taxigap_tariff_zona_3_2",
+      "group": "Zona 3",
+      "source_id": "ag_src_taxigap_zona3",
+      "source_row": 2,
+      "destination_original": "Blvd. Aguacaliente",
+      "prices": [
+        {
+          "vehicle_original": "Sedan",
+          "capacity_original": null,
+          "amount": 600,
+          "amount_original": "$600",
+          "currency": null
+        },
+        {
+          "vehicle_original": "Panel /Vagoneta",
+          "capacity_original": "1 A6 PERSONAS",
+          "amount": 870,
+          "amount_original": "$870",
+          "currency": null
+        },
+        {
+          "vehicle_original": "camioneta",
+          "capacity_original": "6 A10 PERSONAS",
+          "amount": 1270,
+          "amount_original": "$1,270",
+          "currency": null
+        },
+        {
+          "vehicle_original": "camioneta",
+          "capacity_original": "10 A14 PERSONAS",
+          "amount": 1670,
+          "amount_original": "$1,670",
+          "currency": null
+        }
+      ],
+      "effective_date": null
+    },
+    {
+      "id": "ag_taxigap_tariff_zona_3_3",
+      "group": "Zona 3",
+      "source_id": "ag_src_taxigap_zona3",
+      "source_row": 3,
+      "destination_original": "Cuspide",
+      "prices": [
+        {
+          "vehicle_original": "Sedan",
+          "capacity_original": null,
+          "amount": 600,
+          "amount_original": "$600",
+          "currency": null
+        },
+        {
+          "vehicle_original": "Panel /Vagoneta",
+          "capacity_original": "1 A6 PERSONAS",
+          "amount": 870,
+          "amount_original": "$870",
+          "currency": null
+        },
+        {
+          "vehicle_original": "camioneta",
+          "capacity_original": "6 A10 PERSONAS",
+          "amount": 1270,
+          "amount_original": "$1,270",
+          "currency": null
+        },
+        {
+          "vehicle_original": "camioneta",
+          "capacity_original": "10 A14 PERSONAS",
+          "amount": 1670,
+          "amount_original": "$1,670",
+          "currency": null
+        }
+      ],
+      "effective_date": null
+    },
+    {
+      "id": "ag_taxigap_tariff_zona_3_4",
+      "group": "Zona 3",
+      "source_id": "ag_src_taxigap_zona3",
+      "source_row": 4,
+      "destination_original": "Playas",
+      "prices": [
+        {
+          "vehicle_original": "Sedan",
+          "capacity_original": null,
+          "amount": 600,
+          "amount_original": "$600",
+          "currency": null
+        },
+        {
+          "vehicle_original": "Panel /Vagoneta",
+          "capacity_original": "1 A6 PERSONAS",
+          "amount": 870,
+          "amount_original": "$870",
+          "currency": null
+        },
+        {
+          "vehicle_original": "camioneta",
+          "capacity_original": "6 A10 PERSONAS",
+          "amount": 1270,
+          "amount_original": "$1,270",
+          "currency": null
+        },
+        {
+          "vehicle_original": "camioneta",
+          "capacity_original": "10 A14 PERSONAS",
+          "amount": 1670,
+          "amount_original": "$1,670",
+          "currency": null
+        }
+      ],
+      "effective_date": null
+    },
+    {
+      "id": "ag_taxigap_tariff_zona_3_5",
+      "group": "Zona 3",
+      "source_id": "ag_src_taxigap_zona3",
+      "source_row": 5,
+      "destination_original": "Fundadores",
+      "prices": [
+        {
+          "vehicle_original": "Sedan",
+          "capacity_original": null,
+          "amount": 600,
+          "amount_original": "$600",
+          "currency": null
+        },
+        {
+          "vehicle_original": "Panel /Vagoneta",
+          "capacity_original": "1 A6 PERSONAS",
+          "amount": 870,
+          "amount_original": "$870",
+          "currency": null
+        },
+        {
+          "vehicle_original": "camioneta",
+          "capacity_original": "6 A10 PERSONAS",
+          "amount": 1270,
+          "amount_original": "$1,270",
+          "currency": null
+        },
+        {
+          "vehicle_original": "camioneta",
+          "capacity_original": "10 A14 PERSONAS",
+          "amount": 1670,
+          "amount_original": "$1,670",
+          "currency": null
+        }
+      ],
+      "effective_date": null
+    },
+    {
+      "id": "ag_taxigap_tariff_zona_3_6",
+      "group": "Zona 3",
+      "source_id": "ag_src_taxigap_zona3",
+      "source_row": 6,
+      "destination_original": "Col. Ruby",
+      "prices": [
+        {
+          "vehicle_original": "Sedan",
+          "capacity_original": null,
+          "amount": 600,
+          "amount_original": "$600",
+          "currency": null
+        },
+        {
+          "vehicle_original": "Panel /Vagoneta",
+          "capacity_original": "1 A6 PERSONAS",
+          "amount": 870,
+          "amount_original": "$870",
+          "currency": null
+        },
+        {
+          "vehicle_original": "camioneta",
+          "capacity_original": "6 A10 PERSONAS",
+          "amount": 1270,
+          "amount_original": "$1,270",
+          "currency": null
+        },
+        {
+          "vehicle_original": "camioneta",
+          "capacity_original": "10 A14 PERSONAS",
+          "amount": 1670,
+          "amount_original": "$1,670",
+          "currency": null
+        }
+      ],
+      "effective_date": null
+    },
+    {
+      "id": "ag_taxigap_tariff_zona_3_7",
+      "group": "Zona 3",
+      "source_id": "ag_src_taxigap_zona3",
+      "source_row": 7,
+      "destination_original": "Col. Obrera",
+      "prices": [
+        {
+          "vehicle_original": "Sedan",
+          "capacity_original": null,
+          "amount": 600,
+          "amount_original": "$600",
+          "currency": null
+        },
+        {
+          "vehicle_original": "Panel /Vagoneta",
+          "capacity_original": "1 A6 PERSONAS",
+          "amount": 870,
+          "amount_original": "$870",
+          "currency": null
+        },
+        {
+          "vehicle_original": "camioneta",
+          "capacity_original": "6 A10 PERSONAS",
+          "amount": 1270,
+          "amount_original": "$1,270",
+          "currency": null
+        },
+        {
+          "vehicle_original": "camioneta",
+          "capacity_original": "10 A14 PERSONAS",
+          "amount": 1670,
+          "amount_original": "$1,670",
+          "currency": null
+        }
+      ],
+      "effective_date": null
+    },
+    {
+      "id": "ag_taxigap_tariff_zona_3_8",
+      "group": "Zona 3",
+      "source_id": "ag_src_taxigap_zona3",
+      "source_row": 8,
+      "destination_original": "Col. Francisco Villa",
+      "prices": [
+        {
+          "vehicle_original": "Sedan",
+          "capacity_original": null,
+          "amount": 600,
+          "amount_original": "$600",
+          "currency": null
+        },
+        {
+          "vehicle_original": "Panel /Vagoneta",
+          "capacity_original": "1 A6 PERSONAS",
+          "amount": 870,
+          "amount_original": "$870",
+          "currency": null
+        },
+        {
+          "vehicle_original": "camioneta",
+          "capacity_original": "6 A10 PERSONAS",
+          "amount": 1270,
+          "amount_original": "$1,270",
+          "currency": null
+        },
+        {
+          "vehicle_original": "camioneta",
+          "capacity_original": "10 A14 PERSONAS",
+          "amount": 1670,
+          "amount_original": "$1,670",
+          "currency": null
+        }
+      ],
+      "effective_date": null
+    },
+    {
+      "id": "ag_taxigap_tariff_zona_3_9",
+      "group": "Zona 3",
+      "source_id": "ag_src_taxigap_zona3",
+      "source_row": 9,
+      "destination_original": "Periferico",
+      "prices": [
+        {
+          "vehicle_original": "Sedan",
+          "capacity_original": null,
+          "amount": 600,
+          "amount_original": "$600",
+          "currency": null
+        },
+        {
+          "vehicle_original": "Panel /Vagoneta",
+          "capacity_original": "1 A6 PERSONAS",
+          "amount": 870,
+          "amount_original": "$870",
+          "currency": null
+        },
+        {
+          "vehicle_original": "camioneta",
+          "capacity_original": "6 A10 PERSONAS",
+          "amount": 1270,
+          "amount_original": "$1,270",
+          "currency": null
+        },
+        {
+          "vehicle_original": "camioneta",
+          "capacity_original": "10 A14 PERSONAS",
+          "amount": 1670,
+          "amount_original": "$1,670",
+          "currency": null
+        }
+      ],
+      "effective_date": null
+    },
+    {
+      "id": "ag_taxigap_tariff_zona_3_10",
+      "group": "Zona 3",
+      "source_id": "ag_src_taxigap_zona3",
+      "source_row": 10,
+      "destination_original": "Col. Los Angeles",
+      "prices": [
+        {
+          "vehicle_original": "Sedan",
+          "capacity_original": null,
+          "amount": 600,
+          "amount_original": "$600",
+          "currency": null
+        },
+        {
+          "vehicle_original": "Panel /Vagoneta",
+          "capacity_original": "1 A6 PERSONAS",
+          "amount": 870,
+          "amount_original": "$870",
+          "currency": null
+        },
+        {
+          "vehicle_original": "camioneta",
+          "capacity_original": "6 A10 PERSONAS",
+          "amount": 1270,
+          "amount_original": "$1,270",
+          "currency": null
+        },
+        {
+          "vehicle_original": "camioneta",
+          "capacity_original": "10 A14 PERSONAS",
+          "amount": 1670,
+          "amount_original": "$1,670",
+          "currency": null
+        }
+      ],
+      "effective_date": null
+    },
+    {
+      "id": "ag_taxigap_tariff_zona_3_11",
+      "group": "Zona 3",
+      "source_id": "ag_src_taxigap_zona3",
+      "source_row": 11,
+      "destination_original": "Div. Providencia",
+      "prices": [
+        {
+          "vehicle_original": "Sedan",
+          "capacity_original": null,
+          "amount": 600,
+          "amount_original": "$600",
+          "currency": null
+        },
+        {
+          "vehicle_original": "Panel /Vagoneta",
+          "capacity_original": "1 A6 PERSONAS",
+          "amount": 870,
+          "amount_original": "$870",
+          "currency": null
+        },
+        {
+          "vehicle_original": "camioneta",
+          "capacity_original": "6 A10 PERSONAS",
+          "amount": 1270,
+          "amount_original": "$1,270",
+          "currency": null
+        },
+        {
+          "vehicle_original": "camioneta",
+          "capacity_original": "10 A14 PERSONAS",
+          "amount": 1670,
+          "amount_original": "$1,670",
+          "currency": null
+        }
+      ],
+      "effective_date": null
+    },
+    {
+      "id": "ag_taxigap_tariff_zona_3_12",
+      "group": "Zona 3",
+      "source_id": "ag_src_taxigap_zona3",
+      "source_row": 12,
+      "destination_original": "Col. La Mesa",
+      "prices": [
+        {
+          "vehicle_original": "Sedan",
+          "capacity_original": null,
+          "amount": 600,
+          "amount_original": "$600",
+          "currency": null
+        },
+        {
+          "vehicle_original": "Panel /Vagoneta",
+          "capacity_original": "1 A6 PERSONAS",
+          "amount": 870,
+          "amount_original": "$870",
+          "currency": null
+        },
+        {
+          "vehicle_original": "camioneta",
+          "capacity_original": "6 A10 PERSONAS",
+          "amount": 1270,
+          "amount_original": "$1,270",
+          "currency": null
+        },
+        {
+          "vehicle_original": "camioneta",
+          "capacity_original": "10 A14 PERSONAS",
+          "amount": 1670,
+          "amount_original": "$1,670",
+          "currency": null
+        }
+      ],
+      "effective_date": null
+    },
+    {
+      "id": "ag_taxigap_tariff_zona_3_13",
+      "group": "Zona 3",
+      "source_id": "ag_src_taxigap_zona3",
+      "source_row": 13,
+      "destination_original": "Col. Los Pinos",
+      "prices": [
+        {
+          "vehicle_original": "Sedan",
+          "capacity_original": null,
+          "amount": 600,
+          "amount_original": "$600",
+          "currency": null
+        },
+        {
+          "vehicle_original": "Panel /Vagoneta",
+          "capacity_original": "1 A6 PERSONAS",
+          "amount": 870,
+          "amount_original": "$870",
+          "currency": null
+        },
+        {
+          "vehicle_original": "camioneta",
+          "capacity_original": "6 A10 PERSONAS",
+          "amount": 1270,
+          "amount_original": "$1,270",
+          "currency": null
+        },
+        {
+          "vehicle_original": "camioneta",
+          "capacity_original": "10 A14 PERSONAS",
+          "amount": 1670,
+          "amount_original": "$1,670",
+          "currency": null
+        }
+      ],
+      "effective_date": null
+    },
+    {
+      "id": "ag_taxigap_tariff_zona_3_14",
+      "group": "Zona 3",
+      "source_id": "ag_src_taxigap_zona3",
+      "source_row": 14,
+      "destination_original": "Col. Camino Verde",
+      "prices": [
+        {
+          "vehicle_original": "Sedan",
+          "capacity_original": null,
+          "amount": 600,
+          "amount_original": "$600",
+          "currency": null
+        },
+        {
+          "vehicle_original": "Panel /Vagoneta",
+          "capacity_original": "1 A6 PERSONAS",
+          "amount": 870,
+          "amount_original": "$870",
+          "currency": null
+        },
+        {
+          "vehicle_original": "camioneta",
+          "capacity_original": "6 A10 PERSONAS",
+          "amount": 1270,
+          "amount_original": "$1,270",
+          "currency": null
+        },
+        {
+          "vehicle_original": "camioneta",
+          "capacity_original": "10 A14 PERSONAS",
+          "amount": 1670,
+          "amount_original": "$1,670",
+          "currency": null
+        }
+      ],
+      "effective_date": null
+    },
+    {
+      "id": "ag_taxigap_tariff_zona_3_15",
+      "group": "Zona 3",
+      "source_id": "ag_src_taxigap_zona3",
+      "source_row": 15,
+      "destination_original": "Col. Grupo Mexico",
+      "prices": [
+        {
+          "vehicle_original": "Sedan",
+          "capacity_original": null,
+          "amount": 600,
+          "amount_original": "$600",
+          "currency": null
+        },
+        {
+          "vehicle_original": "Panel /Vagoneta",
+          "capacity_original": "1 A6 PERSONAS",
+          "amount": 870,
+          "amount_original": "$870",
+          "currency": null
+        },
+        {
+          "vehicle_original": "camioneta",
+          "capacity_original": "6 A10 PERSONAS",
+          "amount": 1270,
+          "amount_original": "$1,270",
+          "currency": null
+        },
+        {
+          "vehicle_original": "camioneta",
+          "capacity_original": "10 A14 PERSONAS",
+          "amount": 1670,
+          "amount_original": "$1,670",
+          "currency": null
+        }
+      ],
+      "effective_date": null
+    },
+    {
+      "id": "ag_taxigap_tariff_zona_3_16",
+      "group": "Zona 3",
+      "source_id": "ag_src_taxigap_zona3",
+      "source_row": 16,
+      "destination_original": "Lomas De Aguacaliente",
+      "prices": [
+        {
+          "vehicle_original": "Sedan",
+          "capacity_original": null,
+          "amount": 600,
+          "amount_original": "$600",
+          "currency": null
+        },
+        {
+          "vehicle_original": "Panel /Vagoneta",
+          "capacity_original": "1 A6 PERSONAS",
+          "amount": 870,
+          "amount_original": "$870",
+          "currency": null
+        },
+        {
+          "vehicle_original": "camioneta",
+          "capacity_original": "6 A10 PERSONAS",
+          "amount": 1270,
+          "amount_original": "$1,270",
+          "currency": null
+        },
+        {
+          "vehicle_original": "camioneta",
+          "capacity_original": "10 A14 PERSONAS",
+          "amount": 1670,
+          "amount_original": "$1,670",
+          "currency": null
+        }
+      ],
+      "effective_date": null
+    },
+    {
+      "id": "ag_taxigap_tariff_zona_3_17",
+      "group": "Zona 3",
+      "source_id": "ag_src_taxigap_zona3",
+      "source_row": 17,
+      "destination_original": "Col Las Playas",
+      "prices": [
+        {
+          "vehicle_original": "Sedan",
+          "capacity_original": null,
+          "amount": 600,
+          "amount_original": "$600",
+          "currency": null
+        },
+        {
+          "vehicle_original": "Panel /Vagoneta",
+          "capacity_original": "1 A6 PERSONAS",
+          "amount": 870,
+          "amount_original": "$870",
+          "currency": null
+        },
+        {
+          "vehicle_original": "camioneta",
+          "capacity_original": "6 A10 PERSONAS",
+          "amount": 1270,
+          "amount_original": "$1,270",
+          "currency": null
+        },
+        {
+          "vehicle_original": "camioneta",
+          "capacity_original": "10 A14 PERSONAS",
+          "amount": 1670,
+          "amount_original": "$1,670",
+          "currency": null
+        }
+      ],
+      "effective_date": null
+    },
+    {
+      "id": "ag_taxigap_tariff_zona_3_18",
+      "group": "Zona 3",
+      "source_id": "ag_src_taxigap_zona3",
+      "source_row": 18,
+      "destination_original": "Plaza Benton",
+      "prices": [
+        {
+          "vehicle_original": "Sedan",
+          "capacity_original": null,
+          "amount": 600,
+          "amount_original": "$600",
+          "currency": null
+        },
+        {
+          "vehicle_original": "Panel /Vagoneta",
+          "capacity_original": "1 A6 PERSONAS",
+          "amount": 870,
+          "amount_original": "$870",
+          "currency": null
+        },
+        {
+          "vehicle_original": "camioneta",
+          "capacity_original": "6 A10 PERSONAS",
+          "amount": 1270,
+          "amount_original": "$1,270",
+          "currency": null
+        },
+        {
+          "vehicle_original": "camioneta",
+          "capacity_original": "10 A14 PERSONAS",
+          "amount": 1670,
+          "amount_original": "$1,670",
+          "currency": null
+        }
+      ],
+      "effective_date": null
+    },
+    {
+      "id": "ag_taxigap_tariff_zona_3_19",
+      "group": "Zona 3",
+      "source_id": "ag_src_taxigap_zona3",
+      "source_row": 19,
+      "destination_original": "Siglo21",
+      "prices": [
+        {
+          "vehicle_original": "Sedan",
+          "capacity_original": null,
+          "amount": 600,
+          "amount_original": "$600",
+          "currency": null
+        },
+        {
+          "vehicle_original": "Panel /Vagoneta",
+          "capacity_original": "1 A6 PERSONAS",
+          "amount": 870,
+          "amount_original": "$870",
+          "currency": null
+        },
+        {
+          "vehicle_original": "camioneta",
+          "capacity_original": "6 A10 PERSONAS",
+          "amount": 1270,
+          "amount_original": "$1,270",
+          "currency": null
+        },
+        {
+          "vehicle_original": "camioneta",
+          "capacity_original": "10 A14 PERSONAS",
+          "amount": 1670,
+          "amount_original": "$1,670",
+          "currency": null
+        }
+      ],
+      "effective_date": null
+    },
+    {
+      "id": "ag_taxigap_tariff_zona_3_20",
+      "group": "Zona 3",
+      "source_id": "ag_src_taxigap_zona3",
+      "source_row": 20,
+      "destination_original": "Macro Plaza",
+      "prices": [
+        {
+          "vehicle_original": "Sedan",
+          "capacity_original": null,
+          "amount": 600,
+          "amount_original": "$600",
+          "currency": null
+        },
+        {
+          "vehicle_original": "Panel /Vagoneta",
+          "capacity_original": "1 A6 PERSONAS",
+          "amount": 870,
+          "amount_original": "$870",
+          "currency": null
+        },
+        {
+          "vehicle_original": "camioneta",
+          "capacity_original": "6 A10 PERSONAS",
+          "amount": 1270,
+          "amount_original": "$1,270",
+          "currency": null
+        },
+        {
+          "vehicle_original": "camioneta",
+          "capacity_original": "10 A14 PERSONAS",
+          "amount": 1670,
+          "amount_original": "$1,670",
+          "currency": null
+        }
+      ],
+      "effective_date": null
+    },
+    {
+      "id": "ag_taxigap_tariff_zona_3_21",
+      "group": "Zona 3",
+      "source_id": "ag_src_taxigap_zona3",
+      "source_row": 21,
+      "destination_original": "Blvd. Insurgentes",
+      "prices": [
+        {
+          "vehicle_original": "Sedan",
+          "capacity_original": null,
+          "amount": 600,
+          "amount_original": "$600",
+          "currency": null
+        },
+        {
+          "vehicle_original": "Panel /Vagoneta",
+          "capacity_original": "1 A6 PERSONAS",
+          "amount": 870,
+          "amount_original": "$870",
+          "currency": null
+        },
+        {
+          "vehicle_original": "camioneta",
+          "capacity_original": "6 A10 PERSONAS",
+          "amount": 1270,
+          "amount_original": "$1,270",
+          "currency": null
+        },
+        {
+          "vehicle_original": "camioneta",
+          "capacity_original": "10 A14 PERSONAS",
+          "amount": 1670,
+          "amount_original": "$1,670",
+          "currency": null
+        }
+      ],
+      "effective_date": null
+    },
+    {
+      "id": "ag_taxigap_tariff_zona_3_22",
+      "group": "Zona 3",
+      "source_id": "ag_src_taxigap_zona3",
+      "source_row": 22,
+      "destination_original": "Col. Lago",
+      "prices": [
+        {
+          "vehicle_original": "Sedan",
+          "capacity_original": null,
+          "amount": 600,
+          "amount_original": "$600",
+          "currency": null
+        },
+        {
+          "vehicle_original": "Panel /Vagoneta",
+          "capacity_original": "1 A6 PERSONAS",
+          "amount": 870,
+          "amount_original": "$870",
+          "currency": null
+        },
+        {
+          "vehicle_original": "camioneta",
+          "capacity_original": "6 A10 PERSONAS",
+          "amount": 1270,
+          "amount_original": "$1,270",
+          "currency": null
+        },
+        {
+          "vehicle_original": "camioneta",
+          "capacity_original": "10 A14 PERSONAS",
+          "amount": 1670,
+          "amount_original": "$1,670",
+          "currency": null
+        }
+      ],
+      "effective_date": null
+    },
+    {
+      "id": "ag_taxigap_tariff_zona_3_23",
+      "group": "Zona 3",
+      "source_id": "ag_src_taxigap_zona3",
+      "source_row": 23,
+      "destination_original": "Cumbres De Juarez",
+      "prices": [
+        {
+          "vehicle_original": "Sedan",
+          "capacity_original": null,
+          "amount": 600,
+          "amount_original": "$600",
+          "currency": null
+        },
+        {
+          "vehicle_original": "Panel /Vagoneta",
+          "capacity_original": "1 A6 PERSONAS",
+          "amount": 870,
+          "amount_original": "$870",
+          "currency": null
+        },
+        {
+          "vehicle_original": "camioneta",
+          "capacity_original": "6 A10 PERSONAS",
+          "amount": 1270,
+          "amount_original": "$1,270",
+          "currency": null
+        },
+        {
+          "vehicle_original": "camioneta",
+          "capacity_original": "10 A14 PERSONAS",
+          "amount": 1670,
+          "amount_original": "$1,670",
+          "currency": null
+        }
+      ],
+      "effective_date": null
+    },
+    {
+      "id": "ag_taxigap_tariff_zona_3_24",
+      "group": "Zona 3",
+      "source_id": "ag_src_taxigap_zona3",
+      "source_row": 24,
+      "destination_original": "Col. Aviación",
+      "prices": [
+        {
+          "vehicle_original": "Sedan",
+          "capacity_original": null,
+          "amount": 600,
+          "amount_original": "$600",
+          "currency": null
+        },
+        {
+          "vehicle_original": "Panel /Vagoneta",
+          "capacity_original": "1 A6 PERSONAS",
+          "amount": 870,
+          "amount_original": "$870",
+          "currency": null
+        },
+        {
+          "vehicle_original": "camioneta",
+          "capacity_original": "6 A10 PERSONAS",
+          "amount": 1270,
+          "amount_original": "$1,270",
+          "currency": null
+        },
+        {
+          "vehicle_original": "camioneta",
+          "capacity_original": "10 A14 PERSONAS",
+          "amount": 1670,
+          "amount_original": "$1,670",
+          "currency": null
+        }
+      ],
+      "effective_date": null
+    },
+    {
+      "id": "ag_taxigap_tariff_zona_3_25",
+      "group": "Zona 3",
+      "source_id": "ag_src_taxigap_zona3",
+      "source_row": 25,
+      "destination_original": "Valle Verde",
+      "prices": [
+        {
+          "vehicle_original": "Sedan",
+          "capacity_original": null,
+          "amount": 600,
+          "amount_original": "$600",
+          "currency": null
+        },
+        {
+          "vehicle_original": "Panel /Vagoneta",
+          "capacity_original": "1 A6 PERSONAS",
+          "amount": 870,
+          "amount_original": "$870",
+          "currency": null
+        },
+        {
+          "vehicle_original": "camioneta",
+          "capacity_original": "6 A10 PERSONAS",
+          "amount": 1270,
+          "amount_original": "$1,270",
+          "currency": null
+        },
+        {
+          "vehicle_original": "camioneta",
+          "capacity_original": "10 A14 PERSONAS",
+          "amount": 1670,
+          "amount_original": "$1,670",
+          "currency": null
+        }
+      ],
+      "effective_date": null
+    },
+    {
+      "id": "ag_taxigap_tariff_zona_3_26",
+      "group": "Zona 3",
+      "source_id": "ag_src_taxigap_zona3",
+      "source_row": 26,
+      "destination_original": "Buenos Aires",
+      "prices": [
+        {
+          "vehicle_original": "Sedan",
+          "capacity_original": null,
+          "amount": 600,
+          "amount_original": "$600",
+          "currency": null
+        },
+        {
+          "vehicle_original": "Panel /Vagoneta",
+          "capacity_original": "1 A6 PERSONAS",
+          "amount": 870,
+          "amount_original": "$870",
+          "currency": null
+        },
+        {
+          "vehicle_original": "camioneta",
+          "capacity_original": "6 A10 PERSONAS",
+          "amount": 1270,
+          "amount_original": "$1,270",
+          "currency": null
+        },
+        {
+          "vehicle_original": "camioneta",
+          "capacity_original": "10 A14 PERSONAS",
+          "amount": 1670,
+          "amount_original": "$1,670",
+          "currency": null
+        }
+      ],
+      "effective_date": null
+    },
+    {
+      "id": "ag_taxigap_tariff_zona_3_27",
+      "group": "Zona 3",
+      "source_id": "ag_src_taxigap_zona3",
+      "source_row": 27,
+      "destination_original": "Cucapah",
+      "prices": [
+        {
+          "vehicle_original": "Sedan",
+          "capacity_original": null,
+          "amount": 600,
+          "amount_original": "$600",
+          "currency": null
+        },
+        {
+          "vehicle_original": "Panel /Vagoneta",
+          "capacity_original": "1 A6 PERSONAS",
+          "amount": 870,
+          "amount_original": "$870",
+          "currency": null
+        },
+        {
+          "vehicle_original": "camioneta",
+          "capacity_original": "6 A10 PERSONAS",
+          "amount": 1270,
+          "amount_original": "$1,270",
+          "currency": null
+        },
+        {
+          "vehicle_original": "camioneta",
+          "capacity_original": "10 A14 PERSONAS",
+          "amount": 1670,
+          "amount_original": "$1,670",
+          "currency": null
+        }
+      ],
+      "effective_date": null
+    },
+    {
+      "id": "ag_taxigap_tariff_zona_3_28",
+      "group": "Zona 3",
+      "source_id": "ag_src_taxigap_zona3",
+      "source_row": 28,
+      "destination_original": "Villa Fontana",
+      "prices": [
+        {
+          "vehicle_original": "Sedan",
+          "capacity_original": null,
+          "amount": 600,
+          "amount_original": "$600",
+          "currency": null
+        },
+        {
+          "vehicle_original": "Panel /Vagoneta",
+          "capacity_original": "1 A6 PERSONAS",
+          "amount": 870,
+          "amount_original": "$870",
+          "currency": null
+        },
+        {
+          "vehicle_original": "camioneta",
+          "capacity_original": "6 A10 PERSONAS",
+          "amount": 1270,
+          "amount_original": "$1,270",
+          "currency": null
+        },
+        {
+          "vehicle_original": "camioneta",
+          "capacity_original": "10 A14 PERSONAS",
+          "amount": 1670,
+          "amount_original": "$1,670",
+          "currency": null
+        }
+      ],
+      "effective_date": null
+    },
+    {
+      "id": "ag_taxigap_tariff_zona_3_29",
+      "group": "Zona 3",
+      "source_id": "ag_src_taxigap_zona3",
+      "source_row": 29,
+      "destination_original": "Villa Del Sol",
+      "prices": [
+        {
+          "vehicle_original": "Sedan",
+          "capacity_original": null,
+          "amount": 600,
+          "amount_original": "$600",
+          "currency": null
+        },
+        {
+          "vehicle_original": "Panel /Vagoneta",
+          "capacity_original": "1 A6 PERSONAS",
+          "amount": 870,
+          "amount_original": "$870",
+          "currency": null
+        },
+        {
+          "vehicle_original": "camioneta",
+          "capacity_original": "6 A10 PERSONAS",
+          "amount": 1270,
+          "amount_original": "$1,270",
+          "currency": null
+        },
+        {
+          "vehicle_original": "camioneta",
+          "capacity_original": "10 A14 PERSONAS",
+          "amount": 1670,
+          "amount_original": "$1,670",
+          "currency": null
+        }
+      ],
+      "effective_date": null
+    },
+    {
+      "id": "ag_taxigap_tariff_zona_3_30",
+      "group": "Zona 3",
+      "source_id": "ag_src_taxigap_zona3",
+      "source_row": 30,
+      "destination_original": "Villa Del Real",
+      "prices": [
+        {
+          "vehicle_original": "Sedan",
+          "capacity_original": null,
+          "amount": 600,
+          "amount_original": "$600",
+          "currency": null
+        },
+        {
+          "vehicle_original": "Panel /Vagoneta",
+          "capacity_original": "1 A6 PERSONAS",
+          "amount": 870,
+          "amount_original": "$870",
+          "currency": null
+        },
+        {
+          "vehicle_original": "camioneta",
+          "capacity_original": "6 A10 PERSONAS",
+          "amount": 1270,
+          "amount_original": "$1,270",
+          "currency": null
+        },
+        {
+          "vehicle_original": "camioneta",
+          "capacity_original": "10 A14 PERSONAS",
+          "amount": 1670,
+          "amount_original": "$1,670",
+          "currency": null
+        }
+      ],
+      "effective_date": null
+    },
+    {
+      "id": "ag_taxigap_tariff_zona_3_31",
+      "group": "Zona 3",
+      "source_id": "ag_src_taxigap_zona3",
+      "source_row": 31,
+      "destination_original": "Col. Pipila",
+      "prices": [
+        {
+          "vehicle_original": "Sedan",
+          "capacity_original": null,
+          "amount": 600,
+          "amount_original": "$600",
+          "currency": null
+        },
+        {
+          "vehicle_original": "Panel /Vagoneta",
+          "capacity_original": "1 A6 PERSONAS",
+          "amount": 870,
+          "amount_original": "$870",
+          "currency": null
+        },
+        {
+          "vehicle_original": "camioneta",
+          "capacity_original": "6 A10 PERSONAS",
+          "amount": 1270,
+          "amount_original": "$1,270",
+          "currency": null
+        },
+        {
+          "vehicle_original": "camioneta",
+          "capacity_original": "10 A14 PERSONAS",
+          "amount": 1670,
+          "amount_original": "$1,670",
+          "currency": null
+        }
+      ],
+      "effective_date": null
+    },
+    {
+      "id": "ag_taxigap_tariff_zona_3_32",
+      "group": "Zona 3",
+      "source_id": "ag_src_taxigap_zona3",
+      "source_row": 32,
+      "destination_original": "Mariano Matamoros",
+      "prices": [
+        {
+          "vehicle_original": "Sedan",
+          "capacity_original": null,
+          "amount": 600,
+          "amount_original": "$600",
+          "currency": null
+        },
+        {
+          "vehicle_original": "Panel /Vagoneta",
+          "capacity_original": "1 A6 PERSONAS",
+          "amount": 870,
+          "amount_original": "$870",
+          "currency": null
+        },
+        {
+          "vehicle_original": "camioneta",
+          "capacity_original": "6 A10 PERSONAS",
+          "amount": 1270,
+          "amount_original": "$1,270",
+          "currency": null
+        },
+        {
+          "vehicle_original": "camioneta",
+          "capacity_original": "10 A14 PERSONAS",
+          "amount": 1670,
+          "amount_original": "$1,670",
+          "currency": null
+        }
+      ],
+      "effective_date": null
+    },
+    {
+      "id": "ag_taxigap_tariff_zona_3_33",
+      "group": "Zona 3",
+      "source_id": "ag_src_taxigap_zona3",
+      "source_row": 33,
+      "destination_original": "Plaza El Tigre",
+      "prices": [
+        {
+          "vehicle_original": "Sedan",
+          "capacity_original": null,
+          "amount": 600,
+          "amount_original": "$600",
+          "currency": null
+        },
+        {
+          "vehicle_original": "Panel /Vagoneta",
+          "capacity_original": "1 A6 PERSONAS",
+          "amount": 870,
+          "amount_original": "$870",
+          "currency": null
+        },
+        {
+          "vehicle_original": "camioneta",
+          "capacity_original": "6 A10 PERSONAS",
+          "amount": 1270,
+          "amount_original": "$1,270",
+          "currency": null
+        },
+        {
+          "vehicle_original": "camioneta",
+          "capacity_original": "10 A14 PERSONAS",
+          "amount": 1670,
+          "amount_original": "$1,670",
+          "currency": null
+        }
+      ],
+      "effective_date": null
+    },
+    {
+      "id": "ag_taxigap_tariff_zona_3_34",
+      "group": "Zona 3",
+      "source_id": "ag_src_taxigap_zona3",
+      "source_row": 34,
+      "destination_original": "Col Los Globos",
+      "prices": [
+        {
+          "vehicle_original": "Sedan",
+          "capacity_original": null,
+          "amount": 600,
+          "amount_original": "$600",
+          "currency": null
+        },
+        {
+          "vehicle_original": "Panel /Vagoneta",
+          "capacity_original": "1 A6 PERSONAS",
+          "amount": 870,
+          "amount_original": "$870",
+          "currency": null
+        },
+        {
+          "vehicle_original": "camioneta",
+          "capacity_original": "6 A10 PERSONAS",
+          "amount": 1270,
+          "amount_original": "$1,270",
+          "currency": null
+        },
+        {
+          "vehicle_original": "camioneta",
+          "capacity_original": "10 A14 PERSONAS",
+          "amount": 1670,
+          "amount_original": "$1,670",
+          "currency": null
+        }
+      ],
+      "effective_date": null
+    },
+    {
+      "id": "ag_taxigap_tariff_zona_3_35",
+      "group": "Zona 3",
+      "source_id": "ag_src_taxigap_zona3",
+      "source_row": 35,
+      "destination_original": "Casa Blanca",
+      "prices": [
+        {
+          "vehicle_original": "Sedan",
+          "capacity_original": null,
+          "amount": 600,
+          "amount_original": "$600",
+          "currency": null
+        },
+        {
+          "vehicle_original": "Panel /Vagoneta",
+          "capacity_original": "1 A6 PERSONAS",
+          "amount": 870,
+          "amount_original": "$870",
+          "currency": null
+        },
+        {
+          "vehicle_original": "camioneta",
+          "capacity_original": "6 A10 PERSONAS",
+          "amount": 1270,
+          "amount_original": "$1,270",
+          "currency": null
+        },
+        {
+          "vehicle_original": "camioneta",
+          "capacity_original": "10 A14 PERSONAS",
+          "amount": 1670,
+          "amount_original": "$1,670",
+          "currency": null
+        }
+      ],
+      "effective_date": null
+    },
+    {
+      "id": "ag_taxigap_tariff_zona_3_36",
+      "group": "Zona 3",
+      "source_id": "ag_src_taxigap_zona3",
+      "source_row": 36,
+      "destination_original": "Plaza Monarca",
+      "prices": [
+        {
+          "vehicle_original": "Sedan",
+          "capacity_original": null,
+          "amount": 600,
+          "amount_original": "$600",
+          "currency": null
+        },
+        {
+          "vehicle_original": "Panel /Vagoneta",
+          "capacity_original": "1 A6 PERSONAS",
+          "amount": 870,
+          "amount_original": "$870",
+          "currency": null
+        },
+        {
+          "vehicle_original": "camioneta",
+          "capacity_original": "6 A10 PERSONAS",
+          "amount": 1270,
+          "amount_original": "$1,270",
+          "currency": null
+        },
+        {
+          "vehicle_original": "camioneta",
+          "capacity_original": "10 A14 PERSONAS",
+          "amount": 1670,
+          "amount_original": "$1,670",
+          "currency": null
+        }
+      ],
+      "effective_date": null
+    },
+    {
+      "id": "ag_taxigap_tariff_zona_3_37",
+      "group": "Zona 3",
+      "source_id": "ag_src_taxigap_zona3",
+      "source_row": 37,
+      "destination_original": "Clinica1",
+      "prices": [
+        {
+          "vehicle_original": "Sedan",
+          "capacity_original": null,
+          "amount": 600,
+          "amount_original": "$600",
+          "currency": null
+        },
+        {
+          "vehicle_original": "Panel /Vagoneta",
+          "capacity_original": "1 A6 PERSONAS",
+          "amount": 870,
+          "amount_original": "$870",
+          "currency": null
+        },
+        {
+          "vehicle_original": "camioneta",
+          "capacity_original": "6 A10 PERSONAS",
+          "amount": 1270,
+          "amount_original": "$1,270",
+          "currency": null
+        },
+        {
+          "vehicle_original": "camioneta",
+          "capacity_original": "10 A14 PERSONAS",
+          "amount": 1670,
+          "amount_original": "$1,670",
+          "currency": null
+        }
+      ],
+      "effective_date": null
+    },
+    {
+      "id": "ag_taxigap_tariff_zona_4_1",
+      "group": "Zona 4",
+      "source_id": "ag_src_taxigap_zona4",
+      "source_row": 1,
+      "destination_original": "Sanchez Taboada",
+      "prices": [
+        {
+          "vehicle_original": "Sedan",
+          "capacity_original": null,
+          "amount": 570,
+          "amount_original": "$570",
+          "currency": null
+        },
+        {
+          "vehicle_original": "Panel /Vagoneta",
+          "capacity_original": "1 A6 PERSONAS",
+          "amount": 970,
+          "amount_original": "$970",
+          "currency": null
+        },
+        {
+          "vehicle_original": "camioneta",
+          "capacity_original": "6 A10 PERSONAS",
+          "amount": 1470,
+          "amount_original": "$1,470",
+          "currency": null
+        },
+        {
+          "vehicle_original": "camioneta",
+          "capacity_original": "10 A14 PERSONAS",
+          "amount": 1870,
+          "amount_original": "$1,870",
+          "currency": null
+        }
+      ],
+      "effective_date": null
+    },
+    {
+      "id": "ag_taxigap_tariff_zona_4_2",
+      "group": "Zona 4",
+      "source_id": "ag_src_taxigap_zona4",
+      "source_row": 2,
+      "destination_original": "Pacifico",
+      "prices": [
+        {
+          "vehicle_original": "Sedan",
+          "capacity_original": null,
+          "amount": 570,
+          "amount_original": "$570",
+          "currency": null
+        },
+        {
+          "vehicle_original": "Panel /Vagoneta",
+          "capacity_original": "1 A6 PERSONAS",
+          "amount": 970,
+          "amount_original": "$970",
+          "currency": null
+        },
+        {
+          "vehicle_original": "camioneta",
+          "capacity_original": "6 A10 PERSONAS",
+          "amount": 1470,
+          "amount_original": "$1,470",
+          "currency": null
+        },
+        {
+          "vehicle_original": "camioneta",
+          "capacity_original": "10 A14 PERSONAS",
+          "amount": 1870,
+          "amount_original": "$1,870",
+          "currency": null
+        }
+      ],
+      "effective_date": null
+    },
+    {
+      "id": "ag_taxigap_tariff_zona_4_3",
+      "group": "Zona 4",
+      "source_id": "ag_src_taxigap_zona4",
+      "source_row": 3,
+      "destination_original": "Panamericanos",
+      "prices": [
+        {
+          "vehicle_original": "Sedan",
+          "capacity_original": null,
+          "amount": 570,
+          "amount_original": "$570",
+          "currency": null
+        },
+        {
+          "vehicle_original": "Panel /Vagoneta",
+          "capacity_original": "1 A6 PERSONAS",
+          "amount": 970,
+          "amount_original": "$970",
+          "currency": null
+        },
+        {
+          "vehicle_original": "camioneta",
+          "capacity_original": "6 A10 PERSONAS",
+          "amount": 1470,
+          "amount_original": "$1,470",
+          "currency": null
+        },
+        {
+          "vehicle_original": "camioneta",
+          "capacity_original": "10 A14 PERSONAS",
+          "amount": 1870,
+          "amount_original": "$1,870",
+          "currency": null
+        }
+      ],
+      "effective_date": null
+    },
+    {
+      "id": "ag_taxigap_tariff_zona_4_4",
+      "group": "Zona 4",
+      "source_id": "ag_src_taxigap_zona4",
+      "source_row": 4,
+      "destination_original": "Col. Latinos",
+      "prices": [
+        {
+          "vehicle_original": "Sedan",
+          "capacity_original": null,
+          "amount": 570,
+          "amount_original": "$570",
+          "currency": null
+        },
+        {
+          "vehicle_original": "Panel /Vagoneta",
+          "capacity_original": "1 A6 PERSONAS",
+          "amount": 970,
+          "amount_original": "$970",
+          "currency": null
+        },
+        {
+          "vehicle_original": "camioneta",
+          "capacity_original": "6 A10 PERSONAS",
+          "amount": 1470,
+          "amount_original": "$1,470",
+          "currency": null
+        },
+        {
+          "vehicle_original": "camioneta",
+          "capacity_original": "10 A14 PERSONAS",
+          "amount": 1870,
+          "amount_original": "$1,870",
+          "currency": null
+        }
+      ],
+      "effective_date": null
+    },
+    {
+      "id": "ag_taxigap_tariff_zona_4_5",
+      "group": "Zona 4",
+      "source_id": "ag_src_taxigap_zona4",
+      "source_row": 5,
+      "destination_original": "Col. Lomas Verdes",
+      "prices": [
+        {
+          "vehicle_original": "Sedan",
+          "capacity_original": null,
+          "amount": 570,
+          "amount_original": "$570",
+          "currency": null
+        },
+        {
+          "vehicle_original": "Panel /Vagoneta",
+          "capacity_original": "1 A6 PERSONAS",
+          "amount": 970,
+          "amount_original": "$970",
+          "currency": null
+        },
+        {
+          "vehicle_original": "camioneta",
+          "capacity_original": "6 A10 PERSONAS",
+          "amount": 1470,
+          "amount_original": "$1,470",
+          "currency": null
+        },
+        {
+          "vehicle_original": "camioneta",
+          "capacity_original": "10 A14 PERSONAS",
+          "amount": 1870,
+          "amount_original": "$1,870",
+          "currency": null
+        }
+      ],
+      "effective_date": null
+    },
+    {
+      "id": "ag_taxigap_tariff_zona_4_6",
+      "group": "Zona 4",
+      "source_id": "ag_src_taxigap_zona4",
+      "source_row": 6,
+      "destination_original": "Col. Presidentes",
+      "prices": [
+        {
+          "vehicle_original": "Sedan",
+          "capacity_original": null,
+          "amount": 570,
+          "amount_original": "$570",
+          "currency": null
+        },
+        {
+          "vehicle_original": "Panel /Vagoneta",
+          "capacity_original": "1 A6 PERSONAS",
+          "amount": 970,
+          "amount_original": "$970",
+          "currency": null
+        },
+        {
+          "vehicle_original": "camioneta",
+          "capacity_original": "6 A10 PERSONAS",
+          "amount": 1470,
+          "amount_original": "$1,470",
+          "currency": null
+        },
+        {
+          "vehicle_original": "camioneta",
+          "capacity_original": "10 A14 PERSONAS",
+          "amount": 1870,
+          "amount_original": "$1,870",
+          "currency": null
+        }
+      ],
+      "effective_date": null
+    },
+    {
+      "id": "ag_taxigap_tariff_zona_4_7",
+      "group": "Zona 4",
+      "source_id": "ag_src_taxigap_zona4",
+      "source_row": 7,
+      "destination_original": "Col. Porticos",
+      "prices": [
+        {
+          "vehicle_original": "Sedan",
+          "capacity_original": null,
+          "amount": 570,
+          "amount_original": "$570",
+          "currency": null
+        },
+        {
+          "vehicle_original": "Panel /Vagoneta",
+          "capacity_original": "1 A6 PERSONAS",
+          "amount": 970,
+          "amount_original": "$970",
+          "currency": null
+        },
+        {
+          "vehicle_original": "camioneta",
+          "capacity_original": "6 A10 PERSONAS",
+          "amount": 1470,
+          "amount_original": "$1,470",
+          "currency": null
+        },
+        {
+          "vehicle_original": "camioneta",
+          "capacity_original": "10 A14 PERSONAS",
+          "amount": 1870,
+          "amount_original": "$1,870",
+          "currency": null
+        }
+      ],
+      "effective_date": null
+    },
+    {
+      "id": "ag_taxigap_tariff_zona_4_8",
+      "group": "Zona 4",
+      "source_id": "ag_src_taxigap_zona4",
+      "source_row": 8,
+      "destination_original": "Col. Azteca",
+      "prices": [
+        {
+          "vehicle_original": "Sedan",
+          "capacity_original": null,
+          "amount": 570,
+          "amount_original": "$570",
+          "currency": null
+        },
+        {
+          "vehicle_original": "Panel /Vagoneta",
+          "capacity_original": "1 A6 PERSONAS",
+          "amount": 970,
+          "amount_original": "$970",
+          "currency": null
+        },
+        {
+          "vehicle_original": "camioneta",
+          "capacity_original": "6 A10 PERSONAS",
+          "amount": 1470,
+          "amount_original": "$1,470",
+          "currency": null
+        },
+        {
+          "vehicle_original": "camioneta",
+          "capacity_original": "10 A14 PERSONAS",
+          "amount": 1870,
+          "amount_original": "$1,870",
+          "currency": null
+        }
+      ],
+      "effective_date": null
+    },
+    {
+      "id": "ag_taxigap_tariff_zona_4_9",
+      "group": "Zona 4",
+      "source_id": "ag_src_taxigap_zona4",
+      "source_row": 9,
+      "destination_original": "Cerro Colorado",
+      "prices": [
+        {
+          "vehicle_original": "Sedan",
+          "capacity_original": null,
+          "amount": 570,
+          "amount_original": "$570",
+          "currency": null
+        },
+        {
+          "vehicle_original": "Panel /Vagoneta",
+          "capacity_original": "1 A6 PERSONAS",
+          "amount": 970,
+          "amount_original": "$970",
+          "currency": null
+        },
+        {
+          "vehicle_original": "camioneta",
+          "capacity_original": "6 A10 PERSONAS",
+          "amount": 1470,
+          "amount_original": "$1,470",
+          "currency": null
+        },
+        {
+          "vehicle_original": "camioneta",
+          "capacity_original": "10 A14 PERSONAS",
+          "amount": 1870,
+          "amount_original": "$1,870",
+          "currency": null
+        }
+      ],
+      "effective_date": null
+    },
+    {
+      "id": "ag_taxigap_tariff_zona_4_10",
+      "group": "Zona 4",
+      "source_id": "ag_src_taxigap_zona4",
+      "source_row": 10,
+      "destination_original": "Col3 De Octubre",
+      "prices": [
+        {
+          "vehicle_original": "Sedan",
+          "capacity_original": null,
+          "amount": 570,
+          "amount_original": "$570",
+          "currency": null
+        },
+        {
+          "vehicle_original": "Panel /Vagoneta",
+          "capacity_original": "1 A6 PERSONAS",
+          "amount": 970,
+          "amount_original": "$970",
+          "currency": null
+        },
+        {
+          "vehicle_original": "camioneta",
+          "capacity_original": "6 A10 PERSONAS",
+          "amount": 1470,
+          "amount_original": "$1,470",
+          "currency": null
+        },
+        {
+          "vehicle_original": "camioneta",
+          "capacity_original": "10 A14 PERSONAS",
+          "amount": 1870,
+          "amount_original": "$1,870",
+          "currency": null
+        }
+      ],
+      "effective_date": null
+    },
+    {
+      "id": "ag_taxigap_tariff_zona_4_11",
+      "group": "Zona 4",
+      "source_id": "ag_src_taxigap_zona4",
+      "source_row": 11,
+      "destination_original": "Aguaje De La Tuna",
+      "prices": [
+        {
+          "vehicle_original": "Sedan",
+          "capacity_original": null,
+          "amount": 570,
+          "amount_original": "$570",
+          "currency": null
+        },
+        {
+          "vehicle_original": "Panel /Vagoneta",
+          "capacity_original": "1 A6 PERSONAS",
+          "amount": 970,
+          "amount_original": "$970",
+          "currency": null
+        },
+        {
+          "vehicle_original": "camioneta",
+          "capacity_original": "6 A10 PERSONAS",
+          "amount": 1470,
+          "amount_original": "$1,470",
+          "currency": null
+        },
+        {
+          "vehicle_original": "camioneta",
+          "capacity_original": "10 A14 PERSONAS",
+          "amount": 1870,
+          "amount_original": "$1,870",
+          "currency": null
+        }
+      ],
+      "effective_date": null
+    },
+    {
+      "id": "ag_taxigap_tariff_zona_4_12",
+      "group": "Zona 4",
+      "source_id": "ag_src_taxigap_zona4",
+      "source_row": 12,
+      "destination_original": "Las Brizas",
+      "prices": [
+        {
+          "vehicle_original": "Sedan",
+          "capacity_original": null,
+          "amount": 570,
+          "amount_original": "$570",
+          "currency": null
+        },
+        {
+          "vehicle_original": "Panel /Vagoneta",
+          "capacity_original": "1 A6 PERSONAS",
+          "amount": 970,
+          "amount_original": "$970",
+          "currency": null
+        },
+        {
+          "vehicle_original": "camioneta",
+          "capacity_original": "6 A10 PERSONAS",
+          "amount": 1470,
+          "amount_original": "$1,470",
+          "currency": null
+        },
+        {
+          "vehicle_original": "camioneta",
+          "capacity_original": "10 A14 PERSONAS",
+          "amount": 1870,
+          "amount_original": "$1,870",
+          "currency": null
+        }
+      ],
+      "effective_date": null
+    },
+    {
+      "id": "ag_taxigap_tariff_zona_4_13",
+      "group": "Zona 4",
+      "source_id": "ag_src_taxigap_zona4",
+      "source_row": 13,
+      "destination_original": "Altiplano",
+      "prices": [
+        {
+          "vehicle_original": "Sedan",
+          "capacity_original": null,
+          "amount": 570,
+          "amount_original": "$570",
+          "currency": null
+        },
+        {
+          "vehicle_original": "Panel /Vagoneta",
+          "capacity_original": "1 A6 PERSONAS",
+          "amount": 970,
+          "amount_original": "$970",
+          "currency": null
+        },
+        {
+          "vehicle_original": "camioneta",
+          "capacity_original": "6 A10 PERSONAS",
+          "amount": 1470,
+          "amount_original": "$1,470",
+          "currency": null
+        },
+        {
+          "vehicle_original": "camioneta",
+          "capacity_original": "10 A14 PERSONAS",
+          "amount": 1870,
+          "amount_original": "$1,870",
+          "currency": null
+        }
+      ],
+      "effective_date": null
+    },
+    {
+      "id": "ag_taxigap_tariff_zona_4_14",
+      "group": "Zona 4",
+      "source_id": "ag_src_taxigap_zona4",
+      "source_row": 14,
+      "destination_original": "El Aguila",
+      "prices": [
+        {
+          "vehicle_original": "Sedan",
+          "capacity_original": null,
+          "amount": 570,
+          "amount_original": "$570",
+          "currency": null
+        },
+        {
+          "vehicle_original": "Panel /Vagoneta",
+          "capacity_original": "1 A6 PERSONAS",
+          "amount": 970,
+          "amount_original": "$970",
+          "currency": null
+        },
+        {
+          "vehicle_original": "camioneta",
+          "capacity_original": "6 A10 PERSONAS",
+          "amount": 1470,
+          "amount_original": "$1,470",
+          "currency": null
+        },
+        {
+          "vehicle_original": "camioneta",
+          "capacity_original": "10 A14 PERSONAS",
+          "amount": 1870,
+          "amount_original": "$1,870",
+          "currency": null
+        }
+      ],
+      "effective_date": null
+    },
+    {
+      "id": "ag_taxigap_tariff_zona_4_15",
+      "group": "Zona 4",
+      "source_id": "ag_src_taxigap_zona4",
+      "source_row": 15,
+      "destination_original": "Baja Maquila",
+      "prices": [
+        {
+          "vehicle_original": "Sedan",
+          "capacity_original": null,
+          "amount": 570,
+          "amount_original": "$570",
+          "currency": null
+        },
+        {
+          "vehicle_original": "Panel /Vagoneta",
+          "capacity_original": "1 A6 PERSONAS",
+          "amount": 970,
+          "amount_original": "$970",
+          "currency": null
+        },
+        {
+          "vehicle_original": "camioneta",
+          "capacity_original": "6 A10 PERSONAS",
+          "amount": 1470,
+          "amount_original": "$1,470",
+          "currency": null
+        },
+        {
+          "vehicle_original": "camioneta",
+          "capacity_original": "10 A14 PERSONAS",
+          "amount": 1870,
+          "amount_original": "$1,870",
+          "currency": null
+        }
+      ],
+      "effective_date": null
+    },
+    {
+      "id": "ag_taxigap_tariff_zona_4_16",
+      "group": "Zona 4",
+      "source_id": "ag_src_taxigap_zona4",
+      "source_row": 16,
+      "destination_original": "Guaycura",
+      "prices": [
+        {
+          "vehicle_original": "Sedan",
+          "capacity_original": null,
+          "amount": 570,
+          "amount_original": "$570",
+          "currency": null
+        },
+        {
+          "vehicle_original": "Panel /Vagoneta",
+          "capacity_original": "1 A6 PERSONAS",
+          "amount": 970,
+          "amount_original": "$970",
+          "currency": null
+        },
+        {
+          "vehicle_original": "camioneta",
+          "capacity_original": "6 A10 PERSONAS",
+          "amount": 1470,
+          "amount_original": "$1,470",
+          "currency": null
+        },
+        {
+          "vehicle_original": "camioneta",
+          "capacity_original": "10 A14 PERSONAS",
+          "amount": 1870,
+          "amount_original": "$1,870",
+          "currency": null
+        }
+      ],
+      "effective_date": null
+    },
+    {
+      "id": "ag_taxigap_tariff_zona_4_17",
+      "group": "Zona 4",
+      "source_id": "ag_src_taxigap_zona4",
+      "source_row": 17,
+      "destination_original": "Chapultepec9 Secc.",
+      "prices": [
+        {
+          "vehicle_original": "Sedan",
+          "capacity_original": null,
+          "amount": 570,
+          "amount_original": "$570",
+          "currency": null
+        },
+        {
+          "vehicle_original": "Panel /Vagoneta",
+          "capacity_original": "1 A6 PERSONAS",
+          "amount": 970,
+          "amount_original": "$970",
+          "currency": null
+        },
+        {
+          "vehicle_original": "camioneta",
+          "capacity_original": "6 A10 PERSONAS",
+          "amount": 1470,
+          "amount_original": "$1,470",
+          "currency": null
+        },
+        {
+          "vehicle_original": "camioneta",
+          "capacity_original": "10 A14 PERSONAS",
+          "amount": 1870,
+          "amount_original": "$1,870",
+          "currency": null
+        }
+      ],
+      "effective_date": null
+    },
+    {
+      "id": "ag_taxigap_tariff_zona_4_18",
+      "group": "Zona 4",
+      "source_id": "ag_src_taxigap_zona4",
+      "source_row": 18,
+      "destination_original": "La Sierra",
+      "prices": [
+        {
+          "vehicle_original": "Sedan",
+          "capacity_original": null,
+          "amount": 570,
+          "amount_original": "$570",
+          "currency": null
+        },
+        {
+          "vehicle_original": "Panel /Vagoneta",
+          "capacity_original": "1 A6 PERSONAS",
+          "amount": 970,
+          "amount_original": "$970",
+          "currency": null
+        },
+        {
+          "vehicle_original": "camioneta",
+          "capacity_original": "6 A10 PERSONAS",
+          "amount": 1470,
+          "amount_original": "$1,470",
+          "currency": null
+        },
+        {
+          "vehicle_original": "camioneta",
+          "capacity_original": "10 A14 PERSONAS",
+          "amount": 1870,
+          "amount_original": "$1,870",
+          "currency": null
+        }
+      ],
+      "effective_date": null
+    },
+    {
+      "id": "ag_taxigap_tariff_zona_4_19",
+      "group": "Zona 4",
+      "source_id": "ag_src_taxigap_zona4",
+      "source_row": 19,
+      "destination_original": "Montebello",
+      "prices": [
+        {
+          "vehicle_original": "Sedan",
+          "capacity_original": null,
+          "amount": 570,
+          "amount_original": "$570",
+          "currency": null
+        },
+        {
+          "vehicle_original": "Panel /Vagoneta",
+          "capacity_original": "1 A6 PERSONAS",
+          "amount": 970,
+          "amount_original": "$970",
+          "currency": null
+        },
+        {
+          "vehicle_original": "camioneta",
+          "capacity_original": "6 A10 PERSONAS",
+          "amount": 1470,
+          "amount_original": "$1,470",
+          "currency": null
+        },
+        {
+          "vehicle_original": "camioneta",
+          "capacity_original": "10 A14 PERSONAS",
+          "amount": 1870,
+          "amount_original": "$1,870",
+          "currency": null
+        }
+      ],
+      "effective_date": null
+    },
+    {
+      "id": "ag_taxigap_tariff_zona_4_20",
+      "group": "Zona 4",
+      "source_id": "ag_src_taxigap_zona4",
+      "source_row": 20,
+      "destination_original": "Riveras Del Bosque",
+      "prices": [
+        {
+          "vehicle_original": "Sedan",
+          "capacity_original": null,
+          "amount": 570,
+          "amount_original": "$570",
+          "currency": null
+        },
+        {
+          "vehicle_original": "Panel /Vagoneta",
+          "capacity_original": "1 A6 PERSONAS",
+          "amount": 970,
+          "amount_original": "$970",
+          "currency": null
+        },
+        {
+          "vehicle_original": "camioneta",
+          "capacity_original": "6 A10 PERSONAS",
+          "amount": 1470,
+          "amount_original": "$1,470",
+          "currency": null
+        },
+        {
+          "vehicle_original": "camioneta",
+          "capacity_original": "10 A14 PERSONAS",
+          "amount": 1870,
+          "amount_original": "$1,870",
+          "currency": null
+        }
+      ],
+      "effective_date": null
+    },
+    {
+      "id": "ag_taxigap_tariff_zona_4_21",
+      "group": "Zona 4",
+      "source_id": "ag_src_taxigap_zona4",
+      "source_row": 21,
+      "destination_original": "Lomas Terrabella",
+      "prices": [
+        {
+          "vehicle_original": "Sedan",
+          "capacity_original": null,
+          "amount": 570,
+          "amount_original": "$570",
+          "currency": null
+        },
+        {
+          "vehicle_original": "Panel /Vagoneta",
+          "capacity_original": "1 A6 PERSONAS",
+          "amount": 970,
+          "amount_original": "$970",
+          "currency": null
+        },
+        {
+          "vehicle_original": "camioneta",
+          "capacity_original": "6 A10 PERSONAS",
+          "amount": 1470,
+          "amount_original": "$1,470",
+          "currency": null
+        },
+        {
+          "vehicle_original": "camioneta",
+          "capacity_original": "10 A14 PERSONAS",
+          "amount": 1870,
+          "amount_original": "$1,870",
+          "currency": null
+        }
+      ],
+      "effective_date": null
+    },
+    {
+      "id": "ag_taxigap_tariff_zona_4_22",
+      "group": "Zona 4",
+      "source_id": "ag_src_taxigap_zona4",
+      "source_row": 22,
+      "destination_original": "Monte De Los Olivos",
+      "prices": [
+        {
+          "vehicle_original": "Sedan",
+          "capacity_original": null,
+          "amount": 570,
+          "amount_original": "$570",
+          "currency": null
+        },
+        {
+          "vehicle_original": "Panel /Vagoneta",
+          "capacity_original": "1 A6 PERSONAS",
+          "amount": 970,
+          "amount_original": "$970",
+          "currency": null
+        },
+        {
+          "vehicle_original": "camioneta",
+          "capacity_original": "6 A10 PERSONAS",
+          "amount": 1470,
+          "amount_original": "$1,470",
+          "currency": null
+        },
+        {
+          "vehicle_original": "camioneta",
+          "capacity_original": "10 A14 PERSONAS",
+          "amount": 1870,
+          "amount_original": "$1,870",
+          "currency": null
+        }
+      ],
+      "effective_date": null
+    },
+    {
+      "id": "ag_taxigap_tariff_zona_4_23",
+      "group": "Zona 4",
+      "source_id": "ag_src_taxigap_zona4",
+      "source_row": 23,
+      "destination_original": "La Joya",
+      "prices": [
+        {
+          "vehicle_original": "Sedan",
+          "capacity_original": null,
+          "amount": 570,
+          "amount_original": "$570",
+          "currency": null
+        },
+        {
+          "vehicle_original": "Panel /Vagoneta",
+          "capacity_original": "1 A6 PERSONAS",
+          "amount": 970,
+          "amount_original": "$970",
+          "currency": null
+        },
+        {
+          "vehicle_original": "camioneta",
+          "capacity_original": "6 A10 PERSONAS",
+          "amount": 1470,
+          "amount_original": "$1,470",
+          "currency": null
+        },
+        {
+          "vehicle_original": "camioneta",
+          "capacity_original": "10 A14 PERSONAS",
+          "amount": 1870,
+          "amount_original": "$1,870",
+          "currency": null
+        }
+      ],
+      "effective_date": null
+    },
+    {
+      "id": "ag_taxigap_tariff_zona_4_24",
+      "group": "Zona 4",
+      "source_id": "ag_src_taxigap_zona4",
+      "source_row": 24,
+      "destination_original": "Florido",
+      "prices": [
+        {
+          "vehicle_original": "Sedan",
+          "capacity_original": null,
+          "amount": 570,
+          "amount_original": "$570",
+          "currency": null
+        },
+        {
+          "vehicle_original": "Panel /Vagoneta",
+          "capacity_original": "1 A6 PERSONAS",
+          "amount": 970,
+          "amount_original": "$970",
+          "currency": null
+        },
+        {
+          "vehicle_original": "camioneta",
+          "capacity_original": "6 A10 PERSONAS",
+          "amount": 1470,
+          "amount_original": "$1,470",
+          "currency": null
+        },
+        {
+          "vehicle_original": "camioneta",
+          "capacity_original": "10 A14 PERSONAS",
+          "amount": 1870,
+          "amount_original": "$1,870",
+          "currency": null
+        }
+      ],
+      "effective_date": null
+    },
+    {
+      "id": "ag_taxigap_tariff_zona_5_1",
+      "group": "Zona 5",
+      "source_id": "ag_src_taxigap_zona5",
+      "source_row": 1,
+      "destination_original": "Barcelona",
+      "prices": [
+        {
+          "vehicle_original": "Sedan",
+          "capacity_original": null,
+          "amount": 650,
+          "amount_original": "$650",
+          "currency": null
+        },
+        {
+          "vehicle_original": "Panel /Vagoneta",
+          "capacity_original": "1 A6 PERSONAS",
+          "amount": 1070,
+          "amount_original": "$1,070",
+          "currency": null
+        },
+        {
+          "vehicle_original": "camioneta",
+          "capacity_original": "6 A10 PERSONAS",
+          "amount": 1570,
+          "amount_original": "$1,570",
+          "currency": null
+        },
+        {
+          "vehicle_original": "camioneta",
+          "capacity_original": "10 A14 PERSONAS",
+          "amount": 2070,
+          "amount_original": "$2,070",
+          "currency": null
+        }
+      ],
+      "effective_date": null
+    },
+    {
+      "id": "ag_taxigap_tariff_zona_5_2",
+      "group": "Zona 5",
+      "source_id": "ag_src_taxigap_zona5",
+      "source_row": 2,
+      "destination_original": "La Gloria",
+      "prices": [
+        {
+          "vehicle_original": "Sedan",
+          "capacity_original": null,
+          "amount": 650,
+          "amount_original": "$650",
+          "currency": null
+        },
+        {
+          "vehicle_original": "Panel /Vagoneta",
+          "capacity_original": "1 A6 PERSONAS",
+          "amount": 1070,
+          "amount_original": "$1,070",
+          "currency": null
+        },
+        {
+          "vehicle_original": "camioneta",
+          "capacity_original": "6 A10 PERSONAS",
+          "amount": 1570,
+          "amount_original": "$1,570",
+          "currency": null
+        },
+        {
+          "vehicle_original": "camioneta",
+          "capacity_original": "10 A14 PERSONAS",
+          "amount": 2070,
+          "amount_original": "$2,070",
+          "currency": null
+        }
+      ],
+      "effective_date": null
+    },
+    {
+      "id": "ag_taxigap_tariff_zona_5_3",
+      "group": "Zona 5",
+      "source_id": "ag_src_taxigap_zona5",
+      "source_row": 3,
+      "destination_original": "Sante Fe",
+      "prices": [
+        {
+          "vehicle_original": "Sedan",
+          "capacity_original": null,
+          "amount": 650,
+          "amount_original": "$650",
+          "currency": null
+        },
+        {
+          "vehicle_original": "Panel /Vagoneta",
+          "capacity_original": "1 A6 PERSONAS",
+          "amount": 1070,
+          "amount_original": "$1,070",
+          "currency": null
+        },
+        {
+          "vehicle_original": "camioneta",
+          "capacity_original": "6 A10 PERSONAS",
+          "amount": 1570,
+          "amount_original": "$1,570",
+          "currency": null
+        },
+        {
+          "vehicle_original": "camioneta",
+          "capacity_original": "10 A14 PERSONAS",
+          "amount": 2070,
+          "amount_original": "$2,070",
+          "currency": null
+        }
+      ],
+      "effective_date": null
+    },
+    {
+      "id": "ag_taxigap_tariff_zona_5_4",
+      "group": "Zona 5",
+      "source_id": "ag_src_taxigap_zona5",
+      "source_row": 4,
+      "destination_original": "Cañon De Zains",
+      "prices": [
+        {
+          "vehicle_original": "Sedan",
+          "capacity_original": null,
+          "amount": 650,
+          "amount_original": "$650",
+          "currency": null
+        },
+        {
+          "vehicle_original": "Panel /Vagoneta",
+          "capacity_original": "1 A6 PERSONAS",
+          "amount": 1070,
+          "amount_original": "$1,070",
+          "currency": null
+        },
+        {
+          "vehicle_original": "camioneta",
+          "capacity_original": "6 A10 PERSONAS",
+          "amount": 1570,
+          "amount_original": "$1,570",
+          "currency": null
+        },
+        {
+          "vehicle_original": "camioneta",
+          "capacity_original": "10 A14 PERSONAS",
+          "amount": 2070,
+          "amount_original": "$2,070",
+          "currency": null
+        }
+      ],
+      "effective_date": null
+    },
+    {
+      "id": "ag_taxigap_tariff_zona_5_5",
+      "group": "Zona 5",
+      "source_id": "ag_src_taxigap_zona5",
+      "source_row": 5,
+      "destination_original": "Lomas De La Presa",
+      "prices": [
+        {
+          "vehicle_original": "Sedan",
+          "capacity_original": null,
+          "amount": 650,
+          "amount_original": "$650",
+          "currency": null
+        },
+        {
+          "vehicle_original": "Panel /Vagoneta",
+          "capacity_original": "1 A6 PERSONAS",
+          "amount": 1070,
+          "amount_original": "$1,070",
+          "currency": null
+        },
+        {
+          "vehicle_original": "camioneta",
+          "capacity_original": "6 A10 PERSONAS",
+          "amount": 1570,
+          "amount_original": "$1,570",
+          "currency": null
+        },
+        {
+          "vehicle_original": "camioneta",
+          "capacity_original": "10 A14 PERSONAS",
+          "amount": 2070,
+          "amount_original": "$2,070",
+          "currency": null
+        }
+      ],
+      "effective_date": null
+    },
+    {
+      "id": "ag_taxigap_tariff_zona_5_6",
+      "group": "Zona 5",
+      "source_id": "ag_src_taxigap_zona5",
+      "source_row": 6,
+      "destination_original": "La Presa",
+      "prices": [
+        {
+          "vehicle_original": "Sedan",
+          "capacity_original": null,
+          "amount": 650,
+          "amount_original": "$650",
+          "currency": null
+        },
+        {
+          "vehicle_original": "Panel /Vagoneta",
+          "capacity_original": "1 A6 PERSONAS",
+          "amount": 1070,
+          "amount_original": "$1,070",
+          "currency": null
+        },
+        {
+          "vehicle_original": "camioneta",
+          "capacity_original": "6 A10 PERSONAS",
+          "amount": 1570,
+          "amount_original": "$1,570",
+          "currency": null
+        },
+        {
+          "vehicle_original": "camioneta",
+          "capacity_original": "10 A14 PERSONAS",
+          "amount": 2070,
+          "amount_original": "$2,070",
+          "currency": null
+        }
+      ],
+      "effective_date": null
+    },
+    {
+      "id": "ag_taxigap_tariff_zona_5_7",
+      "group": "Zona 5",
+      "source_id": "ag_src_taxigap_zona5",
+      "source_row": 7,
+      "destination_original": "Ejido Francisco Villa",
+      "prices": [
+        {
+          "vehicle_original": "Sedan",
+          "capacity_original": null,
+          "amount": 650,
+          "amount_original": "$650",
+          "currency": null
+        },
+        {
+          "vehicle_original": "Panel /Vagoneta",
+          "capacity_original": "1 A6 PERSONAS",
+          "amount": 1070,
+          "amount_original": "$1,070",
+          "currency": null
+        },
+        {
+          "vehicle_original": "camioneta",
+          "capacity_original": "6 A10 PERSONAS",
+          "amount": 1570,
+          "amount_original": "$1,570",
+          "currency": null
+        },
+        {
+          "vehicle_original": "camioneta",
+          "capacity_original": "10 A14 PERSONAS",
+          "amount": 2070,
+          "amount_original": "$2,070",
+          "currency": null
+        }
+      ],
+      "effective_date": null
+    },
+    {
+      "id": "ag_taxigap_tariff_zona_5_8",
+      "group": "Zona 5",
+      "source_id": "ag_src_taxigap_zona5",
+      "source_row": 8,
+      "destination_original": "Plaza Sendero",
+      "prices": [
+        {
+          "vehicle_original": "Sedan",
+          "capacity_original": null,
+          "amount": 650,
+          "amount_original": "$650",
+          "currency": null
+        },
+        {
+          "vehicle_original": "Panel /Vagoneta",
+          "capacity_original": "1 A6 PERSONAS",
+          "amount": 1070,
+          "amount_original": "$1,070",
+          "currency": null
+        },
+        {
+          "vehicle_original": "camioneta",
+          "capacity_original": "6 A10 PERSONAS",
+          "amount": 1570,
+          "amount_original": "$1,570",
+          "currency": null
+        },
+        {
+          "vehicle_original": "camioneta",
+          "capacity_original": "10 A14 PERSONAS",
+          "amount": 2070,
+          "amount_original": "$2,070",
+          "currency": null
+        }
+      ],
+      "effective_date": null
+    },
+    {
+      "id": "ag_taxigap_tariff_zona_5_9",
+      "group": "Zona 5",
+      "source_id": "ag_src_taxigap_zona5",
+      "source_row": 9,
+      "destination_original": "Plaza Oasis",
+      "prices": [
+        {
+          "vehicle_original": "Sedan",
+          "capacity_original": null,
+          "amount": 650,
+          "amount_original": "$650",
+          "currency": null
+        },
+        {
+          "vehicle_original": "Panel /Vagoneta",
+          "capacity_original": "1 A6 PERSONAS",
+          "amount": 1070,
+          "amount_original": "$1,070",
+          "currency": null
+        },
+        {
+          "vehicle_original": "camioneta",
+          "capacity_original": "6 A10 PERSONAS",
+          "amount": 1570,
+          "amount_original": "$1,570",
+          "currency": null
+        },
+        {
+          "vehicle_original": "camioneta",
+          "capacity_original": "10 A14 PERSONAS",
+          "amount": 2070,
+          "amount_original": "$2,070",
+          "currency": null
+        }
+      ],
+      "effective_date": null
+    },
+    {
+      "id": "ag_taxigap_tariff_zona_5_10",
+      "group": "Zona 5",
+      "source_id": "ag_src_taxigap_zona5",
+      "source_row": 10,
+      "destination_original": "Plaza2000",
+      "prices": [
+        {
+          "vehicle_original": "Sedan",
+          "capacity_original": null,
+          "amount": 650,
+          "amount_original": "$650",
+          "currency": null
+        },
+        {
+          "vehicle_original": "Panel /Vagoneta",
+          "capacity_original": "1 A6 PERSONAS",
+          "amount": 1070,
+          "amount_original": "$1,070",
+          "currency": null
+        },
+        {
+          "vehicle_original": "camioneta",
+          "capacity_original": "6 A10 PERSONAS",
+          "amount": 1570,
+          "amount_original": "$1,570",
+          "currency": null
+        },
+        {
+          "vehicle_original": "camioneta",
+          "capacity_original": "10 A14 PERSONAS",
+          "amount": 2070,
+          "amount_original": "$2,070",
+          "currency": null
+        }
+      ],
+      "effective_date": null
+    },
+    {
+      "id": "ag_taxigap_tariff_zona_5_11",
+      "group": "Zona 5",
+      "source_id": "ag_src_taxigap_zona5",
+      "source_row": 11,
+      "destination_original": "Real De San Francisco",
+      "prices": [
+        {
+          "vehicle_original": "Sedan",
+          "capacity_original": null,
+          "amount": 650,
+          "amount_original": "$650",
+          "currency": null
+        },
+        {
+          "vehicle_original": "Panel /Vagoneta",
+          "capacity_original": "1 A6 PERSONAS",
+          "amount": 1070,
+          "amount_original": "$1,070",
+          "currency": null
+        },
+        {
+          "vehicle_original": "camioneta",
+          "capacity_original": "6 A10 PERSONAS",
+          "amount": 1570,
+          "amount_original": "$1,570",
+          "currency": null
+        },
+        {
+          "vehicle_original": "camioneta",
+          "capacity_original": "10 A14 PERSONAS",
+          "amount": 2070,
+          "amount_original": "$2,070",
+          "currency": null
+        }
+      ],
+      "effective_date": null
+    },
+    {
+      "id": "ag_taxigap_tariff_zona_5_12",
+      "group": "Zona 5",
+      "source_id": "ag_src_taxigap_zona5",
+      "source_row": 12,
+      "destination_original": "Ejido Mariano",
+      "prices": [
+        {
+          "vehicle_original": "Sedan",
+          "capacity_original": null,
+          "amount": 650,
+          "amount_original": "$650",
+          "currency": null
+        },
+        {
+          "vehicle_original": "Panel /Vagoneta",
+          "capacity_original": "1 A6 PERSONAS",
+          "amount": 1070,
+          "amount_original": "$1,070",
+          "currency": null
+        },
+        {
+          "vehicle_original": "camioneta",
+          "capacity_original": "6 A10 PERSONAS",
+          "amount": 1570,
+          "amount_original": "$1,570",
+          "currency": null
+        },
+        {
+          "vehicle_original": "camioneta",
+          "capacity_original": "10 A14 PERSONAS",
+          "amount": 2070,
+          "amount_original": "$2,070",
+          "currency": null
+        }
+      ],
+      "effective_date": null
+    },
+    {
+      "id": "ag_taxigap_tariff_zona_5_13",
+      "group": "Zona 5",
+      "source_id": "ag_src_taxigap_zona5",
+      "source_row": 13,
+      "destination_original": "Divina Providencia",
+      "prices": [
+        {
+          "vehicle_original": "Sedan",
+          "capacity_original": null,
+          "amount": 650,
+          "amount_original": "$650",
+          "currency": null
+        },
+        {
+          "vehicle_original": "Panel /Vagoneta",
+          "capacity_original": "1 A6 PERSONAS",
+          "amount": 1070,
+          "amount_original": "$1,070",
+          "currency": null
+        },
+        {
+          "vehicle_original": "camioneta",
+          "capacity_original": "6 A10 PERSONAS",
+          "amount": 1570,
+          "amount_original": "$1,570",
+          "currency": null
+        },
+        {
+          "vehicle_original": "camioneta",
+          "capacity_original": "10 A14 PERSONAS",
+          "amount": 2070,
+          "amount_original": "$2,070",
+          "currency": null
+        }
+      ],
+      "effective_date": null
+    },
+    {
+      "id": "ag_taxigap_tariff_zona_5_14",
+      "group": "Zona 5",
+      "source_id": "ag_src_taxigap_zona5",
+      "source_row": 14,
+      "destination_original": "Col. Morita",
+      "prices": [
+        {
+          "vehicle_original": "Sedan",
+          "capacity_original": null,
+          "amount": 650,
+          "amount_original": "$650",
+          "currency": null
+        },
+        {
+          "vehicle_original": "Panel /Vagoneta",
+          "capacity_original": "1 A6 PERSONAS",
+          "amount": 1070,
+          "amount_original": "$1,070",
+          "currency": null
+        },
+        {
+          "vehicle_original": "camioneta",
+          "capacity_original": "6 A10 PERSONAS",
+          "amount": 1570,
+          "amount_original": "$1,570",
+          "currency": null
+        },
+        {
+          "vehicle_original": "camioneta",
+          "capacity_original": "10 A14 PERSONAS",
+          "amount": 2070,
+          "amount_original": "$2,070",
+          "currency": null
+        }
+      ],
+      "effective_date": null
+    },
+    {
+      "id": "ag_taxigap_tariff_zona_5_15",
+      "group": "Zona 5",
+      "source_id": "ag_src_taxigap_zona5",
+      "source_row": 15,
+      "destination_original": "Casas Beta",
+      "prices": [
+        {
+          "vehicle_original": "Sedan",
+          "capacity_original": null,
+          "amount": 650,
+          "amount_original": "$650",
+          "currency": null
+        },
+        {
+          "vehicle_original": "Panel /Vagoneta",
+          "capacity_original": "1 A6 PERSONAS",
+          "amount": 1070,
+          "amount_original": "$1,070",
+          "currency": null
+        },
+        {
+          "vehicle_original": "camioneta",
+          "capacity_original": "6 A10 PERSONAS",
+          "amount": 1570,
+          "amount_original": "$1,570",
+          "currency": null
+        },
+        {
+          "vehicle_original": "camioneta",
+          "capacity_original": "10 A14 PERSONAS",
+          "amount": 2070,
+          "amount_original": "$2,070",
+          "currency": null
+        }
+      ],
+      "effective_date": null
+    },
+    {
+      "id": "ag_taxigap_tariff_zona_5_16",
+      "group": "Zona 5",
+      "source_id": "ag_src_taxigap_zona5",
+      "source_row": 16,
+      "destination_original": "Paraiso Azteca",
+      "prices": [
+        {
+          "vehicle_original": "Sedan",
+          "capacity_original": null,
+          "amount": 650,
+          "amount_original": "$650",
+          "currency": null
+        },
+        {
+          "vehicle_original": "Panel /Vagoneta",
+          "capacity_original": "1 A6 PERSONAS",
+          "amount": 1070,
+          "amount_original": "$1,070",
+          "currency": null
+        },
+        {
+          "vehicle_original": "camioneta",
+          "capacity_original": "6 A10 PERSONAS",
+          "amount": 1570,
+          "amount_original": "$1,570",
+          "currency": null
+        },
+        {
+          "vehicle_original": "camioneta",
+          "capacity_original": "10 A14 PERSONAS",
+          "amount": 2070,
+          "amount_original": "$2,070",
+          "currency": null
+        }
+      ],
+      "effective_date": null
+    },
+    {
+      "id": "ag_taxigap_tariff_zona_5_17",
+      "group": "Zona 5",
+      "source_id": "ag_src_taxigap_zona5",
+      "source_row": 17,
+      "destination_original": "San Agustin",
+      "prices": [
+        {
+          "vehicle_original": "Sedan",
+          "capacity_original": null,
+          "amount": 650,
+          "amount_original": "$650",
+          "currency": null
+        },
+        {
+          "vehicle_original": "Panel /Vagoneta",
+          "capacity_original": "1 A6 PERSONAS",
+          "amount": 1070,
+          "amount_original": "$1,070",
+          "currency": null
+        },
+        {
+          "vehicle_original": "camioneta",
+          "capacity_original": "6 A10 PERSONAS",
+          "amount": 1570,
+          "amount_original": "$1,570",
+          "currency": null
+        },
+        {
+          "vehicle_original": "camioneta",
+          "capacity_original": "10 A14 PERSONAS",
+          "amount": 2070,
+          "amount_original": "$2,070",
+          "currency": null
+        }
+      ],
+      "effective_date": null
+    },
+    {
+      "id": "ag_taxigap_tariff_zona_5_18",
+      "group": "Zona 5",
+      "source_id": "ag_src_taxigap_zona5",
+      "source_row": 18,
+      "destination_original": "Col. San Angel",
+      "prices": [
+        {
+          "vehicle_original": "Sedan",
+          "capacity_original": null,
+          "amount": 650,
+          "amount_original": "$650",
+          "currency": null
+        },
+        {
+          "vehicle_original": "Panel /Vagoneta",
+          "capacity_original": "1 A6 PERSONAS",
+          "amount": 1070,
+          "amount_original": "$1,070",
+          "currency": null
+        },
+        {
+          "vehicle_original": "camioneta",
+          "capacity_original": "6 A10 PERSONAS",
+          "amount": 1570,
+          "amount_original": "$1,570",
+          "currency": null
+        },
+        {
+          "vehicle_original": "camioneta",
+          "capacity_original": "10 A14 PERSONAS",
+          "amount": 2070,
+          "amount_original": "$2,070",
+          "currency": null
+        }
+      ],
+      "effective_date": null
+    },
+    {
+      "id": "ag_taxigap_tariff_zona_5_19",
+      "group": "Zona 5",
+      "source_id": "ag_src_taxigap_zona5",
+      "source_row": 19,
+      "destination_original": "Loma Bonita",
+      "prices": [
+        {
+          "vehicle_original": "Sedan",
+          "capacity_original": null,
+          "amount": 650,
+          "amount_original": "$650",
+          "currency": null
+        },
+        {
+          "vehicle_original": "Panel /Vagoneta",
+          "capacity_original": "1 A6 PERSONAS",
+          "amount": 1070,
+          "amount_original": "$1,070",
+          "currency": null
+        },
+        {
+          "vehicle_original": "camioneta",
+          "capacity_original": "6 A10 PERSONAS",
+          "amount": 1570,
+          "amount_original": "$1,570",
+          "currency": null
+        },
+        {
+          "vehicle_original": "camioneta",
+          "capacity_original": "10 A14 PERSONAS",
+          "amount": 2070,
+          "amount_original": "$2,070",
+          "currency": null
+        }
+      ],
+      "effective_date": null
+    },
+    {
+      "id": "ag_taxigap_tariff_zona_5_20",
+      "group": "Zona 5",
+      "source_id": "ag_src_taxigap_zona5",
+      "source_row": 20,
+      "destination_original": "Nuevo Milenio",
+      "prices": [
+        {
+          "vehicle_original": "Sedan",
+          "capacity_original": null,
+          "amount": 650,
+          "amount_original": "$650",
+          "currency": null
+        },
+        {
+          "vehicle_original": "Panel /Vagoneta",
+          "capacity_original": "1 A6 PERSONAS",
+          "amount": 1070,
+          "amount_original": "$1,070",
+          "currency": null
+        },
+        {
+          "vehicle_original": "camioneta",
+          "capacity_original": "6 A10 PERSONAS",
+          "amount": 1570,
+          "amount_original": "$1,570",
+          "currency": null
+        },
+        {
+          "vehicle_original": "camioneta",
+          "capacity_original": "10 A14 PERSONAS",
+          "amount": 2070,
+          "amount_original": "$2,070",
+          "currency": null
+        }
+      ],
+      "effective_date": null
+    },
+    {
+      "id": "ag_taxigap_tariff_zona_6_1",
+      "group": "Zona 6",
+      "source_id": "ag_src_taxigap_zona6",
+      "source_row": 1,
+      "destination_original": "Quinta Del Cedro",
+      "prices": [
+        {
+          "vehicle_original": "Sedan",
+          "capacity_original": null,
+          "amount": 670,
+          "amount_original": "$670",
+          "currency": null
+        },
+        {
+          "vehicle_original": "Panel /Vagoneta",
+          "capacity_original": "1 A6 PERSONAS",
+          "amount": 1170,
+          "amount_original": "$1,170",
+          "currency": null
+        },
+        {
+          "vehicle_original": "camioneta",
+          "capacity_original": "6 A10 PERSONAS",
+          "amount": 1720,
+          "amount_original": "$1,720",
+          "currency": null
+        },
+        {
+          "vehicle_original": "camioneta",
+          "capacity_original": "10 A14 PERSONAS",
+          "amount": 2270,
+          "amount_original": "$2,270",
+          "currency": null
+        }
+      ],
+      "effective_date": null
+    },
+    {
+      "id": "ag_taxigap_tariff_zona_6_2",
+      "group": "Zona 6",
+      "source_id": "ag_src_taxigap_zona6",
+      "source_row": 2,
+      "destination_original": "Cuesta Blanca",
+      "prices": [
+        {
+          "vehicle_original": "Sedan",
+          "capacity_original": null,
+          "amount": 670,
+          "amount_original": "$670",
+          "currency": null
+        },
+        {
+          "vehicle_original": "Panel /Vagoneta",
+          "capacity_original": "1 A6 PERSONAS",
+          "amount": 1170,
+          "amount_original": "$1,170",
+          "currency": null
+        },
+        {
+          "vehicle_original": "camioneta",
+          "capacity_original": "6 A10 PERSONAS",
+          "amount": 1720,
+          "amount_original": "$1,720",
+          "currency": null
+        },
+        {
+          "vehicle_original": "camioneta",
+          "capacity_original": "10 A14 PERSONAS",
+          "amount": 2270,
+          "amount_original": "$2,270",
+          "currency": null
+        }
+      ],
+      "effective_date": null
+    },
+    {
+      "id": "ag_taxigap_tariff_zona_6_3",
+      "group": "Zona 6",
+      "source_id": "ag_src_taxigap_zona6",
+      "source_row": 3,
+      "destination_original": "Loma Blanca",
+      "prices": [
+        {
+          "vehicle_original": "Sedan",
+          "capacity_original": null,
+          "amount": 670,
+          "amount_original": "$670",
+          "currency": null
+        },
+        {
+          "vehicle_original": "Panel /Vagoneta",
+          "capacity_original": "1 A6 PERSONAS",
+          "amount": 1170,
+          "amount_original": "$1,170",
+          "currency": null
+        },
+        {
+          "vehicle_original": "camioneta",
+          "capacity_original": "6 A10 PERSONAS",
+          "amount": 1720,
+          "amount_original": "$1,720",
+          "currency": null
+        },
+        {
+          "vehicle_original": "camioneta",
+          "capacity_original": "10 A14 PERSONAS",
+          "amount": 2270,
+          "amount_original": "$2,270",
+          "currency": null
+        }
+      ],
+      "effective_date": null
+    },
+    {
+      "id": "ag_taxigap_tariff_zona_6_4",
+      "group": "Zona 6",
+      "source_id": "ag_src_taxigap_zona6",
+      "source_row": 4,
+      "destination_original": "Real Del Mar",
+      "prices": [
+        {
+          "vehicle_original": "Sedan",
+          "capacity_original": null,
+          "amount": 670,
+          "amount_original": "$670",
+          "currency": null
+        },
+        {
+          "vehicle_original": "Panel /Vagoneta",
+          "capacity_original": "1 A6 PERSONAS",
+          "amount": 1170,
+          "amount_original": "$1,170",
+          "currency": null
+        },
+        {
+          "vehicle_original": "camioneta",
+          "capacity_original": "6 A10 PERSONAS",
+          "amount": 1720,
+          "amount_original": "$1,720",
+          "currency": null
+        },
+        {
+          "vehicle_original": "camioneta",
+          "capacity_original": "10 A14 PERSONAS",
+          "amount": 2270,
+          "amount_original": "$2,270",
+          "currency": null
+        }
+      ],
+      "effective_date": null
+    },
+    {
+      "id": "ag_taxigap_tariff_zona_6_5",
+      "group": "Zona 6",
+      "source_id": "ag_src_taxigap_zona6",
+      "source_row": 5,
+      "destination_original": "San Antonio Del Mar",
+      "prices": [
+        {
+          "vehicle_original": "Sedan",
+          "capacity_original": null,
+          "amount": 670,
+          "amount_original": "$670",
+          "currency": null
+        },
+        {
+          "vehicle_original": "Panel /Vagoneta",
+          "capacity_original": "1 A6 PERSONAS",
+          "amount": 1170,
+          "amount_original": "$1,170",
+          "currency": null
+        },
+        {
+          "vehicle_original": "camioneta",
+          "capacity_original": "6 A10 PERSONAS",
+          "amount": 1720,
+          "amount_original": "$1,720",
+          "currency": null
+        },
+        {
+          "vehicle_original": "camioneta",
+          "capacity_original": "10 A14 PERSONAS",
+          "amount": 2270,
+          "amount_original": "$2,270",
+          "currency": null
+        }
+      ],
+      "effective_date": null
+    },
+    {
+      "id": "ag_taxigap_tariff_zona_6_6",
+      "group": "Zona 6",
+      "source_id": "ag_src_taxigap_zona6",
+      "source_row": 6,
+      "destination_original": "San Marino",
+      "prices": [
+        {
+          "vehicle_original": "Sedan",
+          "capacity_original": null,
+          "amount": 670,
+          "amount_original": "$670",
+          "currency": null
+        },
+        {
+          "vehicle_original": "Panel /Vagoneta",
+          "capacity_original": "1 A6 PERSONAS",
+          "amount": 1170,
+          "amount_original": "$1,170",
+          "currency": null
+        },
+        {
+          "vehicle_original": "camioneta",
+          "capacity_original": "6 A10 PERSONAS",
+          "amount": 1720,
+          "amount_original": "$1,720",
+          "currency": null
+        },
+        {
+          "vehicle_original": "camioneta",
+          "capacity_original": "10 A14 PERSONAS",
+          "amount": 2270,
+          "amount_original": "$2,270",
+          "currency": null
+        }
+      ],
+      "effective_date": null
+    },
+    {
+      "id": "ag_taxigap_tariff_zona_6_7",
+      "group": "Zona 6",
+      "source_id": "ag_src_taxigap_zona6",
+      "source_row": 7,
+      "destination_original": "Maclovio Rojas",
+      "prices": [
+        {
+          "vehicle_original": "Sedan",
+          "capacity_original": null,
+          "amount": 670,
+          "amount_original": "$670",
+          "currency": null
+        },
+        {
+          "vehicle_original": "Panel /Vagoneta",
+          "capacity_original": "1 A6 PERSONAS",
+          "amount": 1170,
+          "amount_original": "$1,170",
+          "currency": null
+        },
+        {
+          "vehicle_original": "camioneta",
+          "capacity_original": "6 A10 PERSONAS",
+          "amount": 1720,
+          "amount_original": "$1,720",
+          "currency": null
+        },
+        {
+          "vehicle_original": "camioneta",
+          "capacity_original": "10 A14 PERSONAS",
+          "amount": 2270,
+          "amount_original": "$2,270",
+          "currency": null
+        }
+      ],
+      "effective_date": null
+    },
+    {
+      "id": "ag_taxigap_tariff_zona_6_8",
+      "group": "Zona 6",
+      "source_id": "ag_src_taxigap_zona6",
+      "source_row": 8,
+      "destination_original": "Delicia1",
+      "prices": [
+        {
+          "vehicle_original": "Sedan",
+          "capacity_original": null,
+          "amount": 670,
+          "amount_original": "$670",
+          "currency": null
+        },
+        {
+          "vehicle_original": "Panel /Vagoneta",
+          "capacity_original": "1 A6 PERSONAS",
+          "amount": 1170,
+          "amount_original": "$1,170",
+          "currency": null
+        },
+        {
+          "vehicle_original": "camioneta",
+          "capacity_original": "6 A10 PERSONAS",
+          "amount": 1720,
+          "amount_original": "$1,720",
+          "currency": null
+        },
+        {
+          "vehicle_original": "camioneta",
+          "capacity_original": "10 A14 PERSONAS",
+          "amount": 2270,
+          "amount_original": "$2,270",
+          "currency": null
+        }
+      ],
+      "effective_date": null
+    },
+    {
+      "id": "ag_taxigap_tariff_zona_6_9",
+      "group": "Zona 6",
+      "source_id": "ag_src_taxigap_zona6",
+      "source_row": 9,
+      "destination_original": "Delicia2",
+      "prices": [
+        {
+          "vehicle_original": "Sedan",
+          "capacity_original": null,
+          "amount": 670,
+          "amount_original": "$670",
+          "currency": null
+        },
+        {
+          "vehicle_original": "Panel /Vagoneta",
+          "capacity_original": "1 A6 PERSONAS",
+          "amount": 1170,
+          "amount_original": "$1,170",
+          "currency": null
+        },
+        {
+          "vehicle_original": "camioneta",
+          "capacity_original": "6 A10 PERSONAS",
+          "amount": 1720,
+          "amount_original": "$1,720",
+          "currency": null
+        },
+        {
+          "vehicle_original": "camioneta",
+          "capacity_original": "10 A14 PERSONAS",
+          "amount": 2270,
+          "amount_original": "$2,270",
+          "currency": null
+        }
+      ],
+      "effective_date": null
+    },
+    {
+      "id": "ag_taxigap_tariff_zona_6_10",
+      "group": "Zona 6",
+      "source_id": "ag_src_taxigap_zona6",
+      "source_row": 10,
+      "destination_original": "Resid. Del Bosque",
+      "prices": [
+        {
+          "vehicle_original": "Sedan",
+          "capacity_original": null,
+          "amount": 670,
+          "amount_original": "$670",
+          "currency": null
+        },
+        {
+          "vehicle_original": "Panel /Vagoneta",
+          "capacity_original": "1 A6 PERSONAS",
+          "amount": 1170,
+          "amount_original": "$1,170",
+          "currency": null
+        },
+        {
+          "vehicle_original": "camioneta",
+          "capacity_original": "6 A10 PERSONAS",
+          "amount": 1720,
+          "amount_original": "$1,720",
+          "currency": null
+        },
+        {
+          "vehicle_original": "camioneta",
+          "capacity_original": "10 A14 PERSONAS",
+          "amount": 2270,
+          "amount_original": "$2,270",
+          "currency": null
+        }
+      ],
+      "effective_date": null
+    },
+    {
+      "id": "ag_taxigap_tariff_zona_6_11",
+      "group": "Zona 6",
+      "source_id": "ag_src_taxigap_zona6",
+      "source_row": 11,
+      "destination_original": "Terrazas Del Valle",
+      "prices": [
+        {
+          "vehicle_original": "Sedan",
+          "capacity_original": null,
+          "amount": 670,
+          "amount_original": "$670",
+          "currency": null
+        },
+        {
+          "vehicle_original": "Panel /Vagoneta",
+          "capacity_original": "1 A6 PERSONAS",
+          "amount": 1170,
+          "amount_original": "$1,170",
+          "currency": null
+        },
+        {
+          "vehicle_original": "camioneta",
+          "capacity_original": "6 A10 PERSONAS",
+          "amount": 1720,
+          "amount_original": "$1,720",
+          "currency": null
+        },
+        {
+          "vehicle_original": "camioneta",
+          "capacity_original": "10 A14 PERSONAS",
+          "amount": 2270,
+          "amount_original": "$2,270",
+          "currency": null
+        }
+      ],
+      "effective_date": null
+    },
+    {
+      "id": "ag_taxigap_tariff_zona_6_12",
+      "group": "Zona 6",
+      "source_id": "ag_src_taxigap_zona6",
+      "source_row": 12,
+      "destination_original": "Resid. Verona",
+      "prices": [
+        {
+          "vehicle_original": "Sedan",
+          "capacity_original": null,
+          "amount": 670,
+          "amount_original": "$670",
+          "currency": null
+        },
+        {
+          "vehicle_original": "Panel /Vagoneta",
+          "capacity_original": "1 A6 PERSONAS",
+          "amount": 1170,
+          "amount_original": "$1,170",
+          "currency": null
+        },
+        {
+          "vehicle_original": "camioneta",
+          "capacity_original": "6 A10 PERSONAS",
+          "amount": 1720,
+          "amount_original": "$1,720",
+          "currency": null
+        },
+        {
+          "vehicle_original": "camioneta",
+          "capacity_original": "10 A14 PERSONAS",
+          "amount": 2270,
+          "amount_original": "$2,270",
+          "currency": null
+        }
+      ],
+      "effective_date": null
+    },
+    {
+      "id": "ag_taxigap_tariff_zona_7_1",
+      "group": "Zona 7",
+      "source_id": "ag_src_taxigap_zona7",
+      "source_row": 1,
+      "destination_original": "Rosarito",
+      "prices": [
+        {
+          "vehicle_original": "Sedan",
+          "capacity_original": null,
+          "amount": 700,
+          "amount_original": "$700",
+          "currency": null
+        },
+        {
+          "vehicle_original": "Panel /Vagoneta",
+          "capacity_original": "1 A6 PERSONAS",
+          "amount": 1270,
+          "amount_original": "$1,270",
+          "currency": null
+        },
+        {
+          "vehicle_original": "camioneta",
+          "capacity_original": "6 A10 PERSONAS",
+          "amount": 1870,
+          "amount_original": "$1,870",
+          "currency": null
+        },
+        {
+          "vehicle_original": "camioneta",
+          "capacity_original": "10 A14 PERSONAS",
+          "amount": 2470,
+          "amount_original": "$2,470",
+          "currency": null
+        }
+      ],
+      "effective_date": null
+    },
+    {
+      "id": "ag_taxigap_tariff_zona_7_2",
+      "group": "Zona 7",
+      "source_id": "ag_src_taxigap_zona7",
+      "source_row": 2,
+      "destination_original": "Lucio Blanco",
+      "prices": [
+        {
+          "vehicle_original": "Sedan",
+          "capacity_original": null,
+          "amount": 700,
+          "amount_original": "$700",
+          "currency": null
+        },
+        {
+          "vehicle_original": "Panel /Vagoneta",
+          "capacity_original": "1 A6 PERSONAS",
+          "amount": 1270,
+          "amount_original": "$1,270",
+          "currency": null
+        },
+        {
+          "vehicle_original": "camioneta",
+          "capacity_original": "6 A10 PERSONAS",
+          "amount": 1870,
+          "amount_original": "$1,870",
+          "currency": null
+        },
+        {
+          "vehicle_original": "camioneta",
+          "capacity_original": "10 A14 PERSONAS",
+          "amount": 2470,
+          "amount_original": "$2,470",
+          "currency": null
+        }
+      ],
+      "effective_date": null
+    },
+    {
+      "id": "ag_taxigap_tariff_zona_7_3",
+      "group": "Zona 7",
+      "source_id": "ag_src_taxigap_zona7",
+      "source_row": 3,
+      "destination_original": "Baja Malibu",
+      "prices": [
+        {
+          "vehicle_original": "Sedan",
+          "capacity_original": null,
+          "amount": 700,
+          "amount_original": "$700",
+          "currency": null
+        },
+        {
+          "vehicle_original": "Panel /Vagoneta",
+          "capacity_original": "1 A6 PERSONAS",
+          "amount": 1270,
+          "amount_original": "$1,270",
+          "currency": null
+        },
+        {
+          "vehicle_original": "camioneta",
+          "capacity_original": "6 A10 PERSONAS",
+          "amount": 1870,
+          "amount_original": "$1,870",
+          "currency": null
+        },
+        {
+          "vehicle_original": "camioneta",
+          "capacity_original": "10 A14 PERSONAS",
+          "amount": 2470,
+          "amount_original": "$2,470",
+          "currency": null
+        }
+      ],
+      "effective_date": null
+    },
+    {
+      "id": "ag_taxigap_tariff_zona_7_4",
+      "group": "Zona 7",
+      "source_id": "ag_src_taxigap_zona7",
+      "source_row": 4,
+      "destination_original": "Col. El Niño",
+      "prices": [
+        {
+          "vehicle_original": "Sedan",
+          "capacity_original": null,
+          "amount": 700,
+          "amount_original": "$700",
+          "currency": null
+        },
+        {
+          "vehicle_original": "Panel /Vagoneta",
+          "capacity_original": "1 A6 PERSONAS",
+          "amount": 1270,
+          "amount_original": "$1,270",
+          "currency": null
+        },
+        {
+          "vehicle_original": "camioneta",
+          "capacity_original": "6 A10 PERSONAS",
+          "amount": 1870,
+          "amount_original": "$1,870",
+          "currency": null
+        },
+        {
+          "vehicle_original": "camioneta",
+          "capacity_original": "10 A14 PERSONAS",
+          "amount": 2470,
+          "amount_original": "$2,470",
+          "currency": null
+        }
+      ],
+      "effective_date": null
+    },
+    {
+      "id": "ag_taxigap_tariff_zona_7_5",
+      "group": "Zona 7",
+      "source_id": "ag_src_taxigap_zona7",
+      "source_row": 5,
+      "destination_original": "Col. Ojo De Agua",
+      "prices": [
+        {
+          "vehicle_original": "Sedan",
+          "capacity_original": null,
+          "amount": 700,
+          "amount_original": "$700",
+          "currency": null
+        },
+        {
+          "vehicle_original": "Panel /Vagoneta",
+          "capacity_original": "1 A6 PERSONAS",
+          "amount": 1270,
+          "amount_original": "$1,270",
+          "currency": null
+        },
+        {
+          "vehicle_original": "camioneta",
+          "capacity_original": "6 A10 PERSONAS",
+          "amount": 1870,
+          "amount_original": "$1,870",
+          "currency": null
+        },
+        {
+          "vehicle_original": "camioneta",
+          "capacity_original": "10 A14 PERSONAS",
+          "amount": 2470,
+          "amount_original": "$2,470",
+          "currency": null
+        }
+      ],
+      "effective_date": null
+    },
+    {
+      "id": "ag_taxigap_tariff_zona_7_6",
+      "group": "Zona 7",
+      "source_id": "ag_src_taxigap_zona7",
+      "source_row": 6,
+      "destination_original": "Puerta Plata",
+      "prices": [
+        {
+          "vehicle_original": "Sedan",
+          "capacity_original": null,
+          "amount": 700,
+          "amount_original": "$700",
+          "currency": null
+        },
+        {
+          "vehicle_original": "Panel /Vagoneta",
+          "capacity_original": "1 A6 PERSONAS",
+          "amount": 1270,
+          "amount_original": "$1,270",
+          "currency": null
+        },
+        {
+          "vehicle_original": "camioneta",
+          "capacity_original": "6 A10 PERSONAS",
+          "amount": 1870,
+          "amount_original": "$1,870",
+          "currency": null
+        },
+        {
+          "vehicle_original": "camioneta",
+          "capacity_original": "10 A14 PERSONAS",
+          "amount": 2470,
+          "amount_original": "$2,470",
+          "currency": null
+        }
+      ],
+      "effective_date": null
+    },
+    {
+      "id": "ag_taxigap_tariff_zona_8_1",
+      "group": "Zona 8",
+      "source_id": "ag_src_taxigap_zona8",
+      "source_row": 1,
+      "destination_original": "Natura",
+      "prices": [
+        {
+          "vehicle_original": "Sedan",
+          "capacity_original": null,
+          "amount": 870,
+          "amount_original": "$870",
+          "currency": null
+        },
+        {
+          "vehicle_original": "Panel /Vagoneta",
+          "capacity_original": "1 A6 PERSONAS",
+          "amount": 1470,
+          "amount_original": "$1,470",
+          "currency": null
+        },
+        {
+          "vehicle_original": "camioneta",
+          "capacity_original": "6 A10 PERSONAS",
+          "amount": 2170,
+          "amount_original": "$2,170",
+          "currency": null
+        },
+        {
+          "vehicle_original": "camioneta",
+          "capacity_original": "10 A14 PERSONAS",
+          "amount": 2870,
+          "amount_original": "$2,870",
+          "currency": null
+        }
+      ],
+      "effective_date": null
+    },
+    {
+      "id": "ag_taxigap_tariff_zona_8_2",
+      "group": "Zona 8",
+      "source_id": "ag_src_taxigap_zona8",
+      "source_row": 2,
+      "destination_original": "Valle De Las Palmas",
+      "prices": [
+        {
+          "vehicle_original": "Sedan",
+          "capacity_original": null,
+          "amount": 870,
+          "amount_original": "$870",
+          "currency": null
+        },
+        {
+          "vehicle_original": "Panel /Vagoneta",
+          "capacity_original": "1 A6 PERSONAS",
+          "amount": 1470,
+          "amount_original": "$1,470",
+          "currency": null
+        },
+        {
+          "vehicle_original": "camioneta",
+          "capacity_original": "6 A10 PERSONAS",
+          "amount": 2170,
+          "amount_original": "$2,170",
+          "currency": null
+        },
+        {
+          "vehicle_original": "camioneta",
+          "capacity_original": "10 A14 PERSONAS",
+          "amount": 2870,
+          "amount_original": "$2,870",
+          "currency": null
+        }
+      ],
+      "effective_date": null
+    },
+    {
+      "id": "ag_taxigap_tariff_zona_8_3",
+      "group": "Zona 8",
+      "source_id": "ag_src_taxigap_zona8",
+      "source_row": 3,
+      "destination_original": "San Pedro",
+      "prices": [
+        {
+          "vehicle_original": "Sedan",
+          "capacity_original": null,
+          "amount": 870,
+          "amount_original": "$870",
+          "currency": null
+        },
+        {
+          "vehicle_original": "Panel /Vagoneta",
+          "capacity_original": "1 A6 PERSONAS",
+          "amount": 1470,
+          "amount_original": "$1,470",
+          "currency": null
+        },
+        {
+          "vehicle_original": "camioneta",
+          "capacity_original": "6 A10 PERSONAS",
+          "amount": 2170,
+          "amount_original": "$2,170",
+          "currency": null
+        },
+        {
+          "vehicle_original": "camioneta",
+          "capacity_original": "10 A14 PERSONAS",
+          "amount": 2870,
+          "amount_original": "$2,870",
+          "currency": null
+        }
+      ],
+      "effective_date": null
+    },
+    {
+      "id": "ag_taxigap_tariff_zona_8_4",
+      "group": "Zona 8",
+      "source_id": "ag_src_taxigap_zona8",
+      "source_row": 4,
+      "destination_original": "Valle Redondo",
+      "prices": [
+        {
+          "vehicle_original": "Sedan",
+          "capacity_original": null,
+          "amount": 870,
+          "amount_original": "$870",
+          "currency": null
+        },
+        {
+          "vehicle_original": "Panel /Vagoneta",
+          "capacity_original": "1 A6 PERSONAS",
+          "amount": 1470,
+          "amount_original": "$1,470",
+          "currency": null
+        },
+        {
+          "vehicle_original": "camioneta",
+          "capacity_original": "6 A10 PERSONAS",
+          "amount": 2170,
+          "amount_original": "$2,170",
+          "currency": null
+        },
+        {
+          "vehicle_original": "camioneta",
+          "capacity_original": "10 A14 PERSONAS",
+          "amount": 2870,
+          "amount_original": "$2,870",
+          "currency": null
+        }
+      ],
+      "effective_date": null
+    },
+    {
+      "id": "ag_taxigap_tariff_zona_8_5",
+      "group": "Zona 8",
+      "source_id": "ag_src_taxigap_zona8",
+      "source_row": 5,
+      "destination_original": "Poptla",
+      "prices": [
+        {
+          "vehicle_original": "Sedan",
+          "capacity_original": null,
+          "amount": 870,
+          "amount_original": "$870",
+          "currency": null
+        },
+        {
+          "vehicle_original": "Panel /Vagoneta",
+          "capacity_original": "1 A6 PERSONAS",
+          "amount": 1470,
+          "amount_original": "$1,470",
+          "currency": null
+        },
+        {
+          "vehicle_original": "camioneta",
+          "capacity_original": "6 A10 PERSONAS",
+          "amount": 2170,
+          "amount_original": "$2,170",
+          "currency": null
+        },
+        {
+          "vehicle_original": "camioneta",
+          "capacity_original": "10 A14 PERSONAS",
+          "amount": 2870,
+          "amount_original": "$2,870",
+          "currency": null
+        }
+      ],
+      "effective_date": null
+    },
+    {
+      "id": "ag_taxigap_tariff_hoteles_1",
+      "group": "Hoteles",
+      "source_id": "ag_src_taxigap_hoteles",
+      "source_row": 1,
+      "destination_original": "Fiesta Inn",
+      "prices": [
+        {
+          "vehicle_original": "Sedan",
+          "capacity_original": null,
+          "amount": 470,
+          "amount_original": "$470",
+          "currency": null
+        },
+        {
+          "vehicle_original": "Panel /Vagoneta",
+          "capacity_original": "1 A6 PERSONAS",
+          "amount": 670,
+          "amount_original": "$670",
+          "currency": null
+        },
+        {
+          "vehicle_original": "camioneta",
+          "capacity_original": "6 A10 PERSONAS",
+          "amount": 970,
+          "amount_original": "$970",
+          "currency": null
+        },
+        {
+          "vehicle_original": "camioneta",
+          "capacity_original": "10 A14 PERSONAS",
+          "amount": 1470,
+          "amount_original": "$1,470",
+          "currency": null
+        }
+      ],
+      "effective_date": null
+    },
+    {
+      "id": "ag_taxigap_tariff_hoteles_2",
+      "group": "Hoteles",
+      "source_id": "ag_src_taxigap_hoteles",
+      "source_row": 2,
+      "destination_original": "Hotel Gamma",
+      "prices": [
+        {
+          "vehicle_original": "Sedan",
+          "capacity_original": null,
+          "amount": 470,
+          "amount_original": "$470",
+          "currency": null
+        },
+        {
+          "vehicle_original": "Panel /Vagoneta",
+          "capacity_original": "1 A6 PERSONAS",
+          "amount": 670,
+          "amount_original": "$670",
+          "currency": null
+        },
+        {
+          "vehicle_original": "camioneta",
+          "capacity_original": "6 A10 PERSONAS",
+          "amount": 970,
+          "amount_original": "$970",
+          "currency": null
+        },
+        {
+          "vehicle_original": "camioneta",
+          "capacity_original": "10 A14 PERSONAS",
+          "amount": 1470,
+          "amount_original": "$1,470",
+          "currency": null
+        }
+      ],
+      "effective_date": null
+    },
+    {
+      "id": "ag_taxigap_tariff_hoteles_3",
+      "group": "Hoteles",
+      "source_id": "ag_src_taxigap_hoteles",
+      "source_row": 3,
+      "destination_original": "Hotel Hampton",
+      "prices": [
+        {
+          "vehicle_original": "Sedan",
+          "capacity_original": null,
+          "amount": 470,
+          "amount_original": "$470",
+          "currency": null
+        },
+        {
+          "vehicle_original": "Panel /Vagoneta",
+          "capacity_original": "1 A6 PERSONAS",
+          "amount": 670,
+          "amount_original": "$670",
+          "currency": null
+        },
+        {
+          "vehicle_original": "camioneta",
+          "capacity_original": "6 A10 PERSONAS",
+          "amount": 970,
+          "amount_original": "$970",
+          "currency": null
+        },
+        {
+          "vehicle_original": "camioneta",
+          "capacity_original": "10 A14 PERSONAS",
+          "amount": 1470,
+          "amount_original": "$1,470",
+          "currency": null
+        }
+      ],
+      "effective_date": null
+    },
+    {
+      "id": "ag_taxigap_tariff_hoteles_4",
+      "group": "Hoteles",
+      "source_id": "ag_src_taxigap_hoteles",
+      "source_row": 4,
+      "destination_original": "Hotel City Jr",
+      "prices": [
+        {
+          "vehicle_original": "Sedan",
+          "capacity_original": null,
+          "amount": 470,
+          "amount_original": "$470",
+          "currency": null
+        },
+        {
+          "vehicle_original": "Panel /Vagoneta",
+          "capacity_original": "1 A6 PERSONAS",
+          "amount": 670,
+          "amount_original": "$670",
+          "currency": null
+        },
+        {
+          "vehicle_original": "camioneta",
+          "capacity_original": "6 A10 PERSONAS",
+          "amount": 970,
+          "amount_original": "$970",
+          "currency": null
+        },
+        {
+          "vehicle_original": "camioneta",
+          "capacity_original": "10 A14 PERSONAS",
+          "amount": 1470,
+          "amount_original": "$1,470",
+          "currency": null
+        }
+      ],
+      "effective_date": null
+    },
+    {
+      "id": "ag_taxigap_tariff_hoteles_5",
+      "group": "Hoteles",
+      "source_id": "ag_src_taxigap_hoteles",
+      "source_row": 5,
+      "destination_original": "Hotel City Express",
+      "prices": [
+        {
+          "vehicle_original": "Sedan",
+          "capacity_original": null,
+          "amount": 470,
+          "amount_original": "$470",
+          "currency": null
+        },
+        {
+          "vehicle_original": "Panel /Vagoneta",
+          "capacity_original": "1 A6 PERSONAS",
+          "amount": 670,
+          "amount_original": "$670",
+          "currency": null
+        },
+        {
+          "vehicle_original": "camioneta",
+          "capacity_original": "6 A10 PERSONAS",
+          "amount": 970,
+          "amount_original": "$970",
+          "currency": null
+        },
+        {
+          "vehicle_original": "camioneta",
+          "capacity_original": "10 A14 PERSONAS",
+          "amount": 1470,
+          "amount_original": "$1,470",
+          "currency": null
+        }
+      ],
+      "effective_date": null
+    },
+    {
+      "id": "ag_taxigap_tariff_hoteles_6",
+      "group": "Hoteles",
+      "source_id": "ag_src_taxigap_hoteles",
+      "source_row": 6,
+      "destination_original": "Hotel Zaragoza",
+      "prices": [
+        {
+          "vehicle_original": "Sedan",
+          "capacity_original": null,
+          "amount": 470,
+          "amount_original": "$470",
+          "currency": null
+        },
+        {
+          "vehicle_original": "Panel /Vagoneta",
+          "capacity_original": "1 A6 PERSONAS",
+          "amount": 670,
+          "amount_original": "$670",
+          "currency": null
+        },
+        {
+          "vehicle_original": "camioneta",
+          "capacity_original": "6 A10 PERSONAS",
+          "amount": 970,
+          "amount_original": "$970",
+          "currency": null
+        },
+        {
+          "vehicle_original": "camioneta",
+          "capacity_original": "10 A14 PERSONAS",
+          "amount": 1470,
+          "amount_original": "$1,470",
+          "currency": null
+        }
+      ],
+      "effective_date": null
+    },
+    {
+      "id": "ag_taxigap_tariff_hoteles_7",
+      "group": "Hoteles",
+      "source_id": "ag_src_taxigap_hoteles",
+      "source_row": 7,
+      "destination_original": "Hotel Real Inn",
+      "prices": [
+        {
+          "vehicle_original": "Sedan",
+          "capacity_original": null,
+          "amount": 470,
+          "amount_original": "$470",
+          "currency": null
+        },
+        {
+          "vehicle_original": "Panel /Vagoneta",
+          "capacity_original": "1 A6 PERSONAS",
+          "amount": 670,
+          "amount_original": "$670",
+          "currency": null
+        },
+        {
+          "vehicle_original": "camioneta",
+          "capacity_original": "6 A10 PERSONAS",
+          "amount": 970,
+          "amount_original": "$970",
+          "currency": null
+        },
+        {
+          "vehicle_original": "camioneta",
+          "capacity_original": "10 A14 PERSONAS",
+          "amount": 1470,
+          "amount_original": "$1,470",
+          "currency": null
+        }
+      ],
+      "effective_date": null
+    },
+    {
+      "id": "ag_taxigap_tariff_hoteles_8",
+      "group": "Hoteles",
+      "source_id": "ag_src_taxigap_hoteles",
+      "source_row": 8,
+      "destination_original": "Hotel Real Del Rio",
+      "prices": [
+        {
+          "vehicle_original": "Sedan",
+          "capacity_original": null,
+          "amount": 470,
+          "amount_original": "$470",
+          "currency": null
+        },
+        {
+          "vehicle_original": "Panel /Vagoneta",
+          "capacity_original": "1 A6 PERSONAS",
+          "amount": 670,
+          "amount_original": "$670",
+          "currency": null
+        },
+        {
+          "vehicle_original": "camioneta",
+          "capacity_original": "6 A10 PERSONAS",
+          "amount": 970,
+          "amount_original": "$970",
+          "currency": null
+        },
+        {
+          "vehicle_original": "camioneta",
+          "capacity_original": "10 A14 PERSONAS",
+          "amount": 1470,
+          "amount_original": "$1,470",
+          "currency": null
+        }
+      ],
+      "effective_date": null
+    },
+    {
+      "id": "ag_taxigap_tariff_hoteles_9",
+      "group": "Hoteles",
+      "source_id": "ag_src_taxigap_hoteles",
+      "source_row": 9,
+      "destination_original": "Hotel B My",
+      "prices": [
+        {
+          "vehicle_original": "Sedan",
+          "capacity_original": null,
+          "amount": 470,
+          "amount_original": "$470",
+          "currency": null
+        },
+        {
+          "vehicle_original": "Panel /Vagoneta",
+          "capacity_original": "1 A6 PERSONAS",
+          "amount": 670,
+          "amount_original": "$670",
+          "currency": null
+        },
+        {
+          "vehicle_original": "camioneta",
+          "capacity_original": "6 A10 PERSONAS",
+          "amount": 970,
+          "amount_original": "$970",
+          "currency": null
+        },
+        {
+          "vehicle_original": "camioneta",
+          "capacity_original": "10 A14 PERSONAS",
+          "amount": 1470,
+          "amount_original": "$1,470",
+          "currency": null
+        }
+      ],
+      "effective_date": null
+    },
+    {
+      "id": "ag_taxigap_tariff_hoteles_10",
+      "group": "Hoteles",
+      "source_id": "ag_src_taxigap_hoteles",
+      "source_row": 10,
+      "destination_original": "Hotel Plaza De Horo",
+      "prices": [
+        {
+          "vehicle_original": "Sedan",
+          "capacity_original": null,
+          "amount": 470,
+          "amount_original": "$470",
+          "currency": null
+        },
+        {
+          "vehicle_original": "Panel /Vagoneta",
+          "capacity_original": "1 A6 PERSONAS",
+          "amount": 670,
+          "amount_original": "$670",
+          "currency": null
+        },
+        {
+          "vehicle_original": "camioneta",
+          "capacity_original": "6 A10 PERSONAS",
+          "amount": 970,
+          "amount_original": "$970",
+          "currency": null
+        },
+        {
+          "vehicle_original": "camioneta",
+          "capacity_original": "10 A14 PERSONAS",
+          "amount": 1470,
+          "amount_original": "$1,470",
+          "currency": null
+        }
+      ],
+      "effective_date": null
+    },
+    {
+      "id": "ag_taxigap_tariff_hoteles_11",
+      "group": "Hoteles",
+      "source_id": "ag_src_taxigap_hoteles",
+      "source_row": 11,
+      "destination_original": "Hotle Lucerna",
+      "prices": [
+        {
+          "vehicle_original": "Sedan",
+          "capacity_original": null,
+          "amount": 470,
+          "amount_original": "$470",
+          "currency": null
+        },
+        {
+          "vehicle_original": "Panel /Vagoneta",
+          "capacity_original": "1 A6 PERSONAS",
+          "amount": 670,
+          "amount_original": "$670",
+          "currency": null
+        },
+        {
+          "vehicle_original": "camioneta",
+          "capacity_original": "6 A10 PERSONAS",
+          "amount": 970,
+          "amount_original": "$970",
+          "currency": null
+        },
+        {
+          "vehicle_original": "camioneta",
+          "capacity_original": "10 A14 PERSONAS",
+          "amount": 1470,
+          "amount_original": "$1,470",
+          "currency": null
+        }
+      ],
+      "effective_date": null
+    },
+    {
+      "id": "ag_taxigap_tariff_hoteles_12",
+      "group": "Hoteles",
+      "source_id": "ag_src_taxigap_hoteles",
+      "source_row": 12,
+      "destination_original": "Hotel Fairfield",
+      "prices": [
+        {
+          "vehicle_original": "Sedan",
+          "capacity_original": null,
+          "amount": 470,
+          "amount_original": "$470",
+          "currency": null
+        },
+        {
+          "vehicle_original": "Panel /Vagoneta",
+          "capacity_original": "1 A6 PERSONAS",
+          "amount": 670,
+          "amount_original": "$670",
+          "currency": null
+        },
+        {
+          "vehicle_original": "camioneta",
+          "capacity_original": "6 A10 PERSONAS",
+          "amount": 970,
+          "amount_original": "$970",
+          "currency": null
+        },
+        {
+          "vehicle_original": "camioneta",
+          "capacity_original": "10 A14 PERSONAS",
+          "amount": 1470,
+          "amount_original": "$1,470",
+          "currency": null
+        }
+      ],
+      "effective_date": null
+    },
+    {
+      "id": "ag_taxigap_tariff_hoteles_13",
+      "group": "Hoteles",
+      "source_id": "ag_src_taxigap_hoteles",
+      "source_row": 13,
+      "destination_original": "Hotel Tijuana",
+      "prices": [
+        {
+          "vehicle_original": "Sedan",
+          "capacity_original": null,
+          "amount": 470,
+          "amount_original": "$470",
+          "currency": null
+        },
+        {
+          "vehicle_original": "Panel /Vagoneta",
+          "capacity_original": "1 A6 PERSONAS",
+          "amount": 670,
+          "amount_original": "$670",
+          "currency": null
+        },
+        {
+          "vehicle_original": "camioneta",
+          "capacity_original": "6 A10 PERSONAS",
+          "amount": 970,
+          "amount_original": "$970",
+          "currency": null
+        },
+        {
+          "vehicle_original": "camioneta",
+          "capacity_original": "10 A14 PERSONAS",
+          "amount": 1470,
+          "amount_original": "$1,470",
+          "currency": null
+        }
+      ],
+      "effective_date": null
+    },
+    {
+      "id": "ag_taxigap_tariff_hoteles_14",
+      "group": "Hoteles",
+      "source_id": "ag_src_taxigap_hoteles",
+      "source_row": 14,
+      "destination_original": "Hotel City Suites",
+      "prices": [
+        {
+          "vehicle_original": "Sedan",
+          "capacity_original": null,
+          "amount": 470,
+          "amount_original": "$470",
+          "currency": null
+        },
+        {
+          "vehicle_original": "Panel /Vagoneta",
+          "capacity_original": "1 A6 PERSONAS",
+          "amount": 670,
+          "amount_original": "$670",
+          "currency": null
+        },
+        {
+          "vehicle_original": "camioneta",
+          "capacity_original": "6 A10 PERSONAS",
+          "amount": 970,
+          "amount_original": "$970",
+          "currency": null
+        },
+        {
+          "vehicle_original": "camioneta",
+          "capacity_original": "10 A14 PERSONAS",
+          "amount": 1470,
+          "amount_original": "$1,470",
+          "currency": null
+        }
+      ],
+      "effective_date": null
+    },
+    {
+      "id": "ag_taxigap_tariff_hoteles_15",
+      "group": "Hoteles",
+      "source_id": "ag_src_taxigap_hoteles",
+      "source_row": 15,
+      "destination_original": "Hotel Ibis",
+      "prices": [
+        {
+          "vehicle_original": "Sedan",
+          "capacity_original": null,
+          "amount": 470,
+          "amount_original": "$470",
+          "currency": null
+        },
+        {
+          "vehicle_original": "Panel /Vagoneta",
+          "capacity_original": "1 A6 PERSONAS",
+          "amount": 670,
+          "amount_original": "$670",
+          "currency": null
+        },
+        {
+          "vehicle_original": "camioneta",
+          "capacity_original": "6 A10 PERSONAS",
+          "amount": 970,
+          "amount_original": "$970",
+          "currency": null
+        },
+        {
+          "vehicle_original": "camioneta",
+          "capacity_original": "10 A14 PERSONAS",
+          "amount": 1470,
+          "amount_original": "$1,470",
+          "currency": null
+        }
+      ],
+      "effective_date": null
+    },
+    {
+      "id": "ag_taxigap_tariff_hoteles_16",
+      "group": "Hoteles",
+      "source_id": "ag_src_taxigap_hoteles",
+      "source_row": 16,
+      "destination_original": "Hotel Avid",
+      "prices": [
+        {
+          "vehicle_original": "Sedan",
+          "capacity_original": null,
+          "amount": 570,
+          "amount_original": "$570",
+          "currency": null
+        },
+        {
+          "vehicle_original": "Panel /Vagoneta",
+          "capacity_original": "1 A6 PERSONAS",
+          "amount": 800,
+          "amount_original": "$800",
+          "currency": null
+        },
+        {
+          "vehicle_original": "camioneta",
+          "capacity_original": "6 A10 PERSONAS",
+          "amount": 1100,
+          "amount_original": "$1,100",
+          "currency": null
+        },
+        {
+          "vehicle_original": "camioneta",
+          "capacity_original": "10 A14 PERSONAS",
+          "amount": 1500,
+          "amount_original": "$1,500",
+          "currency": null
+        }
+      ],
+      "effective_date": null
+    },
+    {
+      "id": "ag_taxigap_tariff_hoteles_17",
+      "group": "Hoteles",
+      "source_id": "ag_src_taxigap_hoteles",
+      "source_row": 17,
+      "destination_original": "Hotel Holiday Inn",
+      "prices": [
+        {
+          "vehicle_original": "Sedan",
+          "capacity_original": null,
+          "amount": 570,
+          "amount_original": "$570",
+          "currency": null
+        },
+        {
+          "vehicle_original": "Panel /Vagoneta",
+          "capacity_original": "1 A6 PERSONAS",
+          "amount": 800,
+          "amount_original": "$800",
+          "currency": null
+        },
+        {
+          "vehicle_original": "camioneta",
+          "capacity_original": "6 A10 PERSONAS",
+          "amount": 1100,
+          "amount_original": "$1,100",
+          "currency": null
+        },
+        {
+          "vehicle_original": "camioneta",
+          "capacity_original": "10 A14 PERSONAS",
+          "amount": 1600,
+          "amount_original": "$1,600",
+          "currency": null
+        }
+      ],
+      "effective_date": null
+    },
+    {
+      "id": "ag_taxigap_tariff_hoteles_18",
+      "group": "Hoteles",
+      "source_id": "ag_src_taxigap_hoteles",
+      "source_row": 18,
+      "destination_original": "Hotel Palacio Azteca",
+      "prices": [
+        {
+          "vehicle_original": "Sedan",
+          "capacity_original": null,
+          "amount": 570,
+          "amount_original": "$570",
+          "currency": null
+        },
+        {
+          "vehicle_original": "Panel /Vagoneta",
+          "capacity_original": "1 A6 PERSONAS",
+          "amount": 800,
+          "amount_original": "$800",
+          "currency": null
+        },
+        {
+          "vehicle_original": "camioneta",
+          "capacity_original": "6 A10 PERSONAS",
+          "amount": 1200,
+          "amount_original": "$1,200",
+          "currency": null
+        },
+        {
+          "vehicle_original": "camioneta",
+          "capacity_original": "10 A14 PERSONAS",
+          "amount": 1600,
+          "amount_original": "$1,600",
+          "currency": null
+        }
+      ],
+      "effective_date": null
+    },
+    {
+      "id": "ag_taxigap_tariff_hoteles_19",
+      "group": "Hoteles",
+      "source_id": "ag_src_taxigap_hoteles",
+      "source_row": 19,
+      "destination_original": "Hotel Grand Hotel",
+      "prices": [
+        {
+          "vehicle_original": "Sedan",
+          "capacity_original": null,
+          "amount": 570,
+          "amount_original": "$570",
+          "currency": null
+        },
+        {
+          "vehicle_original": "Panel /Vagoneta",
+          "capacity_original": "1 A6 PERSONAS",
+          "amount": 800,
+          "amount_original": "$800",
+          "currency": null
+        },
+        {
+          "vehicle_original": "camioneta",
+          "capacity_original": "6 A10 PERSONAS",
+          "amount": 1200,
+          "amount_original": "$1,200",
+          "currency": null
+        },
+        {
+          "vehicle_original": "camioneta",
+          "capacity_original": "10 A14 PERSONAS",
+          "amount": 1600,
+          "amount_original": "$1,600",
+          "currency": null
+        }
+      ],
+      "effective_date": null
+    },
+    {
+      "id": "ag_taxigap_tariff_hoteles_20",
+      "group": "Hoteles",
+      "source_id": "ag_src_taxigap_hoteles",
+      "source_row": 20,
+      "destination_original": "Hotel Marriott",
+      "prices": [
+        {
+          "vehicle_original": "Sedan",
+          "capacity_original": null,
+          "amount": 570,
+          "amount_original": "$570",
+          "currency": null
+        },
+        {
+          "vehicle_original": "Panel /Vagoneta",
+          "capacity_original": "1 A6 PERSONAS",
+          "amount": 1000,
+          "amount_original": "$1,000",
+          "currency": null
+        },
+        {
+          "vehicle_original": "camioneta",
+          "capacity_original": "6 A10 PERSONAS",
+          "amount": 1500,
+          "amount_original": "$1,500",
+          "currency": null
+        },
+        {
+          "vehicle_original": "camioneta",
+          "capacity_original": "10 A14 PERSONAS",
+          "amount": 1900,
+          "amount_original": "$1,900",
+          "currency": null
+        }
+      ],
+      "effective_date": null
+    },
+    {
+      "id": "ag_taxigap_tariff_hoteles_21",
+      "group": "Hoteles",
+      "source_id": "ag_src_taxigap_hoteles",
+      "source_row": 21,
+      "destination_original": "Hotel Meza Inn",
+      "prices": [
+        {
+          "vehicle_original": "Sedan",
+          "capacity_original": null,
+          "amount": 570,
+          "amount_original": "$570",
+          "currency": null
+        },
+        {
+          "vehicle_original": "Panel /Vagoneta",
+          "capacity_original": "1 A6 PERSONAS",
+          "amount": 1000,
+          "amount_original": "$1,000",
+          "currency": null
+        },
+        {
+          "vehicle_original": "camioneta",
+          "capacity_original": "6 A10 PERSONAS",
+          "amount": 1500,
+          "amount_original": "$1,500",
+          "currency": null
+        },
+        {
+          "vehicle_original": "camioneta",
+          "capacity_original": "10 A14 PERSONAS",
+          "amount": 1900,
+          "amount_original": "$1,900",
+          "currency": null
+        }
+      ],
+      "effective_date": null
+    },
+    {
+      "id": "ag_taxigap_tariff_hoteles_22",
+      "group": "Hoteles",
+      "source_id": "ag_src_taxigap_hoteles",
+      "source_row": 22,
+      "destination_original": "Hotel Ht Ole",
+      "prices": [
+        {
+          "vehicle_original": "Sedan",
+          "capacity_original": null,
+          "amount": 570,
+          "amount_original": "$570",
+          "currency": null
+        },
+        {
+          "vehicle_original": "Panel /Vagoneta",
+          "capacity_original": "1 A6 PERSONAS",
+          "amount": 1000,
+          "amount_original": "$1,000",
+          "currency": null
+        },
+        {
+          "vehicle_original": "camioneta",
+          "capacity_original": "6 A10 PERSONAS",
+          "amount": 1500,
+          "amount_original": "$1,500",
+          "currency": null
+        },
+        {
+          "vehicle_original": "camioneta",
+          "capacity_original": "10 A14 PERSONAS",
+          "amount": 1900,
+          "amount_original": "$1,900",
+          "currency": null
+        }
+      ],
+      "effective_date": null
+    },
+    {
+      "id": "ag_taxigap_tariff_hoteles_23",
+      "group": "Hoteles",
+      "source_id": "ag_src_taxigap_hoteles",
+      "source_row": 23,
+      "destination_original": "Hotel Golf",
+      "prices": [
+        {
+          "vehicle_original": "Sedan",
+          "capacity_original": null,
+          "amount": 570,
+          "amount_original": "$570",
+          "currency": null
+        },
+        {
+          "vehicle_original": "Panel /Vagoneta",
+          "capacity_original": "1 A6 PERSONAS",
+          "amount": 1000,
+          "amount_original": "$1,000",
+          "currency": null
+        },
+        {
+          "vehicle_original": "camioneta",
+          "capacity_original": "6 A10 PERSONAS",
+          "amount": 1500,
+          "amount_original": "$1,500",
+          "currency": null
+        },
+        {
+          "vehicle_original": "camioneta",
+          "capacity_original": "10 A14 PERSONAS",
+          "amount": 1900,
+          "amount_original": "$1,900",
+          "currency": null
+        }
+      ],
+      "effective_date": null
+    },
+    {
+      "id": "ag_taxigap_tariff_hoteles_24",
+      "group": "Hoteles",
+      "source_id": "ag_src_taxigap_hoteles",
+      "source_row": 24,
+      "destination_original": "Hotle Real Inn Blv Ag",
+      "prices": [
+        {
+          "vehicle_original": "Sedan",
+          "capacity_original": null,
+          "amount": 570,
+          "amount_original": "$570",
+          "currency": null
+        },
+        {
+          "vehicle_original": "Panel /Vagoneta",
+          "capacity_original": "1 A6 PERSONAS",
+          "amount": 1000,
+          "amount_original": "$1,000",
+          "currency": null
+        },
+        {
+          "vehicle_original": "camioneta",
+          "capacity_original": "6 A10 PERSONAS",
+          "amount": 1500,
+          "amount_original": "$1,500",
+          "currency": null
+        },
+        {
+          "vehicle_original": "camioneta",
+          "capacity_original": "10 A14 PERSONAS",
+          "amount": 1900,
+          "amount_original": "$1,900",
+          "currency": null
+        }
+      ],
+      "effective_date": null
+    },
+    {
+      "id": "ag_taxigap_tariff_foraneos_1",
+      "group": "Foraneos",
+      "source_id": "ag_src_taxigap_foraneos",
+      "source_row": 1,
+      "destination_original": "Tecate",
+      "prices": [
+        {
+          "vehicle_original": "Sedan",
+          "capacity_original": null,
+          "amount": 1000,
+          "amount_original": "$1,000",
+          "currency": null
+        },
+        {
+          "vehicle_original": "Panel /Vagoneta",
+          "capacity_original": "1 A6 PERSONAS",
+          "amount": 1800,
+          "amount_original": "$1,800",
+          "currency": null
+        }
+      ],
+      "effective_date": null
+    },
+    {
+      "id": "ag_taxigap_tariff_foraneos_2",
+      "group": "Foraneos",
+      "source_id": "ag_src_taxigap_foraneos",
+      "source_row": 2,
+      "destination_original": "El Descanso",
+      "prices": [
+        {
+          "vehicle_original": "Sedan",
+          "capacity_original": null,
+          "amount": 1200,
+          "amount_original": "$1,200",
+          "currency": null
+        },
+        {
+          "vehicle_original": "Panel /Vagoneta",
+          "capacity_original": "1 A6 PERSONAS",
+          "amount": 2100,
+          "amount_original": "$2,100",
+          "currency": null
+        }
+      ],
+      "effective_date": null
+    },
+    {
+      "id": "ag_taxigap_tariff_foraneos_3",
+      "group": "Foraneos",
+      "source_id": "ag_src_taxigap_foraneos",
+      "source_row": 3,
+      "destination_original": "El Hongo",
+      "prices": [
+        {
+          "vehicle_original": "Sedan",
+          "capacity_original": null,
+          "amount": 1900,
+          "amount_original": "$1,900",
+          "currency": null
+        },
+        {
+          "vehicle_original": "Panel /Vagoneta",
+          "capacity_original": "1 A6 PERSONAS",
+          "amount": 3700,
+          "amount_original": "$3,700",
+          "currency": null
+        }
+      ],
+      "effective_date": null
+    },
+    {
+      "id": "ag_taxigap_tariff_foraneos_4",
+      "group": "Foraneos",
+      "source_id": "ag_src_taxigap_foraneos",
+      "source_row": 4,
+      "destination_original": "Tertarazo",
+      "prices": [
+        {
+          "vehicle_original": "Sedan",
+          "capacity_original": null,
+          "amount": 2200,
+          "amount_original": "$2,200",
+          "currency": null
+        },
+        {
+          "vehicle_original": "Panel /Vagoneta",
+          "capacity_original": "1 A6 PERSONAS",
+          "amount": 4200,
+          "amount_original": "$4,200",
+          "currency": null
+        }
+      ],
+      "effective_date": null
+    },
+    {
+      "id": "ag_taxigap_tariff_foraneos_5",
+      "group": "Foraneos",
+      "source_id": "ag_src_taxigap_foraneos",
+      "source_row": 5,
+      "destination_original": "Ejido Carmen Sedan",
+      "prices": [
+        {
+          "vehicle_original": "Sedan",
+          "capacity_original": null,
+          "amount": 2300,
+          "amount_original": "$2,300",
+          "currency": null
+        },
+        {
+          "vehicle_original": "Panel /Vagoneta",
+          "capacity_original": "1 A6 PERSONAS",
+          "amount": 4500,
+          "amount_original": "$4,500",
+          "currency": null
+        }
+      ],
+      "effective_date": null
+    },
+    {
+      "id": "ag_taxigap_tariff_foraneos_6",
+      "group": "Foraneos",
+      "source_id": "ag_src_taxigap_foraneos",
+      "source_row": 6,
+      "destination_original": "La Rumorosa",
+      "prices": [
+        {
+          "vehicle_original": "Sedan",
+          "capacity_original": null,
+          "amount": 2700,
+          "amount_original": "$2,700",
+          "currency": null
+        },
+        {
+          "vehicle_original": "Panel /Vagoneta",
+          "capacity_original": "1 A6 PERSONAS",
+          "amount": 5200,
+          "amount_original": "$5,200",
+          "currency": null
+        }
+      ],
+      "effective_date": null
+    },
+    {
+      "id": "ag_taxigap_tariff_foraneos_7",
+      "group": "Foraneos",
+      "source_id": "ag_src_taxigap_foraneos",
+      "source_row": 7,
+      "destination_original": "Mexicali",
+      "prices": [
+        {
+          "vehicle_original": "Sedan",
+          "capacity_original": null,
+          "amount": 3700,
+          "amount_original": "$3,700",
+          "currency": null
+        },
+        {
+          "vehicle_original": "Panel /Vagoneta",
+          "capacity_original": "1 A6 PERSONAS",
+          "amount": 7200,
+          "amount_original": "$7,200",
+          "currency": null
+        }
+      ],
+      "effective_date": null
+    },
+    {
+      "id": "ag_taxigap_tariff_foraneos_8",
+      "group": "Foraneos",
+      "source_id": "ag_src_taxigap_foraneos",
+      "source_row": 8,
+      "destination_original": "San Luis Rio Colorado",
+      "prices": [
+        {
+          "vehicle_original": "Sedan",
+          "capacity_original": null,
+          "amount": 4700,
+          "amount_original": "$4,700",
+          "currency": null
+        },
+        {
+          "vehicle_original": "Panel /Vagoneta",
+          "capacity_original": "1 A6 PERSONAS",
+          "amount": 9200,
+          "amount_original": "$9,200",
+          "currency": null
+        }
+      ],
+      "effective_date": null
+    },
+    {
+      "id": "ag_taxigap_tariff_foraneos_9",
+      "group": "Foraneos",
+      "source_id": "ag_src_taxigap_foraneos",
+      "source_row": 9,
+      "destination_original": "Puerto Nuevo",
+      "prices": [
+        {
+          "vehicle_original": "Sedan",
+          "capacity_original": null,
+          "amount": 1100,
+          "amount_original": "$1,100",
+          "currency": null
+        },
+        {
+          "vehicle_original": "Panel /Vagoneta",
+          "capacity_original": "1 A6 PERSONAS",
+          "amount": 2000,
+          "amount_original": "$2,000",
+          "currency": null
+        }
+      ],
+      "effective_date": null
+    },
+    {
+      "id": "ag_taxigap_tariff_foraneos_10",
+      "group": "Foraneos",
+      "source_id": "ag_src_taxigap_foraneos",
+      "source_row": 10,
+      "destination_original": "Primo Tapia",
+      "prices": [
+        {
+          "vehicle_original": "Sedan",
+          "capacity_original": null,
+          "amount": 1200,
+          "amount_original": "$1,200",
+          "currency": null
+        },
+        {
+          "vehicle_original": "Panel /Vagoneta",
+          "capacity_original": "1 A6 PERSONAS",
+          "amount": 2200,
+          "amount_original": "$2,200",
+          "currency": null
+        }
+      ],
+      "effective_date": null
+    },
+    {
+      "id": "ag_taxigap_tariff_foraneos_11",
+      "group": "Foraneos",
+      "source_id": "ag_src_taxigap_foraneos",
+      "source_row": 11,
+      "destination_original": "La Mision",
+      "prices": [
+        {
+          "vehicle_original": "Sedan",
+          "capacity_original": null,
+          "amount": 1400,
+          "amount_original": "$1,400",
+          "currency": null
+        },
+        {
+          "vehicle_original": "Panel /Vagoneta",
+          "capacity_original": "1 A6 PERSONAS",
+          "amount": 2600,
+          "amount_original": "$2,600",
+          "currency": null
+        }
+      ],
+      "effective_date": null
+    },
+    {
+      "id": "ag_taxigap_tariff_foraneos_12",
+      "group": "Foraneos",
+      "source_id": "ag_src_taxigap_foraneos",
+      "source_row": 12,
+      "destination_original": "Ensenada",
+      "prices": [
+        {
+          "vehicle_original": "Sedan",
+          "capacity_original": null,
+          "amount": 1700,
+          "amount_original": "$1,700",
+          "currency": null
+        },
+        {
+          "vehicle_original": "Panel /Vagoneta",
+          "capacity_original": "1 A6 PERSONAS",
+          "amount": 3200,
+          "amount_original": "$3,200",
+          "currency": null
+        }
+      ],
+      "effective_date": null
+    },
+    {
+      "id": "ag_taxigap_tariff_foraneos_13",
+      "group": "Foraneos",
+      "source_id": "ag_src_taxigap_foraneos",
+      "source_row": 13,
+      "destination_original": "Cipres",
+      "prices": [
+        {
+          "vehicle_original": "Sedan",
+          "capacity_original": null,
+          "amount": 2000,
+          "amount_original": "$2,000",
+          "currency": null
+        },
+        {
+          "vehicle_original": "Panel /Vagoneta",
+          "capacity_original": "1 A6 PERSONAS",
+          "amount": 3800,
+          "amount_original": "$3,800",
+          "currency": null
+        }
+      ],
+      "effective_date": null
+    },
+    {
+      "id": "ag_taxigap_tariff_foraneos_14",
+      "group": "Foraneos",
+      "source_id": "ag_src_taxigap_foraneos",
+      "source_row": 14,
+      "destination_original": "Valle De Guadalupe",
+      "prices": [
+        {
+          "vehicle_original": "Sedan",
+          "capacity_original": null,
+          "amount": 2000,
+          "amount_original": "$2,000",
+          "currency": null
+        },
+        {
+          "vehicle_original": "Panel /Vagoneta",
+          "capacity_original": "1 A6 PERSONAS",
+          "amount": 3800,
+          "amount_original": "$3,800",
+          "currency": null
+        }
+      ],
+      "effective_date": null
+    },
+    {
+      "id": "ag_taxigap_tariff_foraneos_15",
+      "group": "Foraneos",
+      "source_id": "ag_src_taxigap_foraneos",
+      "source_row": 15,
+      "destination_original": "Maneadero",
+      "prices": [
+        {
+          "vehicle_original": "Sedan",
+          "capacity_original": null,
+          "amount": 2400,
+          "amount_original": "$2,400",
+          "currency": null
+        },
+        {
+          "vehicle_original": "Panel /Vagoneta",
+          "capacity_original": "1 A6 PERSONAS",
+          "amount": 4600,
+          "amount_original": "$4,600",
+          "currency": null
+        }
+      ],
+      "effective_date": null
+    }
+  ]
+}

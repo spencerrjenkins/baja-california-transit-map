@@ -76,7 +76,7 @@ def uncertain(row):
     # A published current-route catalog is useful evidence even when operation
     # has not been independently observed. Keep that uncertainty in its popup;
     # do not hide the entire contemporary local network as historical material.
-    return status=="unresolved" or any(x in status for x in ["histor", "inactive", "suspend", "proposed", "reactivation", "existence_unresolved"])
+    return status in ["unresolved","direct_service_disputed_unresolved"] or any(x in status for x in ["histor", "inactive", "suspend", "proposed", "reactivation", "existence_unresolved"])
 
 
 def home(route):
@@ -155,15 +155,20 @@ class Build:
     def route_popup(self,r,p=None):
         op=self.operators.get(r.get("operator_id"),{})
         patterns=[p] if p else self.patterns.get(r["id"],[])
+        shown_schedules=[]
         cutoff=self.d.get("metadata",{}).get("cutoff","unknown")
         parts=[f"<h2>{esc(r['name'])}</h2><p><b>Research cutoff: {esc(cutoff)}. Public-source publication; operation was not observed.</b></p>","<table border='1' cellpadding='4'>"]
-        for label,value in [("Operator / operador",op.get("name")),("Status / estado",r.get("service_status")),("Where / recorrido",str(r.get("origin") or "Unknown origin")+" → "+str(r.get("destination") or "Unknown destination")),("Municipalities",r.get("municipalities")),("External jurisdictions",r.get("external_jurisdictions")),("Who may use it / acceso",r.get("eligibility")),("Boarding / abordaje",r.get("boarding_instructions",r.get("boarding"))),("Wheelchair boarding",r.get("wheelchair_accessibility",r.get("accessibility"))), ("Source notes",r.get("notes"))]:
+        for label,value in [("Operator / operador",op.get("name")),("Status / estado",str(r.get("service_status") or "unknown").replace('_',' ')),("Where / recorrido",str(r.get("origin") or "Unknown origin")+" → "+str(r.get("destination") or "Unknown destination")),("Municipalities",r.get("municipalities")),("External jurisdictions",r.get("external_jurisdictions")),("Who may use it / acceso",r.get("eligibility")),("Boarding / abordaje",r.get("boarding_instructions",r.get("boarding"))),("Wheelchair boarding",r.get("wheelchair_accessibility",r.get("accessibility"))), ("Source notes",r.get("notes"))]:
             parts.append(f"<tr><th align='left'>{label}</th><td>{esc(value)}</td></tr>")
         parts.append("</table>")
+        if r.get('contracted_provider_reference'):
+            parts.append('<p><b>Contracted provider reference:</b> '+esc(r['contracted_provider_reference'])+'. A procurement award does not independently establish current individual vehicle operation or every school service date.</p>')
+        if r.get('schedule_source_conflict_note'):
+            parts.append('<p><b>Published schedule conflict:</b> '+esc(r['schedule_source_conflict_note'])+'</p>')
         if r.get("authority_operator_id"):
             parts.append("<p><b>Authority / marketed program:</b> "+esc(self.operators.get(r["authority_operator_id"],{}).get("name"))+". The operating organization above comes from the separately cited GIS roster.</p>")
         for pat in patterns:
-            parts.append(f"<h3>{esc(pat.get('direction'))} · {esc(pat.get('headsign'))}</h3><p>Pattern status: <b>{esc(pat.get('service_status',r.get('service_status')))}</b>. Geometry: <b>{esc(pat.get('geometry_class'))}</b>. {esc(pat.get('notes'))}</p>")
+            parts.append(f"<h3>{esc(pat.get('direction'))} · {esc(pat.get('headsign'))}</h3><p>Pattern status: <b>{esc(str(pat.get('service_status',r.get('service_status')) or 'unknown').replace('_',' '))}</b>. Geometry: <b>{esc(str(pat.get('geometry_class') or 'unknown').replace('_',' '))}</b>. Confidence/reason: {esc(pat.get('geometry_confidence',pat.get('geometry_reason')))}. {esc(pat.get('notes'))}</p>")
             ps=sorted(self.stoppatterns.get(pat["id"],[]),key=lambda s:(s.get("stop_sequence") is None,int(s.get("stop_sequence") or 0)))
             names=[self.stops.get(s.get("stop_id"),{}).get("name","Unknown boarding point") for s in ps]
             ordered=bool(ps) and all(s.get("stop_sequence") is not None for s in ps)
@@ -173,14 +178,27 @@ class Build:
             sch=[s for s in sch if s not in historical]
             parts.append("<p><b>When and how often / horarios y frecuencia:</b></p>")
             if sch:
-                parts.append("<table border='1' cellpadding='3'><tr><th>Evidence</th><th>Date/calendar</th><th>Departure/window</th><th>Arrival</th><th>Headway</th><th>Clock/condition</th></tr>")
+                parts.append("<table border='1' cellpadding='3'><tr><th>Date/calendar</th><th>Departure/window</th><th>Arrival</th><th>Headway</th></tr>")
+                condition_notes=[]
                 for s in sch[:12]:
+                    shown_schedules.append(s)
                     dep=s.get("departure_time") or s.get("first_departure") or s.get("start_time") or s.get("published_text") or s.get("schedule_original")
                     end=s.get("end_time") or s.get("last_departure")
                     if end:dep=readable(dep)+"–"+str(end)
                     head=[s.get("headway_min_minutes"),s.get("headway_max_minutes")]
-                    parts.append("<tr>"+"".join(f"<td>{esc(v)}</td>" for v in [s.get("evidence_type"),s.get("service_date") or self.calendar_text(s.get("calendar_id")) or s.get("day_type"),dep,s.get("arrival_time"),(str(head[0])+"–"+str(head[1])+" min") if any(v is not None for v in head) else None,readable(s.get("timezone"))+"; "+readable(s.get("notes"))])+"</tr>")
+                    arrival=s.get('arrival_time')
+                    if arrival and s.get('arrival_date'):arrival=s['arrival_date']+' '+arrival
+                    elif arrival and s.get('arrival_day_offset') is not None:arrival=arrival+' (day +'+str(s['arrival_day_offset'])+')'
+                    segment=''
+                    if s.get('origin_stop_id') or s.get('destination_stop_id'):
+                        segment='Marketed segment: '+self.stops.get(s.get('origin_stop_id'),{}).get('name','Unknown boarding point')+' → '+self.stops.get(s.get('destination_stop_id'),{}).get('name','Unknown destination point')+'. '
+                    clock='Departure clock zone: '+readable(s.get('timezone'))+'; arrival clock zone: '+readable(s.get('arrival_timezone'))+'. '
+                    note=readable(s.get('notes'))
+                    if note not in condition_notes:condition_notes.append(note)
+                    parts.append("<tr>"+"".join(f"<td>{esc(v)}</td>" for v in [s.get("service_date") or self.calendar_text(s.get("calendar_id")) or s.get("day_type"),dep,arrival,(str(head[0])+"–"+str(head[1])+" min") if any(v is not None for v in head) else None])+"</tr>")
+                    parts.append("<tr><td colspan='4'>"+esc(s.get('evidence_type'))+' · '+esc(segment+clock)+f" Condition {condition_notes.index(note)+1}."+"</td></tr>")
                 parts.append("</table>")
+                for number,note in enumerate(condition_notes,1):parts.append(f'<p><b>Condition {number}:</b> '+esc(note)+'</p>')
                 if len(sch)>12:parts.append(f"<p>{len(sch)} source trip/schedule rows; first12 shown. Full exact calendars and departures in companion CSV tables; these are not all valid on every day.</p>")
             else:parts.append("<p>Unknown. No clock departures or frequency invented.</p>")
             if historical:parts.append(f"<p>{len(historical)} historical timetable rows are preserved in the companion tables and are not current-travel advice.</p>")
@@ -204,19 +222,33 @@ class Build:
         fares=[f for f in self.fares.get(r["id"],[]) if not p or not f.get("pattern_id") or f["pattern_id"]==p["id"]]
         if fares:
             snippets=[]
-            for f in fares[:8]:snippets.append(f"{readable(f.get('amount',f.get('min_amount')))} {f.get('currency','currency unknown')} · {f.get('category',f.get('name','fare'))} · {f.get('evidence_type','unknown')} · date: {readable(f.get('service_date',f.get('effective_date')))} · booking: {readable(f.get('booking_status'))} · {f.get('payment_methods',f.get('payment_method','payment unknown'))}" )
-            parts.append("<p><b>Cost / tarifa:</b> "+html.escape("; ".join(snippets))+". "+html.escape(r.get("fare_notes") or "Exact applicability, dates and conditions are in fares.csv; an undated catalog fare is not a current quotation.")+"</p>")
+            def fare_key(row):return tuple(row.get(k) for k in ['journey_id','origin_stop_id','destination_stop_id','service_date'])
+            exact_schedules={fare_key(s):s for s in shown_schedules if all(fare_key(s))}
+            prioritized=sorted(fares,key=lambda f:fare_key(f) not in exact_schedules)
+            for f in prioritized[:8]:
+                match=exact_schedules.get(fare_key(f))
+                label='Exact displayed journey/segment quote' if match else 'Other segment/date quote' if f.get('origin_stop_id') or f.get('destination_stop_id') else 'Published fare fact'
+                clock=' · departure: '+readable(match.get('departure_time')) if match else ''
+                currency=f.get('currency') or ((f.get('currency_symbol_original')+' ') if f.get('currency_symbol_original') else '')+'[currency not stated]'
+                destinations=values(f.get('destination_labels_original'))
+                scope=' · Source destination labels: '+', '.join(destinations[:12])+(f'; {len(destinations)-12} more in fares.csv' if len(destinations)>12 else '') if destinations else ''
+                if f.get('unit'):scope+=' · Billing unit: '+str(f['unit'])
+                snippets.append('<li>'+html.escape(f"{label}: {readable(f.get('amount',f.get('min_amount')))} {currency} · {f.get('category',f.get('name','fare'))} · {f.get('evidence_type','unknown')} · date: {readable(f.get('service_date',f.get('effective_date')))}{clock} · booking: {readable(f.get('booking_status'))} · {f.get('payment_methods',f.get('payment_method','payment unknown'))}{scope}")+'</li>')
+            parts.append("<p><b>Cost / tarifa:</b></p><ul>"+''.join(snippets)+"</ul><p>"+html.escape(r.get("fare_notes") or "Exact applicability, dates and conditions are in fares.csv; an undated catalog fare is not a current quotation.")+"</p>")
+            if len(fares)>8:parts.append(f'<p>Showing8 of {len(fares)} fare records; exact displayed journey/segment matches are prioritized. Other segments are not the full-route price. See fares.csv for every retained quote.</p>')
         else:parts.append("<p><b>Cost / tarifa:</b> Unknown; not zero. "+esc(r.get("fare_notes"))+"</p>")
         parts.append("<p><b>Certainty / certeza:</b> Identity, geometry, dates, clocks, fares, eligibility and accessibility have separate evidence. A published line does not prove that a vehicle operated. Verify volatile details with the linked operator.</p>")
         parts.append(self.citations(r.get("source_ids")))
-        return "".join(parts)
+        css="<style>.bc-popup{font:13px Arial,sans-serif;width:620px;max-width:100%;box-sizing:border-box;overflow-wrap:anywhere;word-wrap:break-word}.bc-popup table{width:100%;table-layout:fixed;border-collapse:collapse}.bc-popup td,.bc-popup th{vertical-align:top;overflow-wrap:anywhere;word-wrap:break-word;padding:4px}.bc-popup th{text-align:left}.bc-popup ul{padding-left:20px}</style>"
+        return css+"<div class='bc-popup'>"+"".join(parts)+"</div>"
 
     def calendar_text(self,id):
         cal=self.calendars.get(id)
         if not cal:return None
         days=[day[:3].title() for day in ["monday","tuesday","wednesday","thursday","friday","saturday","sunday"] if cal.get(day) in [True,1,"1"]]
         description=f"{cal.get('name',cal.get('service_name',id))}; {readable(cal.get('start_date'))}–{readable(cal.get('end_date'))}; "+(", ".join(days) if days else "weekday applicability unknown / single-date calendar")
-        ex=[e for e in self.exceptions.get(id,[]) if "2026-11-01"<=str(e.get("date",""))<="2026-11-28"]
+        meta=self.d.get('metadata',{});start=meta.get('window_start','0000-00-00');end=max(meta.get('window_end','9999-99-99'),meta.get('continuation_target_window_end',''))
+        ex=[e for e in self.exceptions.get(id,[]) if start<=str(e.get("date",""))<=end]
         if ex:description+="; exceptions: "+", ".join(str(e["date"])+(" added" if str(e.get("exception_type"))=="1" else " removed" if str(e.get("exception_type"))=="2" else " (see table)") for e in ex)
         return description
 
@@ -261,10 +293,12 @@ class Build:
                 observations=[o for o in self.d["source_coverage_observations"] if o.get("municipality")==municipality and category(o.get("mode",""))==mode]
                 checked=list(dict.fromkeys([s for o in observations for s in values(o.get("inventory_source_ids",o.get("source_ids")))]+[s for r in records for s in r["source_ids"]]))
                 operators=sorted({r["operator_id"] for r in records if r.get("operator_id")})
+                facilities=[s for s in self.d['stops'] if municipality in values(s.get('municipalities',s.get('municipality'))) and s.get('canonical_layer')==10] if mode=='on_demand' else []
                 groups=operators or [None]
+                if facilities and None not in groups:groups.append(None)
                 for operator in groups:
                     rows=[r for r in records if r["operator_id"]==operator] if operator else []
-                    coverage.append(dict(id=municipality+"_"+mode+"_"+str(operator),municipality=municipality,mode=mode,operator_id=operator,checked_at="2026-11-01",status="found_with_currentness_gaps" if rows else "unresolved",known_inventory_records=len(rows),with_lines=sum(r["geographic_pattern_count"]>0 for r in rows),with_located_stops=sum(r["located_linked_stops"]>0 for r in rows),with_published_departures=sum(r["with_published_departure"] for r in rows),with_frequencies=sum(r["with_frequency"] for r in rows),with_durations=sum(r["with_duration"] for r in rows),with_fares=sum(r["fare_record_count"]>0 for r in rows),with_accessibility=sum(r["accessibility_known"] for r in rows),unlocated_records=sum(r["map_status"]=="unlocated_inventory" for r in rows),inventory_source_ids=checked,denominator_known=False,denominator=None,coverage_percentage=None,remaining_work="No exhaustive current denominator. Obtain current operator/IMOS roster and complete location, calendar, fare, travel-time and access fields." if rows else "No qualifying roster resolved. Complete municipality-specific modal search and operating verification; unresolved is not no service."))
+                    coverage.append(dict(id=municipality+"_"+mode+"_"+str(operator),municipality=municipality,mode=mode,operator_id=operator,checked_at=self.d.get('metadata',{}).get('cutoff'),status="found_with_currentness_gaps" if rows else "source_facility_points_only_operator_and_currentness_unverified" if facilities else "unresolved",known_inventory_records=len(rows),point_inventory_count=len(facilities) if operator is None else 0,with_lines=sum(r["geographic_pattern_count"]>0 for r in rows),with_located_stops=sum(r["located_linked_stops"]>0 for r in rows),with_published_departures=sum(r["with_published_departure"] for r in rows),with_frequencies=sum(r["with_frequency"] for r in rows),with_durations=sum(r["with_duration"] for r in rows),with_fares=sum(r["fare_record_count"]>0 for r in rows),with_accessibility=sum(r["accessibility_known"] for r in rows),unlocated_records=sum(r["map_status"]=="unlocated_inventory" for r in rows),inventory_source_ids=checked,denominator_known=False,denominator=None,coverage_percentage=None,remaining_work="No exhaustive current denominator. Obtain current operator/IMOS roster and complete location, calendar, fare, travel-time and access fields." if rows else "Source facility points do not establish current services, operators, zones or every real rank." if facilities else "No qualifying roster resolved. Complete municipality-specific modal search and operating verification; unresolved is not no service."))
         self.coverage=coverage
         csvwrite(self.out/"audits/service_inventory.csv",self.service_inventory)
         csvwrite(self.out/"audits/municipality_mode_coverage.csv",coverage)
@@ -297,7 +331,7 @@ class Build:
         for i,name in enumerate(LAYERS):
             folder=el(doc,"Folder",id="layer_"+str(i));el(folder,"name",name);el(folder,"visibility",1 if i in [0,1,2,3,4,5,11,12] else 0);el(folder,"open",1 if i==0 else 0);folders[i]=folder
         intro=el(folders[0],"Placemark",id="read_me");el(intro,"name","READ FIRST · evidence, dates and missing services")
-        desc="<h2>Baja California passenger transport inventory</h2><p><b>Research updated November 2, 2026; original audit window November 1–28, 2026; seasonal horizon November 1, 2027. NOT exhaustive.</b></p><p>Published source geometry/timetables are not field observation. Expand numbered layers; dense stops, eligibility, air and uncertain layers start off. Air lines are connection diagrams, not flight paths. Select unlocated route entries in the outline to read their known facts.</p><p>Unknown ≠ zero ≠ no service. No fabricated road lines, return routes, departures, fares or accessibility. Full tables and gaps accompany this map.</p><p>Source-vector: published linework; digitized/text-reconstructed: interpretation with provenance; schematic: connection only; unknown: no line. Each route popup reports boarding, timing, fare, eligibility, geometry and evidence gaps.</p><p>Reference boundaries: Fuente:INEGI,MarcoGeoestadístico,diciembre2025,EPSG6365→WGS84 transformed by this project. Statistical, not definitive legal boundaries.</p><p>Core map is offline; source links and background imagery require internet. Source-specific rights retained; seeATTRIBUTION_AND_RIGHTS.md.</p>"
+        desc="<h2>Baja California passenger transport inventory</h2><p><b>Research updated "+esc(self.d.get('metadata',{}).get('cutoff'))+"; original audit window November 1–28, 2026 retained. Continuation target November 3–30 is not fully sampled. Seasonal research horizon November 1, 2027. NOT exhaustive.</b></p><p>Published source geometry/timetables are not field observation. Expand numbered layers; dense stops, eligibility, air and uncertain layers start off. Air lines are connection diagrams, not flight paths. Select unlocated route entries in the outline to read their known facts.</p><p>Unknown ≠ zero ≠ no service. No fabricated road lines, return routes, departures, fares or accessibility. Full tables and gaps accompany this map.</p><p>Source-vector: published linework; digitized/text-reconstructed: interpretation with provenance; schematic: connection only; unknown: no line. Each route popup reports boarding, timing, fare, eligibility, geometry and evidence gaps.</p><p>Reference boundaries: Fuente: INEGI, Marco Geoestadístico, diciembre 2025, EPSG6365→WGS84 transformed by this project. Statistical, not definitive legal boundaries.</p><p>Core map is offline; source links and background imagery require internet. Source-specific rights retained; see ATTRIBUTION_AND_RIGHTS.md.</p>"
         el(intro,"description").text=ET.CDATA(desc)
         legend=el(folders[0],"Placemark",id="legend");el(legend,"name","Legend · colors and data coverage")
         el(legend,"description").text=ET.CDATA("<h3>Mode colors</h3>"+"".join(f'<p><span style="color:#{c}">●</span> {m}</p>' for m,c in COLORS.items())+"<pre>"+html.escape(json.dumps(self.counts,ensure_ascii=False,indent=2))+"</pre>")
@@ -323,13 +357,15 @@ class Build:
                 el(pm,"description").text=ET.CDATA(self.route_popup(r,p));el(pm,"styleUrl","#style_"+("uncertain" if p.get("quality_flag") or uncertain(p) else style));extdata(pm,dict(p,pattern_id=p["id"]));write_geometry(pm,p.get("geometry"))
         stopfolder=el(folders[11],"Folder",id="all_stops");el(stopfolder,"name","All located source stops and reference points (dense; toggle on)");el(stopfolder,"visibility",0)
         majorfolder=el(folders[11],"Folder",id="major_terminals");el(majorfolder,"name","Major terminals and interchanges");el(majorfolder,"visibility",1)
+        taxifolder=el(folders[10],"Folder",id='taxi_rank_base_references');el(taxifolder,'name','Mapped taxi ranks/shared-route bases · currentness unverified');el(taxifolder,'visibility',0)
+        conflictingfacilities=el(folders[13],'Folder',id='source_facility_conflicts');el(conflictingfacilities,'name','Facility classification conflicts · source points retained');el(conflictingfacilities,'visibility',0)
         stoproutes=defaultdict(set)
         p_route={p["id"]:p["route_id"] for p in self.d["route_patterns"]}
         for ps in self.d["pattern_stops"]:stoproutes[ps["stop_id"]].add(p_route[ps["pattern_id"]])
         for s in self.d["stops"]:
             if s.get("lon") is None or s.get("lat") is None:continue
             stoptype=str(s.get("stop_type",s.get("location_type",""))).lower()
-            major=stoptype in ["terminal","bus_terminal","bus_station","coach_terminal","interchange"] or any(term in s["name"].lower() for term in ["transit center","central camionera","central de autobuses","san ysidro station","otay mesa tc"])
+            major=stoptype in ["terminal","bus_terminal","bus_station","coach_terminal","interchange","intercity_terminal_reference","interstate_coach_terminal","coach_airport_terminal"] or any(term in s["name"].lower() for term in ["transit center","central camionera","central de autobuses","san ysidro station","otay mesa tc"])
             display_name=s["name"]
             if major and s["id"].startswith("mg_stop_") and len(display_name)>48:
                 # Full legal operator name remains in the popup/ExtendedData;
@@ -337,8 +373,13 @@ class Build:
                 # registration name covering several city blocks of imagery.
                 display_name="Terminal · "+(s.get("address") or display_name.title())
             if major and len(display_name)>55:display_name=display_name[:52]+"…"
-            pm=el(majorfolder if major else stopfolder,"Placemark",id="stop_"+s["id"]);el(pm,"name",display_name);el(pm,"visibility",1 if major else 0)
+            customhome=s.get('canonical_layer')
+            parent=taxifolder if customhome==10 else conflictingfacilities if customhome==13 else majorfolder if major else stopfolder
+            pm=el(parent,"Placemark",id="stop_"+s["id"]);el(pm,"name",display_name);el(pm,"visibility",1 if major and customhome not in [10,13] else 0)
             desc="<h3>"+esc(s["name"])+"</h3><p>Location precision: "+esc(s.get("location_precision"))+". This may be a reference point or approximate address, not an entrance.</p><p>Boarding: "+esc(s.get("boarding_instructions",s.get("notes")))+"</p><p>Wheelchair boarding: "+esc(s.get("wheelchair_boarding",s.get("wheelchair_accessibility")))+"</p><p>Associated source route records: "+html.escape("; ".join(self.routes[r]["name"] for r in sorted(stoproutes[s["id"]])))+"</p>"+self.citations(s.get("source_ids"))
+            if s.get('source_timestamp'):desc+='<p><b>Original mapped-feature timestamp:</b> '+esc(s['source_timestamp'])+'. Snapshot/retrieval date is not a new field survey.</p>'
+            if s.get('service_status'):desc+='<p><b>Facility currentness:</b> '+esc(s['service_status'])+'</p>'
+            if s.get('source_feature_url'):desc+='<p><a href="'+html.escape(s['source_feature_url'],quote=True)+'">Original mapped feature</a></p>'
             el(pm,"description").text=ET.CDATA(desc);el(pm,"styleUrl","#style_terminal" if major else "#stop_interactive");extdata(pm,dict(s,stop_id=s["id"]));write_geometry(pm,{"type":"Point","coordinates":[s["lon"],s["lat"]]})
         for c in self.d["crossings"]:
             pm=el(folders[11],"Placemark",id="crossing_"+c["id"]);el(pm,"name",c["name"]);el(pm,"description").text=ET.CDATA("<h3>"+esc(c["name"])+"</h3><pre>"+html.escape(json.dumps(c,ensure_ascii=False,indent=2))+"</pre>"+self.citations(c.get("source_ids")));extdata(pm,c)

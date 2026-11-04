@@ -48,6 +48,17 @@ def run(archive):
             result=subprocess.run(command,cwd=release,env=environment,text=True,capture_output=True,timeout=120)
             report["checks"].append(dict(command=Path(command[3]).name,exit_code=result.returncode,stderr=result.stderr[-1500:]))
             if result.returncode:raise RuntimeError(result.stdout+result.stderr)
+        # Regenerate the passenger audit through packaged checkpoint fallbacks,
+        # including the dated scenario revisions, without private caches.
+        for script in [release/'research/checkpoints/expansion_south/audit_expansion_scenarios.py',release/'scripts/audit_local_scenarios.py']:
+            result=subprocess.run([sys.executable,'-c',wrapper,str(script)],cwd=release,env=environment,text=True,capture_output=True,timeout=120)
+            report['checks'].append(dict(command=script.name,exit_code=result.returncode))
+            if result.returncode:raise RuntimeError(result.stdout+result.stderr)
+        scenario_expected=json.loads((release/'audits/PASSENGER_SCENARIOS.json').read_text())
+        scenario_actual=json.loads((release/'output/audits/PASSENGER_SCENARIOS.json').read_text())
+        if scenario_expected['scenarios']!=scenario_actual['scenarios']:raise AssertionError('Packaged scenario regeneration changed passenger facts')
+        if scenario_actual['metadata']['reference_validation_errors']:raise AssertionError('Rebuilt scenarios contain invalid references')
+        report['checks'].append(dict(command='passenger_scenario_reproduction',scenario_rows=len(scenario_actual['scenarios']),facts_match=True,reference_errors=0))
         names=["Baja_California_Transporte_Publico.kml","route_patterns.geojson","located_stops.geojson","reference_geography.geojson"]
         for name in names:
             same=digest(release/name)==digest(rebuilt/name)

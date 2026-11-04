@@ -1,8 +1,8 @@
 # Expanded passenger scenario audit
 
-Research cutoff: **2026-11-02**. Requested illustrative service date: **2026-11-03**. These are source-question checks, not promised itineraries. Dated offers apply only to their actual dates; every row retains essential gaps.
+Research cutoff: **2026-11-03**. Requested illustrative service date: **2026-11-03**. These are source-question checks, not promised itineraries. Dated offers apply only to their actual dates; every row retains essential gaps.
 
-Canonical SHA256: `cfd59ab9af479954aa8d1061277b612b0c4dc5f74121f50c977f98b5d94abbfb`. Reference validation errors: **0**.
+Canonical SHA256: `fd27e546fca616b1a473cbb0e1d8739d697cac982f721c3d733e8755b13a88df`. Reference validation errors: **0**.
 
 ## Ensenada: find Popular Juarez boarding points and their restored route line
 
@@ -83,19 +83,19 @@ Canonical SHA256: `cfd59ab9af479954aa8d1061277b612b0c4dc5f74121f50c977f98b5d94ab
 
 **Remaining essential gaps:** Live availability and final payable fare; Exact boarding entrance/platform and legal accessible access; Complete intermediate stopping pattern and any operator-mandated vehicle-change rules; Operational reliability and disruptions; No source-traveled geometry for this exact terminal pair; do not substitute a schematic road chord.
 
-**Sources:** [Reservamos anonymous public dated coach searches, November 2026](https://viaje.reservamos.mx/), [TUFESA official terminal addresses, facilities and boarding/sales restrictions](https://www.tufesa.com.mx/cobertura).
+**Sources:** [Reservamos anonymous public dated coach searches, November 2026](https://viaje.reservamos.mx/), [TUFESA official terminal addresses, facilities and boarding/sales restrictions](https://www.tufesa.com.mx/cobertura), [OpenStreetMap Mexico road and terminal reference, Geofabrik snapshot2026-10-31](https://download.geofabrik.de/north-america/mexico.html), [Baja California official tourism: roads, coaches and carrier directory](https://www.bajacalifornia.travel/es/planifica-tu-viaje/info/transporte-carretera).
 
 **Finding:** Known source facts can be read from the delivered map/tables; the listed essential gaps prevent an independently verified complete itinerary. End-to-end ready: **no**.
 
 ## Dated TUFESA: Mexicali ↔ San Luis Río Colorado, Sonora
 
-**Boarding:** Sucursal Tufesa [ei_terminal_t_mexicali_mexicali_tufesa]: Dirección: Blvrd. Lázaro Cárdenas #2000 esq. Blvrd Venustiano Carranza,Fraccionamiento Hacienda Bilbao (Plaza Carranza),CP 21376,Teléfono:01 (686) 555  03 71; located seller_published_terminal_point. Sucursal Tufesa [ei_terminal_t_san_luis_rio_colorado_rio_colorado_tufesa]: Dirección: Avenida Álvaro Obregón s/n (esquina Calle 6ta), Col. Comercial CP 83449  Teléfono: 01 653 534 5832; located seller_published_terminal_point. Mexicali Centro Civico [ei_terminal_t_mexicali_4b9eb81c_c5d4_4c51_a030_9443fcc8d7ea]: JGPJ+9M Mexicali, Baja California, México; located seller_published_terminal_point. A mapped office/facility point does not establish a boarding entrance, bay, accessible path or legal walk.
+**Boarding:** Mexicali Centro Civico [ei_terminal_t_mexicali_4b9eb81c_c5d4_4c51_a030_9443fcc8d7ea]: JGPJ+9M Mexicali, Baja California, México; located seller_published_terminal_point. Terminal, San Luis Rio Colorado, SON [ei_cb_stop_tufesa_11fc27cfe37cb485]; located provider_terminal_point_reconciled_by_exact_dated_trip_events. Sucursal Tufesa [ei_terminal_t_san_luis_rio_colorado_rio_colorado_tufesa]: Dirección: Avenida Álvaro Obregón s/n (esquina Calle 6ta), Col. Comercial CP 83449  Teléfono: 01 653 534 5832; located seller_published_terminal_point. A mapped office/facility point does not establish a boarding entrance, bay, accessible path or legal walk.
 
 **Direction:** Outbound and return are independently selected published offers. They are examples, not a proposed round trip or a guaranteed connection.
 
-**Timing:** 2026-11-03: Mexicali 00:30:00 → San Luis Río Colorado 02:40:00 on 2026-11-03; elapsed time withheld because the source clock convention is unverified or incomplete; departure timezone America/Tijuana; destination geographic zone America/Hermosillo does not establish the displayed arrival-clock convention. 2026-11-03: San Luis Río Colorado 03:40:00 → Mexicali 04:05:00 on 2026-11-03; elapsed time withheld because the source clock convention is unverified or incomplete; departure timezone America/Hermosillo; destination geographic zone America/Tijuana does not establish the displayed arrival-clock convention. The dated publication is a retrieval-time snapshot; source offers establish only their actual dates, not daily operation or reliability. Seat availability remains subject to the exact source booking-status field. Baja California and Sonora geographic timezones differ in November. Cross-zone source display-clock convention is unverified; short provider-duration values must not be read as actual elapsed time.
+**Timing:** 2026-11-03: Mexicali 00:05:00 → San Luis Río Colorado 02:40:00 on 2026-11-03; elapsed time withheld because the source clock convention is unverified or incomplete; destination geographic zone America/Hermosillo does not establish the displayed arrival-clock convention. 2026-11-03: San Luis Río Colorado 03:40:00 → Mexicali 04:05:00 on 2026-11-03; elapsed time withheld because the source clock convention is unverified or incomplete; departure timezone America/Hermosillo; destination geographic zone America/Tijuana does not establish the displayed arrival-clock convention. The dated publication is a retrieval-time snapshot; source offers establish only their actual dates, not daily operation or reliability. Seat availability remains subject to the exact source booking-status field. Baja California and Sonora geographic timezones differ in November. Cross-zone source display-clock convention is unverified; short provider-duration values must not be read as actual elapsed time.
 
-**Cost:** 2026-11-03 00:30:00: exact matched one-way fare field 177 MXN; seller API total including returned markup 203.55 MXN. 2026-11-03 03:40:00: exact matched one-way fare field 177 MXN; seller API total including returned markup 203.55 MXN. These are retrieval-time source quotes; final checkout, additional fees, availability and payment conditions require reconfirmation.
+**Cost:** 2026-11-03 00:05:00: exact matched one-way fare field 177 MXN. 2026-11-03 03:40:00: exact matched one-way fare field 177 MXN; seller API total including returned markup 203.55 MXN. These are retrieval-time source quotes; final checkout, additional fees, availability and payment conditions require reconfirmation.
 
 **Transfers:** Use only the source-supported journey. A no-connections seller flag is not proof of non-stop operation, all intermediate boarding points, or the full vehicle run beyond the searched endpoints. No arbitrary transfer chain is inserted.
 
@@ -103,18 +103,18 @@ Canonical SHA256: `cfd59ab9af479954aa8d1061277b612b0c4dc5f74121f50c977f98b5d94ab
 
 | Source offer | Departure | Arrival | Pattern | Matched fare IDs |
 | --- | --- | --- | --- | --- |
-| `ei_journey_b341226e7d89a8e1` | 2026-11-03 00:30:00 | 2026-11-03 02:40:00 | `ts_tufesa_reported_mexicali_slrc_plus_outbound_7731a5d71e` | `ei_journey_b341226e7d89a8e1_adult_fare` |
+| `ei_cb_offer_232aad04c72f3764` | 2026-11-03 00:05:00 | 2026-11-03 02:40:00 | `ts_tufesa_reported_mexicali_slrc_plus_outbound_tufesa_plus` | `ei_cb_fare_e95feaa783af4f79` |
 | `ei_journey_278c8a7e36916e4f` | 2026-11-03 03:40:00 | 2026-11-03 04:05:00 | `ts_tufesa_reported_mexicali_slrc_plus_inbound_e6ac1945a2` | `ei_journey_278c8a7e36916e4f_adult_fare` |
 
 **Routes:** `ts_tufesa_reported_mexicali_slrc_plus`.
-**Patterns:** `ts_tufesa_reported_mexicali_slrc_plus_outbound_7731a5d71e`, `ts_tufesa_reported_mexicali_slrc_plus_inbound_e6ac1945a2`.
-**Stops:** `ei_terminal_t_mexicali_mexicali_tufesa`, `ei_terminal_t_san_luis_rio_colorado_rio_colorado_tufesa`, `ei_terminal_t_mexicali_4b9eb81c_c5d4_4c51_a030_9443fcc8d7ea`.
-**Schedule/frequency rows:** `ei_journey_b341226e7d89a8e1`, `ei_journey_278c8a7e36916e4f`.
-**Fares:** `ei_journey_b341226e7d89a8e1_adult_fare`, `ei_journey_278c8a7e36916e4f_adult_fare`.
+**Patterns:** `ts_tufesa_reported_mexicali_slrc_plus_outbound_tufesa_plus`, `ts_tufesa_reported_mexicali_slrc_plus_inbound_e6ac1945a2`.
+**Stops:** `ei_terminal_t_mexicali_4b9eb81c_c5d4_4c51_a030_9443fcc8d7ea`, `ei_cb_stop_tufesa_11fc27cfe37cb485`, `ei_terminal_t_san_luis_rio_colorado_rio_colorado_tufesa`.
+**Schedule/frequency rows:** `ei_cb_offer_232aad04c72f3764`, `ei_journey_278c8a7e36916e4f`.
+**Fares:** `ei_cb_fare_e95feaa783af4f79`, `ei_journey_278c8a7e36916e4f_adult_fare`.
 
 **Remaining essential gaps:** Live availability and final payable fare; Exact boarding entrance/platform and legal accessible access; Complete intermediate stopping pattern and any operator-mandated vehicle-change rules; Operational reliability and disruptions.
 
-**Sources:** [Reservamos San Luis R.C. Costa de Oro route/class listings](https://www.reservamos.mx/central-autobuses/t-san-luis-rio-colorado-terminal-san-luis-r-c), [Reservamos anonymous public dated coach searches, November 2026](https://viaje.reservamos.mx/), [TUFESA official terminal addresses, facilities and boarding/sales restrictions](https://www.tufesa.com.mx/cobertura).
+**Sources:** [Reservamos San Luis R.C. Costa de Oro route/class listings](https://www.reservamos.mx/central-autobuses/t-san-luis-rio-colorado-terminal-san-luis-r-c), [Reservamos anonymous public dated coach searches, November 2026](https://viaje.reservamos.mx/), [TUFESA official terminal addresses, facilities and boarding/sales restrictions](https://www.tufesa.com.mx/cobertura), [ClickBus ordinary public dated initial trip listings](https://www.clickbus.com.mx/trips), [OpenStreetMap Mexico road and terminal reference, Geofabrik snapshot2026-10-31](https://download.geofabrik.de/north-america/mexico.html), [Baja California official tourism: roads, coaches and carrier directory](https://www.bajacalifornia.travel/es/planifica-tu-viaje/info/transporte-carretera).
 
 **Finding:** Known source facts can be read from the delivered map/tables; the listed essential gaps prevent an independently verified complete itinerary. End-to-end ready: **no**.
 
@@ -145,7 +145,7 @@ Canonical SHA256: `cfd59ab9af479954aa8d1061277b612b0c4dc5f74121f50c977f98b5d94ab
 
 **Remaining essential gaps:** Live availability and final payable fare; Exact boarding entrance/platform and legal accessible access; Complete intermediate stopping pattern and any operator-mandated vehicle-change rules; Operational reliability and disruptions; Cross-zone source clock convention; no elapsed duration inferred from geographic zones.
 
-**Sources:** [TAP/Ómnibus de México ordinary public dated schedule and fare results](https://tap.com.mx/), [Ómnibus de México official points-of-sale map and factual coordinates](https://www.odm.com.mx/cobertura-odm.php), [OpenStreetMap Mexico road and terminal reference, Geofabrik snapshot2026-10-31](https://download.geofabrik.de/north-america/mexico.html).
+**Sources:** [TAP/Ómnibus de México ordinary public dated schedule and fare results](https://tap.com.mx/), [Ómnibus de México official points-of-sale map and factual coordinates](https://www.odm.com.mx/cobertura-odm.php), [Ómnibus de México published passenger rules](https://www.odm.com.mx/preguntas-frecuentes), [OpenStreetMap Mexico road and terminal reference, Geofabrik snapshot2026-10-31](https://download.geofabrik.de/north-america/mexico.html).
 
 **Finding:** Known source facts can be read from the delivered map/tables; the listed essential gaps prevent an independently verified complete itinerary. End-to-end ready: **no**.
 
@@ -176,7 +176,7 @@ Canonical SHA256: `cfd59ab9af479954aa8d1061277b612b0c4dc5f74121f50c977f98b5d94ab
 
 **Remaining essential gaps:** Live availability and final payable fare; Exact boarding entrance/platform and legal accessible access; Complete intermediate stopping pattern and any operator-mandated vehicle-change rules; Operational reliability and disruptions; Guadalajara–Ciudad de México traveled geometry and exact Mexico City terminal; Cross-zone source display-clock convention and elapsed duration.
 
-**Sources:** [TAP/Ómnibus de México ordinary public dated schedule and fare results](https://tap.com.mx/), [Ómnibus de México official points-of-sale map and factual coordinates](https://www.odm.com.mx/cobertura-odm.php), [OpenStreetMap Mexico road and terminal reference, Geofabrik snapshot2026-10-31](https://download.geofabrik.de/north-america/mexico.html).
+**Sources:** [TAP/Ómnibus de México ordinary public dated schedule and fare results](https://tap.com.mx/), [Ómnibus de México official points-of-sale map and factual coordinates](https://www.odm.com.mx/cobertura-odm.php), [Ómnibus de México published passenger rules](https://www.odm.com.mx/preguntas-frecuentes), [OpenStreetMap Mexico road and terminal reference, Geofabrik snapshot2026-10-31](https://download.geofabrik.de/north-america/mexico.html).
 
 **Finding:** Known source facts can be read from the delivered map/tables; the listed essential gaps prevent an independently verified complete itinerary. End-to-end ready: **no**.
 
@@ -221,14 +221,14 @@ Canonical SHA256: `cfd59ab9af479954aa8d1061277b612b0c4dc5f74121f50c977f98b5d94ab
 **Eligibility/access:** Reported public coach category; current operation, booking/check-in, luggage and accessibility require operator confirmation.
 
 **Routes:** `ts_abc_reported_ensenada_san_quint_n`.
-**Patterns:** `ts_abc_reported_ensenada_san_quint_n_outbound`, `ts_abc_reported_ensenada_san_quint_n_inbound`.
+**Patterns:** `ts_abc_reported_ensenada_san_quint_n_outbound`, `ts_abc_reported_ensenada_san_quint_n_inbound`, `cs_abc_sq_terminal_approach_outbound`, `cs_abc_sq_terminal_approach_inbound`.
 **Stops:** `ts_terminal_ensenada`, `ts_terminal_san_quint_n`.
 **Schedule/frequency rows:** No sourced record selected.
 **Fares:** No sourced record selected.
 
 **Remaining essential gaps:** Current dated outbound/return operation and seat availability; Current exact terminal/boarding frontage and intermediate stops; Dated fare/payment and in-vehicle duration; Exact service-specific traveled geometry and any vehicle changes.
 
-**Sources:** [Independent Ensenada terminal route/schedule directory](https://www.autobusesycamioneras.com/central-de-autobuses-ensenada.html), [OpenStreetMap Mexico road and terminal reference, Geofabrik snapshot2026-10-31](https://download.geofabrik.de/north-america/mexico.html), [Baja California official tourism: roads, coaches and carrier directory](https://www.bajacalifornia.travel/es/planifica-tu-viaje/info/transporte-carretera), [Wikivoyage Baja Peninsula: ABC/Águila Hwy1/1D corridor and mainland carriers](https://en.wikivoyage.org/wiki/Baja_Peninsula#By_bus_2).
+**Sources:** [Independent Ensenada terminal route/schedule directory](https://www.autobusesycamioneras.com/central-de-autobuses-ensenada.html), [OpenStreetMap Mexico road and terminal reference, Geofabrik snapshot2026-10-31](https://download.geofabrik.de/north-america/mexico.html), [Baja California official tourism: roads, coaches and carrier directory](https://www.bajacalifornia.travel/es/planifica-tu-viaje/info/transporte-carretera), [Wikivoyage Baja Peninsula: ABC/Águila Hwy1/1D corridor and mainland carriers](https://en.wikivoyage.org/wiki/Baja_Peninsula#By_bus_2), [DENUE-derived ABC terminal listing: Lázaro Cárdenas / San Quintín](https://mexicoo.mx/terminal-de-autobuses-abc-6768385).
 
 **Finding:** The corridor is now geographically represented as approximate source-constrained highway linework, while current dated travel facts remain unknown. This row refreshes automatically if new qualifying offers are assembled. End-to-end ready: **no**.
 
@@ -254,7 +254,7 @@ Canonical SHA256: `cfd59ab9af479954aa8d1061277b612b0c4dc5f74121f50c977f98b5d94ab
 
 **Remaining essential gaps:** Current dated outbound/return operation and seat availability; Current exact terminal/boarding frontage and intermediate stops; Dated fare/payment and in-vehicle duration; Exact service-specific traveled geometry and any vehicle changes; BC–BCS exact state-line stopping and last-mile boarding; Source departure/arrival clock convention across Baja California/BCS zones; no naive duration subtraction.
 
-**Sources:** [Busbud Águila Tijuana–La Paz marketed seat itinerary](https://www.busbud.com/es-us/autobus-tijuana-la-paz/r/9muc14-9s393w), [OpenStreetMap Mexico road and terminal reference, Geofabrik snapshot2026-10-31](https://download.geofabrik.de/north-america/mexico.html), [Baja California official tourism: roads, coaches and carrier directory](https://www.bajacalifornia.travel/es/planifica-tu-viaje/info/transporte-carretera), [Wikivoyage Baja Peninsula: ABC/Águila Hwy1/1D corridor and mainland carriers](https://en.wikivoyage.org/wiki/Baja_Peninsula#By_bus_2), [Independent Ensenada terminal route/schedule directory](https://www.autobusesycamioneras.com/central-de-autobuses-ensenada.html), [ABC/Grupo Estrella Blanca public origin catalog](https://p625o1kova.execute-api.us-east-1.amazonaws.com/dev/api/v1/catalogs/origins?company=ALL&device=1), [OpenStreetMap terminal features via one-time Nominatim queries](https://www.openstreetmap.org/copyright), [Independent Mexicali central bus directory (claims checked July 2026)](https://mexicali.org/transporte/central-autobuses/).
+**Sources:** [Busbud Águila Tijuana–La Paz marketed seat itinerary](https://www.busbud.com/es-us/autobus-tijuana-la-paz/r/9muc14-9s393w), [OpenStreetMap Mexico road and terminal reference, Geofabrik snapshot2026-10-31](https://download.geofabrik.de/north-america/mexico.html), [Baja California official tourism: roads, coaches and carrier directory](https://www.bajacalifornia.travel/es/planifica-tu-viaje/info/transporte-carretera), [Wikivoyage Baja Peninsula: ABC/Águila Hwy1/1D corridor and mainland carriers](https://en.wikivoyage.org/wiki/Baja_Peninsula#By_bus_2), [Independent Ensenada terminal route/schedule directory](https://www.autobusesycamioneras.com/central-de-autobuses-ensenada.html), [ABC/Grupo Estrella Blanca public origin catalog](https://p625o1kova.execute-api.us-east-1.amazonaws.com/dev/api/v1/catalogs/origins?company=ALL&device=1), [OpenStreetMap terminal features via one-time Nominatim queries](https://www.openstreetmap.org/copyright), [Where The Road Forks — ABC La Línea–Ensenada and local terminal access](https://wheretheroadforks.com/how-to-travel-by-bus-from-tijuana-to-ensenada/), [Independent Mexicali central bus directory (claims checked July 2026)](https://mexicali.org/transporte/central-autobuses/).
 
 **Finding:** The corridor is now geographically represented as approximate source-constrained highway linework, while current dated travel facts remain unknown. This row refreshes automatically if new qualifying offers are assembled. End-to-end ready: **no**.
 

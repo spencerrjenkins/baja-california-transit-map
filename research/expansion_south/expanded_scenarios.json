@@ -1,9 +1,9 @@
 {
   "metadata": {
-    "cutoff": "2026-11-02",
+    "cutoff": "2026-11-03",
     "test_service_date": "2026-11-03",
     "canonical_input": "data/canonical.json",
-    "canonical_sha256": "cfd59ab9af479954aa8d1061277b612b0c4dc5f74121f50c977f98b5d94abbfb",
+    "canonical_sha256": "fd27e546fca616b1a473cbb0e1d8739d697cac982f721c3d733e8755b13a88df",
     "baseline_input": "research/through_services/PASSENGER_SCENARIOS.json",
     "scenario_count": 11,
     "method": "Read-only source-question audit. Exact canonical route/pattern/stop/schedule/fare IDs and dated full-segment matches; no routing, guessed walks, vehicle observation, holds or bookings. Re-run after assembling additional ClickBus/operator facts.",
@@ -46,7 +46,7 @@
         "Current payment/concession rules and accessibility"
       ],
       "finding": "The prior orphan-marker presentation is corrected: this catalog has both line and associated points. These geographic facts do not establish a travel-ready dated itinerary.",
-      "cutoff": "2026-11-02",
+      "cutoff": "2026-11-03",
       "test_service_date": "2026-11-03",
       "status": "partial",
       "end_to_end_trip_ready": false,
@@ -140,7 +140,7 @@
         "Current fare applicability, payment and concession proof",
         "Running time, night/weekend differences and accessibility"
       ],
-      "cutoff": "2026-11-02",
+      "cutoff": "2026-11-03",
       "test_service_date": "2026-11-03",
       "status": "partial",
       "end_to_end_trip_ready": false,
@@ -661,8 +661,8 @@
           "fare_ids": [
             "ei_journey_ef040303b18bf28f_adult_fare"
           ],
-          "geometry_available": false,
-          "geometry_class": "unknown",
+          "geometry_available": true,
+          "geometry_class": "approximate_corridor",
           "scope": "Independent source offer; not an operating observation, hold, purchase, guaranteed connection or proof every intermediate stop is known."
         },
         {
@@ -698,8 +698,8 @@
           "fare_ids": [
             "ei_journey_9728cc919149feb3_adult_fare"
           ],
-          "geometry_available": false,
-          "geometry_class": "unknown",
+          "geometry_available": true,
+          "geometry_class": "approximate_corridor",
           "scope": "Independent source offer; not an operating observation, hold, purchase, guaranteed connection or proof every intermediate stop is known."
         }
       ],
@@ -733,7 +733,7 @@
         ]
       },
       "selected_dated_offer_count": 2,
-      "cutoff": "2026-11-02",
+      "cutoff": "2026-11-03",
       "test_service_date": "2026-11-03",
       "status": "partial",
       "end_to_end_trip_ready": false,
@@ -754,7 +754,9 @@
       ],
       "source_ids": [
         "ei_reservamos_public_queries",
-        "ei_tufesa_terminal_directory"
+        "ei_tufesa_terminal_directory",
+        "ei_osm_road_reference",
+        "ei_bc_tourism_road_corridors"
       ],
       "sources": [
         {
@@ -770,22 +772,36 @@
           "url": "https://www.tufesa.com.mx/cobertura",
           "retrieved_at": "2026-11-02",
           "publication_date": null
+        },
+        {
+          "id": "ei_osm_road_reference",
+          "title": "OpenStreetMap Mexico road and terminal reference, Geofabrik snapshot2026-10-31",
+          "url": "https://download.geofabrik.de/north-america/mexico.html",
+          "retrieved_at": "2026-11-02",
+          "publication_date": "2026-10-31"
+        },
+        {
+          "id": "ei_bc_tourism_road_corridors",
+          "title": "Baja California official tourism: roads, coaches and carrier directory",
+          "url": "https://www.bajacalifornia.travel/es/planifica-tu-viaje/info/transporte-carretera",
+          "retrieved_at": "2026-11-02",
+          "publication_date": null
         }
       ],
       "geometry_evidence": [
         {
           "pattern_id": "ei_tufesa_ensenada_tijuana_plus_inbound_32a22ea3d7",
-          "geometry_available": false,
-          "geometry_class": "unknown",
-          "geometry_extent": null,
+          "geometry_available": true,
+          "geometry_class": "approximate_corridor",
+          "geometry_extent": "Tijuana – Ensenada; exact terminal frontage unverified",
           "service_status": "dated_booking_service_available",
           "default_visibility": null
         },
         {
           "pattern_id": "ei_tufesa_ensenada_tijuana_plus_outbound_33b44fbb39",
-          "geometry_available": false,
-          "geometry_class": "unknown",
-          "geometry_extent": null,
+          "geometry_available": true,
+          "geometry_class": "approximate_corridor",
+          "geometry_extent": "Ensenada – Tijuana; exact terminal frontage unverified",
           "service_status": "dated_booking_service_available",
           "default_visibility": null
         }
@@ -816,50 +832,47 @@
         "ts_tufesa_reported_mexicali_slrc_plus"
       ],
       "pattern_ids": [
-        "ts_tufesa_reported_mexicali_slrc_plus_outbound_7731a5d71e",
+        "ts_tufesa_reported_mexicali_slrc_plus_outbound_tufesa_plus",
         "ts_tufesa_reported_mexicali_slrc_plus_inbound_e6ac1945a2"
       ],
       "stop_ids": [
-        "ei_terminal_t_mexicali_mexicali_tufesa",
-        "ei_terminal_t_san_luis_rio_colorado_rio_colorado_tufesa",
-        "ei_terminal_t_mexicali_4b9eb81c_c5d4_4c51_a030_9443fcc8d7ea"
+        "ei_terminal_t_mexicali_4b9eb81c_c5d4_4c51_a030_9443fcc8d7ea",
+        "ei_cb_stop_tufesa_11fc27cfe37cb485",
+        "ei_terminal_t_san_luis_rio_colorado_rio_colorado_tufesa"
       ],
       "examples": [
         {
-          "id": "ei_journey_b341226e7d89a8e1",
-          "journey_id": "ei_journey_b341226e7d89a8e1",
+          "id": "ei_cb_offer_232aad04c72f3764",
+          "journey_id": "ei_cb_offer_232aad04c72f3764",
           "route_id": "ts_tufesa_reported_mexicali_slrc_plus",
-          "pattern_id": "ts_tufesa_reported_mexicali_slrc_plus_outbound_7731a5d71e",
-          "calendar_id": "ei_date_2026-11-03",
+          "pattern_id": "ts_tufesa_reported_mexicali_slrc_plus_outbound_tufesa_plus",
+          "calendar_id": "ei_cb_date_2026-11-03",
           "service_date": "2026-11-03",
           "date": "2026-11-03",
-          "departure_time": "00:30:00",
+          "departure_time": "00:05:00",
           "arrival_time": "02:40:00",
           "arrival_date": "2026-11-03",
           "arrival_day_offset": 0,
-          "origin_stop_id": "ei_terminal_t_mexicali_mexicali_tufesa",
-          "destination_stop_id": "ei_terminal_t_san_luis_rio_colorado_rio_colorado_tufesa",
-          "timezone": "America/Tijuana",
-          "arrival_timezone": null,
+          "origin_stop_id": "ei_terminal_t_mexicali_4b9eb81c_c5d4_4c51_a030_9443fcc8d7ea",
+          "destination_stop_id": "ei_cb_stop_tufesa_11fc27cfe37cb485",
+          "timezone": null,
           "destination_geographic_timezone": "America/Hermosillo",
           "duration_minutes": null,
-          "provider_duration_minutes": 130,
-          "arrival_clock_convention": "unverified_cross_zone_display_clock",
           "evidence_type": "published_timetable",
-          "booking_status": "available_at_retrieval",
-          "available_seats": 26,
+          "booking_status": "published_offer_seat_count_snapshot",
+          "available_seats": 6,
           "source_ids": [
-            "ei_reservamos_public_queries"
+            "ei_cb_public_dated_queries"
           ],
-          "booking_query_id": "ei_query_6bbf064b833df0b2",
-          "schedule_id": "ei_journey_b341226e7d89a8e1",
-          "origin": "Sucursal Tufesa",
-          "destination": "Sucursal Tufesa",
+          "query_id": "ei_clickbus_query_1ad7afbc4c2b4fea",
+          "schedule_id": "ei_cb_offer_232aad04c72f3764",
+          "origin": "Mexicali Centro Civico",
+          "destination": "Terminal, San Luis Rio Colorado, SON",
           "fare_ids": [
-            "ei_journey_b341226e7d89a8e1_adult_fare"
+            "ei_cb_fare_e95feaa783af4f79"
           ],
-          "geometry_available": false,
-          "geometry_class": "unknown",
+          "geometry_available": true,
+          "geometry_class": "approximate_corridor",
           "scope": "Independent source offer; not an operating observation, hold, purchase, guaranteed connection or proof every intermediate stop is known."
         },
         {
@@ -886,7 +899,8 @@
           "booking_status": "available_at_retrieval",
           "available_seats": 28,
           "source_ids": [
-            "ei_reservamos_public_queries"
+            "ei_reservamos_public_queries",
+            "ei_cb_public_dated_queries"
           ],
           "booking_query_id": "ei_query_45b438000ded52a3",
           "schedule_id": "ei_journey_278c8a7e36916e4f",
@@ -895,15 +909,15 @@
           "fare_ids": [
             "ei_journey_278c8a7e36916e4f_adult_fare"
           ],
-          "geometry_available": false,
-          "geometry_class": "unknown",
+          "geometry_available": true,
+          "geometry_class": "approximate_corridor",
           "scope": "Independent source offer; not an operating observation, hold, purchase, guaranteed connection or proof every intermediate stop is known."
         }
       ],
-      "boarding": "Sucursal Tufesa [ei_terminal_t_mexicali_mexicali_tufesa]: Dirección: Blvrd. Lázaro Cárdenas #2000 esq. Blvrd Venustiano Carranza,Fraccionamiento Hacienda Bilbao (Plaza Carranza),CP 21376,Teléfono:01 (686) 555  03 71; located seller_published_terminal_point. Sucursal Tufesa [ei_terminal_t_san_luis_rio_colorado_rio_colorado_tufesa]: Dirección: Avenida Álvaro Obregón s/n (esquina Calle 6ta), Col. Comercial CP 83449  Teléfono: 01 653 534 5832; located seller_published_terminal_point. Mexicali Centro Civico [ei_terminal_t_mexicali_4b9eb81c_c5d4_4c51_a030_9443fcc8d7ea]: JGPJ+9M Mexicali, Baja California, México; located seller_published_terminal_point. A mapped office/facility point does not establish a boarding entrance, bay, accessible path or legal walk.",
+      "boarding": "Mexicali Centro Civico [ei_terminal_t_mexicali_4b9eb81c_c5d4_4c51_a030_9443fcc8d7ea]: JGPJ+9M Mexicali, Baja California, México; located seller_published_terminal_point. Terminal, San Luis Rio Colorado, SON [ei_cb_stop_tufesa_11fc27cfe37cb485]; located provider_terminal_point_reconciled_by_exact_dated_trip_events. Sucursal Tufesa [ei_terminal_t_san_luis_rio_colorado_rio_colorado_tufesa]: Dirección: Avenida Álvaro Obregón s/n (esquina Calle 6ta), Col. Comercial CP 83449  Teléfono: 01 653 534 5832; located seller_published_terminal_point. A mapped office/facility point does not establish a boarding entrance, bay, accessible path or legal walk.",
       "direction": "Outbound and return are independently selected published offers. They are examples, not a proposed round trip or a guaranteed connection.",
-      "timing": "2026-11-03: Mexicali 00:30:00 → San Luis Río Colorado 02:40:00 on 2026-11-03; elapsed time withheld because the source clock convention is unverified or incomplete; departure timezone America/Tijuana; destination geographic zone America/Hermosillo does not establish the displayed arrival-clock convention. 2026-11-03: San Luis Río Colorado 03:40:00 → Mexicali 04:05:00 on 2026-11-03; elapsed time withheld because the source clock convention is unverified or incomplete; departure timezone America/Hermosillo; destination geographic zone America/Tijuana does not establish the displayed arrival-clock convention. The dated publication is a retrieval-time snapshot; source offers establish only their actual dates, not daily operation or reliability. Seat availability remains subject to the exact source booking-status field. Baja California and Sonora geographic timezones differ in November. Cross-zone source display-clock convention is unverified; short provider-duration values must not be read as actual elapsed time.",
-      "cost": "2026-11-03 00:30:00: exact matched one-way fare field 177 MXN; seller API total including returned markup 203.55 MXN. 2026-11-03 03:40:00: exact matched one-way fare field 177 MXN; seller API total including returned markup 203.55 MXN. These are retrieval-time source quotes; final checkout, additional fees, availability and payment conditions require reconfirmation.",
+      "timing": "2026-11-03: Mexicali 00:05:00 → San Luis Río Colorado 02:40:00 on 2026-11-03; elapsed time withheld because the source clock convention is unverified or incomplete; destination geographic zone America/Hermosillo does not establish the displayed arrival-clock convention. 2026-11-03: San Luis Río Colorado 03:40:00 → Mexicali 04:05:00 on 2026-11-03; elapsed time withheld because the source clock convention is unverified or incomplete; departure timezone America/Hermosillo; destination geographic zone America/Tijuana does not establish the displayed arrival-clock convention. The dated publication is a retrieval-time snapshot; source offers establish only their actual dates, not daily operation or reliability. Seat availability remains subject to the exact source booking-status field. Baja California and Sonora geographic timezones differ in November. Cross-zone source display-clock convention is unverified; short provider-duration values must not be read as actual elapsed time.",
+      "cost": "2026-11-03 00:05:00: exact matched one-way fare field 177 MXN. 2026-11-03 03:40:00: exact matched one-way fare field 177 MXN; seller API total including returned markup 203.55 MXN. These are retrieval-time source quotes; final checkout, additional fees, availability and payment conditions require reconfirmation.",
       "transfers": "Use only the source-supported journey. A no-connections seller flag is not proof of non-stop operation, all intermediate boarding points, or the full vehicle run beyond the searched endpoints. No arbitrary transfer chain is inserted.",
       "eligibility_and_access": "Public adult coach offer; current seat inventory, check-in, baggage, cancellation and assistance terms require operator confirmation. Wheelchair boarding remains unknown.",
       "unknowns": [
@@ -929,20 +943,21 @@
         ]
       },
       "selected_dated_offer_count": 2,
-      "cutoff": "2026-11-02",
+      "cutoff": "2026-11-03",
       "test_service_date": "2026-11-03",
       "status": "partial",
       "end_to_end_trip_ready": false,
       "crossing_ids": [],
       "schedule_ids": [
-        "ei_journey_b341226e7d89a8e1",
+        "ei_cb_offer_232aad04c72f3764",
         "ei_journey_278c8a7e36916e4f"
       ],
       "fare_ids": [
-        "ei_journey_b341226e7d89a8e1_adult_fare",
+        "ei_cb_fare_e95feaa783af4f79",
         "ei_journey_278c8a7e36916e4f_adult_fare"
       ],
       "calendar_ids": [
+        "ei_cb_date_2026-11-03",
         "ei_date_2026-11-03"
       ],
       "selected_actual_service_dates": [
@@ -951,7 +966,10 @@
       "source_ids": [
         "ts_reservamos_slrc",
         "ei_reservamos_public_queries",
-        "ei_tufesa_terminal_directory"
+        "ei_tufesa_terminal_directory",
+        "ei_cb_public_dated_queries",
+        "ei_osm_road_reference",
+        "ei_bc_tourism_road_corridors"
       ],
       "sources": [
         {
@@ -974,44 +992,65 @@
           "url": "https://www.tufesa.com.mx/cobertura",
           "retrieved_at": "2026-11-02",
           "publication_date": null
+        },
+        {
+          "id": "ei_cb_public_dated_queries",
+          "title": "ClickBus ordinary public dated initial trip listings",
+          "url": "https://www.clickbus.com.mx/trips",
+          "retrieved_at": "2026-11-02",
+          "publication_date": null
+        },
+        {
+          "id": "ei_osm_road_reference",
+          "title": "OpenStreetMap Mexico road and terminal reference, Geofabrik snapshot2026-10-31",
+          "url": "https://download.geofabrik.de/north-america/mexico.html",
+          "retrieved_at": "2026-11-02",
+          "publication_date": "2026-10-31"
+        },
+        {
+          "id": "ei_bc_tourism_road_corridors",
+          "title": "Baja California official tourism: roads, coaches and carrier directory",
+          "url": "https://www.bajacalifornia.travel/es/planifica-tu-viaje/info/transporte-carretera",
+          "retrieved_at": "2026-11-02",
+          "publication_date": null
         }
       ],
       "geometry_evidence": [
         {
-          "pattern_id": "ts_tufesa_reported_mexicali_slrc_plus_outbound_7731a5d71e",
-          "geometry_available": false,
-          "geometry_class": "unknown",
-          "geometry_extent": null,
-          "service_status": "dated_booking_service_available",
+          "pattern_id": "ts_tufesa_reported_mexicali_slrc_plus_outbound_tufesa_plus",
+          "geometry_available": true,
+          "geometry_class": "approximate_corridor",
+          "geometry_extent": "Mexicali – San Luis Río Colorado; exact terminal frontage unverified",
+          "service_status": "published_dated_seller_offers",
           "default_visibility": null
         },
         {
           "pattern_id": "ts_tufesa_reported_mexicali_slrc_plus_inbound_e6ac1945a2",
-          "geometry_available": false,
-          "geometry_class": "unknown",
-          "geometry_extent": null,
+          "geometry_available": true,
+          "geometry_class": "approximate_corridor",
+          "geometry_extent": "San Luis Río Colorado – Mexicali; exact terminal frontage unverified",
           "service_status": "dated_booking_service_available",
           "default_visibility": null
         }
       ],
       "boarding_location_evidence": [
         {
-          "stop_id": "ei_terminal_t_mexicali_mexicali_tufesa",
-          "name": "Sucursal Tufesa",
+          "stop_id": "ei_terminal_t_mexicali_4b9eb81c_c5d4_4c51_a030_9443fcc8d7ea",
+          "name": "Mexicali Centro Civico",
           "located": true,
           "location_precision": "seller_published_terminal_point",
           "stop_type": "coach_terminal"
+        },
+        {
+          "stop_id": "ei_cb_stop_tufesa_11fc27cfe37cb485",
+          "name": "Terminal, San Luis Rio Colorado, SON",
+          "located": true,
+          "location_precision": "provider_terminal_point_reconciled_by_exact_dated_trip_events",
+          "stop_type": "unlocated_published_coach_terminal"
         },
         {
           "stop_id": "ei_terminal_t_san_luis_rio_colorado_rio_colorado_tufesa",
           "name": "Sucursal Tufesa",
-          "located": true,
-          "location_precision": "seller_published_terminal_point",
-          "stop_type": "coach_terminal"
-        },
-        {
-          "stop_id": "ei_terminal_t_mexicali_4b9eb81c_c5d4_4c51_a030_9443fcc8d7ea",
-          "name": "Mexicali Centro Civico",
           "located": true,
           "location_precision": "seller_published_terminal_point",
           "stop_type": "coach_terminal"
@@ -1202,7 +1241,7 @@
         ]
       },
       "selected_dated_offer_count": 2,
-      "cutoff": "2026-11-02",
+      "cutoff": "2026-11-03",
       "test_service_date": "2026-11-03",
       "status": "partial",
       "end_to_end_trip_ready": false,
@@ -1224,6 +1263,7 @@
       "source_ids": [
         "ei_odm_public_dated_queries",
         "ei_odm_office_directory",
+        "ei_odm_passenger_rules",
         "ei_osm_road_reference"
       ],
       "sources": [
@@ -1238,6 +1278,13 @@
           "id": "ei_odm_office_directory",
           "title": "Ómnibus de México official points-of-sale map and factual coordinates",
           "url": "https://www.odm.com.mx/cobertura-odm.php",
+          "retrieved_at": "2026-11-02",
+          "publication_date": null
+        },
+        {
+          "id": "ei_odm_passenger_rules",
+          "title": "Ómnibus de México published passenger rules",
+          "url": "https://www.odm.com.mx/preguntas-frecuentes",
           "retrieved_at": "2026-11-02",
           "publication_date": null
         },
@@ -1479,7 +1526,7 @@
         ]
       },
       "selected_dated_offer_count": 2,
-      "cutoff": "2026-11-02",
+      "cutoff": "2026-11-03",
       "test_service_date": "2026-11-03",
       "status": "partial",
       "end_to_end_trip_ready": false,
@@ -1501,6 +1548,7 @@
       "source_ids": [
         "ei_odm_public_dated_queries",
         "ei_odm_office_directory",
+        "ei_odm_passenger_rules",
         "ei_osm_road_reference"
       ],
       "sources": [
@@ -1515,6 +1563,13 @@
           "id": "ei_odm_office_directory",
           "title": "Ómnibus de México official points-of-sale map and factual coordinates",
           "url": "https://www.odm.com.mx/cobertura-odm.php",
+          "retrieved_at": "2026-11-02",
+          "publication_date": null
+        },
+        {
+          "id": "ei_odm_passenger_rules",
+          "title": "Ómnibus de México published passenger rules",
+          "url": "https://www.odm.com.mx/preguntas-frecuentes",
           "retrieved_at": "2026-11-02",
           "publication_date": null
         },
@@ -1599,7 +1654,7 @@
       },
       "selected_dated_offer_count": 0,
       "finding": "The corridor is now geographically represented as approximate source-constrained highway linework, while current dated travel facts remain unknown. This row refreshes automatically if new qualifying offers are assembled.",
-      "cutoff": "2026-11-02",
+      "cutoff": "2026-11-03",
       "test_service_date": "2026-11-03",
       "status": "partial",
       "end_to_end_trip_ready": false,
@@ -1720,7 +1775,9 @@
       ],
       "pattern_ids": [
         "ts_abc_reported_ensenada_san_quint_n_outbound",
-        "ts_abc_reported_ensenada_san_quint_n_inbound"
+        "ts_abc_reported_ensenada_san_quint_n_inbound",
+        "cs_abc_sq_terminal_approach_outbound",
+        "cs_abc_sq_terminal_approach_inbound"
       ],
       "stop_ids": [
         "ts_terminal_ensenada",
@@ -1745,7 +1802,7 @@
       },
       "selected_dated_offer_count": 0,
       "finding": "The corridor is now geographically represented as approximate source-constrained highway linework, while current dated travel facts remain unknown. This row refreshes automatically if new qualifying offers are assembled.",
-      "cutoff": "2026-11-02",
+      "cutoff": "2026-11-03",
       "test_service_date": "2026-11-03",
       "status": "partial",
       "end_to_end_trip_ready": false,
@@ -1758,7 +1815,8 @@
         "ts_ensenada_secondary",
         "ei_osm_road_reference",
         "ei_bc_tourism_road_corridors",
-        "ei_wikivoyage_peninsula_hwy"
+        "ei_wikivoyage_peninsula_hwy",
+        "cs_src_sq_abc_directory"
       ],
       "sources": [
         {
@@ -1788,6 +1846,13 @@
           "url": "https://en.wikivoyage.org/wiki/Baja_Peninsula#By_bus_2",
           "retrieved_at": "2026-11-02",
           "publication_date": null
+        },
+        {
+          "id": "cs_src_sq_abc_directory",
+          "title": "DENUE-derived ABC terminal listing: Lázaro Cárdenas / San Quintín",
+          "url": "https://mexicoo.mx/terminal-de-autobuses-abc-6768385",
+          "retrieved_at": "2026-11-03",
+          "publication_date": null
         }
       ],
       "geometry_evidence": [
@@ -1806,6 +1871,22 @@
           "geometry_extent": "Ensenada – San Quintín highway corridor; terminal approaches may be missing",
           "service_status": "reported_currentness_unresolved",
           "default_visibility": null
+        },
+        {
+          "pattern_id": "cs_abc_sq_terminal_approach_outbound",
+          "geometry_available": true,
+          "geometry_class": "approximate_corridor",
+          "geometry_extent": null,
+          "service_status": "reported_currentness_unresolved",
+          "default_visibility": null
+        },
+        {
+          "pattern_id": "cs_abc_sq_terminal_approach_inbound",
+          "geometry_available": true,
+          "geometry_class": "approximate_corridor",
+          "geometry_extent": null,
+          "service_status": "reported_currentness_unresolved",
+          "default_visibility": null
         }
       ],
       "boarding_location_evidence": [
@@ -1818,10 +1899,10 @@
         },
         {
           "stop_id": "ts_terminal_san_quint_n",
-          "name": "Terminal de San Quintín",
-          "located": false,
-          "location_precision": "unlocated",
-          "stop_type": "terminal_unlocated"
+          "name": "Terminal de Autobuses ABC — San Quintín / Lázaro Cárdenas",
+          "located": true,
+          "location_precision": "DENUE_derived_business_directory_map_reference_not_verified_platform",
+          "stop_type": "intercity_terminal_reference"
         }
       ],
       "refreshes_baseline_id": "scenario_southern_bc"
@@ -1869,7 +1950,7 @@
       },
       "selected_dated_offer_count": 0,
       "finding": "The corridor is now geographically represented as approximate source-constrained highway linework, while current dated travel facts remain unknown. This row refreshes automatically if new qualifying offers are assembled.",
-      "cutoff": "2026-11-02",
+      "cutoff": "2026-11-03",
       "test_service_date": "2026-11-03",
       "status": "partial",
       "end_to_end_trip_ready": false,
@@ -1886,6 +1967,7 @@
         "ts_ensenada_secondary",
         "ts_abc_origins",
         "ts_osm_terminals",
+        "smr_src_wtrf_ensenada_2025",
         "ts_mexicali_secondary"
       ],
       "sources": [
@@ -1937,6 +2019,13 @@
           "url": "https://www.openstreetmap.org/copyright",
           "retrieved_at": "2026-11-01",
           "publication_date": null
+        },
+        {
+          "id": "smr_src_wtrf_ensenada_2025",
+          "title": "Where The Road Forks — ABC La Línea–Ensenada and local terminal access",
+          "url": "https://wheretheroadforks.com/how-to-travel-by-bus-from-tijuana-to-ensenada/",
+          "retrieved_at": "2026-11-03",
+          "publication_date": "2025-05-13"
         },
         {
           "id": "ts_mexicali_secondary",
@@ -2122,7 +2211,7 @@
         "Whether community-mapped island bus fragments are publicly usable/current",
         "Vehicle/terminal wheelchair access and any boat connection"
       ],
-      "cutoff": "2026-11-02",
+      "cutoff": "2026-11-03",
       "test_service_date": "2026-11-03",
       "status": "partial",
       "end_to_end_trip_ready": false,
@@ -2300,7 +2389,7 @@
         "Public airport–town operator, route, boarding, calendar and price",
         "State-line ground transfer and exact accessibility"
       ],
-      "cutoff": "2026-11-02",
+      "cutoff": "2026-11-03",
       "test_service_date": "2026-11-03",
       "status": "partial",
       "end_to_end_trip_ready": false,

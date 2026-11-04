@@ -1,0 +1,197 @@
+{
+  "bundle_sha256": "7259844a1e20d507e56dc7ec3871f2e18159f4ac59ab1531120ca82ebca4ee4f",
+  "checks": 38,
+  "errors": 0,
+  "results": [
+    {
+      "check": "unique_ids_sources",
+      "status": "pass",
+      "details": null
+    },
+    {
+      "check": "unique_ids_operators",
+      "status": "pass",
+      "details": null
+    },
+    {
+      "check": "unique_ids_routes",
+      "status": "pass",
+      "details": null
+    },
+    {
+      "check": "unique_ids_patterns",
+      "status": "pass",
+      "details": null
+    },
+    {
+      "check": "unique_ids_stops",
+      "status": "pass",
+      "details": null
+    },
+    {
+      "check": "unique_ids_pattern_stops",
+      "status": "pass",
+      "details": null
+    },
+    {
+      "check": "unique_ids_schedules",
+      "status": "pass",
+      "details": null
+    },
+    {
+      "check": "unique_ids_fares",
+      "status": "pass",
+      "details": null
+    },
+    {
+      "check": "unique_ids_service_calendars",
+      "status": "pass",
+      "details": null
+    },
+    {
+      "check": "unique_ids_gaps",
+      "status": "pass",
+      "details": null
+    },
+    {
+      "check": "unique_ids_coverage",
+      "status": "pass",
+      "details": null
+    },
+    {
+      "check": "unique_ids_reconciliation",
+      "status": "pass",
+      "details": null
+    },
+    {
+      "check": "unique_ids_inventory_leads",
+      "status": "pass",
+      "details": null
+    },
+    {
+      "check": "unique_ids_source_route_records",
+      "status": "pass",
+      "details": null
+    },
+    {
+      "check": "source_references_resolve",
+      "status": "pass",
+      "details": null
+    },
+    {
+      "check": "operator_foreign_keys",
+      "status": "pass",
+      "details": null
+    },
+    {
+      "check": "route_pattern_foreign_keys",
+      "status": "pass",
+      "details": null
+    },
+    {
+      "check": "airport_reference_associations_resolve",
+      "status": "pass",
+      "details": null
+    },
+    {
+      "check": "one_shared_reference_per_airport_no_new_points",
+      "status": "pass",
+      "details": null
+    },
+    {
+      "check": "reference_points_not_booths",
+      "status": "pass",
+      "details": null
+    },
+    {
+      "check": "no_fixed_geometry_or_polygons",
+      "status": "pass",
+      "details": null
+    },
+    {
+      "check": "no_business_hours_as_timetables",
+      "status": "pass",
+      "details": null
+    },
+    {
+      "check": "all_directory_pages_and_entries_accounted_for",
+      "status": "pass",
+      "details": null
+    },
+    {
+      "check": "seven_directory_provider_names_no_extra_fixed_route",
+      "status": "pass",
+      "details": null
+    },
+    {
+      "check": "shared_tta_saasa_phone_unmerged_warning",
+      "status": "pass",
+      "details": null
+    },
+    {
+      "check": "mas_taxis_not_eighth_provider",
+      "status": "pass",
+      "details": null
+    },
+    {
+      "check": "all_ten_fare_images_transcribed",
+      "status": "pass",
+      "details": null
+    },
+    {
+      "check": "184_destination_rows_706_price_cells",
+      "status": "pass",
+      "details": null
+    },
+    {
+      "check": "all706_cells_losslessly_represented_in73_fares",
+      "status": "pass",
+      "details": null
+    },
+    {
+      "check": "currency_and_effective_date_not_invented",
+      "status": "pass",
+      "details": null
+    },
+    {
+      "check": "visual_exception_prices_preserved",
+      "status": "pass",
+      "details": null
+    },
+    {
+      "check": "no_tariff_destination_generated_as_stop_or_route",
+      "status": "pass",
+      "details": null
+    },
+    {
+      "check": "historic2018_award_date_not_current_contract",
+      "status": "pass",
+      "details": null
+    },
+    {
+      "check": "accessibility_and_payment_unknown",
+      "status": "pass",
+      "details": null
+    },
+    {
+      "check": "no_invalid_normalized_free_fare",
+      "status": "pass",
+      "details": null
+    },
+    {
+      "check": "source_record_canonical_references",
+      "status": "pass",
+      "details": null
+    },
+    {
+      "check": "non_booth_airport_coordinates_retained",
+      "status": "pass",
+      "details": null
+    },
+    {
+      "check": "all_new_retrieval_dates_november3",
+      "status": "pass",
+      "details": null
+    }
+  ]
+}

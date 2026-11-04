@@ -1,0 +1,224 @@
+{
+  "source_detail_pages": 11,
+  "route_families": 5,
+  "direction_stopping_patterns": 10,
+  "schedules": 11,
+  "stops": 14,
+  "located_stops": 12,
+  "patterns": [
+    {
+      "source_route_id": "4",
+      "pattern_id": "cc_colef_pattern_4",
+      "geometry_vertices": 448,
+      "max_geodesic_edge_m": 262.8,
+      "located_timepoints": 2,
+      "unlocated_timepoints": 2,
+      "stop_path_offsets": [
+        {
+          "stop_id": "cc_colef_stop_efa4f4c13884e7",
+          "distance_to_source_path_m": 12.177
+        },
+        {
+          "stop_id": "cc_colef_stop_6004f0ef75ef0b",
+          "distance_to_source_path_m": 11.311
+        }
+      ]
+    },
+    {
+      "source_route_id": "10",
+      "pattern_id": "cc_colef_pattern_10",
+      "geometry_vertices": 329,
+      "max_geodesic_edge_m": 250.641,
+      "located_timepoints": 2,
+      "unlocated_timepoints": 0,
+      "stop_path_offsets": [
+        {
+          "stop_id": "cc_colef_stop_43ee68ebb3c08f",
+          "distance_to_source_path_m": 10.431
+        },
+        {
+          "stop_id": "cc_colef_stop_d599c5b922a29f",
+          "distance_to_source_path_m": 2.63
+        }
+      ]
+    },
+    {
+      "source_route_id": "16",
+      "pattern_id": "cc_colef_pattern_16",
+      "geometry_vertices": 329,
+      "max_geodesic_edge_m": 250.641,
+      "located_timepoints": 2,
+      "unlocated_timepoints": 2,
+      "stop_path_offsets": [
+        {
+          "stop_id": "cc_colef_stop_43ee68ebb3c08f",
+          "distance_to_source_path_m": 10.431
+        },
+        {
+          "stop_id": "cc_colef_stop_d599c5b922a29f",
+          "distance_to_source_path_m": 2.63
+        }
+      ]
+    },
+    {
+      "source_route_id": "23",
+      "pattern_id": "cc_colef_pattern_23",
+      "geometry_vertices": 683,
+      "max_geodesic_edge_m": 1345.558,
+      "located_timepoints": 2,
+      "unlocated_timepoints": 0,
+      "stop_path_offsets": [
+        {
+          "stop_id": "cc_colef_stop_e2ddf224a0403e",
+          "distance_to_source_path_m": 2.042
+        },
+        {
+          "stop_id": "cc_colef_stop_14208e113cd844",
+          "distance_to_source_path_m": 1.08
+        }
+      ]
+    },
+    {
+      "source_route_id": "22",
+      "pattern_id": "cc_colef_pattern_22",
+      "geometry_vertices": 649,
+      "max_geodesic_edge_m": 1839.778,
+      "located_timepoints": 2,
+      "unlocated_timepoints": 0,
+      "stop_path_offsets": [
+        {
+          "stop_id": "cc_colef_stop_14208e113cd844",
+          "distance_to_source_path_m": 1.08
+        },
+        {
+          "stop_id": "cc_colef_stop_e2ddf224a0403e",
+          "distance_to_source_path_m": 23.137
+        }
+      ]
+    },
+    {
+      "source_route_id": "11",
+      "pattern_id": "cc_colef_pattern_11",
+      "geometry_vertices": 611,
+      "max_geodesic_edge_m": 1345.558,
+      "located_timepoints": 2,
+      "unlocated_timepoints": 0,
+      "stop_path_offsets": [
+        {
+          "stop_id": "cc_colef_stop_43ee68ebb3c08f",
+          "distance_to_source_path_m": 10.431
+        },
+        {
+          "stop_id": "cc_colef_stop_1c337789297e17",
+          "distance_to_source_path_m": 4.2
+        }
+      ]
+    },
+    {
+      "source_route_id": "27",
+      "pattern_id": "cc_colef_pattern_27_28",
+      "geometry_vertices": 519,
+      "max_geodesic_edge_m": 1345.558,
+      "located_timepoints": 2,
+      "unlocated_timepoints": 0,
+      "stop_path_offsets": [
+        {
+          "stop_id": "cc_colef_stop_bfefdfe3192d60",
+          "distance_to_source_path_m": 8.241
+        },
+        {
+          "stop_id": "cc_colef_stop_8b6b503896c935",
+          "distance_to_source_path_m": 9.423
+        }
+      ]
+    },
+    {
+      "source_route_id": "28",
+      "pattern_id": "cc_colef_pattern_27_28",
+      "geometry_vertices": 519,
+      "max_geodesic_edge_m": 1345.558,
+      "located_timepoints": 2,
+      "unlocated_timepoints": 0,
+      "stop_path_offsets": [
+        {
+          "stop_id": "cc_colef_stop_bfefdfe3192d60",
+          "distance_to_source_path_m": 8.241
+        },
+        {
+          "stop_id": "cc_colef_stop_8b6b503896c935",
+          "distance_to_source_path_m": 9.423
+        }
+      ]
+    },
+    {
+      "source_route_id": "25",
+      "pattern_id": "cc_colef_pattern_25",
+      "geometry_vertices": 690,
+      "max_geodesic_edge_m": 1582.679,
+      "located_timepoints": 4,
+      "unlocated_timepoints": 0,
+      "stop_path_offsets": [
+        {
+          "stop_id": "cc_colef_stop_bfefdfe3192d60",
+          "distance_to_source_path_m": 8.241
+        },
+        {
+          "stop_id": "cc_colef_stop_b3e8953af4e6b5",
+          "distance_to_source_path_m": 0.024
+        },
+        {
+          "stop_id": "cc_colef_stop_817fe161a5bff9",
+          "distance_to_source_path_m": 0.35
+        },
+        {
+          "stop_id": "cc_colef_stop_8b6b503896c935",
+          "distance_to_source_path_m": 9.423
+        }
+      ]
+    },
+    {
+      "source_route_id": "26",
+      "pattern_id": "cc_colef_pattern_26",
+      "geometry_vertices": 865,
+      "max_geodesic_edge_m": 483.434,
+      "located_timepoints": 2,
+      "unlocated_timepoints": 0,
+      "stop_path_offsets": [
+        {
+          "stop_id": "cc_colef_stop_8b6b503896c935",
+          "distance_to_source_path_m": 9.615
+        },
+        {
+          "stop_id": "cc_colef_stop_83e80e2156f9f5",
+          "distance_to_source_path_m": 0.539
+        }
+      ]
+    },
+    {
+      "source_route_id": "24",
+      "pattern_id": "cc_colef_pattern_24",
+      "geometry_vertices": 994,
+      "max_geodesic_edge_m": 483.434,
+      "located_timepoints": 4,
+      "unlocated_timepoints": 0,
+      "stop_path_offsets": [
+        {
+          "stop_id": "cc_colef_stop_8b6b503896c935",
+          "distance_to_source_path_m": 9.615
+        },
+        {
+          "stop_id": "cc_colef_stop_817fe161a5bff9",
+          "distance_to_source_path_m": 0.35
+        },
+        {
+          "stop_id": "cc_colef_stop_b3e8953af4e6b5",
+          "distance_to_source_path_m": 0.33
+        },
+        {
+          "stop_id": "cc_colef_stop_83e80e2156f9f5",
+          "distance_to_source_path_m": 0.539
+        }
+      ]
+    }
+  ]
+}

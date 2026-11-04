@@ -9,7 +9,7 @@ import matplotlib.pyplot as plt
 from matplotlib.lines import Line2D
 from matplotlib.patches import Polygon
 
-from build import COLORS, category, home
+from build import COLORS, category, home, uncertain
 
 ROOT=Path(__file__).resolve().parents[1]
 
@@ -34,9 +34,11 @@ def draw(ax,data,reference,bounds,title,air=False):
     routeindex={r["id"]:r for r in data["routes"]}
     for p in data["route_patterns"]:
         r=routeindex[p["route_id"]]
+        if p.get('quality_flag'):continue
         schematic=p.get("geometry_class")=="schematic_connection"
         if schematic and (not air or not r["id"].startswith("core_asg")):continue
         _,style=home(r)
+        if uncertain(p):style='uncertain'
         for line in lineparts(p.get("geometry")):
             xs,ys=zip(*[coord[:2] for coord in line])
             ax.plot(xs,ys,color="#"+COLORS[style],linewidth=0.65 if not schematic else 1.5,alpha=0.65 if not schematic else 0.9,zorder=3,linestyle="--" if schematic else "-")
@@ -64,11 +66,11 @@ def main():
             ((-116.85,-113.8,27.8,32.0),"Island access · ASG links are schematic",True)]
     for ax,(bounds,title,air) in zip(axs.flat,panels):draw(ax,data,ref,bounds,title,air)
     fig.suptitle("Baja California passenger transport · evidence inventory",fontsize=20,fontweight="bold",x=0.02,ha="left")
-    handles=[Line2D([0],[0],color="#"+COLORS[k],lw=2,label=label) for k,label in [("bus","Local/trunk"),("taxi","Shared taxi/calafia"),("rural","Rural/regional"),("eligible","Eligibility service"),("external","External feeder"),("uncertain","Uncertain/historical"),("air","Schematic air")]]
-    fig.legend(handles=handles,loc="outside lower center",ncol=7,frameon=False,fontsize=9)
-    fig.text(0.02,0.025,"Cutoff: 2026-11-01. Lines and points show published source data, not observed operation. Unknown routes have no invented line.\nReference: INEGI Marco Geoestadístico, December 2025; statistical boundaries transformed to WGS84. No external basemap used.",fontsize=8,color="#516067")
+    handles=[Line2D([0],[0],color="#"+COLORS[k],lw=2,label=label) for k,label in [("bus","Local/trunk"),("taxi","Shared taxi/calafia"),("rural","Rural/regional"),("through","Interstate/through"),("eligible","Eligibility service"),("external","External feeder"),("uncertain","Uncertain/historical"),("air","Schematic air")]]
+    fig.legend(handles=handles,loc="outside lower center",ncol=8,frameon=False,fontsize=8.5)
+    fig.text(0.02,0.025,f"Research updated: {data['metadata']['cutoff']}. Evidence overview includes optional historical/eligibility layers; flagged geometry is omitted. No observed operation.\nReference: INEGI Marco Geoestadístico, December 2025; statistical boundaries transformed to WGS84. No external basemap used.",fontsize=8,color="#516067")
     fig.savefig(out/"coverage_preview.png",dpi=180,bbox_inches="tight");fig.savefig(out/"coverage_preview.pdf",bbox_inches="tight");plt.close(fig)
-    (out/"README.md").write_text("# Rendered previews\n\n`coverage_preview.png` and `.pdf` are rendered from delivered canonical geometry and INEGI statistical boundaries, without an external basemap. They show the geographic distribution of available evidence, including uncertainty and missing southern coverage. They are not independent confirmation of vehicle operation.\n\nGoogle Earth screenshots, when present, are actual viewer captures described in `viewer_test.json`; they have separate basemap attribution embedded by the application.\n",encoding="utf-8")
+    (out/"README.md").write_text("# Rendered previews\n\n`coverage_preview.png` and `.pdf` are rendered from delivered canonical geometry and INEGI statistical boundaries, without an external basemap. They include optional historical and eligibility layers, omit source-conflicting geometry, and show the geographic distribution of evidence rather than the default Google Earth layer state. They are not independent confirmation of vehicle operation.\n\nGoogle Earth screenshots in `google_earth/` are actual viewer captures described in `../audits/GOOGLE_EARTH_REVIEW.md`; basemap attribution remains embedded by the application.\n",encoding="utf-8")
 
 
 if __name__=="__main__":main()

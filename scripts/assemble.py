@@ -61,9 +61,9 @@ def assemble():
     # Missing targets and conflicting new IDs fail rather than silently replacing
     # evidence. Arrays in a patch are intentional replacements; omitted fields
     # retain their previous values, and explicit null clears a field.
-    batches=[(part,"bundle.json") for part in ["expansion_core","expansion_tijuana","expansion_intercity","expansion_south"]]+[("expansion_south","alignment_updates.json")]
+    batches=[(part,"bundle.json") for part in ["expansion_core","expansion_tijuana","expansion_intercity","expansion_south"]]+[("expansion_south","alignment_updates.json")]+[(part,"bundle.json") for part in ["continuation_core","continuation_north","continuation_south","safety_map_review"]]+[("continuation_north","abc_corridor_updates.json"),("continuation_airport_ground","bundle.json")]
     for part,filename in batches:
-        batch_id=part+("_alignment" if filename=="alignment_updates.json" else "")
+        batch_id=part+("_alignment" if filename=="alignment_updates.json" else "_"+Path(filename).stem if filename!="bundle.json" else "")
         path=ROOT/"research"/part/filename
         if not path.exists():path=ROOT/"research/checkpoints"/part/filename
         if not path.exists():continue
@@ -173,13 +173,15 @@ def assemble():
         if not pattern.get("geometry"):pattern["geometry_class"]="unknown"
     # Foreign IDs remain exact; generate grouped evidence only from actual row
     # source references. Unknown facts are not promoted to sourced claims.
+    sourceindex={s['id']:s for s in data['sources']}
     for table in ["routes","route_patterns","stops","departures_or_frequency_bands","fares","travel_time_estimates","crossings"]:
         for row in data[table]:
             row.setdefault("source_ids",[])
             if not row["source_ids"] and row.get("pattern_id") in pindex:row["source_ids"]=pindex[row["pattern_id"]].get("source_ids",[])
             if row["source_ids"]:
-                data["field_evidence"].append(dict(id="assembled_evidence_"+table+"_"+row["id"],entity_type=table,entity_id=row["id"],field_group="non-null source-derived attributes; interpretation and confidence retained on row",source_ids=row["source_ids"],evidence_type=row.get("evidence_type","published_source"),locator=row.get("source_feature_id",row.get("source_route_id",row.get("source_id"))),interpretation=row.get("notes"),retrieved_at="2026-11-01"))
-    data["metadata"]={"title":"Baja California passenger transport evidence inventory","cutoff":"2026-11-02","initial_research_cutoff":"2026-11-01","service_window_basis":"Original commissioned audit window retained during expanded revision","cutoff_timezone":"America/Los_Angeles","window_start":"2026-11-01","window_end":"2026-11-28","seasonal_horizon_end":"2027-11-01","exhaustive":False,"version":"2026.11.02-research.2","revision_date":"2026-11-02","observed_operations":False,"limitations":"Public-source research inventory; current operating roster and complete28-day timetables not established. See coverage/gaps; no blanket open-data license.","null_convention":"JSON null / blank CSV means unknown or not supplied; not zero. Empty arrays mean no linked records discovered, not proven no service.","route_aliases":aliases}
+                retrievals={sid:sourceindex.get(sid,{}).get('retrieved_at') for sid in row['source_ids']}
+                data["field_evidence"].append(dict(id="assembled_evidence_"+table+"_"+row["id"],entity_type=table,entity_id=row["id"],field_group="non-null source-derived attributes; interpretation and confidence retained on row",source_ids=row["source_ids"],evidence_type=row.get("evidence_type","published_source"),locator=row.get("source_feature_id",row.get("source_route_id",row.get("source_id"))),interpretation=row.get("notes"),source_retrieval_dates=retrievals,retrieved_at=max((v for v in retrievals.values() if v),default=None)))
+    data["metadata"]={"title":"Baja California passenger transport evidence inventory","cutoff":"2026-11-03","initial_research_cutoff":"2026-11-01","previous_release_cutoff":"2026-11-02","service_window_basis":"Original commissioned November1–28 audit retained for comparison; continuation queries retain their exact dates, including supplemental November29. Complete rolling28-day coverage is not established.","cutoff_timezone":"America/Los_Angeles","window_start":"2026-11-01","window_end":"2026-11-28","continuation_target_window_start":"2026-11-03","continuation_target_window_end":"2026-11-30","seasonal_horizon_end":"2027-11-01","exhaustive":False,"version":"2026.11.03-research.3","revision_date":"2026-11-03","observed_operations":False,"limitations":"Public-source research inventory; current operating roster and complete28-day timetables not established. See coverage/gaps; no blanket open-data license.","null_convention":"JSON null / blank CSV means unknown or not supplied; not zero. Empty arrays mean no linked records discovered, not proven no service.","route_aliases":aliases}
     (ROOT/"data").mkdir(exist_ok=True)
     target=ROOT/"data/canonical.json"
     target.write_text(json.dumps(data,ensure_ascii=False,indent=2),encoding="utf-8")

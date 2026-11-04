@@ -1,0 +1,11 @@
+{
+  "url": "https://autobusesaguila.com/",
+  "retrieved_at": "2026-11-03",
+  "homepage_http_status": 200,
+  "public_origins_status": 200,
+  "observed_publisher_message": "Request not allowed due to WAF block.",
+  "origin_destination_input_controls_present": false,
+  "outcome": "publisher_access_stop_before_search",
+  "interaction": "No controls selected; no cached backend replay; no offer/seat selected, hold or booking",
+  "cache_manifest_private": "cache/aguila_ordinary_manifest.json"
+}

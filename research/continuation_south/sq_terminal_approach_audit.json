@@ -1,0 +1,49 @@
+{
+  "status": "pass",
+  "source_reference": "Geofabrik Mexico2026-10-31 OSM snapshot used by expansion_intercity; source-road reference is not service evidence",
+  "audit": [
+    {
+      "pattern_id": "cs_abc_sq_terminal_approach_outbound",
+      "parent_pattern_id": "ts_abc_reported_ensenada_san_quint_n_outbound",
+      "parent_geometry_sha256": "29b02ccdd523f3e978eb54b69d422fc7d3ca6f45037880562923efd2c9eea7f6",
+      "previous_terminal_to_geometry_metres": 4804.996,
+      "road_length_km": 5.652,
+      "source_way_ids": [
+        243800900,
+        755234664,
+        755237352,
+        755237351,
+        755237354
+      ],
+      "original_vertices_retained": 57,
+      "maximum_edge_metres": 559.76,
+      "exact_shared_parent_road_node": true,
+      "parent_join_gap_metres": 0.0,
+      "terminal_point_unchanged": true,
+      "remaining_terminal_road_offset_metres": 89.498,
+      "no_final_frontage_connector": true,
+      "independent_directed_road_solution": true
+    },
+    {
+      "pattern_id": "cs_abc_sq_terminal_approach_inbound",
+      "parent_pattern_id": "ts_abc_reported_ensenada_san_quint_n_inbound",
+      "parent_geometry_sha256": "b26ff5454682540f566b01b8ed1c1037f242401099ca714d27ed3f2e472e56f4",
+      "previous_terminal_to_geometry_metres": 4805.389,
+      "road_length_km": 5.64,
+      "source_way_ids": [
+        755237353,
+        334118378,
+        755234663,
+        243800900
+      ],
+      "original_vertices_retained": 62,
+      "maximum_edge_metres": 449.782,
+      "exact_shared_parent_road_node": true,
+      "parent_join_gap_metres": 0.0,
+      "terminal_point_unchanged": true,
+      "remaining_terminal_road_offset_metres": 89.498,
+      "no_final_frontage_connector": true,
+      "independent_directed_road_solution": true
+    }
+  ]
+}

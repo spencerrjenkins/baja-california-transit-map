@@ -1,0 +1,365 @@
+{
+  "source_url": "https://download.geofabrik.de/north-america/mexico-latest.osm.pbf",
+  "snapshot": "2026-10-31T21:23:06Z",
+  "source_sha256": "aafa71fbee7709f2f7ce5b5bb0cdadf0429291636b97687a2626118670d39ee5",
+  "count": 26,
+  "seconds": 1.45,
+  "method": "Explicit amenity=taxi OSM nodes spatially covered by supplied current INEGI statistical municipality polygons. No street-side assignment, service zone, operator, public access or current operation inferred beyond source tags.",
+  "rights": "© OpenStreetMap contributors, ODbL1.0",
+  "points": [
+    {
+      "osm_type": "node",
+      "osm_id": 1641423229,
+      "lat": 32.5571882,
+      "lon": -116.6309161,
+      "tags": {
+        "amenity": "taxi",
+        "name": "taxis amarillos"
+      },
+      "municipality": "Tecate",
+      "geography_code": "02003",
+      "source_timestamp": "2012-02-21 03:14:49+00:00",
+      "version": 1
+    },
+    {
+      "osm_type": "node",
+      "osm_id": 1899485489,
+      "lat": 32.4857101,
+      "lon": -116.8515579,
+      "tags": {
+        "amenity": "taxi",
+        "name": "taxis libres"
+      },
+      "municipality": "Tijuana",
+      "geography_code": "02004",
+      "source_timestamp": "2012-09-06 02:48:09+00:00",
+      "version": 2
+    },
+    {
+      "osm_type": "node",
+      "osm_id": 1924012580,
+      "lat": 32.5301741,
+      "lon": -116.9672683,
+      "tags": {
+        "amenity": "taxi"
+      },
+      "municipality": "Tijuana",
+      "geography_code": "02004",
+      "source_timestamp": "2017-09-04 14:03:04+00:00",
+      "version": 4
+    },
+    {
+      "osm_type": "node",
+      "osm_id": 1924028312,
+      "lat": 32.529848,
+      "lon": -116.9680129,
+      "tags": {
+        "amenity": "taxi",
+        "name": "Taxis dorados y autobuses azul y blanco"
+      },
+      "municipality": "Tijuana",
+      "geography_code": "02004",
+      "source_timestamp": "2017-09-04 14:03:03+00:00",
+      "version": 3
+    },
+    {
+      "osm_type": "node",
+      "osm_id": 1924201019,
+      "lat": 32.4862836,
+      "lon": -117.0922139,
+      "tags": {
+        "amenity": "taxi",
+        "name": "Cierre de circuto"
+      },
+      "municipality": "Tijuana",
+      "geography_code": "02004",
+      "source_timestamp": "2012-09-20 21:13:30+00:00",
+      "version": 1
+    },
+    {
+      "osm_type": "node",
+      "osm_id": 3767023572,
+      "lat": 32.6281585,
+      "lon": -115.2476305,
+      "tags": {
+        "amenity": "taxi"
+      },
+      "municipality": "Mexicali",
+      "geography_code": "02002",
+      "source_timestamp": "2015-10-01 09:53:43+00:00",
+      "version": 1
+    },
+    {
+      "osm_type": "node",
+      "osm_id": 4314964746,
+      "lat": 32.5352986,
+      "lon": -117.030523,
+      "tags": {
+        "amenity": "taxi"
+      },
+      "municipality": "Tijuana",
+      "geography_code": "02004",
+      "source_timestamp": "2017-07-05 01:43:30+00:00",
+      "version": 2
+    },
+    {
+      "osm_type": "node",
+      "osm_id": 5807426624,
+      "lat": 32.4885059,
+      "lon": -116.9053073,
+      "tags": {
+        "amenity": "taxi",
+        "name": "Naranja y plata"
+      },
+      "municipality": "Tijuana",
+      "geography_code": "02004",
+      "source_timestamp": "2018-08-03 16:45:22+00:00",
+      "version": 1
+    },
+    {
+      "osm_type": "node",
+      "osm_id": 6617446830,
+      "lat": 32.5143986,
+      "lon": -116.9994576,
+      "tags": {
+        "amenity": "taxi"
+      },
+      "municipality": "Tijuana",
+      "geography_code": "02004",
+      "source_timestamp": "2019-07-15 19:15:20+00:00",
+      "version": 1
+    },
+    {
+      "osm_type": "node",
+      "osm_id": 6670821180,
+      "lat": 32.4617235,
+      "lon": -116.9269231,
+      "tags": {
+        "amenity": "taxi",
+        "name": "Taxis Cañon del Saenz"
+      },
+      "municipality": "Tijuana",
+      "geography_code": "02004",
+      "source_timestamp": "2019-08-01 18:14:26+00:00",
+      "version": 1
+    },
+    {
+      "osm_type": "node",
+      "osm_id": 7070449824,
+      "lat": 31.8504102,
+      "lon": -116.6048868,
+      "tags": {
+        "amenity": "taxi"
+      },
+      "municipality": "Ensenada",
+      "geography_code": "02001",
+      "source_timestamp": "2019-12-19 20:25:45+00:00",
+      "version": 1
+    },
+    {
+      "osm_type": "node",
+      "osm_id": 7070465154,
+      "lat": 31.8502308,
+      "lon": -116.6048031,
+      "tags": {
+        "amenity": "taxi"
+      },
+      "municipality": "Ensenada",
+      "geography_code": "02001",
+      "source_timestamp": "2019-12-19 20:33:04+00:00",
+      "version": 1
+    },
+    {
+      "osm_type": "node",
+      "osm_id": 9265278858,
+      "lat": 32.5002027,
+      "lon": -116.9685228,
+      "tags": {
+        "amenity": "taxi",
+        "name": "5 y 10"
+      },
+      "municipality": "Tijuana",
+      "geography_code": "02004",
+      "source_timestamp": "2021-11-19 00:11:25+00:00",
+      "version": 1
+    },
+    {
+      "osm_type": "node",
+      "osm_id": 9418959610,
+      "lat": 32.5410526,
+      "lon": -117.0251005,
+      "tags": {
+        "amenity": "taxi",
+        "name": "Taxis Linea Internacional"
+      },
+      "municipality": "Tijuana",
+      "geography_code": "02004",
+      "source_timestamp": "2022-01-14 18:43:14+00:00",
+      "version": 1
+    },
+    {
+      "osm_type": "node",
+      "osm_id": 9427190736,
+      "lat": 32.5461513,
+      "lon": -116.9383894,
+      "tags": {
+        "amenity": "taxi",
+        "name": "Taxis Linea Internacional",
+        "source": "survey;bing"
+      },
+      "municipality": "Tijuana",
+      "geography_code": "02004",
+      "source_timestamp": "2022-01-18 04:49:47+00:00",
+      "version": 1
+    },
+    {
+      "osm_type": "node",
+      "osm_id": 9659741466,
+      "lat": 32.5092001,
+      "lon": -116.9931087,
+      "tags": {
+        "amenity": "taxi"
+      },
+      "municipality": "Tijuana",
+      "geography_code": "02004",
+      "source_timestamp": "2022-06-07 21:16:08+00:00",
+      "version": 2
+    },
+    {
+      "osm_type": "node",
+      "osm_id": 9675502739,
+      "lat": 32.5301941,
+      "lon": -117.1142543,
+      "tags": {
+        "amenity": "taxi",
+        "name": "Plaza Coronado"
+      },
+      "municipality": "Tijuana",
+      "geography_code": "02004",
+      "source_timestamp": "2022-04-18 19:55:56+00:00",
+      "version": 1
+    },
+    {
+      "osm_type": "node",
+      "osm_id": 9675502811,
+      "lat": 32.5288789,
+      "lon": -117.1193288,
+      "tags": {
+        "amenity": "taxi",
+        "name": "Walmart Pedregal"
+      },
+      "municipality": "Tijuana",
+      "geography_code": "02004",
+      "source_timestamp": "2022-04-18 19:55:56+00:00",
+      "version": 1
+    },
+    {
+      "osm_type": "node",
+      "osm_id": 9675503151,
+      "lat": 32.5322692,
+      "lon": -117.1144919,
+      "tags": {
+        "amenity": "taxi"
+      },
+      "municipality": "Tijuana",
+      "geography_code": "02004",
+      "source_timestamp": "2022-04-18 19:55:56+00:00",
+      "version": 1
+    },
+    {
+      "osm_type": "node",
+      "osm_id": 9760024994,
+      "lat": 32.5409209,
+      "lon": -117.0251448,
+      "tags": {
+        "amenity": "taxi",
+        "source": "survey;bing"
+      },
+      "municipality": "Tijuana",
+      "geography_code": "02004",
+      "source_timestamp": "2022-05-21 19:02:10+00:00",
+      "version": 1
+    },
+    {
+      "osm_type": "node",
+      "osm_id": 9802652537,
+      "lat": 32.5094242,
+      "lon": -116.9927281,
+      "tags": {
+        "amenity": "taxi"
+      },
+      "municipality": "Tijuana",
+      "geography_code": "02004",
+      "source_timestamp": "2022-06-07 21:16:08+00:00",
+      "version": 1
+    },
+    {
+      "osm_type": "node",
+      "osm_id": 9980775142,
+      "lat": 32.492656,
+      "lon": -116.9341239,
+      "tags": {
+        "amenity": "taxi",
+        "name": "Macroplaza",
+        "website": "https://transporte.colef.mx/Ruta.aspx?id=2&lugar=Seleccione%20su%20origen"
+      },
+      "municipality": "Tijuana",
+      "geography_code": "02004",
+      "source_timestamp": "2022-08-26 23:10:37+00:00",
+      "version": 1
+    },
+    {
+      "osm_type": "node",
+      "osm_id": 10294402916,
+      "lat": 30.7277397,
+      "lon": -115.9905847,
+      "tags": {
+        "amenity": "taxi"
+      },
+      "municipality": "San Quintín",
+      "geography_code": "02006",
+      "source_timestamp": "2022-12-30 02:50:08+00:00",
+      "version": 1
+    },
+    {
+      "osm_type": "node",
+      "osm_id": 11119822093,
+      "lat": 30.8396355,
+      "lon": -116.0605969,
+      "tags": {
+        "amenity": "taxi"
+      },
+      "municipality": "San Quintín",
+      "geography_code": "02006",
+      "source_timestamp": "2023-08-16 18:14:14+00:00",
+      "version": 1
+    },
+    {
+      "osm_type": "node",
+      "osm_id": 11747269887,
+      "lat": 32.5095112,
+      "lon": -116.9751441,
+      "tags": {
+        "amenity": "taxi"
+      },
+      "municipality": "Tijuana",
+      "geography_code": "02004",
+      "source_timestamp": "2024-03-20 05:56:23+00:00",
+      "version": 1
+    },
+    {
+      "osm_type": "node",
+      "osm_id": 13719753704,
+      "lat": 32.4498922,
+      "lon": -116.988787,
+      "tags": {
+        "amenity": "taxi",
+        "name": "Parada de autobús"
+      },
+      "municipality": "Tijuana",
+      "geography_code": "02004",
+      "source_timestamp": "2026-04-09 23:43:22+00:00",
+      "version": 1
+    }
+  ]
+}

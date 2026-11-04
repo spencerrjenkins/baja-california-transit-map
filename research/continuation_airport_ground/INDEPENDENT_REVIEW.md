@@ -1,0 +1,7 @@
+# Independent airport bundle review
+
+Reviewer: `/root/southern_operating_networks`, read-only cross-review on 2026-11-03. Reviewed stable bundle SHA256 `7259844a1e20d507e56dc7ec3871f2e18159f4ac59ab1531120ca82ebca4ee4f`. The reviewer did not edit this bundle or its sources; this record summarizes the returned findings.
+
+The reviewer independently expanded all grouped fare records and compared every `(source row ID, vehicle, capacity, amount)` tuple with the retained tariff-fact table: all 706 cells agree across 184 source rows and 73 grouped fares. All 16 directory listings have a disposition. Currency, effective dates and service dates remain null, and no geometry, schedules or stops are invented. All seven pattern associations reuse only existing airport references, with null sequence and an explicit reference-not-boarding role. Cross-bundle foreign keys resolve.
+
+TTA/Servicios Auxiliares shared-phone uncertainty and Más Taxis brand uncertainty remain explicit. The public inbound-MXL reservation offer is distinguished from permission to collect passengers at MXL. An initial prose count of 83 fares was corrected to 73 before the stable hash above; the reviewer reread the corrected bundle and confirmed the count. No material interpretation or relationship issue remained in this bounded review. This was not an operational survey or a second visual transcription of the source images.

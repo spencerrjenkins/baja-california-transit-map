@@ -1,0 +1,497 @@
+[
+  {
+    "coordinate": [
+      -116.73356,
+      32.5081809
+    ],
+    "distance_metres_epsg3857": 3.037,
+    "nearest_road_name": "Calle Paseo Del Campo",
+    "nearest_road_osm_way_id": 165401027
+  },
+  {
+    "coordinate": [
+      -116.7332623,
+      32.5037909
+    ],
+    "distance_metres_epsg3857": 1.414,
+    "nearest_road_name": "Calle Paseo Del Campo",
+    "nearest_road_osm_way_id": 165401029
+  },
+  {
+    "coordinate": [
+      -116.7302852,
+      32.5012822
+    ],
+    "distance_metres_epsg3857": 12.035,
+    "nearest_road_name": "Calle Paseo Del Campo",
+    "nearest_road_osm_way_id": 165401029
+  },
+  {
+    "coordinate": [
+      -116.7279035,
+      32.4970173
+    ],
+    "distance_metres_epsg3857": 10.981,
+    "nearest_road_name": "Calle Paseo Del Campo",
+    "nearest_road_osm_way_id": 165401027
+  },
+  {
+    "coordinate": [
+      -116.7271592,
+      32.4912468
+    ],
+    "distance_metres_epsg3857": 5.243,
+    "nearest_road_name": null,
+    "nearest_road_osm_way_id": 761284964
+  },
+  {
+    "coordinate": [
+      -116.7265638,
+      32.4896159
+    ],
+    "distance_metres_epsg3857": 6.155,
+    "nearest_road_name": null,
+    "nearest_road_osm_way_id": 761284965
+  },
+  {
+    "coordinate": [
+      -116.7247775,
+      32.4889887
+    ],
+    "distance_metres_epsg3857": 8.978,
+    "nearest_road_name": null,
+    "nearest_road_osm_way_id": 952327541
+  },
+  {
+    "coordinate": [
+      -116.7207584,
+      32.4881105
+    ],
+    "distance_metres_epsg3857": 4.172,
+    "nearest_road_name": "Carretera Mexicali - Tijuana",
+    "nearest_road_osm_way_id": 313310760
+  },
+  {
+    "coordinate": [
+      -116.7183767,
+      32.4933794
+    ],
+    "distance_metres_epsg3857": 20.779,
+    "nearest_road_name": "Carretera Mexicali - Tijuana",
+    "nearest_road_osm_way_id": 313310760
+  },
+  {
+    "coordinate": [
+      -116.7159951,
+      32.5011568
+    ],
+    "distance_metres_epsg3857": 2.451,
+    "nearest_road_name": "Carretera Mexicali - Tijuana",
+    "nearest_road_osm_way_id": 787794181
+  },
+  {
+    "coordinate": [
+      -116.7148042,
+      32.5062995
+    ],
+    "distance_metres_epsg3857": 6.512,
+    "nearest_road_name": "Carretera Mexicali - Tijuana",
+    "nearest_road_osm_way_id": 313343394
+  },
+  {
+    "coordinate": [
+      -116.7140599,
+      32.5075537
+    ],
+    "distance_metres_epsg3857": 9.111,
+    "nearest_road_name": "Carretera Mexicali - Tijuana",
+    "nearest_road_osm_way_id": 313342177
+  },
+  {
+    "coordinate": [
+      -116.7121248,
+      32.5083063
+    ],
+    "distance_metres_epsg3857": 16.327,
+    "nearest_road_name": null,
+    "nearest_road_osm_way_id": 765787241
+  },
+  {
+    "coordinate": [
+      -116.7082546,
+      32.5100622
+    ],
+    "distance_metres_epsg3857": 49.556,
+    "nearest_road_name": "Carretera Mexicali - Tijuana",
+    "nearest_road_osm_way_id": 313342177
+  },
+  {
+    "coordinate": [
+      -116.7070638,
+      32.511191
+    ],
+    "distance_metres_epsg3857": 9.232,
+    "nearest_road_name": "Carretera Mexicali - Tijuana",
+    "nearest_road_osm_way_id": 313342177
+  },
+  {
+    "coordinate": [
+      -116.7037889,
+      32.5115673
+    ],
+    "distance_metres_epsg3857": 6.075,
+    "nearest_road_name": "Carretera Mexicali - Tijuana",
+    "nearest_road_osm_way_id": 313342177
+  },
+  {
+    "coordinate": [
+      -116.6960485,
+      32.5145774
+    ],
+    "distance_metres_epsg3857": 38.96,
+    "nearest_road_name": null,
+    "nearest_road_osm_way_id": 951985602
+  },
+  {
+    "coordinate": [
+      -116.6933691,
+      32.5232307
+    ],
+    "distance_metres_epsg3857": 36.963,
+    "nearest_road_name": "Carretera Mexicali - Tijuana",
+    "nearest_road_osm_way_id": 787797077
+  },
+  {
+    "coordinate": [
+      -116.6906897,
+      32.528623
+    ],
+    "distance_metres_epsg3857": 8.999,
+    "nearest_road_name": "Carretera Mexicali - Tijuana",
+    "nearest_road_osm_way_id": 492689469
+  },
+  {
+    "coordinate": [
+      -116.6874149,
+      32.5316325
+    ],
+    "distance_metres_epsg3857": 53.352,
+    "nearest_road_name": "Carretera Mexicali - Tijuana",
+    "nearest_road_osm_way_id": 492689469
+  },
+  {
+    "coordinate": [
+      -116.6848843,
+      32.5341403
+    ],
+    "distance_metres_epsg3857": 16.399,
+    "nearest_road_name": null,
+    "nearest_road_osm_way_id": 869959698
+  },
+  {
+    "coordinate": [
+      -116.6828004,
+      32.5367734
+    ],
+    "distance_metres_epsg3857": 0.741,
+    "nearest_road_name": "Carretera Mexicali - Tijuana",
+    "nearest_road_osm_way_id": 519207239
+  },
+  {
+    "coordinate": [
+      -116.6820561,
+      32.5385288
+    ],
+    "distance_metres_epsg3857": 3.541,
+    "nearest_road_name": "Carretera Mexicali - Tijuana",
+    "nearest_road_osm_way_id": 519207239
+  },
+  {
+    "coordinate": [
+      -116.6823538,
+      32.5404096
+    ],
+    "distance_metres_epsg3857": 9.689,
+    "nearest_road_name": "Carretera Mexicali - Tijuana",
+    "nearest_road_osm_way_id": 492689469
+  },
+  {
+    "coordinate": [
+      -116.6820561,
+      32.5410365
+    ],
+    "distance_metres_epsg3857": 5.565,
+    "nearest_road_name": "Carretera Mexicali - Tijuana",
+    "nearest_road_osm_way_id": 492689469
+  },
+  {
+    "coordinate": [
+      -116.6743156,
+      32.5470545
+    ],
+    "distance_metres_epsg3857": 14.268,
+    "nearest_road_name": null,
+    "nearest_road_osm_way_id": 867573049
+  },
+  {
+    "coordinate": [
+      -116.6659797,
+      32.5515678
+    ],
+    "distance_metres_epsg3857": 4.806,
+    "nearest_road_name": "Carretera Mexicali - Tijuana",
+    "nearest_road_osm_way_id": 519207238
+  },
+  {
+    "coordinate": [
+      -116.659579,
+      32.5573344
+    ],
+    "distance_metres_epsg3857": 2.226,
+    "nearest_road_name": "Carretera Mexicali - Tijuana",
+    "nearest_road_osm_way_id": 788578654
+  },
+  {
+    "coordinate": [
+      -116.6561553,
+      32.5592147
+    ],
+    "distance_metres_epsg3857": 18.97,
+    "nearest_road_name": "Calle Paralelo 28",
+    "nearest_road_osm_way_id": 516275078
+  },
+  {
+    "coordinate": [
+      -116.6515408,
+      32.5642288
+    ],
+    "distance_metres_epsg3857": 14.35,
+    "nearest_road_name": "Calle 18",
+    "nearest_road_osm_way_id": 429000661
+  },
+  {
+    "coordinate": [
+      -116.6464797,
+      32.5683652
+    ],
+    "distance_metres_epsg3857": 4.987,
+    "nearest_road_name": null,
+    "nearest_road_osm_way_id": 950392104
+  },
+  {
+    "coordinate": [
+      -116.644098,
+      32.5703706
+    ],
+    "distance_metres_epsg3857": 16.273,
+    "nearest_road_name": "Boulevard Benito Ju\u00e1rez",
+    "nearest_road_osm_way_id": 243330166
+  },
+  {
+    "coordinate": [
+      -116.644098,
+      32.5703706
+    ],
+    "distance_metres_epsg3857": 16.273,
+    "nearest_road_name": "Boulevard Benito Ju\u00e1rez",
+    "nearest_road_osm_way_id": 243330166
+  },
+  {
+    "coordinate": [
+      -116.6400789,
+      32.5725013
+    ],
+    "distance_metres_epsg3857": 0.061,
+    "nearest_road_name": "Avenida Benito Ju\u00e1rez",
+    "nearest_road_osm_way_id": 29389930
+  },
+  {
+    "coordinate": [
+      -116.6368041,
+      32.5728774
+    ],
+    "distance_metres_epsg3857": 13.168,
+    "nearest_road_name": "Avenida Benito Ju\u00e1rez",
+    "nearest_road_osm_way_id": 29389930
+  },
+  {
+    "coordinate": [
+      -116.6222163,
+      32.5741307
+    ],
+    "distance_metres_epsg3857": 2.584,
+    "nearest_road_name": null,
+    "nearest_road_osm_way_id": 776732659
+  },
+  {
+    "coordinate": [
+      -116.6204301,
+      32.5736294
+    ],
+    "distance_metres_epsg3857": 2.824,
+    "nearest_road_name": "Avenida Benito Ju\u00e1rez",
+    "nearest_road_osm_way_id": 91363763
+  },
+  {
+    "coordinate": [
+      -116.6177507,
+      32.5743814
+    ],
+    "distance_metres_epsg3857": 2.033,
+    "nearest_road_name": "Paseo J. Mar\u00eda Morelos y Pav\u00f3n",
+    "nearest_road_osm_way_id": 663554992
+  },
+  {
+    "coordinate": [
+      -116.6168575,
+      32.575008
+    ],
+    "distance_metres_epsg3857": 2.367,
+    "nearest_road_name": "Paseo J. Mar\u00eda Morelos y Pav\u00f3n",
+    "nearest_road_osm_way_id": 940663989
+  },
+  {
+    "coordinate": [
+      -116.6125407,
+      32.5755094
+    ],
+    "distance_metres_epsg3857": 13.863,
+    "nearest_road_name": "Paseo J. Mar\u00eda Morelos y Pav\u00f3n",
+    "nearest_road_osm_way_id": 29389929
+  },
+  {
+    "coordinate": [
+      -116.6082239,
+      32.574256
+    ],
+    "distance_metres_epsg3857": 23.737,
+    "nearest_road_name": null,
+    "nearest_road_osm_way_id": 951904804
+  },
+  {
+    "coordinate": [
+      -116.6074797,
+      32.5718747
+    ],
+    "distance_metres_epsg3857": 60.801,
+    "nearest_road_name": "Paseo J. Mar\u00eda Morelos y Pav\u00f3n",
+    "nearest_road_osm_way_id": 178949893
+  },
+  {
+    "coordinate": [
+      -116.6074797,
+      32.570872
+    ],
+    "distance_metres_epsg3857": 42.912,
+    "nearest_road_name": "Paseo J. Mar\u00eda Morelos y Pav\u00f3n",
+    "nearest_road_osm_way_id": 178949893
+  },
+  {
+    "coordinate": [
+      -116.6065865,
+      32.5703706
+    ],
+    "distance_metres_epsg3857": 5.549,
+    "nearest_road_name": "Paseo J. Mar\u00eda Morelos y Pav\u00f3n",
+    "nearest_road_osm_way_id": 178949893
+  },
+  {
+    "coordinate": [
+      -116.60093,
+      32.571248
+    ],
+    "distance_metres_epsg3857": 7.529,
+    "nearest_road_name": null,
+    "nearest_road_osm_way_id": 952294890
+  },
+  {
+    "coordinate": [
+      -116.5931896,
+      32.5697439
+    ],
+    "distance_metres_epsg3857": 3.24,
+    "nearest_road_name": "Paseo J. Mar\u00eda Morelos y Pav\u00f3n",
+    "nearest_road_osm_way_id": 788618158
+  },
+  {
+    "coordinate": [
+      -116.5870865,
+      32.5673624
+    ],
+    "distance_metres_epsg3857": 22.271,
+    "nearest_road_name": null,
+    "nearest_road_osm_way_id": 769990882
+  },
+  {
+    "coordinate": [
+      -116.5844071,
+      32.566109
+    ],
+    "distance_metres_epsg3857": 33.99,
+    "nearest_road_name": "Paseo J. Mar\u00eda Morelos y Pav\u00f3n",
+    "nearest_road_osm_way_id": 788618152
+  },
+  {
+    "coordinate": [
+      -116.644098,
+      32.5703706
+    ],
+    "distance_metres_epsg3857": 16.273,
+    "nearest_road_name": "Boulevard Benito Ju\u00e1rez",
+    "nearest_road_osm_way_id": 243330166
+  },
+  {
+    "coordinate": [
+      -116.6368041,
+      32.5709973
+    ],
+    "distance_metres_epsg3857": 33.349,
+    "nearest_road_name": "Avenida Miguel Hidalgo Costilla",
+    "nearest_road_osm_way_id": 819521530
+  },
+  {
+    "coordinate": [
+      -116.6220675,
+      32.5721253
+    ],
+    "distance_metres_epsg3857": 6.64,
+    "nearest_road_name": "Boulevard Defensores de Baja California",
+    "nearest_road_osm_way_id": 28886295
+  },
+  {
+    "coordinate": [
+      -116.6199835,
+      32.5725013
+    ],
+    "distance_metres_epsg3857": 13.33,
+    "nearest_road_name": "Boulevard Defensores de Baja California",
+    "nearest_road_osm_way_id": 28886295
+  },
+  {
+    "coordinate": [
+      -116.6183461,
+      32.5733787
+    ],
+    "distance_metres_epsg3857": 2.95,
+    "nearest_road_name": "Boulevard Defensores de Baja California",
+    "nearest_road_osm_way_id": 362030706
+  },
+  {
+    "coordinate": [
+      -116.6177507,
+      32.5745067
+    ],
+    "distance_metres_epsg3857": 13.226,
+    "nearest_road_name": "Paseo J. Mar\u00eda Morelos y Pav\u00f3n",
+    "nearest_road_osm_way_id": 663554992
+  },
+  {
+    "coordinate": [
+      -116.6168575,
+      32.575008
+    ],
+    "distance_metres_epsg3857": 2.367,
+    "nearest_road_name": "Paseo J. Mar\u00eda Morelos y Pav\u00f3n",
+    "nearest_road_osm_way_id": 940663989
+  }
+]

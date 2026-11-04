@@ -1,0 +1,12 @@
+[
+  {
+    "destination": "puebla",
+    "status": 200,
+    "file": "places_to_puebla.json"
+  },
+  {
+    "destination": "oaxaca-de-juarez",
+    "status": 200,
+    "file": "places_to_oaxaca-de-juarez.json"
+  }
+]

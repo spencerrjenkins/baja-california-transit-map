@@ -1,0 +1,584 @@
+{
+  "review_date": "2026-11-03",
+  "reviewer": "Independent northern-service agent; read-only review of root continuation facts",
+  "status": "pass_with_documented_limits",
+  "bundle_sha256": "8e02a76f90b17eb759600b4cd435a8517f78669d08c5030284ef2324209ee629",
+  "component_sha256": {
+    "comunder_bundle.json": "c7823dfb7cf4adbcdfc922b364e2cdd3c9d0f1728602c6cda7ff85f3de59cd41",
+    "colef_bundle.json": "e2ae7e610e65ba17b0a3a4f35a5f743d8ac9df27194d0e0f7321aab5811c1eea",
+    "facilities_bundle.json": "86ada736113bba14f024b4f60462c085f7c57ba946064db9676d1207a38ac1da"
+  },
+  "method": "Independent reading of retained primary source text, award-page image and route/map files; independent HTML-clock normalization, raw-vector/point comparisons and relationship checks. No compiler or bundle was modified. Two historical COLEF policy PDFs were reopened through web access for scope verification. Refreshed after root corrected arrival/departure role normalization: independently parsed table headings on every retained detail page, without importing compiler functions, and compared both normalized stop_times fields and source_route_records.time_type; also checked all eleven journey endpoints and durations.",
+  "checks": [
+    {
+      "check": "comunder_package1_award_scope",
+      "status": "pass",
+      "details": {
+        "configurations": 33,
+        "package1": 20,
+        "package2": 13,
+        "primary_locator": "Award PDF page5 (image visually inspected), tender packages1/2; March23 act and daily amount before8%IVA distinguished from portal schedule/total."
+      }
+    },
+    {
+      "check": "comunder_no_current_operator_overwrite_or_new_school_calendar",
+      "status": "pass",
+      "details": {
+        "eligibility_updates": 44,
+        "new_current_timetables": 0,
+        "new_fares": 0,
+        "contract_end": "Retained only as procurement planned end; not a daily service calendar."
+      }
+    },
+    {
+      "check": "comunder_reused401402_preserve_source_configurations",
+      "status": "pass",
+      "details": [
+        {
+          "number": "401",
+          "old_origin": "Camalú",
+          "old_destination": "CBTA146",
+          "canonical_id": "core_comunder_25"
+        },
+        {
+          "number": "402",
+          "old_origin": "COBACH San Quintín",
+          "old_destination": "Ejido Nueva Odisea (nocturna)",
+          "canonical_id": "core_comunder_32"
+        }
+      ]
+    },
+    {
+      "check": "comunder_violeta_admission_not_silently_narrowed",
+      "status": "pass",
+      "details": {
+        "all_website_route_updates": 44,
+        "violeta_qualified": 2,
+        "source": "July20 primary semester2026-2 announcement; past enrollment windows retained as past registration."
+      }
+    },
+    {
+      "check": "colef_all_source_clock_rows_preserved",
+      "status": "pass",
+      "details": {
+        "source_detail_pages": 11,
+        "timepoint_rows": 30,
+        "schedule_rows": 11,
+        "failures": []
+      }
+    },
+    {
+      "check": "colef_exact_source_line_parity",
+      "status": "pass",
+      "details": {
+        "source_details": 11,
+        "unique_direction_stopping_patterns": 10,
+        "families": 5,
+        "failures": []
+      }
+    },
+    {
+      "check": "colef_located_points_are_exact_source_markers",
+      "status": "pass",
+      "details": {
+        "associated_located_timepoint_rows": 26,
+        "distinct_located_stops": 12,
+        "maximum_source_path_offset_metres_utm11": 23.137,
+        "failures": []
+      }
+    },
+    {
+      "check": "colef_playas_missing_extent_not_guessed",
+      "status": "pass",
+      "details": {
+        "partial_patterns": [
+          "cc_colef_pattern_4",
+          "cc_colef_pattern_16"
+        ],
+        "unlocated_named_timepoints": [
+          "Playas de Tijuana (Paseo Pedregal - Esquina con Calle Grieta)",
+          "Playas de Tijuana (Paseo Pedregal - Delegación)"
+        ],
+        "notes": "Corales–campus vector does not imply Pedregal/Grieta and Delegación geometry."
+      }
+    },
+    {
+      "check": "colef_pension_home_detail_conflict_retained",
+      "status": "pass",
+      "details": {
+        "home": "08:30:00",
+        "detail": "08:15:00",
+        "both_sources_read": true,
+        "current_departure_certified": false
+      }
+    },
+    {
+      "check": "colef_calendar_does_not_invent_term_dates",
+      "status": "pass",
+      "details": {
+        "weekday_wording": "Monday–Friday explicit in source directory",
+        "term_dates": null,
+        "exceptions": "unknown"
+      }
+    },
+    {
+      "check": "colef_student_and_approved_visitor_scope_qualified",
+      "status": "pass",
+      "details": {
+        "primary_policy_review": "Reopened2022protocol PDF pages11–14 explicitly covers staff and students;2014approved-academic-stay PDF page5 lists transport benefit. Historical policy does not establish current unrestricted admission.",
+        "all_routes_default_layer": "eligibility; off",
+        "staff_only_claim": false,
+        "general_public_service_claim": false
+      }
+    },
+    {
+      "check": "osm_facility_exact_points_timestamps_and_mode_qualifications",
+      "status": "pass",
+      "details": {
+        "points": 26,
+        "source_edit_years": [
+          2012,
+          2015,
+          2017,
+          2018,
+          2019,
+          2021,
+          2022,
+          2023,
+          2024,
+          2026
+        ],
+        "mode_conflicts": [
+          "node/9980775142",
+          "node/13719753704"
+        ],
+        "new_fixed_routes": 0,
+        "new_service_areas": 0,
+        "failures": []
+      }
+    },
+    {
+      "check": "combined_bundle_relationships",
+      "status": "pass",
+      "details": {
+        "failures": [],
+        "embedded_stop_ids": "Canonical assembler explicitly normalizes source pattern.stop_ids into ordered pattern_stops."
+      }
+    },
+    {
+      "check": "colef_table_heading_roles_normalized",
+      "status": "pass",
+      "details": {
+        "source_pages": 11,
+        "source_rows": 30,
+        "roles": {
+          "departure": 15,
+          "arrival": 15
+        },
+        "assertion": "Salida -> departure_time only; Llegada/LLegada -> arrival_time only. Other role null/absent. source_time_role and source_record.published_timetable.time_type agree.",
+        "rows": [
+          {
+            "source_route_number": "10",
+            "source_row": 1,
+            "heading": "salida lugar",
+            "source_name": "San Antonio del Mar",
+            "source_time": "15:00:00",
+            "source_role": "departure",
+            "normalized_stop_time_id": "cc_colef_journey_10_time_1",
+            "normalized_field": "departure_time",
+            "other_role_not_asserted": true,
+            "status": "pass"
+          },
+          {
+            "source_route_number": "10",
+            "source_row": 2,
+            "heading": "llegada lugar",
+            "source_name": "Playas de Tijuana (Calle corales - Costado de Waldos)",
+            "source_time": "15:30:00",
+            "source_role": "arrival",
+            "normalized_stop_time_id": "cc_colef_journey_10_time_2",
+            "normalized_field": "arrival_time",
+            "other_role_not_asserted": true,
+            "status": "pass"
+          },
+          {
+            "source_route_number": "11",
+            "source_row": 1,
+            "heading": "salida lugar",
+            "source_name": "San Antonio del Mar",
+            "source_time": "15:00:00",
+            "source_role": "departure",
+            "normalized_stop_time_id": "cc_colef_journey_11_time_1",
+            "normalized_field": "departure_time",
+            "other_role_not_asserted": true,
+            "status": "pass"
+          },
+          {
+            "source_route_number": "11",
+            "source_row": 2,
+            "heading": "llegada lugar",
+            "source_name": "U.A.B.C. Campus Tijuana (Bahía II)",
+            "source_time": "15:35:00",
+            "source_role": "arrival",
+            "normalized_stop_time_id": "cc_colef_journey_11_time_2",
+            "normalized_field": "arrival_time",
+            "other_role_not_asserted": true,
+            "status": "pass"
+          },
+          {
+            "source_route_number": "16",
+            "source_row": 1,
+            "heading": "salida lugar",
+            "source_name": "San Antonio del Mar",
+            "source_time": "17:00:00",
+            "source_role": "departure",
+            "normalized_stop_time_id": "cc_colef_journey_16_time_1",
+            "normalized_field": "departure_time",
+            "other_role_not_asserted": true,
+            "status": "pass"
+          },
+          {
+            "source_route_number": "16",
+            "source_row": 2,
+            "heading": "llegada lugar",
+            "source_name": "Playas de Tijuana (Calle corales - Costado de Waldos)",
+            "source_time": "17:15:00",
+            "source_role": "arrival",
+            "normalized_stop_time_id": "cc_colef_journey_16_time_2",
+            "normalized_field": "arrival_time",
+            "other_role_not_asserted": true,
+            "status": "pass"
+          },
+          {
+            "source_route_number": "16",
+            "source_row": 3,
+            "heading": "llegada lugar",
+            "source_name": "Playas de Tijuana (Paseo Pedregal - Delegación)",
+            "source_time": "17:20:00",
+            "source_role": "arrival",
+            "normalized_stop_time_id": "cc_colef_journey_16_time_3",
+            "normalized_field": "arrival_time",
+            "other_role_not_asserted": true,
+            "status": "pass"
+          },
+          {
+            "source_route_number": "16",
+            "source_row": 4,
+            "heading": "llegada lugar",
+            "source_name": "Playas de Tijuana (Paseo Pedregal - Esquina con Calle Grieta)",
+            "source_time": "17:30:00",
+            "source_role": "arrival",
+            "normalized_stop_time_id": "cc_colef_journey_16_time_4",
+            "normalized_field": "arrival_time",
+            "other_role_not_asserted": true,
+            "status": "pass"
+          },
+          {
+            "source_route_number": "22",
+            "source_row": 1,
+            "heading": "salida lugar",
+            "source_name": "El Refugio (UTT (Universidad Tecnológica Tijuana))",
+            "source_time": "08:15:00",
+            "source_role": "departure",
+            "normalized_stop_time_id": "cc_colef_journey_22_time_1",
+            "normalized_field": "departure_time",
+            "other_role_not_asserted": true,
+            "status": "pass"
+          },
+          {
+            "source_route_number": "22",
+            "source_row": 2,
+            "heading": "llegada lugar",
+            "source_name": "San Antonio del Mar",
+            "source_time": "09:00:00",
+            "source_role": "arrival",
+            "normalized_stop_time_id": "cc_colef_journey_22_time_2",
+            "normalized_field": "arrival_time",
+            "other_role_not_asserted": true,
+            "status": "pass"
+          },
+          {
+            "source_route_number": "23",
+            "source_row": 1,
+            "heading": "salida lugar",
+            "source_name": "San Antonio del Mar",
+            "source_time": "17:00:00",
+            "source_role": "departure",
+            "normalized_stop_time_id": "cc_colef_journey_23_time_1",
+            "normalized_field": "departure_time",
+            "other_role_not_asserted": true,
+            "status": "pass"
+          },
+          {
+            "source_route_number": "23",
+            "source_row": 2,
+            "heading": "llegada lugar",
+            "source_name": "El Refugio (UTT (Universidad Tecnológica Tijuana))",
+            "source_time": "18:00:00",
+            "source_role": "arrival",
+            "normalized_stop_time_id": "cc_colef_journey_23_time_2",
+            "normalized_field": "arrival_time",
+            "other_role_not_asserted": true,
+            "status": "pass"
+          },
+          {
+            "source_route_number": "24",
+            "source_row": 1,
+            "heading": "salida lugar",
+            "source_name": "Pensión (Madero Entre 5ta y 6ta Centro)",
+            "source_time": "08:00:00",
+            "source_role": "departure",
+            "normalized_stop_time_id": "cc_colef_journey_24_time_1",
+            "normalized_field": "departure_time",
+            "other_role_not_asserted": true,
+            "status": "pass"
+          },
+          {
+            "source_route_number": "24",
+            "source_row": 2,
+            "heading": "salida lugar",
+            "source_name": "Santa Fe (Plaza Pajarita a un costado de Little Caesars)",
+            "source_time": "08:30:00",
+            "source_role": "departure",
+            "normalized_stop_time_id": "cc_colef_journey_24_time_2",
+            "normalized_field": "departure_time",
+            "other_role_not_asserted": true,
+            "status": "pass"
+          },
+          {
+            "source_route_number": "24",
+            "source_row": 3,
+            "heading": "salida lugar",
+            "source_name": "Rosarito (Oxxo a un costado de gasolinera Tesoro)",
+            "source_time": "08:50:00",
+            "source_role": "departure",
+            "normalized_stop_time_id": "cc_colef_journey_24_time_3",
+            "normalized_field": "departure_time",
+            "other_role_not_asserted": true,
+            "status": "pass"
+          },
+          {
+            "source_route_number": "24",
+            "source_row": 4,
+            "heading": "llegada lugar",
+            "source_name": "San Antonio del Mar",
+            "source_time": "09:00:00",
+            "source_role": "arrival",
+            "normalized_stop_time_id": "cc_colef_journey_24_time_4",
+            "normalized_field": "arrival_time",
+            "other_role_not_asserted": true,
+            "status": "pass"
+          },
+          {
+            "source_route_number": "25",
+            "source_row": 1,
+            "heading": "salida lugar",
+            "source_name": "San Antonio del Mar",
+            "source_time": "17:00:00",
+            "source_role": "departure",
+            "normalized_stop_time_id": "cc_colef_journey_25_time_1",
+            "normalized_field": "departure_time",
+            "other_role_not_asserted": true,
+            "status": "pass"
+          },
+          {
+            "source_route_number": "25",
+            "source_row": 2,
+            "heading": "llegada lugar",
+            "source_name": "Rosarito (Oxxo a un costado de gasolinera Tesoro)",
+            "source_time": "17:10:00",
+            "source_role": "arrival",
+            "normalized_stop_time_id": "cc_colef_journey_25_time_2",
+            "normalized_field": "arrival_time",
+            "other_role_not_asserted": true,
+            "status": "pass"
+          },
+          {
+            "source_route_number": "25",
+            "source_row": 3,
+            "heading": "llegada lugar",
+            "source_name": "Santa Fe (Plaza Pajarita a un costado de Little Caesars)",
+            "source_time": "17:30:00",
+            "source_role": "arrival",
+            "normalized_stop_time_id": "cc_colef_journey_25_time_3",
+            "normalized_field": "arrival_time",
+            "other_role_not_asserted": true,
+            "status": "pass"
+          },
+          {
+            "source_route_number": "25",
+            "source_row": 4,
+            "heading": "llegada lugar",
+            "source_name": "Pensión (Madero Entre 5ta y 6ta Centro)",
+            "source_time": "18:00:00",
+            "source_role": "arrival",
+            "normalized_stop_time_id": "cc_colef_journey_25_time_4",
+            "normalized_field": "arrival_time",
+            "other_role_not_asserted": true,
+            "status": "pass"
+          },
+          {
+            "source_route_number": "26",
+            "source_row": 1,
+            "heading": "salida lugar",
+            "source_name": "Pensión (Madero Entre 5ta y 6ta Centro)",
+            "source_time": "08:15:00",
+            "source_role": "departure",
+            "normalized_stop_time_id": "cc_colef_journey_26_time_1",
+            "normalized_field": "departure_time",
+            "other_role_not_asserted": true,
+            "status": "pass"
+          },
+          {
+            "source_route_number": "26",
+            "source_row": 2,
+            "heading": "llegada lugar",
+            "source_name": "San Antonio del Mar",
+            "source_time": "09:00:00",
+            "source_role": "arrival",
+            "normalized_stop_time_id": "cc_colef_journey_26_time_2",
+            "normalized_field": "arrival_time",
+            "other_role_not_asserted": true,
+            "status": "pass"
+          },
+          {
+            "source_route_number": "27",
+            "source_row": 1,
+            "heading": "salida lugar",
+            "source_name": "San Antonio del Mar",
+            "source_time": "17:00:00",
+            "source_role": "departure",
+            "normalized_stop_time_id": "cc_colef_journey_27_time_1",
+            "normalized_field": "departure_time",
+            "other_role_not_asserted": true,
+            "status": "pass"
+          },
+          {
+            "source_route_number": "27",
+            "source_row": 2,
+            "heading": "llegada lugar",
+            "source_name": "Pensión (Madero Entre 5ta y 6ta Centro)",
+            "source_time": "17:45:00",
+            "source_role": "arrival",
+            "normalized_stop_time_id": "cc_colef_journey_27_time_2",
+            "normalized_field": "arrival_time",
+            "other_role_not_asserted": true,
+            "status": "pass"
+          },
+          {
+            "source_route_number": "28",
+            "source_row": 1,
+            "heading": "salida lugar",
+            "source_name": "San Antonio del Mar",
+            "source_time": "15:00:00",
+            "source_role": "departure",
+            "normalized_stop_time_id": "cc_colef_journey_28_time_1",
+            "normalized_field": "departure_time",
+            "other_role_not_asserted": true,
+            "status": "pass"
+          },
+          {
+            "source_route_number": "28",
+            "source_row": 2,
+            "heading": "llegada lugar",
+            "source_name": "Pensión (Madero Entre 5ta y 6ta Centro)",
+            "source_time": "15:45:00",
+            "source_role": "arrival",
+            "normalized_stop_time_id": "cc_colef_journey_28_time_2",
+            "normalized_field": "arrival_time",
+            "other_role_not_asserted": true,
+            "status": "pass"
+          },
+          {
+            "source_route_number": "4",
+            "source_row": 1,
+            "heading": "salida lugar",
+            "source_name": "Playas de Tijuana (Paseo Pedregal - Esquina con Calle Grieta)",
+            "source_time": "08:30:00",
+            "source_role": "departure",
+            "normalized_stop_time_id": "cc_colef_journey_4_time_1",
+            "normalized_field": "departure_time",
+            "other_role_not_asserted": true,
+            "status": "pass"
+          },
+          {
+            "source_route_number": "4",
+            "source_row": 2,
+            "heading": "salida lugar",
+            "source_name": "Playas de Tijuana (Paseo Pedregal - Delegación)",
+            "source_time": "08:35:00",
+            "source_role": "departure",
+            "normalized_stop_time_id": "cc_colef_journey_4_time_2",
+            "normalized_field": "departure_time",
+            "other_role_not_asserted": true,
+            "status": "pass"
+          },
+          {
+            "source_route_number": "4",
+            "source_row": 3,
+            "heading": "salida lugar",
+            "source_name": "Playas de Tijuana (Calle corales - Costado de Waldos)",
+            "source_time": "08:45:00",
+            "source_role": "departure",
+            "normalized_stop_time_id": "cc_colef_journey_4_time_3",
+            "normalized_field": "departure_time",
+            "other_role_not_asserted": true,
+            "status": "pass"
+          },
+          {
+            "source_route_number": "4",
+            "source_row": 4,
+            "heading": "llegada lugar",
+            "source_name": "San Antonio del Mar",
+            "source_time": "09:00:00",
+            "source_role": "arrival",
+            "normalized_stop_time_id": "cc_colef_journey_4_time_4",
+            "normalized_field": "arrival_time",
+            "other_role_not_asserted": true,
+            "status": "pass"
+          }
+        ]
+      }
+    },
+    {
+      "check": "colef_journey_endpoint_clocks_after_role_correction",
+      "status": "pass",
+      "details": {
+        "journeys": 11,
+        "assertion": "First source departure and final source arrival match main journey endpoints; all same-zone clock differences match duration_minutes. Geometry and marker correspondence unchanged."
+      }
+    }
+  ],
+  "material_errors": [],
+  "warnings": [
+    {
+      "kind": "retained_source_conflict",
+      "description": "COLEF Pensión directory08:30 versus detail08:15 remains unresolved; current departure not certified."
+    },
+    {
+      "kind": "map_source_variation",
+      "description": "Different COLEF campus source-marker positions remain separate; small line offsets establish source consistency, not a boarding survey."
+    },
+    {
+      "kind": "historical_policy",
+      "description": "Old student/approved-academic-visitor policies justify qualified inventory inclusion, not current walk-up access, medical instructions or open enrollment."
+    },
+    {
+      "kind": "mixed_facility_name",
+      "source_node": 1924028312,
+      "description": "Source name mentions both taxis and blue/white buses; general taxi-rank/route-base classification remains explicitly mode/operator-unverified."
+    },
+    {
+      "kind": "minor_source_wording_normalization",
+      "description": "Tender route402 printed wording is Ejido Nuevo Odisea; reconciliation normalizes this to Nueva Odisea. Source locator remains page17; no new current endpoint is inferred."
+    }
+  ],
+  "limits": [
+    "No operation, current school dates, eligibility admission, taxi/base presence or accessibility was field verified.",
+    "Source/factual consistency checks are separate from complete release schema/GIS validation, which root will perform.",
+    "Procurement is administrative evidence for dated configurations, not certification of all44 current vehicle operators or a daily calendar throughDecember18."
+  ],
+  "supersedes_review_bundle_sha256": "c57e14d5bcee684f48cfbcbc4df3dd03d002c39aa728e97ba781934b35b4ee9e",
+  "refresh_note": "The initial review verified clock values/order but missed arrival-only source rows being placed in departure_time. Root corrected the bundle. This refresh explicitly audits the source table role and confirms each row occupies only its supported normalized field; initial review is superseded.",
+  "remaining_material_errors": 0
+}

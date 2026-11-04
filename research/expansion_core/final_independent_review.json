@@ -1,0 +1,91 @@
+{
+  "review": "Independent source-fact and spatial review of expanded release",
+  "review_date": "2026-11-02",
+  "canonical_sha256": "0cefdda836d1fd34c2f4d010b6882afcc078df5ca0486733a3d39296746f8533",
+  "intercity_bundle_sha256": "eb87fde7b8e3449ee309fcbb521195c40cf6379d75e738aa883eff5d38186139",
+  "status": "pass_with_documented_limits",
+  "checks": [
+    {
+      "check": "independent_unsimplified_road_comparison",
+      "status": "pass",
+      "records_checked": 215,
+      "failures": [],
+      "details": {
+        "maximum_hausdorff_metres_epsg3857": 14.999812532218032,
+        "maximum_geodesic_drawn_edge_metres": 1998.5715699690497,
+        "limitation": "Geographic fidelity to OSM source is not evidence of exact bus turns."
+      }
+    },
+    {
+      "check": "dated_regional_edges_backed_by_exact_retained_market_events",
+      "status": "pass",
+      "records_checked": 313,
+      "failures": []
+    },
+    {
+      "check": "clickbus_fares_against_retained_integer_cent_fields",
+      "status": "pass",
+      "records_checked": 3872,
+      "failures": []
+    },
+    {
+      "check": "odm_fares_explicit_dates_and_actual_operator_against_retained_fields",
+      "status": "pass",
+      "records_checked": 4240,
+      "failures": []
+    },
+    {
+      "check": "arrival_dates_and_cross_zone_elapsed_withholding",
+      "status": "pass",
+      "records_checked": 5768,
+      "failures": [],
+      "details": {
+        "cross_zone_offers": 3835,
+        "same_zone_or_zone_unknown_offers": 1933
+      }
+    },
+    {
+      "check": "seller_offer_schedule_identity_and_explicit_clocks",
+      "status": "pass",
+      "records_checked": 3872,
+      "failures": [],
+      "details": {
+        "factual_rows": 3872,
+        "unique_referenced_schedule_rows": 3827,
+        "repeated_snapshot_rows": 45,
+        "note": "Repeated queries and same-provider reseller offers remain factual snapshots; they are not extra vehicle runs."
+      }
+    },
+    {
+      "check": "violeta_alias_originals_preserved_without_family_duplication",
+      "status": "pass",
+      "records_checked": 2,
+      "failures": []
+    },
+    {
+      "check": "historical_and_unresolved_existence_routes_have_uncertain_home",
+      "status": "pass",
+      "records_checked": 116,
+      "failures": []
+    }
+  ],
+  "errors": [],
+  "warnings": [
+    {
+      "kind": "known_source_alignment",
+      "patterns": 14,
+      "note": "Nineteen source stop associations exceed100m in independent alignment review. Original points and paths retained with notes; do not interpret coordinate closeness as proof of a formal platform."
+    },
+    {
+      "kind": "service_existence_disputed",
+      "id": "ts_abc_reported_ensenada_san_felipe",
+      "note": "Ensenada–San Felipe direct service remains a disputed lead, not a confirmed direct bus."
+    }
+  ],
+  "limits": [
+    "Read-only review of retained source facts and geometry; no field observation or independently contacted operator.",
+    "Selected seller/query matrix is not a statewide current route denominator.",
+    "Published dates, source shapes and retained fare quotes do not prove vehicles actually ran, seat availability, accessibility or exact boarding bays.",
+    "No live source re-query during this review; timestamps refer to the already retained ordinary public responses."
+  ]
+}

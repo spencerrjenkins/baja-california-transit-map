@@ -1,0 +1,41 @@
+{
+  "status": "pass",
+  "errors": [],
+  "review_date": "2026-11-03",
+  "new_records": {
+    "operators": 3,
+    "routes": 7,
+    "patterns": 37,
+    "stops": 5,
+    "pattern_stops": 7,
+    "service_calendars": 0,
+    "schedules": 36,
+    "travel_times": 14,
+    "fares": 1,
+    "sources": 15,
+    "gaps": 42,
+    "coverage": 2,
+    "reconciliation": 0,
+    "source_route_records": 17,
+    "inventory_leads": 1
+  },
+  "updates": {
+    "patterns": 1,
+    "fares": 1,
+    "gaps": 1,
+    "source_route_records": 1,
+    "reconciliation": 1,
+    "operators": 1,
+    "routes": 23,
+    "inventory_leads": 1,
+    "stops": 1
+  },
+  "bundle_sha256": "5be444bd5669f27422b223e948a5156151e4f89e1518e02a8368bd381c1292da",
+  "source_svg_sha256": "b55661602a02c2a467ca5e55c05fd6934ccf138f8e572c198521c6a4848cbb1b",
+  "claims_reviewed": 59,
+  "rosarito_mapped_patterns": 32,
+  "rosarito_original_vertices": 4111,
+  "maximum_drawn_edge_metres": 306.32,
+  "madero_rank_to_linked_pasajero_path_metres": 1.89,
+  "limits": "Preintegration delta/FK/coordinate review in memory, no modification to canonical. No field or native viewer test. Independent ABC road-section patch is outside this delta."
+}

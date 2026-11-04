@@ -1,0 +1,137 @@
+{
+  "checked_at": "2026-11-03",
+  "scope": "Southern continuation quality scenarios, not proof of operation",
+  "scenarios": [
+    {
+      "id": "cs_scenario_cejum_route03",
+      "scenario": "Reach CEJUM San Quintín on public Route 03",
+      "route_ids": [
+        "cs_sq_amilpa03"
+      ],
+      "status": "partially_documented_not_trip_ready",
+      "boarding": "Flores Magón–Nueva Era–Ejido Nuevo Mexicali are named route localities. No exact stop/side or current 2026 trip published.",
+      "direction": "Published route extent retained; CEJUM position and direction-specific stopping unknown.",
+      "timing": "No hours, frequency, first/last departure or applicable 2026 calendar recovered.",
+      "cost": "Free for qualifying women needing CEJUM services; ordinary bus fare unknown.",
+      "eligibility": "Ordinary route is public; free benefit restricted to CEJUM access.",
+      "transfers": "None established; no interchange path fabricated.",
+      "blocking_gaps": [
+        "actual2026 operation",
+        "precise boarding",
+        "route direction/CEJUM stop",
+        "calendar/frequency",
+        "ordinary fare",
+        "accessibility"
+      ],
+      "source_ids": [
+        "cs_src_cejum_bus2025",
+        "sx_src_sanquintin_amilpa2019"
+      ]
+    },
+    {
+      "id": "cs_scenario_cejum_taxi",
+      "scenario": "First or follow-up visit to CEJUM using Taxis del Pacífico",
+      "route_ids": [
+        "cs_sq_cejum_taxi"
+      ],
+      "status": "eligibility_policy_documented_pickup_and_availability_unknown",
+      "boarding": "Parque Lázaro Cárdenas pickup reference. White taxis with red stripe/operator name. Exact frontage/request method unknown.",
+      "direction": "Park→CEJUM announced; return arrangement not established.",
+      "timing": "No operating hours, wait time or advance-booking policy published in announcement.",
+      "cost": "Eligible free transport.",
+      "eligibility": "Women needing violence-related CEJUM services. Follow-up: current appointment carnet. First visit: carnet not required.",
+      "transfers": "None established.",
+      "blocking_gaps": [
+        "exact pickup",
+        "dispatch/request procedure",
+        "operating calendar/hours",
+        "return arrangement",
+        "wheelchair boarding"
+      ],
+      "source_ids": [
+        "cs_src_cejum_taxi2026",
+        "cs_src_cejum_retys2026"
+      ]
+    },
+    {
+      "id": "cs_scenario_comunder601",
+      "scenario": "Travel from UABC Central Mexicali to San Felipe Friday, return Sunday",
+      "route_ids": [
+        "core_comunder_27"
+      ],
+      "status": "flows_and_weekdays_documented_clock_conflict_requires_resolution",
+      "boarding": "Operator points at UABC Central Mexicali and Oxxo frente a Los Arcos San Felipe; exact boarding frontage not independently surveyed.",
+      "direction": "Friday UABC→San Felipe; Sunday San Felipe→UABC, explicit in original stop-time strings.",
+      "timing": "Operator 17:15 for both flows, procurement 17:00. School-term dates/holidays unknown. Actual clock unresolved.",
+      "cost": "Existing program policy/eligibility applies; procurement daily award price is never a passenger fare.",
+      "eligibility": "Registered/approved students under current program rules; enrollment/admission facts are in continuation_core.",
+      "transfers": "No independent public coach alternative or interchange guarantee established.",
+      "blocking_gaps": [
+        "actual current clock",
+        "term/holiday calendar",
+        "current admission",
+        "Friday source-polyline orientation conflict"
+      ],
+      "source_ids": [
+        "core_comunder_json",
+        "cc_src_comunder_2026_tender",
+        "cc_src_comunder_2026_award",
+        "cc_src_comunder_july2026_registration"
+      ]
+    },
+    {
+      "id": "cs_scenario_cdo_tijuana_oaxaca",
+      "scenario": "Consider a dated Costa de Oro Tijuana→Oaxaca coach listing",
+      "route_ids": [
+        "cs_cdo_tijuana_oaxaca"
+      ],
+      "status": "seller_market_found_timing_unfit_for_arrival_planning",
+      "boarding": "Specific Costa de Oro Tijuana terminal reference 32.4950625,-116.9689375, not a generic city centroid. Entrance/bay unverified.",
+      "direction": "Tijuana→Oaxaca on six sampled dates only; no reverse positive in sample and no verified full through-run itinerary.",
+      "timing": "Source departure 13:00. Same-day 15:00 / 120-minute arrival is impossible and withheld. Timezone convention and actual duration unknown.",
+      "cost": "Seller displays MXN 3,616: base 3,200 + markup 416. Possibly cached listing; final checkout not inspected.",
+      "eligibility": "Adult public one-way individual-passenger offer.",
+      "transfers": "Source has no actual intermediate itinerary. No claimed nonstop or speculative connections.",
+      "blocking_gaps": [
+        "valid carrier arrival and elapsed time",
+        "timezone convention",
+        "current availability",
+        "full run identity/intermediate itinerary",
+        "precise terminal boarding",
+        "accessibility"
+      ],
+      "source_ids": [
+        "cs_src_reservamos_south_queries",
+        "cs_src_cdo_public_display",
+        "cs_src_cdo_terms2026"
+      ]
+    },
+    {
+      "id": "cs_scenario_abc_ensenada_sq",
+      "scenario": "Find the ABC San Quintín terminal relative to the Ensenada corridor",
+      "route_ids": [
+        "ts_abc_reported_ensenada_san_quint_n"
+      ],
+      "status": "map_gap_substantially_reduced_final_frontage_and_operations_unknown",
+      "boarding": "ABC directory terminal reference 30.52276271,-115.9304047, Carretera Transpeninsular 196, Lázaro Cárdenas. Actual bay/current departures unverified.",
+      "direction": "Two independently directed approximate MEX1 approach segments; original mapped corridor retained.",
+      "timing": "No usable dated carrier offer recovered; WAF/query failures are not no-service evidence.",
+      "cost": "Unknown for an actual selected departure.",
+      "eligibility": "Reported public coach market; actual current offer not recovered.",
+      "transfers": "Final 89.498 m between source terminal reference and road endpoint remains undrawn; no invented entrance/pedestrian connector.",
+      "blocking_gaps": [
+        "actual dated departure/fare",
+        "terminal entrance and final89.498m access",
+        "service-specific vehicle turns",
+        "accessibility"
+      ],
+      "source_ids": [
+        "ts_ensenada_secondary",
+        "cs_src_sq_abc_directory",
+        "ei_osm_road_reference",
+        "cs_src_abc_form_access",
+        "cs_src_aguila_form_access"
+      ]
+    }
+  ]
+}

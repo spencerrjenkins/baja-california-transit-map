@@ -1,0 +1,1740 @@
+{
+  "status": "pass",
+  "checked_at": "2026-11-03",
+  "checks": 314,
+  "counts": {
+    "sources": 21,
+    "operators": 3,
+    "routes": 4,
+    "patterns": 6,
+    "stops": 8,
+    "pattern_stops": 11,
+    "service_calendars": 8,
+    "calendar_exceptions": 0,
+    "schedules": 12,
+    "fares": 14,
+    "gaps": 9,
+    "coverage": 4,
+    "field_evidence": 46,
+    "reconciliation": 1,
+    "inventory_leads": 6,
+    "exclusions": 3,
+    "source_route_records": 14,
+    "booking_queries": 111,
+    "discovery_log": 1
+  },
+  "updates": {
+    "routes": 1,
+    "patterns": 2,
+    "stops": 1,
+    "schedules": 2,
+    "stop_times": 4,
+    "inventory_leads": 1
+  },
+  "query_outcomes": {
+    "returned_available_journeys": 12,
+    "no_online_offer_not_service_absence": 97,
+    "query_http_error_not_operating_status": 1,
+    "publisher_access_or_rate_limit_stop": 1
+  },
+  "planned_query_parameters": 132,
+  "executed_query_parameters": 111,
+  "unexecuted_parameters_after_publisher_stop": 21,
+  "material_limitations": [
+    "No observed operation or exhaustive current rural denominator",
+    "All Costa de Oro normalized arrivals/durations withheld",
+    "Six dated markets do not establish daily recurrence or unique buses",
+    "Potentially stale seller caches; source-created timestamps retained",
+    "ABC WAF and seller429 stop preserved; failures not absence",
+    "Unknown final ABC frontage and current exact boarding remain undrawn"
+  ],
+  "audit": [
+    {
+      "name": "unique_ids_sources",
+      "status": "pass",
+      "detail": 21
+    },
+    {
+      "name": "unique_ids_operators",
+      "status": "pass",
+      "detail": 3
+    },
+    {
+      "name": "unique_ids_routes",
+      "status": "pass",
+      "detail": 4
+    },
+    {
+      "name": "unique_ids_patterns",
+      "status": "pass",
+      "detail": 6
+    },
+    {
+      "name": "unique_ids_stops",
+      "status": "pass",
+      "detail": 8
+    },
+    {
+      "name": "unique_ids_pattern_stops",
+      "status": "pass",
+      "detail": 11
+    },
+    {
+      "name": "unique_ids_service_calendars",
+      "status": "pass",
+      "detail": 8
+    },
+    {
+      "name": "unique_ids_calendar_exceptions",
+      "status": "pass",
+      "detail": 0
+    },
+    {
+      "name": "unique_ids_schedules",
+      "status": "pass",
+      "detail": 12
+    },
+    {
+      "name": "unique_ids_fares",
+      "status": "pass",
+      "detail": 14
+    },
+    {
+      "name": "unique_ids_gaps",
+      "status": "pass",
+      "detail": 9
+    },
+    {
+      "name": "unique_ids_coverage",
+      "status": "pass",
+      "detail": 4
+    },
+    {
+      "name": "unique_ids_field_evidence",
+      "status": "pass",
+      "detail": 46
+    },
+    {
+      "name": "unique_ids_reconciliation",
+      "status": "pass",
+      "detail": 1
+    },
+    {
+      "name": "unique_ids_inventory_leads",
+      "status": "pass",
+      "detail": 6
+    },
+    {
+      "name": "unique_ids_exclusions",
+      "status": "pass",
+      "detail": 3
+    },
+    {
+      "name": "unique_ids_source_route_records",
+      "status": "pass",
+      "detail": 14
+    },
+    {
+      "name": "unique_ids_booking_queries",
+      "status": "pass",
+      "detail": 111
+    },
+    {
+      "name": "unique_ids_discovery_log",
+      "status": "pass",
+      "detail": 1
+    },
+    {
+      "name": "existing_patch_targets_routes",
+      "status": "pass",
+      "detail": 1
+    },
+    {
+      "name": "one_patch_per_target_routes",
+      "status": "pass",
+      "detail": 1
+    },
+    {
+      "name": "existing_patch_targets_patterns",
+      "status": "pass",
+      "detail": 2
+    },
+    {
+      "name": "one_patch_per_target_patterns",
+      "status": "pass",
+      "detail": 2
+    },
+    {
+      "name": "existing_patch_targets_stops",
+      "status": "pass",
+      "detail": 1
+    },
+    {
+      "name": "one_patch_per_target_stops",
+      "status": "pass",
+      "detail": 1
+    },
+    {
+      "name": "existing_patch_targets_schedules",
+      "status": "pass",
+      "detail": 2
+    },
+    {
+      "name": "one_patch_per_target_schedules",
+      "status": "pass",
+      "detail": 2
+    },
+    {
+      "name": "existing_patch_targets_stop_times",
+      "status": "pass",
+      "detail": 4
+    },
+    {
+      "name": "one_patch_per_target_stop_times",
+      "status": "pass",
+      "detail": 4
+    },
+    {
+      "name": "existing_patch_targets_inventory_leads",
+      "status": "pass",
+      "detail": 1
+    },
+    {
+      "name": "one_patch_per_target_inventory_leads",
+      "status": "pass",
+      "detail": 1
+    },
+    {
+      "name": "source_foreign_keys",
+      "status": "pass",
+      "detail": []
+    },
+    {
+      "name": "fk_routes_cs_sq_amilpa03_operator_id",
+      "status": "pass",
+      "detail": "cs_op_sq_fernando_amilpa"
+    },
+    {
+      "name": "stop_ids_cs_sq_amilpa03",
+      "status": "pass",
+      "detail": [
+        "cs_stop_sq_flores_magon",
+        "cs_stop_sq_nueva_era",
+        "cs_stop_sq_nuevo_mexicali",
+        "cs_stop_sq_cejum"
+      ]
+    },
+    {
+      "name": "fk_routes_cs_sq_cejum_taxi_operator_id",
+      "status": "pass",
+      "detail": "cs_op_taxis_pacifico"
+    },
+    {
+      "name": "stop_ids_cs_sq_cejum_taxi",
+      "status": "pass",
+      "detail": [
+        "cs_stop_sq_parque_lazaro_cardenas",
+        "cs_stop_sq_cejum"
+      ]
+    },
+    {
+      "name": "fk_routes_cs_cdo_tijuana_oaxaca_operator_id",
+      "status": "pass",
+      "detail": "cs_op_costa_oro"
+    },
+    {
+      "name": "stop_ids_cs_cdo_tijuana_oaxaca",
+      "status": "pass",
+      "detail": [
+        "cs_cdo_terminal_tijuana",
+        "cs_cdo_terminal_oaxaca"
+      ]
+    },
+    {
+      "name": "fk_routes_cs_cdo_tijuana_puebla_operator_id",
+      "status": "pass",
+      "detail": "cs_op_costa_oro"
+    },
+    {
+      "name": "stop_ids_cs_cdo_tijuana_puebla",
+      "status": "pass",
+      "detail": [
+        "cs_cdo_terminal_tijuana",
+        "cs_cdo_terminal_puebla"
+      ]
+    },
+    {
+      "name": "fk_patterns_cs_sq_amilpa03_named_extent_route_id",
+      "status": "pass",
+      "detail": "cs_sq_amilpa03"
+    },
+    {
+      "name": "stop_ids_cs_sq_amilpa03_named_extent",
+      "status": "pass",
+      "detail": [
+        "cs_stop_sq_flores_magon",
+        "cs_stop_sq_nueva_era",
+        "cs_stop_sq_nuevo_mexicali"
+      ]
+    },
+    {
+      "name": "fk_patterns_cs_sq_cejum_taxi_to_cejum_route_id",
+      "status": "pass",
+      "detail": "cs_sq_cejum_taxi"
+    },
+    {
+      "name": "stop_ids_cs_sq_cejum_taxi_to_cejum",
+      "status": "pass",
+      "detail": [
+        "cs_stop_sq_parque_lazaro_cardenas",
+        "cs_stop_sq_cejum"
+      ]
+    },
+    {
+      "name": "fk_patterns_cs_cdo_tijuana_oaxaca_published_outbound_route_id",
+      "status": "pass",
+      "detail": "cs_cdo_tijuana_oaxaca"
+    },
+    {
+      "name": "stop_ids_cs_cdo_tijuana_oaxaca_published_outbound",
+      "status": "pass",
+      "detail": [
+        "cs_cdo_terminal_tijuana",
+        "cs_cdo_terminal_oaxaca"
+      ]
+    },
+    {
+      "name": "fk_patterns_cs_cdo_tijuana_puebla_published_outbound_route_id",
+      "status": "pass",
+      "detail": "cs_cdo_tijuana_puebla"
+    },
+    {
+      "name": "stop_ids_cs_cdo_tijuana_puebla_published_outbound",
+      "status": "pass",
+      "detail": [
+        "cs_cdo_terminal_tijuana",
+        "cs_cdo_terminal_puebla"
+      ]
+    },
+    {
+      "name": "fk_patterns_cs_abc_sq_terminal_approach_outbound_route_id",
+      "status": "pass",
+      "detail": "ts_abc_reported_ensenada_san_quint_n"
+    },
+    {
+      "name": "fk_patterns_cs_abc_sq_terminal_approach_inbound_route_id",
+      "status": "pass",
+      "detail": "ts_abc_reported_ensenada_san_quint_n"
+    },
+    {
+      "name": "fk_pattern_stops_cs_sq_amilpa03_named_1_pattern_id",
+      "status": "pass",
+      "detail": "cs_sq_amilpa03_named_extent"
+    },
+    {
+      "name": "fk_pattern_stops_cs_sq_amilpa03_named_1_stop_id",
+      "status": "pass",
+      "detail": "cs_stop_sq_flores_magon"
+    },
+    {
+      "name": "fk_pattern_stops_cs_sq_amilpa03_named_2_pattern_id",
+      "status": "pass",
+      "detail": "cs_sq_amilpa03_named_extent"
+    },
+    {
+      "name": "fk_pattern_stops_cs_sq_amilpa03_named_2_stop_id",
+      "status": "pass",
+      "detail": "cs_stop_sq_nueva_era"
+    },
+    {
+      "name": "fk_pattern_stops_cs_sq_amilpa03_named_3_pattern_id",
+      "status": "pass",
+      "detail": "cs_sq_amilpa03_named_extent"
+    },
+    {
+      "name": "fk_pattern_stops_cs_sq_amilpa03_named_3_stop_id",
+      "status": "pass",
+      "detail": "cs_stop_sq_nuevo_mexicali"
+    },
+    {
+      "name": "fk_pattern_stops_cs_cejum_taxi_named_1_pattern_id",
+      "status": "pass",
+      "detail": "cs_sq_cejum_taxi_to_cejum"
+    },
+    {
+      "name": "fk_pattern_stops_cs_cejum_taxi_named_1_stop_id",
+      "status": "pass",
+      "detail": "cs_stop_sq_parque_lazaro_cardenas"
+    },
+    {
+      "name": "fk_pattern_stops_cs_cejum_taxi_named_2_pattern_id",
+      "status": "pass",
+      "detail": "cs_sq_cejum_taxi_to_cejum"
+    },
+    {
+      "name": "fk_pattern_stops_cs_cejum_taxi_named_2_stop_id",
+      "status": "pass",
+      "detail": "cs_stop_sq_cejum"
+    },
+    {
+      "name": "fk_pattern_stops_cs_cdo_tijuana_oaxaca_published_outbound_endpoint_1_pattern_id",
+      "status": "pass",
+      "detail": "cs_cdo_tijuana_oaxaca_published_outbound"
+    },
+    {
+      "name": "fk_pattern_stops_cs_cdo_tijuana_oaxaca_published_outbound_endpoint_1_stop_id",
+      "status": "pass",
+      "detail": "cs_cdo_terminal_tijuana"
+    },
+    {
+      "name": "fk_pattern_stops_cs_cdo_tijuana_oaxaca_published_outbound_endpoint_2_pattern_id",
+      "status": "pass",
+      "detail": "cs_cdo_tijuana_oaxaca_published_outbound"
+    },
+    {
+      "name": "fk_pattern_stops_cs_cdo_tijuana_oaxaca_published_outbound_endpoint_2_stop_id",
+      "status": "pass",
+      "detail": "cs_cdo_terminal_oaxaca"
+    },
+    {
+      "name": "fk_pattern_stops_cs_cdo_tijuana_puebla_published_outbound_endpoint_1_pattern_id",
+      "status": "pass",
+      "detail": "cs_cdo_tijuana_puebla_published_outbound"
+    },
+    {
+      "name": "fk_pattern_stops_cs_cdo_tijuana_puebla_published_outbound_endpoint_1_stop_id",
+      "status": "pass",
+      "detail": "cs_cdo_terminal_tijuana"
+    },
+    {
+      "name": "fk_pattern_stops_cs_cdo_tijuana_puebla_published_outbound_endpoint_2_pattern_id",
+      "status": "pass",
+      "detail": "cs_cdo_tijuana_puebla_published_outbound"
+    },
+    {
+      "name": "fk_pattern_stops_cs_cdo_tijuana_puebla_published_outbound_endpoint_2_stop_id",
+      "status": "pass",
+      "detail": "cs_cdo_terminal_puebla"
+    },
+    {
+      "name": "fk_pattern_stops_cs_abc_sq_terminal_approach_outbound_terminal_reference_pattern_id",
+      "status": "pass",
+      "detail": "cs_abc_sq_terminal_approach_outbound"
+    },
+    {
+      "name": "fk_pattern_stops_cs_abc_sq_terminal_approach_outbound_terminal_reference_stop_id",
+      "status": "pass",
+      "detail": "ts_terminal_san_quint_n"
+    },
+    {
+      "name": "fk_pattern_stops_cs_abc_sq_terminal_approach_inbound_terminal_reference_pattern_id",
+      "status": "pass",
+      "detail": "cs_abc_sq_terminal_approach_inbound"
+    },
+    {
+      "name": "fk_pattern_stops_cs_abc_sq_terminal_approach_inbound_terminal_reference_stop_id",
+      "status": "pass",
+      "detail": "ts_terminal_san_quint_n"
+    },
+    {
+      "name": "fk_schedules_cs_cdo_offer_1bb6cafcfedd1f17_route_id",
+      "status": "pass",
+      "detail": "cs_cdo_tijuana_oaxaca"
+    },
+    {
+      "name": "fk_schedules_cs_cdo_offer_1bb6cafcfedd1f17_pattern_id",
+      "status": "pass",
+      "detail": "cs_cdo_tijuana_oaxaca_published_outbound"
+    },
+    {
+      "name": "fk_schedules_cs_cdo_offer_1bb6cafcfedd1f17_calendar_id",
+      "status": "pass",
+      "detail": "cs_cdo_date_2026-11-03"
+    },
+    {
+      "name": "fk_schedules_cs_cdo_offer_1bb6cafcfedd1f17_origin_stop_id",
+      "status": "pass",
+      "detail": "cs_cdo_terminal_tijuana"
+    },
+    {
+      "name": "fk_schedules_cs_cdo_offer_1bb6cafcfedd1f17_destination_stop_id",
+      "status": "pass",
+      "detail": "cs_cdo_terminal_oaxaca"
+    },
+    {
+      "name": "fk_schedules_cs_cdo_offer_2fdeaa01ad6eef5c_route_id",
+      "status": "pass",
+      "detail": "cs_cdo_tijuana_oaxaca"
+    },
+    {
+      "name": "fk_schedules_cs_cdo_offer_2fdeaa01ad6eef5c_pattern_id",
+      "status": "pass",
+      "detail": "cs_cdo_tijuana_oaxaca_published_outbound"
+    },
+    {
+      "name": "fk_schedules_cs_cdo_offer_2fdeaa01ad6eef5c_calendar_id",
+      "status": "pass",
+      "detail": "cs_cdo_date_2026-11-07"
+    },
+    {
+      "name": "fk_schedules_cs_cdo_offer_2fdeaa01ad6eef5c_origin_stop_id",
+      "status": "pass",
+      "detail": "cs_cdo_terminal_tijuana"
+    },
+    {
+      "name": "fk_schedules_cs_cdo_offer_2fdeaa01ad6eef5c_destination_stop_id",
+      "status": "pass",
+      "detail": "cs_cdo_terminal_oaxaca"
+    },
+    {
+      "name": "fk_schedules_cs_cdo_offer_314c5b0612034731_route_id",
+      "status": "pass",
+      "detail": "cs_cdo_tijuana_oaxaca"
+    },
+    {
+      "name": "fk_schedules_cs_cdo_offer_314c5b0612034731_pattern_id",
+      "status": "pass",
+      "detail": "cs_cdo_tijuana_oaxaca_published_outbound"
+    },
+    {
+      "name": "fk_schedules_cs_cdo_offer_314c5b0612034731_calendar_id",
+      "status": "pass",
+      "detail": "cs_cdo_date_2026-11-08"
+    },
+    {
+      "name": "fk_schedules_cs_cdo_offer_314c5b0612034731_origin_stop_id",
+      "status": "pass",
+      "detail": "cs_cdo_terminal_tijuana"
+    },
+    {
+      "name": "fk_schedules_cs_cdo_offer_314c5b0612034731_destination_stop_id",
+      "status": "pass",
+      "detail": "cs_cdo_terminal_oaxaca"
+    },
+    {
+      "name": "fk_schedules_cs_cdo_offer_0987b895c8934ef3_route_id",
+      "status": "pass",
+      "detail": "cs_cdo_tijuana_oaxaca"
+    },
+    {
+      "name": "fk_schedules_cs_cdo_offer_0987b895c8934ef3_pattern_id",
+      "status": "pass",
+      "detail": "cs_cdo_tijuana_oaxaca_published_outbound"
+    },
+    {
+      "name": "fk_schedules_cs_cdo_offer_0987b895c8934ef3_calendar_id",
+      "status": "pass",
+      "detail": "cs_cdo_date_2026-11-09"
+    },
+    {
+      "name": "fk_schedules_cs_cdo_offer_0987b895c8934ef3_origin_stop_id",
+      "status": "pass",
+      "detail": "cs_cdo_terminal_tijuana"
+    },
+    {
+      "name": "fk_schedules_cs_cdo_offer_0987b895c8934ef3_destination_stop_id",
+      "status": "pass",
+      "detail": "cs_cdo_terminal_oaxaca"
+    },
+    {
+      "name": "fk_schedules_cs_cdo_offer_a7e3c4ec631b2284_route_id",
+      "status": "pass",
+      "detail": "cs_cdo_tijuana_oaxaca"
+    },
+    {
+      "name": "fk_schedules_cs_cdo_offer_a7e3c4ec631b2284_pattern_id",
+      "status": "pass",
+      "detail": "cs_cdo_tijuana_oaxaca_published_outbound"
+    },
+    {
+      "name": "fk_schedules_cs_cdo_offer_a7e3c4ec631b2284_calendar_id",
+      "status": "pass",
+      "detail": "cs_cdo_date_2026-11-16"
+    },
+    {
+      "name": "fk_schedules_cs_cdo_offer_a7e3c4ec631b2284_origin_stop_id",
+      "status": "pass",
+      "detail": "cs_cdo_terminal_tijuana"
+    },
+    {
+      "name": "fk_schedules_cs_cdo_offer_a7e3c4ec631b2284_destination_stop_id",
+      "status": "pass",
+      "detail": "cs_cdo_terminal_oaxaca"
+    },
+    {
+      "name": "fk_schedules_cs_cdo_offer_9c70e3dc4e889436_route_id",
+      "status": "pass",
+      "detail": "cs_cdo_tijuana_oaxaca"
+    },
+    {
+      "name": "fk_schedules_cs_cdo_offer_9c70e3dc4e889436_pattern_id",
+      "status": "pass",
+      "detail": "cs_cdo_tijuana_oaxaca_published_outbound"
+    },
+    {
+      "name": "fk_schedules_cs_cdo_offer_9c70e3dc4e889436_calendar_id",
+      "status": "pass",
+      "detail": "cs_cdo_date_2026-11-29"
+    },
+    {
+      "name": "fk_schedules_cs_cdo_offer_9c70e3dc4e889436_origin_stop_id",
+      "status": "pass",
+      "detail": "cs_cdo_terminal_tijuana"
+    },
+    {
+      "name": "fk_schedules_cs_cdo_offer_9c70e3dc4e889436_destination_stop_id",
+      "status": "pass",
+      "detail": "cs_cdo_terminal_oaxaca"
+    },
+    {
+      "name": "fk_schedules_cs_cdo_offer_e3c8c4c94f636a0b_route_id",
+      "status": "pass",
+      "detail": "cs_cdo_tijuana_puebla"
+    },
+    {
+      "name": "fk_schedules_cs_cdo_offer_e3c8c4c94f636a0b_pattern_id",
+      "status": "pass",
+      "detail": "cs_cdo_tijuana_puebla_published_outbound"
+    },
+    {
+      "name": "fk_schedules_cs_cdo_offer_e3c8c4c94f636a0b_calendar_id",
+      "status": "pass",
+      "detail": "cs_cdo_date_2026-11-03"
+    },
+    {
+      "name": "fk_schedules_cs_cdo_offer_e3c8c4c94f636a0b_origin_stop_id",
+      "status": "pass",
+      "detail": "cs_cdo_terminal_tijuana"
+    },
+    {
+      "name": "fk_schedules_cs_cdo_offer_e3c8c4c94f636a0b_destination_stop_id",
+      "status": "pass",
+      "detail": "cs_cdo_terminal_puebla"
+    },
+    {
+      "name": "fk_schedules_cs_cdo_offer_1003da0823e26fca_route_id",
+      "status": "pass",
+      "detail": "cs_cdo_tijuana_puebla"
+    },
+    {
+      "name": "fk_schedules_cs_cdo_offer_1003da0823e26fca_pattern_id",
+      "status": "pass",
+      "detail": "cs_cdo_tijuana_puebla_published_outbound"
+    },
+    {
+      "name": "fk_schedules_cs_cdo_offer_1003da0823e26fca_calendar_id",
+      "status": "pass",
+      "detail": "cs_cdo_date_2026-11-07"
+    },
+    {
+      "name": "fk_schedules_cs_cdo_offer_1003da0823e26fca_origin_stop_id",
+      "status": "pass",
+      "detail": "cs_cdo_terminal_tijuana"
+    },
+    {
+      "name": "fk_schedules_cs_cdo_offer_1003da0823e26fca_destination_stop_id",
+      "status": "pass",
+      "detail": "cs_cdo_terminal_puebla"
+    },
+    {
+      "name": "fk_schedules_cs_cdo_offer_6d41f4b6ded5fb17_route_id",
+      "status": "pass",
+      "detail": "cs_cdo_tijuana_puebla"
+    },
+    {
+      "name": "fk_schedules_cs_cdo_offer_6d41f4b6ded5fb17_pattern_id",
+      "status": "pass",
+      "detail": "cs_cdo_tijuana_puebla_published_outbound"
+    },
+    {
+      "name": "fk_schedules_cs_cdo_offer_6d41f4b6ded5fb17_calendar_id",
+      "status": "pass",
+      "detail": "cs_cdo_date_2026-11-08"
+    },
+    {
+      "name": "fk_schedules_cs_cdo_offer_6d41f4b6ded5fb17_origin_stop_id",
+      "status": "pass",
+      "detail": "cs_cdo_terminal_tijuana"
+    },
+    {
+      "name": "fk_schedules_cs_cdo_offer_6d41f4b6ded5fb17_destination_stop_id",
+      "status": "pass",
+      "detail": "cs_cdo_terminal_puebla"
+    },
+    {
+      "name": "fk_schedules_cs_cdo_offer_c2b7ff519e15e744_route_id",
+      "status": "pass",
+      "detail": "cs_cdo_tijuana_puebla"
+    },
+    {
+      "name": "fk_schedules_cs_cdo_offer_c2b7ff519e15e744_pattern_id",
+      "status": "pass",
+      "detail": "cs_cdo_tijuana_puebla_published_outbound"
+    },
+    {
+      "name": "fk_schedules_cs_cdo_offer_c2b7ff519e15e744_calendar_id",
+      "status": "pass",
+      "detail": "cs_cdo_date_2026-11-09"
+    },
+    {
+      "name": "fk_schedules_cs_cdo_offer_c2b7ff519e15e744_origin_stop_id",
+      "status": "pass",
+      "detail": "cs_cdo_terminal_tijuana"
+    },
+    {
+      "name": "fk_schedules_cs_cdo_offer_c2b7ff519e15e744_destination_stop_id",
+      "status": "pass",
+      "detail": "cs_cdo_terminal_puebla"
+    },
+    {
+      "name": "fk_schedules_cs_cdo_offer_e730a34a9f9df32c_route_id",
+      "status": "pass",
+      "detail": "cs_cdo_tijuana_puebla"
+    },
+    {
+      "name": "fk_schedules_cs_cdo_offer_e730a34a9f9df32c_pattern_id",
+      "status": "pass",
+      "detail": "cs_cdo_tijuana_puebla_published_outbound"
+    },
+    {
+      "name": "fk_schedules_cs_cdo_offer_e730a34a9f9df32c_calendar_id",
+      "status": "pass",
+      "detail": "cs_cdo_date_2026-11-16"
+    },
+    {
+      "name": "fk_schedules_cs_cdo_offer_e730a34a9f9df32c_origin_stop_id",
+      "status": "pass",
+      "detail": "cs_cdo_terminal_tijuana"
+    },
+    {
+      "name": "fk_schedules_cs_cdo_offer_e730a34a9f9df32c_destination_stop_id",
+      "status": "pass",
+      "detail": "cs_cdo_terminal_puebla"
+    },
+    {
+      "name": "fk_schedules_cs_cdo_offer_36449be557f9ce2c_route_id",
+      "status": "pass",
+      "detail": "cs_cdo_tijuana_puebla"
+    },
+    {
+      "name": "fk_schedules_cs_cdo_offer_36449be557f9ce2c_pattern_id",
+      "status": "pass",
+      "detail": "cs_cdo_tijuana_puebla_published_outbound"
+    },
+    {
+      "name": "fk_schedules_cs_cdo_offer_36449be557f9ce2c_calendar_id",
+      "status": "pass",
+      "detail": "cs_cdo_date_2026-11-29"
+    },
+    {
+      "name": "fk_schedules_cs_cdo_offer_36449be557f9ce2c_origin_stop_id",
+      "status": "pass",
+      "detail": "cs_cdo_terminal_tijuana"
+    },
+    {
+      "name": "fk_schedules_cs_cdo_offer_36449be557f9ce2c_destination_stop_id",
+      "status": "pass",
+      "detail": "cs_cdo_terminal_puebla"
+    },
+    {
+      "name": "fk_fares_cs_sq_amilpa03_cejum_eligible_free_route_id",
+      "status": "pass",
+      "detail": "cs_sq_amilpa03"
+    },
+    {
+      "name": "fk_fares_cs_sq_amilpa03_cejum_eligible_free_operator_id",
+      "status": "pass",
+      "detail": "cs_op_sq_fernando_amilpa"
+    },
+    {
+      "name": "fk_fares_cs_sq_cejum_taxi_cejum_eligible_free_route_id",
+      "status": "pass",
+      "detail": "cs_sq_cejum_taxi"
+    },
+    {
+      "name": "fk_fares_cs_sq_cejum_taxi_cejum_eligible_free_operator_id",
+      "status": "pass",
+      "detail": "cs_op_taxis_pacifico"
+    },
+    {
+      "name": "fk_fares_cs_cdo_offer_1bb6cafcfedd1f17_fare_route_id",
+      "status": "pass",
+      "detail": "cs_cdo_tijuana_oaxaca"
+    },
+    {
+      "name": "fk_fares_cs_cdo_offer_1bb6cafcfedd1f17_fare_pattern_id",
+      "status": "pass",
+      "detail": "cs_cdo_tijuana_oaxaca_published_outbound"
+    },
+    {
+      "name": "fk_fares_cs_cdo_offer_1bb6cafcfedd1f17_fare_operator_id",
+      "status": "pass",
+      "detail": "cs_op_costa_oro"
+    },
+    {
+      "name": "fk_fares_cs_cdo_offer_1bb6cafcfedd1f17_fare_origin_stop_id",
+      "status": "pass",
+      "detail": "cs_cdo_terminal_tijuana"
+    },
+    {
+      "name": "fk_fares_cs_cdo_offer_1bb6cafcfedd1f17_fare_destination_stop_id",
+      "status": "pass",
+      "detail": "cs_cdo_terminal_oaxaca"
+    },
+    {
+      "name": "fk_fares_cs_cdo_offer_2fdeaa01ad6eef5c_fare_route_id",
+      "status": "pass",
+      "detail": "cs_cdo_tijuana_oaxaca"
+    },
+    {
+      "name": "fk_fares_cs_cdo_offer_2fdeaa01ad6eef5c_fare_pattern_id",
+      "status": "pass",
+      "detail": "cs_cdo_tijuana_oaxaca_published_outbound"
+    },
+    {
+      "name": "fk_fares_cs_cdo_offer_2fdeaa01ad6eef5c_fare_operator_id",
+      "status": "pass",
+      "detail": "cs_op_costa_oro"
+    },
+    {
+      "name": "fk_fares_cs_cdo_offer_2fdeaa01ad6eef5c_fare_origin_stop_id",
+      "status": "pass",
+      "detail": "cs_cdo_terminal_tijuana"
+    },
+    {
+      "name": "fk_fares_cs_cdo_offer_2fdeaa01ad6eef5c_fare_destination_stop_id",
+      "status": "pass",
+      "detail": "cs_cdo_terminal_oaxaca"
+    },
+    {
+      "name": "fk_fares_cs_cdo_offer_314c5b0612034731_fare_route_id",
+      "status": "pass",
+      "detail": "cs_cdo_tijuana_oaxaca"
+    },
+    {
+      "name": "fk_fares_cs_cdo_offer_314c5b0612034731_fare_pattern_id",
+      "status": "pass",
+      "detail": "cs_cdo_tijuana_oaxaca_published_outbound"
+    },
+    {
+      "name": "fk_fares_cs_cdo_offer_314c5b0612034731_fare_operator_id",
+      "status": "pass",
+      "detail": "cs_op_costa_oro"
+    },
+    {
+      "name": "fk_fares_cs_cdo_offer_314c5b0612034731_fare_origin_stop_id",
+      "status": "pass",
+      "detail": "cs_cdo_terminal_tijuana"
+    },
+    {
+      "name": "fk_fares_cs_cdo_offer_314c5b0612034731_fare_destination_stop_id",
+      "status": "pass",
+      "detail": "cs_cdo_terminal_oaxaca"
+    },
+    {
+      "name": "fk_fares_cs_cdo_offer_0987b895c8934ef3_fare_route_id",
+      "status": "pass",
+      "detail": "cs_cdo_tijuana_oaxaca"
+    },
+    {
+      "name": "fk_fares_cs_cdo_offer_0987b895c8934ef3_fare_pattern_id",
+      "status": "pass",
+      "detail": "cs_cdo_tijuana_oaxaca_published_outbound"
+    },
+    {
+      "name": "fk_fares_cs_cdo_offer_0987b895c8934ef3_fare_operator_id",
+      "status": "pass",
+      "detail": "cs_op_costa_oro"
+    },
+    {
+      "name": "fk_fares_cs_cdo_offer_0987b895c8934ef3_fare_origin_stop_id",
+      "status": "pass",
+      "detail": "cs_cdo_terminal_tijuana"
+    },
+    {
+      "name": "fk_fares_cs_cdo_offer_0987b895c8934ef3_fare_destination_stop_id",
+      "status": "pass",
+      "detail": "cs_cdo_terminal_oaxaca"
+    },
+    {
+      "name": "fk_fares_cs_cdo_offer_a7e3c4ec631b2284_fare_route_id",
+      "status": "pass",
+      "detail": "cs_cdo_tijuana_oaxaca"
+    },
+    {
+      "name": "fk_fares_cs_cdo_offer_a7e3c4ec631b2284_fare_pattern_id",
+      "status": "pass",
+      "detail": "cs_cdo_tijuana_oaxaca_published_outbound"
+    },
+    {
+      "name": "fk_fares_cs_cdo_offer_a7e3c4ec631b2284_fare_operator_id",
+      "status": "pass",
+      "detail": "cs_op_costa_oro"
+    },
+    {
+      "name": "fk_fares_cs_cdo_offer_a7e3c4ec631b2284_fare_origin_stop_id",
+      "status": "pass",
+      "detail": "cs_cdo_terminal_tijuana"
+    },
+    {
+      "name": "fk_fares_cs_cdo_offer_a7e3c4ec631b2284_fare_destination_stop_id",
+      "status": "pass",
+      "detail": "cs_cdo_terminal_oaxaca"
+    },
+    {
+      "name": "fk_fares_cs_cdo_offer_9c70e3dc4e889436_fare_route_id",
+      "status": "pass",
+      "detail": "cs_cdo_tijuana_oaxaca"
+    },
+    {
+      "name": "fk_fares_cs_cdo_offer_9c70e3dc4e889436_fare_pattern_id",
+      "status": "pass",
+      "detail": "cs_cdo_tijuana_oaxaca_published_outbound"
+    },
+    {
+      "name": "fk_fares_cs_cdo_offer_9c70e3dc4e889436_fare_operator_id",
+      "status": "pass",
+      "detail": "cs_op_costa_oro"
+    },
+    {
+      "name": "fk_fares_cs_cdo_offer_9c70e3dc4e889436_fare_origin_stop_id",
+      "status": "pass",
+      "detail": "cs_cdo_terminal_tijuana"
+    },
+    {
+      "name": "fk_fares_cs_cdo_offer_9c70e3dc4e889436_fare_destination_stop_id",
+      "status": "pass",
+      "detail": "cs_cdo_terminal_oaxaca"
+    },
+    {
+      "name": "fk_fares_cs_cdo_offer_e3c8c4c94f636a0b_fare_route_id",
+      "status": "pass",
+      "detail": "cs_cdo_tijuana_puebla"
+    },
+    {
+      "name": "fk_fares_cs_cdo_offer_e3c8c4c94f636a0b_fare_pattern_id",
+      "status": "pass",
+      "detail": "cs_cdo_tijuana_puebla_published_outbound"
+    },
+    {
+      "name": "fk_fares_cs_cdo_offer_e3c8c4c94f636a0b_fare_operator_id",
+      "status": "pass",
+      "detail": "cs_op_costa_oro"
+    },
+    {
+      "name": "fk_fares_cs_cdo_offer_e3c8c4c94f636a0b_fare_origin_stop_id",
+      "status": "pass",
+      "detail": "cs_cdo_terminal_tijuana"
+    },
+    {
+      "name": "fk_fares_cs_cdo_offer_e3c8c4c94f636a0b_fare_destination_stop_id",
+      "status": "pass",
+      "detail": "cs_cdo_terminal_puebla"
+    },
+    {
+      "name": "fk_fares_cs_cdo_offer_1003da0823e26fca_fare_route_id",
+      "status": "pass",
+      "detail": "cs_cdo_tijuana_puebla"
+    },
+    {
+      "name": "fk_fares_cs_cdo_offer_1003da0823e26fca_fare_pattern_id",
+      "status": "pass",
+      "detail": "cs_cdo_tijuana_puebla_published_outbound"
+    },
+    {
+      "name": "fk_fares_cs_cdo_offer_1003da0823e26fca_fare_operator_id",
+      "status": "pass",
+      "detail": "cs_op_costa_oro"
+    },
+    {
+      "name": "fk_fares_cs_cdo_offer_1003da0823e26fca_fare_origin_stop_id",
+      "status": "pass",
+      "detail": "cs_cdo_terminal_tijuana"
+    },
+    {
+      "name": "fk_fares_cs_cdo_offer_1003da0823e26fca_fare_destination_stop_id",
+      "status": "pass",
+      "detail": "cs_cdo_terminal_puebla"
+    },
+    {
+      "name": "fk_fares_cs_cdo_offer_6d41f4b6ded5fb17_fare_route_id",
+      "status": "pass",
+      "detail": "cs_cdo_tijuana_puebla"
+    },
+    {
+      "name": "fk_fares_cs_cdo_offer_6d41f4b6ded5fb17_fare_pattern_id",
+      "status": "pass",
+      "detail": "cs_cdo_tijuana_puebla_published_outbound"
+    },
+    {
+      "name": "fk_fares_cs_cdo_offer_6d41f4b6ded5fb17_fare_operator_id",
+      "status": "pass",
+      "detail": "cs_op_costa_oro"
+    },
+    {
+      "name": "fk_fares_cs_cdo_offer_6d41f4b6ded5fb17_fare_origin_stop_id",
+      "status": "pass",
+      "detail": "cs_cdo_terminal_tijuana"
+    },
+    {
+      "name": "fk_fares_cs_cdo_offer_6d41f4b6ded5fb17_fare_destination_stop_id",
+      "status": "pass",
+      "detail": "cs_cdo_terminal_puebla"
+    },
+    {
+      "name": "fk_fares_cs_cdo_offer_c2b7ff519e15e744_fare_route_id",
+      "status": "pass",
+      "detail": "cs_cdo_tijuana_puebla"
+    },
+    {
+      "name": "fk_fares_cs_cdo_offer_c2b7ff519e15e744_fare_pattern_id",
+      "status": "pass",
+      "detail": "cs_cdo_tijuana_puebla_published_outbound"
+    },
+    {
+      "name": "fk_fares_cs_cdo_offer_c2b7ff519e15e744_fare_operator_id",
+      "status": "pass",
+      "detail": "cs_op_costa_oro"
+    },
+    {
+      "name": "fk_fares_cs_cdo_offer_c2b7ff519e15e744_fare_origin_stop_id",
+      "status": "pass",
+      "detail": "cs_cdo_terminal_tijuana"
+    },
+    {
+      "name": "fk_fares_cs_cdo_offer_c2b7ff519e15e744_fare_destination_stop_id",
+      "status": "pass",
+      "detail": "cs_cdo_terminal_puebla"
+    },
+    {
+      "name": "fk_fares_cs_cdo_offer_e730a34a9f9df32c_fare_route_id",
+      "status": "pass",
+      "detail": "cs_cdo_tijuana_puebla"
+    },
+    {
+      "name": "fk_fares_cs_cdo_offer_e730a34a9f9df32c_fare_pattern_id",
+      "status": "pass",
+      "detail": "cs_cdo_tijuana_puebla_published_outbound"
+    },
+    {
+      "name": "fk_fares_cs_cdo_offer_e730a34a9f9df32c_fare_operator_id",
+      "status": "pass",
+      "detail": "cs_op_costa_oro"
+    },
+    {
+      "name": "fk_fares_cs_cdo_offer_e730a34a9f9df32c_fare_origin_stop_id",
+      "status": "pass",
+      "detail": "cs_cdo_terminal_tijuana"
+    },
+    {
+      "name": "fk_fares_cs_cdo_offer_e730a34a9f9df32c_fare_destination_stop_id",
+      "status": "pass",
+      "detail": "cs_cdo_terminal_puebla"
+    },
+    {
+      "name": "fk_fares_cs_cdo_offer_36449be557f9ce2c_fare_route_id",
+      "status": "pass",
+      "detail": "cs_cdo_tijuana_puebla"
+    },
+    {
+      "name": "fk_fares_cs_cdo_offer_36449be557f9ce2c_fare_pattern_id",
+      "status": "pass",
+      "detail": "cs_cdo_tijuana_puebla_published_outbound"
+    },
+    {
+      "name": "fk_fares_cs_cdo_offer_36449be557f9ce2c_fare_operator_id",
+      "status": "pass",
+      "detail": "cs_op_costa_oro"
+    },
+    {
+      "name": "fk_fares_cs_cdo_offer_36449be557f9ce2c_fare_origin_stop_id",
+      "status": "pass",
+      "detail": "cs_cdo_terminal_tijuana"
+    },
+    {
+      "name": "fk_fares_cs_cdo_offer_36449be557f9ce2c_fare_destination_stop_id",
+      "status": "pass",
+      "detail": "cs_cdo_terminal_puebla"
+    },
+    {
+      "name": "fk_reconciliation_cs_reconcile_amilpa03_canonical_route_id",
+      "status": "pass",
+      "detail": "cs_sq_amilpa03"
+    },
+    {
+      "name": "fk_source_route_records_cs_cdo_offer_1bb6cafcfedd1f17_source_canonical_route_id",
+      "status": "pass",
+      "detail": "cs_cdo_tijuana_oaxaca"
+    },
+    {
+      "name": "fk_source_route_records_cs_cdo_offer_1bb6cafcfedd1f17_source_pattern_id",
+      "status": "pass",
+      "detail": "cs_cdo_tijuana_oaxaca_published_outbound"
+    },
+    {
+      "name": "fk_source_route_records_cs_cdo_offer_2fdeaa01ad6eef5c_source_canonical_route_id",
+      "status": "pass",
+      "detail": "cs_cdo_tijuana_oaxaca"
+    },
+    {
+      "name": "fk_source_route_records_cs_cdo_offer_2fdeaa01ad6eef5c_source_pattern_id",
+      "status": "pass",
+      "detail": "cs_cdo_tijuana_oaxaca_published_outbound"
+    },
+    {
+      "name": "fk_source_route_records_cs_cdo_offer_314c5b0612034731_source_canonical_route_id",
+      "status": "pass",
+      "detail": "cs_cdo_tijuana_oaxaca"
+    },
+    {
+      "name": "fk_source_route_records_cs_cdo_offer_314c5b0612034731_source_pattern_id",
+      "status": "pass",
+      "detail": "cs_cdo_tijuana_oaxaca_published_outbound"
+    },
+    {
+      "name": "fk_source_route_records_cs_cdo_offer_0987b895c8934ef3_source_canonical_route_id",
+      "status": "pass",
+      "detail": "cs_cdo_tijuana_oaxaca"
+    },
+    {
+      "name": "fk_source_route_records_cs_cdo_offer_0987b895c8934ef3_source_pattern_id",
+      "status": "pass",
+      "detail": "cs_cdo_tijuana_oaxaca_published_outbound"
+    },
+    {
+      "name": "fk_source_route_records_cs_cdo_offer_a7e3c4ec631b2284_source_canonical_route_id",
+      "status": "pass",
+      "detail": "cs_cdo_tijuana_oaxaca"
+    },
+    {
+      "name": "fk_source_route_records_cs_cdo_offer_a7e3c4ec631b2284_source_pattern_id",
+      "status": "pass",
+      "detail": "cs_cdo_tijuana_oaxaca_published_outbound"
+    },
+    {
+      "name": "fk_source_route_records_cs_cdo_offer_9c70e3dc4e889436_source_canonical_route_id",
+      "status": "pass",
+      "detail": "cs_cdo_tijuana_oaxaca"
+    },
+    {
+      "name": "fk_source_route_records_cs_cdo_offer_9c70e3dc4e889436_source_pattern_id",
+      "status": "pass",
+      "detail": "cs_cdo_tijuana_oaxaca_published_outbound"
+    },
+    {
+      "name": "fk_source_route_records_cs_cdo_offer_e3c8c4c94f636a0b_source_canonical_route_id",
+      "status": "pass",
+      "detail": "cs_cdo_tijuana_puebla"
+    },
+    {
+      "name": "fk_source_route_records_cs_cdo_offer_e3c8c4c94f636a0b_source_pattern_id",
+      "status": "pass",
+      "detail": "cs_cdo_tijuana_puebla_published_outbound"
+    },
+    {
+      "name": "fk_source_route_records_cs_cdo_offer_1003da0823e26fca_source_canonical_route_id",
+      "status": "pass",
+      "detail": "cs_cdo_tijuana_puebla"
+    },
+    {
+      "name": "fk_source_route_records_cs_cdo_offer_1003da0823e26fca_source_pattern_id",
+      "status": "pass",
+      "detail": "cs_cdo_tijuana_puebla_published_outbound"
+    },
+    {
+      "name": "fk_source_route_records_cs_cdo_offer_6d41f4b6ded5fb17_source_canonical_route_id",
+      "status": "pass",
+      "detail": "cs_cdo_tijuana_puebla"
+    },
+    {
+      "name": "fk_source_route_records_cs_cdo_offer_6d41f4b6ded5fb17_source_pattern_id",
+      "status": "pass",
+      "detail": "cs_cdo_tijuana_puebla_published_outbound"
+    },
+    {
+      "name": "fk_source_route_records_cs_cdo_offer_c2b7ff519e15e744_source_canonical_route_id",
+      "status": "pass",
+      "detail": "cs_cdo_tijuana_puebla"
+    },
+    {
+      "name": "fk_source_route_records_cs_cdo_offer_c2b7ff519e15e744_source_pattern_id",
+      "status": "pass",
+      "detail": "cs_cdo_tijuana_puebla_published_outbound"
+    },
+    {
+      "name": "fk_source_route_records_cs_cdo_offer_e730a34a9f9df32c_source_canonical_route_id",
+      "status": "pass",
+      "detail": "cs_cdo_tijuana_puebla"
+    },
+    {
+      "name": "fk_source_route_records_cs_cdo_offer_e730a34a9f9df32c_source_pattern_id",
+      "status": "pass",
+      "detail": "cs_cdo_tijuana_puebla_published_outbound"
+    },
+    {
+      "name": "fk_source_route_records_cs_cdo_offer_36449be557f9ce2c_source_canonical_route_id",
+      "status": "pass",
+      "detail": "cs_cdo_tijuana_puebla"
+    },
+    {
+      "name": "fk_source_route_records_cs_cdo_offer_36449be557f9ce2c_source_pattern_id",
+      "status": "pass",
+      "detail": "cs_cdo_tijuana_puebla_published_outbound"
+    },
+    {
+      "name": "fk_source_route_records_cs_comunder601_friday_source_comparison_canonical_route_id",
+      "status": "pass",
+      "detail": "core_comunder_27"
+    },
+    {
+      "name": "fk_source_route_records_cs_comunder601_friday_source_comparison_pattern_id",
+      "status": "pass",
+      "detail": "core_comunder_27_matutino"
+    },
+    {
+      "name": "fk_source_route_records_cs_comunder601_sunday_source_comparison_canonical_route_id",
+      "status": "pass",
+      "detail": "core_comunder_27"
+    },
+    {
+      "name": "fk_source_route_records_cs_comunder601_sunday_source_comparison_pattern_id",
+      "status": "pass",
+      "detail": "core_comunder_27_vespertino"
+    },
+    {
+      "name": "query_outcomes",
+      "status": "pass",
+      "detail": {
+        "returned_available_journeys": 12,
+        "no_online_offer_not_service_absence": 97,
+        "query_http_error_not_operating_status": 1,
+        "publisher_access_or_rate_limit_stop": 1
+      }
+    },
+    {
+      "name": "query_parameters_unique",
+      "status": "pass",
+      "detail": 111
+    },
+    {
+      "name": "publisher_stop_last",
+      "status": "pass",
+      "detail": {
+        "origin": "mexicali",
+        "destination": "puebla",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "name": "all_positive_facts_preserved",
+      "status": "pass",
+      "detail": 12
+    },
+    {
+      "name": "positive_dates_cs_cdo_tijuana_oaxaca",
+      "status": "pass",
+      "detail": 6
+    },
+    {
+      "name": "positive_dates_cs_cdo_tijuana_puebla",
+      "status": "pass",
+      "detail": 6
+    },
+    {
+      "name": "service_date_match_cs_seller_query_ef76dd12d94038e7",
+      "status": "pass",
+      "detail": "2026-11-03"
+    },
+    {
+      "name": "departure_preserved_cs_seller_query_ef76dd12d94038e7",
+      "status": "pass",
+      "detail": "13:00:00"
+    },
+    {
+      "name": "arrival_duration_withheld_cs_seller_query_ef76dd12d94038e7",
+      "status": "pass",
+      "detail": "2026-11-03T15:00:00"
+    },
+    {
+      "name": "source_raw_timing_preserved_cs_seller_query_ef76dd12d94038e7",
+      "status": "pass",
+      "detail": [
+        "2026-11-03T15:00:00",
+        120
+      ]
+    },
+    {
+      "name": "displayed_fare_cs_seller_query_ef76dd12d94038e7",
+      "status": "pass",
+      "detail": 3616.0
+    },
+    {
+      "name": "service_date_match_cs_seller_query_bcc206cc3c8a82d8",
+      "status": "pass",
+      "detail": "2026-11-07"
+    },
+    {
+      "name": "departure_preserved_cs_seller_query_bcc206cc3c8a82d8",
+      "status": "pass",
+      "detail": "13:00:00"
+    },
+    {
+      "name": "arrival_duration_withheld_cs_seller_query_bcc206cc3c8a82d8",
+      "status": "pass",
+      "detail": "2026-11-07T15:00:00"
+    },
+    {
+      "name": "source_raw_timing_preserved_cs_seller_query_bcc206cc3c8a82d8",
+      "status": "pass",
+      "detail": [
+        "2026-11-07T15:00:00",
+        120
+      ]
+    },
+    {
+      "name": "displayed_fare_cs_seller_query_bcc206cc3c8a82d8",
+      "status": "pass",
+      "detail": 3616.0
+    },
+    {
+      "name": "service_date_match_cs_seller_query_f7606b1c3f232ee8",
+      "status": "pass",
+      "detail": "2026-11-08"
+    },
+    {
+      "name": "departure_preserved_cs_seller_query_f7606b1c3f232ee8",
+      "status": "pass",
+      "detail": "13:00:00"
+    },
+    {
+      "name": "arrival_duration_withheld_cs_seller_query_f7606b1c3f232ee8",
+      "status": "pass",
+      "detail": "2026-11-08T15:00:00"
+    },
+    {
+      "name": "source_raw_timing_preserved_cs_seller_query_f7606b1c3f232ee8",
+      "status": "pass",
+      "detail": [
+        "2026-11-08T15:00:00",
+        120
+      ]
+    },
+    {
+      "name": "displayed_fare_cs_seller_query_f7606b1c3f232ee8",
+      "status": "pass",
+      "detail": 3616.0
+    },
+    {
+      "name": "service_date_match_cs_seller_query_aa6dbd2b39155d90",
+      "status": "pass",
+      "detail": "2026-11-09"
+    },
+    {
+      "name": "departure_preserved_cs_seller_query_aa6dbd2b39155d90",
+      "status": "pass",
+      "detail": "13:00:00"
+    },
+    {
+      "name": "arrival_duration_withheld_cs_seller_query_aa6dbd2b39155d90",
+      "status": "pass",
+      "detail": "2026-11-09T15:00:00"
+    },
+    {
+      "name": "source_raw_timing_preserved_cs_seller_query_aa6dbd2b39155d90",
+      "status": "pass",
+      "detail": [
+        "2026-11-09T15:00:00",
+        120
+      ]
+    },
+    {
+      "name": "displayed_fare_cs_seller_query_aa6dbd2b39155d90",
+      "status": "pass",
+      "detail": 3616.0
+    },
+    {
+      "name": "service_date_match_cs_seller_query_a1e297eca675b731",
+      "status": "pass",
+      "detail": "2026-11-16"
+    },
+    {
+      "name": "departure_preserved_cs_seller_query_a1e297eca675b731",
+      "status": "pass",
+      "detail": "13:00:00"
+    },
+    {
+      "name": "arrival_duration_withheld_cs_seller_query_a1e297eca675b731",
+      "status": "pass",
+      "detail": "2026-11-16T15:00:00"
+    },
+    {
+      "name": "source_raw_timing_preserved_cs_seller_query_a1e297eca675b731",
+      "status": "pass",
+      "detail": [
+        "2026-11-16T15:00:00",
+        120
+      ]
+    },
+    {
+      "name": "displayed_fare_cs_seller_query_a1e297eca675b731",
+      "status": "pass",
+      "detail": 3616.0
+    },
+    {
+      "name": "service_date_match_cs_seller_query_e3eb7b4b779ccf73",
+      "status": "pass",
+      "detail": "2026-11-29"
+    },
+    {
+      "name": "departure_preserved_cs_seller_query_e3eb7b4b779ccf73",
+      "status": "pass",
+      "detail": "13:00:00"
+    },
+    {
+      "name": "arrival_duration_withheld_cs_seller_query_e3eb7b4b779ccf73",
+      "status": "pass",
+      "detail": "2026-11-29T15:00:00"
+    },
+    {
+      "name": "source_raw_timing_preserved_cs_seller_query_e3eb7b4b779ccf73",
+      "status": "pass",
+      "detail": [
+        "2026-11-29T15:00:00",
+        120
+      ]
+    },
+    {
+      "name": "displayed_fare_cs_seller_query_e3eb7b4b779ccf73",
+      "status": "pass",
+      "detail": 3616.0
+    },
+    {
+      "name": "service_date_match_cs_seller_query_8b9b8ce7c65207c9",
+      "status": "pass",
+      "detail": "2026-11-03"
+    },
+    {
+      "name": "departure_preserved_cs_seller_query_8b9b8ce7c65207c9",
+      "status": "pass",
+      "detail": "13:00:00"
+    },
+    {
+      "name": "arrival_duration_withheld_cs_seller_query_8b9b8ce7c65207c9",
+      "status": "pass",
+      "detail": "2026-11-04T10:00:00"
+    },
+    {
+      "name": "source_raw_timing_preserved_cs_seller_query_8b9b8ce7c65207c9",
+      "status": "pass",
+      "detail": [
+        "2026-11-04T10:00:00",
+        1260
+      ]
+    },
+    {
+      "name": "displayed_fare_cs_seller_query_8b9b8ce7c65207c9",
+      "status": "pass",
+      "detail": 3616.0
+    },
+    {
+      "name": "service_date_match_cs_seller_query_3d041ecd9a1ba63d",
+      "status": "pass",
+      "detail": "2026-11-07"
+    },
+    {
+      "name": "departure_preserved_cs_seller_query_3d041ecd9a1ba63d",
+      "status": "pass",
+      "detail": "13:00:00"
+    },
+    {
+      "name": "arrival_duration_withheld_cs_seller_query_3d041ecd9a1ba63d",
+      "status": "pass",
+      "detail": "2026-11-08T10:00:00"
+    },
+    {
+      "name": "source_raw_timing_preserved_cs_seller_query_3d041ecd9a1ba63d",
+      "status": "pass",
+      "detail": [
+        "2026-11-08T10:00:00",
+        1260
+      ]
+    },
+    {
+      "name": "displayed_fare_cs_seller_query_3d041ecd9a1ba63d",
+      "status": "pass",
+      "detail": 3616.0
+    },
+    {
+      "name": "service_date_match_cs_seller_query_1cff119f7ecc97ed",
+      "status": "pass",
+      "detail": "2026-11-08"
+    },
+    {
+      "name": "departure_preserved_cs_seller_query_1cff119f7ecc97ed",
+      "status": "pass",
+      "detail": "13:00:00"
+    },
+    {
+      "name": "arrival_duration_withheld_cs_seller_query_1cff119f7ecc97ed",
+      "status": "pass",
+      "detail": "2026-11-09T10:00:00"
+    },
+    {
+      "name": "source_raw_timing_preserved_cs_seller_query_1cff119f7ecc97ed",
+      "status": "pass",
+      "detail": [
+        "2026-11-09T10:00:00",
+        1260
+      ]
+    },
+    {
+      "name": "displayed_fare_cs_seller_query_1cff119f7ecc97ed",
+      "status": "pass",
+      "detail": 3616.0
+    },
+    {
+      "name": "service_date_match_cs_seller_query_7928af42a85994ee",
+      "status": "pass",
+      "detail": "2026-11-09"
+    },
+    {
+      "name": "departure_preserved_cs_seller_query_7928af42a85994ee",
+      "status": "pass",
+      "detail": "13:00:00"
+    },
+    {
+      "name": "arrival_duration_withheld_cs_seller_query_7928af42a85994ee",
+      "status": "pass",
+      "detail": "2026-11-10T10:00:00"
+    },
+    {
+      "name": "source_raw_timing_preserved_cs_seller_query_7928af42a85994ee",
+      "status": "pass",
+      "detail": [
+        "2026-11-10T10:00:00",
+        1260
+      ]
+    },
+    {
+      "name": "displayed_fare_cs_seller_query_7928af42a85994ee",
+      "status": "pass",
+      "detail": 3616.0
+    },
+    {
+      "name": "service_date_match_cs_seller_query_d5b25a548fc86605",
+      "status": "pass",
+      "detail": "2026-11-16"
+    },
+    {
+      "name": "departure_preserved_cs_seller_query_d5b25a548fc86605",
+      "status": "pass",
+      "detail": "13:00:00"
+    },
+    {
+      "name": "arrival_duration_withheld_cs_seller_query_d5b25a548fc86605",
+      "status": "pass",
+      "detail": "2026-11-17T10:00:00"
+    },
+    {
+      "name": "source_raw_timing_preserved_cs_seller_query_d5b25a548fc86605",
+      "status": "pass",
+      "detail": [
+        "2026-11-17T10:00:00",
+        1260
+      ]
+    },
+    {
+      "name": "displayed_fare_cs_seller_query_d5b25a548fc86605",
+      "status": "pass",
+      "detail": 3616.0
+    },
+    {
+      "name": "service_date_match_cs_seller_query_6bffaf20857b96ce",
+      "status": "pass",
+      "detail": "2026-11-29"
+    },
+    {
+      "name": "departure_preserved_cs_seller_query_6bffaf20857b96ce",
+      "status": "pass",
+      "detail": "13:00:00"
+    },
+    {
+      "name": "arrival_duration_withheld_cs_seller_query_6bffaf20857b96ce",
+      "status": "pass",
+      "detail": "2026-11-30T10:00:00"
+    },
+    {
+      "name": "source_raw_timing_preserved_cs_seller_query_6bffaf20857b96ce",
+      "status": "pass",
+      "detail": [
+        "2026-11-30T10:00:00",
+        1260
+      ]
+    },
+    {
+      "name": "displayed_fare_cs_seller_query_6bffaf20857b96ce",
+      "status": "pass",
+      "detail": 3616.0
+    },
+    {
+      "name": "all_unproven_route_geometries_withheld",
+      "status": "pass",
+      "detail": "Four new routes have no invented geometry"
+    },
+    {
+      "name": "only_used_cdo_terminals",
+      "status": "pass",
+      "detail": "Tijuana/Oaxaca/Puebla only"
+    },
+    {
+      "name": "new_stops_located_count",
+      "status": "pass",
+      "detail": "Five new named references remain unlocated"
+    },
+    {
+      "name": "rejected_facility_coordinates_withheld",
+      "status": "pass",
+      "detail": "No town centroids or reused Tijuana point"
+    },
+    {
+      "name": "named_localities_not_asserted_as_ordered_boarding_stops",
+      "status": "pass",
+      "detail": "Published route-name locality order retained separately; actual stop order unknown"
+    },
+    {
+      "name": "no_cdo_sanquintin_conflict_pin",
+      "status": "pass",
+      "detail": "Conflicting directory/seller points retained in unlocated lead only"
+    },
+    {
+      "name": "core_route_patch_does_not_replace_sources_notes",
+      "status": "pass",
+      "detail": [
+        "id",
+        "schedule_source_conflict_note",
+        "published_clock_alternatives"
+      ]
+    },
+    {
+      "name": "operator_weekday_explicit_matutino",
+      "status": "pass",
+      "detail": "Horario de Salida: 5:15 P.M.<br>Todos los viernes"
+    },
+    {
+      "name": "weekday_calendar_unknown_term_matutino",
+      "status": "pass",
+      "detail": "cs_comunder601_friday"
+    },
+    {
+      "name": "geometry_not_patched_matutino",
+      "status": "pass",
+      "detail": "core_comunder_27_matutino"
+    },
+    {
+      "name": "original_time_not_patched_matutino",
+      "status": "pass",
+      "detail": "core_comunder_27_matutino"
+    },
+    {
+      "name": "schedule_clock_not_patched_matutino",
+      "status": "pass",
+      "detail": "core_comunder_27_matutino"
+    },
+    {
+      "name": "operator_weekday_explicit_vespertino",
+      "status": "pass",
+      "detail": "Horario de Regreso: 5:15 P.M.<br>Todos los domingos"
+    },
+    {
+      "name": "weekday_calendar_unknown_term_vespertino",
+      "status": "pass",
+      "detail": "cs_comunder601_sunday"
+    },
+    {
+      "name": "geometry_not_patched_vespertino",
+      "status": "pass",
+      "detail": "core_comunder_27_vespertino"
+    },
+    {
+      "name": "original_time_not_patched_vespertino",
+      "status": "pass",
+      "detail": "core_comunder_27_vespertino"
+    },
+    {
+      "name": "schedule_clock_not_patched_vespertino",
+      "status": "pass",
+      "detail": "core_comunder_27_vespertino"
+    },
+    {
+      "name": "original_highway_geometry_unchanged_cs_abc_sq_terminal_approach_outbound",
+      "status": "pass",
+      "detail": "29b02ccdd523f3e978eb54b69d422fc7d3ca6f45037880562923efd2c9eea7f6"
+    },
+    {
+      "name": "approach_gap_and_extent_cs_abc_sq_terminal_approach_outbound",
+      "status": "pass",
+      "detail": {
+        "pattern_id": "cs_abc_sq_terminal_approach_outbound",
+        "parent_pattern_id": "ts_abc_reported_ensenada_san_quint_n_outbound",
+        "parent_geometry_sha256": "29b02ccdd523f3e978eb54b69d422fc7d3ca6f45037880562923efd2c9eea7f6",
+        "previous_terminal_to_geometry_metres": 4804.996,
+        "road_length_km": 5.652,
+        "source_way_ids": [
+          243800900,
+          755234664,
+          755237352,
+          755237351,
+          755237354
+        ],
+        "original_vertices_retained": 57,
+        "maximum_edge_metres": 559.76,
+        "exact_shared_parent_road_node": true,
+        "parent_join_gap_metres": 0.0,
+        "terminal_point_unchanged": true,
+        "remaining_terminal_road_offset_metres": 89.498,
+        "no_final_frontage_connector": true,
+        "independent_directed_road_solution": true
+      }
+    },
+    {
+      "name": "original_highway_geometry_unchanged_cs_abc_sq_terminal_approach_inbound",
+      "status": "pass",
+      "detail": "b26ff5454682540f566b01b8ed1c1037f242401099ca714d27ed3f2e472e56f4"
+    },
+    {
+      "name": "approach_gap_and_extent_cs_abc_sq_terminal_approach_inbound",
+      "status": "pass",
+      "detail": {
+        "pattern_id": "cs_abc_sq_terminal_approach_inbound",
+        "parent_pattern_id": "ts_abc_reported_ensenada_san_quint_n_inbound",
+        "parent_geometry_sha256": "b26ff5454682540f566b01b8ed1c1037f242401099ca714d27ed3f2e472e56f4",
+        "previous_terminal_to_geometry_metres": 4805.389,
+        "road_length_km": 5.64,
+        "source_way_ids": [
+          755237353,
+          334118378,
+          755234663,
+          243800900
+        ],
+        "original_vertices_retained": 62,
+        "maximum_edge_metres": 449.782,
+        "exact_shared_parent_road_node": true,
+        "parent_join_gap_metres": 0.0,
+        "terminal_point_unchanged": true,
+        "remaining_terminal_road_offset_metres": 89.498,
+        "no_final_frontage_connector": true,
+        "independent_directed_road_solution": true
+      }
+    },
+    {
+      "name": "private_request_material_excluded",
+      "status": "pass",
+      "detail": []
+    },
+    {
+      "name": "free_fares_are_explicitly_restricted",
+      "status": "pass",
+      "detail": "No ordinary public zero fare implied"
+    }
+  ]
+}

@@ -1,0 +1,921 @@
+{
+  "sources": [
+    {
+      "id": "cc_src_osm_taxirank_nodes",
+      "url": "https://download.geofabrik.de/north-america/mexico-latest.osm.pbf",
+      "title": "OpenStreetMap explicit amenity=taxi nodes in current Baja California statistical municipalities",
+      "publisher": "OpenStreetMap contributors / Geofabrik",
+      "publication_date": "2026-10-31",
+      "retrieved_at": "2026-11-02",
+      "sha256": "aafa71fbee7709f2f7ce5b5bb0cdadf0429291636b97687a2626118670d39ee5",
+      "source_type": "community_mapped_facility_snapshot",
+      "rights": "© OpenStreetMap contributors, ODbL1.0; https://www.openstreetmap.org/copyright",
+      "notes": "Full country snapshot2026-10-31T21:23:06Z. Each node retains its own original edit timestamp/version: many are years old. Snapshot date is not a new facility survey or operating confirmation. Exact point facts only; no guessed route, fare, radius or service area."
+    },
+    {
+      "id": "cc_src_implan_atlas_public",
+      "url": "https://gemelodigital.implantijuana.gob.mx/atlas-de-riesgo-tijuana-2024",
+      "title": "IMPLAN newer public atlas and its ordinary published layer catalog",
+      "publisher": "IMPLAN Tijuana",
+      "retrieved_at": "2026-11-02T20:13:27.631783-08:00",
+      "publication_date": null,
+      "sha256": "e46e7b6d47427ddd45d82c49fbb164747c520d4f531ed4181db49c2eb7701021",
+      "source_type": "primary_gis_availability_review",
+      "rights": "Source retains its rights. Availability facts and attributed discovery notes only; no risk-map artwork, private resources, credentials or source code redistributed.",
+      "notes": "Public atlas returned200 and117 public risk layers, with no public transport layer in that response. Resource area returned401 and requires authentication; no bypass or private resource retrieval attempted. This does not prove no transport data or service exists."
+    },
+    {
+      "id": "cc_src_implan_resource_access",
+      "url": "https://gemelodigital.implantijuana.gob.mx/recursos",
+      "title": "IMPLAN newer resource area — explicit authentication boundary",
+      "publisher": "IMPLAN Tijuana",
+      "retrieved_at": "2026-11-02T20:13:27.621145-08:00",
+      "publication_date": null,
+      "sha256": "33f985e236715116ad2ec9adaeb560f6bb90813ae6c12b2f2a8b8227cc948662",
+      "source_type": "primary_gis_availability_review",
+      "rights": "Source retains its rights. Availability facts and attributed discovery notes only; no risk-map artwork, private resources, credentials or source code redistributed.",
+      "notes": "Public atlas returned200 and117 public risk layers, with no public transport layer in that response. Resource area returned401 and requires authentication; no bypass or private resource retrieval attempted. This does not prove no transport data or service exists."
+    }
+  ],
+  "stops": [
+    {
+      "id": "cc_osm_taxibase_1641423229",
+      "name": "taxis amarillos",
+      "lat": 32.5571882,
+      "lon": -116.6309161,
+      "stop_type": "mapped_taxi_rank_or_route_base",
+      "municipalities": [
+        "Tecate"
+      ],
+      "municipality": "Tecate",
+      "inegi_municipality_code": "02003",
+      "timezone": "America/Tijuana",
+      "source_ids": [
+        "cc_src_osm_taxirank_nodes"
+      ],
+      "source_feature_id": "node/1641423229",
+      "source_feature_url": "https://www.openstreetmap.org/node/1641423229",
+      "source_timestamp": "2012-02-21 03:14:49+00:00",
+      "source_version": 1,
+      "source_tags": {
+        "amenity": "taxi",
+        "name": "taxis amarillos"
+      },
+      "location_precision": "exact OSM node; actual entrance/side/current presence unverified",
+      "service_status": "mapped_facility_currentness_unverified",
+      "canonical_layer": 10,
+      "default_visibility": false,
+      "notes": "OSM explicitly tags amenity=taxi; this can be a hired-taxi rank or a fixed/shared-route base. Vehicle mode, operator, current public boarding, operating hours, fares and wheelchair access are unverified. No fixed route or service polygon inferred. Original source point retained without snapping."
+    },
+    {
+      "id": "cc_osm_taxibase_1899485489",
+      "name": "taxis libres",
+      "lat": 32.4857101,
+      "lon": -116.8515579,
+      "stop_type": "mapped_taxi_rank_or_route_base",
+      "municipalities": [
+        "Tijuana"
+      ],
+      "municipality": "Tijuana",
+      "inegi_municipality_code": "02004",
+      "timezone": "America/Tijuana",
+      "source_ids": [
+        "cc_src_osm_taxirank_nodes"
+      ],
+      "source_feature_id": "node/1899485489",
+      "source_feature_url": "https://www.openstreetmap.org/node/1899485489",
+      "source_timestamp": "2012-09-06 02:48:09+00:00",
+      "source_version": 2,
+      "source_tags": {
+        "amenity": "taxi",
+        "name": "taxis libres"
+      },
+      "location_precision": "exact OSM node; actual entrance/side/current presence unverified",
+      "service_status": "mapped_facility_currentness_unverified",
+      "canonical_layer": 10,
+      "default_visibility": false,
+      "notes": "OSM explicitly tags amenity=taxi; this can be a hired-taxi rank or a fixed/shared-route base. Vehicle mode, operator, current public boarding, operating hours, fares and wheelchair access are unverified. No fixed route or service polygon inferred. Original source point retained without snapping."
+    },
+    {
+      "id": "cc_osm_taxibase_1924012580",
+      "name": "Unnamed mapped taxi rank/base (OSM node1924012580)",
+      "lat": 32.5301741,
+      "lon": -116.9672683,
+      "stop_type": "mapped_taxi_rank_or_route_base",
+      "municipalities": [
+        "Tijuana"
+      ],
+      "municipality": "Tijuana",
+      "inegi_municipality_code": "02004",
+      "timezone": "America/Tijuana",
+      "source_ids": [
+        "cc_src_osm_taxirank_nodes"
+      ],
+      "source_feature_id": "node/1924012580",
+      "source_feature_url": "https://www.openstreetmap.org/node/1924012580",
+      "source_timestamp": "2017-09-04 14:03:04+00:00",
+      "source_version": 4,
+      "source_tags": {
+        "amenity": "taxi"
+      },
+      "location_precision": "exact OSM node; actual entrance/side/current presence unverified",
+      "service_status": "mapped_facility_currentness_unverified",
+      "canonical_layer": 10,
+      "default_visibility": false,
+      "notes": "OSM explicitly tags amenity=taxi; this can be a hired-taxi rank or a fixed/shared-route base. Vehicle mode, operator, current public boarding, operating hours, fares and wheelchair access are unverified. No fixed route or service polygon inferred. Original source point retained without snapping."
+    },
+    {
+      "id": "cc_osm_taxibase_1924028312",
+      "name": "Taxis dorados y autobuses azul y blanco",
+      "lat": 32.529848,
+      "lon": -116.9680129,
+      "stop_type": "mapped_taxi_rank_or_route_base",
+      "municipalities": [
+        "Tijuana"
+      ],
+      "municipality": "Tijuana",
+      "inegi_municipality_code": "02004",
+      "timezone": "America/Tijuana",
+      "source_ids": [
+        "cc_src_osm_taxirank_nodes"
+      ],
+      "source_feature_id": "node/1924028312",
+      "source_feature_url": "https://www.openstreetmap.org/node/1924028312",
+      "source_timestamp": "2017-09-04 14:03:03+00:00",
+      "source_version": 3,
+      "source_tags": {
+        "amenity": "taxi",
+        "name": "Taxis dorados y autobuses azul y blanco"
+      },
+      "location_precision": "exact OSM node; actual entrance/side/current presence unverified",
+      "service_status": "mapped_facility_currentness_unverified",
+      "canonical_layer": 10,
+      "default_visibility": false,
+      "notes": "OSM explicitly tags amenity=taxi; this can be a hired-taxi rank or a fixed/shared-route base. Vehicle mode, operator, current public boarding, operating hours, fares and wheelchair access are unverified. No fixed route or service polygon inferred. Original source point retained without snapping."
+    },
+    {
+      "id": "cc_osm_taxibase_1924201019",
+      "name": "Cierre de circuto",
+      "lat": 32.4862836,
+      "lon": -117.0922139,
+      "stop_type": "mapped_taxi_rank_or_route_base",
+      "municipalities": [
+        "Tijuana"
+      ],
+      "municipality": "Tijuana",
+      "inegi_municipality_code": "02004",
+      "timezone": "America/Tijuana",
+      "source_ids": [
+        "cc_src_osm_taxirank_nodes"
+      ],
+      "source_feature_id": "node/1924201019",
+      "source_feature_url": "https://www.openstreetmap.org/node/1924201019",
+      "source_timestamp": "2012-09-20 21:13:30+00:00",
+      "source_version": 1,
+      "source_tags": {
+        "amenity": "taxi",
+        "name": "Cierre de circuto"
+      },
+      "location_precision": "exact OSM node; actual entrance/side/current presence unverified",
+      "service_status": "mapped_facility_currentness_unverified",
+      "canonical_layer": 10,
+      "default_visibility": false,
+      "notes": "OSM explicitly tags amenity=taxi; this can be a hired-taxi rank or a fixed/shared-route base. Vehicle mode, operator, current public boarding, operating hours, fares and wheelchair access are unverified. No fixed route or service polygon inferred. Original source point retained without snapping."
+    },
+    {
+      "id": "cc_osm_taxibase_3767023572",
+      "name": "Unnamed mapped taxi rank/base (OSM node3767023572)",
+      "lat": 32.6281585,
+      "lon": -115.2476305,
+      "stop_type": "mapped_taxi_rank_or_route_base",
+      "municipalities": [
+        "Mexicali"
+      ],
+      "municipality": "Mexicali",
+      "inegi_municipality_code": "02002",
+      "timezone": "America/Tijuana",
+      "source_ids": [
+        "cc_src_osm_taxirank_nodes"
+      ],
+      "source_feature_id": "node/3767023572",
+      "source_feature_url": "https://www.openstreetmap.org/node/3767023572",
+      "source_timestamp": "2015-10-01 09:53:43+00:00",
+      "source_version": 1,
+      "source_tags": {
+        "amenity": "taxi"
+      },
+      "location_precision": "exact OSM node; actual entrance/side/current presence unverified",
+      "service_status": "mapped_facility_currentness_unverified",
+      "canonical_layer": 10,
+      "default_visibility": false,
+      "notes": "OSM explicitly tags amenity=taxi; this can be a hired-taxi rank or a fixed/shared-route base. Vehicle mode, operator, current public boarding, operating hours, fares and wheelchair access are unverified. No fixed route or service polygon inferred. Original source point retained without snapping."
+    },
+    {
+      "id": "cc_osm_taxibase_4314964746",
+      "name": "Unnamed mapped taxi rank/base (OSM node4314964746)",
+      "lat": 32.5352986,
+      "lon": -117.030523,
+      "stop_type": "mapped_taxi_rank_or_route_base",
+      "municipalities": [
+        "Tijuana"
+      ],
+      "municipality": "Tijuana",
+      "inegi_municipality_code": "02004",
+      "timezone": "America/Tijuana",
+      "source_ids": [
+        "cc_src_osm_taxirank_nodes"
+      ],
+      "source_feature_id": "node/4314964746",
+      "source_feature_url": "https://www.openstreetmap.org/node/4314964746",
+      "source_timestamp": "2017-07-05 01:43:30+00:00",
+      "source_version": 2,
+      "source_tags": {
+        "amenity": "taxi"
+      },
+      "location_precision": "exact OSM node; actual entrance/side/current presence unverified",
+      "service_status": "mapped_facility_currentness_unverified",
+      "canonical_layer": 10,
+      "default_visibility": false,
+      "notes": "OSM explicitly tags amenity=taxi; this can be a hired-taxi rank or a fixed/shared-route base. Vehicle mode, operator, current public boarding, operating hours, fares and wheelchair access are unverified. No fixed route or service polygon inferred. Original source point retained without snapping."
+    },
+    {
+      "id": "cc_osm_taxibase_5807426624",
+      "name": "Naranja y plata",
+      "lat": 32.4885059,
+      "lon": -116.9053073,
+      "stop_type": "mapped_taxi_rank_or_route_base",
+      "municipalities": [
+        "Tijuana"
+      ],
+      "municipality": "Tijuana",
+      "inegi_municipality_code": "02004",
+      "timezone": "America/Tijuana",
+      "source_ids": [
+        "cc_src_osm_taxirank_nodes"
+      ],
+      "source_feature_id": "node/5807426624",
+      "source_feature_url": "https://www.openstreetmap.org/node/5807426624",
+      "source_timestamp": "2018-08-03 16:45:22+00:00",
+      "source_version": 1,
+      "source_tags": {
+        "amenity": "taxi",
+        "name": "Naranja y plata"
+      },
+      "location_precision": "exact OSM node; actual entrance/side/current presence unverified",
+      "service_status": "mapped_facility_currentness_unverified",
+      "canonical_layer": 10,
+      "default_visibility": false,
+      "notes": "OSM explicitly tags amenity=taxi; this can be a hired-taxi rank or a fixed/shared-route base. Vehicle mode, operator, current public boarding, operating hours, fares and wheelchair access are unverified. No fixed route or service polygon inferred. Original source point retained without snapping."
+    },
+    {
+      "id": "cc_osm_taxibase_6617446830",
+      "name": "Unnamed mapped taxi rank/base (OSM node6617446830)",
+      "lat": 32.5143986,
+      "lon": -116.9994576,
+      "stop_type": "mapped_taxi_rank_or_route_base",
+      "municipalities": [
+        "Tijuana"
+      ],
+      "municipality": "Tijuana",
+      "inegi_municipality_code": "02004",
+      "timezone": "America/Tijuana",
+      "source_ids": [
+        "cc_src_osm_taxirank_nodes"
+      ],
+      "source_feature_id": "node/6617446830",
+      "source_feature_url": "https://www.openstreetmap.org/node/6617446830",
+      "source_timestamp": "2019-07-15 19:15:20+00:00",
+      "source_version": 1,
+      "source_tags": {
+        "amenity": "taxi"
+      },
+      "location_precision": "exact OSM node; actual entrance/side/current presence unverified",
+      "service_status": "mapped_facility_currentness_unverified",
+      "canonical_layer": 10,
+      "default_visibility": false,
+      "notes": "OSM explicitly tags amenity=taxi; this can be a hired-taxi rank or a fixed/shared-route base. Vehicle mode, operator, current public boarding, operating hours, fares and wheelchair access are unverified. No fixed route or service polygon inferred. Original source point retained without snapping."
+    },
+    {
+      "id": "cc_osm_taxibase_6670821180",
+      "name": "Taxis Cañon del Saenz",
+      "lat": 32.4617235,
+      "lon": -116.9269231,
+      "stop_type": "mapped_taxi_rank_or_route_base",
+      "municipalities": [
+        "Tijuana"
+      ],
+      "municipality": "Tijuana",
+      "inegi_municipality_code": "02004",
+      "timezone": "America/Tijuana",
+      "source_ids": [
+        "cc_src_osm_taxirank_nodes"
+      ],
+      "source_feature_id": "node/6670821180",
+      "source_feature_url": "https://www.openstreetmap.org/node/6670821180",
+      "source_timestamp": "2019-08-01 18:14:26+00:00",
+      "source_version": 1,
+      "source_tags": {
+        "amenity": "taxi",
+        "name": "Taxis Cañon del Saenz"
+      },
+      "location_precision": "exact OSM node; actual entrance/side/current presence unverified",
+      "service_status": "mapped_facility_currentness_unverified",
+      "canonical_layer": 10,
+      "default_visibility": false,
+      "notes": "OSM explicitly tags amenity=taxi; this can be a hired-taxi rank or a fixed/shared-route base. Vehicle mode, operator, current public boarding, operating hours, fares and wheelchair access are unverified. No fixed route or service polygon inferred. Original source point retained without snapping."
+    },
+    {
+      "id": "cc_osm_taxibase_7070449824",
+      "name": "Unnamed mapped taxi rank/base (OSM node7070449824)",
+      "lat": 31.8504102,
+      "lon": -116.6048868,
+      "stop_type": "mapped_taxi_rank_or_route_base",
+      "municipalities": [
+        "Ensenada"
+      ],
+      "municipality": "Ensenada",
+      "inegi_municipality_code": "02001",
+      "timezone": "America/Tijuana",
+      "source_ids": [
+        "cc_src_osm_taxirank_nodes"
+      ],
+      "source_feature_id": "node/7070449824",
+      "source_feature_url": "https://www.openstreetmap.org/node/7070449824",
+      "source_timestamp": "2019-12-19 20:25:45+00:00",
+      "source_version": 1,
+      "source_tags": {
+        "amenity": "taxi"
+      },
+      "location_precision": "exact OSM node; actual entrance/side/current presence unverified",
+      "service_status": "mapped_facility_currentness_unverified",
+      "canonical_layer": 10,
+      "default_visibility": false,
+      "notes": "OSM explicitly tags amenity=taxi; this can be a hired-taxi rank or a fixed/shared-route base. Vehicle mode, operator, current public boarding, operating hours, fares and wheelchair access are unverified. No fixed route or service polygon inferred. Original source point retained without snapping."
+    },
+    {
+      "id": "cc_osm_taxibase_7070465154",
+      "name": "Unnamed mapped taxi rank/base (OSM node7070465154)",
+      "lat": 31.8502308,
+      "lon": -116.6048031,
+      "stop_type": "mapped_taxi_rank_or_route_base",
+      "municipalities": [
+        "Ensenada"
+      ],
+      "municipality": "Ensenada",
+      "inegi_municipality_code": "02001",
+      "timezone": "America/Tijuana",
+      "source_ids": [
+        "cc_src_osm_taxirank_nodes"
+      ],
+      "source_feature_id": "node/7070465154",
+      "source_feature_url": "https://www.openstreetmap.org/node/7070465154",
+      "source_timestamp": "2019-12-19 20:33:04+00:00",
+      "source_version": 1,
+      "source_tags": {
+        "amenity": "taxi"
+      },
+      "location_precision": "exact OSM node; actual entrance/side/current presence unverified",
+      "service_status": "mapped_facility_currentness_unverified",
+      "canonical_layer": 10,
+      "default_visibility": false,
+      "notes": "OSM explicitly tags amenity=taxi; this can be a hired-taxi rank or a fixed/shared-route base. Vehicle mode, operator, current public boarding, operating hours, fares and wheelchair access are unverified. No fixed route or service polygon inferred. Original source point retained without snapping."
+    },
+    {
+      "id": "cc_osm_taxibase_9265278858",
+      "name": "5 y 10",
+      "lat": 32.5002027,
+      "lon": -116.9685228,
+      "stop_type": "mapped_taxi_rank_or_route_base",
+      "municipalities": [
+        "Tijuana"
+      ],
+      "municipality": "Tijuana",
+      "inegi_municipality_code": "02004",
+      "timezone": "America/Tijuana",
+      "source_ids": [
+        "cc_src_osm_taxirank_nodes"
+      ],
+      "source_feature_id": "node/9265278858",
+      "source_feature_url": "https://www.openstreetmap.org/node/9265278858",
+      "source_timestamp": "2021-11-19 00:11:25+00:00",
+      "source_version": 1,
+      "source_tags": {
+        "amenity": "taxi",
+        "name": "5 y 10"
+      },
+      "location_precision": "exact OSM node; actual entrance/side/current presence unverified",
+      "service_status": "mapped_facility_currentness_unverified",
+      "canonical_layer": 10,
+      "default_visibility": false,
+      "notes": "OSM explicitly tags amenity=taxi; this can be a hired-taxi rank or a fixed/shared-route base. Vehicle mode, operator, current public boarding, operating hours, fares and wheelchair access are unverified. No fixed route or service polygon inferred. Original source point retained without snapping."
+    },
+    {
+      "id": "cc_osm_taxibase_9418959610",
+      "name": "Taxis Linea Internacional",
+      "lat": 32.5410526,
+      "lon": -117.0251005,
+      "stop_type": "mapped_taxi_rank_or_route_base",
+      "municipalities": [
+        "Tijuana"
+      ],
+      "municipality": "Tijuana",
+      "inegi_municipality_code": "02004",
+      "timezone": "America/Tijuana",
+      "source_ids": [
+        "cc_src_osm_taxirank_nodes"
+      ],
+      "source_feature_id": "node/9418959610",
+      "source_feature_url": "https://www.openstreetmap.org/node/9418959610",
+      "source_timestamp": "2022-01-14 18:43:14+00:00",
+      "source_version": 1,
+      "source_tags": {
+        "amenity": "taxi",
+        "name": "Taxis Linea Internacional"
+      },
+      "location_precision": "exact OSM node; actual entrance/side/current presence unverified",
+      "service_status": "mapped_facility_currentness_unverified",
+      "canonical_layer": 10,
+      "default_visibility": false,
+      "notes": "OSM explicitly tags amenity=taxi; this can be a hired-taxi rank or a fixed/shared-route base. Vehicle mode, operator, current public boarding, operating hours, fares and wheelchair access are unverified. No fixed route or service polygon inferred. Original source point retained without snapping."
+    },
+    {
+      "id": "cc_osm_taxibase_9427190736",
+      "name": "Taxis Linea Internacional",
+      "lat": 32.5461513,
+      "lon": -116.9383894,
+      "stop_type": "mapped_taxi_rank_or_route_base",
+      "municipalities": [
+        "Tijuana"
+      ],
+      "municipality": "Tijuana",
+      "inegi_municipality_code": "02004",
+      "timezone": "America/Tijuana",
+      "source_ids": [
+        "cc_src_osm_taxirank_nodes"
+      ],
+      "source_feature_id": "node/9427190736",
+      "source_feature_url": "https://www.openstreetmap.org/node/9427190736",
+      "source_timestamp": "2022-01-18 04:49:47+00:00",
+      "source_version": 1,
+      "source_tags": {
+        "amenity": "taxi",
+        "name": "Taxis Linea Internacional",
+        "source": "survey;bing"
+      },
+      "location_precision": "exact OSM node; actual entrance/side/current presence unverified",
+      "service_status": "mapped_facility_currentness_unverified",
+      "canonical_layer": 10,
+      "default_visibility": false,
+      "notes": "OSM explicitly tags amenity=taxi; this can be a hired-taxi rank or a fixed/shared-route base. Vehicle mode, operator, current public boarding, operating hours, fares and wheelchair access are unverified. No fixed route or service polygon inferred. Original source point retained without snapping."
+    },
+    {
+      "id": "cc_osm_taxibase_9659741466",
+      "name": "Unnamed mapped taxi rank/base (OSM node9659741466)",
+      "lat": 32.5092001,
+      "lon": -116.9931087,
+      "stop_type": "mapped_taxi_rank_or_route_base",
+      "municipalities": [
+        "Tijuana"
+      ],
+      "municipality": "Tijuana",
+      "inegi_municipality_code": "02004",
+      "timezone": "America/Tijuana",
+      "source_ids": [
+        "cc_src_osm_taxirank_nodes"
+      ],
+      "source_feature_id": "node/9659741466",
+      "source_feature_url": "https://www.openstreetmap.org/node/9659741466",
+      "source_timestamp": "2022-06-07 21:16:08+00:00",
+      "source_version": 2,
+      "source_tags": {
+        "amenity": "taxi"
+      },
+      "location_precision": "exact OSM node; actual entrance/side/current presence unverified",
+      "service_status": "mapped_facility_currentness_unverified",
+      "canonical_layer": 10,
+      "default_visibility": false,
+      "notes": "OSM explicitly tags amenity=taxi; this can be a hired-taxi rank or a fixed/shared-route base. Vehicle mode, operator, current public boarding, operating hours, fares and wheelchair access are unverified. No fixed route or service polygon inferred. Original source point retained without snapping."
+    },
+    {
+      "id": "cc_osm_taxibase_9675502739",
+      "name": "Plaza Coronado",
+      "lat": 32.5301941,
+      "lon": -117.1142543,
+      "stop_type": "mapped_taxi_rank_or_route_base",
+      "municipalities": [
+        "Tijuana"
+      ],
+      "municipality": "Tijuana",
+      "inegi_municipality_code": "02004",
+      "timezone": "America/Tijuana",
+      "source_ids": [
+        "cc_src_osm_taxirank_nodes"
+      ],
+      "source_feature_id": "node/9675502739",
+      "source_feature_url": "https://www.openstreetmap.org/node/9675502739",
+      "source_timestamp": "2022-04-18 19:55:56+00:00",
+      "source_version": 1,
+      "source_tags": {
+        "amenity": "taxi",
+        "name": "Plaza Coronado"
+      },
+      "location_precision": "exact OSM node; actual entrance/side/current presence unverified",
+      "service_status": "mapped_facility_currentness_unverified",
+      "canonical_layer": 10,
+      "default_visibility": false,
+      "notes": "OSM explicitly tags amenity=taxi; this can be a hired-taxi rank or a fixed/shared-route base. Vehicle mode, operator, current public boarding, operating hours, fares and wheelchair access are unverified. No fixed route or service polygon inferred. Original source point retained without snapping."
+    },
+    {
+      "id": "cc_osm_taxibase_9675502811",
+      "name": "Walmart Pedregal",
+      "lat": 32.5288789,
+      "lon": -117.1193288,
+      "stop_type": "mapped_taxi_rank_or_route_base",
+      "municipalities": [
+        "Tijuana"
+      ],
+      "municipality": "Tijuana",
+      "inegi_municipality_code": "02004",
+      "timezone": "America/Tijuana",
+      "source_ids": [
+        "cc_src_osm_taxirank_nodes"
+      ],
+      "source_feature_id": "node/9675502811",
+      "source_feature_url": "https://www.openstreetmap.org/node/9675502811",
+      "source_timestamp": "2022-04-18 19:55:56+00:00",
+      "source_version": 1,
+      "source_tags": {
+        "amenity": "taxi",
+        "name": "Walmart Pedregal"
+      },
+      "location_precision": "exact OSM node; actual entrance/side/current presence unverified",
+      "service_status": "mapped_facility_currentness_unverified",
+      "canonical_layer": 10,
+      "default_visibility": false,
+      "notes": "OSM explicitly tags amenity=taxi; this can be a hired-taxi rank or a fixed/shared-route base. Vehicle mode, operator, current public boarding, operating hours, fares and wheelchair access are unverified. No fixed route or service polygon inferred. Original source point retained without snapping."
+    },
+    {
+      "id": "cc_osm_taxibase_9675503151",
+      "name": "Unnamed mapped taxi rank/base (OSM node9675503151)",
+      "lat": 32.5322692,
+      "lon": -117.1144919,
+      "stop_type": "mapped_taxi_rank_or_route_base",
+      "municipalities": [
+        "Tijuana"
+      ],
+      "municipality": "Tijuana",
+      "inegi_municipality_code": "02004",
+      "timezone": "America/Tijuana",
+      "source_ids": [
+        "cc_src_osm_taxirank_nodes"
+      ],
+      "source_feature_id": "node/9675503151",
+      "source_feature_url": "https://www.openstreetmap.org/node/9675503151",
+      "source_timestamp": "2022-04-18 19:55:56+00:00",
+      "source_version": 1,
+      "source_tags": {
+        "amenity": "taxi"
+      },
+      "location_precision": "exact OSM node; actual entrance/side/current presence unverified",
+      "service_status": "mapped_facility_currentness_unverified",
+      "canonical_layer": 10,
+      "default_visibility": false,
+      "notes": "OSM explicitly tags amenity=taxi; this can be a hired-taxi rank or a fixed/shared-route base. Vehicle mode, operator, current public boarding, operating hours, fares and wheelchair access are unverified. No fixed route or service polygon inferred. Original source point retained without snapping."
+    },
+    {
+      "id": "cc_osm_taxibase_9760024994",
+      "name": "Unnamed mapped taxi rank/base (OSM node9760024994)",
+      "lat": 32.5409209,
+      "lon": -117.0251448,
+      "stop_type": "mapped_taxi_rank_or_route_base",
+      "municipalities": [
+        "Tijuana"
+      ],
+      "municipality": "Tijuana",
+      "inegi_municipality_code": "02004",
+      "timezone": "America/Tijuana",
+      "source_ids": [
+        "cc_src_osm_taxirank_nodes"
+      ],
+      "source_feature_id": "node/9760024994",
+      "source_feature_url": "https://www.openstreetmap.org/node/9760024994",
+      "source_timestamp": "2022-05-21 19:02:10+00:00",
+      "source_version": 1,
+      "source_tags": {
+        "amenity": "taxi",
+        "source": "survey;bing"
+      },
+      "location_precision": "exact OSM node; actual entrance/side/current presence unverified",
+      "service_status": "mapped_facility_currentness_unverified",
+      "canonical_layer": 10,
+      "default_visibility": false,
+      "notes": "OSM explicitly tags amenity=taxi; this can be a hired-taxi rank or a fixed/shared-route base. Vehicle mode, operator, current public boarding, operating hours, fares and wheelchair access are unverified. No fixed route or service polygon inferred. Original source point retained without snapping."
+    },
+    {
+      "id": "cc_osm_taxibase_9802652537",
+      "name": "Unnamed mapped taxi rank/base (OSM node9802652537)",
+      "lat": 32.5094242,
+      "lon": -116.9927281,
+      "stop_type": "mapped_taxi_rank_or_route_base",
+      "municipalities": [
+        "Tijuana"
+      ],
+      "municipality": "Tijuana",
+      "inegi_municipality_code": "02004",
+      "timezone": "America/Tijuana",
+      "source_ids": [
+        "cc_src_osm_taxirank_nodes"
+      ],
+      "source_feature_id": "node/9802652537",
+      "source_feature_url": "https://www.openstreetmap.org/node/9802652537",
+      "source_timestamp": "2022-06-07 21:16:08+00:00",
+      "source_version": 1,
+      "source_tags": {
+        "amenity": "taxi"
+      },
+      "location_precision": "exact OSM node; actual entrance/side/current presence unverified",
+      "service_status": "mapped_facility_currentness_unverified",
+      "canonical_layer": 10,
+      "default_visibility": false,
+      "notes": "OSM explicitly tags amenity=taxi; this can be a hired-taxi rank or a fixed/shared-route base. Vehicle mode, operator, current public boarding, operating hours, fares and wheelchair access are unverified. No fixed route or service polygon inferred. Original source point retained without snapping."
+    },
+    {
+      "id": "cc_osm_taxibase_9980775142",
+      "name": "Macroplaza",
+      "lat": 32.492656,
+      "lon": -116.9341239,
+      "stop_type": "source_facility_mode_conflict",
+      "municipalities": [
+        "Tijuana"
+      ],
+      "municipality": "Tijuana",
+      "inegi_municipality_code": "02004",
+      "timezone": "America/Tijuana",
+      "source_ids": [
+        "cc_src_osm_taxirank_nodes"
+      ],
+      "source_feature_id": "node/9980775142",
+      "source_feature_url": "https://www.openstreetmap.org/node/9980775142",
+      "source_timestamp": "2022-08-26 23:10:37+00:00",
+      "source_version": 1,
+      "source_tags": {
+        "amenity": "taxi",
+        "name": "Macroplaza",
+        "website": "https://transporte.colef.mx/Ruta.aspx?id=2&lugar=Seleccione%20su%20origen"
+      },
+      "location_precision": "exact OSM node; actual entrance/side/current presence unverified",
+      "service_status": "mapped_facility_currentness_unverified",
+      "canonical_layer": 13,
+      "default_visibility": false,
+      "notes": "OSM explicitly tags amenity=taxi; this can be a hired-taxi rank or a fixed/shared-route base. Vehicle mode, operator, current public boarding, operating hours, fares and wheelchair access are unverified. No fixed route or service polygon inferred. Original source point retained without snapping. SOURCE CONFLICT: the source website points to institutional COLEF bus route2. That route is not on the live11-row institutional directory; this node is not evidence of an unrestricted on-demand taxi rank."
+    },
+    {
+      "id": "cc_osm_taxibase_10294402916",
+      "name": "Unnamed mapped taxi rank/base (OSM node10294402916)",
+      "lat": 30.7277397,
+      "lon": -115.9905847,
+      "stop_type": "mapped_taxi_rank_or_route_base",
+      "municipalities": [
+        "San Quintín"
+      ],
+      "municipality": "San Quintín",
+      "inegi_municipality_code": "02006",
+      "timezone": "America/Tijuana",
+      "source_ids": [
+        "cc_src_osm_taxirank_nodes"
+      ],
+      "source_feature_id": "node/10294402916",
+      "source_feature_url": "https://www.openstreetmap.org/node/10294402916",
+      "source_timestamp": "2022-12-30 02:50:08+00:00",
+      "source_version": 1,
+      "source_tags": {
+        "amenity": "taxi"
+      },
+      "location_precision": "exact OSM node; actual entrance/side/current presence unverified",
+      "service_status": "mapped_facility_currentness_unverified",
+      "canonical_layer": 10,
+      "default_visibility": false,
+      "notes": "OSM explicitly tags amenity=taxi; this can be a hired-taxi rank or a fixed/shared-route base. Vehicle mode, operator, current public boarding, operating hours, fares and wheelchair access are unverified. No fixed route or service polygon inferred. Original source point retained without snapping."
+    },
+    {
+      "id": "cc_osm_taxibase_11119822093",
+      "name": "Unnamed mapped taxi rank/base (OSM node11119822093)",
+      "lat": 30.8396355,
+      "lon": -116.0605969,
+      "stop_type": "mapped_taxi_rank_or_route_base",
+      "municipalities": [
+        "San Quintín"
+      ],
+      "municipality": "San Quintín",
+      "inegi_municipality_code": "02006",
+      "timezone": "America/Tijuana",
+      "source_ids": [
+        "cc_src_osm_taxirank_nodes"
+      ],
+      "source_feature_id": "node/11119822093",
+      "source_feature_url": "https://www.openstreetmap.org/node/11119822093",
+      "source_timestamp": "2023-08-16 18:14:14+00:00",
+      "source_version": 1,
+      "source_tags": {
+        "amenity": "taxi"
+      },
+      "location_precision": "exact OSM node; actual entrance/side/current presence unverified",
+      "service_status": "mapped_facility_currentness_unverified",
+      "canonical_layer": 10,
+      "default_visibility": false,
+      "notes": "OSM explicitly tags amenity=taxi; this can be a hired-taxi rank or a fixed/shared-route base. Vehicle mode, operator, current public boarding, operating hours, fares and wheelchair access are unverified. No fixed route or service polygon inferred. Original source point retained without snapping."
+    },
+    {
+      "id": "cc_osm_taxibase_11747269887",
+      "name": "Unnamed mapped taxi rank/base (OSM node11747269887)",
+      "lat": 32.5095112,
+      "lon": -116.9751441,
+      "stop_type": "mapped_taxi_rank_or_route_base",
+      "municipalities": [
+        "Tijuana"
+      ],
+      "municipality": "Tijuana",
+      "inegi_municipality_code": "02004",
+      "timezone": "America/Tijuana",
+      "source_ids": [
+        "cc_src_osm_taxirank_nodes"
+      ],
+      "source_feature_id": "node/11747269887",
+      "source_feature_url": "https://www.openstreetmap.org/node/11747269887",
+      "source_timestamp": "2024-03-20 05:56:23+00:00",
+      "source_version": 1,
+      "source_tags": {
+        "amenity": "taxi"
+      },
+      "location_precision": "exact OSM node; actual entrance/side/current presence unverified",
+      "service_status": "mapped_facility_currentness_unverified",
+      "canonical_layer": 10,
+      "default_visibility": false,
+      "notes": "OSM explicitly tags amenity=taxi; this can be a hired-taxi rank or a fixed/shared-route base. Vehicle mode, operator, current public boarding, operating hours, fares and wheelchair access are unverified. No fixed route or service polygon inferred. Original source point retained without snapping."
+    },
+    {
+      "id": "cc_osm_taxibase_13719753704",
+      "name": "Parada de autobús",
+      "lat": 32.4498922,
+      "lon": -116.988787,
+      "stop_type": "source_facility_mode_conflict",
+      "municipalities": [
+        "Tijuana"
+      ],
+      "municipality": "Tijuana",
+      "inegi_municipality_code": "02004",
+      "timezone": "America/Tijuana",
+      "source_ids": [
+        "cc_src_osm_taxirank_nodes"
+      ],
+      "source_feature_id": "node/13719753704",
+      "source_feature_url": "https://www.openstreetmap.org/node/13719753704",
+      "source_timestamp": "2026-04-09 23:43:22+00:00",
+      "source_version": 1,
+      "source_tags": {
+        "amenity": "taxi",
+        "name": "Parada de autobús"
+      },
+      "location_precision": "exact OSM node; actual entrance/side/current presence unverified",
+      "service_status": "mapped_facility_currentness_unverified",
+      "canonical_layer": 13,
+      "default_visibility": false,
+      "notes": "OSM explicitly tags amenity=taxi; this can be a hired-taxi rank or a fixed/shared-route base. Vehicle mode, operator, current public boarding, operating hours, fares and wheelchair access are unverified. No fixed route or service polygon inferred. Original source point retained without snapping. SOURCE CONFLICT: source name says bus stop while amenity tag says taxi. Classification remains unresolved."
+    }
+  ],
+  "coverage": [
+    {
+      "id": "cc_osm_taxibase_coverage_0",
+      "municipality": "Tijuana",
+      "mode": "on_demand",
+      "source_ids": [
+        "cc_src_osm_taxirank_nodes"
+      ],
+      "checked_at": "2026-11-03",
+      "status": "source_facility_points_found_currentness_unverified",
+      "located_point_facilities": 20,
+      "denominator_known": false,
+      "notes": "Complete explicit amenity=taxi NODE tag extraction inside INEGI polygons, not all real taxi ranks, polygon ranks, taxi operators or shared-route bases. Points do not create invented fixed services."
+    },
+    {
+      "id": "cc_osm_taxibase_coverage_1",
+      "municipality": "Playas de Rosarito",
+      "mode": "on_demand",
+      "source_ids": [
+        "cc_src_osm_taxirank_nodes"
+      ],
+      "checked_at": "2026-11-03",
+      "status": "no_matching_taxinode_in_this_snapshot_not_service_absence",
+      "located_point_facilities": 0,
+      "denominator_known": false,
+      "notes": "Complete explicit amenity=taxi NODE tag extraction inside INEGI polygons, not all real taxi ranks, polygon ranks, taxi operators or shared-route bases. Points do not create invented fixed services."
+    },
+    {
+      "id": "cc_osm_taxibase_coverage_2",
+      "municipality": "Tecate",
+      "mode": "on_demand",
+      "source_ids": [
+        "cc_src_osm_taxirank_nodes"
+      ],
+      "checked_at": "2026-11-03",
+      "status": "source_facility_points_found_currentness_unverified",
+      "located_point_facilities": 1,
+      "denominator_known": false,
+      "notes": "Complete explicit amenity=taxi NODE tag extraction inside INEGI polygons, not all real taxi ranks, polygon ranks, taxi operators or shared-route bases. Points do not create invented fixed services."
+    },
+    {
+      "id": "cc_osm_taxibase_coverage_3",
+      "municipality": "Mexicali",
+      "mode": "on_demand",
+      "source_ids": [
+        "cc_src_osm_taxirank_nodes"
+      ],
+      "checked_at": "2026-11-03",
+      "status": "source_facility_points_found_currentness_unverified",
+      "located_point_facilities": 1,
+      "denominator_known": false,
+      "notes": "Complete explicit amenity=taxi NODE tag extraction inside INEGI polygons, not all real taxi ranks, polygon ranks, taxi operators or shared-route bases. Points do not create invented fixed services."
+    },
+    {
+      "id": "cc_osm_taxibase_coverage_4",
+      "municipality": "Ensenada",
+      "mode": "on_demand",
+      "source_ids": [
+        "cc_src_osm_taxirank_nodes"
+      ],
+      "checked_at": "2026-11-03",
+      "status": "source_facility_points_found_currentness_unverified",
+      "located_point_facilities": 2,
+      "denominator_known": false,
+      "notes": "Complete explicit amenity=taxi NODE tag extraction inside INEGI polygons, not all real taxi ranks, polygon ranks, taxi operators or shared-route bases. Points do not create invented fixed services."
+    },
+    {
+      "id": "cc_osm_taxibase_coverage_5",
+      "municipality": "San Quintín",
+      "mode": "on_demand",
+      "source_ids": [
+        "cc_src_osm_taxirank_nodes"
+      ],
+      "checked_at": "2026-11-03",
+      "status": "source_facility_points_found_currentness_unverified",
+      "located_point_facilities": 2,
+      "denominator_known": false,
+      "notes": "Complete explicit amenity=taxi NODE tag extraction inside INEGI polygons, not all real taxi ranks, polygon ranks, taxi operators or shared-route bases. Points do not create invented fixed services."
+    },
+    {
+      "id": "cc_osm_taxibase_coverage_6",
+      "municipality": "San Felipe",
+      "mode": "on_demand",
+      "source_ids": [
+        "cc_src_osm_taxirank_nodes"
+      ],
+      "checked_at": "2026-11-03",
+      "status": "no_matching_taxinode_in_this_snapshot_not_service_absence",
+      "located_point_facilities": 0,
+      "denominator_known": false,
+      "notes": "Complete explicit amenity=taxi NODE tag extraction inside INEGI polygons, not all real taxi ranks, polygon ranks, taxi operators or shared-route bases. Points do not create invented fixed services."
+    }
+  ],
+  "gaps": [
+    {
+      "id": "cc_gap_taxibase_currentness_and_mode",
+      "category": "facility_identity_and_currentness",
+      "severity": "medium",
+      "status": "unresolved",
+      "source_ids": [
+        "cc_src_osm_taxirank_nodes"
+      ],
+      "description": "26 OSM taxi/base node references retain original version/edit dates (many2012–2022). Current operation, taxi-libre versus shared-route base, exact entrance, fares, accessibility and any missing sites remain unverified. Two source mode conflicts are separated off; no inferred service zones."
+    }
+  ],
+  "discovery_log": [
+    {
+      "id": "cc_discovery_new_implan_public_gis",
+      "checked_at": "2026-11-03",
+      "source_ids": [
+        "cc_src_implan_atlas_public",
+        "cc_src_implan_resource_access"
+      ],
+      "municipalities": [
+        "Tijuana"
+      ],
+      "mode": "multiple",
+      "finding": "Public newer atlas inspected, authentication boundary respected; no public transit vector recovered from the ordinary public layer response.",
+      "disposition": "specific_existing_geometry_access_gap_retained"
+    }
+  ],
+  "updates": {
+    "gaps": [
+      {
+        "id": "gap_implan_gis",
+        "source_ids": [
+          "src_implan_catalog",
+          "cc_src_implan_atlas_public",
+          "cc_src_implan_resource_access"
+        ],
+        "description": " Newer official gemelodigital portal also inspectedNov2: its public atlas response exposes117 risk layers but no public transit layer; /recursos requires authentication(401). This did not resolve the failed legacy transport-map host. No protected data was accessed.",
+        "status": "unresolved"
+      }
+    ]
+  }
+}

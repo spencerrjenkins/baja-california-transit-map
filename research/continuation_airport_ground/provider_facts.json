@@ -1,0 +1,220 @@
+{
+  "retrieved_at": "2026-11-03",
+  "providers": [
+    {
+      "route_id": "ag_tij_taxigap",
+      "airport": "TIJ",
+      "directory_entry": {
+        "id": "ag_directory_tijuana_2_6",
+        "airport": "TIJ",
+        "source_id": "ag_src_gap_tijuana_2",
+        "page": 2,
+        "name_original": "Grupo turístico de la frontera",
+        "location_original": "Ambulatorio",
+        "business_hours_original": "24 hrs.",
+        "phone_original": "6646838113",
+        "website_original": "http://www.taxigap.com/",
+        "calendar": null,
+        "departures": null,
+        "disposition": "represented_airport_on_demand_provider_identity",
+        "canonical_route_id": "ag_tij_taxigap",
+        "operator_id": "ag_op_taxigap"
+      },
+      "primary_operator_source_ids": [
+        "ag_src_taxigap",
+        "ag_src_taxigap_tariffs"
+      ],
+      "boarding_reference": "Taxi/transfer advertised from and toward TIJ. Inside the terminal opposite Door No.5 and the flag: four public ticket modules; exterior attendant booth directs the passenger to the vehicle. These are textual references only; exact booth/curb coordinates are unverified. GAP's undated business/counter hours are 24 hrs.; operating days, vehicle availability and departures are not established by those hours.",
+      "phones": [
+        "+52 664 783 6887",
+        "+52 664 607 3748"
+      ],
+      "airport_reference_stop_id": "core_airport_TIJ",
+      "airport_reference_is_boarding_coordinate": false
+    },
+    {
+      "route_id": "ag_tij_tta",
+      "airport": "TIJ",
+      "directory_entry": {
+        "id": "ag_directory_tijuana_2_8",
+        "airport": "TIJ",
+        "source_id": "ag_src_gap_tijuana_2",
+        "page": 2,
+        "name_original": "Transportistas terrestres de aeropuertos",
+        "location_original": "Ambulatorio",
+        "business_hours_original": "24 hrs.",
+        "phone_original": "6646828288",
+        "website_original": "",
+        "calendar": null,
+        "departures": null,
+        "disposition": "represented_airport_on_demand_provider_identity",
+        "canonical_route_id": "ag_tij_tta",
+        "operator_id": "ag_op_tta"
+      },
+      "primary_operator_source_ids": [
+        "ag_src_tta"
+      ],
+      "boarding_reference": "Public airport passenger transfer advertised by operator. Operator names Aeropuerto de Tijuana Módulo A28. Exact counter entrance, vehicle loading curb and reservation lead time are unknown. GAP's undated business/counter hours are 24 hrs.; operating days, vehicle availability and departures are not established by those hours.",
+      "phones": [
+        "+52 664 682 8288",
+        "+52 664 680 6912"
+      ],
+      "airport_reference_stop_id": "core_airport_TIJ",
+      "airport_reference_is_boarding_coordinate": false
+    },
+    {
+      "route_id": "ag_tij_servicios_auxiliares",
+      "airport": "TIJ",
+      "directory_entry": {
+        "id": "ag_directory_tijuana_2_9",
+        "airport": "TIJ",
+        "source_id": "ag_src_gap_tijuana_2",
+        "page": 2,
+        "name_original": "Servicios Auxiliares de Autotransportación",
+        "location_original": "Ambulatorio",
+        "business_hours_original": "24 hrs.",
+        "phone_original": "6646828288",
+        "website_original": "",
+        "calendar": null,
+        "departures": null,
+        "disposition": "represented_airport_on_demand_provider_identity",
+        "canonical_route_id": "ag_tij_servicios_auxiliares",
+        "operator_id": "ag_op_servicios_auxiliares"
+      },
+      "primary_operator_source_ids": [],
+      "boarding_reference": "GAP lists a public ground-transport business in the airport Ambulatorio. Specific module, rank, taxi/shared/whole-vehicle model and dispatch process are unverified. GAP publishes the same phone as TTA; affiliation or duplicate listing is unresolved. This identity is not counted as another independently verified fleet. GAP's undated business/counter hours are 24 hrs.; operating days, vehicle availability and departures are not established by those hours.",
+      "phones": [
+        "+52 664 682 8288"
+      ],
+      "airport_reference_stop_id": "core_airport_TIJ",
+      "airport_reference_is_boarding_coordinate": false
+    },
+    {
+      "route_id": "ag_tij_transportes_terrestres",
+      "airport": "TIJ",
+      "directory_entry": {
+        "id": "ag_directory_tijuana_2_10",
+        "airport": "TIJ",
+        "source_id": "ag_src_gap_tijuana_2",
+        "page": 2,
+        "name_original": "Transportes terrestres",
+        "location_original": "Ambulatorio",
+        "business_hours_original": "24 hrs.",
+        "phone_original": "6646826708",
+        "website_original": "",
+        "calendar": null,
+        "departures": null,
+        "disposition": "represented_airport_on_demand_provider_identity",
+        "canonical_route_id": "ag_tij_transportes_terrestres",
+        "operator_id": "ag_op_transportes_terrestres"
+      },
+      "primary_operator_source_ids": [],
+      "boarding_reference": "GAP lists ground transportation in the airport Ambulatorio with a public phone. Exact legal entity, module, vehicle type, shared/private pricing and actual loading place are unknown. No company office is assumed to be the airport rank. GAP's undated business/counter hours are 24 hrs.; operating days, vehicle availability and departures are not established by those hours.",
+      "phones": [
+        "+52 664 682 6708"
+      ],
+      "airport_reference_stop_id": "core_airport_TIJ",
+      "airport_reference_is_boarding_coordinate": false
+    },
+    {
+      "route_id": "ag_tij_transportes_tijuana",
+      "airport": "TIJ",
+      "directory_entry": {
+        "id": "ag_directory_tijuana_3_12",
+        "airport": "TIJ",
+        "source_id": "ag_src_gap_tijuana_3",
+        "page": 3,
+        "name_original": "Transportes Tijuana",
+        "location_original": "Ambulatorio",
+        "business_hours_original": "24 hrs.",
+        "phone_original": "6646831020",
+        "website_original": "",
+        "calendar": null,
+        "departures": null,
+        "disposition": "represented_airport_on_demand_provider_identity",
+        "canonical_route_id": "ag_tij_transportes_tijuana",
+        "operator_id": "ag_op_transportes_tijuana"
+      },
+      "primary_operator_source_ids": [],
+      "boarding_reference": "GAP lists public ground transportation in the airport Ambulatorio with a phone. Exact module, legal entity, destination coverage, taxi/shared/whole-vehicle model and loading point are unverified. GAP's undated business/counter hours are 24 hrs.; operating days, vehicle availability and departures are not established by those hours.",
+      "phones": [
+        "+52 664 683 1020"
+      ],
+      "airport_reference_stop_id": "core_airport_TIJ",
+      "airport_reference_is_boarding_coordinate": false
+    },
+    {
+      "route_id": "ag_mxl_transvacaciones",
+      "airport": "MXL",
+      "directory_entry": {
+        "id": "ag_directory_mexicali_1_15",
+        "airport": "MXL",
+        "source_id": "ag_src_gap_mexicali_1",
+        "page": 1,
+        "name_original": "TRANSVACACIONES",
+        "location_original": "Ambulatorio",
+        "business_hours_original": "6:00 am - 12:00 am",
+        "phone_original": "3222241143",
+        "website_original": "",
+        "calendar": null,
+        "departures": null,
+        "disposition": "represented_airport_on_demand_provider_identity",
+        "canonical_route_id": "ag_mxl_transvacaciones",
+        "operator_id": "ag_op_transvacaciones"
+      },
+      "primary_operator_source_ids": [
+        "ag_src_mxl_taxi_award2018"
+      ],
+      "boarding_reference": "GAP lists the business in MXL Ambulatorio. January3,2018 authority notice establishes a taxi-service award; renewal/current permit status, exact counter and loading rank remain unknown. Published322phone is preserved, not silently replaced by a local number. GAP's undated business/counter hours are 6:00 am - 12:00 am; operating days, vehicle availability and departures are not established by those hours.",
+      "phones": [
+        "+52 322 224 1143"
+      ],
+      "airport_reference_stop_id": "core_airport_MXL",
+      "airport_reference_is_boarding_coordinate": false
+    },
+    {
+      "route_id": "ag_mxl_masvacaciones",
+      "airport": "MXL",
+      "directory_entry": {
+        "id": "ag_directory_mexicali_2_16",
+        "airport": "MXL",
+        "source_id": "ag_src_gap_mexicali_2",
+        "page": 2,
+        "name_original": "MASVACACIONES",
+        "location_original": "Ambulatorio",
+        "business_hours_original": "6:00 am - 12:00 am",
+        "phone_original": "3222256144",
+        "website_original": "",
+        "calendar": null,
+        "departures": null,
+        "disposition": "represented_airport_on_demand_provider_identity",
+        "canonical_route_id": "ag_mxl_masvacaciones",
+        "operator_id": "ag_op_masvacaciones"
+      },
+      "primary_operator_source_ids": [
+        "ag_src_mxl_taxi_award2018"
+      ],
+      "boarding_reference": "GAP lists the business in MXL Ambulatorio. January3,2018 authority notice names the taxi-service awardee. Exact counter/rank and permit renewal remain unverified. Possible relationship to the Más Taxis reservation brand is unresolved; that brand's prices are not assigned here. Published322phone retained. GAP's undated business/counter hours are 6:00 am - 12:00 am; operating days, vehicle availability and departures are not established by those hours.",
+      "phones": [
+        "+52 322 225 6144"
+      ],
+      "airport_reference_stop_id": "core_airport_MXL",
+      "airport_reference_is_boarding_coordinate": false
+    }
+  ],
+  "tta_web_capture": {
+    "url": "https://ttataxiaeropuerto.com/",
+    "opened_with": "web tool; full public content",
+    "direct_http_cache": "Mod_Security rejection; not hashed as operator content",
+    "published_counter": "Aeropuerto de Tijuana Modulo A28",
+    "published_phones": [
+      "6646828288",
+      "6646806912"
+    ],
+    "invoice_form_not_payment_policy": true
+  },
+  "other_airports": {
+    "scope": "Bounded official/operator searches for ENS/SFH/GRN on November3 plus existing core evidence",
+    "result": "No additional named publicly bookable airport-ground provider verified. This does not establish absence of taxis or airport access. Existing airport/local coach records are not duplicated."
+  }
+}

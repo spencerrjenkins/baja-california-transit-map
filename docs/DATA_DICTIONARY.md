@@ -68,6 +68,8 @@ GeoPackage spatial layers are `route_geometries`, `located_stop_points` and `sta
 
 Headways and durations use minutes. Distance fields ending in `_m` or `_meters` use metres; other source units remain explicit. Fares retain their currency, normally ISO 4217 codes such as MXN or USD. Zero is valid only when sourced, such as an explicitly free eligible service.
 
+When a primary tariff prints only a currency symbol, `currency` remains null. `currency_symbol_original`, `amount_original` and explicit fare/source currency qualifications preserve the printed fact without assigning an ISO code. The validator accepts this case only with matching original numeric text and traceable, dated source provenance; unexplained missing or unsupported currencies still fail. TaxiGAP's `destination_labels_original` are tariff labels, not boarding stops or service-area polygons. Its unspecified billing unit, effective date and overlapping source capacity ranges remain qualified; amounts must not be assumed per passenger or current quotations.
+
 ## Evidence, status and time
 
 The principal timing evidence types are `published_timetable`, `published_frequency`, `observed`, `reported`, `estimated` and `unknown`. No field observations were collected for this delivery. Additional source codes, such as `booking_quote`, `published_roster` or `historical_timetable`, retain their specific meaning. A published timetable does not establish observed reliability.
@@ -79,3 +81,9 @@ Dates use ISO `YYYY-MM-DD` after normalization; original date strings remain whe
 Baja California, Sonora, Arizona and Baja California Sur must not be assigned one hard-coded UTC offset. The November 1, 2026 clock change is relevant to this research window. Ambiguous ASG Guerrero Negro clock conventions leave affected elapsed durations null. Waiting, terminal layover, check-in, walking, border processing and in-vehicle time are separate quantities unless an explicit source says otherwise.
 
 Historical Suburbaja timetable rows are identified by `historical_only_do_not_use_for_current_travel`. Source conflicts and missing service-day conditions remain visible. “Departs when full” is not converted into a guaranteed frequency, and office opening hours are not endpoint departures.
+
+The continuation preserves `arrival_time` separately from `departure_time` when the source labels the distinction, including COLEF's **Llegada** and **Salida** tables. A published arrival is not an assumed departure. A weekday flag with unknown term bounds establishes the published weekday wording, not guaranteed operation on a particular date.
+
+`source_route_records` also retains dated procurement configurations. `procurement_package`, `procurement_planned_end_date`, `contracted_provider_id` and `contracted_provider_reference` describe the specific award or specification. They do not replace a current operating company or timetable. The COMUNDER award covers package 1 only; procurement prices are not passenger fares. Reused route numbers with changed endpoints remain source-specific configurations.
+
+Mapped taxi/base references retain `source_timestamp`, `source_version`, `source_tags` and their actual source coordinates. A recent country snapshot does not make an old feature a recent survey. Stop-level `canonical_layer` selects the point's single visualization home: 10 for optional rank/base references and 13 for unresolved classification conflicts. These points do not create fixed routes or invented service areas. `point_inventory_count` in the coverage audit counts unassigned source facilities separately from route records and operator totals.

@@ -54995,7 +54995,10 @@
       "service_status": "published_catalog_operational_status_unverified",
       "default_visibility": false,
       "verification_date": "2026-11-02",
-      "notes": "Exact community-published coordinates. Supplemental source trace starts off to avoid overpainting better-established/source-specific shapes. Do not infer reverse service, street-side boarding or frequency from linework. Catalog start/end text: San Felipe → UABC Central Mexicali"
+      "notes": "Exact community-published coordinates. Supplemental source trace starts off to avoid overpainting better-established/source-specific shapes. Do not infer reverse service, street-side boarding or frequency from linework. Catalog start/end text: San Felipe → UABC Central Mexicali COARSE SOURCE GEOMETRY: longest consecutive-coordinate segment is 49.23 km. Exact published coordinates retained; connecting chords are not verified traveled roads. This trace remains off by default.",
+      "geometry_confidence": "coarse source trace; long consecutive-coordinate gaps, road alignment unverified",
+      "max_source_edge_metres": 49233.154,
+      "quality_flag": "coarse_source_geometry"
     },
     {
       "id": "enruta_pattern_06262746-2719-418b-a2d1-b672290a08c5",
@@ -55292,7 +55295,10 @@
       "service_status": "published_catalog_operational_status_unverified",
       "default_visibility": false,
       "verification_date": "2026-11-02",
-      "notes": "Exact community-published coordinates. Supplemental source trace starts off to avoid overpainting better-established/source-specific shapes. Do not infer reverse service, street-side boarding or frequency from linework. Catalog start/end text: Inicio → Fin"
+      "notes": "Exact community-published coordinates. Supplemental source trace starts off to avoid overpainting better-established/source-specific shapes. Do not infer reverse service, street-side boarding or frequency from linework. Catalog start/end text: Inicio → Fin COARSE SOURCE GEOMETRY: longest consecutive-coordinate segment is 7.91 km. Exact published coordinates retained; connecting chords are not verified traveled roads. This trace remains off by default.",
+      "geometry_confidence": "coarse source trace; long consecutive-coordinate gaps, road alignment unverified",
+      "max_source_edge_metres": 7914.866,
+      "quality_flag": "coarse_source_geometry"
     },
     {
       "id": "enruta_pattern_3741e808-3827-4fba-aa0e-fa076b37adad",
@@ -93248,6 +93254,18 @@
       "description": "Catalog trace and passenger facts retained; independent current operation, effective fare date, exact vehicle operator, direction segmentation and stop-side access not established."
     },
     {
+      "id": "enruta_pattern_520040b3-86f3-405a-a679-e4284ce7051d_coarse_geometry",
+      "route_id": "core_comunder_27",
+      "pattern_id": "enruta_pattern_520040b3-86f3-405a-a679-e4284ce7051d",
+      "source_ids": [
+        "enruta_source_520040b3-86f3-405a-a679-e4284ce7051d"
+      ],
+      "category": "source_geometry_long_chords",
+      "severity": "high",
+      "status": "unresolved",
+      "description": "Exact community-published coordinates. Supplemental source trace starts off to avoid overpainting better-established/source-specific shapes. Do not infer reverse service, street-side boarding or frequency from linework. Catalog start/end text: San Felipe → UABC Central Mexicali COARSE SOURCE GEOMETRY: longest consecutive-coordinate segment is 49.23 km. Exact published coordinates retained; connecting chords are not verified traveled roads. This trace remains off by default."
+    },
+    {
       "id": "enruta_gap_520040b3-86f3-405a-a679-e4284ce7051d",
       "route_id": "core_comunder_27",
       "source_ids": [
@@ -93257,6 +93275,18 @@
       "severity": "medium",
       "status": "unresolved",
       "description": "Catalog trace and passenger facts retained; independent current operation, effective fare date, exact vehicle operator, direction segmentation and stop-side access not established."
+    },
+    {
+      "id": "enruta_pattern_06262746-2719-418b-a2d1-b672290a08c5_coarse_geometry",
+      "route_id": "core_comunder_33",
+      "pattern_id": "enruta_pattern_06262746-2719-418b-a2d1-b672290a08c5",
+      "source_ids": [
+        "enruta_source_06262746-2719-418b-a2d1-b672290a08c5"
+      ],
+      "category": "source_geometry_long_chords",
+      "severity": "high",
+      "status": "unresolved",
+      "description": "Exact community-published coordinates. Supplemental source trace starts off to avoid overpainting better-established/source-specific shapes. Do not infer reverse service, street-side boarding or frequency from linework. Catalog start/end text: Inicio → Fin COARSE SOURCE GEOMETRY: longest consecutive-coordinate segment is 7.91 km. Exact published coordinates retained; connecting chords are not verified traveled roads. This trace remains off by default."
     },
     {
       "id": "enruta_gap_06262746-2719-418b-a2d1-b672290a08c5",

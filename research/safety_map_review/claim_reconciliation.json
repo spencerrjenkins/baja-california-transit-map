@@ -1,0 +1,1513 @@
+{
+  "source_file": "tijuana_detailed_safety_transit_map.svg",
+  "source_sha256": "b55661602a02c2a467ca5e55c05fd6934ccf138f8e572c198521c6a4848cbb1b",
+  "review_completed": "2026-11-03",
+  "source_label": "October 2026, author/datepreciseunknown",
+  "method": "Actual SVG rendered with Mu PDF andvisually inspected;479textnodesdeduplicated by exacttext while retainingpositions. Alltransitnarratives andboarding A–E reviewed againstcanonical/sourcepublications; no safety artwork orcomputed route promoted toverifiedservice.",
+  "claim_count": 59,
+  "disposition_counts": {
+    "already_retained_identity_boarding_qualified": 1,
+    "corrected_material_mode_reconciliation": 1,
+    "source_specific_geometry_not_svg_route": 1,
+    "unverified_svg_compound_estimate_not_promoted": 4,
+    "retained_as_qualified_destination_advice": 1,
+    "existing_family_enriched": 1,
+    "new_located_reference": 1,
+    "qualified_tentative_alternative": 1,
+    "qualified_source_route_variant": 1,
+    "unverified_current_estimate": 1,
+    "added_qualified_demand_dispatch": 1,
+    "unverified_svg_estimate": 1,
+    "qualified_reported_flagdown": 1,
+    "new_taxi_identities_and_existing_bus_enrichment": 1,
+    "exact_stopping_pattern_unresolved": 1,
+    "fare_unknown": 1,
+    "new_missing_corridor_family": 1,
+    "located_existing_terminal_lead": 1,
+    "source_supported_approximate_corridor_separate_patch": 1,
+    "historical_guide_windows_preserved": 1,
+    "old_report_not_current_measurement": 1,
+    "historical_guide_quote_not_current": 1,
+    "added_source_qualified_reported_duration": 1,
+    "historical_source_quote_added": 1,
+    "qualified_reported_ticketing": 1,
+    "existing_brands_terminal_specificity_unresolved": 1,
+    "existing_service_source_conflict_retained": 1,
+    "existing_source_specific_geometry": 1,
+    "unverified_svg_estimate_not_promoted": 3,
+    "existing_coach_services_need_pattern_specific_roads": 1,
+    "qualified_unresolved_identity_retained": 1,
+    "unverified_svg_road_choice": 1,
+    "tentative_source_estimate_not_current_quote": 3,
+    "unlocated_named_rank_lead": 1,
+    "operator_assignment_unverified": 1,
+    "unlocated_block_reference": 1,
+    "already_mapped_terminal_enriched": 1,
+    "updated_with_primary_launch_and_operator_sources": 1,
+    "updated_as_reported_activation": 1,
+    "overbroad_not_applied_network_wide": 1,
+    "language_advice_not_service_evidence": 1,
+    "qualified_service_identification_advice": 1,
+    "date_and_scope_overbroad": 1,
+    "existing_valid_service_retained": 1,
+    "narrative_access_no_verified_path": 1,
+    "subjective_safety_advice_not_legal_restriction": 1,
+    "historical_terminal_specific_claim": 1,
+    "overbroad_absence_claim_rejected": 1,
+    "existing_restricted_bridge_retained": 1,
+    "attraction_not_invented_transit_route": 1,
+    "outside_transit_network_no_factual_safety_overlay": 1,
+    "not_fixed_transit_routes": 1
+  },
+  "claims": [
+    {
+      "id": "smr_claim_playas_van",
+      "claim": "Shared van/taxi de ruta marked PLAYAS from A",
+      "category": "service_identity",
+      "canonical_ids": [
+        "tj_tboacp1",
+        "tj_tbacpl",
+        "smr_boarding_a"
+      ],
+      "disposition": "already_retained_identity_boarding_qualified",
+      "finding": "Two Pasajero taxi identities exist. Yellow/white taxi is distinct from the Azul y Blanco bus. Exact currentoperator/rank assignment remains unverified.",
+      "source_ids": [
+        "smr_src_user_svg",
+        "src_pasajero_tboacp1",
+        "src_pasajero_tbacpl"
+      ]
+    },
+    {
+      "id": "smr_claim_playas_bus2",
+      "claim": "Azul y Blanco bus Ruta 2 from C",
+      "category": "service_identity",
+      "canonical_ids": [
+        "smr_azulyblanco_playas_centro_bus2",
+        "enruta_pattern_1f221ba7-16c7-40cb-9322-f84c1e17348e"
+      ],
+      "disposition": "corrected_material_mode_reconciliation",
+      "finding": "Autobús source was incorrectly attached to a Taxi family. Bus has a separate canonical home; exact original geometry and source fare retained. Pasajero mode may be misclassification; two independent vehicles are not asserted.",
+      "source_ids": [
+        "smr_src_user_svg",
+        "enruta_source_1f221ba7-16c7-40cb-9322-f84c1e17348e",
+        "tjx_src_roster2017"
+      ]
+    },
+    {
+      "id": "smr_claim_playas_road",
+      "claim": "Calle 3→Vía Internacional→Paseo Ensenada",
+      "category": "road_itinerary",
+      "canonical_ids": [
+        "tj_tboacp1",
+        "smr_azulyblanco_playas_centro_bus2"
+      ],
+      "disposition": "source_specific_geometry_not_svg_route",
+      "finding": "Published community/Pasajero coordinates retained. SVG admits paths computed on roads and may differ from drivers; one common illustrativeline cannot establish both bus and taxi directions.",
+      "source_ids": [
+        "smr_src_user_svg"
+      ]
+    },
+    {
+      "id": "smr_claim_playas_fare",
+      "claim": "15–20MXN",
+      "category": "timing_or_fare",
+      "canonical_ids": [
+        "tj_tboacp1",
+        "tj_tbacpl",
+        "smr_azulyblanco_playas_centro_bus2"
+      ],
+      "disposition": "unverified_svg_compound_estimate_not_promoted",
+      "finding": "SVG combines distinct bus/taxi services. Source-specific fares/windows conflict or are undated; no common current fare/headway/window/duration inferred.15MXNcommunitybusquote retained with its own unknown effective date.",
+      "source_ids": [
+        "smr_src_user_svg"
+      ]
+    },
+    {
+      "id": "smr_claim_playas_headway",
+      "claim": "Every 10–15minutes",
+      "category": "timing_or_fare",
+      "canonical_ids": [
+        "tj_tboacp1",
+        "tj_tbacpl",
+        "smr_azulyblanco_playas_centro_bus2"
+      ],
+      "disposition": "unverified_svg_compound_estimate_not_promoted",
+      "finding": "SVG combines distinct bus/taxi services. Source-specific fares/windows conflict or are undated; no common current fare/headway/window/duration inferred.15MXNcommunitybusquote retained with its own unknown effective date.",
+      "source_ids": [
+        "smr_src_user_svg"
+      ]
+    },
+    {
+      "id": "smr_claim_playas_window",
+      "claim": "Approximately 06:00–23:00",
+      "category": "timing_or_fare",
+      "canonical_ids": [
+        "tj_tboacp1",
+        "tj_tbacpl",
+        "smr_azulyblanco_playas_centro_bus2"
+      ],
+      "disposition": "unverified_svg_compound_estimate_not_promoted",
+      "finding": "SVG combines distinct bus/taxi services. Source-specific fares/windows conflict or are undated; no common current fare/headway/window/duration inferred.15MXNcommunitybusquote retained with its own unknown effective date.",
+      "source_ids": [
+        "smr_src_user_svg"
+      ]
+    },
+    {
+      "id": "smr_claim_playas_duration",
+      "claim": "30–45minutes",
+      "category": "timing_or_fare",
+      "canonical_ids": [
+        "tj_tboacp1",
+        "tj_tbacpl",
+        "smr_azulyblanco_playas_centro_bus2"
+      ],
+      "disposition": "unverified_svg_compound_estimate_not_promoted",
+      "finding": "SVG combines distinct bus/taxi services. Source-specific fares/windows conflict or are undated; no common current fare/headway/window/duration inferred.15MXNcommunitybusquote retained with its own unknown effective date.",
+      "source_ids": [
+        "smr_src_user_svg"
+      ]
+    },
+    {
+      "id": "smr_claim_playas_return",
+      "claim": "Return vehicle marked CENTRO",
+      "category": "boarding_identification",
+      "canonical_ids": [
+        "tj_tboacp1",
+        "smr_azulyblanco_playas_centro_bus2"
+      ],
+      "disposition": "retained_as_qualified_destination_advice",
+      "finding": "Headsign word is consistent with named reverse destination; do not infer independent return street geometry or current departures from it.",
+      "source_ids": [
+        "smr_src_user_svg"
+      ]
+    },
+    {
+      "id": "smr_claim_ros_minibus",
+      "claim": "Centro–Rosarito taxi/minibus marked ROSARITO",
+      "category": "service_identity",
+      "canonical_ids": [
+        "tj_tbacr1"
+      ],
+      "disposition": "existing_family_enriched",
+      "finding": "No duplicated route family.2024 guide adds qualified boarding and demand-dependent dispatch facts.",
+      "source_ids": [
+        "smr_src_user_svg",
+        "smr_src_wtrf_rosarito_2024"
+      ]
+    },
+    {
+      "id": "smr_claim_ros_madero",
+      "claim": "Madero between 3rd/4th base B",
+      "category": "boarding",
+      "canonical_ids": [
+        "smr_boarding_b_rosarito_madero",
+        "tj_tbacr1"
+      ],
+      "disposition": "new_located_reference",
+      "finding": "Guide-linked actual POImarker 32.533575,-117.0350693 retained; @camera coordinates not mistaken for place coordinates. Currentstreet frontage/bay unverified.",
+      "source_ids": [
+        "smr_src_user_svg",
+        "smr_src_wtrf_rosarito_2024"
+      ]
+    },
+    {
+      "id": "smr_claim_ros_constitucion",
+      "claim": "Alternative Constitución between 2nd/5th",
+      "category": "boarding",
+      "canonical_ids": [
+        "tj_tbacr1"
+      ],
+      "disposition": "qualified_tentative_alternative",
+      "finding": "Underlying 2024 guide says author believes this alternative exists; not equivalent confirmation of currentrank. No arbitrary point or platform drawn.",
+      "source_ids": [
+        "smr_src_user_svg",
+        "smr_src_wtrf_rosarito_2024"
+      ]
+    },
+    {
+      "id": "smr_claim_ros_road",
+      "claim": "Fundadores→free Highway 1",
+      "category": "road_itinerary",
+      "canonical_ids": [
+        "tj_tbacr1"
+      ],
+      "disposition": "qualified_source_route_variant",
+      "finding": "SVG computed path is not an exact vehicleitinerary.2020 municipal yellow-taxi derrotero uses La Gloria/Cuauhtémoc Sur/Agua Caliente; multiple variants may exist. Preserve source-specific routes, not a single assumed spine.",
+      "source_ids": [
+        "smr_src_user_svg",
+        "smr_src_rosarito_2020_derroteros"
+      ]
+    },
+    {
+      "id": "smr_claim_ros_fare",
+      "claim": "Approximately 25–35MXN cash",
+      "category": "fare",
+      "canonical_ids": [
+        "tj_tbacr1"
+      ],
+      "disposition": "unverified_current_estimate",
+      "finding": "Underlyingguide 2024 price 22.50day/30night is tentative and older; SVG 25–35 not substituted as current fare. Existing sourcequotes remain dated/reported.",
+      "source_ids": [
+        "smr_src_user_svg",
+        "smr_src_wtrf_rosarito_2024"
+      ]
+    },
+    {
+      "id": "smr_claim_ros_fill",
+      "claim": "Leaves when full",
+      "category": "service_dispatch",
+      "canonical_ids": [
+        "smr_rosarito_fill_departures"
+      ],
+      "disposition": "added_qualified_demand_dispatch",
+      "finding": "2024 guide explicitly reports demand-based departure. No fixed headway or clock-face timetable inferred.",
+      "source_ids": [
+        "smr_src_user_svg",
+        "smr_src_wtrf_rosarito_2024"
+      ]
+    },
+    {
+      "id": "smr_claim_ros_duration",
+      "claim": "Approximately 45minutes",
+      "category": "travel_time",
+      "canonical_ids": [
+        "tj_tbacr1"
+      ],
+      "disposition": "unverified_svg_estimate",
+      "finding": "2024 guide reports 40–50minutes plus unknownfillwait. Sourceage and traffic caveat retained; no private-car time substituted.",
+      "source_ids": [
+        "smr_src_user_svg",
+        "smr_src_wtrf_rosarito_2024"
+      ]
+    },
+    {
+      "id": "smr_claim_ros_spine",
+      "claim": "Drops on Benito Juárez; taxis travel along mainroad",
+      "category": "boarding",
+      "canonical_ids": [
+        "tj_tbacr1"
+      ],
+      "disposition": "qualified_reported_flagdown",
+      "finding": "Datedguide supports mainroad alighting report, not a complete stoplist or legal stop-anywhere permission.",
+      "source_ids": [
+        "smr_src_user_svg",
+        "smr_src_wtrf_rosarito_2024"
+      ]
+    },
+    {
+      "id": "smr_claim_southern_colectivo",
+      "claim": "Rosarito–Puerto Nuevo–Cantamar–Primo Tapia colectivos",
+      "category": "service_identity",
+      "canonical_ids": [
+        "smr_ros_primo_palacio_taxi",
+        "smr_ros_primo_constitucion_alta_taxi",
+        "ros_vmunicipio_5",
+        "ros_vmunicipio_6"
+      ],
+      "disposition": "new_taxi_identities_and_existing_bus_enrichment",
+      "finding": "2020 official roster has fixed Primo Tapia→Palacio taxi;2024 report distinguishes Constituciónpartealta taxi and calafias;2025 municipalofficialquote discusses existing southern taxi services. Existing 14bus families receive historicalitineraries rather than duplicates.",
+      "source_ids": [
+        "smr_src_user_svg",
+        "smr_src_rosarito_2020_derroteros",
+        "smr_src_ecos_primo_2024",
+        "smr_src_ecos_primo_2025"
+      ]
+    },
+    {
+      "id": "smr_claim_southern_stops",
+      "claim": "Puerto Nuevo/Cantamar intermediate boarding",
+      "category": "boarding",
+      "canonical_ids": [
+        "smr_ros_primo_palacio_taxi",
+        "ros_vmunicipio_5",
+        "ros_vmunicipio_6"
+      ],
+      "disposition": "exact_stopping_pattern_unresolved",
+      "finding": "Named corridor follows free Highway 1, but no proof every vehicle accepts each intermediate boarding. Townlabels do not become fabricated formal stops.",
+      "source_ids": [
+        "smr_src_user_svg"
+      ]
+    },
+    {
+      "id": "smr_claim_southern_fare",
+      "claim": "Agree fare before boarding",
+      "category": "fare",
+      "canonical_ids": [
+        "smr_ros_primo_palacio_taxi",
+        "smr_ros_primo_constitucion_alta_taxi"
+      ],
+      "disposition": "fare_unknown",
+      "finding": "No exact current stagefare found in inspected source. Unknown is not zero; negotiating advice does not establish a fixed legalfare.",
+      "source_ids": [
+        "smr_src_user_svg"
+      ]
+    },
+    {
+      "id": "smr_claim_abc_corridor",
+      "claim": "ABC Tijuana La Línea–Rosarito–Ensenada",
+      "category": "service_identity",
+      "canonical_ids": [
+        "smr_abc_tijuana_linea_rosarito_ensenada"
+      ],
+      "disposition": "new_missing_corridor_family",
+      "finding": "Earlierinventory omitted ordinary border-terminal coastalservice; existing ABCairport or mainland markets do not substitute.2024/2025 guides describe both directions with Rosarito intermediatecall.",
+      "source_ids": [
+        "smr_src_user_svg",
+        "smr_src_wtrf_rosarito_2024",
+        "smr_src_wtrf_ensenada_2025",
+        "smr_src_reservamos_abc_plus_directory"
+      ]
+    },
+    {
+      "id": "smr_claim_abc_linea",
+      "claim": "Terminal La Línea at Plaza Viva D",
+      "category": "boarding",
+      "canonical_ids": [
+        "smr_terminal_abc_linea",
+        "ts_abc_station_3649"
+      ],
+      "disposition": "located_existing_terminal_lead",
+      "finding": "Actualcached OSMnode 4313439264 matches guide and sellerstreetaddress. Separate frommain Central. Exactdoor/bay unverified.",
+      "source_ids": [
+        "smr_src_user_svg",
+        "ei_osm_road_reference",
+        "smr_src_reservamos_abc_plus_directory"
+      ]
+    },
+    {
+      "id": "smr_claim_abc_tollroad",
+      "claim": "Via Internacional→coastaltoll Highway 1D",
+      "category": "road_itinerary",
+      "canonical_ids": [
+        "smr_abc_coastal_outbound",
+        "smr_abc_coastal_inbound"
+      ],
+      "disposition": "source_supported_approximate_corridor_separate_patch",
+      "finding": "Only road section supported by sourced corridor may be reconstructed. Unknown terminal urban approaches remain unmapped; no SVGcomputed line copied as a vehicletrace.",
+      "source_ids": [
+        "smr_src_user_svg",
+        "smr_src_wtrf_rosarito_2024",
+        "smr_src_wtrf_ensenada_2025"
+      ]
+    },
+    {
+      "id": "smr_claim_abc_frequency",
+      "claim": "Roughlyhourly 07:00–21:00",
+      "category": "schedule",
+      "canonical_ids": [
+        "smr_abc_coastal_outbound_guide_window",
+        "smr_abc_coastal_inbound_guide_window"
+      ],
+      "disposition": "historical_guide_windows_preserved",
+      "finding": "May 2025 guide actually says outbound 07:05–21:05 hourly and return 07:30–20:30. Not a dated 2026 operator timetable; preserved as historical reportedwindows.",
+      "source_ids": [
+        "smr_src_user_svg",
+        "smr_src_wtrf_ensenada_2025"
+      ]
+    },
+    {
+      "id": "smr_claim_abc_ros_time",
+      "claim": "Rosarito approximately 30minutes",
+      "category": "travel_time",
+      "canonical_ids": [
+        "smr_abc_tijuana_linea_rosarito_ensenada"
+      ],
+      "disposition": "old_report_not_current_measurement",
+      "finding": "2024 guide repeats 30minutes; not a new clock-checked 2026 coach journey. Border/terminal wait is separate.",
+      "source_ids": [
+        "smr_src_user_svg",
+        "smr_src_wtrf_rosarito_2024"
+      ]
+    },
+    {
+      "id": "smr_claim_abc_ros_fare",
+      "claim": "Rosarito approximately 65MXN",
+      "category": "fare",
+      "canonical_ids": [
+        "smr_abc_tijuana_linea_rosarito_ensenada"
+      ],
+      "disposition": "historical_guide_quote_not_current",
+      "finding": "Underlying 2024 guide distinguishes 65outbound from 210return. Exactcurrenttariff/segment/class remainunverified; no symmetric 65roundtrip inference.",
+      "source_ids": [
+        "smr_src_user_svg",
+        "smr_src_wtrf_rosarito_2024"
+      ]
+    },
+    {
+      "id": "smr_claim_abc_ens_duration",
+      "claim": "Ensenada approximately 2hours",
+      "category": "travel_time",
+      "canonical_ids": [
+        "smr_abc_coastal_outbound_guide_duration",
+        "smr_abc_coastal_inbound_guide_duration"
+      ],
+      "disposition": "added_source_qualified_reported_duration",
+      "finding": "May 2025 guide bus estimate 2–2.5h retained as reported range, separately from current reliability, waiting and borderprocessing.",
+      "source_ids": [
+        "smr_src_user_svg",
+        "smr_src_wtrf_ensenada_2025"
+      ]
+    },
+    {
+      "id": "smr_claim_abc_ens_fare",
+      "claim": "Ensenada approximately 215MXN",
+      "category": "fare",
+      "canonical_ids": [
+        "smr_abc_ens_guide_fare_2025"
+      ],
+      "disposition": "historical_source_quote_added",
+      "finding": "May 2025 guide 215MXN retained with historicalcategory and publicationdate; not current 2026 quotation or a universal fare across brands.",
+      "source_ids": [
+        "smr_src_user_svg",
+        "smr_src_wtrf_ensenada_2025"
+      ]
+    },
+    {
+      "id": "smr_claim_abc_ticket",
+      "claim": "Buy atcounter",
+      "category": "boarding",
+      "canonical_ids": [
+        "smr_abc_tijuana_linea_rosarito_ensenada"
+      ],
+      "disposition": "qualified_reported_ticketing",
+      "finding": "Guide says purchasebeforeboarding atstation oronline and allows cash/card. Currentfees and exactforeigncard restrictions unresolved.",
+      "source_ids": [
+        "smr_src_user_svg",
+        "smr_src_wtrf_ensenada_2025"
+      ]
+    },
+    {
+      "id": "smr_claim_central_coach_brands",
+      "claim": "ABC/Elite/Aguacaliente Ensenada coaches from E",
+      "category": "service_identity",
+      "canonical_ids": [
+        "ts_terminal_tijuana"
+      ],
+      "disposition": "existing_brands_terminal_specificity_unresolved",
+      "finding": "Current dated Elite/Aguacaliente records retained elsewhere. The main Central point does not establish every ABC La Líneadeparture or every brand/class used there.",
+      "source_ids": [
+        "smr_src_user_svg",
+        "smr_src_wtrf_ensenada_2025"
+      ]
+    },
+    {
+      "id": "smr_claim_suburbaja_service",
+      "claim": "Suburbaja Centro–Tecate from B",
+      "category": "service_identity",
+      "canonical_ids": [
+        "tj_agact",
+        "tj_agactc"
+      ],
+      "disposition": "existing_service_source_conflict_retained",
+      "finding": "Existing free/tollroute identities retained; SVG assigns both Suburbaja and Rosarito vans tosame B, but exact current Suburbajaterminal/frontage requires independent confirmation.",
+      "source_ids": [
+        "smr_src_user_svg"
+      ]
+    },
+    {
+      "id": "smr_claim_suburbaja_roads",
+      "claim": "Agua Caliente→Díaz Ordaz→El Refugio→Highway 2",
+      "category": "road_itinerary",
+      "canonical_ids": [
+        "tj_agact"
+      ],
+      "disposition": "existing_source_specific_geometry",
+      "finding": "Use operator/community source trace and source-specific route variant. SVGcomputed line cannot settle exact contemporaryturns.",
+      "source_ids": [
+        "smr_src_user_svg"
+      ]
+    },
+    {
+      "id": "smr_claim_suburbaja_hourly",
+      "claim": "Approximatelyhourly",
+      "category": "schedule_or_time",
+      "canonical_ids": [
+        "tj_agact"
+      ],
+      "disposition": "unverified_svg_estimate_not_promoted",
+      "finding": "No currentoperatortimetable in SVG. Separate northernupdate investigates 2026 serviceinterruptions and unavailable timetables; olderpandemic clocks are not current service.",
+      "source_ids": [
+        "smr_src_user_svg"
+      ]
+    },
+    {
+      "id": "smr_claim_suburbaja_window",
+      "claim": "05:00–21:00",
+      "category": "schedule_or_time",
+      "canonical_ids": [
+        "tj_agact"
+      ],
+      "disposition": "unverified_svg_estimate_not_promoted",
+      "finding": "No currentoperatortimetable in SVG. Separate northernupdate investigates 2026 serviceinterruptions and unavailable timetables; olderpandemic clocks are not current service.",
+      "source_ids": [
+        "smr_src_user_svg"
+      ]
+    },
+    {
+      "id": "smr_claim_suburbaja_duration",
+      "claim": "1.5–2hours",
+      "category": "schedule_or_time",
+      "canonical_ids": [
+        "tj_agact"
+      ],
+      "disposition": "unverified_svg_estimate_not_promoted",
+      "finding": "No currentoperatortimetable in SVG. Separate northernupdate investigates 2026 serviceinterruptions and unavailable timetables; olderpandemic clocks are not current service.",
+      "source_ids": [
+        "smr_src_user_svg"
+      ]
+    },
+    {
+      "id": "smr_claim_tecate_coaches",
+      "claim": "ABC/Elite/ACN fastercoaches from E via tollroad",
+      "category": "service_identity",
+      "canonical_ids": [
+        "ts_terminal_tijuana"
+      ],
+      "disposition": "existing_coach_services_need_pattern_specific_roads",
+      "finding": "Datedcoachrecords exist. Toll/freebranch must match exact operator/offer; no every carrier tollroadassumption or guaranteed 1h ride.",
+      "source_ids": [
+        "smr_src_user_svg"
+      ]
+    },
+    {
+      "id": "smr_claim_central_minibus",
+      "claim": "Centro C→Central Camionera minibus",
+      "category": "service_identity",
+      "canonical_ids": [
+        "smr_lead_centro_central_minibus",
+        "ts_terminal_tijuana"
+      ],
+      "disposition": "qualified_unresolved_identity_retained",
+      "finding": "2025 guide describes localminibus from Constitución 2nd/3rd but no exact operator. May overlap bus 2 historical full corridor orotherlocalroutes; no duplicatevehicle family or false computedroadline added.",
+      "source_ids": [
+        "smr_src_user_svg",
+        "smr_src_wtrf_ensenada_2025",
+        "tjx_src_roster2017"
+      ]
+    },
+    {
+      "id": "smr_claim_central_path",
+      "claim": "Via Rápida path from Constitución",
+      "category": "road_itinerary",
+      "canonical_ids": [
+        "smr_lead_centro_central_minibus"
+      ],
+      "disposition": "unverified_svg_road_choice",
+      "finding": "Guideboarding lead does not supply exacttraveled streets. Source SVG computed Via Rápida path is insufficient to certifya fixed route.",
+      "source_ids": [
+        "smr_src_user_svg"
+      ]
+    },
+    {
+      "id": "smr_claim_central_fare",
+      "claim": "Approximately 20MXN",
+      "category": "fare_or_duration",
+      "canonical_ids": [
+        "smr_lead_centro_central_minibus"
+      ],
+      "disposition": "tentative_source_estimate_not_current_quote",
+      "finding": "SVG andguide estimate without dated operator/offer verification. No fixed current fare or measuredrunningtime imported.",
+      "source_ids": [
+        "smr_src_user_svg"
+      ]
+    },
+    {
+      "id": "smr_claim_central_time",
+      "claim": "20–30minutes",
+      "category": "fare_or_duration",
+      "canonical_ids": [
+        "smr_lead_centro_central_minibus"
+      ],
+      "disposition": "tentative_source_estimate_not_current_quote",
+      "finding": "SVG andguide estimate without dated operator/offer verification. No fixed current fare or measuredrunningtime imported.",
+      "source_ids": [
+        "smr_src_user_svg"
+      ]
+    },
+    {
+      "id": "smr_claim_central_uber_fare",
+      "claim": "Uber approximately 200MXN",
+      "category": "fare_or_duration",
+      "canonical_ids": [
+        "smr_lead_centro_central_minibus"
+      ],
+      "disposition": "tentative_source_estimate_not_current_quote",
+      "finding": "SVG andguide estimate without dated operator/offer verification. No fixed current fare or measuredrunningtime imported.",
+      "source_ids": [
+        "smr_src_user_svg"
+      ]
+    },
+    {
+      "id": "smr_claim_boarding_a",
+      "claim": "A Calle 3/Miguel F.Martínez Playasvans",
+      "category": "boarding",
+      "canonical_ids": [
+        "smr_boarding_a"
+      ],
+      "disposition": "unlocated_named_rank_lead",
+      "finding": "Streetintersection corroborated by independentdirectory. Exactcoordinate/side/frontage/current assignment unresolved; no invented stationpoint.",
+      "source_ids": [
+        "smr_src_user_svg",
+        "src_pasajero_tboacp1"
+      ]
+    },
+    {
+      "id": "smr_claim_boarding_b_suburbaja",
+      "claim": "B Madero 3rd/4th also Suburbaja",
+      "category": "boarding",
+      "canonical_ids": [
+        "tj_agact",
+        "smr_boarding_b_rosarito_madero"
+      ],
+      "disposition": "operator_assignment_unverified",
+      "finding": "Rosaritoguide Bpoint cannot automatically locate Suburbaja. Existing specific Suburbaja sources and separate northernupdate govern actual terminal.",
+      "source_ids": [
+        "smr_src_user_svg"
+      ]
+    },
+    {
+      "id": "smr_claim_boarding_c",
+      "claim": "C Constitución 2nd/3rd Playasbus and Centralvan",
+      "category": "boarding",
+      "canonical_ids": [
+        "smr_boarding_c"
+      ],
+      "disposition": "unlocated_block_reference",
+      "finding": "Publicguide confirms onlygenericterminal-boundminibus; exactbus 2base and street frontagecurrentness remainunverified. Blocknotconverted tocity centroid orfakeplatform.",
+      "source_ids": [
+        "smr_src_user_svg",
+        "smr_src_wtrf_ensenada_2025"
+      ]
+    },
+    {
+      "id": "smr_claim_boarding_e",
+      "claim": "E Main Central Camionera",
+      "category": "boarding",
+      "canonical_ids": [
+        "ts_terminal_tijuana"
+      ],
+      "disposition": "already_mapped_terminal_enriched",
+      "finding": "Existing actual terminalreferencepoint now adds source-qualified localminibusaccess lead. Not a bus bay or a nearby SITTstation.",
+      "source_ids": [
+        "smr_src_user_svg",
+        "smr_src_wtrf_ensenada_2025"
+      ]
+    },
+    {
+      "id": "smr_claim_uber_rosarito",
+      "claim": "Uber available Rosarito since 2025",
+      "category": "on_demand",
+      "canonical_ids": [
+        "metro_demand_uber"
+      ],
+      "disposition": "updated_with_primary_launch_and_operator_sources",
+      "finding": "Official Apr 10,2025 municipal/operatorlaunch and current Uber Rosaritopage supersede old guide ban. No guaranteedvehicleavailability or imaginary servicepolygon.",
+      "source_ids": [
+        "smr_src_user_svg",
+        "smr_src_rosarito_uber_launch",
+        "smr_src_uber_rosarito"
+      ]
+    },
+    {
+      "id": "smr_claim_didi_rosarito",
+      "claim": "Di Di available Rosarito since 2025",
+      "category": "on_demand",
+      "canonical_ids": [
+        "metro_demand_didi"
+      ],
+      "disposition": "updated_as_reported_activation",
+      "finding": "Apr 2,2025 IMOS-attributedreport describesactivation. Currentprimarycompanycoverage/live availability notverified.",
+      "source_ids": [
+        "smr_src_user_svg",
+        "smr_src_didi_rosarito_2025"
+      ]
+    },
+    {
+      "id": "smr_claim_all_cash_only",
+      "claim": "Allvans/citybuses cash pesosonly",
+      "category": "payment",
+      "canonical_ids": [
+        "tj_anclp",
+        "tj_arbci1"
+      ],
+      "disposition": "overbroad_not_applied_network_wide",
+      "finding": "Perroutepayment rules differ, including trunk/corridor cards and othereligible products. Cash-onlyblanket statement is not imported as a rule for every vehicle.",
+      "source_ids": [
+        "smr_src_user_svg"
+      ]
+    },
+    {
+      "id": "smr_claim_bajan_phrase",
+      "claim": "Say Bajan / Aquíporfavor to alight",
+      "category": "passenger_language",
+      "canonical_ids": [],
+      "disposition": "language_advice_not_service_evidence",
+      "finding": "Useful Spanishphrase does not establish flexible legalalighting atanylocation; stoppingrestrictions remainroute-specific.",
+      "source_ids": [
+        "smr_src_user_svg"
+      ]
+    },
+    {
+      "id": "smr_claim_windshield_destination",
+      "claim": "Read destination onwindshield",
+      "category": "boarding_identification",
+      "canonical_ids": [
+        "tj_tbacr1",
+        "tj_tboacp1"
+      ],
+      "disposition": "qualified_service_identification_advice",
+      "finding": "Sourced destination-basedidentification can aid namedsharedroutes. It is not a guaranteeevery operator lacks routenumbers.",
+      "source_ids": [
+        "smr_src_user_svg"
+      ]
+    },
+    {
+      "id": "smr_claim_azul_fare_august",
+      "claim": "Azuly Blanco increased to 20MXN in August 2026",
+      "category": "fare_conflict",
+      "canonical_ids": [
+        "smr_azulyblanco_playas_centro_bus2"
+      ],
+      "disposition": "date_and_scope_overbroad",
+      "finding": "October 19,2026 ZETA says selectedlongroutes 20since July 2026, general 18since January 2025, while IMOS-attributed authorizedclasses 12–16. No universal legal 20fare or route 2pricecertified.",
+      "source_ids": [
+        "smr_src_user_svg",
+        "smr_src_zeta_20261019"
+      ]
+    },
+    {
+      "id": "smr_claim_sitt_omitted",
+      "claim": "SITT fewbuses so notshown",
+      "category": "inventory_completeness",
+      "canonical_ids": [
+        "tj_arbci1"
+      ],
+      "disposition": "existing_valid_service_retained",
+      "finding": "SVGselectiveomission is not evidence of absence. Current trunk remains ininventory; fleet/frequency/source conflicts auditedseparately.",
+      "source_ids": [
+        "smr_src_user_svg"
+      ]
+    },
+    {
+      "id": "smr_claim_border_walk",
+      "claim": "Walkborder→D/Arch onlydaylight onsigneddirectroute",
+      "category": "transfer_and_safety",
+      "canonical_ids": [
+        "smr_terminal_abc_linea"
+      ],
+      "disposition": "narrative_access_no_verified_path",
+      "finding": "Guide gives dated narrativepedestrianapproaches. No legal walkinggeometry or promised 5–8/15minuteinterchange imported; barrier/crossingstatus unverified. Safetycolor not an operatingcondition.",
+      "source_ids": [
+        "smr_src_user_svg",
+        "smr_src_wtrf_ensenada_2025"
+      ]
+    },
+    {
+      "id": "smr_claim_stay_bus_between_towns",
+      "claim": "Neveralight atroadside between towns",
+      "category": "boarding_restriction",
+      "canonical_ids": [],
+      "disposition": "subjective_safety_advice_not_legal_restriction",
+      "finding": "SVG safety recommendation cannot become a public transport legal boarding ban. Sourceverified flagdown/intermediatecalls remainseparate.",
+      "source_ids": [
+        "smr_src_user_svg"
+      ]
+    },
+    {
+      "id": "smr_claim_last_abc_21",
+      "claim": "Last ABC buses approximately 21:00",
+      "category": "schedule",
+      "canonical_ids": [
+        "smr_abc_tijuana_linea_rosarito_ensenada"
+      ],
+      "disposition": "historical_terminal_specific_claim",
+      "finding": "May 2025 outbound 21:05 differsreturn 20:30 and otherterminals/classes. No universalcurrent 21:00lastdeparture inferred.",
+      "source_ids": [
+        "smr_src_user_svg",
+        "smr_src_wtrf_ensenada_2025"
+      ]
+    },
+    {
+      "id": "smr_claim_guadalupe_no_bus",
+      "claim": "Vallede Guadalupe no practicalbus; touronly",
+      "category": "absence_claim",
+      "canonical_ids": [
+        "mg_route_ens_pdu_vig_a_ejido_el_porvenir_v_a_francisco_zarco"
+      ],
+      "disposition": "overbroad_absence_claim_rejected",
+      "finding": "Existing sourced Vigía Ensenada–Francisco Zarco–El Porvenir publiccorridor contradicts blanketno-public-bus interpretation. Winerylastmile, calendar andpracticality remainunresolved; tours not theonly possiblepublic mode.",
+      "source_ids": [
+        "smr_src_user_svg"
+      ]
+    },
+    {
+      "id": "smr_claim_cbx_border",
+      "claim": "CBX airportbridge shown asbordercrossing",
+      "category": "border_eligibility",
+      "canonical_ids": [],
+      "disposition": "existing_restricted_bridge_retained",
+      "finding": "CBX alreadyretained separately withflight/ticket eligibility. SVGsymboldoesnotmakeit an unrestricted pedestriancrossing.",
+      "source_ids": [
+        "smr_src_user_svg"
+      ]
+    },
+    {
+      "id": "smr_claim_bufadora_marker",
+      "claim": "La Bufadora shown onregionaltouristmap",
+      "category": "poi_not_service",
+      "canonical_ids": [],
+      "disposition": "attraction_not_invented_transit_route",
+      "finding": "SVGprovides apointofinterest, not a verifiedboat/shuttle/busline. Publiclastmile may be investigated separately; markeralone cannotbe addedas aroute.",
+      "source_ids": [
+        "smr_src_user_svg"
+      ]
+    },
+    {
+      "id": "smr_claim_safety_polygons",
+      "claim": "Postalcode safetycolors, redzones andcrimeadvice",
+      "category": "nontransit_overlay",
+      "canonical_ids": [],
+      "disposition": "outside_transit_network_no_factual_safety_overlay",
+      "finding": "Subjective visitorratings, not a verifiedcrime-ratedataset. Sourcecreditsandgeography notindependentpermission to certifytransportsecurity. No riskcolorimported into routegeometry.",
+      "source_ids": [
+        "smr_src_user_svg"
+      ]
+    },
+    {
+      "id": "smr_claim_tourist_sights",
+      "claim": "39 numberedattractions andwinerytouronly marker",
+      "category": "poi_and_supplementary_tours",
+      "canonical_ids": [],
+      "disposition": "not_fixed_transit_routes",
+      "finding": "Attractionmarkers are not public transportstops or offeredpointtopointservices. No tourprovider/date/publicseat offer supplied; retain distinction from ordinarytransit.",
+      "source_ids": [
+        "smr_src_user_svg"
+      ]
+    }
+  ],
+  "source_transit_text_inventory": [
+    {
+      "text": "Transit lines (see \"How to ride\")",
+      "positions": [
+        {
+          "x": "349.0",
+          "y": "126.0"
+        }
+      ]
+    },
+    {
+      "text": "Centro – Playas",
+      "positions": [
+        {
+          "x": "381.0",
+          "y": "140.0"
+        }
+      ]
+    },
+    {
+      "text": "Centro – Rosarito vans",
+      "positions": [
+        {
+          "x": "381.0",
+          "y": "157.0"
+        }
+      ]
+    },
+    {
+      "text": "ABC bus: Rosarito, Ensenada",
+      "positions": [
+        {
+          "x": "381.0",
+          "y": "174.0"
+        }
+      ]
+    },
+    {
+      "text": "Suburbaja bus to Tecate",
+      "positions": [
+        {
+          "x": "581.0",
+          "y": "140.0"
+        }
+      ]
+    },
+    {
+      "text": "Coaches to Tecate from E",
+      "positions": [
+        {
+          "x": "581.0",
+          "y": "157.0"
+        }
+      ]
+    },
+    {
+      "text": "Centro – Central Camionera",
+      "positions": [
+        {
+          "x": "581.0",
+          "y": "174.0"
+        }
+      ]
+    },
+    {
+      "text": "area of city map",
+      "positions": [
+        {
+          "x": "192.2",
+          "y": "2848.4"
+        },
+        {
+          "x": "192.2",
+          "y": "2848.4"
+        }
+      ]
+    },
+    {
+      "text": "Tijuana",
+      "positions": [
+        {
+          "x": "143.8",
+          "y": "2719.2"
+        },
+        {
+          "x": "143.8",
+          "y": "2719.2"
+        }
+      ]
+    },
+    {
+      "text": "Rosarito",
+      "positions": [
+        {
+          "x": "134.6",
+          "y": "2865.7"
+        },
+        {
+          "x": "134.6",
+          "y": "2865.7"
+        }
+      ]
+    },
+    {
+      "text": "Puerto Nuevo",
+      "positions": [
+        {
+          "x": "225.3",
+          "y": "2975.6"
+        },
+        {
+          "x": "225.3",
+          "y": "2975.6"
+        }
+      ]
+    },
+    {
+      "text": "Cantamar · Primo Tapia",
+      "positions": [
+        {
+          "x": "244.4",
+          "y": "3004.9"
+        },
+        {
+          "x": "244.4",
+          "y": "3004.9"
+        }
+      ]
+    },
+    {
+      "text": "La Misión",
+      "positions": [
+        {
+          "x": "293.6",
+          "y": "3122.3"
+        },
+        {
+          "x": "293.6",
+          "y": "3122.3"
+        }
+      ]
+    },
+    {
+      "text": "Tecate",
+      "positions": [
+        {
+          "x": "474.2",
+          "y": "2685.2"
+        },
+        {
+          "x": "474.2",
+          "y": "2685.2"
+        }
+      ]
+    },
+    {
+      "text": "Rosarito beach & pier",
+      "positions": [
+        {
+          "x": "129.6",
+          "y": "2887.9"
+        },
+        {
+          "x": "129.6",
+          "y": "2887.9"
+        }
+      ]
+    },
+    {
+      "text": "≈30 min",
+      "positions": [
+        {
+          "x": "70.0",
+          "y": "2787.3"
+        },
+        {
+          "x": "70.0",
+          "y": "2787.3"
+        }
+      ]
+    },
+    {
+      "text": "≈45 min",
+      "positions": [
+        {
+          "x": "152.0",
+          "y": "2777.7"
+        },
+        {
+          "x": "152.0",
+          "y": "2777.7"
+        }
+      ]
+    },
+    {
+      "text": "≈20–40 min",
+      "positions": [
+        {
+          "x": "176.6",
+          "y": "2922.0"
+        },
+        {
+          "x": "176.6",
+          "y": "2922.0"
+        }
+      ]
+    },
+    {
+      "text": "≈2 h total",
+      "positions": [
+        {
+          "x": "299.6",
+          "y": "3210.6"
+        },
+        {
+          "x": "299.6",
+          "y": "3210.6"
+        }
+      ]
+    },
+    {
+      "text": "≈1–2 h",
+      "positions": [
+        {
+          "x": "332.4",
+          "y": "2748.9"
+        },
+        {
+          "x": "332.4",
+          "y": "2748.9"
+        }
+      ]
+    },
+    {
+      "text": "Puerto Nuevo lobster village",
+      "positions": [
+        {
+          "x": "65.0",
+          "y": "3438.8"
+        }
+      ]
+    },
+    {
+      "text": "Valle de Guadalupe wineries (tour only)",
+      "positions": [
+        {
+          "x": "65.0",
+          "y": "3458.8"
+        }
+      ]
+    },
+    {
+      "text": "Tecate: Parque Hidalgo plaza",
+      "positions": [
+        {
+          "x": "65.0",
+          "y": "3478.8"
+        }
+      ]
+    },
+    {
+      "text": "Centro – Playas de Tijuana",
+      "positions": [
+        {
+          "x": "723.4",
+          "y": "2633.4"
+        }
+      ]
+    },
+    {
+      "text": "Shared van (taxi de ruta, \"PLAYAS\" on the windshield) from A, or the blue-and-white \"Azul y Blanco\" bus (Ruta 2) from C.",
+      "positions": [
+        {
+          "x": "723.4",
+          "y": "2652.4"
+        }
+      ]
+    },
+    {
+      "text": "Route: Calle 3ª → Vía Internacional along the border → Paseo Ensenada. ≈ MX$15–20 · every 10–15 min, ~6 am–11 pm · 30–45 min.",
+      "positions": [
+        {
+          "x": "723.4",
+          "y": "2668.9"
+        }
+      ]
+    },
+    {
+      "text": "To come back, board one marked CENTRO.",
+      "positions": [
+        {
+          "x": "723.4",
+          "y": "2685.4"
+        }
+      ]
+    },
+    {
+      "text": "Centro – Rosarito (taxi de ruta)",
+      "positions": [
+        {
+          "x": "723.4",
+          "y": "2713.9"
+        }
+      ]
+    },
+    {
+      "text": "Minibus with \"ROSARITO\" in the window from B (Av. Madero, Calles 3ª–4ª); if none, more line up on Av. Constitución, Calles 2ª–5ª.",
+      "positions": [
+        {
+          "x": "723.4",
+          "y": "2732.9"
+        }
+      ]
+    },
+    {
+      "text": "Route: Blvd. Fundadores → free road (Hwy 1 libre). ≈ MX$25–35 cash · leaves when full · ~45 min. Drops on Blvd. Benito Juárez.",
+      "positions": [
+        {
+          "x": "723.4",
+          "y": "2749.4"
+        }
+      ]
+    },
+    {
+      "text": "Rosarito – Puerto Nuevo · Cantamar · Primo Tapia (regional map)",
+      "positions": [
+        {
+          "x": "723.4",
+          "y": "2777.9"
+        }
+      ]
+    },
+    {
+      "text": "Colectivos run south on the free road from the south end of Rosarito. Agree on the fare before you get in.",
+      "positions": [
+        {
+          "x": "723.4",
+          "y": "2796.9"
+        }
+      ]
+    },
+    {
+      "text": "ABC bus: Tijuana – Rosarito – Ensenada",
+      "positions": [
+        {
+          "x": "723.4",
+          "y": "2825.4"
+        }
+      ]
+    },
+    {
+      "text": "From Terminal La Línea in Plaza Viva (D), a short walk from the PedWest/PedEast crossings. Roughly hourly, ~7 am–9 pm; buy at the counter.",
+      "positions": [
+        {
+          "x": "723.4",
+          "y": "2844.4"
+        }
+      ]
+    },
+    {
+      "text": "Route: Vía Internacional → coastal toll road (1D). Rosarito ≈ 30 min (≈ MX$65) · Ensenada ≈ 2 h (≈ MX$215).",
+      "positions": [
+        {
+          "x": "723.4",
+          "y": "2860.9"
+        }
+      ]
+    },
+    {
+      "text": "More Ensenada buses (ABC, Elite, Aguacaliente) leave from the Central Camionera (E).",
+      "positions": [
+        {
+          "x": "723.4",
+          "y": "2877.4"
+        }
+      ]
+    },
+    {
+      "text": "Tijuana – Tecate",
+      "positions": [
+        {
+          "x": "723.4",
+          "y": "2905.9"
+        }
+      ]
+    },
+    {
+      "text": "Suburbaja bus from Av. Madero (B): Blvd. Agua Caliente → Díaz Ordaz → El Refugio → Hwy 2. ~Hourly, 5 am–9 pm, 1.5–2 h with many stops.",
+      "positions": [
+        {
+          "x": "723.4",
+          "y": "2924.9"
+        }
+      ]
+    },
+    {
+      "text": "Faster coaches (ABC, Elite, ACN) leave from E on the toll road (dashed teal), ~1 h. Ride straight through the red and black zones; get off only in Tecate.",
+      "positions": [
+        {
+          "x": "723.4",
+          "y": "2941.4"
+        }
+      ]
+    },
+    {
+      "text": "Centro – Central Camionera (main intercity bus station, E)",
+      "positions": [
+        {
+          "x": "723.4",
+          "y": "2969.9"
+        }
+      ]
+    },
+    {
+      "text": "Minibus from C (ask for \"la Central de Autobuses\") along the Vía Rápida, ≈ MX$20, 20–30 min; Uber ≈ MX$200.",
+      "positions": [
+        {
+          "x": "723.4",
+          "y": "2988.9"
+        }
+      ]
+    },
+    {
+      "text": "Don't wander around the station area; arrive and leave by vehicle.",
+      "positions": [
+        {
+          "x": "723.4",
+          "y": "3005.4"
+        }
+      ]
+    },
+    {
+      "text": "Where to board (lettered circles on the detail map)",
+      "positions": [
+        {
+          "x": "667.4",
+          "y": "3049.9"
+        }
+      ]
+    },
+    {
+      "text": "Calle 3ª & Av. Miguel F. Martínez: Playas vans",
+      "positions": [
+        {
+          "x": "693.4",
+          "y": "3071.9"
+        }
+      ]
+    },
+    {
+      "text": "Av. Madero, Calles 3ª–4ª: Rosarito vans · Suburbaja to Tecate",
+      "positions": [
+        {
+          "x": "693.4",
+          "y": "3093.9"
+        }
+      ]
+    },
+    {
+      "text": "Av. Constitución, Calles 2ª–3ª: Playas buses · bus-station vans",
+      "positions": [
+        {
+          "x": "693.4",
+          "y": "3115.9"
+        }
+      ]
+    },
+    {
+      "text": "Terminal La Línea (ABC), Plaza Viva, by the border crossing",
+      "positions": [
+        {
+          "x": "1253.4",
+          "y": "3071.9"
+        }
+      ]
+    },
+    {
+      "text": "Central Camionera: main intercity bus station (Otay / La Mesa)",
+      "positions": [
+        {
+          "x": "1253.4",
+          "y": "3093.9"
+        }
+      ]
+    },
+    {
+      "text": "Riding basics",
+      "positions": [
+        {
+          "x": "667.4",
+          "y": "3161.9"
+        }
+      ]
+    },
+    {
+      "text": "•",
+      "positions": [
+        {
+          "x": "667.4",
+          "y": "3182.9"
+        },
+        {
+          "x": "667.4",
+          "y": "3200.9"
+        },
+        {
+          "x": "667.4",
+          "y": "3218.9"
+        },
+        {
+          "x": "667.4",
+          "y": "3236.9"
+        },
+        {
+          "x": "667.4",
+          "y": "3254.9"
+        },
+        {
+          "x": "667.4",
+          "y": "3319.9"
+        },
+        {
+          "x": "667.4",
+          "y": "3337.9"
+        },
+        {
+          "x": "667.4",
+          "y": "3355.9"
+        },
+        {
+          "x": "667.4",
+          "y": "3373.9"
+        },
+        {
+          "x": "667.4",
+          "y": "3438.9"
+        },
+        {
+          "x": "667.4",
+          "y": "3456.9"
+        },
+        {
+          "x": "667.4",
+          "y": "3474.9"
+        }
+      ]
+    },
+    {
+      "text": "Easiest option: Uber or DiDi. They work in Tijuana and, since 2025, in Rosarito. Use them to cross red/black zones, to reach red-zone sights, and after dark.",
+      "positions": [
+        {
+          "x": "679.4",
+          "y": "3182.9"
+        }
+      ]
+    },
+    {
+      "text": "Vans and city buses take cash pesos only, in small bills and coins; pay the driver. To get off, say \"¡Bajan!\" or \"Aquí, por favor.\"",
+      "positions": [
+        {
+          "x": "679.4",
+          "y": "3200.9"
+        }
+      ]
+    },
+    {
+      "text": "Read the destination painted or written on the windshield, not a route number. If unsure, ask: \"¿Va a Playas?\"",
+      "positions": [
+        {
+          "x": "679.4",
+          "y": "3218.9"
+        }
+      ]
+    },
+    {
+      "text": "Fares are approximate (Azul y Blanco went to MX$20 in Aug 2026). The SITT \"Ruta Troncal\" BRT has very few buses, so it isn't shown.",
+      "positions": [
+        {
+          "x": "679.4",
+          "y": "3236.9"
+        }
+      ]
+    },
+    {
+      "text": "Walk from the border to D or to the Arch only in daylight, on the direct, signed route (El Chaparral bridge / Plaza Viva).",
+      "positions": [
+        {
+          "x": "679.4",
+          "y": "3254.9"
+        }
+      ]
+    },
+    {
+      "text": "Downtown and waterfront tourist strips in Rosarito, Ensenada and Tecate: treat as yellow by day and stay on busy main streets.",
+      "positions": [
+        {
+          "x": "679.4",
+          "y": "3438.9"
+        }
+      ]
+    },
+    {
+      "text": "Stay on the bus between towns; don't get off at roadside stops in between. Leave time to get back before dark (last ABC buses ≈ 9 pm).",
+      "positions": [
+        {
+          "x": "679.4",
+          "y": "3456.9"
+        }
+      ]
+    },
+    {
+      "text": "Valle de Guadalupe wine country has no practical bus: book a tour from Ensenada or Tijuana. The Mexicali Valley (far east, not shown) has extra U.S. restrictions.",
+      "positions": [
+        {
+          "x": "679.4",
+          "y": "3474.9"
+        }
+      ]
+    }
+  ],
+  "limits": [
+    "All qualifying services remain source-qualified; source count is not an active vehicle count.",
+    "The original SVG has no clickable bibliography; underlying guides and new primary documents were opened independently.",
+    "No field observations, contact, booking, paid acquisition or private account query performed."
+  ]
+}

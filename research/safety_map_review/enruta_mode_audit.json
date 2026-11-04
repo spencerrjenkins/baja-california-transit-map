@@ -1,0 +1,59 @@
+{
+  "ruta2_corrected_route_id": "smr_azulyblanco_playas_centro_bus2",
+  "other_conflicts": [
+    {
+      "source_record_id": "enruta_record_e42bc4f1-666d-42f1-8946-ff8a80d1f27b",
+      "canonical_route_id": "tj_tbacre",
+      "source_name": "AZUL Y BLANCO CENTRO-UABC-VILLA FONTANA-EL REFUGIO ",
+      "source_vehicle_type": "Autobús",
+      "canonical_mode": "shared_taxi",
+      "disposition": "unresolved_mode_or_identity_conflict_no_additional_vehicle_inferred",
+      "reason": "Source has meaningful Taxi/Autobús categories, but vehicle nomenclature and extent overlap do not alone prove a separate route family. Keep original source and existing family pending operator/concession evidence."
+    },
+    {
+      "source_record_id": "enruta_record_fa1f9436-cdf3-4ccc-b269-c71875726eed",
+      "canonical_route_id": "tj_tcg5jd",
+      "source_name": "CALFIA CETYS - PORTICOS - 5Y10",
+      "source_vehicle_type": "Autobús",
+      "canonical_mode": "shared_taxi",
+      "disposition": "unresolved_mode_or_identity_conflict_no_additional_vehicle_inferred",
+      "reason": "Source has meaningful Taxi/Autobús categories, but vehicle nomenclature and extent overlap do not alone prove a separate route family. Keep original source and existing family pending operator/concession evidence."
+    },
+    {
+      "source_record_id": "enruta_record_99d3ed76-69d4-4c71-86c1-965a031d1d47",
+      "canonical_route_id": "tj_tbac10",
+      "source_name": "Centro - 10 De Mayo",
+      "source_vehicle_type": "Autobús",
+      "canonical_mode": "shared_taxi",
+      "disposition": "unresolved_mode_or_identity_conflict_no_additional_vehicle_inferred",
+      "reason": "Source has meaningful Taxi/Autobús categories, but vehicle nomenclature and extent overlap do not alone prove a separate route family. Keep original source and existing family pending operator/concession evidence."
+    },
+    {
+      "source_record_id": "enruta_record_829f3429-f028-416e-8d29-73eaf58be9b9",
+      "canonical_route_id": "tj_tbacni",
+      "source_name": "Centro - Nido ",
+      "source_vehicle_type": "Autobús",
+      "canonical_mode": "shared_taxi",
+      "disposition": "unresolved_mode_or_identity_conflict_no_additional_vehicle_inferred",
+      "reason": "Source has meaningful Taxi/Autobús categories, but vehicle nomenclature and extent overlap do not alone prove a separate route family. Keep original source and existing family pending operator/concession evidence."
+    },
+    {
+      "source_record_id": "enruta_record_51f9eb11-8294-4cb0-bb79-d720f732c69c",
+      "canonical_route_id": "tj_tbac10",
+      "source_name": "Colonia 10 De Mayo - Zona Centro ",
+      "source_vehicle_type": "Autobús",
+      "canonical_mode": "shared_taxi",
+      "disposition": "unresolved_mode_or_identity_conflict_no_additional_vehicle_inferred",
+      "reason": "Source has meaningful Taxi/Autobús categories, but vehicle nomenclature and extent overlap do not alone prove a separate route family. Keep original source and existing family pending operator/concession evidence."
+    },
+    {
+      "source_record_id": "enruta_record_6666ced9-bbae-4f0e-a48e-2a60d12baaa5",
+      "canonical_route_id": "tj_tvccpr",
+      "source_name": "VERDE CREMA",
+      "source_vehicle_type": "Autobús",
+      "canonical_mode": "shared_taxi",
+      "disposition": "unresolved_mode_or_identity_conflict_no_additional_vehicle_inferred",
+      "reason": "Source has meaningful Taxi/Autobús categories, but vehicle nomenclature and extent overlap do not alone prove a separate route family. Keep original source and existing family pending operator/concession evidence."
+    }
+  ]
+}

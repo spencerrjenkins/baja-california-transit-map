@@ -1,0 +1,2162 @@
+{
+  "sources": [
+    {
+      "id": "cc_src_comunder_2026_tender",
+      "url": "https://tramites.ebajacalifornia.gob.mx/Compras/Licitacion/GetDocumentoLicitacion?DocumentoId=4098",
+      "title": "COMUNDER OM-INJUVEN-044-2026 — route and service specifications",
+      "publisher": "Gobierno del Estado de Baja California",
+      "source_type": "primary_public_administration",
+      "retrieved_at": "2026-11-02T20:36:50.971460-08:00",
+      "publication_date": "2026-02-27",
+      "sha256": "aa41e1a1cf0f8e948d7f10a4c0977bd7880e573db160a375f2bc5df83996bb3f",
+      "rights": "Official public source retains its rights. Attributed administrative and passenger facts only; scanned documents, signatures, personal request pages and document creative assets are not redistributed.",
+      "notes": "59pages. Specifications are not an operating timetable. Preserve package1 versus package2; route numbers were reused after later changes. Administrative contract end is not every school service date."
+    },
+    {
+      "id": "cc_src_comunder_2026_award",
+      "url": "https://tramites.ebajacalifornia.gob.mx/Compras/Licitacion/GetDocumentoLicitacion?DocumentoId=4381",
+      "title": "COMUNDER OM-INJUVEN-044-2026 — actual award act",
+      "publisher": "Gobierno del Estado de Baja California",
+      "source_type": "primary_public_administration",
+      "retrieved_at": "2026-11-02T20:42:08.553147-08:00",
+      "publication_date": "2026-03-23",
+      "sha256": "2858bde6a381472325b10ee7a56c6b867429d450d007c437b7ee77e9d7554847",
+      "rights": "Official public source retains its rights. Attributed administrative and passenger facts only; scanned documents, signatures, personal request pages and document creative assets are not redistributed.",
+      "notes": "Scanned7pages, OCR and relevant page images inspected. Actual March23 act awards PACKAGE1 only to Transportes Bajabus. Portal scheduled March13 and its apparent total are not substituted for the act. Award price is a DAILY procurement amount, never a passenger fare or full contract total."
+    },
+    {
+      "id": "cc_src_comunder_2026_clarifications",
+      "url": "https://tramites.ebajacalifornia.gob.mx/Compras/Licitacion/GetDocumentoLicitacion?DocumentoId=4116",
+      "title": "COMUNDER OM-INJUVEN-044-2026 — clarifications",
+      "publisher": "Gobierno del Estado de Baja California",
+      "source_type": "primary_public_administration",
+      "retrieved_at": "2026-11-02T20:42:07.744337-08:00",
+      "publication_date": "2026-03-03",
+      "sha256": "8cf24eb9ec5c80c1a4487c11085d7a957eee54dc532762d89eed97d269e707e3",
+      "rights": "Official public source retains its rights. Attributed administrative and passenger facts only; scanned documents, signatures, personal request pages and document creative assets are not redistributed.",
+      "notes": "Scanned4pages. Vehicle and driver papers could be supplied at contract formalization; no route/calendar amendment found. Does not independently establish execution or current operation."
+    },
+    {
+      "id": "cc_src_comunder_tender_detail",
+      "url": "https://tramites.ebajacalifornia.gob.mx/Compras/Licitaciones/VerDetalle?folio=OM-INJUVEN-044-2026",
+      "title": "COMUNDER procurement public document index",
+      "publisher": "Gobierno del Estado de Baja California",
+      "source_type": "primary_public_administration",
+      "retrieved_at": "2026-11-02T20:39:34.707525-08:00",
+      "publication_date": null,
+      "sha256": "db4075e27fb83e7ef4c9bda2b5afff810e7656a15b2c867a439cba6e4d408f7b",
+      "rights": "Official public source retains its rights. Attributed administrative and passenger facts only; scanned documents, signatures, personal request pages and document creative assets are not redistributed.",
+      "notes": "Detail index supplies original documents. Award act datedMarch23 is more specific than scheduledMarch13. 89,234.19 includingVAT is daily package1 pricing, not a passenger fare or full contract amount."
+    },
+    {
+      "id": "cc_src_comunder_july2026_registration",
+      "url": "https://serviciosbc.ebajacalifornia.gob.mx/SAPG.Portal/api/ApiAdmon/NoticiaCompleta?NoticiaId=27108",
+      "title": "COMUNDER semester2026-2 — eligibility and enrollment announcement",
+      "publisher": "Gobierno del Estado de Baja California",
+      "source_type": "primary_public_administration",
+      "retrieved_at": "2026-11-02T20:36:55.069229-08:00",
+      "publication_date": "2026-07-20",
+      "sha256": "959b92d406895d32a4c775ffc45489d35039a0b8790ffd2a711ccb0a5887ea53",
+      "rights": "Official public source retains its rights. Attributed administrative and passenger facts only; scanned documents, signatures, personal request pages and document creative assets are not redistributed.",
+      "notes": "Same primary publication also appears at JuventudBC Noticia27111; republications are not independent confirmations. University enrollmentJuly20–25 and high-schoolAugust3–12 are past registration windows, not November walk-up admission or a future semester calendar. Mentions one inclusive Mexicali route without an ID or itinerary."
+    }
+  ],
+  "operators": [
+    {
+      "id": "cc_op_bajabus",
+      "name": "Transportes Bajabus, S.A. de C.V.",
+      "aliases": [
+        "TRANSPORTES BAJA BUS SA DE CV"
+      ],
+      "operator_identity_status": "awarded_package1_school_transport_contractor; current individual vehicle operator not independently verified",
+      "source_ids": [
+        "cc_src_comunder_2026_award"
+      ],
+      "notes": "COMUNDER public program/authority remains distinct. Award covers package1; it does not assign all44 current website routes or package2 to this company."
+    }
+  ],
+  "source_route_records": [
+    {
+      "id": "cc_comunder_procurement_119",
+      "canonical_route_id": "core_comunder_19",
+      "source_route_id": "119",
+      "source_ids": [
+        "cc_src_comunder_2026_tender",
+        "cc_src_comunder_2026_award"
+      ],
+      "source_locator": "PDF pages6",
+      "source_origin": "Ejido Lázaro Cárdenas",
+      "source_destination": "COBACH Nuevo León",
+      "procurement_package": 1,
+      "procurement_planned_end_date": "2026-12-18",
+      "procurement_scope_status": "package1_awarded",
+      "contracted_provider_id": "cc_op_bajabus",
+      "source_effective_configuration": "February2026 specification; later website/September configurations retained separately",
+      "disposition": "related_program_public_route_number_with_source_specific_extent",
+      "notes": "Administrative award/specification facts, not an observed trip or current operating calendar. Exact endpoint wording differs across dated sources; route number alone does not override current geometry or clocks."
+    },
+    {
+      "id": "cc_comunder_procurement_120",
+      "canonical_route_id": "core_comunder_30",
+      "source_route_id": "120",
+      "source_ids": [
+        "cc_src_comunder_2026_tender",
+        "cc_src_comunder_2026_award"
+      ],
+      "source_locator": "PDF pages6",
+      "source_origin": "Ejido Durango",
+      "source_destination": "UABC Central",
+      "procurement_package": 1,
+      "procurement_planned_end_date": "2026-12-18",
+      "procurement_scope_status": "package1_awarded",
+      "contracted_provider_id": "cc_op_bajabus",
+      "source_effective_configuration": "February2026 specification; later website/September configurations retained separately",
+      "disposition": "related_program_public_route_number_with_source_specific_extent",
+      "notes": "Administrative award/specification facts, not an observed trip or current operating calendar. Exact endpoint wording differs across dated sources; route number alone does not override current geometry or clocks."
+    },
+    {
+      "id": "cc_comunder_procurement_122",
+      "canonical_route_id": "core_comunder_35",
+      "source_route_id": "122",
+      "source_ids": [
+        "cc_src_comunder_2026_tender",
+        "cc_src_comunder_2026_award"
+      ],
+      "source_locator": "PDF pages7,8",
+      "source_origin": "Bodega Aurrera Frontera",
+      "source_destination": "Hospital Materno Infantil (3 vueltas)",
+      "procurement_package": 1,
+      "procurement_planned_end_date": "2026-12-18",
+      "procurement_scope_status": "package1_awarded",
+      "contracted_provider_id": "cc_op_bajabus",
+      "source_effective_configuration": "February2026 specification; later website/September configurations retained separately",
+      "disposition": "related_program_public_route_number_with_source_specific_extent",
+      "notes": "Administrative award/specification facts, not an observed trip or current operating calendar. Exact endpoint wording differs across dated sources; route number alone does not override current geometry or clocks."
+    },
+    {
+      "id": "cc_comunder_procurement_123",
+      "canonical_route_id": "core_comunder_36",
+      "source_route_id": "123",
+      "source_ids": [
+        "cc_src_comunder_2026_tender",
+        "cc_src_comunder_2026_award"
+      ],
+      "source_locator": "PDF pages8",
+      "source_origin": "Parque Fraccionamiento Ángeles de Puebla",
+      "source_destination": "Centro Integrador del Bienestar (3 vueltas)",
+      "procurement_package": 1,
+      "procurement_planned_end_date": "2026-12-18",
+      "procurement_scope_status": "package1_awarded",
+      "contracted_provider_id": "cc_op_bajabus",
+      "source_effective_configuration": "February2026 specification; later website/September configurations retained separately",
+      "disposition": "related_program_public_route_number_with_source_specific_extent",
+      "notes": "Administrative award/specification facts, not an observed trip or current operating calendar. Exact endpoint wording differs across dated sources; route number alone does not override current geometry or clocks."
+    },
+    {
+      "id": "cc_comunder_procurement_201",
+      "canonical_route_id": "core_comunder_20",
+      "source_route_id": "201",
+      "source_ids": [
+        "cc_src_comunder_2026_tender",
+        "cc_src_comunder_2026_award"
+      ],
+      "source_locator": "PDF pages9,10",
+      "source_origin": "La Pantalla 5 y 10",
+      "source_destination": "UABC Valle de las Palmas",
+      "procurement_package": 1,
+      "procurement_planned_end_date": "2026-12-18",
+      "procurement_scope_status": "package1_awarded",
+      "contracted_provider_id": "cc_op_bajabus",
+      "source_effective_configuration": "February2026 specification; later website/September configurations retained separately",
+      "disposition": "related_program_public_route_number_with_source_specific_extent",
+      "notes": "Administrative award/specification facts, not an observed trip or current operating calendar. Exact endpoint wording differs across dated sources; route number alone does not override current geometry or clocks."
+    },
+    {
+      "id": "cc_comunder_procurement_202",
+      "canonical_route_id": "core_comunder_21",
+      "source_route_id": "202",
+      "source_ids": [
+        "cc_src_comunder_2026_tender",
+        "cc_src_comunder_2026_award"
+      ],
+      "source_locator": "PDF pages10",
+      "source_origin": "Macro Plaza",
+      "source_destination": "UABC Valle de las Palmas",
+      "procurement_package": 1,
+      "procurement_planned_end_date": "2026-12-18",
+      "procurement_scope_status": "package1_awarded",
+      "contracted_provider_id": "cc_op_bajabus",
+      "source_effective_configuration": "February2026 specification; later website/September configurations retained separately",
+      "disposition": "related_program_public_route_number_with_source_specific_extent",
+      "notes": "Administrative award/specification facts, not an observed trip or current operating calendar. Exact endpoint wording differs across dated sources; route number alone does not override current geometry or clocks."
+    },
+    {
+      "id": "cc_comunder_procurement_203",
+      "canonical_route_id": "core_comunder_22",
+      "source_route_id": "203",
+      "source_ids": [
+        "cc_src_comunder_2026_tender",
+        "cc_src_comunder_2026_award"
+      ],
+      "source_locator": "PDF pages10",
+      "source_origin": "La Pantalla 5 y 10",
+      "source_destination": "UABC Valle de las Palmas",
+      "procurement_package": 1,
+      "procurement_planned_end_date": "2026-12-18",
+      "procurement_scope_status": "package1_awarded",
+      "contracted_provider_id": "cc_op_bajabus",
+      "source_effective_configuration": "February2026 specification; later website/September configurations retained separately",
+      "disposition": "related_program_public_route_number_with_source_specific_extent",
+      "notes": "Administrative award/specification facts, not an observed trip or current operating calendar. Exact endpoint wording differs across dated sources; route number alone does not override current geometry or clocks."
+    },
+    {
+      "id": "cc_comunder_procurement_204",
+      "canonical_route_id": "core_comunder_23",
+      "source_route_id": "204",
+      "source_ids": [
+        "cc_src_comunder_2026_tender",
+        "cc_src_comunder_2026_award"
+      ],
+      "source_locator": "PDF pages10",
+      "source_origin": "DAX Calle 3ra",
+      "source_destination": "Universidad Tecnológica de Tijuana",
+      "procurement_package": 1,
+      "procurement_planned_end_date": "2026-12-18",
+      "procurement_scope_status": "package1_awarded",
+      "contracted_provider_id": "cc_op_bajabus",
+      "source_effective_configuration": "February2026 specification; later website/September configurations retained separately",
+      "disposition": "related_program_public_route_number_with_source_specific_extent",
+      "notes": "Administrative award/specification facts, not an observed trip or current operating calendar. Exact endpoint wording differs across dated sources; route number alone does not override current geometry or clocks."
+    },
+    {
+      "id": "cc_comunder_procurement_205",
+      "canonical_route_id": "core_comunder_37",
+      "source_route_id": "205",
+      "source_ids": [
+        "cc_src_comunder_2026_tender",
+        "cc_src_comunder_2026_award"
+      ],
+      "source_locator": "PDF pages10,11",
+      "source_origin": "La Pantalla 5 y 10",
+      "source_destination": "UABC Valle de las Palmas",
+      "procurement_package": 1,
+      "procurement_planned_end_date": "2026-12-18",
+      "procurement_scope_status": "package1_awarded",
+      "contracted_provider_id": "cc_op_bajabus",
+      "source_effective_configuration": "February2026 specification; later website/September configurations retained separately",
+      "disposition": "related_program_public_route_number_with_source_specific_extent",
+      "notes": "Administrative award/specification facts, not an observed trip or current operating calendar. Exact endpoint wording differs across dated sources; route number alone does not override current geometry or clocks."
+    },
+    {
+      "id": "cc_comunder_procurement_501",
+      "canonical_route_id": "core_comunder_28",
+      "source_route_id": "501",
+      "source_ids": [
+        "cc_src_comunder_2026_tender",
+        "cc_src_comunder_2026_award"
+      ],
+      "source_locator": "PDF pages12",
+      "source_origin": "Banorte Rosarito",
+      "source_destination": "UABC Otay",
+      "procurement_package": 1,
+      "procurement_planned_end_date": "2026-12-18",
+      "procurement_scope_status": "package1_awarded",
+      "contracted_provider_id": "cc_op_bajabus",
+      "source_effective_configuration": "February2026 specification; later website/September configurations retained separately",
+      "disposition": "related_program_public_route_number_with_source_specific_extent",
+      "notes": "Administrative award/specification facts, not an observed trip or current operating calendar. Exact endpoint wording differs across dated sources; route number alone does not override current geometry or clocks."
+    },
+    {
+      "id": "cc_comunder_procurement_301",
+      "canonical_route_id": "core_comunder_24",
+      "source_route_id": "301",
+      "source_ids": [
+        "cc_src_comunder_2026_tender",
+        "cc_src_comunder_2026_award"
+      ],
+      "source_locator": "PDF pages13",
+      "source_origin": "C4 Tecate",
+      "source_destination": "UABC Otay",
+      "procurement_package": 1,
+      "procurement_planned_end_date": "2026-12-18",
+      "procurement_scope_status": "package1_awarded",
+      "contracted_provider_id": "cc_op_bajabus",
+      "source_effective_configuration": "February2026 specification; later website/September configurations retained separately",
+      "disposition": "related_program_public_route_number_with_source_specific_extent",
+      "notes": "Administrative award/specification facts, not an observed trip or current operating calendar. Exact endpoint wording differs across dated sources; route number alone does not override current geometry or clocks."
+    },
+    {
+      "id": "cc_comunder_procurement_302",
+      "canonical_route_id": "core_comunder_29",
+      "source_route_id": "302",
+      "source_ids": [
+        "cc_src_comunder_2026_tender",
+        "cc_src_comunder_2026_award"
+      ],
+      "source_locator": "PDF pages14",
+      "source_origin": "Central de Autobuses Tecate",
+      "source_destination": "UABC Valle de las Palmas",
+      "procurement_package": 1,
+      "procurement_planned_end_date": "2026-12-18",
+      "procurement_scope_status": "package1_awarded",
+      "contracted_provider_id": "cc_op_bajabus",
+      "source_effective_configuration": "February2026 specification; later website/September configurations retained separately",
+      "disposition": "related_program_public_route_number_with_source_specific_extent",
+      "notes": "Administrative award/specification facts, not an observed trip or current operating calendar. Exact endpoint wording differs across dated sources; route number alone does not override current geometry or clocks."
+    },
+    {
+      "id": "cc_comunder_procurement_303",
+      "canonical_route_id": "core_comunder_38",
+      "source_route_id": "303",
+      "source_ids": [
+        "cc_src_comunder_2026_tender",
+        "cc_src_comunder_2026_award"
+      ],
+      "source_locator": "PDF pages14",
+      "source_origin": "C4 Tecate",
+      "source_destination": "UABC Otay (nocturna)",
+      "procurement_package": 1,
+      "procurement_planned_end_date": "2026-12-18",
+      "procurement_scope_status": "package1_awarded",
+      "contracted_provider_id": "cc_op_bajabus",
+      "source_effective_configuration": "February2026 specification; later website/September configurations retained separately",
+      "disposition": "related_program_public_route_number_with_source_specific_extent",
+      "notes": "Administrative award/specification facts, not an observed trip or current operating calendar. Exact endpoint wording differs across dated sources; route number alone does not override current geometry or clocks."
+    },
+    {
+      "id": "cc_comunder_procurement_304",
+      "canonical_route_id": "core_comunder_39",
+      "source_route_id": "304",
+      "source_ids": [
+        "cc_src_comunder_2026_tender",
+        "cc_src_comunder_2026_award"
+      ],
+      "source_locator": "PDF pages14",
+      "source_origin": "Central de Autobuses Tecate",
+      "source_destination": "UABC Otay; Otay–CUES shuttles; Tecate return",
+      "procurement_package": 1,
+      "procurement_planned_end_date": "2026-12-18",
+      "procurement_scope_status": "package1_awarded",
+      "contracted_provider_id": "cc_op_bajabus",
+      "source_effective_configuration": "February2026 specification; later website/September configurations retained separately",
+      "disposition": "related_program_public_route_number_with_source_specific_extent",
+      "notes": "Administrative award/specification facts, not an observed trip or current operating calendar. Exact endpoint wording differs across dated sources; route number alone does not override current geometry or clocks."
+    },
+    {
+      "id": "cc_comunder_procurement_305",
+      "canonical_route_id": "core_comunder_40",
+      "source_route_id": "305",
+      "source_ids": [
+        "cc_src_comunder_2026_tender",
+        "cc_src_comunder_2026_award"
+      ],
+      "source_locator": "PDF pages14",
+      "source_origin": "C4 Tecate",
+      "source_destination": "Otay (vespertina)",
+      "procurement_package": 1,
+      "procurement_planned_end_date": "2026-12-18",
+      "procurement_scope_status": "package1_awarded",
+      "contracted_provider_id": "cc_op_bajabus",
+      "source_effective_configuration": "February2026 specification; later website/September configurations retained separately",
+      "disposition": "related_program_public_route_number_with_source_specific_extent",
+      "notes": "Administrative award/specification facts, not an observed trip or current operating calendar. Exact endpoint wording differs across dated sources; route number alone does not override current geometry or clocks."
+    },
+    {
+      "id": "cc_comunder_procurement_701",
+      "canonical_route_id": "core_comunder_33",
+      "source_route_id": "701",
+      "source_ids": [
+        "cc_src_comunder_2026_tender",
+        "cc_src_comunder_2026_award"
+      ],
+      "source_locator": "PDF pages15",
+      "source_origin": "Puente Peatonal CBTA198",
+      "source_destination": "UABC El Sauzal (source El Zauzal)",
+      "procurement_package": 1,
+      "procurement_planned_end_date": "2026-12-18",
+      "procurement_scope_status": "package1_awarded",
+      "contracted_provider_id": "cc_op_bajabus",
+      "source_effective_configuration": "February2026 specification; later website/September configurations retained separately",
+      "disposition": "related_program_public_route_number_with_source_specific_extent",
+      "notes": "Administrative award/specification facts, not an observed trip or current operating calendar. Exact endpoint wording differs across dated sources; route number alone does not override current geometry or clocks."
+    },
+    {
+      "id": "cc_comunder_procurement_702",
+      "canonical_route_id": "core_comunder_41",
+      "source_route_id": "702",
+      "source_ids": [
+        "cc_src_comunder_2026_tender",
+        "cc_src_comunder_2026_award"
+      ],
+      "source_locator": "PDF pages15",
+      "source_origin": "Puente Peatonal CBTA198",
+      "source_destination": "UABC El Sauzal (vespertina)",
+      "procurement_package": 1,
+      "procurement_planned_end_date": "2026-12-18",
+      "procurement_scope_status": "package1_awarded",
+      "contracted_provider_id": "cc_op_bajabus",
+      "source_effective_configuration": "February2026 specification; later website/September configurations retained separately",
+      "disposition": "related_program_public_route_number_with_source_specific_extent",
+      "notes": "Administrative award/specification facts, not an observed trip or current operating calendar. Exact endpoint wording differs across dated sources; route number alone does not override current geometry or clocks."
+    },
+    {
+      "id": "cc_comunder_procurement_601",
+      "canonical_route_id": "core_comunder_27",
+      "source_route_id": "601",
+      "source_ids": [
+        "cc_src_comunder_2026_tender",
+        "cc_src_comunder_2026_award"
+      ],
+      "source_locator": "PDF pages17",
+      "source_origin": "UABC Central Mexicali / OXXO Los Arcos San Felipe",
+      "source_destination": "OXXO Los Arcos San Felipe / UABC Central Mexicali",
+      "procurement_package": 1,
+      "procurement_planned_end_date": "2026-12-18",
+      "procurement_scope_status": "package1_awarded",
+      "contracted_provider_id": "cc_op_bajabus",
+      "source_effective_configuration": "February2026 specification; later website/September configurations retained separately",
+      "disposition": "related_program_public_route_number_with_source_specific_extent",
+      "notes": "Administrative award/specification facts, not an observed trip or current operating calendar. Exact endpoint wording differs across dated sources; route number alone does not override current geometry or clocks."
+    },
+    {
+      "id": "cc_comunder_procurement_401",
+      "canonical_route_id": "core_comunder_25",
+      "source_route_id": "401",
+      "source_ids": [
+        "cc_src_comunder_2026_tender",
+        "cc_src_comunder_2026_award"
+      ],
+      "source_locator": "PDF pages17",
+      "source_origin": "Camalú",
+      "source_destination": "CBTA146",
+      "procurement_package": 1,
+      "procurement_planned_end_date": "2026-12-18",
+      "procurement_scope_status": "package1_awarded",
+      "contracted_provider_id": "cc_op_bajabus",
+      "source_effective_configuration": "February2026 specification; later website/September configurations retained separately",
+      "disposition": "reused_public_number_different_later_extent",
+      "notes": "Administrative award/specification facts, not an observed trip or current operating calendar. Exact endpoint wording differs across dated sources; route number alone does not override current geometry or clocks."
+    },
+    {
+      "id": "cc_comunder_procurement_402",
+      "canonical_route_id": "core_comunder_32",
+      "source_route_id": "402",
+      "source_ids": [
+        "cc_src_comunder_2026_tender",
+        "cc_src_comunder_2026_award"
+      ],
+      "source_locator": "PDF pages17",
+      "source_origin": "COBACH San Quintín",
+      "source_destination": "Ejido Nueva Odisea (nocturna)",
+      "procurement_package": 1,
+      "procurement_planned_end_date": "2026-12-18",
+      "procurement_scope_status": "package1_awarded",
+      "contracted_provider_id": "cc_op_bajabus",
+      "source_effective_configuration": "February2026 specification; later website/September configurations retained separately",
+      "disposition": "reused_public_number_different_later_extent",
+      "notes": "Administrative award/specification facts, not an observed trip or current operating calendar. Exact endpoint wording differs across dated sources; route number alone does not override current geometry or clocks."
+    },
+    {
+      "id": "cc_comunder_procurement_102",
+      "canonical_route_id": "core_comunder_2",
+      "source_route_id": "102",
+      "source_ids": [
+        "cc_src_comunder_2026_tender"
+      ],
+      "source_locator": "PDF pages19",
+      "source_origin": "Ejido Irapuato",
+      "source_destination": "COBACH Ciudad Morelos",
+      "procurement_package": 2,
+      "procurement_planned_end_date": "2026-12-18",
+      "procurement_scope_status": "package2_not_established_by_this_award",
+      "contracted_provider_id": null,
+      "source_effective_configuration": "February2026 specification; later website/September configurations retained separately",
+      "disposition": "related_program_public_route_number_with_source_specific_extent",
+      "notes": "Administrative award/specification facts, not an observed trip or current operating calendar. Exact endpoint wording differs across dated sources; route number alone does not override current geometry or clocks."
+    },
+    {
+      "id": "cc_comunder_procurement_103",
+      "canonical_route_id": "core_comunder_3",
+      "source_route_id": "103",
+      "source_ids": [
+        "cc_src_comunder_2026_tender"
+      ],
+      "source_locator": "PDF pages19",
+      "source_origin": "Ejido Paredones",
+      "source_destination": "UABC Artes",
+      "procurement_package": 2,
+      "procurement_planned_end_date": "2026-12-18",
+      "procurement_scope_status": "package2_not_established_by_this_award",
+      "contracted_provider_id": null,
+      "source_effective_configuration": "February2026 specification; later website/September configurations retained separately",
+      "disposition": "related_program_public_route_number_with_source_specific_extent",
+      "notes": "Administrative award/specification facts, not an observed trip or current operating calendar. Exact endpoint wording differs across dated sources; route number alone does not override current geometry or clocks."
+    },
+    {
+      "id": "cc_comunder_procurement_105",
+      "canonical_route_id": "core_comunder_5",
+      "source_route_id": "105",
+      "source_ids": [
+        "cc_src_comunder_2026_tender"
+      ],
+      "source_locator": "PDF pages19,20",
+      "source_origin": "Ejido Mezquital",
+      "source_destination": "COBACH Ciudad Morelos",
+      "procurement_package": 2,
+      "procurement_planned_end_date": "2026-12-18",
+      "procurement_scope_status": "package2_not_established_by_this_award",
+      "contracted_provider_id": null,
+      "source_effective_configuration": "February2026 specification; later website/September configurations retained separately",
+      "disposition": "related_program_public_route_number_with_source_specific_extent",
+      "notes": "Administrative award/specification facts, not an observed trip or current operating calendar. Exact endpoint wording differs across dated sources; route number alone does not override current geometry or clocks."
+    },
+    {
+      "id": "cc_comunder_procurement_106",
+      "canonical_route_id": "core_comunder_6",
+      "source_route_id": "106",
+      "source_ids": [
+        "cc_src_comunder_2026_tender"
+      ],
+      "source_locator": "PDF pages20",
+      "source_origin": "Km43",
+      "source_destination": "COBACH Nuevo León",
+      "procurement_package": 2,
+      "procurement_planned_end_date": "2026-12-18",
+      "procurement_scope_status": "package2_not_established_by_this_award",
+      "contracted_provider_id": null,
+      "source_effective_configuration": "February2026 specification; later website/September configurations retained separately",
+      "disposition": "related_program_public_route_number_with_source_specific_extent",
+      "notes": "Administrative award/specification facts, not an observed trip or current operating calendar. Exact endpoint wording differs across dated sources; route number alone does not override current geometry or clocks."
+    },
+    {
+      "id": "cc_comunder_procurement_107",
+      "canonical_route_id": "core_comunder_7",
+      "source_route_id": "107",
+      "source_ids": [
+        "cc_src_comunder_2026_tender"
+      ],
+      "source_locator": "PDF pages20",
+      "source_origin": "Ejido Colima",
+      "source_destination": "COBACH Nuevo León",
+      "procurement_package": 2,
+      "procurement_planned_end_date": "2026-12-18",
+      "procurement_scope_status": "package2_not_established_by_this_award",
+      "contracted_provider_id": null,
+      "source_effective_configuration": "February2026 specification; later website/September configurations retained separately",
+      "disposition": "related_program_public_route_number_with_source_specific_extent",
+      "notes": "Administrative award/specification facts, not an observed trip or current operating calendar. Exact endpoint wording differs across dated sources; route number alone does not override current geometry or clocks."
+    },
+    {
+      "id": "cc_comunder_procurement_108",
+      "canonical_route_id": "core_comunder_8",
+      "source_route_id": "108",
+      "source_ids": [
+        "cc_src_comunder_2026_tender"
+      ],
+      "source_locator": "PDF pages20",
+      "source_origin": "Ejido Quintana Roo",
+      "source_destination": "COBACH Nuevo León",
+      "procurement_package": 2,
+      "procurement_planned_end_date": "2026-12-18",
+      "procurement_scope_status": "package2_not_established_by_this_award",
+      "contracted_provider_id": null,
+      "source_effective_configuration": "February2026 specification; later website/September configurations retained separately",
+      "disposition": "related_program_public_route_number_with_source_specific_extent",
+      "notes": "Administrative award/specification facts, not an observed trip or current operating calendar. Exact endpoint wording differs across dated sources; route number alone does not override current geometry or clocks."
+    },
+    {
+      "id": "cc_comunder_procurement_110",
+      "canonical_route_id": "core_comunder_10",
+      "source_route_id": "110",
+      "source_ids": [
+        "cc_src_comunder_2026_tender"
+      ],
+      "source_locator": "PDF pages20,21",
+      "source_origin": "Km43",
+      "source_destination": "UABC Ciencias Administrativas",
+      "procurement_package": 2,
+      "procurement_planned_end_date": "2026-12-18",
+      "procurement_scope_status": "package2_not_established_by_this_award",
+      "contracted_provider_id": null,
+      "source_effective_configuration": "February2026 specification; later website/September configurations retained separately",
+      "disposition": "related_program_public_route_number_with_source_specific_extent",
+      "notes": "Administrative award/specification facts, not an observed trip or current operating calendar. Exact endpoint wording differs across dated sources; route number alone does not override current geometry or clocks."
+    },
+    {
+      "id": "cc_comunder_procurement_112",
+      "canonical_route_id": "core_comunder_12",
+      "source_route_id": "112",
+      "source_ids": [
+        "cc_src_comunder_2026_tender"
+      ],
+      "source_locator": "PDF pages21",
+      "source_origin": "Ejido Cucapah Mayor",
+      "source_destination": "COBACH Nuevo León",
+      "procurement_package": 2,
+      "procurement_planned_end_date": "2026-12-18",
+      "procurement_scope_status": "package2_not_established_by_this_award",
+      "contracted_provider_id": null,
+      "source_effective_configuration": "February2026 specification; later website/September configurations retained separately",
+      "disposition": "related_program_public_route_number_with_source_specific_extent",
+      "notes": "Administrative award/specification facts, not an observed trip or current operating calendar. Exact endpoint wording differs across dated sources; route number alone does not override current geometry or clocks."
+    },
+    {
+      "id": "cc_comunder_procurement_113",
+      "canonical_route_id": "core_comunder_13",
+      "source_route_id": "113",
+      "source_ids": [
+        "cc_src_comunder_2026_tender"
+      ],
+      "source_locator": "PDF pages21",
+      "source_origin": "Sansón Flores",
+      "source_destination": "Ejido Nayarit (COBACH)",
+      "procurement_package": 2,
+      "procurement_planned_end_date": "2026-12-18",
+      "procurement_scope_status": "package2_not_established_by_this_award",
+      "contracted_provider_id": null,
+      "source_effective_configuration": "February2026 specification; later website/September configurations retained separately",
+      "disposition": "related_program_public_route_number_with_source_specific_extent",
+      "notes": "Administrative award/specification facts, not an observed trip or current operating calendar. Exact endpoint wording differs across dated sources; route number alone does not override current geometry or clocks."
+    },
+    {
+      "id": "cc_comunder_procurement_114",
+      "canonical_route_id": "core_comunder_14",
+      "source_route_id": "114",
+      "source_ids": [
+        "cc_src_comunder_2026_tender"
+      ],
+      "source_locator": "PDF pages21,22",
+      "source_origin": "Ejido Puebla",
+      "source_destination": "COBACH Nuevo León / ICA / Normal Rafael Ramírez / Academia Comercial Morelos",
+      "procurement_package": 2,
+      "procurement_planned_end_date": "2026-12-18",
+      "procurement_scope_status": "package2_not_established_by_this_award",
+      "contracted_provider_id": null,
+      "source_effective_configuration": "February2026 specification; later website/September configurations retained separately",
+      "disposition": "related_program_public_route_number_with_source_specific_extent",
+      "notes": "Administrative award/specification facts, not an observed trip or current operating calendar. Exact endpoint wording differs across dated sources; route number alone does not override current geometry or clocks."
+    },
+    {
+      "id": "cc_comunder_procurement_115",
+      "canonical_route_id": "core_comunder_15",
+      "source_route_id": "115",
+      "source_ids": [
+        "cc_src_comunder_2026_tender"
+      ],
+      "source_locator": "PDF pages22",
+      "source_origin": "Pedregal (Medio Bote)",
+      "source_destination": "COBACH Nuevo León / ICA / Normal Rafael Ramírez / Academia Comercial Morelos / Ciudad Morelos",
+      "procurement_package": 2,
+      "procurement_planned_end_date": "2026-12-18",
+      "procurement_scope_status": "package2_not_established_by_this_award",
+      "contracted_provider_id": null,
+      "source_effective_configuration": "February2026 specification; later website/September configurations retained separately",
+      "disposition": "related_program_public_route_number_with_source_specific_extent",
+      "notes": "Administrative award/specification facts, not an observed trip or current operating calendar. Exact endpoint wording differs across dated sources; route number alone does not override current geometry or clocks."
+    },
+    {
+      "id": "cc_comunder_procurement_117",
+      "canonical_route_id": "core_comunder_17",
+      "source_route_id": "117",
+      "source_ids": [
+        "cc_src_comunder_2026_tender"
+      ],
+      "source_locator": "PDF pages22,23",
+      "source_origin": "Ejido Durango",
+      "source_destination": "Km43 (COBACH Guadalupe Victoria / CECYTE)",
+      "procurement_package": 2,
+      "procurement_planned_end_date": "2026-12-18",
+      "procurement_scope_status": "package2_not_established_by_this_award",
+      "contracted_provider_id": null,
+      "source_effective_configuration": "February2026 specification; later website/September configurations retained separately",
+      "disposition": "related_program_public_route_number_with_source_specific_extent",
+      "notes": "Administrative award/specification facts, not an observed trip or current operating calendar. Exact endpoint wording differs across dated sources; route number alone does not override current geometry or clocks."
+    },
+    {
+      "id": "cc_comunder_procurement_118",
+      "canonical_route_id": "core_comunder_18",
+      "source_route_id": "118",
+      "source_ids": [
+        "cc_src_comunder_2026_tender"
+      ],
+      "source_locator": "PDF pages23",
+      "source_origin": "Ejido Chiapas1",
+      "source_destination": "Km43 (COBACH Guadalupe Victoria)",
+      "procurement_package": 2,
+      "procurement_planned_end_date": "2026-12-18",
+      "procurement_scope_status": "package2_not_established_by_this_award",
+      "contracted_provider_id": null,
+      "source_effective_configuration": "February2026 specification; later website/September configurations retained separately",
+      "disposition": "related_program_public_route_number_with_source_specific_extent",
+      "notes": "Administrative award/specification facts, not an observed trip or current operating calendar. Exact endpoint wording differs across dated sources; route number alone does not override current geometry or clocks."
+    }
+  ],
+  "field_evidence": [
+    {
+      "id": "cc_eligibility_core_comunder_1",
+      "entity_type": "routes",
+      "entity_id": "core_comunder_1",
+      "field_group": "eligibility and semester2026-2 registration windows",
+      "source_ids": [
+        "cc_src_comunder_july2026_registration"
+      ],
+      "evidence_type": "primary_published",
+      "locator": "July20 primary announcement paragraphs4–5",
+      "retrieved_at": "2026-11-02T20:36:55.069229-08:00",
+      "interpretation": "Past enrollment window and qualification, not open November registration or actual school service dates. Violeta-specific admission remains qualified."
+    },
+    {
+      "id": "cc_eligibility_core_comunder_2",
+      "entity_type": "routes",
+      "entity_id": "core_comunder_2",
+      "field_group": "eligibility and semester2026-2 registration windows",
+      "source_ids": [
+        "cc_src_comunder_july2026_registration"
+      ],
+      "evidence_type": "primary_published",
+      "locator": "July20 primary announcement paragraphs4–5",
+      "retrieved_at": "2026-11-02T20:36:55.069229-08:00",
+      "interpretation": "Past enrollment window and qualification, not open November registration or actual school service dates. Violeta-specific admission remains qualified."
+    },
+    {
+      "id": "cc_eligibility_core_comunder_3",
+      "entity_type": "routes",
+      "entity_id": "core_comunder_3",
+      "field_group": "eligibility and semester2026-2 registration windows",
+      "source_ids": [
+        "cc_src_comunder_july2026_registration"
+      ],
+      "evidence_type": "primary_published",
+      "locator": "July20 primary announcement paragraphs4–5",
+      "retrieved_at": "2026-11-02T20:36:55.069229-08:00",
+      "interpretation": "Past enrollment window and qualification, not open November registration or actual school service dates. Violeta-specific admission remains qualified."
+    },
+    {
+      "id": "cc_eligibility_core_comunder_5",
+      "entity_type": "routes",
+      "entity_id": "core_comunder_5",
+      "field_group": "eligibility and semester2026-2 registration windows",
+      "source_ids": [
+        "cc_src_comunder_july2026_registration"
+      ],
+      "evidence_type": "primary_published",
+      "locator": "July20 primary announcement paragraphs4–5",
+      "retrieved_at": "2026-11-02T20:36:55.069229-08:00",
+      "interpretation": "Past enrollment window and qualification, not open November registration or actual school service dates. Violeta-specific admission remains qualified."
+    },
+    {
+      "id": "cc_eligibility_core_comunder_4",
+      "entity_type": "routes",
+      "entity_id": "core_comunder_4",
+      "field_group": "eligibility and semester2026-2 registration windows",
+      "source_ids": [
+        "cc_src_comunder_july2026_registration"
+      ],
+      "evidence_type": "primary_published",
+      "locator": "July20 primary announcement paragraphs4–5",
+      "retrieved_at": "2026-11-02T20:36:55.069229-08:00",
+      "interpretation": "Past enrollment window and qualification, not open November registration or actual school service dates. Violeta-specific admission remains qualified."
+    },
+    {
+      "id": "cc_eligibility_core_comunder_6",
+      "entity_type": "routes",
+      "entity_id": "core_comunder_6",
+      "field_group": "eligibility and semester2026-2 registration windows",
+      "source_ids": [
+        "cc_src_comunder_july2026_registration"
+      ],
+      "evidence_type": "primary_published",
+      "locator": "July20 primary announcement paragraphs4–5",
+      "retrieved_at": "2026-11-02T20:36:55.069229-08:00",
+      "interpretation": "Past enrollment window and qualification, not open November registration or actual school service dates. Violeta-specific admission remains qualified."
+    },
+    {
+      "id": "cc_eligibility_core_comunder_7",
+      "entity_type": "routes",
+      "entity_id": "core_comunder_7",
+      "field_group": "eligibility and semester2026-2 registration windows",
+      "source_ids": [
+        "cc_src_comunder_july2026_registration"
+      ],
+      "evidence_type": "primary_published",
+      "locator": "July20 primary announcement paragraphs4–5",
+      "retrieved_at": "2026-11-02T20:36:55.069229-08:00",
+      "interpretation": "Past enrollment window and qualification, not open November registration or actual school service dates. Violeta-specific admission remains qualified."
+    },
+    {
+      "id": "cc_eligibility_core_comunder_8",
+      "entity_type": "routes",
+      "entity_id": "core_comunder_8",
+      "field_group": "eligibility and semester2026-2 registration windows",
+      "source_ids": [
+        "cc_src_comunder_july2026_registration"
+      ],
+      "evidence_type": "primary_published",
+      "locator": "July20 primary announcement paragraphs4–5",
+      "retrieved_at": "2026-11-02T20:36:55.069229-08:00",
+      "interpretation": "Past enrollment window and qualification, not open November registration or actual school service dates. Violeta-specific admission remains qualified."
+    },
+    {
+      "id": "cc_eligibility_core_comunder_9",
+      "entity_type": "routes",
+      "entity_id": "core_comunder_9",
+      "field_group": "eligibility and semester2026-2 registration windows",
+      "source_ids": [
+        "cc_src_comunder_july2026_registration"
+      ],
+      "evidence_type": "primary_published",
+      "locator": "July20 primary announcement paragraphs4–5",
+      "retrieved_at": "2026-11-02T20:36:55.069229-08:00",
+      "interpretation": "Past enrollment window and qualification, not open November registration or actual school service dates. Violeta-specific admission remains qualified."
+    },
+    {
+      "id": "cc_eligibility_core_comunder_10",
+      "entity_type": "routes",
+      "entity_id": "core_comunder_10",
+      "field_group": "eligibility and semester2026-2 registration windows",
+      "source_ids": [
+        "cc_src_comunder_july2026_registration"
+      ],
+      "evidence_type": "primary_published",
+      "locator": "July20 primary announcement paragraphs4–5",
+      "retrieved_at": "2026-11-02T20:36:55.069229-08:00",
+      "interpretation": "Past enrollment window and qualification, not open November registration or actual school service dates. Violeta-specific admission remains qualified."
+    },
+    {
+      "id": "cc_eligibility_core_comunder_11",
+      "entity_type": "routes",
+      "entity_id": "core_comunder_11",
+      "field_group": "eligibility and semester2026-2 registration windows",
+      "source_ids": [
+        "cc_src_comunder_july2026_registration"
+      ],
+      "evidence_type": "primary_published",
+      "locator": "July20 primary announcement paragraphs4–5",
+      "retrieved_at": "2026-11-02T20:36:55.069229-08:00",
+      "interpretation": "Past enrollment window and qualification, not open November registration or actual school service dates. Violeta-specific admission remains qualified."
+    },
+    {
+      "id": "cc_eligibility_core_comunder_12",
+      "entity_type": "routes",
+      "entity_id": "core_comunder_12",
+      "field_group": "eligibility and semester2026-2 registration windows",
+      "source_ids": [
+        "cc_src_comunder_july2026_registration"
+      ],
+      "evidence_type": "primary_published",
+      "locator": "July20 primary announcement paragraphs4–5",
+      "retrieved_at": "2026-11-02T20:36:55.069229-08:00",
+      "interpretation": "Past enrollment window and qualification, not open November registration or actual school service dates. Violeta-specific admission remains qualified."
+    },
+    {
+      "id": "cc_eligibility_core_comunder_13",
+      "entity_type": "routes",
+      "entity_id": "core_comunder_13",
+      "field_group": "eligibility and semester2026-2 registration windows",
+      "source_ids": [
+        "cc_src_comunder_july2026_registration"
+      ],
+      "evidence_type": "primary_published",
+      "locator": "July20 primary announcement paragraphs4–5",
+      "retrieved_at": "2026-11-02T20:36:55.069229-08:00",
+      "interpretation": "Past enrollment window and qualification, not open November registration or actual school service dates. Violeta-specific admission remains qualified."
+    },
+    {
+      "id": "cc_eligibility_core_comunder_14",
+      "entity_type": "routes",
+      "entity_id": "core_comunder_14",
+      "field_group": "eligibility and semester2026-2 registration windows",
+      "source_ids": [
+        "cc_src_comunder_july2026_registration"
+      ],
+      "evidence_type": "primary_published",
+      "locator": "July20 primary announcement paragraphs4–5",
+      "retrieved_at": "2026-11-02T20:36:55.069229-08:00",
+      "interpretation": "Past enrollment window and qualification, not open November registration or actual school service dates. Violeta-specific admission remains qualified."
+    },
+    {
+      "id": "cc_eligibility_core_comunder_15",
+      "entity_type": "routes",
+      "entity_id": "core_comunder_15",
+      "field_group": "eligibility and semester2026-2 registration windows",
+      "source_ids": [
+        "cc_src_comunder_july2026_registration"
+      ],
+      "evidence_type": "primary_published",
+      "locator": "July20 primary announcement paragraphs4–5",
+      "retrieved_at": "2026-11-02T20:36:55.069229-08:00",
+      "interpretation": "Past enrollment window and qualification, not open November registration or actual school service dates. Violeta-specific admission remains qualified."
+    },
+    {
+      "id": "cc_eligibility_core_comunder_16",
+      "entity_type": "routes",
+      "entity_id": "core_comunder_16",
+      "field_group": "eligibility and semester2026-2 registration windows",
+      "source_ids": [
+        "cc_src_comunder_july2026_registration"
+      ],
+      "evidence_type": "primary_published",
+      "locator": "July20 primary announcement paragraphs4–5",
+      "retrieved_at": "2026-11-02T20:36:55.069229-08:00",
+      "interpretation": "Past enrollment window and qualification, not open November registration or actual school service dates. Violeta-specific admission remains qualified."
+    },
+    {
+      "id": "cc_eligibility_core_comunder_17",
+      "entity_type": "routes",
+      "entity_id": "core_comunder_17",
+      "field_group": "eligibility and semester2026-2 registration windows",
+      "source_ids": [
+        "cc_src_comunder_july2026_registration"
+      ],
+      "evidence_type": "primary_published",
+      "locator": "July20 primary announcement paragraphs4–5",
+      "retrieved_at": "2026-11-02T20:36:55.069229-08:00",
+      "interpretation": "Past enrollment window and qualification, not open November registration or actual school service dates. Violeta-specific admission remains qualified."
+    },
+    {
+      "id": "cc_eligibility_core_comunder_18",
+      "entity_type": "routes",
+      "entity_id": "core_comunder_18",
+      "field_group": "eligibility and semester2026-2 registration windows",
+      "source_ids": [
+        "cc_src_comunder_july2026_registration"
+      ],
+      "evidence_type": "primary_published",
+      "locator": "July20 primary announcement paragraphs4–5",
+      "retrieved_at": "2026-11-02T20:36:55.069229-08:00",
+      "interpretation": "Past enrollment window and qualification, not open November registration or actual school service dates. Violeta-specific admission remains qualified."
+    },
+    {
+      "id": "cc_eligibility_core_comunder_19",
+      "entity_type": "routes",
+      "entity_id": "core_comunder_19",
+      "field_group": "eligibility and semester2026-2 registration windows",
+      "source_ids": [
+        "cc_src_comunder_july2026_registration"
+      ],
+      "evidence_type": "primary_published",
+      "locator": "July20 primary announcement paragraphs4–5",
+      "retrieved_at": "2026-11-02T20:36:55.069229-08:00",
+      "interpretation": "Past enrollment window and qualification, not open November registration or actual school service dates. Violeta-specific admission remains qualified."
+    },
+    {
+      "id": "cc_eligibility_core_comunder_30",
+      "entity_type": "routes",
+      "entity_id": "core_comunder_30",
+      "field_group": "eligibility and semester2026-2 registration windows",
+      "source_ids": [
+        "cc_src_comunder_july2026_registration"
+      ],
+      "evidence_type": "primary_published",
+      "locator": "July20 primary announcement paragraphs4–5",
+      "retrieved_at": "2026-11-02T20:36:55.069229-08:00",
+      "interpretation": "Past enrollment window and qualification, not open November registration or actual school service dates. Violeta-specific admission remains qualified."
+    },
+    {
+      "id": "cc_eligibility_core_comunder_31",
+      "entity_type": "routes",
+      "entity_id": "core_comunder_31",
+      "field_group": "eligibility and semester2026-2 registration windows",
+      "source_ids": [
+        "cc_src_comunder_july2026_registration"
+      ],
+      "evidence_type": "primary_published",
+      "locator": "July20 primary announcement paragraphs4–5",
+      "retrieved_at": "2026-11-02T20:36:55.069229-08:00",
+      "interpretation": "Past enrollment window and qualification, not open November registration or actual school service dates. Violeta-specific admission remains qualified."
+    },
+    {
+      "id": "cc_eligibility_core_comunder_46",
+      "entity_type": "routes",
+      "entity_id": "core_comunder_46",
+      "field_group": "eligibility and semester2026-2 registration windows",
+      "source_ids": [
+        "cc_src_comunder_july2026_registration"
+      ],
+      "evidence_type": "primary_published",
+      "locator": "July20 primary announcement paragraphs4–5",
+      "retrieved_at": "2026-11-02T20:36:55.069229-08:00",
+      "interpretation": "Past enrollment window and qualification, not open November registration or actual school service dates. Violeta-specific admission remains qualified."
+    },
+    {
+      "id": "cc_eligibility_core_comunder_20",
+      "entity_type": "routes",
+      "entity_id": "core_comunder_20",
+      "field_group": "eligibility and semester2026-2 registration windows",
+      "source_ids": [
+        "cc_src_comunder_july2026_registration"
+      ],
+      "evidence_type": "primary_published",
+      "locator": "July20 primary announcement paragraphs4–5",
+      "retrieved_at": "2026-11-02T20:36:55.069229-08:00",
+      "interpretation": "Past enrollment window and qualification, not open November registration or actual school service dates. Violeta-specific admission remains qualified."
+    },
+    {
+      "id": "cc_eligibility_core_comunder_21",
+      "entity_type": "routes",
+      "entity_id": "core_comunder_21",
+      "field_group": "eligibility and semester2026-2 registration windows",
+      "source_ids": [
+        "cc_src_comunder_july2026_registration"
+      ],
+      "evidence_type": "primary_published",
+      "locator": "July20 primary announcement paragraphs4–5",
+      "retrieved_at": "2026-11-02T20:36:55.069229-08:00",
+      "interpretation": "Past enrollment window and qualification, not open November registration or actual school service dates. Violeta-specific admission remains qualified."
+    },
+    {
+      "id": "cc_eligibility_core_comunder_22",
+      "entity_type": "routes",
+      "entity_id": "core_comunder_22",
+      "field_group": "eligibility and semester2026-2 registration windows",
+      "source_ids": [
+        "cc_src_comunder_july2026_registration"
+      ],
+      "evidence_type": "primary_published",
+      "locator": "July20 primary announcement paragraphs4–5",
+      "retrieved_at": "2026-11-02T20:36:55.069229-08:00",
+      "interpretation": "Past enrollment window and qualification, not open November registration or actual school service dates. Violeta-specific admission remains qualified."
+    },
+    {
+      "id": "cc_eligibility_core_comunder_23",
+      "entity_type": "routes",
+      "entity_id": "core_comunder_23",
+      "field_group": "eligibility and semester2026-2 registration windows",
+      "source_ids": [
+        "cc_src_comunder_july2026_registration"
+      ],
+      "evidence_type": "primary_published",
+      "locator": "July20 primary announcement paragraphs4–5",
+      "retrieved_at": "2026-11-02T20:36:55.069229-08:00",
+      "interpretation": "Past enrollment window and qualification, not open November registration or actual school service dates. Violeta-specific admission remains qualified."
+    },
+    {
+      "id": "cc_eligibility_core_comunder_37",
+      "entity_type": "routes",
+      "entity_id": "core_comunder_37",
+      "field_group": "eligibility and semester2026-2 registration windows",
+      "source_ids": [
+        "cc_src_comunder_july2026_registration"
+      ],
+      "evidence_type": "primary_published",
+      "locator": "July20 primary announcement paragraphs4–5",
+      "retrieved_at": "2026-11-02T20:36:55.069229-08:00",
+      "interpretation": "Past enrollment window and qualification, not open November registration or actual school service dates. Violeta-specific admission remains qualified."
+    },
+    {
+      "id": "cc_eligibility_core_comunder_24",
+      "entity_type": "routes",
+      "entity_id": "core_comunder_24",
+      "field_group": "eligibility and semester2026-2 registration windows",
+      "source_ids": [
+        "cc_src_comunder_july2026_registration"
+      ],
+      "evidence_type": "primary_published",
+      "locator": "July20 primary announcement paragraphs4–5",
+      "retrieved_at": "2026-11-02T20:36:55.069229-08:00",
+      "interpretation": "Past enrollment window and qualification, not open November registration or actual school service dates. Violeta-specific admission remains qualified."
+    },
+    {
+      "id": "cc_eligibility_core_comunder_25",
+      "entity_type": "routes",
+      "entity_id": "core_comunder_25",
+      "field_group": "eligibility and semester2026-2 registration windows",
+      "source_ids": [
+        "cc_src_comunder_july2026_registration"
+      ],
+      "evidence_type": "primary_published",
+      "locator": "July20 primary announcement paragraphs4–5",
+      "retrieved_at": "2026-11-02T20:36:55.069229-08:00",
+      "interpretation": "Past enrollment window and qualification, not open November registration or actual school service dates. Violeta-specific admission remains qualified."
+    },
+    {
+      "id": "cc_eligibility_core_comunder_27",
+      "entity_type": "routes",
+      "entity_id": "core_comunder_27",
+      "field_group": "eligibility and semester2026-2 registration windows",
+      "source_ids": [
+        "cc_src_comunder_july2026_registration"
+      ],
+      "evidence_type": "primary_published",
+      "locator": "July20 primary announcement paragraphs4–5",
+      "retrieved_at": "2026-11-02T20:36:55.069229-08:00",
+      "interpretation": "Past enrollment window and qualification, not open November registration or actual school service dates. Violeta-specific admission remains qualified."
+    },
+    {
+      "id": "cc_eligibility_core_comunder_29",
+      "entity_type": "routes",
+      "entity_id": "core_comunder_29",
+      "field_group": "eligibility and semester2026-2 registration windows",
+      "source_ids": [
+        "cc_src_comunder_july2026_registration"
+      ],
+      "evidence_type": "primary_published",
+      "locator": "July20 primary announcement paragraphs4–5",
+      "retrieved_at": "2026-11-02T20:36:55.069229-08:00",
+      "interpretation": "Past enrollment window and qualification, not open November registration or actual school service dates. Violeta-specific admission remains qualified."
+    },
+    {
+      "id": "cc_eligibility_core_comunder_38",
+      "entity_type": "routes",
+      "entity_id": "core_comunder_38",
+      "field_group": "eligibility and semester2026-2 registration windows",
+      "source_ids": [
+        "cc_src_comunder_july2026_registration"
+      ],
+      "evidence_type": "primary_published",
+      "locator": "July20 primary announcement paragraphs4–5",
+      "retrieved_at": "2026-11-02T20:36:55.069229-08:00",
+      "interpretation": "Past enrollment window and qualification, not open November registration or actual school service dates. Violeta-specific admission remains qualified."
+    },
+    {
+      "id": "cc_eligibility_core_comunder_39",
+      "entity_type": "routes",
+      "entity_id": "core_comunder_39",
+      "field_group": "eligibility and semester2026-2 registration windows",
+      "source_ids": [
+        "cc_src_comunder_july2026_registration"
+      ],
+      "evidence_type": "primary_published",
+      "locator": "July20 primary announcement paragraphs4–5",
+      "retrieved_at": "2026-11-02T20:36:55.069229-08:00",
+      "interpretation": "Past enrollment window and qualification, not open November registration or actual school service dates. Violeta-specific admission remains qualified."
+    },
+    {
+      "id": "cc_eligibility_core_comunder_40",
+      "entity_type": "routes",
+      "entity_id": "core_comunder_40",
+      "field_group": "eligibility and semester2026-2 registration windows",
+      "source_ids": [
+        "cc_src_comunder_july2026_registration"
+      ],
+      "evidence_type": "primary_published",
+      "locator": "July20 primary announcement paragraphs4–5",
+      "retrieved_at": "2026-11-02T20:36:55.069229-08:00",
+      "interpretation": "Past enrollment window and qualification, not open November registration or actual school service dates. Violeta-specific admission remains qualified."
+    },
+    {
+      "id": "cc_eligibility_core_comunder_28",
+      "entity_type": "routes",
+      "entity_id": "core_comunder_28",
+      "field_group": "eligibility and semester2026-2 registration windows",
+      "source_ids": [
+        "cc_src_comunder_july2026_registration"
+      ],
+      "evidence_type": "primary_published",
+      "locator": "July20 primary announcement paragraphs4–5",
+      "retrieved_at": "2026-11-02T20:36:55.069229-08:00",
+      "interpretation": "Past enrollment window and qualification, not open November registration or actual school service dates. Violeta-specific admission remains qualified."
+    },
+    {
+      "id": "cc_eligibility_core_comunder_32",
+      "entity_type": "routes",
+      "entity_id": "core_comunder_32",
+      "field_group": "eligibility and semester2026-2 registration windows",
+      "source_ids": [
+        "cc_src_comunder_july2026_registration"
+      ],
+      "evidence_type": "primary_published",
+      "locator": "July20 primary announcement paragraphs4–5",
+      "retrieved_at": "2026-11-02T20:36:55.069229-08:00",
+      "interpretation": "Past enrollment window and qualification, not open November registration or actual school service dates. Violeta-specific admission remains qualified."
+    },
+    {
+      "id": "cc_eligibility_core_comunder_42",
+      "entity_type": "routes",
+      "entity_id": "core_comunder_42",
+      "field_group": "eligibility and semester2026-2 registration windows",
+      "source_ids": [
+        "cc_src_comunder_july2026_registration"
+      ],
+      "evidence_type": "primary_published",
+      "locator": "July20 primary announcement paragraphs4–5",
+      "retrieved_at": "2026-11-02T20:36:55.069229-08:00",
+      "interpretation": "Past enrollment window and qualification, not open November registration or actual school service dates. Violeta-specific admission remains qualified."
+    },
+    {
+      "id": "cc_eligibility_core_comunder_43",
+      "entity_type": "routes",
+      "entity_id": "core_comunder_43",
+      "field_group": "eligibility and semester2026-2 registration windows",
+      "source_ids": [
+        "cc_src_comunder_july2026_registration"
+      ],
+      "evidence_type": "primary_published",
+      "locator": "July20 primary announcement paragraphs4–5",
+      "retrieved_at": "2026-11-02T20:36:55.069229-08:00",
+      "interpretation": "Past enrollment window and qualification, not open November registration or actual school service dates. Violeta-specific admission remains qualified."
+    },
+    {
+      "id": "cc_eligibility_core_comunder_33",
+      "entity_type": "routes",
+      "entity_id": "core_comunder_33",
+      "field_group": "eligibility and semester2026-2 registration windows",
+      "source_ids": [
+        "cc_src_comunder_july2026_registration"
+      ],
+      "evidence_type": "primary_published",
+      "locator": "July20 primary announcement paragraphs4–5",
+      "retrieved_at": "2026-11-02T20:36:55.069229-08:00",
+      "interpretation": "Past enrollment window and qualification, not open November registration or actual school service dates. Violeta-specific admission remains qualified."
+    },
+    {
+      "id": "cc_eligibility_core_comunder_41",
+      "entity_type": "routes",
+      "entity_id": "core_comunder_41",
+      "field_group": "eligibility and semester2026-2 registration windows",
+      "source_ids": [
+        "cc_src_comunder_july2026_registration"
+      ],
+      "evidence_type": "primary_published",
+      "locator": "July20 primary announcement paragraphs4–5",
+      "retrieved_at": "2026-11-02T20:36:55.069229-08:00",
+      "interpretation": "Past enrollment window and qualification, not open November registration or actual school service dates. Violeta-specific admission remains qualified."
+    },
+    {
+      "id": "cc_eligibility_core_comunder_35",
+      "entity_type": "routes",
+      "entity_id": "core_comunder_35",
+      "field_group": "eligibility and semester2026-2 registration windows",
+      "source_ids": [
+        "cc_src_comunder_july2026_registration"
+      ],
+      "evidence_type": "primary_published",
+      "locator": "July20 primary announcement paragraphs4–5",
+      "retrieved_at": "2026-11-02T20:36:55.069229-08:00",
+      "interpretation": "Past enrollment window and qualification, not open November registration or actual school service dates. Violeta-specific admission remains qualified."
+    },
+    {
+      "id": "cc_eligibility_core_comunder_36",
+      "entity_type": "routes",
+      "entity_id": "core_comunder_36",
+      "field_group": "eligibility and semester2026-2 registration windows",
+      "source_ids": [
+        "cc_src_comunder_july2026_registration"
+      ],
+      "evidence_type": "primary_published",
+      "locator": "July20 primary announcement paragraphs4–5",
+      "retrieved_at": "2026-11-02T20:36:55.069229-08:00",
+      "interpretation": "Past enrollment window and qualification, not open November registration or actual school service dates. Violeta-specific admission remains qualified."
+    },
+    {
+      "id": "cc_eligibility_core_comunder_44",
+      "entity_type": "routes",
+      "entity_id": "core_comunder_44",
+      "field_group": "eligibility and semester2026-2 registration windows",
+      "source_ids": [
+        "cc_src_comunder_july2026_registration"
+      ],
+      "evidence_type": "primary_published",
+      "locator": "July20 primary announcement paragraphs4–5",
+      "retrieved_at": "2026-11-02T20:36:55.069229-08:00",
+      "interpretation": "Past enrollment window and qualification, not open November registration or actual school service dates. Violeta-specific admission remains qualified."
+    },
+    {
+      "id": "cc_eligibility_core_comunder_45",
+      "entity_type": "routes",
+      "entity_id": "core_comunder_45",
+      "field_group": "eligibility and semester2026-2 registration windows",
+      "source_ids": [
+        "cc_src_comunder_july2026_registration"
+      ],
+      "evidence_type": "primary_published",
+      "locator": "July20 primary announcement paragraphs4–5",
+      "retrieved_at": "2026-11-02T20:36:55.069229-08:00",
+      "interpretation": "Past enrollment window and qualification, not open November registration or actual school service dates. Violeta-specific admission remains qualified."
+    }
+  ],
+  "inventory_leads": [
+    {
+      "id": "cc_lead_comunder_inclusive_mexicali",
+      "name": "COMUNDER ruta incluyente — Mexicali",
+      "municipality": "Mexicali",
+      "mode": "eligibility_bus",
+      "status": "reported_operating_identity_and_extent_unresolved",
+      "source_ids": [
+        "cc_src_comunder_july2026_registration"
+      ],
+      "description": "PrimaryJuly2026 announcement says one inclusive route operates. Public route ID/endpoints/vehicle/boarding accessibility and overlap with current44 records not resolved; not counted as an extra active family or assigned guessed geometry."
+    }
+  ],
+  "gaps": [
+    {
+      "id": "cc_gap_comunder_inclusive_identity",
+      "category": "missing_eligibility_service_identity",
+      "severity": "high",
+      "status": "unresolved",
+      "source_ids": [
+        "cc_src_comunder_july2026_registration"
+      ],
+      "description": "Match the announced Mexicali inclusive service to its actual route ID, stops, admission and current calendar; no claim that generic school buses are wheelchair accessible."
+    },
+    {
+      "id": "cc_gap_comunder_award_scope",
+      "category": "contractor_and_calendar_scope",
+      "severity": "medium",
+      "status": "partially_resolved",
+      "source_ids": [
+        "cc_src_comunder_2026_tender",
+        "cc_src_comunder_2026_award",
+        "cc_src_comunder_2026_clarifications",
+        "cc_src_comunder_tender_detail"
+      ],
+      "description": "March23 award establishes Bajabus for package1 only. It does not establish package2 provider, exact current vehicle operation, school holidays, September SanQuintín revisions, or daily service throughDecember18. Daily procurement pricing is not a passenger fare."
+    }
+  ],
+  "coverage": [],
+  "updates": {
+    "routes": [
+      {
+        "id": "core_comunder_1",
+        "eligibility": "Selected high-school/university students; semester2026-2 announcement requires age14–29, enrollment, registration and approval. Electronic credential required. Published enrollment windows (universityJuly20–25; high-schoolAugust3–12) have passed; current late admission/waitlist is unknown.",
+        "eligibility_registration_url": "https://transportecomunderbc.com.mx/",
+        "eligibility_source_ids": [
+          "cc_src_comunder_july2026_registration",
+          "core_comunder_rules"
+        ],
+        "source_ids": [
+          "core_comunder_json",
+          "core_comunder_rules",
+          "cc_src_comunder_july2026_registration"
+        ],
+        "notes": "Operator-authored route shape and timed boarding points. Retrieval does not establish that a vehicle ran. Exact school-term dates and holidays remain unresolved. Semester2026-2 eligibility/enrollment source retained separately from route timetables; a closed registration window is not a service suspension."
+      },
+      {
+        "id": "core_comunder_2",
+        "eligibility": "Selected high-school/university students; semester2026-2 announcement requires age14–29, enrollment, registration and approval. Electronic credential required. Published enrollment windows (universityJuly20–25; high-schoolAugust3–12) have passed; current late admission/waitlist is unknown.",
+        "eligibility_registration_url": "https://transportecomunderbc.com.mx/",
+        "eligibility_source_ids": [
+          "cc_src_comunder_july2026_registration",
+          "core_comunder_rules"
+        ],
+        "source_ids": [
+          "core_comunder_json",
+          "core_comunder_rules",
+          "cc_src_comunder_july2026_registration",
+          "cc_src_comunder_2026_tender"
+        ],
+        "notes": "Operator-authored route shape and timed boarding points. Retrieval does not establish that a vehicle ran. Exact school-term dates and holidays remain unresolved. Semester2026-2 eligibility/enrollment source retained separately from route timetables; a closed registration window is not a service suspension. Procurement reference cc_comunder_procurement_102 retains its February itinerary, award scope and planned end; these are not substituted for an operational calendar.",
+        "procurement_reference_ids": [
+          "cc_comunder_procurement_102"
+        ],
+        "contracted_provider_reference": "Package2 is not awarded by the inspected March23 package1 act; contractor unknown from this evidence"
+      },
+      {
+        "id": "core_comunder_3",
+        "eligibility": "Selected high-school/university students; semester2026-2 announcement requires age14–29, enrollment, registration and approval. Electronic credential required. Published enrollment windows (universityJuly20–25; high-schoolAugust3–12) have passed; current late admission/waitlist is unknown.",
+        "eligibility_registration_url": "https://transportecomunderbc.com.mx/",
+        "eligibility_source_ids": [
+          "cc_src_comunder_july2026_registration",
+          "core_comunder_rules"
+        ],
+        "source_ids": [
+          "core_comunder_json",
+          "core_comunder_rules",
+          "cc_src_comunder_july2026_registration",
+          "cc_src_comunder_2026_tender"
+        ],
+        "notes": "Operator-authored route shape and timed boarding points. Retrieval does not establish that a vehicle ran. Exact school-term dates and holidays remain unresolved. Semester2026-2 eligibility/enrollment source retained separately from route timetables; a closed registration window is not a service suspension. Procurement reference cc_comunder_procurement_103 retains its February itinerary, award scope and planned end; these are not substituted for an operational calendar.",
+        "procurement_reference_ids": [
+          "cc_comunder_procurement_103"
+        ],
+        "contracted_provider_reference": "Package2 is not awarded by the inspected March23 package1 act; contractor unknown from this evidence"
+      },
+      {
+        "id": "core_comunder_5",
+        "eligibility": "Selected high-school/university students; semester2026-2 announcement requires age14–29, enrollment, registration and approval. Electronic credential required. Published enrollment windows (universityJuly20–25; high-schoolAugust3–12) have passed; current late admission/waitlist is unknown.",
+        "eligibility_registration_url": "https://transportecomunderbc.com.mx/",
+        "eligibility_source_ids": [
+          "cc_src_comunder_july2026_registration",
+          "core_comunder_rules"
+        ],
+        "source_ids": [
+          "core_comunder_json",
+          "core_comunder_rules",
+          "cc_src_comunder_july2026_registration",
+          "cc_src_comunder_2026_tender"
+        ],
+        "notes": "Operator-authored route shape and timed boarding points. Retrieval does not establish that a vehicle ran. Exact school-term dates and holidays remain unresolved. Semester2026-2 eligibility/enrollment source retained separately from route timetables; a closed registration window is not a service suspension. Procurement reference cc_comunder_procurement_105 retains its February itinerary, award scope and planned end; these are not substituted for an operational calendar.",
+        "procurement_reference_ids": [
+          "cc_comunder_procurement_105"
+        ],
+        "contracted_provider_reference": "Package2 is not awarded by the inspected March23 package1 act; contractor unknown from this evidence"
+      },
+      {
+        "id": "core_comunder_4",
+        "eligibility": "Selected high-school/university students; semester2026-2 announcement requires age14–29, enrollment, registration and approval. Electronic credential required. Published enrollment windows (universityJuly20–25; high-schoolAugust3–12) have passed; current late admission/waitlist is unknown.",
+        "eligibility_registration_url": "https://transportecomunderbc.com.mx/",
+        "eligibility_source_ids": [
+          "cc_src_comunder_july2026_registration",
+          "core_comunder_rules"
+        ],
+        "source_ids": [
+          "core_comunder_json",
+          "core_comunder_rules",
+          "cc_src_comunder_july2026_registration"
+        ],
+        "notes": "Operator-authored route shape and timed boarding points. Retrieval does not establish that a vehicle ran. Exact school-term dates and holidays remain unresolved. Semester2026-2 eligibility/enrollment source retained separately from route timetables; a closed registration window is not a service suspension."
+      },
+      {
+        "id": "core_comunder_6",
+        "eligibility": "Selected high-school/university students; semester2026-2 announcement requires age14–29, enrollment, registration and approval. Electronic credential required. Published enrollment windows (universityJuly20–25; high-schoolAugust3–12) have passed; current late admission/waitlist is unknown.",
+        "eligibility_registration_url": "https://transportecomunderbc.com.mx/",
+        "eligibility_source_ids": [
+          "cc_src_comunder_july2026_registration",
+          "core_comunder_rules"
+        ],
+        "source_ids": [
+          "core_comunder_json",
+          "core_comunder_rules",
+          "cc_src_comunder_july2026_registration",
+          "cc_src_comunder_2026_tender"
+        ],
+        "notes": "Operator-authored route shape and timed boarding points. Retrieval does not establish that a vehicle ran. Exact school-term dates and holidays remain unresolved. Semester2026-2 eligibility/enrollment source retained separately from route timetables; a closed registration window is not a service suspension. Procurement reference cc_comunder_procurement_106 retains its February itinerary, award scope and planned end; these are not substituted for an operational calendar.",
+        "procurement_reference_ids": [
+          "cc_comunder_procurement_106"
+        ],
+        "contracted_provider_reference": "Package2 is not awarded by the inspected March23 package1 act; contractor unknown from this evidence"
+      },
+      {
+        "id": "core_comunder_7",
+        "eligibility": "Selected high-school/university students; semester2026-2 announcement requires age14–29, enrollment, registration and approval. Electronic credential required. Published enrollment windows (universityJuly20–25; high-schoolAugust3–12) have passed; current late admission/waitlist is unknown.",
+        "eligibility_registration_url": "https://transportecomunderbc.com.mx/",
+        "eligibility_source_ids": [
+          "cc_src_comunder_july2026_registration",
+          "core_comunder_rules"
+        ],
+        "source_ids": [
+          "core_comunder_json",
+          "core_comunder_rules",
+          "cc_src_comunder_july2026_registration",
+          "cc_src_comunder_2026_tender"
+        ],
+        "notes": "Operator-authored route shape and timed boarding points. Retrieval does not establish that a vehicle ran. Exact school-term dates and holidays remain unresolved. Semester2026-2 eligibility/enrollment source retained separately from route timetables; a closed registration window is not a service suspension. Procurement reference cc_comunder_procurement_107 retains its February itinerary, award scope and planned end; these are not substituted for an operational calendar.",
+        "procurement_reference_ids": [
+          "cc_comunder_procurement_107"
+        ],
+        "contracted_provider_reference": "Package2 is not awarded by the inspected March23 package1 act; contractor unknown from this evidence"
+      },
+      {
+        "id": "core_comunder_8",
+        "eligibility": "Selected high-school/university students; semester2026-2 announcement requires age14–29, enrollment, registration and approval. Electronic credential required. Published enrollment windows (universityJuly20–25; high-schoolAugust3–12) have passed; current late admission/waitlist is unknown.",
+        "eligibility_registration_url": "https://transportecomunderbc.com.mx/",
+        "eligibility_source_ids": [
+          "cc_src_comunder_july2026_registration",
+          "core_comunder_rules"
+        ],
+        "source_ids": [
+          "core_comunder_json",
+          "core_comunder_rules",
+          "cc_src_comunder_july2026_registration",
+          "cc_src_comunder_2026_tender"
+        ],
+        "notes": "Operator-authored route shape and timed boarding points. Retrieval does not establish that a vehicle ran. Exact school-term dates and holidays remain unresolved. Semester2026-2 eligibility/enrollment source retained separately from route timetables; a closed registration window is not a service suspension. Procurement reference cc_comunder_procurement_108 retains its February itinerary, award scope and planned end; these are not substituted for an operational calendar.",
+        "procurement_reference_ids": [
+          "cc_comunder_procurement_108"
+        ],
+        "contracted_provider_reference": "Package2 is not awarded by the inspected March23 package1 act; contractor unknown from this evidence"
+      },
+      {
+        "id": "core_comunder_9",
+        "eligibility": "Selected high-school/university students; semester2026-2 announcement requires age14–29, enrollment, registration and approval. Electronic credential required. Published enrollment windows (universityJuly20–25; high-schoolAugust3–12) have passed; current late admission/waitlist is unknown.",
+        "eligibility_registration_url": "https://transportecomunderbc.com.mx/",
+        "eligibility_source_ids": [
+          "cc_src_comunder_july2026_registration",
+          "core_comunder_rules"
+        ],
+        "source_ids": [
+          "core_comunder_json",
+          "core_comunder_rules",
+          "cc_src_comunder_july2026_registration"
+        ],
+        "notes": "Operator-authored route shape and timed boarding points. Retrieval does not establish that a vehicle ran. Exact school-term dates and holidays remain unresolved. Semester2026-2 eligibility/enrollment source retained separately from route timetables; a closed registration window is not a service suspension."
+      },
+      {
+        "id": "core_comunder_10",
+        "eligibility": "Selected high-school/university students; semester2026-2 announcement requires age14–29, enrollment, registration and approval. Electronic credential required. Published enrollment windows (universityJuly20–25; high-schoolAugust3–12) have passed; current late admission/waitlist is unknown.",
+        "eligibility_registration_url": "https://transportecomunderbc.com.mx/",
+        "eligibility_source_ids": [
+          "cc_src_comunder_july2026_registration",
+          "core_comunder_rules"
+        ],
+        "source_ids": [
+          "core_comunder_json",
+          "core_comunder_rules",
+          "cc_src_comunder_july2026_registration",
+          "cc_src_comunder_2026_tender"
+        ],
+        "notes": "Operator-authored route shape and timed boarding points. Retrieval does not establish that a vehicle ran. Exact school-term dates and holidays remain unresolved. Semester2026-2 eligibility/enrollment source retained separately from route timetables; a closed registration window is not a service suspension. Procurement reference cc_comunder_procurement_110 retains its February itinerary, award scope and planned end; these are not substituted for an operational calendar.",
+        "procurement_reference_ids": [
+          "cc_comunder_procurement_110"
+        ],
+        "contracted_provider_reference": "Package2 is not awarded by the inspected March23 package1 act; contractor unknown from this evidence"
+      },
+      {
+        "id": "core_comunder_11",
+        "eligibility": "Selected high-school/university students; semester2026-2 announcement requires age14–29, enrollment, registration and approval. Electronic credential required. Published enrollment windows (universityJuly20–25; high-schoolAugust3–12) have passed; current late admission/waitlist is unknown.",
+        "eligibility_registration_url": "https://transportecomunderbc.com.mx/",
+        "eligibility_source_ids": [
+          "cc_src_comunder_july2026_registration",
+          "core_comunder_rules"
+        ],
+        "source_ids": [
+          "core_comunder_json",
+          "core_comunder_rules",
+          "cc_src_comunder_july2026_registration"
+        ],
+        "notes": "Operator-authored route shape and timed boarding points. Retrieval does not establish that a vehicle ran. Exact school-term dates and holidays remain unresolved. Semester2026-2 eligibility/enrollment source retained separately from route timetables; a closed registration window is not a service suspension."
+      },
+      {
+        "id": "core_comunder_12",
+        "eligibility": "Selected high-school/university students; semester2026-2 announcement requires age14–29, enrollment, registration and approval. Electronic credential required. Published enrollment windows (universityJuly20–25; high-schoolAugust3–12) have passed; current late admission/waitlist is unknown.",
+        "eligibility_registration_url": "https://transportecomunderbc.com.mx/",
+        "eligibility_source_ids": [
+          "cc_src_comunder_july2026_registration",
+          "core_comunder_rules"
+        ],
+        "source_ids": [
+          "core_comunder_json",
+          "core_comunder_rules",
+          "cc_src_comunder_july2026_registration",
+          "cc_src_comunder_2026_tender"
+        ],
+        "notes": "Operator-authored route shape and timed boarding points. Retrieval does not establish that a vehicle ran. Exact school-term dates and holidays remain unresolved. Semester2026-2 eligibility/enrollment source retained separately from route timetables; a closed registration window is not a service suspension. Procurement reference cc_comunder_procurement_112 retains its February itinerary, award scope and planned end; these are not substituted for an operational calendar.",
+        "procurement_reference_ids": [
+          "cc_comunder_procurement_112"
+        ],
+        "contracted_provider_reference": "Package2 is not awarded by the inspected March23 package1 act; contractor unknown from this evidence"
+      },
+      {
+        "id": "core_comunder_13",
+        "eligibility": "Selected high-school/university students; semester2026-2 announcement requires age14–29, enrollment, registration and approval. Electronic credential required. Published enrollment windows (universityJuly20–25; high-schoolAugust3–12) have passed; current late admission/waitlist is unknown.",
+        "eligibility_registration_url": "https://transportecomunderbc.com.mx/",
+        "eligibility_source_ids": [
+          "cc_src_comunder_july2026_registration",
+          "core_comunder_rules"
+        ],
+        "source_ids": [
+          "core_comunder_json",
+          "core_comunder_rules",
+          "cc_src_comunder_july2026_registration",
+          "cc_src_comunder_2026_tender"
+        ],
+        "notes": "Operator-authored route shape and timed boarding points. Retrieval does not establish that a vehicle ran. Exact school-term dates and holidays remain unresolved. Semester2026-2 eligibility/enrollment source retained separately from route timetables; a closed registration window is not a service suspension. Procurement reference cc_comunder_procurement_113 retains its February itinerary, award scope and planned end; these are not substituted for an operational calendar.",
+        "procurement_reference_ids": [
+          "cc_comunder_procurement_113"
+        ],
+        "contracted_provider_reference": "Package2 is not awarded by the inspected March23 package1 act; contractor unknown from this evidence"
+      },
+      {
+        "id": "core_comunder_14",
+        "eligibility": "Selected high-school/university students; semester2026-2 announcement requires age14–29, enrollment, registration and approval. Electronic credential required. Published enrollment windows (universityJuly20–25; high-schoolAugust3–12) have passed; current late admission/waitlist is unknown.",
+        "eligibility_registration_url": "https://transportecomunderbc.com.mx/",
+        "eligibility_source_ids": [
+          "cc_src_comunder_july2026_registration",
+          "core_comunder_rules"
+        ],
+        "source_ids": [
+          "core_comunder_json",
+          "core_comunder_rules",
+          "cc_src_comunder_july2026_registration",
+          "cc_src_comunder_2026_tender"
+        ],
+        "notes": "Operator-authored route shape and timed boarding points. Retrieval does not establish that a vehicle ran. Exact school-term dates and holidays remain unresolved. Semester2026-2 eligibility/enrollment source retained separately from route timetables; a closed registration window is not a service suspension. Procurement reference cc_comunder_procurement_114 retains its February itinerary, award scope and planned end; these are not substituted for an operational calendar.",
+        "procurement_reference_ids": [
+          "cc_comunder_procurement_114"
+        ],
+        "contracted_provider_reference": "Package2 is not awarded by the inspected March23 package1 act; contractor unknown from this evidence"
+      },
+      {
+        "id": "core_comunder_15",
+        "eligibility": "Selected high-school/university students; semester2026-2 announcement requires age14–29, enrollment, registration and approval. Electronic credential required. Published enrollment windows (universityJuly20–25; high-schoolAugust3–12) have passed; current late admission/waitlist is unknown.",
+        "eligibility_registration_url": "https://transportecomunderbc.com.mx/",
+        "eligibility_source_ids": [
+          "cc_src_comunder_july2026_registration",
+          "core_comunder_rules"
+        ],
+        "source_ids": [
+          "core_comunder_json",
+          "core_comunder_rules",
+          "cc_src_comunder_july2026_registration",
+          "cc_src_comunder_2026_tender"
+        ],
+        "notes": "Operator-authored route shape and timed boarding points. Retrieval does not establish that a vehicle ran. Exact school-term dates and holidays remain unresolved. Semester2026-2 eligibility/enrollment source retained separately from route timetables; a closed registration window is not a service suspension. Procurement reference cc_comunder_procurement_115 retains its February itinerary, award scope and planned end; these are not substituted for an operational calendar.",
+        "procurement_reference_ids": [
+          "cc_comunder_procurement_115"
+        ],
+        "contracted_provider_reference": "Package2 is not awarded by the inspected March23 package1 act; contractor unknown from this evidence"
+      },
+      {
+        "id": "core_comunder_16",
+        "eligibility": "Selected high-school/university students; semester2026-2 announcement requires age14–29, enrollment, registration and approval. Electronic credential required. Published enrollment windows (universityJuly20–25; high-schoolAugust3–12) have passed; current late admission/waitlist is unknown.",
+        "eligibility_registration_url": "https://transportecomunderbc.com.mx/",
+        "eligibility_source_ids": [
+          "cc_src_comunder_july2026_registration",
+          "core_comunder_rules"
+        ],
+        "source_ids": [
+          "core_comunder_json",
+          "core_comunder_rules",
+          "cc_src_comunder_july2026_registration"
+        ],
+        "notes": "Operator-authored route shape and timed boarding points. Retrieval does not establish that a vehicle ran. Exact school-term dates and holidays remain unresolved. Semester2026-2 eligibility/enrollment source retained separately from route timetables; a closed registration window is not a service suspension."
+      },
+      {
+        "id": "core_comunder_17",
+        "eligibility": "Selected high-school/university students; semester2026-2 announcement requires age14–29, enrollment, registration and approval. Electronic credential required. Published enrollment windows (universityJuly20–25; high-schoolAugust3–12) have passed; current late admission/waitlist is unknown.",
+        "eligibility_registration_url": "https://transportecomunderbc.com.mx/",
+        "eligibility_source_ids": [
+          "cc_src_comunder_july2026_registration",
+          "core_comunder_rules"
+        ],
+        "source_ids": [
+          "core_comunder_json",
+          "core_comunder_rules",
+          "cc_src_comunder_july2026_registration",
+          "cc_src_comunder_2026_tender"
+        ],
+        "notes": "Operator-authored route shape and timed boarding points. Retrieval does not establish that a vehicle ran. Exact school-term dates and holidays remain unresolved. Semester2026-2 eligibility/enrollment source retained separately from route timetables; a closed registration window is not a service suspension. Procurement reference cc_comunder_procurement_117 retains its February itinerary, award scope and planned end; these are not substituted for an operational calendar.",
+        "procurement_reference_ids": [
+          "cc_comunder_procurement_117"
+        ],
+        "contracted_provider_reference": "Package2 is not awarded by the inspected March23 package1 act; contractor unknown from this evidence"
+      },
+      {
+        "id": "core_comunder_18",
+        "eligibility": "Selected high-school/university students; semester2026-2 announcement requires age14–29, enrollment, registration and approval. Electronic credential required. Published enrollment windows (universityJuly20–25; high-schoolAugust3–12) have passed; current late admission/waitlist is unknown.",
+        "eligibility_registration_url": "https://transportecomunderbc.com.mx/",
+        "eligibility_source_ids": [
+          "cc_src_comunder_july2026_registration",
+          "core_comunder_rules"
+        ],
+        "source_ids": [
+          "core_comunder_json",
+          "core_comunder_rules",
+          "cc_src_comunder_july2026_registration",
+          "cc_src_comunder_2026_tender"
+        ],
+        "notes": "Operator-authored route shape and timed boarding points. Retrieval does not establish that a vehicle ran. Exact school-term dates and holidays remain unresolved. Semester2026-2 eligibility/enrollment source retained separately from route timetables; a closed registration window is not a service suspension. Procurement reference cc_comunder_procurement_118 retains its February itinerary, award scope and planned end; these are not substituted for an operational calendar.",
+        "procurement_reference_ids": [
+          "cc_comunder_procurement_118"
+        ],
+        "contracted_provider_reference": "Package2 is not awarded by the inspected March23 package1 act; contractor unknown from this evidence"
+      },
+      {
+        "id": "core_comunder_19",
+        "eligibility": "Selected high-school/university students; semester2026-2 announcement requires age14–29, enrollment, registration and approval. Electronic credential required. Published enrollment windows (universityJuly20–25; high-schoolAugust3–12) have passed; current late admission/waitlist is unknown.",
+        "eligibility_registration_url": "https://transportecomunderbc.com.mx/",
+        "eligibility_source_ids": [
+          "cc_src_comunder_july2026_registration",
+          "core_comunder_rules"
+        ],
+        "source_ids": [
+          "core_comunder_json",
+          "core_comunder_rules",
+          "cc_src_comunder_july2026_registration",
+          "cc_src_comunder_2026_tender",
+          "cc_src_comunder_2026_award"
+        ],
+        "notes": "Operator-authored route shape and timed boarding points. Retrieval does not establish that a vehicle ran. Exact school-term dates and holidays remain unresolved. Semester2026-2 eligibility/enrollment source retained separately from route timetables; a closed registration window is not a service suspension. Procurement reference cc_comunder_procurement_119 retains its February itinerary, award scope and planned end; these are not substituted for an operational calendar.",
+        "procurement_reference_ids": [
+          "cc_comunder_procurement_119"
+        ],
+        "contracted_provider_reference": "Transportes Bajabus, S.A. de C.V. — March23 package1 award; source-specific route configuration/current vehicle operation not independently verified"
+      },
+      {
+        "id": "core_comunder_30",
+        "eligibility": "Selected high-school/university students; semester2026-2 announcement requires age14–29, enrollment, registration and approval. Electronic credential required. Published enrollment windows (universityJuly20–25; high-schoolAugust3–12) have passed; current late admission/waitlist is unknown.",
+        "eligibility_registration_url": "https://transportecomunderbc.com.mx/",
+        "eligibility_source_ids": [
+          "cc_src_comunder_july2026_registration",
+          "core_comunder_rules"
+        ],
+        "source_ids": [
+          "core_comunder_json",
+          "core_comunder_rules",
+          "cc_src_comunder_july2026_registration",
+          "cc_src_comunder_2026_tender",
+          "cc_src_comunder_2026_award"
+        ],
+        "notes": "Operator-authored route shape and timed boarding points. Retrieval does not establish that a vehicle ran. Exact school-term dates and holidays remain unresolved. Semester2026-2 eligibility/enrollment source retained separately from route timetables; a closed registration window is not a service suspension. Procurement reference cc_comunder_procurement_120 retains its February itinerary, award scope and planned end; these are not substituted for an operational calendar.",
+        "procurement_reference_ids": [
+          "cc_comunder_procurement_120"
+        ],
+        "contracted_provider_reference": "Transportes Bajabus, S.A. de C.V. — March23 package1 award; source-specific route configuration/current vehicle operation not independently verified"
+      },
+      {
+        "id": "core_comunder_31",
+        "eligibility": "Selected high-school/university students; semester2026-2 announcement requires age14–29, enrollment, registration and approval. Electronic credential required. Published enrollment windows (universityJuly20–25; high-schoolAugust3–12) have passed; current late admission/waitlist is unknown.",
+        "eligibility_registration_url": "https://transportecomunderbc.com.mx/",
+        "eligibility_source_ids": [
+          "cc_src_comunder_july2026_registration",
+          "core_comunder_rules"
+        ],
+        "source_ids": [
+          "core_comunder_json",
+          "core_comunder_rules",
+          "cc_src_comunder_july2026_registration"
+        ],
+        "notes": "Operator-authored route shape and timed boarding points. Retrieval does not establish that a vehicle ran. Exact school-term dates and holidays remain unresolved. Semester2026-2 eligibility/enrollment source retained separately from route timetables; a closed registration window is not a service suspension."
+      },
+      {
+        "id": "core_comunder_46",
+        "eligibility": "Selected high-school/university students; semester2026-2 announcement requires age14–29, enrollment, registration and approval. Electronic credential required. Published enrollment windows (universityJuly20–25; high-schoolAugust3–12) have passed; current late admission/waitlist is unknown.",
+        "eligibility_registration_url": "https://transportecomunderbc.com.mx/",
+        "eligibility_source_ids": [
+          "cc_src_comunder_july2026_registration",
+          "core_comunder_rules"
+        ],
+        "source_ids": [
+          "core_comunder_json",
+          "core_comunder_rules",
+          "cc_src_comunder_july2026_registration"
+        ],
+        "notes": "Operator-authored route shape and timed boarding points. Retrieval does not establish that a vehicle ran. Exact school-term dates and holidays remain unresolved. Semester2026-2 eligibility/enrollment source retained separately from route timetables; a closed registration window is not a service suspension."
+      },
+      {
+        "id": "core_comunder_20",
+        "eligibility": "Selected high-school/university students; semester2026-2 announcement requires age14–29, enrollment, registration and approval. Electronic credential required. Published enrollment windows (universityJuly20–25; high-schoolAugust3–12) have passed; current late admission/waitlist is unknown.",
+        "eligibility_registration_url": "https://transportecomunderbc.com.mx/",
+        "eligibility_source_ids": [
+          "cc_src_comunder_july2026_registration",
+          "core_comunder_rules"
+        ],
+        "source_ids": [
+          "core_comunder_json",
+          "core_comunder_rules",
+          "cc_src_comunder_july2026_registration",
+          "cc_src_comunder_2026_tender",
+          "cc_src_comunder_2026_award"
+        ],
+        "notes": "Operator-authored route shape and timed boarding points. Retrieval does not establish that a vehicle ran. Exact school-term dates and holidays remain unresolved. Semester2026-2 eligibility/enrollment source retained separately from route timetables; a closed registration window is not a service suspension. Procurement reference cc_comunder_procurement_201 retains its February itinerary, award scope and planned end; these are not substituted for an operational calendar.",
+        "procurement_reference_ids": [
+          "cc_comunder_procurement_201"
+        ],
+        "contracted_provider_reference": "Transportes Bajabus, S.A. de C.V. — March23 package1 award; source-specific route configuration/current vehicle operation not independently verified"
+      },
+      {
+        "id": "core_comunder_21",
+        "eligibility": "Selected high-school/university students; semester2026-2 announcement requires age14–29, enrollment, registration and approval. Electronic credential required. Published enrollment windows (universityJuly20–25; high-schoolAugust3–12) have passed; current late admission/waitlist is unknown.",
+        "eligibility_registration_url": "https://transportecomunderbc.com.mx/",
+        "eligibility_source_ids": [
+          "cc_src_comunder_july2026_registration",
+          "core_comunder_rules"
+        ],
+        "source_ids": [
+          "core_comunder_json",
+          "core_comunder_rules",
+          "cc_src_comunder_july2026_registration",
+          "cc_src_comunder_2026_tender",
+          "cc_src_comunder_2026_award"
+        ],
+        "notes": "Operator-authored route shape and timed boarding points. Retrieval does not establish that a vehicle ran. Exact school-term dates and holidays remain unresolved. Semester2026-2 eligibility/enrollment source retained separately from route timetables; a closed registration window is not a service suspension. Procurement reference cc_comunder_procurement_202 retains its February itinerary, award scope and planned end; these are not substituted for an operational calendar.",
+        "procurement_reference_ids": [
+          "cc_comunder_procurement_202"
+        ],
+        "contracted_provider_reference": "Transportes Bajabus, S.A. de C.V. — March23 package1 award; source-specific route configuration/current vehicle operation not independently verified"
+      },
+      {
+        "id": "core_comunder_22",
+        "eligibility": "Selected high-school/university students; semester2026-2 announcement requires age14–29, enrollment, registration and approval. Electronic credential required. Published enrollment windows (universityJuly20–25; high-schoolAugust3–12) have passed; current late admission/waitlist is unknown.",
+        "eligibility_registration_url": "https://transportecomunderbc.com.mx/",
+        "eligibility_source_ids": [
+          "cc_src_comunder_july2026_registration",
+          "core_comunder_rules"
+        ],
+        "source_ids": [
+          "core_comunder_json",
+          "core_comunder_rules",
+          "cc_src_comunder_july2026_registration",
+          "cc_src_comunder_2026_tender",
+          "cc_src_comunder_2026_award"
+        ],
+        "notes": "Operator-authored route shape and timed boarding points. Retrieval does not establish that a vehicle ran. Exact school-term dates and holidays remain unresolved. Semester2026-2 eligibility/enrollment source retained separately from route timetables; a closed registration window is not a service suspension. Procurement reference cc_comunder_procurement_203 retains its February itinerary, award scope and planned end; these are not substituted for an operational calendar.",
+        "procurement_reference_ids": [
+          "cc_comunder_procurement_203"
+        ],
+        "contracted_provider_reference": "Transportes Bajabus, S.A. de C.V. — March23 package1 award; source-specific route configuration/current vehicle operation not independently verified"
+      },
+      {
+        "id": "core_comunder_23",
+        "eligibility": "Selected high-school/university students; semester2026-2 announcement requires age14–29, enrollment, registration and approval. Electronic credential required. Published enrollment windows (universityJuly20–25; high-schoolAugust3–12) have passed; current late admission/waitlist is unknown.",
+        "eligibility_registration_url": "https://transportecomunderbc.com.mx/",
+        "eligibility_source_ids": [
+          "cc_src_comunder_july2026_registration",
+          "core_comunder_rules"
+        ],
+        "source_ids": [
+          "core_comunder_json",
+          "core_comunder_rules",
+          "cc_src_comunder_july2026_registration",
+          "cc_src_comunder_2026_tender",
+          "cc_src_comunder_2026_award"
+        ],
+        "notes": "Operator-authored route shape and timed boarding points. Retrieval does not establish that a vehicle ran. Exact school-term dates and holidays remain unresolved. Semester2026-2 eligibility/enrollment source retained separately from route timetables; a closed registration window is not a service suspension. Procurement reference cc_comunder_procurement_204 retains its February itinerary, award scope and planned end; these are not substituted for an operational calendar.",
+        "procurement_reference_ids": [
+          "cc_comunder_procurement_204"
+        ],
+        "contracted_provider_reference": "Transportes Bajabus, S.A. de C.V. — March23 package1 award; source-specific route configuration/current vehicle operation not independently verified"
+      },
+      {
+        "id": "core_comunder_37",
+        "eligibility": "Selected high-school/university students; semester2026-2 announcement requires age14–29, enrollment, registration and approval. Electronic credential required. Published enrollment windows (universityJuly20–25; high-schoolAugust3–12) have passed; current late admission/waitlist is unknown.",
+        "eligibility_registration_url": "https://transportecomunderbc.com.mx/",
+        "eligibility_source_ids": [
+          "cc_src_comunder_july2026_registration",
+          "core_comunder_rules"
+        ],
+        "source_ids": [
+          "core_comunder_json",
+          "core_comunder_rules",
+          "cc_src_comunder_july2026_registration",
+          "cc_src_comunder_2026_tender",
+          "cc_src_comunder_2026_award"
+        ],
+        "notes": "Operator-authored route shape and timed boarding points. Retrieval does not establish that a vehicle ran. Exact school-term dates and holidays remain unresolved. Semester2026-2 eligibility/enrollment source retained separately from route timetables; a closed registration window is not a service suspension. Procurement reference cc_comunder_procurement_205 retains its February itinerary, award scope and planned end; these are not substituted for an operational calendar.",
+        "procurement_reference_ids": [
+          "cc_comunder_procurement_205"
+        ],
+        "contracted_provider_reference": "Transportes Bajabus, S.A. de C.V. — March23 package1 award; source-specific route configuration/current vehicle operation not independently verified"
+      },
+      {
+        "id": "core_comunder_24",
+        "eligibility": "Selected high-school/university students; semester2026-2 announcement requires age14–29, enrollment, registration and approval. Electronic credential required. Published enrollment windows (universityJuly20–25; high-schoolAugust3–12) have passed; current late admission/waitlist is unknown.",
+        "eligibility_registration_url": "https://transportecomunderbc.com.mx/",
+        "eligibility_source_ids": [
+          "cc_src_comunder_july2026_registration",
+          "core_comunder_rules"
+        ],
+        "source_ids": [
+          "core_comunder_json",
+          "core_comunder_rules",
+          "cc_src_comunder_july2026_registration",
+          "cc_src_comunder_2026_tender",
+          "cc_src_comunder_2026_award"
+        ],
+        "notes": "Operator-authored route shape and timed boarding points. Retrieval does not establish that a vehicle ran. Exact school-term dates and holidays remain unresolved. Semester2026-2 eligibility/enrollment source retained separately from route timetables; a closed registration window is not a service suspension. Procurement reference cc_comunder_procurement_301 retains its February itinerary, award scope and planned end; these are not substituted for an operational calendar.",
+        "procurement_reference_ids": [
+          "cc_comunder_procurement_301"
+        ],
+        "contracted_provider_reference": "Transportes Bajabus, S.A. de C.V. — March23 package1 award; source-specific route configuration/current vehicle operation not independently verified"
+      },
+      {
+        "id": "core_comunder_25",
+        "eligibility": "Selected high-school/university students; semester2026-2 announcement requires age14–29, enrollment, registration and approval. Electronic credential required. Published enrollment windows (universityJuly20–25; high-schoolAugust3–12) have passed; current late admission/waitlist is unknown.",
+        "eligibility_registration_url": "https://transportecomunderbc.com.mx/",
+        "eligibility_source_ids": [
+          "cc_src_comunder_july2026_registration",
+          "core_comunder_rules"
+        ],
+        "source_ids": [
+          "core_comunder_json",
+          "core_comunder_rules",
+          "core_comunder_sept26",
+          "cc_src_comunder_july2026_registration",
+          "cc_src_comunder_2026_tender",
+          "cc_src_comunder_2026_award"
+        ],
+        "notes": "Operator-authored route shape and timed boarding points. Retrieval does not establish that a vehicle ran. Exact school-term dates and holidays remain unresolved. Semester2026-2 eligibility/enrollment source retained separately from route timetables; a closed registration window is not a service suspension. Procurement reference cc_comunder_procurement_401 retains its February itinerary, award scope and planned end; these are not substituted for an operational calendar.",
+        "procurement_reference_ids": [
+          "cc_comunder_procurement_401"
+        ],
+        "contracted_provider_reference": "Transportes Bajabus, S.A. de C.V. — March23 package1 award; source-specific route configuration/current vehicle operation not independently verified"
+      },
+      {
+        "id": "core_comunder_27",
+        "eligibility": "Selected high-school/university students; semester2026-2 announcement requires age14–29, enrollment, registration and approval. Electronic credential required. Published enrollment windows (universityJuly20–25; high-schoolAugust3–12) have passed; current late admission/waitlist is unknown.",
+        "eligibility_registration_url": "https://transportecomunderbc.com.mx/",
+        "eligibility_source_ids": [
+          "cc_src_comunder_july2026_registration",
+          "core_comunder_rules"
+        ],
+        "source_ids": [
+          "core_comunder_json",
+          "core_comunder_rules",
+          "cc_src_comunder_july2026_registration",
+          "cc_src_comunder_2026_tender",
+          "cc_src_comunder_2026_award"
+        ],
+        "notes": "Operator-authored route shape and timed boarding points. Retrieval does not establish that a vehicle ran. Exact school-term dates and holidays remain unresolved. Semester2026-2 eligibility/enrollment source retained separately from route timetables; a closed registration window is not a service suspension. Procurement reference cc_comunder_procurement_601 retains its February itinerary, award scope and planned end; these are not substituted for an operational calendar.",
+        "procurement_reference_ids": [
+          "cc_comunder_procurement_601"
+        ],
+        "contracted_provider_reference": "Transportes Bajabus, S.A. de C.V. — March23 package1 award; source-specific route configuration/current vehicle operation not independently verified"
+      },
+      {
+        "id": "core_comunder_29",
+        "eligibility": "Selected high-school/university students; semester2026-2 announcement requires age14–29, enrollment, registration and approval. Electronic credential required. Published enrollment windows (universityJuly20–25; high-schoolAugust3–12) have passed; current late admission/waitlist is unknown.",
+        "eligibility_registration_url": "https://transportecomunderbc.com.mx/",
+        "eligibility_source_ids": [
+          "cc_src_comunder_july2026_registration",
+          "core_comunder_rules"
+        ],
+        "source_ids": [
+          "core_comunder_json",
+          "core_comunder_rules",
+          "cc_src_comunder_july2026_registration",
+          "cc_src_comunder_2026_tender",
+          "cc_src_comunder_2026_award"
+        ],
+        "notes": "Operator-authored route shape and timed boarding points. Retrieval does not establish that a vehicle ran. Exact school-term dates and holidays remain unresolved. Semester2026-2 eligibility/enrollment source retained separately from route timetables; a closed registration window is not a service suspension. Procurement reference cc_comunder_procurement_302 retains its February itinerary, award scope and planned end; these are not substituted for an operational calendar.",
+        "procurement_reference_ids": [
+          "cc_comunder_procurement_302"
+        ],
+        "contracted_provider_reference": "Transportes Bajabus, S.A. de C.V. — March23 package1 award; source-specific route configuration/current vehicle operation not independently verified"
+      },
+      {
+        "id": "core_comunder_38",
+        "eligibility": "Selected high-school/university students; semester2026-2 announcement requires age14–29, enrollment, registration and approval. Electronic credential required. Published enrollment windows (universityJuly20–25; high-schoolAugust3–12) have passed; current late admission/waitlist is unknown.",
+        "eligibility_registration_url": "https://transportecomunderbc.com.mx/",
+        "eligibility_source_ids": [
+          "cc_src_comunder_july2026_registration",
+          "core_comunder_rules"
+        ],
+        "source_ids": [
+          "core_comunder_json",
+          "core_comunder_rules",
+          "cc_src_comunder_july2026_registration",
+          "cc_src_comunder_2026_tender",
+          "cc_src_comunder_2026_award"
+        ],
+        "notes": "Operator-authored route shape and timed boarding points. Retrieval does not establish that a vehicle ran. Exact school-term dates and holidays remain unresolved. Semester2026-2 eligibility/enrollment source retained separately from route timetables; a closed registration window is not a service suspension. Procurement reference cc_comunder_procurement_303 retains its February itinerary, award scope and planned end; these are not substituted for an operational calendar.",
+        "procurement_reference_ids": [
+          "cc_comunder_procurement_303"
+        ],
+        "contracted_provider_reference": "Transportes Bajabus, S.A. de C.V. — March23 package1 award; source-specific route configuration/current vehicle operation not independently verified"
+      },
+      {
+        "id": "core_comunder_39",
+        "eligibility": "Selected high-school/university students; semester2026-2 announcement requires age14–29, enrollment, registration and approval. Electronic credential required. Published enrollment windows (universityJuly20–25; high-schoolAugust3–12) have passed; current late admission/waitlist is unknown.",
+        "eligibility_registration_url": "https://transportecomunderbc.com.mx/",
+        "eligibility_source_ids": [
+          "cc_src_comunder_july2026_registration",
+          "core_comunder_rules"
+        ],
+        "source_ids": [
+          "core_comunder_json",
+          "core_comunder_rules",
+          "cc_src_comunder_july2026_registration",
+          "cc_src_comunder_2026_tender",
+          "cc_src_comunder_2026_award"
+        ],
+        "notes": "Operator-authored route shape and timed boarding points. Retrieval does not establish that a vehicle ran. Exact school-term dates and holidays remain unresolved. Semester2026-2 eligibility/enrollment source retained separately from route timetables; a closed registration window is not a service suspension. Procurement reference cc_comunder_procurement_304 retains its February itinerary, award scope and planned end; these are not substituted for an operational calendar.",
+        "procurement_reference_ids": [
+          "cc_comunder_procurement_304"
+        ],
+        "contracted_provider_reference": "Transportes Bajabus, S.A. de C.V. — March23 package1 award; source-specific route configuration/current vehicle operation not independently verified"
+      },
+      {
+        "id": "core_comunder_40",
+        "eligibility": "Selected high-school/university students; semester2026-2 announcement requires age14–29, enrollment, registration and approval. Electronic credential required. Published enrollment windows (universityJuly20–25; high-schoolAugust3–12) have passed; current late admission/waitlist is unknown.",
+        "eligibility_registration_url": "https://transportecomunderbc.com.mx/",
+        "eligibility_source_ids": [
+          "cc_src_comunder_july2026_registration",
+          "core_comunder_rules"
+        ],
+        "source_ids": [
+          "core_comunder_json",
+          "core_comunder_rules",
+          "cc_src_comunder_july2026_registration",
+          "cc_src_comunder_2026_tender",
+          "cc_src_comunder_2026_award"
+        ],
+        "notes": "Operator-authored route shape and timed boarding points. Retrieval does not establish that a vehicle ran. Exact school-term dates and holidays remain unresolved. Semester2026-2 eligibility/enrollment source retained separately from route timetables; a closed registration window is not a service suspension. Procurement reference cc_comunder_procurement_305 retains its February itinerary, award scope and planned end; these are not substituted for an operational calendar.",
+        "procurement_reference_ids": [
+          "cc_comunder_procurement_305"
+        ],
+        "contracted_provider_reference": "Transportes Bajabus, S.A. de C.V. — March23 package1 award; source-specific route configuration/current vehicle operation not independently verified"
+      },
+      {
+        "id": "core_comunder_28",
+        "eligibility": "Selected high-school/university students; semester2026-2 announcement requires age14–29, enrollment, registration and approval. Electronic credential required. Published enrollment windows (universityJuly20–25; high-schoolAugust3–12) have passed; current late admission/waitlist is unknown.",
+        "eligibility_registration_url": "https://transportecomunderbc.com.mx/",
+        "eligibility_source_ids": [
+          "cc_src_comunder_july2026_registration",
+          "core_comunder_rules"
+        ],
+        "source_ids": [
+          "core_comunder_json",
+          "core_comunder_rules",
+          "cc_src_comunder_july2026_registration",
+          "cc_src_comunder_2026_tender",
+          "cc_src_comunder_2026_award"
+        ],
+        "notes": "Operator-authored route shape and timed boarding points. Retrieval does not establish that a vehicle ran. Exact school-term dates and holidays remain unresolved. Semester2026-2 eligibility/enrollment source retained separately from route timetables; a closed registration window is not a service suspension. Procurement reference cc_comunder_procurement_501 retains its February itinerary, award scope and planned end; these are not substituted for an operational calendar.",
+        "procurement_reference_ids": [
+          "cc_comunder_procurement_501"
+        ],
+        "contracted_provider_reference": "Transportes Bajabus, S.A. de C.V. — March23 package1 award; source-specific route configuration/current vehicle operation not independently verified"
+      },
+      {
+        "id": "core_comunder_32",
+        "eligibility": "Selected high-school/university students; semester2026-2 announcement requires age14–29, enrollment, registration and approval. Electronic credential required. Published enrollment windows (universityJuly20–25; high-schoolAugust3–12) have passed; current late admission/waitlist is unknown.",
+        "eligibility_registration_url": "https://transportecomunderbc.com.mx/",
+        "eligibility_source_ids": [
+          "cc_src_comunder_july2026_registration",
+          "core_comunder_rules"
+        ],
+        "source_ids": [
+          "core_comunder_json",
+          "core_comunder_rules",
+          "core_comunder_sept26",
+          "cc_src_comunder_july2026_registration",
+          "cc_src_comunder_2026_tender",
+          "cc_src_comunder_2026_award"
+        ],
+        "notes": "Operator-authored route shape and timed boarding points. Retrieval does not establish that a vehicle ran. Exact school-term dates and holidays remain unresolved. Semester2026-2 eligibility/enrollment source retained separately from route timetables; a closed registration window is not a service suspension. Procurement reference cc_comunder_procurement_402 retains its February itinerary, award scope and planned end; these are not substituted for an operational calendar.",
+        "procurement_reference_ids": [
+          "cc_comunder_procurement_402"
+        ],
+        "contracted_provider_reference": "Transportes Bajabus, S.A. de C.V. — March23 package1 award; source-specific route configuration/current vehicle operation not independently verified"
+      },
+      {
+        "id": "core_comunder_42",
+        "eligibility": "Selected high-school/university students; semester2026-2 announcement requires age14–29, enrollment, registration and approval. Electronic credential required. Published enrollment windows (universityJuly20–25; high-schoolAugust3–12) have passed; current late admission/waitlist is unknown.",
+        "eligibility_registration_url": "https://transportecomunderbc.com.mx/",
+        "eligibility_source_ids": [
+          "cc_src_comunder_july2026_registration",
+          "core_comunder_rules"
+        ],
+        "source_ids": [
+          "core_comunder_json",
+          "core_comunder_rules",
+          "core_comunder_sept26",
+          "cc_src_comunder_july2026_registration"
+        ],
+        "notes": "Operator-authored route shape and timed boarding points. Retrieval does not establish that a vehicle ran. Exact school-term dates and holidays remain unresolved. Semester2026-2 eligibility/enrollment source retained separately from route timetables; a closed registration window is not a service suspension."
+      },
+      {
+        "id": "core_comunder_43",
+        "eligibility": "Selected high-school/university students; semester2026-2 announcement requires age14–29, enrollment, registration and approval. Electronic credential required. Published enrollment windows (universityJuly20–25; high-schoolAugust3–12) have passed; current late admission/waitlist is unknown.",
+        "eligibility_registration_url": "https://transportecomunderbc.com.mx/",
+        "eligibility_source_ids": [
+          "cc_src_comunder_july2026_registration",
+          "core_comunder_rules"
+        ],
+        "source_ids": [
+          "core_comunder_json",
+          "core_comunder_rules",
+          "core_comunder_sept26",
+          "cc_src_comunder_july2026_registration"
+        ],
+        "notes": "Operator-authored route shape and timed boarding points. Retrieval does not establish that a vehicle ran. Exact school-term dates and holidays remain unresolved. Semester2026-2 eligibility/enrollment source retained separately from route timetables; a closed registration window is not a service suspension."
+      },
+      {
+        "id": "core_comunder_33",
+        "eligibility": "Selected high-school/university students; semester2026-2 announcement requires age14–29, enrollment, registration and approval. Electronic credential required. Published enrollment windows (universityJuly20–25; high-schoolAugust3–12) have passed; current late admission/waitlist is unknown.",
+        "eligibility_registration_url": "https://transportecomunderbc.com.mx/",
+        "eligibility_source_ids": [
+          "cc_src_comunder_july2026_registration",
+          "core_comunder_rules"
+        ],
+        "source_ids": [
+          "core_comunder_json",
+          "core_comunder_rules",
+          "cc_src_comunder_july2026_registration",
+          "cc_src_comunder_2026_tender",
+          "cc_src_comunder_2026_award"
+        ],
+        "notes": "Operator-authored route shape and timed boarding points. Retrieval does not establish that a vehicle ran. Exact school-term dates and holidays remain unresolved. Semester2026-2 eligibility/enrollment source retained separately from route timetables; a closed registration window is not a service suspension. Procurement reference cc_comunder_procurement_701 retains its February itinerary, award scope and planned end; these are not substituted for an operational calendar.",
+        "procurement_reference_ids": [
+          "cc_comunder_procurement_701"
+        ],
+        "contracted_provider_reference": "Transportes Bajabus, S.A. de C.V. — March23 package1 award; source-specific route configuration/current vehicle operation not independently verified"
+      },
+      {
+        "id": "core_comunder_41",
+        "eligibility": "Selected high-school/university students; semester2026-2 announcement requires age14–29, enrollment, registration and approval. Electronic credential required. Published enrollment windows (universityJuly20–25; high-schoolAugust3–12) have passed; current late admission/waitlist is unknown.",
+        "eligibility_registration_url": "https://transportecomunderbc.com.mx/",
+        "eligibility_source_ids": [
+          "cc_src_comunder_july2026_registration",
+          "core_comunder_rules"
+        ],
+        "source_ids": [
+          "core_comunder_json",
+          "core_comunder_rules",
+          "cc_src_comunder_july2026_registration",
+          "cc_src_comunder_2026_tender",
+          "cc_src_comunder_2026_award"
+        ],
+        "notes": "Operator-authored route shape and timed boarding points. Retrieval does not establish that a vehicle ran. Exact school-term dates and holidays remain unresolved. Semester2026-2 eligibility/enrollment source retained separately from route timetables; a closed registration window is not a service suspension. Procurement reference cc_comunder_procurement_702 retains its February itinerary, award scope and planned end; these are not substituted for an operational calendar.",
+        "procurement_reference_ids": [
+          "cc_comunder_procurement_702"
+        ],
+        "contracted_provider_reference": "Transportes Bajabus, S.A. de C.V. — March23 package1 award; source-specific route configuration/current vehicle operation not independently verified"
+      },
+      {
+        "id": "core_comunder_35",
+        "eligibility": "COMUNDER Violeta: procurement describes transport for young women. General COMUNDER semester2026-2 enrollment age14–29/student rules are published, but their exact application to this Violeta service and current admission/credential rules require program confirmation.",
+        "eligibility_registration_url": "https://transportecomunderbc.com.mx/",
+        "eligibility_source_ids": [
+          "cc_src_comunder_july2026_registration",
+          "core_comunder_rules"
+        ],
+        "source_ids": [
+          "core_comunder_json",
+          "core_comunder_rules",
+          "cc_src_comunder_july2026_registration",
+          "cc_src_comunder_2026_tender",
+          "cc_src_comunder_2026_award"
+        ],
+        "notes": "Operator-authored route shape and timed boarding points. Retrieval does not establish that a vehicle ran. Exact school-term dates and holidays remain unresolved. Semester2026-2 eligibility/enrollment source retained separately from route timetables; a closed registration window is not a service suspension. Procurement reference cc_comunder_procurement_122 retains its February itinerary, award scope and planned end; these are not substituted for an operational calendar.",
+        "procurement_reference_ids": [
+          "cc_comunder_procurement_122"
+        ],
+        "contracted_provider_reference": "Transportes Bajabus, S.A. de C.V. — March23 package1 award; source-specific route configuration/current vehicle operation not independently verified"
+      },
+      {
+        "id": "core_comunder_36",
+        "eligibility": "COMUNDER Violeta: procurement describes transport for young women. General COMUNDER semester2026-2 enrollment age14–29/student rules are published, but their exact application to this Violeta service and current admission/credential rules require program confirmation.",
+        "eligibility_registration_url": "https://transportecomunderbc.com.mx/",
+        "eligibility_source_ids": [
+          "cc_src_comunder_july2026_registration",
+          "core_comunder_rules"
+        ],
+        "source_ids": [
+          "core_comunder_json",
+          "core_comunder_rules",
+          "cc_src_comunder_july2026_registration",
+          "cc_src_comunder_2026_tender",
+          "cc_src_comunder_2026_award"
+        ],
+        "notes": "Operator-authored route shape and timed boarding points. Retrieval does not establish that a vehicle ran. Exact school-term dates and holidays remain unresolved. Semester2026-2 eligibility/enrollment source retained separately from route timetables; a closed registration window is not a service suspension. Procurement reference cc_comunder_procurement_123 retains its February itinerary, award scope and planned end; these are not substituted for an operational calendar.",
+        "procurement_reference_ids": [
+          "cc_comunder_procurement_123"
+        ],
+        "contracted_provider_reference": "Transportes Bajabus, S.A. de C.V. — March23 package1 award; source-specific route configuration/current vehicle operation not independently verified"
+      },
+      {
+        "id": "core_comunder_44",
+        "eligibility": "Selected high-school/university students; semester2026-2 announcement requires age14–29, enrollment, registration and approval. Electronic credential required. Published enrollment windows (universityJuly20–25; high-schoolAugust3–12) have passed; current late admission/waitlist is unknown.",
+        "eligibility_registration_url": "https://transportecomunderbc.com.mx/",
+        "eligibility_source_ids": [
+          "cc_src_comunder_july2026_registration",
+          "core_comunder_rules"
+        ],
+        "source_ids": [
+          "core_comunder_json",
+          "core_comunder_rules",
+          "core_comunder_sept26",
+          "cc_src_comunder_july2026_registration"
+        ],
+        "notes": "Operator-authored route shape and timed boarding points. Retrieval does not establish that a vehicle ran. Exact school-term dates and holidays remain unresolved. Semester2026-2 eligibility/enrollment source retained separately from route timetables; a closed registration window is not a service suspension."
+      },
+      {
+        "id": "core_comunder_45",
+        "eligibility": "Selected high-school/university students; semester2026-2 announcement requires age14–29, enrollment, registration and approval. Electronic credential required. Published enrollment windows (universityJuly20–25; high-schoolAugust3–12) have passed; current late admission/waitlist is unknown.",
+        "eligibility_registration_url": "https://transportecomunderbc.com.mx/",
+        "eligibility_source_ids": [
+          "cc_src_comunder_july2026_registration",
+          "core_comunder_rules"
+        ],
+        "source_ids": [
+          "core_comunder_json",
+          "core_comunder_rules",
+          "core_comunder_sept26",
+          "cc_src_comunder_july2026_registration"
+        ],
+        "notes": "Operator-authored route shape and timed boarding points. Retrieval does not establish that a vehicle ran. Exact school-term dates and holidays remain unresolved. Semester2026-2 eligibility/enrollment source retained separately from route timetables; a closed registration window is not a service suspension."
+      }
+    ]
+  }
+}

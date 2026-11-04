@@ -1,0 +1,270 @@
+{
+  "reference_way_count": 35501,
+  "source": "Official2020named-itineraries; current OSMreference, no gap routing",
+  "patterns": [
+    {
+      "route_id": "ros_amaro_7",
+      "direction": "outbound",
+      "named_roads": 9,
+      "matched_roads": 6,
+      "mapped_km": 1.805,
+      "disconnected_chains": 2
+    },
+    {
+      "route_id": "ros_amaro_7",
+      "direction": "inbound",
+      "named_roads": 9,
+      "matched_roads": 6,
+      "mapped_km": 1.805,
+      "disconnected_chains": 2
+    },
+    {
+      "route_id": "ros_amaro_6",
+      "direction": "outbound",
+      "named_roads": 22,
+      "matched_roads": 18,
+      "mapped_km": 6.062,
+      "disconnected_chains": 7
+    },
+    {
+      "route_id": "ros_amaro_6",
+      "direction": "inbound",
+      "named_roads": 22,
+      "matched_roads": 18,
+      "mapped_km": 6.064,
+      "disconnected_chains": 5
+    },
+    {
+      "route_id": "ros_amaro_5",
+      "direction": "outbound",
+      "named_roads": 37,
+      "matched_roads": 35,
+      "mapped_km": 7.015,
+      "disconnected_chains": 5
+    },
+    {
+      "route_id": "ros_amaro_5",
+      "direction": "inbound",
+      "named_roads": 37,
+      "matched_roads": 35,
+      "mapped_km": 7.019,
+      "disconnected_chains": 5
+    },
+    {
+      "route_id": "ros_amaro_4",
+      "direction": "outbound",
+      "named_roads": 21,
+      "matched_roads": 18,
+      "mapped_km": 2.619,
+      "disconnected_chains": 5
+    },
+    {
+      "route_id": "ros_amaro_4",
+      "direction": "inbound",
+      "named_roads": 21,
+      "matched_roads": 18,
+      "mapped_km": 2.621,
+      "disconnected_chains": 4
+    },
+    {
+      "route_id": "ros_amaro_2",
+      "direction": "outbound",
+      "named_roads": 22,
+      "matched_roads": 22,
+      "mapped_km": 3.894,
+      "disconnected_chains": 3
+    },
+    {
+      "route_id": "ros_amaro_2",
+      "direction": "inbound",
+      "named_roads": 22,
+      "matched_roads": 22,
+      "mapped_km": 3.894,
+      "disconnected_chains": 3
+    },
+    {
+      "route_id": "ros_amaro_8",
+      "direction": "outbound",
+      "named_roads": 32,
+      "matched_roads": 29,
+      "mapped_km": 4.747,
+      "disconnected_chains": 3
+    },
+    {
+      "route_id": "ros_amaro_8",
+      "direction": "inbound",
+      "named_roads": 32,
+      "matched_roads": 29,
+      "mapped_km": 4.747,
+      "disconnected_chains": 3
+    },
+    {
+      "route_id": "ros_amaro_1",
+      "direction": "outbound",
+      "named_roads": 22,
+      "matched_roads": 15,
+      "mapped_km": 0.349,
+      "disconnected_chains": 1
+    },
+    {
+      "route_id": "ros_amaro_1",
+      "direction": "inbound",
+      "named_roads": 22,
+      "matched_roads": 15,
+      "mapped_km": 0.349,
+      "disconnected_chains": 1
+    },
+    {
+      "route_id": "ros_amaro_3",
+      "direction": "outbound",
+      "named_roads": 24,
+      "matched_roads": 20,
+      "mapped_km": 1.645,
+      "disconnected_chains": 4
+    },
+    {
+      "route_id": "ros_amaro_3",
+      "direction": "inbound",
+      "named_roads": 24,
+      "matched_roads": 20,
+      "mapped_km": 1.647,
+      "disconnected_chains": 3
+    },
+    {
+      "route_id": "ros_vmunicipio_5",
+      "direction": "outbound",
+      "named_roads": 21,
+      "matched_roads": 21,
+      "mapped_km": 3.182,
+      "disconnected_chains": 2
+    },
+    {
+      "route_id": "ros_vmunicipio_5",
+      "direction": "inbound",
+      "named_roads": 21,
+      "matched_roads": 21,
+      "mapped_km": 3.346,
+      "disconnected_chains": 3
+    },
+    {
+      "route_id": "ros_vmunicipio_4",
+      "direction": "outbound",
+      "named_roads": 25,
+      "matched_roads": 21,
+      "mapped_km": 5.291,
+      "disconnected_chains": 6
+    },
+    {
+      "route_id": "ros_vmunicipio_4",
+      "direction": "inbound",
+      "named_roads": 25,
+      "matched_roads": 21,
+      "mapped_km": 5.293,
+      "disconnected_chains": 4
+    },
+    {
+      "route_id": "ros_vmunicipio_3",
+      "direction": "outbound",
+      "named_roads": 43,
+      "matched_roads": 37,
+      "mapped_km": 9.339,
+      "disconnected_chains": 8
+    },
+    {
+      "route_id": "ros_vmunicipio_3",
+      "direction": "inbound",
+      "named_roads": 42,
+      "matched_roads": 36,
+      "mapped_km": 7.372,
+      "disconnected_chains": 9
+    },
+    {
+      "route_id": "ros_vmunicipio_2",
+      "direction": "outbound",
+      "named_roads": 45,
+      "matched_roads": 39,
+      "mapped_km": 7.279,
+      "disconnected_chains": 10
+    },
+    {
+      "route_id": "ros_vmunicipio_2",
+      "direction": "inbound",
+      "named_roads": 46,
+      "matched_roads": 40,
+      "mapped_km": 7.64,
+      "disconnected_chains": 10
+    },
+    {
+      "route_id": "ros_vmunicipio_1",
+      "direction": "outbound",
+      "named_roads": 27,
+      "matched_roads": 19,
+      "mapped_km": 9.103,
+      "disconnected_chains": 4
+    },
+    {
+      "route_id": "ros_vmunicipio_1",
+      "direction": "inbound",
+      "named_roads": 29,
+      "matched_roads": 21,
+      "mapped_km": 0.64,
+      "disconnected_chains": 1
+    },
+    {
+      "route_id": "ros_vmunicipio_6",
+      "direction": "outbound",
+      "named_roads": 30,
+      "matched_roads": 29,
+      "mapped_km": 2.239,
+      "disconnected_chains": 5
+    },
+    {
+      "route_id": "ros_vmunicipio_6",
+      "direction": "inbound",
+      "named_roads": 32,
+      "matched_roads": 31,
+      "mapped_km": 2.69,
+      "disconnected_chains": 4
+    },
+    {
+      "route_id": "smr_ros_primo_palacio_taxi",
+      "direction": "outbound",
+      "named_roads": 6,
+      "matched_roads": 5,
+      "mapped_km": 0.0,
+      "disconnected_chains": 0
+    },
+    {
+      "route_id": "smr_ros_ctm15_mazatlan_planlib",
+      "direction": "outbound",
+      "named_roads": 10,
+      "matched_roads": 10,
+      "mapped_km": 2.12,
+      "disconnected_chains": 3
+    },
+    {
+      "route_id": "smr_ros_ctm15_mazatlan_planlib",
+      "direction": "inbound",
+      "named_roads": 10,
+      "matched_roads": 10,
+      "mapped_km": 2.121,
+      "disconnected_chains": 2
+    },
+    {
+      "route_id": "smr_ros_ctm15_morelos_quetzalcoatl",
+      "direction": "outbound",
+      "named_roads": 9,
+      "matched_roads": 7,
+      "mapped_km": 0.974,
+      "disconnected_chains": 1
+    },
+    {
+      "route_id": "smr_ros_ctm15_morelos_quetzalcoatl",
+      "direction": "inbound",
+      "named_roads": 9,
+      "matched_roads": 7,
+      "mapped_km": 0.974,
+      "disconnected_chains": 1
+    }
+  ]
+}

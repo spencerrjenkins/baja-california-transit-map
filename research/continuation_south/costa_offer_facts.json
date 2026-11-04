@@ -1,0 +1,1058 @@
+[
+  {
+    "query_id": "cs_seller_query_ef76dd12d94038e7",
+    "requested_service_date": "2026-11-03",
+    "returned_service_date": "2026-11-03",
+    "retrieved_at": "2026-11-02",
+    "source_result_created_at": "2026-10-19T17:32:10.897-06:00",
+    "source_state": "finished",
+    "response_sha256": "4b04c4e88dd5bf1838d1a9d7410ce490d98c75c931e7fc000c5c848bbfabd53c",
+    "source_offer": {
+      "id": "terminal-tijuana-costa-de-oro_terminal-oaxaca-costa-de-oro_03nov261300_10750170_9",
+      "origin_id": "t-tijuana-terminal-tijuana",
+      "destination_id": "t-oaxaca-de-juarez-terminal-oaxaca",
+      "origin_code": "terminal-tijuana-costa-de-oro",
+      "destination_code": "terminal-oaxaca-costa-de-oro",
+      "departure": "2026-11-03T13:00:00",
+      "arrival": "2026-11-03T15:00:00",
+      "duration": 120,
+      "pricing": {
+        "amount": 3200.0,
+        "taxes": 0.0,
+        "discount_type": null,
+        "total_base": 3200.0,
+        "discount_base": 0,
+        "total": 3200.0,
+        "office_price": null,
+        "discount_availability": null,
+        "provider_discount": null,
+        "total_before_discount": 3200.0,
+        "provider_discounts": [],
+        "meta": null,
+        "wallet_points": 0,
+        "markup": 416.0,
+        "total_with_markup": 3616.0,
+        "total_base_with_markup": 3616.0,
+        "total_before_discount_with_markup": 3616.0
+      },
+      "availability": 44,
+      "capacity": 44,
+      "service": "Económico",
+      "line_id": "cdo",
+      "origin_address": "F2WJ+2C Tijuana, Baja California, México",
+      "destination_address": "3757+XP Oaxaca de Juárez, Oax., México",
+      "is_buyable": true,
+      "stops": 0,
+      "path": null,
+      "has_route_details": false,
+      "has_connections": false
+    },
+    "used_terminals": {
+      "t-tijuana-terminal-tijuana": {
+        "id": "t-tijuana-terminal-tijuana",
+        "name": "Terminal Tijuana Costa de Oro",
+        "city_id": "tijuana",
+        "city_name": "Tijuana",
+        "coordinates": {
+          "lat": 32.4950625,
+          "long": -116.9689375
+        },
+        "state_name": "Baja California",
+        "code": null,
+        "tags": [],
+        "directions": null
+      },
+      "t-oaxaca-de-juarez-terminal-oaxaca": {
+        "id": "t-oaxaca-de-juarez-terminal-oaxaca",
+        "name": "Terminal Oaxaca  Costa de Oro",
+        "city_id": "oaxaca-de-juarez",
+        "city_name": "Oaxaca de Juárez",
+        "coordinates": {
+          "lat": 17.0599375,
+          "long": -96.7356875
+        },
+        "state_name": "Oaxaca",
+        "code": null,
+        "tags": [],
+        "directions": null
+      }
+    },
+    "source_line_identity": {
+      "name": "Autobuses Costa de Oro",
+      "abbr": "cdo",
+      "transporter_name": "Autobuses Costa de Oro",
+      "service_type": "economic",
+      "ticket_counter_exchange": true,
+      "ally": true,
+      "allows_seat_selection": false
+    }
+  },
+  {
+    "query_id": "cs_seller_query_bcc206cc3c8a82d8",
+    "requested_service_date": "2026-11-07",
+    "returned_service_date": "2026-11-07",
+    "retrieved_at": "2026-11-03",
+    "source_result_created_at": "2026-10-23T19:13:23.128-06:00",
+    "source_state": "finished",
+    "response_sha256": "95acfd2cc6b2fde236e3a19f62adad131d35bc71d85d5add085e8107f1e96d09",
+    "source_offer": {
+      "id": "terminal-tijuana-costa-de-oro_terminal-oaxaca-costa-de-oro_07nov261300_10759476_9",
+      "origin_id": "t-tijuana-terminal-tijuana",
+      "destination_id": "t-oaxaca-de-juarez-terminal-oaxaca",
+      "origin_code": "terminal-tijuana-costa-de-oro",
+      "destination_code": "terminal-oaxaca-costa-de-oro",
+      "departure": "2026-11-07T13:00:00",
+      "arrival": "2026-11-07T15:00:00",
+      "duration": 120,
+      "pricing": {
+        "amount": 3200.0,
+        "taxes": 0.0,
+        "discount_type": null,
+        "total_base": 3200.0,
+        "discount_base": 0,
+        "total": 3200.0,
+        "office_price": null,
+        "discount_availability": null,
+        "provider_discount": null,
+        "total_before_discount": 3200.0,
+        "provider_discounts": [],
+        "meta": null,
+        "wallet_points": 0,
+        "markup": 416.0,
+        "total_with_markup": 3616.0,
+        "total_base_with_markup": 3616.0,
+        "total_before_discount_with_markup": 3616.0
+      },
+      "availability": 44,
+      "capacity": 44,
+      "service": "Económico",
+      "line_id": "cdo",
+      "origin_address": "F2WJ+2C Tijuana, Baja California, México",
+      "destination_address": "3757+XP Oaxaca de Juárez, Oax., México",
+      "is_buyable": true,
+      "stops": 0,
+      "path": null,
+      "has_route_details": false,
+      "has_connections": false
+    },
+    "used_terminals": {
+      "t-tijuana-terminal-tijuana": {
+        "id": "t-tijuana-terminal-tijuana",
+        "name": "Terminal Tijuana Costa de Oro",
+        "city_id": "tijuana",
+        "city_name": "Tijuana",
+        "coordinates": {
+          "lat": 32.4950625,
+          "long": -116.9689375
+        },
+        "state_name": "Baja California",
+        "code": null,
+        "tags": [],
+        "directions": null
+      },
+      "t-oaxaca-de-juarez-terminal-oaxaca": {
+        "id": "t-oaxaca-de-juarez-terminal-oaxaca",
+        "name": "Terminal Oaxaca  Costa de Oro",
+        "city_id": "oaxaca-de-juarez",
+        "city_name": "Oaxaca de Juárez",
+        "coordinates": {
+          "lat": 17.0599375,
+          "long": -96.7356875
+        },
+        "state_name": "Oaxaca",
+        "code": null,
+        "tags": [],
+        "directions": null
+      }
+    },
+    "source_line_identity": {
+      "name": "Autobuses Costa de Oro",
+      "abbr": "cdo",
+      "transporter_name": "Autobuses Costa de Oro",
+      "service_type": "economic",
+      "ticket_counter_exchange": true,
+      "ally": true,
+      "allows_seat_selection": false
+    }
+  },
+  {
+    "query_id": "cs_seller_query_f7606b1c3f232ee8",
+    "requested_service_date": "2026-11-08",
+    "returned_service_date": "2026-11-08",
+    "retrieved_at": "2026-11-03",
+    "source_result_created_at": "2026-10-24T19:13:22.118-06:00",
+    "source_state": "pending",
+    "response_sha256": "6bd008e8f287bba44316071b09e7b23bbf651cbb1168d8c4e87415e868d8ca08",
+    "source_offer": {
+      "id": "terminal-tijuana-costa-de-oro_terminal-oaxaca-costa-de-oro_08nov261300_10761755_9",
+      "origin_id": "t-tijuana-terminal-tijuana",
+      "destination_id": "t-oaxaca-de-juarez-terminal-oaxaca",
+      "origin_code": "terminal-tijuana-costa-de-oro",
+      "destination_code": "terminal-oaxaca-costa-de-oro",
+      "departure": "2026-11-08T13:00:00",
+      "arrival": "2026-11-08T15:00:00",
+      "duration": 120,
+      "pricing": {
+        "amount": 3200.0,
+        "taxes": 0.0,
+        "discount_type": null,
+        "total_base": 3200.0,
+        "discount_base": 0,
+        "total": 3200.0,
+        "office_price": null,
+        "discount_availability": null,
+        "provider_discount": null,
+        "total_before_discount": 3200.0,
+        "provider_discounts": [],
+        "meta": null,
+        "wallet_points": 0,
+        "markup": 416.0,
+        "total_with_markup": 3616.0,
+        "total_base_with_markup": 3616.0,
+        "total_before_discount_with_markup": 3616.0
+      },
+      "availability": 44,
+      "capacity": 44,
+      "service": "Económico",
+      "line_id": "cdo",
+      "origin_address": "F2WJ+2C Tijuana, Baja California, México",
+      "destination_address": "3757+XP Oaxaca de Juárez, Oax., México",
+      "is_buyable": true,
+      "stops": 0,
+      "path": null,
+      "has_route_details": false,
+      "has_connections": false
+    },
+    "used_terminals": {
+      "t-tijuana-terminal-tijuana": {
+        "id": "t-tijuana-terminal-tijuana",
+        "name": "Terminal Tijuana Costa de Oro",
+        "city_id": "tijuana",
+        "city_name": "Tijuana",
+        "coordinates": {
+          "lat": 32.4950625,
+          "long": -116.9689375
+        },
+        "state_name": "Baja California",
+        "code": null,
+        "tags": [],
+        "directions": null
+      },
+      "t-oaxaca-de-juarez-terminal-oaxaca": {
+        "id": "t-oaxaca-de-juarez-terminal-oaxaca",
+        "name": "Terminal Oaxaca  Costa de Oro",
+        "city_id": "oaxaca-de-juarez",
+        "city_name": "Oaxaca de Juárez",
+        "coordinates": {
+          "lat": 17.0599375,
+          "long": -96.7356875
+        },
+        "state_name": "Oaxaca",
+        "code": null,
+        "tags": [],
+        "directions": null
+      }
+    },
+    "source_line_identity": {
+      "name": "Autobuses Costa de Oro",
+      "abbr": "cdo",
+      "transporter_name": "Autobuses Costa de Oro",
+      "service_type": "economic",
+      "ticket_counter_exchange": true,
+      "ally": true,
+      "allows_seat_selection": false
+    }
+  },
+  {
+    "query_id": "cs_seller_query_aa6dbd2b39155d90",
+    "requested_service_date": "2026-11-09",
+    "returned_service_date": "2026-11-09",
+    "retrieved_at": "2026-11-03",
+    "source_result_created_at": "2026-09-14T16:54:27.777-06:00",
+    "source_state": "finished",
+    "response_sha256": "2e0130d0752b6611c22ae84182ff9abf17bf90a01de199fd3eca6b516a1dc792",
+    "source_offer": {
+      "id": "terminal-tijuana-costa-de-oro_terminal-oaxaca-costa-de-oro_09nov261300_10764094_9",
+      "origin_id": "t-tijuana-terminal-tijuana",
+      "destination_id": "t-oaxaca-de-juarez-terminal-oaxaca",
+      "origin_code": "terminal-tijuana-costa-de-oro",
+      "destination_code": "terminal-oaxaca-costa-de-oro",
+      "departure": "2026-11-09T13:00:00",
+      "arrival": "2026-11-09T15:00:00",
+      "duration": 120,
+      "pricing": {
+        "amount": 3200.0,
+        "taxes": 0.0,
+        "discount_type": null,
+        "total_base": 3200.0,
+        "discount_base": 0,
+        "total": 3200.0,
+        "office_price": null,
+        "discount_availability": null,
+        "provider_discount": null,
+        "total_before_discount": 3200.0,
+        "provider_discounts": [],
+        "meta": null,
+        "wallet_points": 0,
+        "markup": 416.0,
+        "total_with_markup": 3616.0,
+        "total_base_with_markup": 3616.0,
+        "total_before_discount_with_markup": 3616.0
+      },
+      "availability": 44,
+      "capacity": 44,
+      "service": "Económico",
+      "line_id": "cdo",
+      "origin_address": "F2WJ+2C Tijuana, Baja California, México",
+      "destination_address": "3757+XP Oaxaca de Juárez, Oax., México",
+      "is_buyable": true,
+      "stops": 0,
+      "path": null,
+      "has_route_details": false,
+      "has_connections": false
+    },
+    "used_terminals": {
+      "t-tijuana-terminal-tijuana": {
+        "id": "t-tijuana-terminal-tijuana",
+        "name": "Terminal Tijuana Costa de Oro",
+        "city_id": "tijuana",
+        "city_name": "Tijuana",
+        "coordinates": {
+          "lat": 32.4950625,
+          "long": -116.9689375
+        },
+        "state_name": "Baja California",
+        "code": null,
+        "tags": [],
+        "directions": null
+      },
+      "t-oaxaca-de-juarez-terminal-oaxaca": {
+        "id": "t-oaxaca-de-juarez-terminal-oaxaca",
+        "name": "Terminal Oaxaca  Costa de Oro",
+        "city_id": "oaxaca-de-juarez",
+        "city_name": "Oaxaca de Juárez",
+        "coordinates": {
+          "lat": 17.0599375,
+          "long": -96.7356875
+        },
+        "state_name": "Oaxaca",
+        "code": null,
+        "tags": [],
+        "directions": null
+      }
+    },
+    "source_line_identity": {
+      "name": "Autobuses Costa de Oro",
+      "abbr": "cdo",
+      "transporter_name": "Autobuses Costa de Oro",
+      "service_type": "economic",
+      "ticket_counter_exchange": true,
+      "ally": true,
+      "allows_seat_selection": false
+    }
+  },
+  {
+    "query_id": "cs_seller_query_a1e297eca675b731",
+    "requested_service_date": "2026-11-16",
+    "returned_service_date": "2026-11-16",
+    "retrieved_at": "2026-11-03",
+    "source_result_created_at": "2026-11-01T18:02:29.373-06:00",
+    "source_state": "finished",
+    "response_sha256": "2acf739dd208eb559c3f7fd42c446f23e628e7423edda519801551c48c8b6c7a",
+    "source_offer": {
+      "id": "terminal-tijuana-costa-de-oro_terminal-oaxaca-costa-de-oro_16nov261300_10780301_9",
+      "origin_id": "t-tijuana-terminal-tijuana",
+      "destination_id": "t-oaxaca-de-juarez-terminal-oaxaca",
+      "origin_code": "terminal-tijuana-costa-de-oro",
+      "destination_code": "terminal-oaxaca-costa-de-oro",
+      "departure": "2026-11-16T13:00:00",
+      "arrival": "2026-11-16T15:00:00",
+      "duration": 120,
+      "pricing": {
+        "amount": 3200.0,
+        "taxes": 0.0,
+        "discount_type": null,
+        "total_base": 3200.0,
+        "discount_base": 0,
+        "total": 3200.0,
+        "office_price": null,
+        "discount_availability": null,
+        "provider_discount": null,
+        "total_before_discount": 3200.0,
+        "provider_discounts": [],
+        "meta": null,
+        "wallet_points": 0,
+        "markup": 416.0,
+        "total_with_markup": 3616.0,
+        "total_base_with_markup": 3616.0,
+        "total_before_discount_with_markup": 3616.0
+      },
+      "availability": 44,
+      "capacity": 44,
+      "service": "Económico",
+      "line_id": "cdo",
+      "origin_address": "F2WJ+2C Tijuana, Baja California, México",
+      "destination_address": "3757+XP Oaxaca de Juárez, Oax., México",
+      "is_buyable": true,
+      "stops": 0,
+      "path": null,
+      "has_route_details": false,
+      "has_connections": false
+    },
+    "used_terminals": {
+      "t-tijuana-terminal-tijuana": {
+        "id": "t-tijuana-terminal-tijuana",
+        "name": "Terminal Tijuana Costa de Oro",
+        "city_id": "tijuana",
+        "city_name": "Tijuana",
+        "coordinates": {
+          "lat": 32.4950625,
+          "long": -116.9689375
+        },
+        "state_name": "Baja California",
+        "code": null,
+        "tags": [],
+        "directions": null
+      },
+      "t-oaxaca-de-juarez-terminal-oaxaca": {
+        "id": "t-oaxaca-de-juarez-terminal-oaxaca",
+        "name": "Terminal Oaxaca  Costa de Oro",
+        "city_id": "oaxaca-de-juarez",
+        "city_name": "Oaxaca de Juárez",
+        "coordinates": {
+          "lat": 17.0599375,
+          "long": -96.7356875
+        },
+        "state_name": "Oaxaca",
+        "code": null,
+        "tags": [],
+        "directions": null
+      }
+    },
+    "source_line_identity": {
+      "name": "Autobuses Costa de Oro",
+      "abbr": "cdo",
+      "transporter_name": "Autobuses Costa de Oro",
+      "service_type": "economic",
+      "ticket_counter_exchange": true,
+      "ally": true,
+      "allows_seat_selection": false
+    }
+  },
+  {
+    "query_id": "cs_seller_query_e3eb7b4b779ccf73",
+    "requested_service_date": "2026-11-29",
+    "returned_service_date": "2026-11-29",
+    "retrieved_at": "2026-11-03",
+    "source_result_created_at": "2026-03-27T18:25:47.249-06:00",
+    "source_state": "finished",
+    "response_sha256": "f4c921ee1bcad9c9286649367275c610eab211ce1b550ae1ec0a88c30cd0e1f0",
+    "source_offer": {
+      "id": "terminal-tijuana-costa-de-oro_terminal-oaxaca-costa-de-oro_29nov261300_10810331_9",
+      "origin_id": "t-tijuana-terminal-tijuana",
+      "destination_id": "t-oaxaca-de-juarez-terminal-oaxaca",
+      "origin_code": "terminal-tijuana-costa-de-oro",
+      "destination_code": "terminal-oaxaca-costa-de-oro",
+      "departure": "2026-11-29T13:00:00",
+      "arrival": "2026-11-29T15:00:00",
+      "duration": 120,
+      "pricing": {
+        "amount": 3200.0,
+        "taxes": 0.0,
+        "discount_type": null,
+        "total_base": 3200.0,
+        "discount_base": 0,
+        "total": 3200.0,
+        "office_price": null,
+        "discount_availability": null,
+        "provider_discount": null,
+        "total_before_discount": 3200.0,
+        "provider_discounts": [],
+        "meta": null,
+        "wallet_points": 0,
+        "markup": 416.0,
+        "total_with_markup": 3616.0,
+        "total_base_with_markup": 3616.0,
+        "total_before_discount_with_markup": 3616.0
+      },
+      "availability": 44,
+      "capacity": 44,
+      "service": "Económico",
+      "line_id": "cdo",
+      "origin_address": "F2WJ+2C Tijuana, Baja California, México",
+      "destination_address": "3757+XP Oaxaca de Juárez, Oax., México",
+      "is_buyable": true,
+      "stops": 0,
+      "path": null,
+      "has_route_details": false,
+      "has_connections": false
+    },
+    "used_terminals": {
+      "t-tijuana-terminal-tijuana": {
+        "id": "t-tijuana-terminal-tijuana",
+        "name": "Terminal Tijuana Costa de Oro",
+        "city_id": "tijuana",
+        "city_name": "Tijuana",
+        "coordinates": {
+          "lat": 32.4950625,
+          "long": -116.9689375
+        },
+        "state_name": "Baja California",
+        "code": null,
+        "tags": [],
+        "directions": null
+      },
+      "t-oaxaca-de-juarez-terminal-oaxaca": {
+        "id": "t-oaxaca-de-juarez-terminal-oaxaca",
+        "name": "Terminal Oaxaca  Costa de Oro",
+        "city_id": "oaxaca-de-juarez",
+        "city_name": "Oaxaca de Juárez",
+        "coordinates": {
+          "lat": 17.0599375,
+          "long": -96.7356875
+        },
+        "state_name": "Oaxaca",
+        "code": null,
+        "tags": [],
+        "directions": null
+      }
+    },
+    "source_line_identity": {
+      "name": "Autobuses Costa de Oro",
+      "abbr": "cdo",
+      "transporter_name": "Autobuses Costa de Oro",
+      "service_type": "economic",
+      "ticket_counter_exchange": true,
+      "ally": true,
+      "allows_seat_selection": false
+    }
+  },
+  {
+    "query_id": "cs_seller_query_8b9b8ce7c65207c9",
+    "requested_service_date": "2026-11-03",
+    "returned_service_date": "2026-11-03",
+    "retrieved_at": "2026-11-02",
+    "source_result_created_at": "2026-10-19T17:43:05.390-06:00",
+    "source_state": "finished",
+    "response_sha256": "c8c71a76c4652ea81c724dc0b84983494123a4c56486494e38fb07ced37ddf0a",
+    "source_offer": {
+      "id": "terminal-tijuana-costa-de-oro_terminal-puebla-costa-de-oro_03nov261300_10750171_9",
+      "origin_id": "t-tijuana-terminal-tijuana",
+      "destination_id": "t-puebla-terminal-puebla",
+      "origin_code": "terminal-tijuana-costa-de-oro",
+      "destination_code": "terminal-puebla-costa-de-oro",
+      "departure": "2026-11-03T13:00:00",
+      "arrival": "2026-11-04T10:00:00",
+      "duration": 1260,
+      "pricing": {
+        "amount": 3200.0,
+        "taxes": 0.0,
+        "discount_type": null,
+        "total_base": 3200.0,
+        "discount_base": 0,
+        "total": 3200.0,
+        "office_price": null,
+        "discount_availability": null,
+        "provider_discount": null,
+        "total_before_discount": 3200.0,
+        "provider_discounts": [],
+        "meta": null,
+        "wallet_points": 0,
+        "markup": 416.0,
+        "total_with_markup": 3616.0,
+        "total_base_with_markup": 3616.0,
+        "total_before_discount_with_markup": 3616.0
+      },
+      "availability": 44,
+      "capacity": 44,
+      "service": "Económico",
+      "line_id": "cdo",
+      "origin_address": "F2WJ+2C Tijuana, Baja California, México",
+      "destination_address": "3QCX+G4 Heroica Puebla de Zaragoza, Puebla, México",
+      "is_buyable": true,
+      "stops": 0,
+      "path": null,
+      "has_route_details": false,
+      "has_connections": false
+    },
+    "used_terminals": {
+      "t-tijuana-terminal-tijuana": {
+        "id": "t-tijuana-terminal-tijuana",
+        "name": "Terminal Tijuana Costa de Oro",
+        "city_id": "tijuana",
+        "city_name": "Tijuana",
+        "coordinates": {
+          "lat": 32.4950625,
+          "long": -116.9689375
+        },
+        "state_name": "Baja California",
+        "code": null,
+        "tags": [],
+        "directions": null
+      },
+      "t-puebla-terminal-puebla": {
+        "id": "t-puebla-terminal-puebla",
+        "name": "Terminal Puebla Costa de Oro",
+        "city_id": "puebla",
+        "city_name": "Puebla",
+        "coordinates": {
+          "lat": 19.0713125,
+          "long": -98.2021875
+        },
+        "state_name": "Puebla",
+        "code": null,
+        "tags": [],
+        "directions": null
+      }
+    },
+    "source_line_identity": {
+      "name": "Autobuses Costa de Oro",
+      "abbr": "cdo",
+      "transporter_name": "Autobuses Costa de Oro",
+      "service_type": "economic",
+      "ticket_counter_exchange": true,
+      "ally": true,
+      "allows_seat_selection": false
+    }
+  },
+  {
+    "query_id": "cs_seller_query_3d041ecd9a1ba63d",
+    "requested_service_date": "2026-11-07",
+    "returned_service_date": "2026-11-07",
+    "retrieved_at": "2026-11-03",
+    "source_result_created_at": "2026-10-23T19:12:53.458-06:00",
+    "source_state": "pending",
+    "response_sha256": "a4920ca57607f35422a6a59709997d0627f4efde9c8b814ae1ad0187b5e87eaa",
+    "source_offer": {
+      "id": "terminal-tijuana-costa-de-oro_terminal-puebla-costa-de-oro_07nov261300_10759477_9",
+      "origin_id": "t-tijuana-terminal-tijuana",
+      "destination_id": "t-puebla-terminal-puebla",
+      "origin_code": "terminal-tijuana-costa-de-oro",
+      "destination_code": "terminal-puebla-costa-de-oro",
+      "departure": "2026-11-07T13:00:00",
+      "arrival": "2026-11-08T10:00:00",
+      "duration": 1260,
+      "pricing": {
+        "amount": 3200.0,
+        "taxes": 0.0,
+        "discount_type": null,
+        "total_base": 3200.0,
+        "discount_base": 0,
+        "total": 3200.0,
+        "office_price": null,
+        "discount_availability": null,
+        "provider_discount": null,
+        "total_before_discount": 3200.0,
+        "provider_discounts": [],
+        "meta": null,
+        "wallet_points": 0,
+        "markup": 416.0,
+        "total_with_markup": 3616.0,
+        "total_base_with_markup": 3616.0,
+        "total_before_discount_with_markup": 3616.0
+      },
+      "availability": 44,
+      "capacity": 44,
+      "service": "Económico",
+      "line_id": "cdo",
+      "origin_address": "F2WJ+2C Tijuana, Baja California, México",
+      "destination_address": "3QCX+G4 Heroica Puebla de Zaragoza, Puebla, México",
+      "is_buyable": true,
+      "stops": 0,
+      "path": null,
+      "has_route_details": false,
+      "has_connections": false
+    },
+    "used_terminals": {
+      "t-tijuana-terminal-tijuana": {
+        "id": "t-tijuana-terminal-tijuana",
+        "name": "Terminal Tijuana Costa de Oro",
+        "city_id": "tijuana",
+        "city_name": "Tijuana",
+        "coordinates": {
+          "lat": 32.4950625,
+          "long": -116.9689375
+        },
+        "state_name": "Baja California",
+        "code": null,
+        "tags": [],
+        "directions": null
+      },
+      "t-puebla-terminal-puebla": {
+        "id": "t-puebla-terminal-puebla",
+        "name": "Terminal Puebla Costa de Oro",
+        "city_id": "puebla",
+        "city_name": "Puebla",
+        "coordinates": {
+          "lat": 19.0713125,
+          "long": -98.2021875
+        },
+        "state_name": "Puebla",
+        "code": null,
+        "tags": [],
+        "directions": null
+      }
+    },
+    "source_line_identity": {
+      "name": "Autobuses Costa de Oro",
+      "abbr": "cdo",
+      "transporter_name": "Autobuses Costa de Oro",
+      "service_type": "economic",
+      "ticket_counter_exchange": true,
+      "ally": true,
+      "allows_seat_selection": false
+    }
+  },
+  {
+    "query_id": "cs_seller_query_1cff119f7ecc97ed",
+    "requested_service_date": "2026-11-08",
+    "returned_service_date": "2026-11-08",
+    "retrieved_at": "2026-11-03",
+    "source_result_created_at": "2026-10-24T19:49:01.748-06:00",
+    "source_state": "pending",
+    "response_sha256": "1ae704044bc23393ba5c4a1f1a7c6d72c08b8ee00d36e6419bb539a3a11d6e8f",
+    "source_offer": {
+      "id": "terminal-tijuana-costa-de-oro_terminal-puebla-costa-de-oro_08nov261300_10761756_9",
+      "origin_id": "t-tijuana-terminal-tijuana",
+      "destination_id": "t-puebla-terminal-puebla",
+      "origin_code": "terminal-tijuana-costa-de-oro",
+      "destination_code": "terminal-puebla-costa-de-oro",
+      "departure": "2026-11-08T13:00:00",
+      "arrival": "2026-11-09T10:00:00",
+      "duration": 1260,
+      "pricing": {
+        "amount": 3200.0,
+        "taxes": 0.0,
+        "discount_type": null,
+        "total_base": 3200.0,
+        "discount_base": 0,
+        "total": 3200.0,
+        "office_price": null,
+        "discount_availability": null,
+        "provider_discount": null,
+        "total_before_discount": 3200.0,
+        "provider_discounts": [],
+        "meta": null,
+        "wallet_points": 0,
+        "markup": 416.0,
+        "total_with_markup": 3616.0,
+        "total_base_with_markup": 3616.0,
+        "total_before_discount_with_markup": 3616.0
+      },
+      "availability": 44,
+      "capacity": 44,
+      "service": "Económico",
+      "line_id": "cdo",
+      "origin_address": "F2WJ+2C Tijuana, Baja California, México",
+      "destination_address": "3QCX+G4 Heroica Puebla de Zaragoza, Puebla, México",
+      "is_buyable": true,
+      "stops": 0,
+      "path": null,
+      "has_route_details": false,
+      "has_connections": false
+    },
+    "used_terminals": {
+      "t-tijuana-terminal-tijuana": {
+        "id": "t-tijuana-terminal-tijuana",
+        "name": "Terminal Tijuana Costa de Oro",
+        "city_id": "tijuana",
+        "city_name": "Tijuana",
+        "coordinates": {
+          "lat": 32.4950625,
+          "long": -116.9689375
+        },
+        "state_name": "Baja California",
+        "code": null,
+        "tags": [],
+        "directions": null
+      },
+      "t-puebla-terminal-puebla": {
+        "id": "t-puebla-terminal-puebla",
+        "name": "Terminal Puebla Costa de Oro",
+        "city_id": "puebla",
+        "city_name": "Puebla",
+        "coordinates": {
+          "lat": 19.0713125,
+          "long": -98.2021875
+        },
+        "state_name": "Puebla",
+        "code": null,
+        "tags": [],
+        "directions": null
+      }
+    },
+    "source_line_identity": {
+      "name": "Autobuses Costa de Oro",
+      "abbr": "cdo",
+      "transporter_name": "Autobuses Costa de Oro",
+      "service_type": "economic",
+      "ticket_counter_exchange": true,
+      "ally": true,
+      "allows_seat_selection": false
+    }
+  },
+  {
+    "query_id": "cs_seller_query_7928af42a85994ee",
+    "requested_service_date": "2026-11-09",
+    "returned_service_date": "2026-11-09",
+    "retrieved_at": "2026-11-03",
+    "source_result_created_at": "2026-10-25T19:29:12.657-06:00",
+    "source_state": "pending",
+    "response_sha256": "34abc53e7cf0d2a6bab5bac993e2c449f9dd5ce91f3633fd86f8db2c9d015d9f",
+    "source_offer": {
+      "id": "terminal-tijuana-costa-de-oro_terminal-puebla-costa-de-oro_09nov261300_10764095_9",
+      "origin_id": "t-tijuana-terminal-tijuana",
+      "destination_id": "t-puebla-terminal-puebla",
+      "origin_code": "terminal-tijuana-costa-de-oro",
+      "destination_code": "terminal-puebla-costa-de-oro",
+      "departure": "2026-11-09T13:00:00",
+      "arrival": "2026-11-10T10:00:00",
+      "duration": 1260,
+      "pricing": {
+        "amount": 3200.0,
+        "taxes": 0.0,
+        "discount_type": null,
+        "total_base": 3200.0,
+        "discount_base": 0,
+        "total": 3200.0,
+        "office_price": null,
+        "discount_availability": null,
+        "provider_discount": null,
+        "total_before_discount": 3200.0,
+        "provider_discounts": [],
+        "meta": null,
+        "wallet_points": 0,
+        "markup": 416.0,
+        "total_with_markup": 3616.0,
+        "total_base_with_markup": 3616.0,
+        "total_before_discount_with_markup": 3616.0
+      },
+      "availability": 44,
+      "capacity": 44,
+      "service": "Económico",
+      "line_id": "cdo",
+      "origin_address": "F2WJ+2C Tijuana, Baja California, México",
+      "destination_address": "3QCX+G4 Heroica Puebla de Zaragoza, Puebla, México",
+      "is_buyable": true,
+      "stops": 0,
+      "path": null,
+      "has_route_details": false,
+      "has_connections": false
+    },
+    "used_terminals": {
+      "t-tijuana-terminal-tijuana": {
+        "id": "t-tijuana-terminal-tijuana",
+        "name": "Terminal Tijuana Costa de Oro",
+        "city_id": "tijuana",
+        "city_name": "Tijuana",
+        "coordinates": {
+          "lat": 32.4950625,
+          "long": -116.9689375
+        },
+        "state_name": "Baja California",
+        "code": null,
+        "tags": [],
+        "directions": null
+      },
+      "t-puebla-terminal-puebla": {
+        "id": "t-puebla-terminal-puebla",
+        "name": "Terminal Puebla Costa de Oro",
+        "city_id": "puebla",
+        "city_name": "Puebla",
+        "coordinates": {
+          "lat": 19.0713125,
+          "long": -98.2021875
+        },
+        "state_name": "Puebla",
+        "code": null,
+        "tags": [],
+        "directions": null
+      }
+    },
+    "source_line_identity": {
+      "name": "Autobuses Costa de Oro",
+      "abbr": "cdo",
+      "transporter_name": "Autobuses Costa de Oro",
+      "service_type": "economic",
+      "ticket_counter_exchange": true,
+      "ally": true,
+      "allows_seat_selection": false
+    }
+  },
+  {
+    "query_id": "cs_seller_query_d5b25a548fc86605",
+    "requested_service_date": "2026-11-16",
+    "returned_service_date": "2026-11-16",
+    "retrieved_at": "2026-11-03",
+    "source_result_created_at": "2026-10-31T19:03:48.591-06:00",
+    "source_state": "pending",
+    "response_sha256": "7943e93ad08774936e050f11c814306b0f51057d501269c04b8f5b660e63407a",
+    "source_offer": {
+      "id": "terminal-tijuana-costa-de-oro_terminal-puebla-costa-de-oro_16nov261300_10780302_9",
+      "origin_id": "t-tijuana-terminal-tijuana",
+      "destination_id": "t-puebla-terminal-puebla",
+      "origin_code": "terminal-tijuana-costa-de-oro",
+      "destination_code": "terminal-puebla-costa-de-oro",
+      "departure": "2026-11-16T13:00:00",
+      "arrival": "2026-11-17T10:00:00",
+      "duration": 1260,
+      "pricing": {
+        "amount": 3200.0,
+        "taxes": 0.0,
+        "discount_type": null,
+        "total_base": 3200.0,
+        "discount_base": 0,
+        "total": 3200.0,
+        "office_price": null,
+        "discount_availability": null,
+        "provider_discount": null,
+        "total_before_discount": 3200.0,
+        "provider_discounts": [],
+        "meta": null,
+        "wallet_points": 0,
+        "markup": 416.0,
+        "total_with_markup": 3616.0,
+        "total_base_with_markup": 3616.0,
+        "total_before_discount_with_markup": 3616.0
+      },
+      "availability": 44,
+      "capacity": 44,
+      "service": "Económico",
+      "line_id": "cdo",
+      "origin_address": "F2WJ+2C Tijuana, Baja California, México",
+      "destination_address": "3QCX+G4 Heroica Puebla de Zaragoza, Puebla, México",
+      "is_buyable": true,
+      "stops": 0,
+      "path": null,
+      "has_route_details": false,
+      "has_connections": false
+    },
+    "used_terminals": {
+      "t-tijuana-terminal-tijuana": {
+        "id": "t-tijuana-terminal-tijuana",
+        "name": "Terminal Tijuana Costa de Oro",
+        "city_id": "tijuana",
+        "city_name": "Tijuana",
+        "coordinates": {
+          "lat": 32.4950625,
+          "long": -116.9689375
+        },
+        "state_name": "Baja California",
+        "code": null,
+        "tags": [],
+        "directions": null
+      },
+      "t-puebla-terminal-puebla": {
+        "id": "t-puebla-terminal-puebla",
+        "name": "Terminal Puebla Costa de Oro",
+        "city_id": "puebla",
+        "city_name": "Puebla",
+        "coordinates": {
+          "lat": 19.0713125,
+          "long": -98.2021875
+        },
+        "state_name": "Puebla",
+        "code": null,
+        "tags": [],
+        "directions": null
+      }
+    },
+    "source_line_identity": {
+      "name": "Autobuses Costa de Oro",
+      "abbr": "cdo",
+      "transporter_name": "Autobuses Costa de Oro",
+      "service_type": "economic",
+      "ticket_counter_exchange": true,
+      "ally": true,
+      "allows_seat_selection": false
+    }
+  },
+  {
+    "query_id": "cs_seller_query_6bffaf20857b96ce",
+    "requested_service_date": "2026-11-29",
+    "returned_service_date": "2026-11-29",
+    "retrieved_at": "2026-11-03",
+    "source_result_created_at": "2026-11-03T02:07:50.218-06:00",
+    "source_state": "pending",
+    "response_sha256": "54e1f0a5aed018115e20e07ec4d44f068d0cc0492a703f2c81427d0ef8ed7248",
+    "source_offer": {
+      "id": "terminal-tijuana-costa-de-oro_terminal-puebla-costa-de-oro_29nov261300_10810332_9",
+      "origin_id": "t-tijuana-terminal-tijuana",
+      "destination_id": "t-puebla-terminal-puebla",
+      "origin_code": "terminal-tijuana-costa-de-oro",
+      "destination_code": "terminal-puebla-costa-de-oro",
+      "departure": "2026-11-29T13:00:00",
+      "arrival": "2026-11-30T10:00:00",
+      "duration": 1260,
+      "pricing": {
+        "amount": 3200.0,
+        "taxes": 0.0,
+        "discount_type": null,
+        "total_base": 3200.0,
+        "discount_base": 0,
+        "total": 3200.0,
+        "office_price": null,
+        "discount_availability": null,
+        "provider_discount": null,
+        "total_before_discount": 3200.0,
+        "provider_discounts": [],
+        "meta": null,
+        "wallet_points": 0,
+        "markup": 416.0,
+        "total_with_markup": 3616.0,
+        "total_base_with_markup": 3616.0,
+        "total_before_discount_with_markup": 3616.0
+      },
+      "availability": 44,
+      "capacity": 44,
+      "service": "Económico",
+      "line_id": "cdo",
+      "origin_address": "F2WJ+2C Tijuana, Baja California, México",
+      "destination_address": "3QCX+G4 Heroica Puebla de Zaragoza, Puebla, México",
+      "is_buyable": true,
+      "stops": 0,
+      "path": null,
+      "has_route_details": false,
+      "has_connections": false
+    },
+    "used_terminals": {
+      "t-tijuana-terminal-tijuana": {
+        "id": "t-tijuana-terminal-tijuana",
+        "name": "Terminal Tijuana Costa de Oro",
+        "city_id": "tijuana",
+        "city_name": "Tijuana",
+        "coordinates": {
+          "lat": 32.4950625,
+          "long": -116.9689375
+        },
+        "state_name": "Baja California",
+        "code": null,
+        "tags": [],
+        "directions": null
+      },
+      "t-puebla-terminal-puebla": {
+        "id": "t-puebla-terminal-puebla",
+        "name": "Terminal Puebla Costa de Oro",
+        "city_id": "puebla",
+        "city_name": "Puebla",
+        "coordinates": {
+          "lat": 19.0713125,
+          "long": -98.2021875
+        },
+        "state_name": "Puebla",
+        "code": null,
+        "tags": [],
+        "directions": null
+      }
+    },
+    "source_line_identity": {
+      "name": "Autobuses Costa de Oro",
+      "abbr": "cdo",
+      "transporter_name": "Autobuses Costa de Oro",
+      "service_type": "economic",
+      "ticket_counter_exchange": true,
+      "ally": true,
+      "allows_seat_selection": false
+    }
+  }
+]

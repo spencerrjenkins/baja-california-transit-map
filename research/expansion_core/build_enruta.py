@@ -3,6 +3,7 @@
 import hashlib,json
 from pathlib import Path
 from shapely.geometry import LineString
+from pyproj import Geod
 HERE=Path(__file__).resolve().parent
 ROOT=HERE.parents[1]
 BASE=json.loads((ROOT/'data/canonical.json').read_text())
@@ -13,6 +14,7 @@ TABLES=['sources','operators','routes','patterns','stops','pattern_stops','servi
 b={k:[] for k in TABLES};b['updates']={}
 facts=json.loads((HERE/'cache/enruta_route_facts.json').read_text());order=json.loads((HERE/'cache/enruta_routes.routes.json').read_text());assert len(facts)==len(order)==33
 all_stops={};stats={'catalog_records':33,'new_families':0,'source_patterns':0,'source_stops':0,'dated_operation_confirmed':False}
+geod=Geod(ellps='WGS84')
 for number,(item,target) in enumerate(zip(order,TARGETS)):
  entry=facts[item['id']];d=entry['facts'];uid=d['id'];sid='enruta_source_'+uid;pid='enruta_pattern_'+uid
  b['sources'].append(dict(id=sid,title='Tijuana en Ruta — '+d['name'].strip(),url=entry['url'],source_type='independent_community_route_catalog',publisher='Tijuana en Ruta',publication_date=None,retrieved_at='2026-11-02',source_created_at=d.get('created_at'),sha256=hashlib.sha256(json.dumps(d,sort_keys=True).encode()).hexdigest(),rights='No explicit open-data license located. Source rights retained; attributed route/coordinate/timing/fare facts for this research compilation. No photographs, reviews, creator identifiers, website code or basemap assets distributed.',terms_url='https://tijuanaenruta.com/es/terminos',notes='Catalog active flag and record creation timestamp do not independently establish operation or effective date. Some traces cover an out-and-return path despite endpoint wording.'))
@@ -36,6 +38,11 @@ for number,(item,target) in enumerate(zip(order,TARGETS)):
   if number==12:pattern['notes']+=' Catalog labels this Hongo Ruta2; actual extent is Tecate–La Rumorosa, corresponding to operator Ruta3. Numbering conflict retained.'
   if number==24:pattern['notes']+=' Catalog Villa del Sol wording conflicts with matching Carrusel–Villa Fontana trace; source-specific naming not independently resolved.'
   if number==28:pattern['notes']+=' Catalog Terrazas de la Presa wording conflicts with identical 5y10–Colinas de la Presa trace; no additional family counted.'
+  max_edge=max(geod.inv(a[0],a[1],z[0],z[1])[2] for a,z in zip(coords,coords[1:]))
+  if max_edge>5000:
+   pattern.update(geometry_confidence='coarse source trace; long consecutive-coordinate gaps, road alignment unverified',max_source_edge_metres=round(max_edge,3),quality_flag=pattern.get('quality_flag','coarse_source_geometry'),default_visibility=False)
+   pattern['notes']+=f' COARSE SOURCE GEOMETRY: longest consecutive-coordinate segment is {max_edge/1000:.2f} km. Exact published coordinates retained; connecting chords are not verified traveled roads. This trace remains off by default.'
+   b['gaps'].append(dict(id=thispid+'_coarse_geometry',route_id=target,pattern_id=thispid,source_ids=[sid],category='source_geometry_long_chords',severity='high',status='unresolved',description=pattern['notes']))
   b['patterns'].append(pattern);stats['source_patterns']+=1
   for sr in d['route_stops']:
    s=sr['stop'];stopid='enruta_stop_'+s['id']

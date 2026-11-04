@@ -1,0 +1,264 @@
+{
+  "reviewed_at": "2026-11-03",
+  "scope": "Assigned southern subset of the 19-view current Google Earth Pro camera review: indices 4, 5, 13–18. Other agents/root review the remaining municipalities/views.",
+  "artifact_kml_sha256": "012eed1ade6b6530db86d626fb20594a90a85fbc5b3c6b3896311eadbdd70699",
+  "loaded_artifact_container_sha256": "832880bfbdc8e96b6c93db84462323567f85d498ba0cde2165185252abf489b2",
+  "application_observed": "Google Earth Pro",
+  "camera_method": "Camera-only KML fallback after native Apple Events failed; camera documents add no transit data. Actual camera API values were unavailable; eye altitude is read from each screenshot UI, not claimed as an API measurement.",
+  "views": [
+    {
+      "ordinal": 4,
+      "screenshot": "output/previews/google_earth_continuation/view_04_ensenada_city.png",
+      "screenshot_sha256": "2994b19a69a49e07e6b071e84ce02b292970894a0908eb532fa61afd9ca7e39d",
+      "captured_at": "2026-11-03T08:57:11.972205-08:00",
+      "navigation_method": "kml",
+      "requested_camera": {
+        "latitude": 31.86,
+        "longitude": -116.6,
+        "distance": 18000,
+        "tilt": 0,
+        "azimuth": 0
+      },
+      "actual_camera_api": null,
+      "visually_inspected": true,
+      "inspection_method": "Actual saved Google Earth Pro screenshot opened and visually read with view_image; not inferred from capture existence",
+      "view": "ensenada_city",
+      "eye_altitude_km_read_from_ui": 25.41,
+      "observed": [
+        "Several blue urban branches/loops and the long southbound spine render over Ensenada; purple/orange intercity corridors are also visible to the northwest.",
+        "Central de Autobuses de Ensenada, Central de Autobuses ABC Ensenada and ABC Plus Calle Sexta labels/markers appear in the central city. Their text overlaps in the terminal cluster at this scale.",
+        "The scene is geographically recognizable and overlays remain visible against satellite imagery; no giant cross-bay chord is apparent in the inspected frame."
+      ],
+      "limits": [
+        "This city-scale image does not resolve individual platform frontage, boarding side or stop-to-line distance. The terminal cluster cannot be certified as correctly aligned from this frame.",
+        "No route popup is open, and the source/evidence legend and individual layer folders are collapsed. Individual route identity, direction, calendar and current operation are not tested."
+      ],
+      "findings": [
+        "Central terminal label crowding is a visible usability issue; a closer terminal view is needed for the original stop/line concern."
+      ]
+    },
+    {
+      "ordinal": 5,
+      "screenshot": "output/previews/google_earth_continuation/view_05_ensenada_maneadero.png",
+      "screenshot_sha256": "76d00d7f1560fb0f43cd7ffbc565341dc39161199e4ef5a307ab991a6ca5a1e6",
+      "captured_at": "2026-11-03T08:57:18.051309-08:00",
+      "navigation_method": "kml",
+      "requested_camera": {
+        "latitude": 31.75,
+        "longitude": -116.58,
+        "distance": 18000,
+        "tilt": 0,
+        "azimuth": 0
+      },
+      "actual_camera_api": null,
+      "visually_inspected": true,
+      "inspection_method": "Actual saved Google Earth Pro screenshot opened and visually read with view_image; not inferred from capture existence",
+      "view": "ensenada_maneadero",
+      "eye_altitude_km_read_from_ui": 18.16,
+      "observed": [
+        "The blue north–south Ensenada/Maneadero spine is clearly drawn, with several rectangular/branching local segments to the east and west.",
+        "The default view has little point-label clutter and distinct road-following branch shapes remain readable over the developed/agricultural landscape."
+      ],
+      "limits": [
+        "Individual stops, precise street-side boarding and service names are not legible in this overview; no balloon is open.",
+        "Visible source traces do not certify current operation, full local coverage or a transfer between intersecting lines."
+      ],
+      "findings": [
+        "Road geometry is readable at overview scale, but useful boarding details still require the popup/tables or a closer view."
+      ]
+    },
+    {
+      "ordinal": 13,
+      "screenshot": "output/previews/google_earth_continuation/view_13_san_felipe.png",
+      "screenshot_sha256": "2b9d38d1442858ad501e364488afcb0788cdf43e929d890a30d955059826735d",
+      "captured_at": "2026-11-03T08:58:04.793757-08:00",
+      "navigation_method": "kml",
+      "requested_camera": {
+        "latitude": 31.02,
+        "longitude": -114.85,
+        "distance": 22000,
+        "tilt": 0,
+        "azimuth": 0
+      },
+      "actual_camera_api": null,
+      "visually_inspected": true,
+      "inspection_method": "Actual saved Google Earth Pro screenshot opened and visually read with view_image; not inferred from capture existence",
+      "view": "san_felipe",
+      "eye_altitude_km_read_from_ui": 33.01,
+      "observed": [
+        "A prominent orange intercity approach runs from the north into San Felipe and ends in a short angular/looping urban portion.",
+        "No dense local bus/taxi network or readable terminal label is visible in this default frame."
+      ],
+      "limits": [
+        "Sparse visible geometry is not proof that San Felipe has no local public transport. The operating urban/coastal roster remains unresolved.",
+        "COMUNDER/other restricted layers were not enabled or assessed; this frame does not test the Friday/Sunday school service or its source clock conflict."
+      ],
+      "findings": [
+        "The default map still looks sparse here; do not describe the capture as comprehensive local coverage."
+      ]
+    },
+    {
+      "ordinal": 14,
+      "screenshot": "output/previews/google_earth_continuation/view_14_san_quintin.png",
+      "screenshot_sha256": "fc14763bbc708614307e79e2a259ed545bb55430cbb89d7e1c1bffa2def2668f",
+      "captured_at": "2026-11-03T08:58:10.611202-08:00",
+      "navigation_method": "kml",
+      "requested_camera": {
+        "latitude": 30.55,
+        "longitude": -115.94,
+        "distance": 55000,
+        "tilt": 0,
+        "azimuth": 0
+      },
+      "actual_camera_api": null,
+      "visually_inspected": true,
+      "inspection_method": "Actual saved Google Earth Pro screenshot opened and visually read with view_image; not inferred from capture existence",
+      "view": "san_quintin",
+      "eye_altitude_km_read_from_ui": 65.31,
+      "observed": [
+        "Purple highway linework continues through the San Quintín/Lázaro Cárdenas area. An orange overlapping section and short branch are visible along the developed corridor.",
+        "The broad view has no dense urban/rural feeder network or clearly separable ABC terminal marker/label."
+      ],
+      "limits": [
+        "At roughly 65 km eye altitude, the 89.498 m unverified terminal-frontage offset cannot be resolved. The separate terminal-approach segments cannot be individually identified by source/ID in this capture.",
+        "Unlocated Amilpa Route 03 and CEJUM references do not acquire geometry from this view; restricted/on-demand layers are not tested."
+      ],
+      "findings": [
+        "A close camera around 30.52276271,-115.9304047 is needed to evaluate the ABC terminal reference relative to the mapped approach.",
+        "The image supports visible intercity geography, not an exhaustive San Quintín local network."
+      ]
+    },
+    {
+      "ordinal": 15,
+      "screenshot": "output/previews/google_earth_continuation/view_15_el_rosario.png",
+      "screenshot_sha256": "18ac68b52eec67aa445cbcc9a19f529338face6cf4f71101b223448400525818",
+      "captured_at": "2026-11-03T08:58:16.345582-08:00",
+      "navigation_method": "kml",
+      "requested_camera": {
+        "latitude": 30.05,
+        "longitude": -115.5,
+        "distance": 70000,
+        "tilt": 0,
+        "azimuth": 0
+      },
+      "actual_camera_api": null,
+      "visually_inspected": true,
+      "inspection_method": "Actual saved Google Earth Pro screenshot opened and visually read with view_image; not inferred from capture existence",
+      "view": "el_rosario",
+      "eye_altitude_km_read_from_ui": 76.54,
+      "observed": [
+        "A purple through-corridor follows the coast from the north and bends inland through the El Rosario region, continuing east/southeast across the frame.",
+        "No local feeder branches or readable boarding/terminal labels are visible in the default scene."
+      ],
+      "limits": [
+        "This broad highway overview cannot establish exact stopping, a public last-mile service or actual bus operation.",
+        "No absence conclusion follows for local, labor-related or flexible rural transport; their public eligibility/currentness remains a research gap."
+      ],
+      "findings": [
+        "The visible through-corridor is useful geographic context, while local rural coverage remains visibly thin."
+      ]
+    },
+    {
+      "ordinal": 16,
+      "screenshot": "output/previews/google_earth_continuation/view_16_cedros.png",
+      "screenshot_sha256": "b0eb1276d2a41b035b9f98621a8331d4fe51f339cbd91f3c790633add0d59945",
+      "captured_at": "2026-11-03T08:58:22.160670-08:00",
+      "navigation_method": "kml",
+      "requested_camera": {
+        "latitude": 28.13,
+        "longitude": -115.23,
+        "distance": 65000,
+        "tilt": 0,
+        "azimuth": 0
+      },
+      "actual_camera_api": null,
+      "visually_inspected": true,
+      "inspection_method": "Actual saved Google Earth Pro screenshot opened and visually read with view_image; not inferred from capture existence",
+      "view": "cedros",
+      "eye_altitude_km_read_from_ui": 78.54,
+      "observed": [
+        "The island and surrounding sea are visible with no discernible transit overlays or labeled passenger facilities in this default capture."
+      ],
+      "limits": [
+        "Air and uncertain/historical layers were not enabled; the blank transit view does not test the retained ASG air connections or their airport markers.",
+        "No island ground/taxi/boat access, arrival transfer or airport-to-town path was examined. This is not evidence that such services do not exist."
+      ],
+      "findings": [
+        "A separate enabled-air-layer and close airport/town review is necessary before claiming visual validation of island access."
+      ]
+    },
+    {
+      "ordinal": 17,
+      "screenshot": "output/previews/google_earth_continuation/view_17_transpeninsular.png",
+      "screenshot_sha256": "3097d3484ff0adb81fbedcc417e75913d2aa309d8604a6ff8ceb58686dd0b777",
+      "captured_at": "2026-11-03T08:58:28.368702-08:00",
+      "navigation_method": "kml",
+      "requested_camera": {
+        "latitude": 27.0,
+        "longitude": -113.0,
+        "distance": 800000,
+        "tilt": 0,
+        "azimuth": 0
+      },
+      "actual_camera_api": null,
+      "visually_inspected": true,
+      "inspection_method": "Actual saved Google Earth Pro screenshot opened and visually read with view_image; not inferred from capture existence",
+      "view": "transpeninsular",
+      "eye_altitude_km_read_from_ui": 807.98,
+      "observed": [
+        "Purple road-corridor linework is visible down the peninsula into Baja California Sur, with turns following the broad peninsula geography rather than a state-boundary cutoff.",
+        "Mainland purple corridors and a Hermosillo terminal label are also visible; no map line crosses directly over the Gulf in this default frame."
+      ],
+      "limits": [
+        "This continental-scale frame cannot establish which carriers/dates use each road section or distinguish overlapping direction/market patterns.",
+        "Exact terminals, current service status, full advertised trip identity and the distinction between verified versus approximate geometry require the legend/popups; neither was opened."
+      ],
+      "findings": [
+        "The regional continuation is visible beyond Baja California, but the capture is only a geographic overview, not through-vehicle or operating-service verification."
+      ]
+    },
+    {
+      "ordinal": 18,
+      "screenshot": "output/previews/google_earth_continuation/view_18_mainland_continuations.png",
+      "screenshot_sha256": "4053c797eac5b1f56698e91bad78ab61f18fc935f9cecda6a4fa02736640ab77",
+      "captured_at": "2026-11-03T08:58:34.160845-08:00",
+      "navigation_method": "kml",
+      "requested_camera": {
+        "latitude": 27.0,
+        "longitude": -108.0,
+        "distance": 1700000,
+        "tilt": 0,
+        "azimuth": 0
+      },
+      "actual_camera_api": null,
+      "visually_inspected": true,
+      "inspection_method": "Actual saved Google Earth Pro screenshot opened and visually read with view_image; not inferred from capture existence",
+      "view": "mainland_continuations",
+      "eye_altitude_km_read_from_ui": 1720.29,
+      "observed": [
+        "Purple linework extends beyond Baja California through the Sonora/Sinaloa mainland corridor and toward Jalisco/central Mexico.",
+        "White terminal labels are readable around Hermosillo, Mazatlán and Central Zapopan; Mexico City terminal text is partly at the lower edge.",
+        "Northern gateway/terminal labels overlap in the upper-left cluster; the very broad map does not make individual operators or directions separable."
+      ],
+      "limits": [
+        "The frame does not contain every full route endpoint completely, and it cannot establish unique vehicle runs or service-specific highway choice.",
+        "No route balloon, fare/calendar record, cross-border processing or interchange access was inspected."
+      ],
+      "findings": [
+        "The map now presents substantial mainland continuation rather than a state-only network; terminal decluttering and close source-specific inspection remain necessary."
+      ]
+    }
+  ],
+  "common_observations": [
+    "The Places pane shows an older dataset entry unchecked and the current dataset with a mixed-selection marker; camera-only QA documents accumulate below. Their presence is not evidence of duplicated transit geometry.",
+    "The main dataset folder and layer controls are collapsed in these captures. The review does not visually verify each individual layer toggle.",
+    "Colored route geometry is visible against native Earth imagery in the mainland/city views; all reviewed frames are camera views with no native popup open."
+  ],
+  "limits": [
+    "No native Earth balloon layout was tested by these screenshots. The separate 15-case browser audit remains browser-only.",
+    "Eligibility, historical/uncertain, air and dense individual-stop layers were not deliberately enabled in this review; do not claim their native rendering was verified.",
+    "Imagery dates printed by Earth vary by view and are basemap dates, not transit operation verification dates.",
+    "At broad eye altitudes, no stop/line alignment, exact frontage, terminal entrance, route continuity at street scale or current boarding accessibility can be certified.",
+    "Sparse or blank visible overlays are not proof of no service. No field observation, exhaustive roster or service-date confirmation is asserted."
+  ]
+}

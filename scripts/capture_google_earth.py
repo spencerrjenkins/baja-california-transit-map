@@ -2,6 +2,7 @@
 """Optional macOS-only capture of the Google Earth window, never the desktop."""
 import ctypes as c
 import argparse
+import plistlib
 import platform
 import subprocess
 from pathlib import Path
@@ -24,12 +25,19 @@ def main(output=None):
         number=c.c_int();cf.CFNumberGetValue(obj,3,c.byref(number));return number.value
     windows=cg.CGWindowListCopyWindowInfo(1,0)
     if not windows:raise SystemExit("No accessible on-screen window list.")
-    for i in range(cf.CFArrayGetCount(windows)):
-        w=cf.CFArrayGetValueAtIndex(windows,i);get=lambda k:cf.CFDictionaryGetValue(w,keys[k])
-        if "Google Earth" in string(get("kCGWindowOwnerName")) and integer(get("kCGWindowLayer"))==0:
-            path=Path(output) if output else ROOT/"output/previews/google_earth_window.png";path.parent.mkdir(parents=True,exist_ok=True)
-            subprocess.run(["screencapture","-x","-l",str(integer(get("kCGWindowNumber"))),str(path)],check=True)
-            print(path);return
+    # Select the largest application window, not a small modal sheet that
+    # screencapture cannot necessarily render independently.
+    cf.CFPropertyListCreateData.argtypes=[c.c_void_p,c.c_void_p,c.c_long,c.c_ulong,c.c_void_p];cf.CFPropertyListCreateData.restype=c.c_void_p
+    cf.CFDataGetLength.argtypes=[c.c_void_p];cf.CFDataGetLength.restype=c.c_long
+    cf.CFDataGetBytePtr.argtypes=[c.c_void_p];cf.CFDataGetBytePtr.restype=c.POINTER(c.c_ubyte)
+    serialized=cf.CFPropertyListCreateData(None,windows,100,0,None)
+    rows=plistlib.loads(c.string_at(cf.CFDataGetBytePtr(serialized),cf.CFDataGetLength(serialized)))
+    candidates=[w for w in rows if 'Google Earth' in w.get('kCGWindowOwnerName','') and w.get('kCGWindowLayer')==0]
+    candidates.sort(key=lambda w:w.get('kCGWindowBounds',{}).get('Width',0)*w.get('kCGWindowBounds',{}).get('Height',0),reverse=True)
+    for w in candidates:
+        path=Path(output) if output else ROOT/"output/previews/google_earth_window.png";path.parent.mkdir(parents=True,exist_ok=True)
+        result=subprocess.run(["screencapture","-x","-l",str(w['kCGWindowNumber']),str(path)])
+        if result.returncode==0:print(path);return
     raise SystemExit("No Google Earth window found; no screen capture taken.")
 
 

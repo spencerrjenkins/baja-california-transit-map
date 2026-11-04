@@ -1,0 +1,152 @@
+{
+  "source_url": "https://ruta-13.com/corredortecate.svg",
+  "source_embedded_image_pixels": [
+    1281,
+    783
+  ],
+  "source_map_sha256": "4a11f6154c6e5a226ae2f302d503ddf8724444b0ef96fd32efb7455ac5583228",
+  "source_map_effective_date": null,
+  "method": "Axis-aligned affine registration in EPSG3857 of the published rural red MEX2 trace against the same named OSM MEX2 road. Iterative nearest-line least squares; raw image is not packaged. Held-out locality/city junction checks are separate. Manually digitized source colored lines are transformed without snapping.",
+  "affine_epsg3857": {
+    "x_scale_metres_per_pixel": 16.57047857168721,
+    "x_offset_metres": -12997206.026348513,
+    "y_scale_metres_per_pixel": -16.556512664970942,
+    "y_offset_metres": 3839889.2424416076
+  },
+  "rural_training": {
+    "source_x_range": [
+      240,
+      728
+    ],
+    "points": 245,
+    "median_reference_difference_metres_epsg3857": 2.958715125494227,
+    "max_reference_difference_metres_epsg3857": 17.246767540593197
+  },
+  "held_out_spot_checks": [
+    {
+      "label": "Villa del Campo / Calle Paseo del Campo cross street",
+      "source_pixel": [
+        151,
+        620
+      ],
+      "osm_node_id": 1769506839,
+      "reference_lonlat": [
+        -116.7333628,
+        32.5035877
+      ],
+      "reference_difference_metres_epsg3857": 27.351,
+      "used_in_rural_curve_fit": false,
+      "scope": "Manual held-out map/road-topology spot check, not an independent survey or validation of bus turns."
+    },
+    {
+      "label": "Free MEX2 / Villa del Campo access junction",
+      "source_pixel": [
+        236,
+        745
+      ],
+      "osm_node_id": 3192309482,
+      "reference_lonlat": [
+        -116.7207082,
+        32.4881329
+      ],
+      "reference_difference_metres_epsg3857": 6.326,
+      "used_in_rural_curve_fit": false,
+      "scope": "Manual held-out map/road-topology spot check, not an independent survey or validation of bus turns."
+    },
+    {
+      "label": "Paseo J. María Morelos y Pavón / Calle Guadalajara",
+      "source_pixel": [
+        963,
+        48
+      ],
+      "osm_node_id": 1911001996,
+      "reference_lonlat": [
+        -116.6123816,
+        32.5753811
+      ],
+      "reference_difference_metres_epsg3857": 24.514,
+      "used_in_rural_curve_fit": false,
+      "scope": "Manual held-out map/road-topology spot check, not an independent survey or validation of bus turns."
+    }
+  ],
+  "allowance_metres_for_map_display": 250,
+  "positional_accuracy_metres": null,
+  "source_vertex_reference_comparison": "tecate_digitized_alignment.json",
+  "limits": [
+    "Reference-fit residuals describe registration to the road reference, not actual bus-path or boarding accuracy.",
+    "Manual source diagram generalized turns and urban offsets remain. Use a conservative250m display allowance, not a measured confidence bound.",
+    "Do not use endpoint markers as exact boarding bays, accessible paths or street-side stops.",
+    "Primary source has no effective date; November2026 operation, schedule and fare remain unverified.",
+    "Main line and two divergent city branches are retained as an unsegmented MultiLineString. No inferred reverse direction, one-way movement or extra service family.",
+    "Underlying map/cartography not redistributed; derived coordinate facts retain primary source rights and OSM attribution."
+  ],
+  "point_geography_overlay": [
+    {
+      "stop_id": "cn_amarillos_map_reference_1_1",
+      "source_coordinates": [
+        -116.6144757,
+        32.5562365
+      ],
+      "source_or_assigned_municipality": "Tecate",
+      "inegi_current_geo_statistical_overlay": [
+        "Tecate"
+      ]
+    },
+    {
+      "stop_id": "cn_amarillos_map_reference_1_2",
+      "source_coordinates": [
+        -116.6148452,
+        32.556218
+      ],
+      "source_or_assigned_municipality": "Tecate",
+      "inegi_current_geo_statistical_overlay": [
+        "Tecate"
+      ]
+    },
+    {
+      "stop_id": "cn_amarillos_map_reference_2_1",
+      "source_coordinates": [
+        -116.6598027,
+        32.5697892
+      ],
+      "source_or_assigned_municipality": "Tecate",
+      "inegi_current_geo_statistical_overlay": [
+        "Tecate"
+      ]
+    },
+    {
+      "stop_id": "cn_amarillos_map_reference_2_2",
+      "source_coordinates": [
+        -116.6595047,
+        32.5698288
+      ],
+      "source_or_assigned_municipality": "Tecate",
+      "inegi_current_geo_statistical_overlay": [
+        "Tecate"
+      ]
+    },
+    {
+      "stop_id": "cn_ruta13_tecate_villa_del_campo_map_reference",
+      "source_coordinates": [
+        -116.73356,
+        32.5081809
+      ],
+      "source_or_assigned_municipality": "Tijuana",
+      "inegi_current_geo_statistical_overlay": [
+        "Tijuana"
+      ]
+    },
+    {
+      "stop_id": "cn_ruta13_tecate_andalucia_map_reference",
+      "source_coordinates": [
+        -116.5844071,
+        32.566109
+      ],
+      "source_or_assigned_municipality": "Tecate",
+      "inegi_current_geo_statistical_overlay": [
+        "Tecate"
+      ]
+    }
+  ],
+  "boundary_note": "INEGI December2025 geo-statistical reference transformed toWGS84; not a legal boundary adjudication."
+}

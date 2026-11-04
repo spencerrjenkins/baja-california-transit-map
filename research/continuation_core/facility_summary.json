@@ -1,0 +1,12 @@
+{
+  "mapped_source_points": 26,
+  "source_classification_conflicts": 2,
+  "municipality_counts": {
+    "Tecate": 1,
+    "Tijuana": 20,
+    "Mexicali": 1,
+    "Ensenada": 2,
+    "San Quintín": 2
+  },
+  "no_service_areas_inferred": true
+}

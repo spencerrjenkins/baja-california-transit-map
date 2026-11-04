@@ -22,10 +22,12 @@ import sqlite3
 import subprocess
 import sys
 import time
+import unicodedata
 import zipfile
 from collections import Counter, defaultdict
 from datetime import date, datetime, timedelta, timezone
 from pathlib import Path, PurePosixPath
+from urllib.parse import urlsplit
 from zoneinfo import ZoneInfo, ZoneInfoNotFoundError
 
 # Source-preserving long route coordinates and factual JSON arrays legitimately
@@ -109,6 +111,53 @@ def clock_seconds(value):
     if not match or int(match[2]) > 59 or int(match[3] or 0) > 59:
         raise ValueError(str(value))
     return int(match[1])*3600 + int(match[2])*60 + int(match[3] or 0)
+
+
+def currency_uncertainty_stated(record):
+    """Require an explicit currency qualification, not unrelated uncertainty."""
+    text = " ".join(str(record.get(k) or "") for k in [
+        "notes", "currency_notes", "currency_uncertainty_reason",
+    ]).lower()
+    return any(re.search(pattern, text) for pattern in [
+        r"\b(?:iso(?:\s*4217)?\s+)?currency(?:\s+code)?\s+(?:(?:is|was|remains?)\s+)?(?:unknown|unconfirmed|uncertain|unspecified|null|not\s+(?:stated|specified|printed|identified|established|verified))\b",
+        r"\bno\s+printed\s+(?:iso(?:\s*4217)?\s+)?currency(?:\s+code)?\b",
+        r"\bno\s+(?:iso(?:\s*4217)?\s+)?currency(?:\s+code)?\s+(?:is\s+)?(?:printed|stated|specified|identified|provided)\b",
+        r"\bmoneda\s+(?:(?:es|esta|está)\s+)?(?:desconocida|sin\s+confirmar|no\s+(?:indicada|especificada|confirmada))\b",
+    ])
+
+
+def qualified_symbol_only_currency(row, sources):
+    """An original numeric price may survive without an invented ISO code.
+
+    Null is intentional only when the fare retains the printed symbol/amount,
+    explicitly explains its currency uncertainty, and cites a traceable source
+    that also documents the limitation. A symbol alone never selects an ISO
+    currency or excuses an unsupported non-null code.
+    """
+    if "currency" not in row or row["currency"] is not None:
+        return False
+    symbol = row.get("currency_symbol_original")
+    original = row.get("amount_original")
+    if (not isinstance(symbol, str) or not symbol.strip()
+            or symbol != symbol.strip() or len(symbol) > 16
+            or any(c.isdigit() or c.isspace() for c in symbol)
+            or not any(unicodedata.category(c) == "Sc" for c in symbol)
+            or not isinstance(original, str) or symbol not in original
+            or not re.search(r"\d", original)
+            or not currency_uncertainty_stated(row)):
+        return False
+    for source_id in aslist(row.get("source_ids")):
+        source = sources.get(source_id, {})
+        if not currency_uncertainty_stated(source):
+            continue
+        try:
+            url = urlsplit(source.get("url") or "")
+            date.fromisoformat(str(source.get("retrieved_at") or "")[:10])
+        except (ValueError, TypeError):
+            continue
+        if url.scheme in {"http", "https"} and url.netloc:
+            return True
+    return False
 
 
 def canonical_checks(data, audit):
@@ -207,10 +256,14 @@ def canonical_checks(data, audit):
         for stop in aslist(row.get("stop_ids")):
             if stop not in indexes.get("stops", {}):
                 audit.error("embedded_stop_reference", "Pattern's embedded stop ID does not resolve.", id=row["id"], stop_id=stop)
+    symbol_only_fares = []
     for row in rows(data, "fares"):
         if row.get("amount") is not None:
             if row.get("currency") not in {"MXN", "USD", "CNY"}:
-                audit.error("fare_currency", "Numeric fare must have an explicit supported currency.", id=row["id"], currency=row.get("currency"))
+                if qualified_symbol_only_currency(row, indexes.get("sources", {})):
+                    symbol_only_fares.append(row["id"])
+                else:
+                    audit.error("fare_currency", "Numeric fare needs a supported ISO currency, or explicit null with original symbol/amount and source-backed currency-uncertainty qualification.", id=row["id"], currency=row.get("currency"))
             if row["amount"] == 0:
                 route = indexes.get("routes", {}).get(row.get("route_id"), {})
                 text = (" ".join(str(row.get(k, "")) for k in ["evidence_type", "category", "notes", "eligibility", "fare_type"])
@@ -218,6 +271,7 @@ def canonical_checks(data, audit):
                 explanatory = any(w in text for w in ["free", "eligible", "violeta", "gratis", "gratuit", "concession", "child", "disability", "published_fare"])
                 if not row.get("source_ids") or not explanatory:
                     audit.error("unexplained_zero_fare", "Zero fare lacks explicit free/eligible evidence; unknown is not zero.", id=row["id"], route_id=route.get("id"))
+    audit.check("fare_currency_provenance", "pass" if not any(e["code"] == "fare_currency" for e in audit.errors) else "fail", qualified_symbol_only_fares=len(symbol_only_fares), note="Explicit null ISO codes require a retained printed symbol and original amount, fare-level currency qualification, and a cited HTTP(S) source with retrieval date and its own qualification. No currency is inferred from '$', locale or numeric magnitude.")
     for row in rows(data, "service_calendars"):
         if row.get("start_date") and row.get("end_date") and row["start_date"] > row["end_date"]:
             audit.error("calendar_range", "Service calendar ends before it starts.", id=row["id"])
@@ -654,6 +708,51 @@ def self_test():
         canonical_checks(changed, audit)
         codes = sorted({row["code"] for row in audit.errors})
         tests.append(dict(name=name, passed=expected in codes, expected_error=expected, detected_errors=codes))
+
+    def symbol_only_fixture(symbol="$"):
+        changed = copy.deepcopy(original)
+        changed["fares"][0].update(currency=None, currency_symbol_original=symbol,
+            amount_original=symbol+"10", notes="Published source amount; ISO currency is unknown.")
+        changed["sources"][0]["notes"] = "Original printed symbol retained; ISO currency is not specified."
+        return changed
+
+    for name, symbol, fare_note, source_note in [
+        ("qualified_original_dollar_amount_without_invented_ISO", "$", "Published source amount only; '$' has no printed ISO currency.", "No effective date or ISO currency printed; currency remains null."),
+        ("qualified_ambiguous_unicode_yen_symbol", "¥", "Currency code is unconfirmed; printed amount retained.", "ISO currency is unknown; source prints only a symbol."),
+    ]:
+        changed = symbol_only_fixture(symbol)
+        changed["fares"][0]["notes"] = fare_note
+        changed["sources"][0]["notes"] = source_note
+        audit = Audit()
+        canonical_checks(changed, audit)
+        qualified_count = next(x["qualified_symbol_only_fares"] for x in audit.checks if x["name"] == "fare_currency_provenance")
+        tests.append(dict(name=name, passed=not audit.errors and qualified_count == 1,
+            detected_errors=[e["code"] for e in audit.errors], qualified_symbol_only_fares=qualified_count))
+
+    currency_mutations = [
+        ("unexplained_missing_currency", lambda d: d["fares"][0].pop("currency")),
+        ("blank_currency_not_explicit_null", lambda d: d["fares"][0].update(currency="")),
+        ("unsupported_currency_not_excused_by_symbol", lambda d: d["fares"][0].update(currency="BTC")),
+        ("missing_original_currency_symbol", lambda d: d["fares"][0].pop("currency_symbol_original")),
+        ("currency_code_is_not_a_printed_symbol", lambda d: d["fares"][0].update(currency_symbol_original="MXN", amount_original="MXN10")),
+        ("missing_original_printed_amount", lambda d: d["fares"][0].pop("amount_original")),
+        ("original_amount_symbol_disagrees", lambda d: d["fares"][0].update(amount_original="¥10")),
+        ("unrelated_uncertainty_not_currency_qualification", lambda d: d["fares"][0].update(notes="Operating dates are unknown; fare currency confirmed.")),
+        ("source_qualification_without_fare_qualification", lambda d: d["fares"][0].pop("notes")),
+        ("fare_qualification_without_source_qualification", lambda d: d["sources"][0].pop("notes")),
+        ("no_currency_source_provenance", lambda d: d["fares"][0].update(source_ids=[])),
+        ("unresolved_currency_source_provenance", lambda d: d["fares"][0].update(source_ids=["missing_source"])),
+        ("source_without_public_URL", lambda d: d["sources"][0].pop("url")),
+        ("source_without_retrieval_date", lambda d: d["sources"][0].pop("retrieved_at")),
+    ]
+    for name, mutate in currency_mutations:
+        changed = symbol_only_fixture()
+        mutate(changed)
+        audit = Audit()
+        canonical_checks(changed, audit)
+        codes = sorted({row["code"] for row in audit.errors})
+        tests.append(dict(name=name, passed="fare_currency" in codes,
+            expected_error="fare_currency", detected_errors=codes))
     def point(id,journey,sequence,clock,day=None):
         return dict(id=id,journey_id=journey,pattern_id="test_pattern",stop_id="test_stop",stop_sequence=sequence,departure_time=clock,departure_date=day,timezone="America/Tijuana",source_ids=["test_source"])
     cases=[
