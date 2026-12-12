@@ -1,0 +1,309 @@
+[
+  {
+    "kind": "corridor",
+    "a": 1,
+    "b": 32,
+    "district_flow": 504.025128275156,
+    "served": 3712.36328125,
+    "length_km": 12.322916543950294,
+    "score": 301.25687113190065,
+    "overlap_with_selected": 0.41437802984818917,
+    "cand_id": "G1-01"
+  },
+  {
+    "kind": "corridor",
+    "a": 18,
+    "b": 24,
+    "district_flow": 1464.2389770750888,
+    "served": 3375.72119140625,
+    "length_km": 16.06486601924997,
+    "score": 210.13067817442368,
+    "overlap_with_selected": 0.0,
+    "cand_id": "G1-02"
+  },
+  {
+    "kind": "corridor",
+    "a": 24,
+    "b": 33,
+    "district_flow": 1780.6656719446182,
+    "served": 971.02880859375,
+    "length_km": 4.932809776721313,
+    "score": 196.85105498618336,
+    "overlap_with_selected": 0.08433197044132675,
+    "cand_id": "G1-03"
+  },
+  {
+    "kind": "corridor",
+    "a": 0,
+    "b": 21,
+    "district_flow": 653.4449602663517,
+    "served": 2902.21484375,
+    "length_km": 15.198249103380238,
+    "score": 190.95718355507933,
+    "overlap_with_selected": 0.0,
+    "cand_id": "G1-04"
+  },
+  {
+    "kind": "corridor",
+    "a": 11,
+    "b": 16,
+    "district_flow": 556.1432405253872,
+    "served": 2047.7645263671875,
+    "length_km": 11.695437378073626,
+    "score": 175.09088887999144,
+    "overlap_with_selected": 0.08693113474580579,
+    "cand_id": "G1-05"
+  },
+  {
+    "kind": "corridor",
+    "a": 17,
+    "b": 24,
+    "district_flow": 646.3850643960759,
+    "served": 1620.9810791015625,
+    "length_km": 9.277856981915834,
+    "score": 174.71503195847254,
+    "overlap_with_selected": 0.36494313938750744,
+    "cand_id": "G1-06"
+  },
+  {
+    "kind": "corridor",
+    "a": 16,
+    "b": 24,
+    "district_flow": 952.0918048620224,
+    "served": 1174.5087890625,
+    "length_km": 7.469685494389855,
+    "score": 157.23671230129042,
+    "overlap_with_selected": 0.20707466853934162,
+    "cand_id": "G1-07"
+  },
+  {
+    "kind": "corridor",
+    "a": 21,
+    "b": 24,
+    "district_flow": 492.96918957680464,
+    "served": 2019.144775390625,
+    "length_km": 13.594308050656748,
+    "score": 148.52869067455617,
+    "overlap_with_selected": 0.3697300395450082,
+    "cand_id": "G1-08"
+  },
+  {
+    "kind": "corridor",
+    "a": 12,
+    "b": 25,
+    "district_flow": 607.549992900269,
+    "served": 2250.93798828125,
+    "length_km": 16.034207113335064,
+    "score": 140.38349214095078,
+    "overlap_with_selected": 0.4336093781557267,
+    "cand_id": "G1-09"
+  },
+  {
+    "kind": "corridor",
+    "a": 23,
+    "b": 29,
+    "district_flow": 2278.6669068492943,
+    "served": 1944.60400390625,
+    "length_km": 15.494950794119797,
+    "score": 125.49920485350691,
+    "overlap_with_selected": 0.0,
+    "cand_id": "G1-10"
+  },
+  {
+    "kind": "feeder",
+    "cand_id": "G2-01",
+    "cluster_pop": 6529.0,
+    "n_blocks": 71,
+    "mean_walk_min_L": 14.956324142379774,
+    "length_km": 1.1565379094197377,
+    "main_ageb": "020040001379A",
+    "cx": 491697.3406889347,
+    "cy": 3596982.534971048
+  },
+  {
+    "kind": "feeder",
+    "cand_id": "G2-02",
+    "cluster_pop": 5018.0,
+    "n_blocks": 57,
+    "mean_walk_min_L": 27.64896381926258,
+    "length_km": 1.6596387821396101,
+    "main_ageb": "0200400013747",
+    "cx": 498417.77213587816,
+    "cy": 3593717.948252954
+  },
+  {
+    "kind": "feeder",
+    "cand_id": "G2-03",
+    "cluster_pop": 4811.0,
+    "n_blocks": 52,
+    "mean_walk_min_L": 14.423216164161358,
+    "length_km": 1.5289519038818356,
+    "main_ageb": "0200400015175",
+    "cx": 512829.0335779533,
+    "cy": 3599253.894141305
+  },
+  {
+    "kind": "feeder",
+    "cand_id": "G2-04",
+    "cluster_pop": 4341.0,
+    "n_blocks": 42,
+    "mean_walk_min_L": 14.490130942901734,
+    "length_km": 1.363495811977897,
+    "main_ageb": "0200400012861",
+    "cx": 503187.1513535908,
+    "cy": 3590705.4757937235
+  },
+  {
+    "kind": "feeder",
+    "cand_id": "G2-05",
+    "cluster_pop": 4189.0,
+    "n_blocks": 52,
+    "mean_walk_min_L": 20.530598077094865,
+    "length_km": 18.31303033196968,
+    "main_ageb": "0200300011527",
+    "cx": 538240.6257681391,
+    "cy": 3602422.748866333
+  },
+  {
+    "kind": "feeder",
+    "cand_id": "G2-06",
+    "cluster_pop": 3733.0,
+    "n_blocks": 59,
+    "mean_walk_min_L": 13.621004548058878,
+    "length_km": 1.5020244924117727,
+    "main_ageb": "0200400015531",
+    "cx": 493557.26160144486,
+    "cy": 3593400.5450136736
+  },
+  {
+    "kind": "feeder",
+    "cand_id": "G2-07",
+    "cluster_pop": 3612.0,
+    "n_blocks": 33,
+    "mean_walk_min_L": 15.66508211649573,
+    "length_km": 1.2618233683041407,
+    "main_ageb": "0200400016154",
+    "cx": 495902.9067739269,
+    "cy": 3590044.9604386953
+  },
+  {
+    "kind": "feeder",
+    "cand_id": "G2-08",
+    "cluster_pop": 3286.0,
+    "n_blocks": 52,
+    "mean_walk_min_L": 37.170309207156606,
+    "length_km": 2.5399728699274218,
+    "main_ageb": "0200400017218",
+    "cx": 497497.9575365604,
+    "cy": 3595534.088850541
+  },
+  {
+    "kind": "feeder",
+    "cand_id": "G2-09",
+    "cluster_pop": 3205.0,
+    "n_blocks": 22,
+    "mean_walk_min_L": 50.852975428592785,
+    "length_km": 1.1939815197662953,
+    "main_ageb": "0200400017557",
+    "cx": 497469.0786965999,
+    "cy": 3588835.372964308
+  },
+  {
+    "kind": "feeder",
+    "cand_id": "G2-10",
+    "cluster_pop": 2504.0,
+    "n_blocks": 32,
+    "mean_walk_min_L": 51.04359984721198,
+    "length_km": 1.0288392331478484,
+    "main_ageb": "020040001742A",
+    "cx": 511483.05656656367,
+    "cy": 3591030.8653366743
+  },
+  {
+    "kind": "feeder",
+    "cand_id": "G2-11",
+    "cluster_pop": 2428.0,
+    "n_blocks": 39,
+    "mean_walk_min_L": 15.613724938153823,
+    "length_km": 1.523690611387863,
+    "main_ageb": "020040001062A",
+    "cx": 520466.9367597232,
+    "cy": 3592062.057357326
+  },
+  {
+    "kind": "feeder",
+    "cand_id": "G2-12",
+    "cluster_pop": 2425.0,
+    "n_blocks": 244,
+    "mean_walk_min_L": 60.0,
+    "length_km": 41.02916706097896,
+    "main_ageb": "020030155132A",
+    "cx": 565421.983536971,
+    "cy": 3596993.7041017613
+  },
+  {
+    "kind": "feeder",
+    "cand_id": "G2-13",
+    "cluster_pop": 2216.0,
+    "n_blocks": 11,
+    "mean_walk_min_L": 11.664363852734285,
+    "length_km": 23.490474106808954,
+    "main_ageb": "0200316030105",
+    "cx": 544541.8799435245,
+    "cy": 3603171.0882780524
+  },
+  {
+    "kind": "cable",
+    "cluster_pop": 14212.0,
+    "length_km": 1.3270872184337672,
+    "vertical_m": 279.22728729248047,
+    "detour_ratio": 0.7376414705484112,
+    "n_stations": 2,
+    "stations": [
+      0.0,
+      1327.0872184337672
+    ],
+    "mean_marg": 0.07316478508530641,
+    "cand_id": "G3-01"
+  },
+  {
+    "kind": "cable",
+    "cluster_pop": 5836.0,
+    "length_km": 1.0854202268900806,
+    "vertical_m": 92.2655029296875,
+    "detour_ratio": 1.4591024492078746,
+    "n_stations": 2,
+    "stations": [
+      0.0,
+      1085.4202268900806
+    ],
+    "mean_marg": 0.09200454642453086,
+    "cand_id": "G3-02"
+  },
+  {
+    "kind": "rail",
+    "cand_id": "G4-01",
+    "length_km": 58.594723292679106,
+    "n_stations": 11,
+    "stations": [
+      0.0,
+      4750.0,
+      7250.0,
+      11250.0,
+      13750.0,
+      22250.0,
+      24750.0,
+      29500.0,
+      37250.0,
+      43000.0,
+      58594.723292679104
+    ],
+    "pop_within_1km_of_stations": 191831.0
+  },
+  {
+    "kind": "fare_integration",
+    "cand_id": "G5-01",
+    "length_km": 0.0,
+    "discount": 1.0
+  }
+]

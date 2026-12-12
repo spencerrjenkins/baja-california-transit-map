@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self' 'unsafe-inline' blob: data:; worker-src blob:; img-src 'self' data: blob:;">
+<title>Tijuana Transit Atlas</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="stylesheet" href="vendor/maplibre-gl.css">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="topbar">
+  <div class="brand">
+    <div class="brand-title">Tijuana Transit Atlas</div>
+    <div class="brand-sub">Tijuana · Playas de Rosarito · Tecate — network, gaps, evidence and costed expansion options</div>
+  </div>
+  <nav class="tabs" role="tablist">
+    <button class="tab active" data-tab="overview" role="tab">Overview</button>
+    <button class="tab" data-tab="map" role="tab">Map</button>
+    <button class="tab" data-tab="network" role="tab">Network &amp; data gap</button>
+    <button class="tab" data-tab="gaps" role="tab">Gaps &amp; hypotheses</button>
+    <button class="tab" data-tab="expansion" role="tab">Expansion options</button>
+    <button class="tab" data-tab="field" role="tab">How it really works</button>
+    <button class="tab" data-tab="methods" role="tab">Data &amp; methods</button>
+    <button class="tab" data-tab="paper" role="tab">Paper</button>
+  </nav>
+  <button id="themeToggle" class="theme-toggle" title="Toggle light/dark theme" aria-label="Toggle theme">◐</button>
+</header>
+
+<main>
+  <!-- OVERVIEW -->
+  <section id="tab-overview" class="panel active">
+    <div class="page">
+      <h1>What transit in metropolitan Tijuana actually looks like</h1>
+      <p class="lede" id="ov-lede"></p>
+      <div class="tiles" id="ov-tiles"></div>
+      <div class="two-col">
+        <div class="card"><h3>Commute mode share, metro area (2020 census sample, 95% CI)</h3><div class="chart-box"><canvas id="ch-modeshare"></canvas></div><div class="note" id="ov-mode-note"></div></div>
+        <div class="card"><h3>Jobs reachable in 60 minutes: car vs. transit</h3><div class="chart-box"><canvas id="ch-access"></canvas></div><div class="note">Population-weighted means across census tracts. Lower (L) and upper (U) supply bounds bracket the incompletely documented network. “Fare-weighted” counts every boarding’s fare as time (no fare integration).</div></div>
+      </div>
+      <div class="card"><h3>Key findings</h3><ol id="ov-findings" class="findings"></ol></div>
+    </div>
+  </section>
+
+  <!-- MAP -->
+  <section id="tab-map" class="panel map-panel">
+    <aside class="sidebar">
+      <h3>Census-tract layer</h3>
+      <select id="zoneVar"></select>
+      <div id="zoneLegend" class="legend"></div>
+      <h3>Transit network</h3>
+      <div id="routeToggles" class="toggles"></div>
+      <h3>Gaps &amp; expansion</h3>
+      <div id="overlayToggles" class="toggles"></div>
+      <div class="note small">Click any tract, route or candidate for details. Basemap: INEGI 2020 geostatistical framework, Natural Earth, OpenStreetMap contributors (ODbL).</div>
+    </aside>
+    <div id="map" class="map"></div>
+    <aside id="detail" class="detail"><div class="detail-empty">Select a feature on the map.</div></aside>
+  </section>
+
+  <!-- NETWORK -->
+  <section id="tab-network" class="panel">
+    <div class="page">
+      <h1>The network, and how much of it is documented</h1>
+      <p class="lede" id="net-lede"></p>
+      <div class="two-col">
+        <div class="card"><h3>Documented vs. official network (Tijuana municipality)</h3><div class="chart-box"><canvas id="ch-complete"></canvas></div><div class="note">Official: IMOS 2025 via IMPLAN PDUCPT 2025–2040. Documented: routes with an open, source-attributed geometry in this project’s evidence inventory.</div></div>
+        <div class="card"><h3>Population within 200 m of a route</h3><div class="chart-box"><canvas id="ch-cov200"></canvas></div><div class="note">IMPLAN chose 200 m rather than 400–500 m because of slopes; we reproduce its measure on the documented network.</div></div>
+      </div>
+      <div class="card"><h3>Documented routes by service class</h3><div id="net-table"></div></div>
+      <div class="card"><h3>Model validation</h3><div id="val-table"></div></div>
+    </div>
+  </section>
+
+  <!-- GAPS -->
+  <section id="tab-gaps" class="panel">
+    <div class="page">
+      <h1>Gaps and pre-registered hypotheses</h1>
+      <p class="lede">Hypotheses were fixed in a pre-analysis plan before testing. Accessibility findings count as <em>robust</em> only when they hold under both supply bounds.</p>
+      <div id="hyp-cards" class="hyp-grid"></div>
+      <div class="two-col">
+        <div class="card"><h3>Hidden staff transport: “school transport” vs. manufacturing employment</h3><div class="chart-box tall"><canvas id="ch-h1"></canvas></div><div class="note">Each dot is a Mexican municipality (2020 census sample, ≥200 sampled adult commuters). Highlighted: Tijuana, Tecate, Rosarito and comparison cities.</div></div>
+        <div class="card"><h3>Transit accessibility by marginalization quintile</h3><div class="chart-box tall"><canvas id="ch-equity"></canvas></div><div class="note">Jobs reachable within 60 minutes (population-weighted mean), scenario L and U, by CONAPO 2020 urban marginalization quintile (Q5 = most marginalized).</div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- EXPANSION -->
+  <section id="tab-expansion" class="panel">
+    <div class="page">
+      <h1>Algorithmically generated expansion options and expected costs</h1>
+      <p class="lede" id="exp-lede"></p>
+      <div class="filters">
+        <label>Budget (30-year present value): <select id="budgetSel"></select></label>
+        <label>Sort by: <select id="sortSel">
+          <option value="eqbcr">Equity-weighted benefit–cost ratio</option>
+          <option value="bcr">Benefit–cost ratio</option>
+          <option value="cost">Expected cost</option>
+          <option value="riders">Daily boardings</option>
+        </select></label>
+      </div>
+      <div class="card"><h3>Recommended portfolio</h3><div id="portfolio"></div></div>
+      <div class="card"><h3>All candidates (Monte Carlo, 10,000 draws; medians with 90% intervals)</h3><div id="cand-table" class="table-scroll"></div></div>
+      <div class="two-col">
+        <div class="card"><h3>Cost vs. equity-weighted benefit</h3><div class="chart-box tall"><canvas id="ch-frontier"></canvas></div></div>
+        <div class="card"><h3 id="cand-hist-title">Cost distribution — select a candidate</h3><div class="chart-box tall"><canvas id="ch-hist"></canvas></div><div id="cand-detail" class="note"></div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FIELD -->
+  <section id="tab-field" class="panel">
+    <div class="page" id="field-page"></div>
+  </section>
+
+  <!-- METHODS -->
+  <section id="tab-methods" class="panel">
+    <div class="page" id="methods-page"></div>
+  </section>
+
+  <!-- PAPER -->
+  <section id="tab-paper" class="panel">
+    <div class="page" id="paper-page"></div>
+  </section>
+</main>
+
+<script src="vendor/maplibre-gl.js"></script>
+<script src="vendor/chart.umd.js"></script>
+<script src="data/atlas.js"></script>
+<script src="data/layers.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

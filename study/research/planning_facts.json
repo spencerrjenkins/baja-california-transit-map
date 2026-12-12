@@ -1,0 +1,1962 @@
+[
+ {
+  "id": "F001",
+  "topic": "od_survey",
+  "claim": "EOD 2017 (metropolitan PIMUS): share of trips by automobile in Tijuana",
+  "value": 48.33,
+  "unit": "percent of trips",
+  "date_of_fact": "2017",
+  "confidence": "verified",
+  "source_urls": [
+   "https://implan.tijuana.gob.mx/implan/planes-y-programas/pdf/PIMUSTJ_VT_30-08-2019.pdf"
+  ]
+ },
+ {
+  "id": "F002",
+  "topic": "od_survey",
+  "claim": "EOD 2017: share of trips by public transport",
+  "value": 24.26,
+  "unit": "percent of trips",
+  "date_of_fact": "2017",
+  "confidence": "verified",
+  "source_urls": [
+   "https://implan.tijuana.gob.mx/implan/planes-y-programas/pdf/PIMUSTJ_VT_30-08-2019.pdf"
+  ]
+ },
+ {
+  "id": "F003",
+  "topic": "od_survey",
+  "claim": "EOD 2017: share of trips walking",
+  "value": 23.93,
+  "unit": "percent of trips",
+  "date_of_fact": "2017",
+  "confidence": "verified",
+  "source_urls": [
+   "https://implan.tijuana.gob.mx/implan/planes-y-programas/pdf/PIMUSTJ_VT_30-08-2019.pdf"
+  ]
+ },
+ {
+  "id": "F004",
+  "topic": "od_survey",
+  "claim": "EOD 2017: share of trips by bicycle, motorcycle or staff transport combined",
+  "value": 3.48,
+  "unit": "percent of trips",
+  "date_of_fact": "2017",
+  "confidence": "verified",
+  "source_urls": [
+   "https://implan.tijuana.gob.mx/implan/planes-y-programas/pdf/PIMUSTJ_VT_30-08-2019.pdf"
+  ]
+ },
+ {
+  "id": "F005",
+  "topic": "od_survey",
+  "claim": "PIMUS 2019 alternative breakdown: private vehicle share",
+  "value": 48.25,
+  "unit": "percent of trips",
+  "date_of_fact": "2017-2019",
+  "confidence": "verified",
+  "source_urls": [
+   "https://implan.tijuana.gob.mx/implan/planes-y-programas/pdf/PIMUSTJ_VT_30-08-2019.pdf"
+  ]
+ },
+ {
+  "id": "F006",
+  "topic": "od_survey",
+  "claim": "PIMUS 2019 alternative breakdown: bus share",
+  "value": 9.96,
+  "unit": "percent of trips",
+  "date_of_fact": "2017-2019",
+  "confidence": "verified",
+  "source_urls": [
+   "https://implan.tijuana.gob.mx/implan/planes-y-programas/pdf/PIMUSTJ_VT_30-08-2019.pdf"
+  ]
+ },
+ {
+  "id": "F007",
+  "topic": "od_survey",
+  "claim": "PIMUS 2019 alternative breakdown: microbus share",
+  "value": 2.15,
+  "unit": "percent of trips",
+  "date_of_fact": "2017-2019",
+  "confidence": "verified",
+  "source_urls": [
+   "https://implan.tijuana.gob.mx/implan/planes-y-programas/pdf/PIMUSTJ_VT_30-08-2019.pdf"
+  ]
+ },
+ {
+  "id": "F008",
+  "topic": "od_survey",
+  "claim": "PIMUS 2019 alternative breakdown: route taxi (taxi de ruta) share",
+  "value": 12.23,
+  "unit": "percent of trips",
+  "date_of_fact": "2017-2019",
+  "confidence": "verified",
+  "source_urls": [
+   "https://implan.tijuana.gob.mx/implan/planes-y-programas/pdf/PIMUSTJ_VT_30-08-2019.pdf"
+  ]
+ },
+ {
+  "id": "F009",
+  "topic": "od_survey",
+  "claim": "EOD 2017: workers need more than 1 hour for round trip to work",
+  "value": 1,
+  "unit": "hour (lower bound, round trip)",
+  "date_of_fact": "2017",
+  "confidence": "verified",
+  "source_urls": [
+   "https://implan.tijuana.gob.mx/implan/planes-y-programas/pdf/PIMUSTJ_VT_30-08-2019.pdf"
+  ]
+ },
+ {
+  "id": "F010",
+  "topic": "od_survey",
+  "claim": "EOD 2017: mean monthly income of persons with a vehicle",
+  "value": 8793.85,
+  "unit": "MXN per month",
+  "date_of_fact": "2017",
+  "confidence": "verified",
+  "source_urls": [
+   "https://implan.tijuana.gob.mx/implan/planes-y-programas/pdf/PIMUSTJ_VT_30-08-2019.pdf"
+  ]
+ },
+ {
+  "id": "F011",
+  "topic": "od_survey",
+  "claim": "EOD 2017: mean monthly income of persons without a car",
+  "value": 3664.93,
+  "unit": "MXN per month",
+  "date_of_fact": "2017",
+  "confidence": "verified",
+  "source_urls": [
+   "https://implan.tijuana.gob.mx/implan/planes-y-programas/pdf/PIMUSTJ_VT_30-08-2019.pdf"
+  ]
+ },
+ {
+  "id": "F012",
+  "topic": "od_survey",
+  "claim": "Average one-way public transport travel time from peripheries to attraction centers (route analysis)",
+  "value": 2,
+  "unit": "hours one way",
+  "date_of_fact": "2019",
+  "confidence": "verified",
+  "source_urls": [
+   "https://implan.tijuana.gob.mx/implan/planes-y-programas/pdf/PIMUSTJ_VT_30-08-2019.pdf"
+  ]
+ },
+ {
+  "id": "F013",
+  "topic": "od_survey",
+  "claim": "Daily transit operations: '60,940 viajes' moving ~1,128,000 persons, ~25 km and 50 min per trip (ambiguous unit; likely vehicle runs)",
+  "value": 1128000,
+  "unit": "persons per day",
+  "date_of_fact": "2019",
+  "confidence": "single source",
+  "source_urls": [
+   "https://implan.tijuana.gob.mx/implan/planes-y-programas/pdf/PIMUSTJ_VT_30-08-2019.pdf"
+  ]
+ },
+ {
+  "id": "F014",
+  "topic": "od_survey",
+  "claim": "SITT BRT corridor basin: existing fleet travels 316,000 km/day to carry 402,400 trips/day (cost-benefit baseline)",
+  "value": 402400,
+  "unit": "trips per day",
+  "date_of_fact": "2012-2017",
+  "confidence": "verified",
+  "source_urls": [
+   "https://micrs.sct.gob.mx/images/DireccionesGrales/UE/Transparencia/rendicion-de-cuentas/MD/55_MD.pdf"
+  ]
+ },
+ {
+  "id": "F015",
+  "topic": "od_survey",
+  "claim": "EOD 2017 household survey sample size, total daily trips and peak-hour profile not found online",
+  "value": null,
+  "unit": null,
+  "date_of_fact": "2017",
+  "confidence": "verified",
+  "source_urls": [
+   "https://implan.tijuana.gob.mx/implan/planes-y-programas/pdf/PIMUSTJ_VT_30-08-2019.pdf",
+   "https://implanplayasderosarito.gob.mx/author/admin/page/6/"
+  ]
+ },
+ {
+  "id": "F016",
+  "topic": "mode_share_census",
+  "claim": "Census 2020 commute (employed 12+), Tijuana: automobile",
+  "value": 58.11,
+  "unit": "percent (multi-response)",
+  "date_of_fact": "2020",
+  "confidence": "verified",
+  "source_urls": [
+   "https://www.bajacalifornia.gob.mx/Documentos/coplade/planeacion/programas/Programa%20Sectorial%20de%20Movilidad%20Sustentable.pdf",
+   "https://www.bajacalifornia.gob.mx/Documentos/coplade/consulta-publica/Programa%20Metropolitano%20de%20Tijuana,%20B.C.%20versi%C3%B3n%20Consulta%20P%C3%BAblica.pdf"
+  ]
+ },
+ {
+  "id": "F017",
+  "topic": "mode_share_census",
+  "claim": "Census 2020 commute, Tijuana: public transport",
+  "value": 30.95,
+  "unit": "percent (multi-response)",
+  "date_of_fact": "2020",
+  "confidence": "verified",
+  "source_urls": [
+   "https://www.bajacalifornia.gob.mx/Documentos/coplade/planeacion/programas/Programa%20Sectorial%20de%20Movilidad%20Sustentable.pdf",
+   "https://www.bajacalifornia.gob.mx/Documentos/coplade/consulta-publica/Programa%20Metropolitano%20de%20Tijuana,%20B.C.%20versi%C3%B3n%20Consulta%20P%C3%BAblica.pdf"
+  ]
+ },
+ {
+  "id": "F018",
+  "topic": "mode_share_census",
+  "claim": "Census 2020 commute, Tijuana: walking",
+  "value": 15.5,
+  "unit": "percent (multi-response)",
+  "date_of_fact": "2020",
+  "confidence": "verified",
+  "source_urls": [
+   "https://www.bajacalifornia.gob.mx/Documentos/coplade/planeacion/programas/Programa%20Sectorial%20de%20Movilidad%20Sustentable.pdf",
+   "https://www.bajacalifornia.gob.mx/Documentos/coplade/consulta-publica/Programa%20Metropolitano%20de%20Tijuana,%20B.C.%20versi%C3%B3n%20Consulta%20P%C3%BAblica.pdf"
+  ]
+ },
+ {
+  "id": "F019",
+  "topic": "mode_share_census",
+  "claim": "Census 2020 commute, Tijuana: bicycle",
+  "value": 0.59,
+  "unit": "percent (multi-response)",
+  "date_of_fact": "2020",
+  "confidence": "verified",
+  "source_urls": [
+   "https://www.bajacalifornia.gob.mx/Documentos/coplade/planeacion/programas/Programa%20Sectorial%20de%20Movilidad%20Sustentable.pdf",
+   "https://www.bajacalifornia.gob.mx/Documentos/coplade/consulta-publica/Programa%20Metropolitano%20de%20Tijuana,%20B.C.%20versi%C3%B3n%20Consulta%20P%C3%BAblica.pdf"
+  ]
+ },
+ {
+  "id": "F020",
+  "topic": "mode_share_census",
+  "claim": "Census 2020 commute, Playas de Rosarito: auto/transit/walk/bike",
+  "value": [
+   60.92,
+   24.25,
+   14.36,
+   1.87
+  ],
+  "unit": "percent (multi-response)",
+  "date_of_fact": "2020",
+  "confidence": "verified",
+  "source_urls": [
+   "https://www.bajacalifornia.gob.mx/Documentos/coplade/planeacion/programas/Programa%20Sectorial%20de%20Movilidad%20Sustentable.pdf",
+   "https://www.bajacalifornia.gob.mx/Documentos/coplade/consulta-publica/Programa%20Metropolitano%20de%20Tijuana,%20B.C.%20versi%C3%B3n%20Consulta%20P%C3%BAblica.pdf"
+  ]
+ },
+ {
+  "id": "F021",
+  "topic": "mode_share_census",
+  "claim": "Census 2020 commute, Tecate: auto/transit/walk/bike",
+  "value": [
+   69.79,
+   15.54,
+   16.12,
+   0.92
+  ],
+  "unit": "percent (multi-response)",
+  "date_of_fact": "2020",
+  "confidence": "verified",
+  "source_urls": [
+   "https://www.bajacalifornia.gob.mx/Documentos/coplade/planeacion/programas/Programa%20Sectorial%20de%20Movilidad%20Sustentable.pdf",
+   "https://www.bajacalifornia.gob.mx/Documentos/coplade/consulta-publica/Programa%20Metropolitano%20de%20Tijuana,%20B.C.%20versi%C3%B3n%20Consulta%20P%C3%BAblica.pdf"
+  ]
+ },
+ {
+  "id": "F022",
+  "topic": "mode_share_census",
+  "claim": "Metropolitan participatory survey: share of respondents using private car to leave their municipality",
+  "value": 70,
+  "unit": "percent",
+  "date_of_fact": "2023",
+  "confidence": "verified",
+  "source_urls": [
+   "https://www.bajacalifornia.gob.mx/Documentos/coplade/consulta-publica/Programa%20Metropolitano%20de%20Tijuana,%20B.C.%20versi%C3%B3n%20Consulta%20P%C3%BAblica.pdf"
+  ]
+ },
+ {
+  "id": "F023",
+  "topic": "transit_supply",
+  "claim": "Concessioned mass-transit routes in Tijuana (IMOS 2025), operated by 14 companies/associations",
+  "value": 177,
+  "unit": "routes",
+  "date_of_fact": "2025",
+  "confidence": "verified",
+  "source_urls": [
+   "https://implan.tijuana.gob.mx/implan/planes-y-programas/pdf/PDUCPT2025-2040/Documento/02_Diagnostico_PDUCPT_2025-2040.pdf"
+  ]
+ },
+ {
+  "id": "F024",
+  "topic": "transit_supply",
+  "claim": "Total length of mass-transit routes in Tijuana (IMOS 2025)",
+  "value": 5462.93,
+  "unit": "km",
+  "date_of_fact": "2025",
+  "confidence": "verified",
+  "source_urls": [
+   "https://implan.tijuana.gob.mx/implan/planes-y-programas/pdf/PDUCPT2025-2040/Documento/02_Diagnostico_PDUCPT_2025-2040.pdf"
+  ]
+ },
+ {
+  "id": "F025",
+  "topic": "transit_supply",
+  "claim": "Route-taxi routes in Tijuana",
+  "value": 161,
+  "unit": "routes (approx.)",
+  "date_of_fact": "2025",
+  "confidence": "verified",
+  "source_urls": [
+   "https://implan.tijuana.gob.mx/implan/planes-y-programas/pdf/PDUCPT2025-2040/Documento/02_Diagnostico_PDUCPT_2025-2040.pdf"
+  ]
+ },
+ {
+  "id": "F026",
+  "topic": "transit_supply",
+  "claim": "Route-taxi network length in Tijuana",
+  "value": 6210.57,
+  "unit": "km",
+  "date_of_fact": "2025",
+  "confidence": "verified",
+  "source_urls": [
+   "https://implan.tijuana.gob.mx/implan/planes-y-programas/pdf/PDUCPT2025-2040/Documento/02_Diagnostico_PDUCPT_2025-2040.pdf"
+  ]
+ },
+ {
+  "id": "F027",
+  "topic": "transit_supply",
+  "claim": "Population coverage within 200 m of routes: route taxis / microbuses / buses",
+  "value": [
+   71.4,
+   69.45,
+   48.55
+  ],
+  "unit": "percent of population",
+  "date_of_fact": "2025",
+  "confidence": "verified",
+  "source_urls": [
+   "https://implan.tijuana.gob.mx/implan/planes-y-programas/pdf/PDUCPT2025-2040/Documento/02_Diagnostico_PDUCPT_2025-2040.pdf"
+  ]
+ },
+ {
+  "id": "F028",
+  "topic": "transit_supply",
+  "claim": "PIMUS 2019 count: concessioned mass-transit routes (14 companies)",
+  "value": 108,
+  "unit": "routes",
+  "date_of_fact": "2019",
+  "confidence": "verified",
+  "source_urls": [
+   "https://implan.tijuana.gob.mx/implan/planes-y-programas/pdf/PIMUSTJ_VT_30-08-2019.pdf"
+  ]
+ },
+ {
+  "id": "F029",
+  "topic": "transit_supply",
+  "claim": "Transit fleet register: total units",
+  "value": 11008,
+  "unit": "vehicles",
+  "date_of_fact": "2019",
+  "confidence": "verified",
+  "source_urls": [
+   "https://implan.tijuana.gob.mx/implan/planes-y-programas/pdf/PIMUSTJ_VT_30-08-2019.pdf"
+  ]
+ },
+ {
+  "id": "F030",
+  "topic": "transit_supply",
+  "claim": "Transit fleet: minibuses and buses",
+  "value": 3559,
+  "unit": "vehicles",
+  "date_of_fact": "2019",
+  "confidence": "verified",
+  "source_urls": [
+   "https://implan.tijuana.gob.mx/implan/planes-y-programas/pdf/PIMUSTJ_VT_30-08-2019.pdf"
+  ]
+ },
+ {
+  "id": "F031",
+  "topic": "transit_supply",
+  "claim": "Transit fleet: route taxis",
+  "value": 7449,
+  "unit": "vehicles",
+  "date_of_fact": "2019",
+  "confidence": "verified",
+  "source_urls": [
+   "https://implan.tijuana.gob.mx/implan/planes-y-programas/pdf/PIMUSTJ_VT_30-08-2019.pdf"
+  ]
+ },
+ {
+  "id": "F032",
+  "topic": "transit_supply",
+  "claim": "Colonias with full / partial / no transit coverage (of 853)",
+  "value": [
+   625,
+   186,
+   42
+  ],
+  "unit": "colonias",
+  "date_of_fact": "2019",
+  "confidence": "verified",
+  "source_urls": [
+   "https://implan.tijuana.gob.mx/implan/planes-y-programas/pdf/PIMUSTJ_VT_30-08-2019.pdf"
+  ]
+ },
+ {
+  "id": "F033",
+  "topic": "transit_supply",
+  "claim": "Mass-transit route coverage length in Tijuana (52.22% of state 10,240 km)",
+  "value": 5394.96,
+  "unit": "km",
+  "date_of_fact": "2022",
+  "confidence": "verified",
+  "source_urls": [
+   "https://www.bajacalifornia.gob.mx/Documentos/coplade/planeacion/programas/Programa%20Sectorial%20de%20Movilidad%20Sustentable.pdf"
+  ]
+ },
+ {
+  "id": "F034",
+  "topic": "transit_supply",
+  "claim": "Route-taxi coverage in Tijuana (95% of state 5,639 km)",
+  "value": 5358,
+  "unit": "km",
+  "date_of_fact": "2022",
+  "confidence": "verified",
+  "source_urls": [
+   "https://www.bajacalifornia.gob.mx/Documentos/coplade/planeacion/programas/Programa%20Sectorial%20de%20Movilidad%20Sustentable.pdf"
+  ]
+ },
+ {
+  "id": "F035",
+  "topic": "transit_supply",
+  "claim": "Staff transport (transporte de personal) fleet in Baja California, typically 44-seat buses",
+  "value": 3283,
+  "unit": "vehicles",
+  "date_of_fact": "2022",
+  "confidence": "verified",
+  "source_urls": [
+   "https://www.bajacalifornia.gob.mx/Documentos/coplade/planeacion/programas/Programa%20Sectorial%20de%20Movilidad%20Sustentable.pdf"
+  ]
+ },
+ {
+  "id": "F036",
+  "topic": "transit_supply",
+  "claim": "Staff transport in Tijuana: active units under 23 concessions",
+  "value": 2411,
+  "unit": "vehicles",
+  "date_of_fact": "2019",
+  "confidence": "anecdotal",
+  "source_urls": [
+   "https://zetatijuana.com/2017/10/transporte-de-personal-al-margen-de-la-ley/",
+   "https://www.eluniversal.com.mx/nacion/maquiladoras-trasnacionales-ahorran-costa-de-vidas-mexicanas/"
+  ]
+ },
+ {
+  "id": "F037",
+  "topic": "transit_supply",
+  "claim": "Staff transport in Tijuana: workers carried per day (Arhitac estimate)",
+  "value": 90000,
+  "unit": "persons per day",
+  "date_of_fact": "2019",
+  "confidence": "anecdotal",
+  "source_urls": [
+   "https://www.eluniversal.com.mx/nacion/maquiladoras-trasnacionales-ahorran-costa-de-vidas-mexicanas/"
+  ]
+ },
+ {
+  "id": "F038",
+  "topic": "transit_supply",
+  "claim": "Official fare on many routes (e.g., Altisa); unauthorized 18-22 MXN charges sanctioned",
+  "value": 16,
+  "unit": "MXN",
+  "date_of_fact": "2026-11",
+  "confidence": "single source",
+  "source_urls": [
+   "https://puntonorte.info/2026/11/20/van-casi-200-choferes-multados-en-dos-meses-por-cobrar-mas-de-la-tarifa-autorizada-por-imos/",
+   "https://zetatijuana.com/2026/11/imos-contempla-estudio-tecnico-ante-posible-aumento-a-tarifas-del-transporte-publico/"
+  ]
+ },
+ {
+  "id": "F039",
+  "topic": "transit_supply",
+  "claim": "Average fare in PTO priority polygons",
+  "value": 17,
+  "unit": "MXN",
+  "date_of_fact": "2019",
+  "confidence": "verified",
+  "source_urls": [
+   "https://implan.tijuana.gob.mx/implan/planes-y-programas/pdf/PTO-TIJUANA.pdf"
+  ]
+ },
+ {
+  "id": "F040",
+  "topic": "sitt",
+  "claim": "SITT trunk circuit length (as built)",
+  "value": 19.6,
+  "unit": "km",
+  "date_of_fact": "2025",
+  "confidence": "verified",
+  "source_urls": [
+   "https://implan.tijuana.gob.mx/implan/planes-y-programas/pdf/PDUCPT2025-2040/Documento/02_Diagnostico_PDUCPT_2025-2040.pdf",
+   "https://implan.tijuana.gob.mx/implan/planes-y-programas/pdf/PIMUSTJ_VT_30-08-2019.pdf"
+  ]
+ },
+ {
+  "id": "F041",
+  "topic": "sitt",
+  "claim": "SITT closed stations",
+  "value": 48,
+  "unit": "stations",
+  "date_of_fact": "2025",
+  "confidence": "verified",
+  "source_urls": [
+   "https://implan.tijuana.gob.mx/implan/planes-y-programas/pdf/PDUCPT2025-2040/Documento/02_Diagnostico_PDUCPT_2025-2040.pdf"
+  ]
+ },
+ {
+  "id": "F042",
+  "topic": "sitt",
+  "claim": "SITT design per SCT: length / stations",
+  "value": [
+   25,
+   43
+  ],
+  "unit": "km / stations",
+  "date_of_fact": "2017",
+  "confidence": "verified",
+  "source_urls": [
+   "https://micrs.sct.gob.mx/images/DireccionesGrales/UE/Transparencia/rendicion-de-cuentas/MD/55_MD.pdf"
+  ]
+ },
+ {
+  "id": "F043",
+  "topic": "sitt",
+  "claim": "SITT initial fleet trunk / feeder (planned 60/120)",
+  "value": [
+   30,
+   80
+  ],
+  "unit": "buses",
+  "date_of_fact": "2016",
+  "confidence": "verified",
+  "source_urls": [
+   "https://implan.tijuana.gob.mx/implan/planes-y-programas/pdf/PDUCPT2025-2040/Documento/02_Diagnostico_PDUCPT_2025-2040.pdf",
+   "https://implan.tijuana.gob.mx/implan/planes-y-programas/pdf/PIMUSTJ_VT_30-08-2019.pdf"
+  ]
+ },
+ {
+  "id": "F044",
+  "topic": "sitt",
+  "claim": "SITT general fare",
+  "value": 14,
+  "unit": "MXN",
+  "date_of_fact": "2025",
+  "confidence": "verified",
+  "source_urls": [
+   "https://implan.tijuana.gob.mx/implan/planes-y-programas/pdf/PDUCPT2025-2040/Documento/02_Diagnostico_PDUCPT_2025-2040.pdf"
+  ]
+ },
+ {
+  "id": "F045",
+  "topic": "sitt",
+  "claim": "SITT daily ridership target (T101/T102, 30 buses)",
+  "value": 28000,
+  "unit": "riders per day",
+  "date_of_fact": "2021-2024",
+  "confidence": "verified",
+  "source_urls": [
+   "https://www.tijuana.gob.mx/dependencias/tesoreria/PDF/evaluaciones/2024/2.PARAMUNICIPALES/102.%20SITT%20PAE%202024%20INFORME%20FINAL.pdf",
+   "https://sitt.tijuana.gob.mx/cp/CP_REED_34_240903092552.pdf"
+  ]
+ },
+ {
+  "id": "F046",
+  "topic": "sitt",
+  "claim": "SITT average daily riders before COVID (11 buses)",
+  "value": 6700,
+  "unit": "riders per day",
+  "date_of_fact": "2020-02",
+  "confidence": "verified",
+  "source_urls": [
+   "https://sitt.tijuana.gob.mx/cp/CP_REED_34_240903092552.pdf"
+  ]
+ },
+ {
+  "id": "F047",
+  "topic": "sitt",
+  "claim": "SITT average daily riders end of 2023 (2 of 30 trunk buses working)",
+  "value": 500,
+  "unit": "riders per day",
+  "date_of_fact": "2023-12",
+  "confidence": "verified",
+  "source_urls": [
+   "https://implan.tijuana.gob.mx/implan/planes-y-programas/pdf/PDUCPT2025-2040/Documento/02_Diagnostico_PDUCPT_2025-2040.pdf"
+  ]
+ },
+ {
+  "id": "F048",
+  "topic": "sitt",
+  "claim": "SITT daily riders April 2024 (~7% of 50,000 design)",
+  "value": 250,
+  "unit": "riders per day",
+  "date_of_fact": "2024-04",
+  "confidence": "single source",
+  "source_urls": [
+   "https://www.elimparcial.com/tij/tijuana/2024/04/17/ruta-troncal-opera-a-7-de-su-capacidad/"
+  ]
+ },
+ {
+  "id": "F049",
+  "topic": "sitt",
+  "claim": "Federal funding: FONADIN + Banobras",
+  "value": [
+   509,
+   262
+  ],
+  "unit": "million MXN",
+  "date_of_fact": "2016",
+  "confidence": "single source",
+  "source_urls": [
+   "https://www.gob.mx/banobras/prensa/obras-del-sitt-de-tijuana-llevan-94-de-avance-constata-en-visita-el-director-de-banobras?idiom=es"
+  ]
+ },
+ {
+  "id": "F050",
+  "topic": "sitt",
+  "claim": "Litigation claims against SITT by operators",
+  "value": 2000,
+  "unit": "million MXN (approx.)",
+  "date_of_fact": "2025-05",
+  "confidence": "single source",
+  "source_urls": [
+   "https://www.elimparcial.com/tij/tijuana/2025/05/28/sitt-enfrenta-tres-demandas-por-2-mil-mdp/"
+  ]
+ },
+ {
+  "id": "F051",
+  "topic": "sitt",
+  "claim": "SITT transfer to IMOS still pending (legal/administrative obstacles)",
+  "value": null,
+  "unit": null,
+  "date_of_fact": "2026-11",
+  "confidence": "single source",
+  "source_urls": [
+   "https://sintesistv.com/transferencia-del-sitt-al-estado-sigue-pendiente-de-resolver-conflictos-legales/",
+   "https://www.tijuanaenlinea.com/gestion-publica/2026/10/28/aclara-ismael-burgueno-acuerdo-aprobado-en-cabildo-de-tijuana-sobre-el-sitt/"
+  ]
+ },
+ {
+  "id": "F052",
+  "topic": "legal",
+  "claim": "Ley de Movilidad Sustentable y Transporte de BC published; regulation and concessions moved to state (IMOS)",
+  "value": "2020-03-27",
+  "unit": "date",
+  "date_of_fact": "2020-03-27",
+  "confidence": "verified",
+  "source_urls": [
+   "https://implan.tijuana.gob.mx/implan/planes-y-programas/pdf/PDUCPT2025-2040/Documento/02_Diagnostico_PDUCPT_2025-2040.pdf",
+   "http://legismex.mty.itesm.mx/estados/ley-bcn/BC-L-MovilidadSustTransporte2025_10.pdf"
+  ]
+ },
+ {
+  "id": "F053",
+  "topic": "legal",
+  "claim": "IMOS concession fee per authorized unit (1-15 yr / 16-30 yr)",
+  "value": [
+   110,
+   220
+  ],
+  "unit": "UMA per unit",
+  "date_of_fact": "2025",
+  "confidence": "verified",
+  "source_urls": [
+   "https://retys.bajacalifornia.gob.mx/Portal/TyS/787?perfilId=2"
+  ]
+ },
+ {
+  "id": "F054",
+  "topic": "legal",
+  "claim": "LGMSV published in DOF; states must harmonize laws within 180 days (Transitorio 2)",
+  "value": "2022-05-17",
+  "unit": "date",
+  "date_of_fact": "2022-05-17",
+  "confidence": "verified",
+  "source_urls": [
+   "https://www.diputados.gob.mx/LeyesBiblio/ref/lgmsv/LGMSV_orig_17may22.pdf"
+  ]
+ },
+ {
+  "id": "F055",
+  "topic": "legal",
+  "claim": "LGMSV Transitorio 5: states and municipalities must build mobility/road-safety registries and databases within",
+  "value": 365,
+  "unit": "days",
+  "date_of_fact": "2022-05-17",
+  "confidence": "verified",
+  "source_urls": [
+   "https://www.diputados.gob.mx/LeyesBiblio/ref/lgmsv/LGMSV_orig_17may22.pdf"
+  ]
+ },
+ {
+  "id": "F056",
+  "topic": "legal",
+  "claim": "ENAMOV 2023-2042 published in DOF; target >=50% reduction in road deaths by 2030",
+  "value": "2023-10-10",
+  "unit": "date",
+  "date_of_fact": "2023-10-10",
+  "confidence": "verified",
+  "source_urls": [
+   "https://dof.gob.mx/2023/SEDATU/SEDATU_101023.pdf"
+  ]
+ },
+ {
+  "id": "F057",
+  "topic": "plans",
+  "claim": "PIMUS Municipio de Tijuana 2019-2040 published in POE (42 projects)",
+  "value": "2019-09-13",
+  "unit": "date",
+  "date_of_fact": "2019-09-13",
+  "confidence": "verified",
+  "source_urls": [
+   "https://implan.tijuana.gob.mx/implan/planes-y-programas/pdf/PDUCPT2025-2040/Documento/02_Diagnostico_PDUCPT_2025-2040.pdf",
+   "https://implan.tijuana.gob.mx/implan/planes-y-programas/pdf/PIMUSTJ_VT_30-08-2019.pdf"
+  ]
+ },
+ {
+  "id": "F058",
+  "topic": "plans",
+  "claim": "Programa Sectorial de Movilidad y Transporte Sustentable BC 2022-2027 published in POE",
+  "value": "2023-07-21",
+  "unit": "date",
+  "date_of_fact": "2023-07-21",
+  "confidence": "single source",
+  "source_urls": [
+   "https://www.bajacalifornia.gob.mx/Documentos/coplade/planeacion/programas/Programa%20Sectorial%20de%20Movilidad%20y%20Transporte%20Sustentable-POE.pdf"
+  ]
+ },
+ {
+  "id": "F059",
+  "topic": "plans",
+  "claim": "PDUCPT 2025-2040 approved by Tijuana Cabildo (replaces PDUCPT 2010-2030)",
+  "value": "2026-06",
+  "unit": "date (approx.)",
+  "date_of_fact": "2026-06",
+  "confidence": "single source",
+  "source_urls": [
+   "https://www.uniradiobaja.com/sociedad/aprueban-programa-desarrollo-urbano-tijuana-2025-2040-n894949",
+   "https://sincobc.com/2026/08/27/tijuana-planeacion-urbana-valle-redondo-pducpt-2025-2040/"
+  ]
+ },
+ {
+  "id": "F060",
+  "topic": "plans",
+  "claim": "Plan Estratégico Metropolitano 2026-2040 draft project count (under review)",
+  "value": 98,
+  "unit": "projects",
+  "date_of_fact": "2026-11-30",
+  "confidence": "single source",
+  "source_urls": [
+   "https://www.elimparcial.com/tij/tijuana/2026/11/30/plan-estrategico-metropolitano-de-tijuana-contempla-98-proyectos-de-infraestructura-y-desarrollo/"
+  ]
+ },
+ {
+  "id": "F061",
+  "topic": "border_crossings",
+  "claim": "BTS northbound pedestrians at San Ysidro, calendar 2025",
+  "value": 7968038,
+  "unit": "crossings per year",
+  "date_of_fact": "2025",
+  "confidence": "verified",
+  "source_urls": [
+   "https://data.bts.gov/resource/keg4-3bc2.json"
+  ]
+ },
+ {
+  "id": "F062",
+  "topic": "border_crossings",
+  "claim": "BTS northbound pedestrians at San Ysidro, calendar 2024",
+  "value": 7315151,
+  "unit": "crossings per year",
+  "date_of_fact": "2024",
+  "confidence": "verified",
+  "source_urls": [
+   "https://data.bts.gov/resource/keg4-3bc2.json"
+  ]
+ },
+ {
+  "id": "F063",
+  "topic": "border_crossings",
+  "claim": "BTS northbound pedestrians at San Ysidro, calendar 2019",
+  "value": 10799398,
+  "unit": "crossings per year",
+  "date_of_fact": "2019",
+  "confidence": "verified",
+  "source_urls": [
+   "https://data.bts.gov/resource/keg4-3bc2.json"
+  ]
+ },
+ {
+  "id": "F064",
+  "topic": "border_crossings",
+  "claim": "BTS northbound personal vehicle passengers at San Ysidro, calendar 2025",
+  "value": 24764869,
+  "unit": "crossings per year",
+  "date_of_fact": "2025",
+  "confidence": "verified",
+  "source_urls": [
+   "https://data.bts.gov/resource/keg4-3bc2.json"
+  ]
+ },
+ {
+  "id": "F065",
+  "topic": "border_crossings",
+  "claim": "BTS northbound personal vehicles at San Ysidro, calendar 2025",
+  "value": 15274409,
+  "unit": "crossings per year",
+  "date_of_fact": "2025",
+  "confidence": "verified",
+  "source_urls": [
+   "https://data.bts.gov/resource/keg4-3bc2.json"
+  ]
+ },
+ {
+  "id": "F066",
+  "topic": "border_crossings",
+  "claim": "BTS northbound bus passengers at San Ysidro, calendar 2025",
+  "value": 282809,
+  "unit": "crossings per year",
+  "date_of_fact": "2025",
+  "confidence": "verified",
+  "source_urls": [
+   "https://data.bts.gov/resource/keg4-3bc2.json"
+  ]
+ },
+ {
+  "id": "F067",
+  "topic": "border_crossings",
+  "claim": "BTS northbound pedestrians at Otay Mesa, calendar 2025",
+  "value": 3580651,
+  "unit": "crossings per year",
+  "date_of_fact": "2025",
+  "confidence": "verified",
+  "source_urls": [
+   "https://data.bts.gov/resource/keg4-3bc2.json"
+  ]
+ },
+ {
+  "id": "F068",
+  "topic": "border_crossings",
+  "claim": "BTS northbound personal vehicle passengers at Otay Mesa, calendar 2025",
+  "value": 10011280,
+  "unit": "crossings per year",
+  "date_of_fact": "2025",
+  "confidence": "verified",
+  "source_urls": [
+   "https://data.bts.gov/resource/keg4-3bc2.json"
+  ]
+ },
+ {
+  "id": "F069",
+  "topic": "border_crossings",
+  "claim": "BTS northbound trucks at Otay Mesa, calendar 2025",
+  "value": 990111,
+  "unit": "crossings per year",
+  "date_of_fact": "2025",
+  "confidence": "verified",
+  "source_urls": [
+   "https://data.bts.gov/resource/keg4-3bc2.json"
+  ]
+ },
+ {
+  "id": "F070",
+  "topic": "border_crossings",
+  "claim": "BTS northbound pedestrians at Tecate, calendar 2025",
+  "value": 1131504,
+  "unit": "crossings per year",
+  "date_of_fact": "2025",
+  "confidence": "verified",
+  "source_urls": [
+   "https://data.bts.gov/resource/keg4-3bc2.json"
+  ]
+ },
+ {
+  "id": "F071",
+  "topic": "border_crossings",
+  "claim": "BTS northbound personal vehicle passengers at Tecate, calendar 2025",
+  "value": 1823412,
+  "unit": "crossings per year",
+  "date_of_fact": "2025",
+  "confidence": "verified",
+  "source_urls": [
+   "https://data.bts.gov/resource/keg4-3bc2.json"
+  ]
+ },
+ {
+  "id": "F072",
+  "topic": "border_crossings",
+  "claim": "San Ysidro northbound pedestrians, average per day 2025",
+  "value": 21830,
+  "unit": "crossings per day",
+  "date_of_fact": "2025",
+  "confidence": "verified",
+  "source_urls": [
+   "https://data.bts.gov/resource/keg4-3bc2.json"
+  ]
+ },
+ {
+  "id": "F073",
+  "topic": "border_crossings",
+  "claim": "San Ysidro northbound pedestrians, average per day Jan-Oct 2026",
+  "value": 20282,
+  "unit": "crossings per day",
+  "date_of_fact": "2026-01/2026-10",
+  "confidence": "verified",
+  "source_urls": [
+   "https://data.bts.gov/resource/keg4-3bc2.json"
+  ]
+ },
+ {
+  "id": "F074",
+  "topic": "border_crossings",
+  "claim": "Otay Mesa northbound pedestrians, average per day 2025",
+  "value": 9810,
+  "unit": "crossings per day",
+  "date_of_fact": "2025",
+  "confidence": "verified",
+  "source_urls": [
+   "https://data.bts.gov/resource/keg4-3bc2.json"
+  ]
+ },
+ {
+  "id": "F075",
+  "topic": "border_crossings",
+  "claim": "San Ysidro northbound personal-vehicle passengers, average per day 2025",
+  "value": 67849,
+  "unit": "persons per day",
+  "date_of_fact": "2025",
+  "confidence": "verified",
+  "source_urls": [
+   "https://data.bts.gov/resource/keg4-3bc2.json"
+  ]
+ },
+ {
+  "id": "F076",
+  "topic": "border_crossings",
+  "claim": "BTS press release figure for San Ysidro pedestrians 2024 (differs from API value 7,315,151)",
+  "value": 6766420,
+  "unit": "crossings per year",
+  "date_of_fact": "2024",
+  "confidence": "single source",
+  "source_urls": [
+   "https://www.bts.gov/newsroom/border-crossing-data-annual-release-2023-2024"
+  ]
+ },
+ {
+  "id": "F077",
+  "topic": "border_workers",
+  "claim": "Tijuana residents working in the US (census-based)",
+  "value": 34520,
+  "unit": "persons",
+  "date_of_fact": "2020",
+  "confidence": "single source",
+  "source_urls": [
+   "https://www.scielo.org.mx/scielo.php?script=sci_arttext&pid=S0187-69612023000100107"
+  ]
+ },
+ {
+  "id": "F078",
+  "topic": "border_workers",
+  "claim": "ENOE estimate of Tijuana residents working in the US (60,072 for ZMT; 5.19% of labor force)",
+  "value": 53936,
+  "unit": "persons",
+  "date_of_fact": "2022-2023",
+  "confidence": "verified",
+  "source_urls": [
+   "https://www.bajacalifornia.gob.mx/Documentos/coplade/consulta-publica/Programa%20Metropolitano%20de%20Tijuana,%20B.C.%20versi%C3%B3n%20Consulta%20P%C3%BAblica.pdf"
+  ]
+ },
+ {
+  "id": "F079",
+  "topic": "border_workers",
+  "claim": "Press estimate of daily Tijuana-to-San Diego work commuters",
+  "value": 70000,
+  "unit": "persons per day",
+  "date_of_fact": "2026",
+  "confidence": "anecdotal",
+  "source_urls": [
+   "https://www.uniradiobaja.com/sociedad/las-70-mil-personas-cruzan-cada-dia-tijuana-san-diego-trabajar-mueven-una-decima-parte-economia-local-n895350"
+  ]
+ },
+ {
+  "id": "F080",
+  "topic": "border_workers",
+  "claim": "Share of San Diego transit riders reporting residence in Mexico",
+  "value": 11,
+  "unit": "percent",
+  "date_of_fact": "2023",
+  "confidence": "single source",
+  "source_urls": [
+   "https://www.sandag.org/-/media/SANDAG/Documents/PDF/data-and-research/applied-research-and-performance-monitoring/surveys/2023-onboard-transit-survey-executive-summary.pdf"
+  ]
+ },
+ {
+  "id": "F081",
+  "topic": "border_infra",
+  "claim": "Otay II Mexican side: lanes (10 cars + 10 trucks); construction began 2022-08-22",
+  "value": 20,
+  "unit": "lanes",
+  "date_of_fact": "2022-08-22",
+  "confidence": "verified",
+  "source_urls": [
+   "https://www.bajacalifornia.gob.mx/Documentos/coplade/consulta-publica/Programa%20Metropolitano%20de%20Tijuana,%20B.C.%20versi%C3%B3n%20Consulta%20P%C3%BAblica.pdf"
+  ]
+ },
+ {
+  "id": "F082",
+  "topic": "border_infra",
+  "claim": "Otay II first phase opened to empty trucks via access bridges (expected 1,000-1,500 trucks/day)",
+  "value": "2026-10-19",
+  "unit": "date",
+  "date_of_fact": "2026-10-19",
+  "confidence": "single source",
+  "source_urls": [
+   "https://tjgringo.com/otay-ii-empty-trucks-phase-one-bellas-artes/"
+  ]
+ },
+ {
+  "id": "F083",
+  "topic": "border_infra",
+  "claim": "Otay Mesa East (US side) expected opening",
+  "value": "2028-2030",
+  "unit": "year range",
+  "date_of_fact": "2026-10",
+  "confidence": "single source",
+  "source_urls": [
+   "https://tjgringo.com/otay-ii-empty-trucks-phase-one-bellas-artes/",
+   "https://en.wikipedia.org/wiki/Otay_Mesa_East_Port_of_Entry"
+  ]
+ },
+ {
+  "id": "F084",
+  "topic": "border_infra",
+  "claim": "Tren Interurbano Tijuana-Tecate stage 1 length (2 terminals, 7 stations); status uncertain",
+  "value": 27.41,
+  "unit": "km",
+  "date_of_fact": "2020",
+  "confidence": "single source",
+  "source_urls": [
+   "https://cadenanoticias.com/regional/2020/09/presenta-gobierno-de-bc-proyecto-de-tren-interurbano-tijuana-tecate",
+   "https://www.bnamericas.com/en/project-profile/tijuana---tecate-interurban-train"
+  ]
+ },
+ {
+  "id": "F085",
+  "topic": "industry",
+  "claim": "Industrial parks in Tijuana (1,695.67 ha; 363 firms)",
+  "value": 42,
+  "unit": "parks",
+  "date_of_fact": "2014",
+  "confidence": "verified",
+  "source_urls": [
+   "https://implan.tijuana.gob.mx/pdf/boletines/BOLETIN%20XI.pdf"
+  ]
+ },
+ {
+  "id": "F086",
+  "topic": "industry",
+  "claim": "Parque Industrial Pacifico (ATISA) area",
+  "value": 600,
+  "unit": "ha",
+  "date_of_fact": "2014",
+  "confidence": "verified",
+  "source_urls": [
+   "https://implan.tijuana.gob.mx/pdf/boletines/BOLETIN%20XI.pdf"
+  ]
+ },
+ {
+  "id": "F087",
+  "topic": "industry",
+  "claim": "Industrial park area: El Florido I y II (Blvd. Insurgentes / antigua carretera a Tecate)",
+  "value": 106,
+  "unit": "ha",
+  "date_of_fact": "2014",
+  "confidence": "verified",
+  "source_urls": [
+   "https://implan.tijuana.gob.mx/pdf/boletines/BOLETIN%20XI.pdf"
+  ]
+ },
+ {
+  "id": "F088",
+  "topic": "industry",
+  "claim": "Industrial park area: El Aguila (Calle Cochimi y Blvd. Insurgentes)",
+  "value": 120,
+  "unit": "ha",
+  "date_of_fact": "2014",
+  "confidence": "verified",
+  "source_urls": [
+   "https://implan.tijuana.gob.mx/pdf/boletines/BOLETIN%20XI.pdf"
+  ]
+ },
+ {
+  "id": "F089",
+  "topic": "industry",
+  "claim": "Industrial park area: El Rosario (Carretera libre a Rosarito km 4)",
+  "value": 180,
+  "unit": "ha",
+  "date_of_fact": "2014",
+  "confidence": "verified",
+  "source_urls": [
+   "https://implan.tijuana.gob.mx/pdf/boletines/BOLETIN%20XI.pdf"
+  ]
+ },
+ {
+  "id": "F090",
+  "topic": "industry",
+  "claim": "Industrial park area: California VIDABAC (Mesa de Otay, acceso al aeropuerto)",
+  "value": 102,
+  "unit": "ha",
+  "date_of_fact": "2014",
+  "confidence": "verified",
+  "source_urls": [
+   "https://implan.tijuana.gob.mx/pdf/boletines/BOLETIN%20XI.pdf"
+  ]
+ },
+ {
+  "id": "F091",
+  "topic": "industry",
+  "claim": "Industrial park area: Grupo Afal (Blvd. Bellas Artes y Chilpancingo, Mesa de Otay)",
+  "value": 85,
+  "unit": "ha",
+  "date_of_fact": "2014",
+  "confidence": "verified",
+  "source_urls": [
+   "https://implan.tijuana.gob.mx/pdf/boletines/BOLETIN%20XI.pdf"
+  ]
+ },
+ {
+  "id": "F092",
+  "topic": "industry",
+  "claim": "Industrial park area: Frontera (next to Otay port of entry)",
+  "value": 40,
+  "unit": "ha",
+  "date_of_fact": "2014",
+  "confidence": "verified",
+  "source_urls": [
+   "https://implan.tijuana.gob.mx/pdf/boletines/BOLETIN%20XI.pdf"
+  ]
+ },
+ {
+  "id": "F093",
+  "topic": "industry",
+  "claim": "Industrial park area: Valle Bonito (Corredor 2000 km 16+300)",
+  "value": 26,
+  "unit": "ha",
+  "date_of_fact": "2014",
+  "confidence": "verified",
+  "source_urls": [
+   "https://implan.tijuana.gob.mx/pdf/boletines/BOLETIN%20XI.pdf"
+  ]
+ },
+ {
+  "id": "F094",
+  "topic": "industry",
+  "claim": "Industrial park area: La Mesa Nordika (Col. La Jolla, San Antonio de los Buenos)",
+  "value": 22.6,
+  "unit": "ha",
+  "date_of_fact": "2014",
+  "confidence": "verified",
+  "source_urls": [
+   "https://implan.tijuana.gob.mx/pdf/boletines/BOLETIN%20XI.pdf"
+  ]
+ },
+ {
+  "id": "F095",
+  "topic": "industry",
+  "claim": "Manufacturing employment in Tijuana by sector 2011: electronics/medical/metalworking/automotive/plastics/aerospace",
+  "value": [
+   56313,
+   25803,
+   23000,
+   18026,
+   16380,
+   12000
+  ],
+  "unit": "jobs",
+  "date_of_fact": "2011",
+  "confidence": "verified",
+  "source_urls": [
+   "https://implan.tijuana.gob.mx/pdf/boletines/BOLETIN%20XI.pdf"
+  ]
+ },
+ {
+  "id": "F096",
+  "topic": "industry",
+  "claim": "IMMEX employed persons in Tijuana",
+  "value": 220083,
+  "unit": "persons",
+  "date_of_fact": "2026-06",
+  "confidence": "single source",
+  "source_urls": [
+   "https://www.industrialnewsbc.com/2026/11/09/concentra-tijuana-el-65-58-del-empleo-immex-en-baja-california/"
+  ]
+ },
+ {
+  "id": "F097",
+  "topic": "industry",
+  "claim": "IMMEX employed persons Tijuana + Playas de Rosarito (269,575 in Sep 2022)",
+  "value": 221629,
+  "unit": "persons",
+  "date_of_fact": "2026-09",
+  "confidence": "single source",
+  "source_urls": [
+   "https://grupoanimal.mx/baja-california/economia/empleos-tijuana-rosarito-industria-maquiladora"
+  ]
+ },
+ {
+  "id": "F098",
+  "topic": "industry",
+  "claim": "Tijuana share of Baja California IMMEX employment",
+  "value": 65.58,
+  "unit": "percent",
+  "date_of_fact": "2026-08",
+  "confidence": "single source",
+  "source_urls": [
+   "https://www.industrialnewsbc.com/2026/11/09/concentra-tijuana-el-65-58-del-empleo-immex-en-baja-california/"
+  ]
+ },
+ {
+  "id": "F099",
+  "topic": "industry",
+  "claim": "Employment in industrial park Ciudad Industrial Nueva Tijuana (INEGI Censos Economicos 1999)",
+  "value": 28035,
+  "unit": "workers",
+  "date_of_fact": "1998",
+  "confidence": "single source",
+  "source_urls": [
+   "https://pabellon.tecnm.mx/ciees/archivos/EXPEDIENTE0/4/3p.pdf"
+  ]
+ },
+ {
+  "id": "F100",
+  "topic": "industry",
+  "claim": "Employment in industrial park Pacifico (INEGI Censos Economicos 1999)",
+  "value": 6431,
+  "unit": "workers",
+  "date_of_fact": "1998",
+  "confidence": "single source",
+  "source_urls": [
+   "https://pabellon.tecnm.mx/ciees/archivos/EXPEDIENTE0/4/3p.pdf"
+  ]
+ },
+ {
+  "id": "F101",
+  "topic": "industry",
+  "claim": "Employment in industrial park Internacional (INEGI Censos Economicos 1999)",
+  "value": 6236,
+  "unit": "workers",
+  "date_of_fact": "1998",
+  "confidence": "single source",
+  "source_urls": [
+   "https://pabellon.tecnm.mx/ciees/archivos/EXPEDIENTE0/4/3p.pdf"
+  ]
+ },
+ {
+  "id": "F102",
+  "topic": "industry",
+  "claim": "Employment in industrial park Bajamar El Aguila (INEGI Censos Economicos 1999)",
+  "value": 6115,
+  "unit": "workers",
+  "date_of_fact": "1998",
+  "confidence": "single source",
+  "source_urls": [
+   "https://pabellon.tecnm.mx/ciees/archivos/EXPEDIENTE0/4/3p.pdf"
+  ]
+ },
+ {
+  "id": "F103",
+  "topic": "industry",
+  "claim": "Employment in industrial park La Mesa (INEGI Censos Economicos 1999)",
+  "value": 5013,
+  "unit": "workers",
+  "date_of_fact": "1998",
+  "confidence": "single source",
+  "source_urls": [
+   "https://pabellon.tecnm.mx/ciees/archivos/EXPEDIENTE0/4/3p.pdf"
+  ]
+ },
+ {
+  "id": "F104",
+  "topic": "industry",
+  "claim": "Employment in industrial park El Lago (INEGI Censos Economicos 1999)",
+  "value": 4861,
+  "unit": "workers",
+  "date_of_fact": "1998",
+  "confidence": "single source",
+  "source_urls": [
+   "https://pabellon.tecnm.mx/ciees/archivos/EXPEDIENTE0/4/3p.pdf"
+  ]
+ },
+ {
+  "id": "F105",
+  "topic": "industry",
+  "claim": "Employment in industrial park Garita de Otay (INEGI Censos Economicos 1999)",
+  "value": 4012,
+  "unit": "workers",
+  "date_of_fact": "1998",
+  "confidence": "single source",
+  "source_urls": [
+   "https://pabellon.tecnm.mx/ciees/archivos/EXPEDIENTE0/4/3p.pdf"
+  ]
+ },
+ {
+  "id": "F106",
+  "topic": "industry",
+  "claim": "Estimated workers in Industrial Pacifico III colonia",
+  "value": 9000,
+  "unit": "workers",
+  "date_of_fact": "2025",
+  "confidence": "anecdotal",
+  "source_urls": [
+   "https://www.marketdatamexico.com/es/article/Colonia-Industrial-Pacifico-Iii-Tijuana-Baja-California"
+  ]
+ },
+ {
+  "id": "F107",
+  "topic": "industry_location",
+  "claim": "Approximate centroid of Ciudad Industrial (Otay) (OSM Nominatim)",
+  "value": {
+   "lat": 32.5396,
+   "lon": -116.9135
+  },
+  "unit": "WGS84 degrees",
+  "date_of_fact": "2026-12",
+  "confidence": "single source",
+  "source_urls": [
+   "https://nominatim.openstreetmap.org/"
+  ]
+ },
+ {
+  "id": "F108",
+  "topic": "industry_location",
+  "claim": "Approximate centroid of Parque Industrial Pacifico (OSM Nominatim)",
+  "value": {
+   "lat": 32.4599,
+   "lon": -116.9893
+  },
+  "unit": "WGS84 degrees",
+  "date_of_fact": "2026-12",
+  "confidence": "single source",
+  "source_urls": [
+   "https://nominatim.openstreetmap.org/"
+  ]
+ },
+ {
+  "id": "F109",
+  "topic": "industry_location",
+  "claim": "Approximate centroid of Valle Sur Industrial Park (OSM Nominatim)",
+  "value": {
+   "lat": 32.4736,
+   "lon": -117.0271
+  },
+  "unit": "WGS84 degrees",
+  "date_of_fact": "2026-12",
+  "confidence": "single source",
+  "source_urls": [
+   "https://nominatim.openstreetmap.org/"
+  ]
+ },
+ {
+  "id": "F110",
+  "topic": "industry_location",
+  "claim": "Approximate centroid of Toyota plant (El Gandul / Villa del Campo) (OSM Nominatim)",
+  "value": {
+   "lat": 32.5009,
+   "lon": -116.72
+  },
+  "unit": "WGS84 degrees",
+  "date_of_fact": "2026-12",
+  "confidence": "single source",
+  "source_urls": [
+   "https://nominatim.openstreetmap.org/"
+  ]
+ },
+ {
+  "id": "F111",
+  "topic": "housing",
+  "claim": "Natura: residents (AMPI Tijuana estimate); projected ~250,000 in 7-10 years",
+  "value": 140000,
+  "unit": "persons",
+  "date_of_fact": "2026-10",
+  "confidence": "single source",
+  "source_urls": [
+   "https://diariotijuana.info/2026/10/crece-fraccionamiento-natura-como-polo-industrial-de-tijuana"
+  ]
+ },
+ {
+  "id": "F112",
+  "topic": "housing",
+  "claim": "Natura: project area at Km 25 Corredor 2000",
+  "value": 1500,
+  "unit": "ha (more than)",
+  "date_of_fact": "2026",
+  "confidence": "single source",
+  "source_urls": [
+   "https://www.proxio.mx/mexico/baja-california/tijuana/condominium/natura"
+  ]
+ },
+ {
+  "id": "F113",
+  "topic": "housing",
+  "claim": "Valle San Pedro DUIS (Urbi): homes planned in phase 1 (phase 1 = 1,942 ha of 5,843 ha)",
+  "value": 50225,
+  "unit": "dwellings",
+  "date_of_fact": "2009-2016",
+  "confidence": "single source",
+  "source_urls": [
+   "http://www.fonadin.gob.mx/wp-content/uploads/2016/08/DUIS_Valle_SanPedro.pdf"
+  ]
+ },
+ {
+  "id": "F114",
+  "topic": "housing",
+  "claim": "Valle de las Palmas (GEO): abandoned units out of ~2,000 (GEO employee estimate) [attribution uncertain: appeared in search results for Tijuana housing-abandonment press coverage; verify]",
+  "value": 200,
+  "unit": "dwellings",
+  "date_of_fact": "c.2015",
+  "confidence": "anecdotal",
+  "source_urls": [
+   "https://www.elimparcial.com/tij/tijuana/2015/04/18/destaca-tijuana-entre-ciudades-con-mas-casas-abandonadas/"
+  ]
+ },
+ {
+  "id": "F115",
+  "topic": "housing",
+  "claim": "Valle de las Palmas: distance to downtown Tijuana; single Altisa route ~1 h",
+  "value": 30,
+  "unit": "km (more than)",
+  "date_of_fact": "2018",
+  "confidence": "single source",
+  "source_urls": [
+   "https://zetatijuana.com/2018/04/valle-de-las-palmas-falsa-promesa-del-gobierno/"
+  ]
+ },
+ {
+  "id": "F116",
+  "topic": "housing",
+  "claim": "Villas del Campo: share of the 13,801 vacant dwellings in PTO priority polygons (=~6,257 vacant)",
+  "value": 45.34,
+  "unit": "percent",
+  "date_of_fact": "2010",
+  "confidence": "verified",
+  "source_urls": [
+   "https://implan.tijuana.gob.mx/implan/planes-y-programas/pdf/PTO-TIJUANA.pdf"
+  ]
+ },
+ {
+  "id": "F117",
+  "topic": "housing",
+  "claim": "Urbi Villa del Prado: share of the 13,801 vacant dwellings in PTO priority polygons",
+  "value": 12.38,
+  "unit": "percent",
+  "date_of_fact": "2010",
+  "confidence": "verified",
+  "source_urls": [
+   "https://implan.tijuana.gob.mx/implan/planes-y-programas/pdf/PTO-TIJUANA.pdf"
+  ]
+ },
+ {
+  "id": "F118",
+  "topic": "housing",
+  "claim": "PTO priority polygons: total dwellings / vacant share",
+  "value": [
+   47746,
+   28.29
+  ],
+  "unit": "dwellings / percent vacant",
+  "date_of_fact": "2010",
+  "confidence": "verified",
+  "source_urls": [
+   "https://implan.tijuana.gob.mx/implan/planes-y-programas/pdf/PTO-TIJUANA.pdf"
+  ]
+ },
+ {
+  "id": "F119",
+  "topic": "housing",
+  "claim": "Vacant dwellings in Tijuana Centro de Poblacion 2010 vs 2020",
+  "value": [
+   110998,
+   45070
+  ],
+  "unit": "dwellings",
+  "date_of_fact": "2010/2020",
+  "confidence": "verified",
+  "source_urls": [
+   "https://implan.tijuana.gob.mx/implan/planes-y-programas/pdf/PDUCPT2025-2040/Documento/02_Diagnostico_PDUCPT_2025-2040.pdf"
+  ]
+ },
+ {
+  "id": "F120",
+  "topic": "housing",
+  "claim": "Occupied private dwellings in Tijuana Centro de Poblacion",
+  "value": 574853,
+  "unit": "dwellings",
+  "date_of_fact": "2020",
+  "confidence": "verified",
+  "source_urls": [
+   "https://implan.tijuana.gob.mx/implan/planes-y-programas/pdf/PDUCPT2025-2040/Documento/02_Diagnostico_PDUCPT_2025-2040.pdf"
+  ]
+ },
+ {
+  "id": "F121",
+  "topic": "housing",
+  "claim": "Santa Fe sector: occupied / vacant / temporary-use dwellings",
+  "value": [
+   20091,
+   1942,
+   602
+  ],
+  "unit": "dwellings",
+  "date_of_fact": "2020",
+  "confidence": "verified",
+  "source_urls": [
+   "https://implan.tijuana.gob.mx/implan/planes-y-programas/pdf/PDUCPT2025-2040/Documento/02_Diagnostico_PDUCPT_2025-2040.pdf"
+  ]
+ },
+ {
+  "id": "F122",
+  "topic": "housing",
+  "claim": "Terrazas del Valle population",
+  "value": 20421,
+  "unit": "persons",
+  "date_of_fact": "2010",
+  "confidence": "single source",
+  "source_urls": [
+   "https://en.wikipedia.org/wiki/Terrazas_del_Valle"
+  ]
+ },
+ {
+  "id": "F123",
+  "topic": "housing_location",
+  "claim": "Approximate centroid of Natura (OSM Nominatim)",
+  "value": {
+   "lat": 32.3826,
+   "lon": -116.9348
+  },
+  "unit": "WGS84 degrees",
+  "date_of_fact": "2026-12",
+  "confidence": "single source",
+  "source_urls": [
+   "https://nominatim.openstreetmap.org/"
+  ]
+ },
+ {
+  "id": "F124",
+  "topic": "housing_location",
+  "claim": "Approximate centroid of Ciudad Valle de las Palmas (OSM Nominatim)",
+  "value": {
+   "lat": 32.4048,
+   "lon": -116.7345
+  },
+  "unit": "WGS84 degrees",
+  "date_of_fact": "2026-12",
+  "confidence": "single source",
+  "source_urls": [
+   "https://nominatim.openstreetmap.org/"
+  ]
+ },
+ {
+  "id": "F125",
+  "topic": "housing_location",
+  "claim": "Approximate centroid of UABC Valle de las Palmas campus (Valle San Pedro area) (OSM Nominatim)",
+  "value": {
+   "lat": 32.4297,
+   "lon": -116.6751
+  },
+  "unit": "WGS84 degrees",
+  "date_of_fact": "2026-12",
+  "confidence": "single source",
+  "source_urls": [
+   "https://nominatim.openstreetmap.org/"
+  ]
+ },
+ {
+  "id": "F126",
+  "topic": "housing_location",
+  "claim": "Approximate centroid of Santa Fe (Villa Residencial Santa Fe) (OSM Nominatim)",
+  "value": {
+   "lat": 32.4477,
+   "lon": -117.0415
+  },
+  "unit": "WGS84 degrees",
+  "date_of_fact": "2026-12",
+  "confidence": "single source",
+  "source_urls": [
+   "https://nominatim.openstreetmap.org/"
+  ]
+ },
+ {
+  "id": "F127",
+  "topic": "housing_location",
+  "claim": "Approximate centroid of Villa del Campo (OSM Nominatim)",
+  "value": {
+   "lat": 32.5082,
+   "lon": -116.7365
+  },
+  "unit": "WGS84 degrees",
+  "date_of_fact": "2026-12",
+  "confidence": "single source",
+  "source_urls": [
+   "https://nominatim.openstreetmap.org/"
+  ]
+ },
+ {
+  "id": "F128",
+  "topic": "housing_location",
+  "claim": "Approximate centroid of Terrazas del Valle (OSM Nominatim)",
+  "value": {
+   "lat": 32.4886,
+   "lon": -116.8264
+  },
+  "unit": "WGS84 degrees",
+  "date_of_fact": "2026-12",
+  "confidence": "single source",
+  "source_urls": [
+   "https://nominatim.openstreetmap.org/"
+  ]
+ },
+ {
+  "id": "F129",
+  "topic": "housing_location",
+  "claim": "Approximate centroid of El Refugio (OSM Nominatim)",
+  "value": {
+   "lat": 32.4591,
+   "lon": -116.8314
+  },
+  "unit": "WGS84 degrees",
+  "date_of_fact": "2026-12",
+  "confidence": "single source",
+  "source_urls": [
+   "https://nominatim.openstreetmap.org/"
+  ]
+ },
+ {
+  "id": "F130",
+  "topic": "housing_location",
+  "claim": "Approximate centroid of Hacienda Las Delicias (avenue) (OSM Nominatim)",
+  "value": {
+   "lat": 32.4846,
+   "lon": -116.9049
+  },
+  "unit": "WGS84 degrees",
+  "date_of_fact": "2026-12",
+  "confidence": "single source",
+  "source_urls": [
+   "https://nominatim.openstreetmap.org/"
+  ]
+ },
+ {
+  "id": "F131",
+  "topic": "housing_location",
+  "claim": "Approximate centroid of Urbi Villa del Prado (approx.) (OSM Nominatim)",
+  "value": {
+   "lat": 32.427,
+   "lon": -116.9661
+  },
+  "unit": "WGS84 degrees",
+  "date_of_fact": "2026-12",
+  "confidence": "single source",
+  "source_urls": [
+   "https://nominatim.openstreetmap.org/"
+  ]
+ },
+ {
+  "id": "F132",
+  "topic": "housing_location",
+  "claim": "Approximate centroid of Hacienda Los Venados (OSM Nominatim)",
+  "value": {
+   "lat": 32.4118,
+   "lon": -116.9221
+  },
+  "unit": "WGS84 degrees",
+  "date_of_fact": "2026-12",
+  "confidence": "single source",
+  "source_urls": [
+   "https://nominatim.openstreetmap.org/"
+  ]
+ },
+ {
+  "id": "F133",
+  "topic": "topography",
+  "claim": "Share of Centro de Poblacion with slopes >35% (not urbanizable)",
+  "value": 29.5,
+  "unit": "percent of area",
+  "date_of_fact": "2025",
+  "confidence": "verified",
+  "source_urls": [
+   "https://implan.tijuana.gob.mx/implan/planes-y-programas/pdf/PDUCPT2025-2040/Documento/02_Diagnostico_PDUCPT_2025-2040.pdf"
+  ]
+ },
+ {
+  "id": "F134",
+  "topic": "topography",
+  "claim": "Share of Centro de Poblacion urbanizable by slope",
+  "value": 61.88,
+  "unit": "percent of area",
+  "date_of_fact": "2025",
+  "confidence": "verified",
+  "source_urls": [
+   "https://implan.tijuana.gob.mx/implan/planes-y-programas/pdf/PDUCPT2025-2040/Documento/02_Diagnostico_PDUCPT_2025-2040.pdf"
+  ]
+ },
+ {
+  "id": "F135",
+  "topic": "topography",
+  "claim": "Slope class shares 0-2/2-5/5-15/15-25/25-35/>35 %",
+  "value": [
+   8.61,
+   11.18,
+   21.81,
+   15.36,
+   13.53,
+   29.5
+  ],
+  "unit": "percent of area",
+  "date_of_fact": "2025",
+  "confidence": "verified",
+  "source_urls": [
+   "https://implan.tijuana.gob.mx/implan/planes-y-programas/pdf/PDUCPT2025-2040/Documento/02_Diagnostico_PDUCPT_2025-2040.pdf"
+  ]
+ },
+ {
+  "id": "F136",
+  "topic": "hazard",
+  "claim": "Landslide zones in Atlas Municipal de Riesgos 2024 (23 in 2014)",
+  "value": 49,
+  "unit": "zones",
+  "date_of_fact": "2025-01-28",
+  "confidence": "single source",
+  "source_urls": [
+   "https://zetatijuana.com/2025/02/tras-10-anos-actualizan-atlas-de-riesgo-en-tijuana/",
+   "https://implan.tijuana.gob.mx/pdf/atlas/ATLASV2024.pdf"
+  ]
+ },
+ {
+  "id": "F137",
+  "topic": "hazard",
+  "claim": "Homes with risk stickers in landslide zones (1,137 red, 651 yellow)",
+  "value": 1788,
+  "unit": "dwellings",
+  "date_of_fact": "2025",
+  "confidence": "single source",
+  "source_urls": [
+   "https://zetatijuana.com/2025/02/tras-10-anos-actualizan-atlas-de-riesgo-en-tijuana/"
+  ]
+ },
+ {
+  "id": "F138",
+  "topic": "hazard",
+  "claim": "Landslides recorded in Tijuana 2020-2023 (75% in residential areas)",
+  "value": 36,
+  "unit": "events",
+  "date_of_fact": "2020-2023",
+  "confidence": "verified",
+  "source_urls": [
+   "https://www.bajacalifornia.gob.mx/Documentos/coplade/consulta-publica/Programa%20Metropolitano%20de%20Tijuana,%20B.C.%20versi%C3%B3n%20Consulta%20P%C3%BAblica.pdf"
+  ]
+ },
+ {
+  "id": "F139",
+  "topic": "hazard",
+  "claim": "Area with high + very high landslide susceptibility: Tijuana / Playas de Rosarito",
+  "value": [
+   346.65,
+   1846.07
+  ],
+  "unit": "ha",
+  "date_of_fact": "2023",
+  "confidence": "verified",
+  "source_urls": [
+   "https://www.bajacalifornia.gob.mx/Documentos/coplade/consulta-publica/Programa%20Metropolitano%20de%20Tijuana,%20B.C.%20versi%C3%B3n%20Consulta%20P%C3%BAblica.pdf"
+  ]
+ },
+ {
+  "id": "F140",
+  "topic": "gender",
+  "claim": "Women in Tijuana who consider public transport an unsafe space",
+  "value": 63.4,
+  "unit": "percent",
+  "date_of_fact": "c.2023",
+  "confidence": "verified",
+  "source_urls": [
+   "https://www.bajacalifornia.gob.mx/Documentos/inmujer/PROABIM/01_Estudio_meta_Movilidad_BC.pdf"
+  ]
+ },
+ {
+  "id": "F141",
+  "topic": "gender",
+  "claim": "Women in Tijuana feeling unsafe/fearing sexual abuse on public transport (IMMUJER 2018, cited)",
+  "value": 60,
+  "unit": "percent",
+  "date_of_fact": "2018",
+  "confidence": "verified",
+  "source_urls": [
+   "https://implan.tijuana.gob.mx/implan/planes-y-programas/pdf/PIMUSTJ_VT_30-08-2019.pdf"
+  ]
+ },
+ {
+  "id": "F142",
+  "topic": "gender",
+  "claim": "Tijuana residents feeling unsafe on public transport (ENSU Q4 2025, CEMDI)",
+  "value": 49.26,
+  "unit": "percent",
+  "date_of_fact": "2025-Q4",
+  "confidence": "single source",
+  "source_urls": [
+   "https://www.infobaja.info/expectativas-de-seguridad-en-tijuana-caen-casi-18-puntos-ensu/"
+  ]
+ },
+ {
+  "id": "F143",
+  "topic": "gender",
+  "claim": "Women's school trips in Tijuana: walking / private vehicle",
+  "value": [
+   41,
+   35.1
+  ],
+  "unit": "percent",
+  "date_of_fact": "2020",
+  "confidence": "verified",
+  "source_urls": [
+   "https://www.bajacalifornia.gob.mx/Documentos/inmujer/PROABIM/01_Estudio_meta_Movilidad_BC.pdf"
+  ]
+ },
+ {
+  "id": "F144",
+  "topic": "gender",
+  "claim": "Residents who decided not to use public transport due to insecurity (2018, cited in PIMUS)",
+  "value": 50.4,
+  "unit": "percent",
+  "date_of_fact": "2018",
+  "confidence": "verified",
+  "source_urls": [
+   "https://implan.tijuana.gob.mx/implan/planes-y-programas/pdf/PIMUSTJ_VT_30-08-2019.pdf"
+  ]
+ },
+ {
+  "id": "F145",
+  "topic": "osm_audit",
+  "claim": "OSM route relations in bbox (38 bus, 2 light_rail; 0 share_taxi/minibus/trolleybus/train/tram/coach; 0 route_master)",
+  "value": 40,
+  "unit": "relations",
+  "date_of_fact": "2026-12-12",
+  "confidence": "verified",
+  "source_urls": [
+   "https://overpass-api.de/api/interpreter"
+  ]
+ },
+ {
+  "id": "F146",
+  "topic": "osm_audit",
+  "claim": "OSM route relations with geometry in Mexico (SITT T101, T102, A405)",
+  "value": 3,
+  "unit": "relations",
+  "date_of_fact": "2026-12-12",
+  "confidence": "verified",
+  "source_urls": [
+   "https://overpass-api.de/api/interpreter"
+  ]
+ },
+ {
+  "id": "F147",
+  "topic": "osm_audit",
+  "claim": "OSM stop/platform/station features in bbox: Mexico / US",
+  "value": [
+   228,
+   404
+  ],
+  "unit": "features",
+  "date_of_fact": "2026-12-12",
+  "confidence": "verified",
+  "source_urls": [
+   "https://overpass-api.de/api/interpreter"
+  ]
+ },
+ {
+  "id": "F148",
+  "topic": "osm_audit",
+  "claim": "OSM amenity=bus_station features: Mexico / US",
+  "value": [
+   34,
+   14
+  ],
+  "unit": "features",
+  "date_of_fact": "2026-12-12",
+  "confidence": "verified",
+  "source_urls": [
+   "https://overpass-api.de/api/interpreter"
+  ]
+ },
+ {
+  "id": "F149",
+  "topic": "gis",
+  "claim": "No public GTFS/REST/shapefile of Tijuana transit routes found; IMPLAN GeoExplorer host (fcarquitectosurb.ddns.net:8080) unreachable; Codeando Mexico GTFS hub has no Tijuana feed",
+  "value": null,
+  "unit": null,
+  "date_of_fact": "2026-12",
+  "confidence": "verified",
+  "source_urls": [
+   "https://implan.tijuana.gob.mx/mapasconsulta.aspx",
+   "https://hdtp.codeandomexico.org/datos",
+   "https://www.arcgis.com/sharing/rest/search?q=owner:implantijuana&f=json"
+  ]
+ },
+ {
+  "id": "F150",
+  "topic": "peer_systems",
+  "claim": "Mexicali Linea Express-1: length / stops / forecast demand",
+  "value": [
+   22.2,
+   52,
+   66278
+  ],
+  "unit": "km / stops / passengers per day",
+  "date_of_fact": "2019",
+  "confidence": "single source",
+  "source_urls": [
+   "https://www.fonadin.gob.mx/fni2/fp31/"
+  ]
+ },
+ {
+  "id": "F151",
+  "topic": "peer_systems",
+  "claim": "Mexicali Linea Express-1 weekday / weekend headway",
+  "value": [
+   27,
+   45
+  ],
+  "unit": "minutes",
+  "date_of_fact": "2022",
+  "confidence": "verified",
+  "source_urls": [
+   "https://www.bajacalifornia.gob.mx/Documentos/coplade/planeacion/programas/Programa%20Sectorial%20de%20Movilidad%20Sustentable.pdf"
+  ]
+ },
+ {
+  "id": "F152",
+  "topic": "peer_systems",
+  "claim": "Ensenada: share of routes with overlapping paths (IMIP)",
+  "value": 75,
+  "unit": "percent",
+  "date_of_fact": "2026",
+  "confidence": "single source",
+  "source_urls": [
+   "https://www.scielo.org.mx/scielo.php?script=sci_arttext&pid=S0188-62662026000100106"
+  ]
+ }
+]

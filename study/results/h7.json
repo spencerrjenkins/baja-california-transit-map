@@ -1,0 +1,13 @@
+{
+  "candidate": "G5-01",
+  "P_fare_CE_gt_median_infra": 0.0031,
+  "supported": false,
+  "fare_ce_p50": 4093.035938487952,
+  "median_infra_ce_p50": 6763.414760427412,
+  "share_infra_beaten_p50": 0.3076923076923077,
+  "post_hoc_money_metric": {
+    "rider_weighted_equity_weight": 2.0411508596010424,
+    "ce_eq_hours_per_mxn_million": 27583.119724338412,
+    "note": "Post hoc bound; not the pre-registered test."
+  }
+}

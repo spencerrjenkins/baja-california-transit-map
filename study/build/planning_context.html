@@ -1,0 +1,749 @@
+<h1 id="tijuanarosaritotecate-planning-jurisdictional-and-sociocultural-context-dossier">Tijuana–Rosarito–Tecate: planning, jurisdictional, and sociocultural context dossier</h1>
+<p>Prepared: December 11, 2026. All sources accessed December 2026. Language: US English. Bracketed numbers [n] refer to the numbered bibliography at the end.</p>
+<p><strong>Confidence labels.</strong></p>
+<ul>
+<li><strong>verified</strong>: read directly in a primary or official document, or confirmed by two independent sources. For numeric data, I read the number in the document or dataset myself.</li>
+<li><strong>single source</strong>: from one source only (often a news report or a search-engine summary of a source I could not open), and not cross-checked.</li>
+<li><strong>anecdotal</strong>: press quotes, estimates by interested parties, or figures with unclear methods.</li>
+</ul>
+<p>The companion machine-readable file is <code>planning_facts.json</code>, in the same folder. Some primary PDFs were downloaded and text-extracted to check the numbers: PIMUS Tijuana 2019, the Programa Sectorial de Movilidad BC 2022–2027, the Programa Metropolitano de Tijuana 2024, the PDUCPT 2025–2040 diagnostic, the SCT BRT memoria documental, the SITT evaluations, the Inmujer BC mobility diagnostic, the IMPLAN industrial-parks bulletin, the PTO Tijuana, and the Ley General de Movilidad text.</p>
+<hr />
+<h2 id="0-key-takeaways-for-the-study">0. Key takeaways for the study</h2>
+<ol type="1">
+<li><strong>The only Tijuana origin–destination (OD) survey with published mode shares is the 2017 "Encuesta Origen Destino" of the metropolitan PIMUS.</strong> Its microdata and sample size were not found online. PIMUS Tijuana 2019 reports these 2017 shares: car 48.33%, public transport 24.26%, walking 23.93%, and 3.48% for bicycle, motorcycle, and staff transport combined [1] (verified in the document). A second table in the same plan breaks public transport down as bus 9.96%, microbus 2.15%, and route taxi 12.23%, against private vehicle 48.25% [1].</li>
+<li><strong>The 2020 Census commute shares for Tijuana are higher for transit.</strong> For employed people aged 12 and over: car 58.11%, public transport 30.95%, walking 15.50%, bicycle 0.59%. The question was multi-response, so the shares sum to more than 100% [2][3] (verified).</li>
+<li><strong>The supply side is fragmented and mostly unmapped in open data.</strong>
+<ul>
+<li>IMOS (2025) counts 177 concessioned mass-transit routes run by 14 companies and associations, about 5,463 km of route length, plus about 161 route-taxi routes covering about 6,211 km [4] (verified).</li>
+<li>OSM holds only 3 Tijuana route relations (the SITT T101, T102, and A405 lines). All other OSM relations in the bounding box are on the US side (Goal B).</li>
+</ul></li>
+<li><strong>The SITT BRT is a cautionary case.</strong> It opened in November 2016. The daily-ridership target was 28,000, with up to 50,000 cited elsewhere. Actual ridership was about 6,700 per day before COVID, about 500 per day by late 2023, and about 250 per day in April 2024, with 2 buses running [4][17][18][19].
+<ul>
+<li>As of November 2026, the transfer of SITT to the state agency IMOS was still blocked by about 1.6–2 billion MXN in litigation [20][21].</li>
+</ul></li>
+<li><strong>Concession authority is now state-level.</strong> Since the Ley de Movilidad Sustentable y Transporte (27 March 2020), IMOS regulates and grants concessions for public, staff, and tourist transport across Baja California. The municipality retains only SITT, and that transfer is still pending [4][6][7].</li>
+</ol>
+<hr />
+<h2 id="1-official-plans-and-legal-framework">1. Official plans and legal framework</h2>
+<h3 id="11-urban-development-plans-implan-tijuana">1.1 Urban development plans (IMPLAN Tijuana)</h3>
+<table>
+<thead>
+<tr class="header">
+<th>Instrument</th>
+<th>Status</th>
+<th>Notes</th>
+<th>Confidence</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>PDUCPT 2010–2030 (Programa de Desarrollo Urbano del Centro de Población Tijuana)</td>
+<td>Superseded in 2026</td>
+<td>Diagnostic dated May 2010. PDF on IMPLAN's site [8]. Base for the land-use web maps on ArcGIS Online (Section 6).</td>
+<td>verified</td>
+</tr>
+<tr class="even">
+<td>PDUCPT 2025–2040</td>
+<td>Approved by the Cabildo around June 2026; approved by the state urban development commission (COCODEUR) around July 2026. A later Cabildo vote was reported on Oct 23, 2026.</td>
+<td>Diagnostic and forecast published on IMPLAN's site [4][9]. I found no evidence yet of publication in the Periódico Oficial.</td>
+<td>verified (documents); single source (approval dates)</td>
+</tr>
+<tr class="odd">
+<td>PMDUT 2025–2040 (municipal urban development program)</td>
+<td>Published in the POE (state gazette) on 5 June 2026, Tomo CXXXIII</td>
+<td>Separate from the PDUCPT [9].</td>
+<td>single source</td>
+</tr>
+</tbody>
+</table>
+<p>PDUCPT 2025–2040 diagnostic facts relevant to transit [4] (all verified in the document):</p>
+<ul>
+<li><strong>Route network:</strong> 177 mass-transit routes (bus, microbus/minibus, calafia) run by 14 companies; about 5,462.93 km. About 161 route-taxi routes (sedan and panel vans, up to 12 passengers); about 6,210.57 km. Source cited: IMOS 2025.</li>
+<li><strong>Coverage with a 200 m buffer:</strong> IMPLAN chose 200 m rather than 500 m explicitly because of steep slopes and poor pedestrian infrastructure. Population covered: route taxis 71.40%, microbuses 69.45%, buses 48.55%.</li>
+<li><strong>Overlap:</strong> Microbuses and taxis run on the same arterials as buses instead of acting as feeders.</li>
+<li><strong>Institutional history:</strong>
+<ul>
+<li>Dirección de Vialidad y Transporte Municipal.</li>
+<li>SITT created as a decentralized body: declared 13 Nov 2013; operating since 2016.</li>
+<li>SEMOV (municipal sustainable urban mobility secretariat) created in 2017.</li>
+<li>PIMUS municipal published in the POE on 13 Sep 2019.</li>
+<li>Decree creating IMOS, March 2020.</li>
+<li>Ley de Movilidad Sustentable y Transporte published 27 March 2020.</li>
+</ul></li>
+<li><strong>Topography and housing:</strong> see Sections 4 and 5.</li>
+</ul>
+<h3 id="12-metropolitan-plans">1.2 Metropolitan plans</h3>
+<ul>
+<li><strong>Programa Metropolitano de Tijuana (state, via COPLADE):</strong> public-consultation version dated January 2024 [10]; final version also posted [11]. Contents (verified in the consultation version):
+<ul>
+<li>Census commute shares for the three municipalities (taken from the state sectoral program).</li>
+<li>A "Metropolitan Survey" (participatory, about 120-response target): 70% of respondents mainly use a private car to leave their municipality. Women use public transport more than men for these trips.</li>
+<li>Landslide susceptibility tables.</li>
+<li>Border-crossing context, including an ENOE estimate of 53,936 Tijuana residents working in the US (60,072 for the whole metro area, 5.19% of the labor force).</li>
+<li>Industrial nodes: Ciudad Industrial, Parque Industrial Pacífico, El Florido, and the Toyota zone in Tijuana; the Sharp area in Rosarito; San José and Paso del Águila in Tecate.</li>
+</ul></li>
+<li><strong>PEM 2034 (Plan Estratégico Metropolitano Tijuana–Tecate–Playas de Rosarito):</strong> produced by the CDT / economic development councils; updated around 2016 to include Ensenada [12][13]. (verified that the documents exist)</li>
+<li><strong>Plan Estratégico Metropolitano 2026–2040:</strong> collaboration agreement signed by the three mayors on 14 August 2026, with IMPLAN Tijuana leading. As of 30 Nov 2026 the draft held about 98 projects, still under review [14][15]. (single source, press)</li>
+</ul>
+<h3 id="13-mobility-plans">1.3 Mobility plans</h3>
+<ul>
+<li><strong>PIMUS of the Municipality of Tijuana 2019–2040</strong> (IMPLAN; POE 13 Sep 2019) [1]. 42 projects. Key diagnostic numbers (verified in the PDF):
+<ul>
+<li>EOD 2017 mode shares as in Section 0.</li>
+<li>Transit fleet: about 11,008 units, made up of 3,559 minibuses and buses plus 7,449 route taxis.</li>
+<li>"60,940 viajes" per day moving about 1,128,000 people, with trips of about 25 km and 50 min. This is ambiguous: it probably means vehicle runs, not person-trips.</li>
+<li>Mass transit: 14 companies, 108 concessioned routes, "394 km". This is the 2019 count; compare 177 routes in 2025.</li>
+<li>Coverage: of 853 colonias, 625 have transit coverage, 186 partial, 42 none.</li>
+<li>Peripheral commutes average about 2 hours one way, longer at peaks.</li>
+<li>People with a car earn 8,793.85 MXN/month on average vs 3,664.93 MXN for people without one (EOD 2017).</li>
+<li>Daily traffic: Rosas Magallón / Blvd. La Gloria carries 33,439 vehicles/day southbound and 50,449 northbound.</li>
+<li>Twelve analysis corridors defined from the metropolitan PIMUS OD survey (listed in [1] §3.5.1.3), for example Vía Rápida, Blvd. Insurgentes, Corredor 2000, Blvd. Industrial, Lázaro Cárdenas, and Bellas Artes–Héctor Terán.</li>
+</ul></li>
+<li><strong>PIMUS ZM Tijuana–Tecate–Rosarito (metropolitan):</strong> designed by the CDT, funded by FIDEM, work started in 2008. The 2017 OD survey (household and roadside) belongs to this plan [16][1]. I could not obtain the household survey's sample size, total daily trips, or peak-hour profile online. IMPLAN Rosarito published roadside OD results [16]. The site pimuszmtijuana.com did not resolve when tested. A CDT 2021 statement said the plan had been "forgotten" [16b]. (single source for status)</li>
+<li><strong>Programa Sectorial de Movilidad y Transporte Sustentable BC (PSMTS) 2022–2027</strong> (IMOS) [2]: published in the POE on 21 Jul 2023 (Tomo CXXX No. 43, Sec. III) [2b]. Verified facts:
+<ul>
+<li>Census commute shares by municipality (Table 05).</li>
+<li>Mass-transit route length in Tijuana: 5,394.96 km, which is 52.22% of the state's 10,240 km.</li>
+<li>Route-taxi network: Tijuana 5,358 km, which is 95% of the state's 5,639 km.</li>
+<li>Staff transport ("transporte de personal"): 3,283 vehicles statewide, typically 44-seat buses.</li>
+<li>Taxi stands: 274 statewide (54% in Tijuana).</li>
+<li>2027 indicators include:
+<ul>
+<li>share of territory within 500 m of mass transit;</li>
+<li>share of women who feel safe on transit;</li>
+<li>share of low-emission vehicles;</li>
+<li>share of the fleet within age limits;</li>
+<li>share of trips to school or work made by transit [2b].</li>
+</ul></li>
+</ul></li>
+</ul>
+<h3 id="14-state-development-plan">1.4 State development plan</h3>
+<ul>
+<li><strong>Plan Estatal de Desarrollo BC 2022–2027:</strong> policy line L.P.6.5.1 "Sistema Integral de Movilidad de Baja California", with three parts: Baja California Conectada, Movilidad para Todas y Todos, and Movilidad Sustentable [22]. (single source; I relied on a search summary of the 4th Government Report annex) The Transporte Violeta (free for women and their young children) is a flagship program and has been extended to Ensenada [22][23].</li>
+</ul>
+<h3 id="15-federal-framework">1.5 Federal framework</h3>
+<ul>
+<li><strong>Ley General de Movilidad y Seguridad Vial (LGMSV), DOF 17 May 2022</strong> [24] (verified in the DOF text):
+<ul>
+<li><strong>Art. 67, states:</strong> integrate into the National System; manage urban and interurban mobility; develop programs that prioritize public transport and non-motorized modes; regulate mobility-impact studies with a gender perspective; set public-transport fares based on studies; renew the transit fleet; keep mobility and road-safety databases in the SITU (Sistema de Información Territorial y Urbano); support vulnerable groups and universal design.</li>
+<li><strong>Art. 68, municipalities:</strong> formulate, approve, and execute municipal mobility and road-safety programs aligned with the National Strategy and state programs; take part in metropolitan coordination agreements; design and adapt streets; control traffic devices.</li>
+<li><strong>Transitional 2nd:</strong> state legislatures had to harmonize their laws within 180 days.</li>
+<li><strong>Transitional 5th:</strong> states and municipalities had to build registries, indicators, and databases within 365 days.</li>
+</ul></li>
+<li><strong>Estrategia Nacional de Movilidad y Seguridad Vial (ENAMOV) 2023–2042:</strong> DOF 10 Oct 2023; clarifying note DOF 28 Dec 2023. Five axes. Goal of at least a 50% reduction in road deaths by 2030 [25]. (verified via DOF and press)</li>
+</ul>
+<h3 id="16-state-law-and-concession-authority">1.6 State law and concession authority</h3>
+<ul>
+<li><strong>Ley de Movilidad Sustentable y Transporte del Estado de BC</strong> (published 27 Mar 2020; consolidated text to 2025) [6][4].
+<ul>
+<li>Public transport is a responsibility of the State Executive, delivered through IMOS or by concession, permit, or authorization (Arts. 130–135) [6][7].</li>
+<li>Concessions for mass, staff, and tourist transport are processed by IMOS (procedure BC-IMOS-037; 110 UMA per unit for 1–15 years, 220 UMA for 16–30 years) [7]. (verified, RETYS portal)</li>
+<li>The transitional decree required municipal concessions to be registered with IMOS. It also appears to impose a temporary moratorium on new concessions; I saw only a fragmentary excerpt, so check it before relying on it [5]. (single source)</li>
+<li>Fares: IMOS has not authorized a general fare increase as of Nov 2026.
+<ul>
+<li>The official fare on many routes is 16 MXN.</li>
+<li>Presa–Centro charges 16 MXN with digital payment and 20 MXN in cash.</li>
+<li>Blvd. Insurgentes went from 14 to 16 MXN.</li>
+<li>SITT charges 14 MXN.</li>
+<li>Nearly 200 drivers were fined in 2 months for unauthorized charges of 18–22 MXN [26][4]. (single source / press)</li>
+</ul></li>
+</ul></li>
+</ul>
+<hr />
+<h2 id="2-the-binational-dimension">2. The binational dimension</h2>
+<h3 id="21-border-crossing-volumes-bts-northbound-inbound-only">2.1 Border-crossing volumes (BTS, northbound inbound only)</h3>
+<p>I pulled these from the BTS Socrata API (dataset keg4-3bc2) and saved them to <code>data/raw/bts_border_crossings_annual_2019_2026.json</code> [27]. (verified, primary data) Daily averages are annual totals divided by days. 2026 covers January–October (304 days).</p>
+<table>
+<thead>
+<tr class="header">
+<th>Port</th>
+<th>Measure</th>
+<th>2019</th>
+<th>2024</th>
+<th>2025</th>
+<th>2025 per day</th>
+<th>Jan–Oct 2026 per day</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>San Ysidro</td>
+<td>Pedestrians</td>
+<td>10,799,398</td>
+<td>7,315,151</td>
+<td>7,968,038</td>
+<td>~21,830</td>
+<td>~20,280</td>
+</tr>
+<tr class="even">
+<td>San Ysidro</td>
+<td>Personal-vehicle passengers</td>
+<td>25,845,348</td>
+<td>24,088,861</td>
+<td>24,764,869</td>
+<td>~67,850</td>
+<td>~69,470</td>
+</tr>
+<tr class="odd">
+<td>San Ysidro</td>
+<td>Personal vehicles</td>
+<td>14,979,363</td>
+<td>14,829,472</td>
+<td>15,274,409</td>
+<td>~41,850</td>
+<td>~43,330</td>
+</tr>
+<tr class="even">
+<td>San Ysidro</td>
+<td>Bus passengers</td>
+<td>86,180</td>
+<td>400,574</td>
+<td>282,809</td>
+<td>~775</td>
+<td>~611</td>
+</tr>
+<tr class="odd">
+<td>Otay Mesa</td>
+<td>Pedestrians</td>
+<td>3,567,271</td>
+<td>3,063,639</td>
+<td>3,580,651</td>
+<td>~9,810</td>
+<td>~9,100</td>
+</tr>
+<tr class="even">
+<td>Otay Mesa</td>
+<td>Personal-vehicle passengers</td>
+<td>11,372,048</td>
+<td>10,739,644</td>
+<td>10,011,280</td>
+<td>~27,430</td>
+<td>~23,560</td>
+</tr>
+<tr class="odd">
+<td>Otay Mesa</td>
+<td>Trucks</td>
+<td>948,630</td>
+<td>1,059,759</td>
+<td>990,111</td>
+<td>~2,710</td>
+<td>~2,735</td>
+</tr>
+<tr class="even">
+<td>Tecate</td>
+<td>Pedestrians</td>
+<td>927,472</td>
+<td>958,565</td>
+<td>1,131,504</td>
+<td>~3,100</td>
+<td>~3,280</td>
+</tr>
+<tr class="odd">
+<td>Tecate</td>
+<td>Personal-vehicle passengers</td>
+<td>1,944,890</td>
+<td>2,026,096</td>
+<td>1,823,412</td>
+<td>~5,000</td>
+<td>~3,810</td>
+</tr>
+</tbody>
+</table>
+<p>Caveat: a BTS press release quoted 6,766,420 San Ysidro pedestrians for 2024 [28]. The API value I pulled is 7,315,151, which suggests data revisions. Use the API value and cite the pull date.</p>
+<h3 id="22-cross-border-workers">2.2 Cross-border workers</h3>
+<p>Estimates vary widely:</p>
+<ul>
+<li>Census-based (Orraca Romano 2023): 34,520 Tijuana residents worked in the US in 2020 (3.81% of employed residents) [29]. (single source, peer-reviewed)</li>
+<li>ENOE: 53,936 [10]. (verified in the document)</li>
+<li>Press figure: 70,000 per day; INEGI's 49,729 is cited in the same report [30]. (anecdotal)</li>
+<li>SANDAG 2023 onboard transit survey: 11% of San Diego transit riders live in Mexico [31]. (single source)</li>
+</ul>
+<h3 id="23-otay-mesa-east--otay-ii">2.3 Otay Mesa East / Otay II</h3>
+<ul>
+<li><strong>Mexican side:</strong> construction began 22 Aug 2022 with 20 lanes (10 cars, 10 trucks) [10]. A first phase opened 19 Oct 2026: empty trucks use the Otay II access bridges to reach the Otay I customs facility instead of Blvd. Bellas Artes (an expected 1,000–1,500 trucks/day). Loaded trucks were to follow from about 30 Oct 2026 [32]. (single source, press)</li>
+<li><strong>US side (SR-11 / Caltrans + SANDAG):</strong> the target was late 2027 (SANDAG, April 2025, with a $150M INFRA grant). Current reporting says 2028–2030. The port is toll-funded, with tolls of about $4–30 [33][34]. (single source each)</li>
+</ul>
+<h3 id="24-binational-transit-links">2.4 Binational transit links</h3>
+<ul>
+<li><strong>Blue Line Trolley extension into Tijuana / "BTX":</strong> concept studied under SANDAG's 2021 Regional Plan. It would extend the line about 1 mile, with elevated multimodal stations on both sides and pre-clearance, and connect with the Tijuana–Tecate train [35][36]. Status: concept or study, not funded. (single source)</li>
+<li><strong>California–Baja California Border Master Plan (2021):</strong> Caltrans with Baja California's SIDURT; coordinates land-port projects [35]. (verified that it exists)</li>
+<li><strong>Tren Interurbano Tijuana–Tecate:</strong> stage 1 of 27.41 km, 2 terminals, 7 stations, about 45 min (2020 plan); 30-year PPP with Citcocomex, 3.5 billion MXN private investment. A BNamericas profile (updated Mar 2026) still lists it, with ≥30,000 passengers/day expected. I found no evidence of construction [37]. (single source; status uncertain)</li>
+<li><strong>MTS bus routes at San Ysidro and Otay</strong> (905 to Otay Mesa POE, 227, 910, the Blue Line) appear in OSM (Goal B). SITT once proposed a binational connection; it did not happen [18].</li>
+</ul>
+<hr />
+<h2 id="3-industrial-geography-and-staff-transport">3. Industrial geography and staff transport</h2>
+<p><strong>Parks and corridors.</strong></p>
+<ul>
+<li>IMPLAN (2014 bulletin) counted 42 industrial parks in Tijuana covering 1,695.67 ha, with 363 firms [38]. (verified)</li>
+<li>The largest is Pacífico (ATISA), at 600 ha on Libramiento Oriente / Corredor 2000. Others include:
+<ul>
+<li>El Florido I–II (Blvd. Insurgentes / old Tecate road), 106 ha</li>
+<li>El Águila (Blvd. Insurgentes), 120 ha</li>
+<li>El Rosario (Carretera libre a Rosarito km 4), 180 ha</li>
+<li>California VIDABAC (Mesa de Otay), 102 ha</li>
+<li>Grupo Afal (Bellas Artes / Chilpancingo, Otay), 85 ha</li>
+<li>Valle Bonito (Corredor 2000 km 16+300), 26 ha</li>
+<li>Frontera (next to the Otay port of entry), 40 ha</li>
+<li>La Mesa Nordika, 22.6 ha [38]</li>
+</ul></li>
+<li>Tijuana EDC describes Pacífico as about 1,200 acres with more than 90 tenants (Stryker, Boeing, Pepsi, WS Audiology) [39]. (single source)</li>
+<li>The Programa Metropolitano names the main industrial nodes as Ciudad Industrial (Otay), Pacífico, El Florido, and the Toyota zone (El Gandul, on the Tecate highway) [10]. (verified)</li>
+</ul>
+<p><strong>Employment.</strong></p>
+<ul>
+<li>2011, by sector: about 152,000 manufacturing jobs, including electronics 56,313, medical 25,803, metalworking 23,000, automotive 18,026, plastics 16,380, aerospace 12,000 [38]. (verified in the IMPLAN bulletin, which cites the state economic development secretariat)</li>
+<li>IMMEX (INEGI) jobs in Tijuana:
+<ul>
+<li>230,223 in Oct 2025;</li>
+<li>220,083 in Jun 2026 (second nationally after Ciudad Juárez);</li>
+<li>Tijuana and Rosarito together: 221,629 in Sep 2026, down from 269,575 in Sep 2022;</li>
+<li>Tijuana holds 65.58% of Baja California's IMMEX employment [40]. (single source each; consistent across outlets)</li>
+</ul></li>
+<li>By park, historical (1998 Economic Census): Ciudad Industrial Nueva Tijuana 28,035; Pacífico 6,431; Internacional 6,236; Bajamar El Águila 6,115; La Mesa 5,013; El Lago 4,861; Garita de Otay 4,012 [41]. (single source; old)</li>
+<li>By park, current: DENUE gives only size bands. I found no reliable current headcounts by park. MarketDataMéxico estimates about 9,000 workers in Industrial Pacífico III [39b]. (anecdotal)</li>
+</ul>
+<p><strong>Staff transport (transporte de personal).</strong></p>
+<ul>
+<li>3,283 units statewide (PSMTS) [2]. (verified)</li>
+<li>Tijuana around 2019: 2,411 active units under 23 concessions, carrying up to about 90,000 workers/day (estimate by Arhitac, the HR association) [42]. (anecdotal)</li>
+<li>About 90% of units were over 20 years old in 2017 (Zeta) [42]. (anecdotal)</li>
+<li>The PTO Tijuana notes that staff transport is a major mode around the Otay and industrial parks but is closed to other trip purposes [43]. (verified)</li>
+<li>Implication: industrial-park work trips are partly served outside public transit, so public-transit demand models that ignore staff buses will overstate the transit gap for shift workers and understate it for non-shift trips.</li>
+</ul>
+<hr />
+<h2 id="4-housing-geography-peripheral-and-infonavit-developments">4. Housing geography (peripheral and INFONAVIT developments)</h2>
+<p>Coordinates are OSM/Nominatim centroids of named places, queried December 2026. They are approximate (single source).</p>
+<table>
+<thead>
+<tr class="header">
+<th>Development</th>
+<th>Location / coordinates</th>
+<th>Size</th>
+<th>Vacancy / transport issues</th>
+<th>Confidence</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Natura (Ruba / Grupo MUSA)</td>
+<td>South Tijuana, Km 25 Corredor 2000; 32.3826, −116.9348</td>
+<td>&gt;1,500 ha; "&gt;140,000 residents" (AMPI, Oct 2026); projected ~250,000 in 7–10 years</td>
+<td>Listed by APIT among the areas with most abandoned or invaded homes; gated streets of about 60 homes; an industrial park (Natura) with up to 30 MW</td>
+<td>size/pop single source [44][45]; abandonment anecdotal [46]</td>
+</tr>
+<tr class="even">
+<td>Valle San Pedro (Urbi DUIS)</td>
+<td>Valle de las Palmas area; UABC campus 32.4297, −116.6751</td>
+<td>DUIS 5,843 ha; phase 1 1,942 ha with 50,225 homes planned (FONADIN). Urbi's 2004 pitch: 246,000 homes</td>
+<td>Described as a "ghost town" (UNAM study); &gt;2,000 unfinished shells (Canadevi)</td>
+<td>single source [47][48]</td>
+</tr>
+<tr class="odd">
+<td>Ciudad Valle de las Palmas (GEO)</td>
+<td>Km 29 Tijuana–Tecate free highway; 32.4048, −116.7345</td>
+<td>~8,000 ha acquired (per one paper)</td>
+<td>&gt;30 km from downtown; one Altisa route, ~1 h; ~200 of 2,000 units abandoned (GEO employee; press attribution uncertain); a gated street with 79 homes and 7 occupied; water shortages</td>
+<td>anecdotal [48][49]</td>
+</tr>
+<tr class="even">
+<td>Villa(s) del Campo</td>
+<td>East, off the free Tijuana–Tecate road; 32.5082, −116.7365</td>
+<td>35–45 m² homes (since 2003)</td>
+<td>Census 2010: 45.34% of the 13,801 vacant homes in the PTO priority polygons, so ~6,260 vacant; unpaved single access road for about 10 years; routes Centro–Villa del Campo, La Curva–Villa del Campo, Tecate–Villa del Campo</td>
+<td>verified (PTO) [43]; access single source [50]</td>
+</tr>
+<tr class="odd">
+<td>Urbi Villa del Prado</td>
+<td>South-central, near Blvd. Barcelona / Del Prado; ≈32.427, −116.966</td>
+<td>—</td>
+<td>12.38% of the PTO polygons' vacant homes (2010); landslide monitoring site (Section 5)</td>
+<td>verified [43]</td>
+</tr>
+<tr class="even">
+<td>Santa Fe</td>
+<td>Southwest, San Antonio de los Buenos; 32.4477, −117.0415</td>
+<td>PDUCPT sector 7: 20,091 occupied and 1,942 vacant (2020)</td>
+<td>Dense social-interest housing; Tijuana–Rosarito conurbation; flagged as landslide-vulnerable</td>
+<td>verified [4][10]</td>
+</tr>
+<tr class="odd">
+<td>Terrazas del Valle</td>
+<td>East, La Presa Este; 32.4886, −116.8264</td>
+<td>20,421 residents (2010)</td>
+<td>Sector 19.2 has the most slopes &gt;35%</td>
+<td>population single source (Wikipedia); slope verified [4]</td>
+</tr>
+<tr class="even">
+<td>El Refugio</td>
+<td>East, near El Florido / Maclovio Rojas; 32.4591, −116.8314</td>
+<td>—</td>
+<td>No specific data found</td>
+<td>coordinates only</td>
+</tr>
+<tr class="odd">
+<td>Hacienda Las Delicias</td>
+<td>Cerro Colorado delegation; avenue at 32.4846, −116.9049</td>
+<td>—</td>
+<td>Foreclosure listings; no transport data found</td>
+<td>coordinates only</td>
+</tr>
+<tr class="even">
+<td>Hacienda Los Venados</td>
+<td>South; 32.4118, −116.9221</td>
+<td>—</td>
+<td>Blvd. Cueros de Venado left unfinished, an example of fragmented roads [43]</td>
+<td>verified</td>
+</tr>
+</tbody>
+</table>
+<p>City-wide vacancy:</p>
+<ul>
+<li>Inside the Tijuana Centro de Población, vacant dwellings fell from 110,998 (2010) to 45,070 (2020). In 2020 there were 574,853 occupied dwellings and 14,012 dwellings in temporary use [4]. (verified)</li>
+<li>The PDUCP also cites 43,011 vacant and 36,072 overcrowded dwellings [10]. (verified)</li>
+<li>Older estimates for comparison: OECD (2015) put vacant homes at about 124,000; APIT estimated more than 30,000 abandoned in 2024 [46]. (anecdotal)</li>
+</ul>
+<hr />
+<h2 id="5-topography-and-hazards-and-how-they-shape-routes">5. Topography and hazards, and how they shape routes</h2>
+<ul>
+<li><strong>Relief (PDUCPT 2025–2040) [4]</strong> (verified):
+<ul>
+<li>Maximum relief in the Centro de Población is 1,100 m above sea level; Cerro Colorado reaches 540 m.</li>
+<li>Slope classes: 0–2% covers 8.61% (floodplains of the Tijuana River, Alamar and El Carrizo creeks); 2–5% only 11.18%; 5–15% 21.81%; 15–25% 15.36%; 25–35% 13.53%; &gt;35% 29.50% (not urbanizable).</li>
+<li>Only 61.88% of the area is urbanizable by slope.</li>
+<li>The steepest areas are subsectors 28.2 (Santa Anita), 19.2 (Terrazas del Valle), 25.2 (San Andrés), and 33.4 (Santo Domingo).</li>
+</ul></li>
+<li><strong>Landslides:</strong>
+<ul>
+<li>The Atlas Municipal de Riesgos 2024 (approved by the Cabildo on 28 Jan 2025) maps 49 landslide zones, up from 23 in 2014. In those zones, 1,788 homes carry warning stickers (1,137 red, 651 yellow), 1,439 of them in five historic zones: Camino Verde, Lomas del Rubí, Vista Alamar, Sánchez Taboada, and Lomas Doctores [51]. (single source, press reports of the Atlas; the PDF exists at [51a], 58 MB)</li>
+<li>The Programa Metropolitano counts 36 landslides in Tijuana in 2020–2023. 75% occurred in residential areas. Susceptibility is high or very high on about 347 ha in Tijuana and about 1,846 ha in Rosarito [10]. (verified)</li>
+</ul></li>
+<li><strong>Effect on routes</strong> (verified):
+<ul>
+<li>The PTO Tijuana states that the rugged topography breaks road continuity and leaves inner streets without transit. Stops are undefined and waits depend on the driver. In polygons such as Cerro Colorado, Rancho Las Flores, El Laurel, and Xicoténcatl Leyva, transit reaches only the edge [43].</li>
+<li>The SCT memoria describes canyon and hillside neighborhoods as exposed to slides, with elevations from 0 to 552 m [17].</li>
+<li>The Vía Rápida and the Tijuana River channel act as barriers to reaching SITT stations [4].</li>
+<li>IMPLAN uses a 200 m walk buffer because of slopes [4].</li>
+</ul></li>
+</ul>
+<hr />
+<h2 id="6-route-catalogs-and-open-gis-tested-endpoints">6. Route catalogs and open GIS: tested endpoints</h2>
+<p>Each URL was tested with curl or WebFetch in December 2026.</p>
+<table>
+<thead>
+<tr class="header">
+<th>Resource</th>
+<th>URL</th>
+<th>Test result</th>
+<th>Usefulness</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>IMPLAN map list (includes "Cobertura y Rutas de Transporte Público Zona Metropolitana", "Cobertura y Ruta de Taxis Tijuana–Rosarito", "Estaciones Maestras TDPA", "Líneas de Deseo")</td>
+<td><a href="https://implan.tijuana.gob.mx/mapasconsulta.aspx">https://implan.tijuana.gob.mx/mapasconsulta.aspx</a></td>
+<td>200. The maps load in an iframe from <code>http://fcarquitectosurb.ddns.net:8080/geoexplorer/viewer/#maps/18</code> (transit) and <code>#maps/17</code> (taxis).</td>
+<td><strong>The GeoExplorer/GeoServer host did not respond</strong> (connection failed on ports 8080/geoexplorer and geoserver/ows). Dead.</td>
+</tr>
+<tr class="even">
+<td>IMPLAN ArcGIS Online (owner <code>implantijuana</code>, 41 items)</td>
+<td><a href="https://www.arcgis.com/sharing/rest/search?q=owner:implantijuana&amp;f=json">https://www.arcgis.com/sharing/rest/search?q=owner:implantijuana&amp;f=json</a></td>
+<td>200</td>
+<td>Land-use webmaps from PDUCPT 2010 (embedded feature collections), colonias, Corredor 2000 shapefile. <strong>No transit layers.</strong></td>
+</tr>
+<tr class="odd">
+<td>IMPLAN "Gemelo Digital" / carta urbana</td>
+<td><a href="https://implan.tijuana.gob.mx/servicios/cartografia/gemelo-digital.aspx">https://implan.tijuana.gob.mx/servicios/cartografia/gemelo-digital.aspx</a></td>
+<td>200</td>
+<td>Embeds the 12 ArcGIS webmaps of land use by delegation. No transit.</td>
+</tr>
+<tr class="even">
+<td>IMPLAN SIMIG viewer</td>
+<td><a href="https://implantijuana.gob.mx/mapa-sencillo.php">https://implantijuana.gob.mx/mapa-sencillo.php</a></td>
+<td>200, but returned the IMPLAN home page HTML, not a map</td>
+<td>A search summary says it holds PIMUS layers (trunk / pre-trunk routes, OD points); I could not confirm.</td>
+</tr>
+<tr class="odd">
+<td>SITT routes page</td>
+<td><a href="https://sitt.tijuana.gob.mx/rutas.aspx">https://sitt.tijuana.gob.mx/rutas.aspx</a></td>
+<td>200</td>
+<td>Route map is a static image (<code>img/rutas_08-2025.jpg</code>). No GIS.</td>
+</tr>
+<tr class="even">
+<td>SITT map in PSMTS</td>
+<td>[2] Imagen 26</td>
+<td>PDF</td>
+<td>Static map only.</td>
+</tr>
+<tr class="odd">
+<td>IMOS Transporte Violeta route sheet</td>
+<td><a href="https://www.bajacalifornia.gob.mx/Documentos/imos/Ruta%20Transporte%20Violeta.pdf">https://www.bajacalifornia.gob.mx/Documentos/imos/Ruta%20Transporte%20Violeta.pdf</a></td>
+<td>200 (1.1 MB PDF)</td>
+<td>Destinations, buses, frequency, hours.</td>
+</tr>
+<tr class="even">
+<td>Atlas Municipal de Riesgos 2024</td>
+<td><a href="https://implan.tijuana.gob.mx/pdf/atlas/ATLASV2024.pdf">https://implan.tijuana.gob.mx/pdf/atlas/ATLASV2024.pdf</a></td>
+<td>200 (58 MB PDF)</td>
+<td>Landslide polygons, in a PDF only.</td>
+</tr>
+<tr class="odd">
+<td>Tijuana en Ruta (third-party app; claims to cover bus, calafia, route-taxi, and SITT routes in Tijuana, Tecate, Ensenada, and Mexicali)</td>
+<td><a href="https://tijuanaenruta.com/en">https://tijuanaenruta.com/en</a></td>
+<td>200</td>
+<td>Consumer app; no open-data download found. Its portfolio page claims "+21 routes, +75 stops".</td>
+</tr>
+<tr class="even">
+<td>Wikiroutes Tijuana catalog</td>
+<td><a href="https://wikiroutes.info/en/tijuana/catalog">https://wikiroutes.info/en/tijuana/catalog</a></td>
+<td>200</td>
+<td>Crowd-sourced route list with lines; license unclear.</td>
+</tr>
+<tr class="odd">
+<td>Hub de Datos de Transporte Público (Codeando México GTFS catalog)</td>
+<td><a href="https://hdtp.codeandomexico.org/datos">https://hdtp.codeandomexico.org/datos</a></td>
+<td>200</td>
+<td><strong>No Tijuana feed.</strong> The only Baja California Sur feed is Cabo San Lucas.</td>
+</tr>
+<tr class="even">
+<td>Scribd "Rutas Tijuana" (40 routes, ATT / ALTISA / CALFIA)</td>
+<td><a href="https://es.scribd.com/document/613540132/Rutas-Tijuana">https://es.scribd.com/document/613540132/Rutas-Tijuana</a></td>
+<td>Not tested (login wall)</td>
+<td>Unofficial.</td>
+</tr>
+</tbody>
+</table>
+<p>Conclusion: <strong>no official machine-readable route network (GTFS, shapefile, or REST) for Tijuana is publicly reachable.</strong> The authoritative inventory is with IMOS (177 + 161 routes) and IMPLAN (PDUCPT 2025 coverage analysis); it would need a formal data request (for example, through Plataforma Nacional de Transparencia).</p>
+<hr />
+<h2 id="7-lessons-from-sitt-20162026-mexicali-and-ensenada">7. Lessons from SITT (2016–2026), Mexicali, and Ensenada</h2>
+<p><strong>SITT Tijuana timeline.</strong></p>
+<ul>
+<li>Federal commitment CG-123 (SCT 2012–2017).</li>
+<li>Funding: FONADIN 509 million MXN plus Banobras 262 million MXN, plus local funds [17][52].</li>
+<li>As designed: 25 km, 2 terminals, 43 stations [17].</li>
+<li>As built (PDUCPT 2025): 19.6 km trunk circuit with 2 terminals and 48 closed stations; launched with 30 trunk and 80 feeder buses, with 60 and 120 planned; 80-passenger 12 m buses; 14 MXN fare with a transfer ticket [4].</li>
+<li>Ridership (verified [53][54], [4], [18] respectively):</li>
+</ul>
+<table>
+<thead>
+<tr class="header">
+<th>Point in time</th>
+<th>Daily riders</th>
+<th>Buses</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Target</td>
+<td>28,000 (T101/T102)</td>
+<td>30</td>
+</tr>
+<tr class="even">
+<td>Feb 2020 (pre-COVID)</td>
+<td>6,700</td>
+<td>11</td>
+</tr>
+<tr class="odd">
+<td>End of 2023</td>
+<td>~500</td>
+<td>2 of 30 working</td>
+</tr>
+<tr class="even">
+<td>April 2024</td>
+<td>~250, about 7% of the 50,000 design figure</td>
+<td>2</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Causes cited.</strong></p>
+<ul>
+<li>The trunk route missed the highest-flow commuting points.</li>
+<li>There was no early integration with feeder routes, and outside SITT's own feeders no route connects to the trunk.</li>
+<li>Pandemic timing.</li>
+<li>Stations are poorly reachable (Vía Rápida and river-channel barriers, missing sidewalks).</li>
+<li>Security concerns: about 1,730 removals of homeless people from stations were recorded.</li>
+<li>Litigation with operators [4][18].</li>
+</ul>
+<p>Sources: Colef researcher J.A. Pichardo, cited in [18]; [4].</p>
+<p><strong>Governance after 2020.</strong></p>
+<ul>
+<li>The 2020 law ordered SITT transferred to IMOS. The transfer is still pending in Nov 2026, blocked by lawsuits of about 1.6–2 billion MXN.</li>
+<li>The Cabildo authorized settlement talks in September–October 2026. The state plans to restructure the system, fold existing routes onto the infrastructure, and pick a new operator [19][20][21]. (single source, press; consistent across outlets)</li>
+</ul>
+<p><strong>Mexicali Línea Express‑1.</strong></p>
+<ul>
+<li>22.2 km with exclusive or preferential lanes and 52 stops.</li>
+<li>Demand forecast 66,278 passengers/day.</li>
+<li>Financing approved Dec 2010; operations began June 2019 after about 4.5 years stalled.</li>
+<li>Headways are 27 min on weekdays and 45 min on weekends [2][55].</li>
+<li>Lesson: long stalls and low frequency undermine BRT value. (verified for the headways; others single source)</li>
+</ul>
+<p><strong>Ensenada.</strong></p>
+<ul>
+<li>75% of routes overlap (IMIP, cited in a 2026 SciELO article).</li>
+<li>Microbuses are undersized.</li>
+<li>Stakeholders say IMOS is too centralized.</li>
+<li>In Aug 2026, IMOS judged an announced electric-bus trunk project not viable [56]. (single source)</li>
+</ul>
+<p><strong>Transferable lessons for Tijuana.</strong></p>
+<ul>
+<li>Restructure routes jointly with the concessionaires, so that trunk routes do not compete with parallel routes.</li>
+<li>Make fare integration real.</li>
+<li>Put stations where the actual OD flows are; the El Florido–Centro, Otay, and Insurgentes axes are the key ones.</li>
+<li>Secure an operating budget and contracts before opening.</li>
+<li>Account for steep-terrain access, which justifies 200 m catchments.</li>
+</ul>
+<hr />
+<h2 id="8-gender-and-safety">8. Gender and safety</h2>
+<ul>
+<li><strong>IMMUJER (2018), cited in PIMUS 2019:</strong> 6 in 10 women in Tijuana feel unsafe and fear sexual abuse on public transport [1]. (verified that PIMUS cites this)</li>
+<li><strong>Inmujer BC / PROABIM diagnostic on the mobility of girls and women</strong> (Ensamble Urbano) [57] (verified in the document):
+<ul>
+<li>Public transport is an unsafe space for 63.4% of women in Tijuana and 58% in Mexicali.</li>
+<li>74.2% of women in Baja California feel unsafe in public space.</li>
+<li>Tijuana recorded 15.7% sexual-violence cases in public places.</li>
+<li>Women's school trips in Tijuana: walking 41% and private vehicle 35.1% (Census 2020).</li>
+<li>Women in Tijuana have the longest travel times of the three cities studied and often chain modes (taxi to transit).</li>
+</ul></li>
+<li><strong>ENSU Q4 2025 (via CEMDI / CDT):</strong> 49.26% of Tijuana residents feel unsafe on public transport; 32.91% feel safe in the city overall [58]. (single source)</li>
+<li><strong>2018 urban-safety data cited in PIMUS:</strong> 70.1% feel unsafe on public transport, and 50.4% decided not to use public transport because of insecurity [1]. (verified that PIMUS cites this)</li>
+<li><strong>UN Women's Safe Cities program in Mexico</strong> covered Mexico City, Guadalajara, Monterrey, Puebla, and Torreón, <strong>not Tijuana</strong>. I found no UN Women or ITDP study specific to Tijuana [59].</li>
+<li><strong>Policy responses:</strong>
+<ul>
+<li>Transporte Violeta, free for women and their young children (IMOS).</li>
+<li>A PSMTS indicator on the share of women who feel safe on transit [2][23].</li>
+<li>The Metropolitan Survey found women rely on transit more than men for inter-municipal trips [10].</li>
+</ul></li>
+</ul>
+<hr />
+<h2 id="9-goal-b-openstreetmap-transit-audit-overpass-api-pulled-2026-12-12-0032-utc-base">9. Goal B: OpenStreetMap transit audit (Overpass API, pulled 2026-12-12 00:32 UTC base)</h2>
+<p>Files:</p>
+<ul>
+<li><code>data/raw/osm_transit_tijuana.json</code>: route and route_master relations with <code>out body; &gt;; out skel qt;</code>; 4.55 MB; 40 relations, 7,157 ways, 29,917 nodes.</li>
+<li><code>data/raw/osm_stops_tijuana.json</code>: platforms, stop positions, stations, bus stops, bus stations, <code>out center tags</code>; 632 elements.</li>
+</ul>
+<p>Bounding box: S 32.28, W −117.13, N 32.62, E −116.55. Note that the box includes San Ysidro, Chula Vista, Otay Mesa, and Imperial Beach on the US side.</p>
+<p><strong>Route relations by type:</strong></p>
+<ul>
+<li>bus: 38</li>
+<li>light_rail: 2</li>
+<li>share_taxi, minibus, trolleybus, train, tram, coach: 0</li>
+<li><strong>route_master: 0</strong></li>
+</ul>
+<p><strong>By network:</strong></p>
+<ul>
+<li>MTS: 30 (operator "Metropolitan Transit System" 29, plus "mts" 1)</li>
+<li>Flixbus: 4 (operator Alvand Transportation 2, none 2)</li>
+<li>SITT: 3 (operator "Sistema Integral de Transporte de Tijuana")</li>
+<li>SDMTS: 2 (light rail)</li>
+<li>untagged: 1 (relation 16929761, only <code>route=bus</code>, about 0.2 km)</li>
+</ul>
+<p><strong>Relations with geometry in Mexico:</strong> only 3, all SITT. Lengths were computed from member ways, split at an approximate border line.</p>
+<ul>
+<li>SITT T101: 37.8 km, 36 stop members</li>
+<li>SITT T102: 36.0 km, 30 stop members</li>
+<li>SITT A405 (feeder): 22.3 km, 0 stop members</li>
+</ul>
+<p><strong>All route names:</strong></p>
+<ul>
+<li><strong>SITT:</strong> SITT T101; SITT T102; SITT A405.</li>
+<li><strong>MTS (US side):</strong>
+<ul>
+<li>225; 227 (Otay Mesa Transit Center – Imperial Beach Pier)</li>
+<li>701 (×2 directions); 704 (×4); 712 (×2); 712L (×2)</li>
+<li>894; 901 (×4); 905 (×2, to and from Otay Mesa POE); 906; 907; 909; 910</li>
+<li>929 (×2); 932 (×2); 933; 934; 950</li>
+</ul></li>
+<li><strong>SDMTS light rail:</strong> 510 (Blue Line, UTC ↔︎ San Ysidro Transit Center, ×2).</li>
+<li><strong>Flixbus:</strong> 2006 (Fresno State ↔︎ San Ysidro, ×2); 2017 (Los Angeles Hollywood/Highland ↔︎ San Ysidro, ×2).</li>
+</ul>
+<p><strong>Stops, by approximate border split:</strong></p>
+<ul>
+<li>Mexico: 228 features: 180 highway=bus_stop, 36 public_transport=station (mostly SITT stations), 8 platforms, 2 stop_positions, 2 others.</li>
+<li>US: 404 features.</li>
+<li>amenity=bus_station: 34 in Mexico and 14 in the US. Mexican examples: Central de Autobuses de Tijuana, Terminal Insurgentes – SITT, Estación SITT Hospital General / Amistad / Diana Cazadora / Pueblo Amigo / CREA / Palacio Municipal / Juan Ojeda Robles, Terminal Suburbaja-Tijuana Centro, ALTISA Del Prado, Estación de Autobuses de Tecate, the airport bus terminal, and Mexicoach.</li>
+<li>Stop tags in Mexico mention networks and operators: SITT, COLEF (a staff shuttle), Suburbaja, Ferrocarril Tijuana-Tecate, TAP, and SETTEPI.</li>
+</ul>
+<p><strong>Assessment.</strong></p>
+<ul>
+<li>OSM has <strong>no</strong> relations for Tijuana's about 177 concession bus, microbus, and calafia routes, or for its about 161 route-taxi routes.</li>
+<li>It has no relations at all for Rosarito or Tecate.</li>
+<li>The three SITT relations may be out of date: OSM still shows feeder A405, which IMPLAN says has had no buses since 2023.</li>
+<li>OSM is therefore unusable as a transit-supply source for the Mexican side without major new mapping. The ~180 Mexican bus_stop nodes are a sparse convenience sample.</li>
+</ul>
+<hr />
+<h2 id="10-gaps-and-recommended-data-requests">10. Gaps and recommended data requests</h2>
+<ol type="1">
+<li>EOD 2017 household survey microdata, expansion factors, sample size, and peak-hour profile: ask the CDT / IMPLAN Tijuana. The PIMUS-ZM documents are not online.</li>
+<li>IMOS route registry (177 mass-transit and 161 route-taxi routes): ask for geometries and fleet per route.</li>
+<li>Staff-transport concessions and routes by industrial park: IMOS, plus INDEX / Arhitac.</li>
+<li>Current employment by industrial park: IMSS registrations by location, or INDEX surveys.</li>
+<li>Occupancy of the peripheral developments by AGEB: INEGI Census 2020 microdata. The project already has an <code>inegi/</code> folder under <code>data/raw</code>.</li>
+</ol>
+<hr />
+<h2 id="bibliography-all-accessed-december-2026">Bibliography (all accessed December 2026)</h2>
+<ol type="1">
+<li>IMPLAN Tijuana. <em>Plan Integral de Movilidad Urbana Sustentable del Municipio de Tijuana, B.C. 2019–2040</em> (version 30-08-2019). <a href="https://implan.tijuana.gob.mx/implan/planes-y-programas/pdf/PIMUSTJ_VT_30-08-2019.pdf">https://implan.tijuana.gob.mx/implan/planes-y-programas/pdf/PIMUSTJ_VT_30-08-2019.pdf</a></li>
+<li>IMOS / Gobierno de BC. <em>Programa Sectorial de Movilidad y Transporte Sustentable 2022–2027</em>. <a href="https://www.bajacalifornia.gob.mx/Documentos/coplade/planeacion/programas/Programa%20Sectorial%20de%20Movilidad%20Sustentable.pdf">https://www.bajacalifornia.gob.mx/Documentos/coplade/planeacion/programas/Programa%20Sectorial%20de%20Movilidad%20Sustentable.pdf</a> 2b. POE version (Tomo CXXX). <a href="https://www.bajacalifornia.gob.mx/Documentos/coplade/planeacion/programas/Programa%20Sectorial%20de%20Movilidad%20y%20Transporte%20Sustentable-POE.pdf">https://www.bajacalifornia.gob.mx/Documentos/coplade/planeacion/programas/Programa%20Sectorial%20de%20Movilidad%20y%20Transporte%20Sustentable-POE.pdf</a></li>
+<li>Same Census-2020 commute table reproduced in [10] (Tabla 57).</li>
+<li>IMPLAN Tijuana. <em>PDUCPT 2025–2040, 02 Diagnóstico</em>. <a href="https://implan.tijuana.gob.mx/implan/planes-y-programas/pdf/PDUCPT2025-2040/Documento/02_Diagnostico_PDUCPT_2025-2040.pdf">https://implan.tijuana.gob.mx/implan/planes-y-programas/pdf/PDUCPT2025-2040/Documento/02_Diagnostico_PDUCPT_2025-2040.pdf</a></li>
+<li>H. Congreso de BC, transitional decree (Tijuana transparency portal). <a href="https://transparencia.tijuana.gob.mx/Archivos/Hipervinculos/220-20206111243469-1202021.PDF">https://transparencia.tijuana.gob.mx/Archivos/Hipervinculos/220-20206111243469-1202021.PDF</a></li>
+<li><em>Ley de Movilidad Sustentable y Transporte del Estado de Baja California</em> (consolidated text to 2025). <a href="http://legismex.mty.itesm.mx/estados/ley-bcn/BC-L-MovilidadSustTransporte2025_10.pdf">http://legismex.mty.itesm.mx/estados/ley-bcn/BC-L-MovilidadSustTransporte2025_10.pdf</a></li>
+<li>RETYS BC, procedure BC-IMOS-037 (concessions for mass, staff, and tourist transport). <a href="https://retys.bajacalifornia.gob.mx/Portal/TyS/787?perfilId=2">https://retys.bajacalifornia.gob.mx/Portal/TyS/787?perfilId=2</a></li>
+<li>IMPLAN. <em>PDUCPT 2010–2030</em>. <a href="https://implan.tijuana.gob.mx/pdf/atlas/PDUCPT%202010-2030.pdf">https://implan.tijuana.gob.mx/pdf/atlas/PDUCPT%202010-2030.pdf</a></li>
+<li>Press on PDUCPT 2025–2040 approval: <a href="https://www.uniradiobaja.com/sociedad/aprueban-programa-desarrollo-urbano-tijuana-2025-2040-n894949">https://www.uniradiobaja.com/sociedad/aprueban-programa-desarrollo-urbano-tijuana-2025-2040-n894949</a> ; <a href="https://sincobc.com/2026/08/27/tijuana-planeacion-urbana-valle-redondo-pducpt-2025-2040/">https://sincobc.com/2026/08/27/tijuana-planeacion-urbana-valle-redondo-pducpt-2025-2040/</a> ; <a href="https://diariotijuana.info/2026/10/cabildo-aprueba-el-pducpt-impulsado-desde-la-comision-que-preside-arturo-aguirre">https://diariotijuana.info/2026/10/cabildo-aprueba-el-pducpt-impulsado-desde-la-comision-que-preside-arturo-aguirre</a> ; PMDUT POE: <a href="https://implan.tijuana.gob.mx/pdf/PMDUT/Peri%C3%B3dico_Oficial_Estatal_PMDUT_2025-2040.pdf">https://implan.tijuana.gob.mx/pdf/PMDUT/Peri%C3%B3dico_Oficial_Estatal_PMDUT_2025-2040.pdf</a></li>
+<li>Gobierno de BC / IMPLAN. <em>Programa Metropolitano de Tijuana, B.C.</em> (public-consultation version, Jan 2024). <a href="https://www.bajacalifornia.gob.mx/Documentos/coplade/consulta-publica/Programa%20Metropolitano%20de%20Tijuana,%20B.C.%20versi%C3%B3n%20Consulta%20P%C3%BAblica.pdf">https://www.bajacalifornia.gob.mx/Documentos/coplade/consulta-publica/Programa%20Metropolitano%20de%20Tijuana,%20B.C.%20versi%C3%B3n%20Consulta%20P%C3%BAblica.pdf</a></li>
+<li><em>Programa Metropolitano de Tijuana</em> (final). <a href="https://www.bajacalifornia.gob.mx/Documentos/coplade/planeacion/programa_metropolitano/Programa%20Metropolitano%20de%20Tijuana.pdf">https://www.bajacalifornia.gob.mx/Documentos/coplade/planeacion/programa_metropolitano/Programa%20Metropolitano%20de%20Tijuana.pdf</a></li>
+<li><em>Plan Estratégico Metropolitano</em> (CDET). <a href="http://cdet.com.mx/wp-content/uploads/2015/04/Plan-Estrate%CC%81gico-Metropolitano.pdf">http://cdet.com.mx/wp-content/uploads/2015/04/Plan-Estrate%CC%81gico-Metropolitano.pdf</a></li>
+<li><em>Actualización del PEM 2034</em> (2016). <a href="https://comitedevinculacion.org/wp-content/uploads/2019/01/Actualizacio%CC%81n-al-PEM-2034_2016_02_24.pdf">https://comitedevinculacion.org/wp-content/uploads/2019/01/Actualizacio%CC%81n-al-PEM-2034_2016_02_24.pdf</a></li>
+<li>El Imparcial (30 Nov 2026), "Plan Estratégico Metropolitano de Tijuana contempla 98 proyectos". <a href="https://www.elimparcial.com/tij/tijuana/2026/11/30/plan-estrategico-metropolitano-de-tijuana-contempla-98-proyectos-de-infraestructura-y-desarrollo/">https://www.elimparcial.com/tij/tijuana/2026/11/30/plan-estrategico-metropolitano-de-tijuana-contempla-98-proyectos-de-infraestructura-y-desarrollo/</a></li>
+<li>El Imparcial (2 Sep 2026). <a href="https://www.elimparcial.com/tij/tijuana/2026/09/02/preven-concluir-en-noviembre-plan-estrategico-metropolitano-entre-tijuana-tecate-y-rosarito/">https://www.elimparcial.com/tij/tijuana/2026/09/02/preven-concluir-en-noviembre-plan-estrategico-metropolitano-entre-tijuana-tecate-y-rosarito/</a></li>
+<li>IMPLAN Playas de Rosarito, posts on the PIMUS ZMTTPR roadside OD survey 2017. <a href="https://implanplayasderosarito.gob.mx/author/admin/page/6/">https://implanplayasderosarito.gob.mx/author/admin/page/6/</a> 16b. Monitor Económico (25 Jun 2021), "Plan de movilidad sustentable de Tijuana quedó en el olvido: CDT". <a href="https://monitoreconomico.org/noticias/2021/jun/25/plan-de-movilidad-sustentable-de-tijuana-quedo-en-el-olvido-cdt/">https://monitoreconomico.org/noticias/2021/jun/25/plan-de-movilidad-sustentable-de-tijuana-quedo-en-el-olvido-cdt/</a></li>
+<li>SCT. <em>Memoria Documental CG-123: sistema de transporte articulado BRT en Tijuana, 2012–2017</em>. <a href="https://micrs.sct.gob.mx/images/DireccionesGrales/UE/Transparencia/rendicion-de-cuentas/MD/55_MD.pdf">https://micrs.sct.gob.mx/images/DireccionesGrales/UE/Transparencia/rendicion-de-cuentas/MD/55_MD.pdf</a></li>
+<li>El Imparcial (17 Apr 2024), "Ruta troncal opera a 7% de su capacidad". <a href="https://www.elimparcial.com/tij/tijuana/2024/04/17/ruta-troncal-opera-a-7-de-su-capacidad/">https://www.elimparcial.com/tij/tijuana/2024/04/17/ruta-troncal-opera-a-7-de-su-capacidad/</a></li>
+<li>El Imparcial (28 May 2025), "SITT enfrenta tres demandas por 2 mil mdp". <a href="https://www.elimparcial.com/tij/tijuana/2025/05/28/sitt-enfrenta-tres-demandas-por-2-mil-mdp/">https://www.elimparcial.com/tij/tijuana/2025/05/28/sitt-enfrenta-tres-demandas-por-2-mil-mdp/</a></li>
+<li>Tijuana en Línea (28 Oct 2026), "Aclara Ismael Burgueño acuerdo… sobre el SITT". <a href="https://www.tijuanaenlinea.com/gestion-publica/2026/10/28/aclara-ismael-burgueno-acuerdo-aprobado-en-cabildo-de-tijuana-sobre-el-sitt/">https://www.tijuanaenlinea.com/gestion-publica/2026/10/28/aclara-ismael-burgueno-acuerdo-aprobado-en-cabildo-de-tijuana-sobre-el-sitt/</a></li>
+<li>Síntesis TV, "Transferencia del SITT al Estado sigue pendiente…". <a href="https://sintesistv.com/transferencia-del-sitt-al-estado-sigue-pendiente-de-resolver-conflictos-legales/">https://sintesistv.com/transferencia-del-sitt-al-estado-sigue-pendiente-de-resolver-conflictos-legales/</a> ; Brújula (21 Sep 2026). <a href="https://www.brujula.news/2026/09/21/un-convenio-de-1600-millones-amenaza-finanzas-de-tijuana/">https://www.brujula.news/2026/09/21/un-convenio-de-1600-millones-amenaza-finanzas-de-tijuana/</a></li>
+<li>Gobierno de BC, 4th Report annex, "Movilidad, Propósito PED 2022–2027". <a href="https://bajacalifornia.gob.mx/Documentos/cuarto_informe/P6%20Desarrollo%20Urbano%20y%20Regional.pdf">https://bajacalifornia.gob.mx/Documentos/cuarto_informe/P6%20Desarrollo%20Urbano%20y%20Regional.pdf</a></li>
+<li>IMOS. <em>Sistema Integral de Transporte para las Mujeres de BC: Transporte Violeta</em>. <a href="https://www.bajacalifornia.gob.mx/Documentos/imos/Ruta%20Transporte%20Violeta.pdf">https://www.bajacalifornia.gob.mx/Documentos/imos/Ruta%20Transporte%20Violeta.pdf</a></li>
+<li>DOF (17 May 2022). <em>Ley General de Movilidad y Seguridad Vial</em> (original). <a href="https://www.diputados.gob.mx/LeyesBiblio/ref/lgmsv/LGMSV_orig_17may22.pdf">https://www.diputados.gob.mx/LeyesBiblio/ref/lgmsv/LGMSV_orig_17may22.pdf</a></li>
+<li>DOF (10 Oct 2023). <em>Estrategia Nacional de Movilidad y Seguridad Vial 2023–2042</em>. <a href="https://dof.gob.mx/2023/SEDATU/SEDATU_101023.pdf">https://dof.gob.mx/2023/SEDATU/SEDATU_101023.pdf</a> ; clarifying note: <a href="https://www.dof.gob.mx/nota_detalle.php?codigo=5712756&amp;fecha=28%2F12%2F2023">https://www.dof.gob.mx/nota_detalle.php?codigo=5712756&amp;fecha=28%2F12%2F2023</a></li>
+<li>Punto Norte (20 Nov 2026), "Van casi 200 choferes multados…". <a href="https://puntonorte.info/2026/11/20/van-casi-200-choferes-multados-en-dos-meses-por-cobrar-mas-de-la-tarifa-autorizada-por-imos/">https://puntonorte.info/2026/11/20/van-casi-200-choferes-multados-en-dos-meses-por-cobrar-mas-de-la-tarifa-autorizada-por-imos/</a> ; Zeta (Nov 2026): <a href="https://zetatijuana.com/2026/11/imos-contempla-estudio-tecnico-ante-posible-aumento-a-tarifas-del-transporte-publico/">https://zetatijuana.com/2026/11/imos-contempla-estudio-tecnico-ante-posible-aumento-a-tarifas-del-transporte-publico/</a></li>
+<li>BTS. <em>Border Crossing Entry Data</em> (Socrata keg4-3bc2), API pull December 2026. <a href="https://data.bts.gov/resource/keg4-3bc2.json">https://data.bts.gov/resource/keg4-3bc2.json</a></li>
+<li>BTS newsroom, Border Crossing Data annual releases. <a href="https://www.bts.gov/newsroom/border-crossing-data-annual-release-2025">https://www.bts.gov/newsroom/border-crossing-data-annual-release-2025</a> ; <a href="https://www.bts.gov/newsroom/border-crossing-data-annual-release-2023-2024">https://www.bts.gov/newsroom/border-crossing-data-annual-release-2023-2024</a> (returned 403 to WebFetch; figures taken from a search summary)</li>
+<li>Orraca Romano (2023), "Cross-border workers or international commuters at the Mexico–US border", <em>Estudios Fronterizos</em>. <a href="https://www.scielo.org.mx/scielo.php?script=sci_arttext&amp;pid=S0187-69612023000100107">https://www.scielo.org.mx/scielo.php?script=sci_arttext&amp;pid=S0187-69612023000100107</a></li>
+<li>Uniradio Informa (2026), "Las 70 mil personas que cruzan cada día…". <a href="https://www.uniradiobaja.com/sociedad/las-70-mil-personas-cruzan-cada-dia-tijuana-san-diego-trabajar-mueven-una-decima-parte-economia-local-n895350">https://www.uniradiobaja.com/sociedad/las-70-mil-personas-cruzan-cada-dia-tijuana-san-diego-trabajar-mueven-una-decima-parte-economia-local-n895350</a></li>
+<li>SANDAG. <em>2023 Onboard Transit Survey, Executive Summary</em>. <a href="https://www.sandag.org/-/media/SANDAG/Documents/PDF/data-and-research/applied-research-and-performance-monitoring/surveys/2023-onboard-transit-survey-executive-summary.pdf">https://www.sandag.org/-/media/SANDAG/Documents/PDF/data-and-research/applied-research-and-performance-monitoring/surveys/2023-onboard-transit-survey-executive-summary.pdf</a></li>
+<li>The TJ Gringo (20 Oct 2026), "Otay II's truck access is open…". <a href="https://tjgringo.com/otay-ii-empty-trucks-phase-one-bellas-artes/">https://tjgringo.com/otay-ii-empty-trucks-phase-one-bellas-artes/</a></li>
+<li>Wikipedia, "Otay Mesa East Port of Entry". <a href="https://en.wikipedia.org/wiki/Otay_Mesa_East_Port_of_Entry">https://en.wikipedia.org/wiki/Otay_Mesa_East_Port_of_Entry</a> ; Mexico Business News: <a href="https://mexicobusiness.news/infrastructure/news/new-agreements-advance-us-mexico-otay-mesa-east-port-project">https://mexicobusiness.news/infrastructure/news/new-agreements-advance-us-mexico-otay-mesa-east-port-project</a></li>
+<li>Gringo Gazette North (Apr 2026), "Otay II Looks Ready but Still Goes Nowhere". <a href="https://ggnorth.com/2026/04/otay-ii-looks-ready-but-still-goes-nowhere/">https://ggnorth.com/2026/04/otay-ii-looks-ready-but-still-goes-nowhere/</a></li>
+<li>SANDAG. <em>2021 Regional Plan, Appendix: Megaregion and Borders Planning</em>. <a href="https://www.sandag.org/regional-plan/2021-regional-plan/-/media/1C1C8AD7F062472087EB11F40696343E.ashx">https://www.sandag.org/regional-plan/2021-regional-plan/-/media/1C1C8AD7F062472087EB11F40696343E.ashx</a></li>
+<li>Voice of San Diego (25 Jul 2022), "Could an Elevated Trolley be the Answer…". <a href="https://voiceofsandiego.org/2022/07/25/could-an-elevated-trolley-be-the-answer-to-long-border-wait-times/">https://voiceofsandiego.org/2022/07/25/could-an-elevated-trolley-be-the-answer-to-long-border-wait-times/</a> ; Cordoba Corp. presentation: <a href="https://www.spur.org/sites/default/files/2023-11/11.7%20Cordoba%20Presentation.pdf">https://www.spur.org/sites/default/files/2023-11/11.7%20Cordoba%20Presentation.pdf</a></li>
+<li>BNamericas, "Tren Interurbano Tijuana–Tecate, Etapa 1". <a href="https://www.bnamericas.com/en/project-profile/tijuana---tecate-interurban-train">https://www.bnamericas.com/en/project-profile/tijuana---tecate-interurban-train</a> ; Cadena Noticias (Sep 2020): <a href="https://cadenanoticias.com/regional/2020/09/presenta-gobierno-de-bc-proyecto-de-tren-interurbano-tijuana-tecate">https://cadenanoticias.com/regional/2020/09/presenta-gobierno-de-bc-proyecto-de-tren-interurbano-tijuana-tecate</a></li>
+<li>IMPLAN Tijuana. <em>Boletín XI: Parques Industriales en Tijuana</em> (Jul–Sep 2014). <a href="https://implan.tijuana.gob.mx/pdf/boletines/BOLETIN%20XI.pdf">https://implan.tijuana.gob.mx/pdf/boletines/BOLETIN%20XI.pdf</a></li>
+<li>Tijuana EDC, "Top 10 Industrial Parks in Tijuana 2025". <a href="https://tijuanaedc.org/top-10-industrial-parks-in-tijuana-for-manufacturers-2025/">https://tijuanaedc.org/top-10-industrial-parks-in-tijuana-for-manufacturers-2025/</a> 39b. MarketDataMéxico, "Colonia Industrial Pacífico III". <a href="https://www.marketdatamexico.com/es/article/Colonia-Industrial-Pacifico-Iii-Tijuana-Baja-California">https://www.marketdatamexico.com/es/article/Colonia-Industrial-Pacifico-Iii-Tijuana-Baja-California</a></li>
+<li>Industrial News BC (9 Nov 2026), "Concentra Tijuana el 65.58% del empleo IMMEX". <a href="https://www.industrialnewsbc.com/2026/11/09/concentra-tijuana-el-65-58-del-empleo-immex-en-baja-california/">https://www.industrialnewsbc.com/2026/11/09/concentra-tijuana-el-65-58-del-empleo-immex-en-baja-california/</a> ; Grupo Animal: <a href="https://grupoanimal.mx/baja-california/economia/empleos-tijuana-rosarito-industria-maquiladora">https://grupoanimal.mx/baja-california/economia/empleos-tijuana-rosarito-industria-maquiladora</a></li>
+<li>INEGI Censos Económicos 1999, "Parques, ciudades y corredores industriales" (TecNM mirror; my download returned HTML, so the figures come from a search summary). <a href="https://pabellon.tecnm.mx/ciees/archivos/EXPEDIENTE0/4/3p.pdf">https://pabellon.tecnm.mx/ciees/archivos/EXPEDIENTE0/4/3p.pdf</a></li>
+<li>Zeta (Oct 2017), "Transporte de personal, al margen de la Ley". <a href="https://zetatijuana.com/2017/10/transporte-de-personal-al-margen-de-la-ley/">https://zetatijuana.com/2017/10/transporte-de-personal-al-margen-de-la-ley/</a> ; SinEmbargo / El Universal (2019/2024): <a href="https://www.eluniversal.com.mx/nacion/maquiladoras-trasnacionales-ahorran-costa-de-vidas-mexicanas/">https://www.eluniversal.com.mx/nacion/maquiladoras-trasnacionales-ahorran-costa-de-vidas-mexicanas/</a></li>
+<li>SEDATU / IMPLAN. <em>Programa Territorial Operativo Tijuana</em> (Programa de Mejoramiento Urbano). <a href="https://implan.tijuana.gob.mx/implan/planes-y-programas/pdf/PTO-TIJUANA.pdf">https://implan.tijuana.gob.mx/implan/planes-y-programas/pdf/PTO-TIJUANA.pdf</a></li>
+<li>Diario Tijuana / Industrial News BC (26 Oct 2026), "Crece fraccionamiento Natura como polo industrial". <a href="https://diariotijuana.info/2026/10/crece-fraccionamiento-natura-como-polo-industrial-de-tijuana">https://diariotijuana.info/2026/10/crece-fraccionamiento-natura-como-polo-industrial-de-tijuana</a></li>
+<li>Mitula / Proxio listings for Desarrollos Natura (Ruba). <a href="https://www.proxio.mx/mexico/baja-california/tijuana/condominium/natura">https://www.proxio.mx/mexico/baja-california/tijuana/condominium/natura</a></li>
+<li>El Imparcial (14 Feb 2024), "APIT estima que hay más de 30 mil viviendas abandonadas". <a href="https://www.elimparcial.com/tij/tijuana/2024/02/14/apit-estima-que-hay-mas-de-30-mil-viviendas-abandonadas-en-tijuana/">https://www.elimparcial.com/tij/tijuana/2024/02/14/apit-estima-que-hay-mas-de-30-mil-viviendas-abandonadas-en-tijuana/</a> ; Zeta (Aug 2015): <a href="https://zetatijuana.com/2015/08/municipio-recibe-fraccionamientos-irregulares/">https://zetatijuana.com/2015/08/municipio-recibe-fraccionamientos-irregulares/</a></li>
+<li>FONADIN. <em>DUIS Valle San Pedro: descripción del proyecto</em>. <a href="http://www.fonadin.gob.mx/wp-content/uploads/2016/08/DUIS_Valle_SanPedro.pdf">http://www.fonadin.gob.mx/wp-content/uploads/2016/08/DUIS_Valle_SanPedro.pdf</a></li>
+<li>UNAM ADIPUR, "Valle de San Pedro en Valle de las Palmas: una ciudad fantasma". <a href="https://adipur.iingen.unam.mx/index.php/urb/en/article/view/102">https://adipur.iingen.unam.mx/index.php/urb/en/article/view/102</a> ; ResearchGate "San Pedro Valle de las Palmas": <a href="https://www.researchgate.net/publication/348920415_SAN_PEDRO_VALLE_DE_LAS_PALMAS">https://www.researchgate.net/publication/348920415_SAN_PEDRO_VALLE_DE_LAS_PALMAS</a></li>
+<li>Zeta (Apr 2018), "Valle de las Palmas, falsa promesa del gobierno". <a href="https://zetatijuana.com/2018/04/valle-de-las-palmas-falsa-promesa-del-gobierno/">https://zetatijuana.com/2018/04/valle-de-las-palmas-falsa-promesa-del-gobierno/</a> ; Milenio: <a href="https://www.milenio.com/estados/fracasa-valle-palmas-ciudad-satelite-tijuana">https://www.milenio.com/estados/fracasa-valle-palmas-ciudad-satelite-tijuana</a></li>
+<li>UNAM ADIPUR article on Villas del Campo. <a href="https://adipur.iingen.unam.mx/index.php/urb/en/article/download/93/92">https://adipur.iingen.unam.mx/index.php/urb/en/article/download/93/92</a> ; Moovit: <a href="https://moovitapp.com/index/en/public_transit-Villa_Del_Campo-Tijuana-site_153361510-6103">https://moovitapp.com/index/en/public_transit-Villa_Del_Campo-Tijuana-site_153361510-6103</a></li>
+<li>Zeta (Feb 2025), "Tras 10 años, actualizan Atlas de Riesgo en Tijuana". <a href="https://zetatijuana.com/2025/02/tras-10-anos-actualizan-atlas-de-riesgo-en-tijuana/">https://zetatijuana.com/2025/02/tras-10-anos-actualizan-atlas-de-riesgo-en-tijuana/</a> ; El Imparcial (31 Jan 2025): <a href="https://www.elimparcial.com/tij/tijuana/2025/01/31/duplica-tijuana-zonas-de-riesgo-en-una-decada/">https://www.elimparcial.com/tij/tijuana/2025/01/31/duplica-tijuana-zonas-de-riesgo-en-una-decada/</a> 51a. <em>Atlas Municipal de Riesgos de Tijuana v2024</em>. <a href="https://implan.tijuana.gob.mx/pdf/atlas/ATLASV2024.pdf">https://implan.tijuana.gob.mx/pdf/atlas/ATLASV2024.pdf</a></li>
+<li>Banobras, "Obras del SITT de Tijuana llevan 94% de avance". <a href="https://www.gob.mx/banobras/prensa/obras-del-sitt-de-tijuana-llevan-94-de-avance-constata-en-visita-el-director-de-banobras?idiom=es">https://www.gob.mx/banobras/prensa/obras-del-sitt-de-tijuana-llevan-94-de-avance-constata-en-visita-el-director-de-banobras?idiom=es</a></li>
+<li>Ayuntamiento de Tijuana. <em>SITT PAE 2024 Informe Final</em> (Consistency and Results evaluation). <a href="https://www.tijuana.gob.mx/dependencias/tesoreria/PDF/evaluaciones/2024/2.PARAMUNICIPALES/102.%20SITT%20PAE%202024%20INFORME%20FINAL.pdf">https://www.tijuana.gob.mx/dependencias/tesoreria/PDF/evaluaciones/2024/2.PARAMUNICIPALES/102.%20SITT%20PAE%202024%20INFORME%20FINAL.pdf</a></li>
+<li>SITT. <em>Cuenta pública / evaluation document</em> (CP_REED_34). <a href="https://sitt.tijuana.gob.mx/cp/CP_REED_34_240903092552.pdf">https://sitt.tijuana.gob.mx/cp/CP_REED_34_240903092552.pdf</a></li>
+<li>FONADIN, "Corredor de Transporte Rápido Línea Express 1 Mexicali". <a href="https://www.fonadin.gob.mx/fni2/fp31/">https://www.fonadin.gob.mx/fni2/fp31/</a> ; El Imparcial (Aug 2018): <a href="https://www.elimparcial.com/mexicali/mexicali/Abrira-en-enero-del-2019-la-linea-expres-1-del-transporte-publico-en-Mexicali-tras-4-anos-de-abandono-de-la-obra-20180828-0019.html">https://www.elimparcial.com/mexicali/mexicali/Abrira-en-enero-del-2019-la-linea-expres-1-del-transporte-publico-en-Mexicali-tras-4-anos-de-abandono-de-la-obra-20180828-0019.html</a></li>
+<li>SciELO (2026), "Incertidumbre institucional y neoliberalización territorial: movilidad y transporte público en Ensenada". <a href="https://www.scielo.org.mx/scielo.php?script=sci_arttext&amp;pid=S0188-62662026000100106">https://www.scielo.org.mx/scielo.php?script=sci_arttext&amp;pid=S0188-62662026000100106</a> ; El Imparcial (6 Aug 2026): <a href="https://www.elimparcial.com/tij/ensenada/2026/08/06/imos-considera-inviable-por-ahora-proyecto-de-autobuses-electricos-anunciado-en-ensenada/">https://www.elimparcial.com/tij/ensenada/2026/08/06/imos-considera-inviable-por-ahora-proyecto-de-autobuses-electricos-anunciado-en-ensenada/</a></li>
+<li>Inmujer BC / PROABIM. <em>Diagnóstico sobre movilidad de las niñas y mujeres en el territorio con identificación de las zonas de riesgo</em>. <a href="https://www.bajacalifornia.gob.mx/Documentos/inmujer/PROABIM/01_Estudio_meta_Movilidad_BC.pdf">https://www.bajacalifornia.gob.mx/Documentos/inmujer/PROABIM/01_Estudio_meta_Movilidad_BC.pdf</a></li>
+<li>Infobaja (Apr 2026), "Expectativas de seguridad en Tijuana caen casi 18 puntos: ENSU". <a href="https://www.infobaja.info/expectativas-de-seguridad-en-tijuana-caen-casi-18-puntos-ensu/">https://www.infobaja.info/expectativas-de-seguridad-en-tijuana-caen-casi-18-puntos-ensu/</a></li>
+<li>UN Women Mexico. <em>Programa Ciudades y Espacios Públicos Seguros para Mujeres y Niñas en México: Informe de resultados</em> (2019). <a href="https://mexico.unwomen.org/sites/default/files/Field%20Office%20Mexico/Documentos/Publicaciones/2019/Informe%20Resultados%20Ciudades%20Seguras.pdf">https://mexico.unwomen.org/sites/default/files/Field%20Office%20Mexico/Documentos/Publicaciones/2019/Informe%20Resultados%20Ciudades%20Seguras.pdf</a></li>
+<li>Overpass API (OSM data © OpenStreetMap contributors, ODbL), queried 2026-12-12 UTC. <a href="https://overpass-api.de/api/interpreter">https://overpass-api.de/api/interpreter</a></li>
+<li>OSM Nominatim geocoding of development and park names, December 2026. <a href="https://nominatim.openstreetmap.org/">https://nominatim.openstreetmap.org/</a></li>
+<li>IMPLAN Tijuana map list (GeoExplorer iframe targets tested). <a href="https://implan.tijuana.gob.mx/mapasconsulta.aspx">https://implan.tijuana.gob.mx/mapasconsulta.aspx</a> ; ArcGIS Online search: <a href="https://www.arcgis.com/sharing/rest/search?q=owner:implantijuana&amp;f=json">https://www.arcgis.com/sharing/rest/search?q=owner:implantijuana&amp;f=json</a></li>
+<li>Codeando México, Hub de Datos de Transporte Público. <a href="https://hdtp.codeandomexico.org/datos">https://hdtp.codeandomexico.org/datos</a></li>
+<li>Tijuana en Ruta. <a href="https://tijuanaenruta.com/en">https://tijuanaenruta.com/en</a> ; Wikiroutes: <a href="https://wikiroutes.info/en/tijuana/catalog">https://wikiroutes.info/en/tijuana/catalog</a></li>
+</ol>

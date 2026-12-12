@@ -1,0 +1,41 @@
+{
+  "documented_patterns_metro": 277,
+  "superseded_patterns": [
+    "El Centro - Pinos"
+  ],
+  "documented_routes_metro": 192,
+  "documented_routes_metro_general_public": 169,
+  "tijuana_documented_routes_by_class": {
+    "bus": 31,
+    "corridor_bus": 1,
+    "microbus": 26,
+    "route_taxi": 83,
+    "suburban_bus": 5,
+    "trunk": 1
+  },
+  "tijuana_documented_mass_routes": 64,
+  "tijuana_documented_taxi_routes": 83,
+  "official_mass_routes": 177,
+  "official_taxi_routes": 161,
+  "route_count_completeness_mass": 0.3615819209039548,
+  "route_count_completeness_taxi": 0.515527950310559,
+  "tijuana_documented_route_km_mass": 1718.17400741636,
+  "tijuana_documented_route_km_taxi": 2562.724925250524,
+  "official_route_km_mass": 5462.93,
+  "official_route_km_taxi": 6210.57,
+  "coverage200_documented": {
+    "route_taxi": 0.45982075402917766,
+    "microbus": 0.18453649532073343,
+    "bus_all_large": 0.3620173730385066,
+    "any_general_public": 0.5774739039886561
+  },
+  "coverage400_documented_any": 0.8341150601906787,
+  "coverage200_official": {
+    "route_taxi": 0.714,
+    "microbus": 0.6945,
+    "bus": 0.4855
+  },
+  "tijuana_population_blocks": 1892818.0,
+  "route_km_completeness_mass": 0.3145151058893963,
+  "route_km_completeness_taxi": 0.4126392465185199
+}

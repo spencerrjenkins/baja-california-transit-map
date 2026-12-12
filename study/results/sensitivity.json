@@ -1,0 +1,203 @@
+{
+  "variants": [
+    {
+      "key": "baseline",
+      "label": "Baseline",
+      "jobs60_transit": 216290.20986463493,
+      "jobs60_transit_gcost": 93663.8820036594,
+      "jobs60_car": 699608.3160212527,
+      "car_transit_ratio": 3.2345815210919717,
+      "h3_spearman_rho": -0.1874561134671016,
+      "h3_spearman_p": 1.0316653717641232e-07,
+      "q5_q1_ratio": 0.7222498677396993,
+      "seconds": 157.9316017627716
+    },
+    {
+      "key": "walk_slow",
+      "label": "Walk speed 4.0 km/h (flat)",
+      "jobs60_transit": 192856.3130830755,
+      "jobs60_transit_gcost": 76080.84231257079,
+      "jobs60_car": 699608.3160212527,
+      "car_transit_ratio": 3.6276142835930223,
+      "h3_spearman_rho": -0.18995267064392873,
+      "h3_spearman_p": 6.92015822825279e-08,
+      "q5_q1_ratio": 0.7033170947972971,
+      "seconds": 154.23650407791138
+    },
+    {
+      "key": "walk_fast",
+      "label": "Walk speed 5.4 km/h (flat)",
+      "jobs60_transit": 231748.81515038945,
+      "jobs60_transit_gcost": 106306.91228497951,
+      "jobs60_car": 699608.3160212527,
+      "car_transit_ratio": 3.018821544210501,
+      "h3_spearman_rho": -0.18637634848974532,
+      "h3_spearman_p": 1.2241240395370725e-07,
+      "q5_q1_ratio": 0.73188750326881,
+      "seconds": 163.38553500175476
+    },
+    {
+      "key": "headway_short",
+      "label": "All headways x 0.67",
+      "jobs60_transit": 246751.2902828596,
+      "jobs60_transit_gcost": 100825.89929852844,
+      "jobs60_car": 699608.3160212527,
+      "car_transit_ratio": 2.8352772349002398,
+      "h3_spearman_rho": -0.1831837332823434,
+      "h3_spearman_p": 2.0180958192636321e-07,
+      "q5_q1_ratio": 0.7467539182519117,
+      "seconds": 161.56317734718323
+    },
+    {
+      "key": "headway_long",
+      "label": "All headways x 1.5",
+      "jobs60_transit": 183818.55571181528,
+      "jobs60_transit_gcost": 84189.78516955656,
+      "jobs60_car": 699608.3160212527,
+      "car_transit_ratio": 3.805972217070814,
+      "h3_spearman_rho": -0.19358610653815317,
+      "h3_spearman_p": 3.833173007098193e-08,
+      "q5_q1_ratio": 0.6906211239561693,
+      "seconds": 154.55502796173096
+    },
+    {
+      "key": "speed_slow",
+      "label": "Transit speeds x 0.8",
+      "jobs60_transit": 159003.22951702593,
+      "jobs60_transit_gcost": 74654.98944708914,
+      "jobs60_car": 699608.3160212527,
+      "car_transit_ratio": 4.399962932490872,
+      "h3_spearman_rho": -0.1921245249813334,
+      "h3_spearman_p": 4.868054403354975e-08,
+      "q5_q1_ratio": 0.7028826198417786,
+      "seconds": 136.38454794883728
+    },
+    {
+      "key": "speed_fast",
+      "label": "Transit speeds x 1.2",
+      "jobs60_transit": 275155.8411445671,
+      "jobs60_transit_gcost": 113890.9690263879,
+      "jobs60_car": 699608.3160212527,
+      "car_transit_ratio": 2.5425893672149154,
+      "h3_spearman_rho": -0.18108840393055098,
+      "h3_spearman_p": 2.788597485578157e-07,
+      "q5_q1_ratio": 0.7449123289722358,
+      "seconds": 187.5031578540802
+    },
+    {
+      "key": "board0",
+      "label": "Boarding penalty 0 min",
+      "jobs60_transit": 271462.81771349534,
+      "jobs60_transit_gcost": 108475.82299341701,
+      "jobs60_car": 699608.3160212527,
+      "car_transit_ratio": 2.577179158140274,
+      "h3_spearman_rho": -0.1823293616334556,
+      "h3_spearman_p": 2.3035824272424592e-07,
+      "q5_q1_ratio": 0.7478085549494814,
+      "seconds": 164.0703639984131
+    },
+    {
+      "key": "board6",
+      "label": "Boarding penalty 6 min",
+      "jobs60_transit": 176682.3445567825,
+      "jobs60_transit_gcost": 80946.07326151282,
+      "jobs60_car": 699608.3160212527,
+      "car_transit_ratio": 3.959695677438846,
+      "h3_spearman_rho": -0.19431891162991724,
+      "h3_spearman_p": 3.397935306478911e-08,
+      "q5_q1_ratio": 0.7026567250546885,
+      "seconds": 151.88484692573547
+    },
+    {
+      "key": "wait15",
+      "label": "Max. expected wait 15 min",
+      "jobs60_transit": 216290.20986463493,
+      "jobs60_transit_gcost": 93663.8820036594,
+      "jobs60_car": 699608.3160212527,
+      "car_transit_ratio": 3.2345815210919717,
+      "h3_spearman_rho": -0.1874561134671016,
+      "h3_spearman_p": 1.0316653717641232e-07,
+      "q5_q1_ratio": 0.7222498677396993,
+      "seconds": 157.11288809776306
+    },
+    {
+      "key": "wait60",
+      "label": "Max. expected wait 60 min",
+      "jobs60_transit": 216290.20986463493,
+      "jobs60_transit_gcost": 93663.8820036594,
+      "jobs60_car": 699608.3160212527,
+      "car_transit_ratio": 3.2345815210919717,
+      "h3_spearman_rho": -0.1874561134671016,
+      "h3_spearman_p": 1.0316653717641232e-07,
+      "q5_q1_ratio": 0.7222498677396993,
+      "seconds": 150.09760093688965
+    },
+    {
+      "key": "vot50",
+      "label": "Value of time MXN 50/h",
+      "jobs60_transit": 216290.20986463493,
+      "jobs60_transit_gcost": 67802.69426296481,
+      "jobs60_car": 699608.3160212527,
+      "car_transit_ratio": 3.2345815210919717,
+      "h3_spearman_rho": -0.1874561134671016,
+      "h3_spearman_p": 1.0316653717641232e-07,
+      "q5_q1_ratio": 0.7222498677396993,
+      "seconds": 138.55218195915222
+    },
+    {
+      "key": "vot104",
+      "label": "Value of time MXN 104/h",
+      "jobs60_transit": 216290.20986463493,
+      "jobs60_transit_gcost": 115317.9850499832,
+      "jobs60_car": 699608.3160212527,
+      "car_transit_ratio": 3.2345815210919717,
+      "h3_spearman_rho": -0.1874561134671016,
+      "h3_spearman_p": 1.0316653717641232e-07,
+      "q5_q1_ratio": 0.7222498677396993,
+      "seconds": 153.85209608078003
+    },
+    {
+      "key": "cong_low",
+      "label": "Car congestion factor 0.45",
+      "jobs60_transit": 216290.20986463493,
+      "jobs60_transit_gcost": 93663.8820036594,
+      "jobs60_car": 559924.8965578076,
+      "car_transit_ratio": 2.5887667172186672,
+      "h3_spearman_rho": -0.1874561134671016,
+      "h3_spearman_p": 1.0316653717641232e-07,
+      "q5_q1_ratio": 0.7222498677396993,
+      "seconds": 81.14686179161072
+    },
+    {
+      "key": "cong_high",
+      "label": "Car congestion factor 0.65",
+      "jobs60_transit": 216290.20986463493,
+      "jobs60_transit_gcost": 93663.8820036594,
+      "jobs60_car": 680183.5043853924,
+      "car_transit_ratio": 3.144772501774744,
+      "h3_spearman_rho": -0.1874561134671016,
+      "h3_spearman_p": 1.0316653717641232e-07,
+      "q5_q1_ratio": 0.7222498677396993,
+      "seconds": 83.51980900764465
+    }
+  ],
+  "summary": {
+    "jobs60_transit_range": [
+      159003.22951702593,
+      275155.8411445671
+    ],
+    "car_transit_ratio_range": [
+      2.5425893672149154,
+      4.399962932490872
+    ],
+    "h3_rho_range": [
+      -0.19431891162991724,
+      -0.18108840393055098
+    ],
+    "h3_sign_stable": true,
+    "q5_q1_range": [
+      0.6906211239561693,
+      0.7478085549494814
+    ]
+  }
+}

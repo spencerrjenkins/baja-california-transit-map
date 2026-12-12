@@ -1,0 +1,368 @@
+{
+  "_doc": "Every behavioral/engineering constant used by the pipeline. Values carry a source key resolved in study/research/*.md. Each entry used in sensitivity analysis has low/high.",
+  "denue_stratum_midpoints": {
+    "0 a 5 personas": 3,
+    "6 a 10 personas": 8,
+    "11 a 30 personas": 20.5,
+    "31 a 50 personas": 40.5,
+    "51 a 100 personas": 75.5,
+    "101 a 250 personas": 175.5,
+    "251 y más personas": 600
+  },
+  "denue_top_stratum_sensitivity": [
+    400,
+    1000
+  ],
+  "walk_speed_flat_kmh": 4.8,
+  "walk_speed_flat_kmh_source": "Standard planning value (TCQSM 3rd ed.: 3.0 mi/h = 4.8 km/h); varied 4.0-5.0 in sensitivity",
+  "peak_mean_speed_kmh": 25.5,
+  "peak_mean_speed_source": "TomTom Traffic Index 2025, Tijuana (field_facts TJ151)",
+  "service_classes": {
+    "route_taxi": {
+      "headway_min": 8,
+      "headway_range": [
+        5,
+        15
+      ],
+      "speed_kmh": 18,
+      "speed_range": [
+        15,
+        22
+      ],
+      "fare_mxn": 18,
+      "fare_range": [
+        14,
+        24
+      ],
+      "capacity": 12,
+      "source": "field_facts TJ104,TJ121 (fill-and-go wait <15 min), fares TJ fare table; speed: no direct measurement, bracketed by TJ151 (25.5 km/h peak traffic) and TJ154 (16 km/h corridor bus)",
+      "speed_note": "Iteration 1: reduced from 20 to 18 km/h; taxis and buses share the same congested arterials (TJ151 25.5 km/h traffic; TJ154 ~16 km/h corridor bus)."
+    },
+    "microbus": {
+      "headway_min": 10,
+      "headway_range": [
+        6,
+        20
+      ],
+      "speed_kmh": 17,
+      "speed_range": [
+        13,
+        22
+      ],
+      "fare_mxn": 18,
+      "fare_range": [
+        14,
+        22
+      ],
+      "capacity": 25,
+      "source": "field_facts TJ105-106; legal fare MXN14/16 (2017), charged 18-22"
+    },
+    "bus": {
+      "headway_min": 15,
+      "headway_range": [
+        10,
+        30
+      ],
+      "speed_kmh": 16,
+      "speed_range": [
+        12,
+        20
+      ],
+      "fare_mxn": 18,
+      "fare_range": [
+        14,
+        22
+      ],
+      "capacity": 46,
+      "source": "field_facts TJ107, TJ119; PIMUS implied 30 km/h is a run-average upper bound (TJ153)"
+    },
+    "corridor_bus": {
+      "headway_min": 6,
+      "headway_range": [
+        5,
+        20
+      ],
+      "speed_kmh": 15,
+      "speed_range": [
+        13,
+        18
+      ],
+      "fare_mxn": 18,
+      "fare_range": [
+        16,
+        20
+      ],
+      "capacity": 100,
+      "source": "Corredor Agua Caliente: TJ115 planned 5 min peak, TJ116 observed up to 20 min; TJ154 ~16 km/h; fare 16 card/20 cash"
+    },
+    "trunk": {
+      "headway_min": 30,
+      "headway_range": [
+        25,
+        40
+      ],
+      "speed_kmh": 20,
+      "speed_range": [
+        15,
+        25
+      ],
+      "fare_mxn": 14,
+      "fare_range": [
+        12,
+        18
+      ],
+      "capacity": 120,
+      "source": "SITT TJ117 headway 25-40 min; 2-8 buses in service (TJ086-087)"
+    },
+    "suburban_bus": {
+      "headway_min": 30,
+      "headway_range": [
+        15,
+        60
+      ],
+      "speed_kmh": 30,
+      "speed_range": [
+        25,
+        40
+      ],
+      "fare_mxn": 30,
+      "fare_range": [
+        20,
+        45
+      ],
+      "capacity": 46,
+      "source": "Suburbaja ~60 min (TJ120), Valle de las Palmas 15 min (TJ119)"
+    },
+    "restricted": {
+      "headway_min": 15,
+      "headway_range": [
+        10,
+        20
+      ],
+      "speed_kmh": 16,
+      "speed_range": [
+        12,
+        20
+      ],
+      "fare_mxn": 0,
+      "fare_range": [
+        0,
+        0
+      ],
+      "capacity": 60,
+      "source": "Violeta TJ110-113; student buses free with registration"
+    },
+    "latent_arterial": {
+      "headway_min": 10,
+      "headway_range": [
+        6,
+        20
+      ],
+      "speed_kmh": 17,
+      "speed_range": [
+        13,
+        22
+      ],
+      "fare_mxn": 18,
+      "fare_range": [
+        14,
+        22
+      ],
+      "capacity": 12,
+      "source": "Upper-bound scenario: undocumented service imputed on arterials; parameters equal to microbus/route-taxi average"
+    }
+  },
+  "official_benchmarks": {
+    "mass_routes": 177,
+    "taxi_routes": 161,
+    "mass_route_km": 5462.93,
+    "taxi_route_km": 6210.57,
+    "coverage200": {
+      "route_taxi": 0.714,
+      "microbus": 0.6945,
+      "bus": 0.4855
+    },
+    "source": "IMPLAN Tijuana, PDUCPT 2025-2040, citing IMOS 2025 (planning_context.md [4])"
+  },
+  "routing": {
+    "spacing_m": 250,
+    "snap_max_m": 150,
+    "vot_transit_mxn_h": 74,
+    "vot_source": "IMT 2024 non-work VTTS, northern region (cost_parameters.json vtts_nonwork_mxn_per_hour); range 59-96",
+    "board_penalty_min": 3,
+    "board_penalty_source": "Boarding/transfer penalty; literature range 2-10 min (Wardman 2004; Iseki & Taylor 2009). Varied in sensitivity.",
+    "max_wait_min": 30,
+    "limit_min": 150,
+    "car_terminal_min": 4,
+    "car_terminal_source": "Parking + access time both ends combined; assumption, varied 2-8"
+  },
+  "validation": {
+    "system_boardings_per_day": 2000000,
+    "system_boardings_source": "IMOS via field_facts TJ039 (single source)",
+    "agua_caliente_riders_per_day": [
+      70000,
+      73000
+    ],
+    "agua_caliente_source": "field_facts TJ045 (verified), 2024-2025",
+    "sitt_riders_per_day": [
+      164,
+      400
+    ],
+    "sitt_source": "TJ051-052",
+    "daily_transit_trips": 1000000,
+    "daily_transit_trips_source": "IMOS: ~500,000 unique riders per weekday (TJ040) x 2 trips (home-based round trip). Single source."
+  },
+  "cost_model": {
+    "layover_min": 5,
+    "spare_ratio": 0.1,
+    "service_profile": [
+      [
+        6,
+        1.0
+      ],
+      [
+        10,
+        1.5
+      ]
+    ],
+    "service_profile_doc": "6 peak hours at the design headway + 10 off-peak hours at 1.5x headway (typical 05:00-21:00 window, field dossier TJ123-129)",
+    "annual_equiv_days": 296,
+    "annual_equiv_days_doc": "250 weekdays + 115 weekend/holiday days x 0.4 (IMOS: weekend ridership ~60% lower, TJ041)",
+    "extra_parameters": {
+      "dmu_price": {
+        "low": 100,
+        "central": 160,
+        "high": 270,
+        "unit": "MXN million per 2-4 car DMU trainset",
+        "source": "TEXRail 2015: USD 106.7M/8 four-car FLIRT DMU (USD 13.3M); DART 2019 USD 119M/8 (USD 14.9M); FNM 2018 EUR 6.4M per 3-car set. Converted at 18 MXN/USD and escalated; Wikipedia TEXRail; globalrailwayreview.com/news/82802"
+      },
+      "rail_station_cost": {
+        "low": 10,
+        "central": 25,
+        "high": 60,
+        "unit": "MXN million per simple at-grade station",
+        "source": "ASSUMPTION bracketed by brt_station_unit_cost (3-25) and terminal_capex (40-180); no Mexican commuter-rail halt cost found"
+      },
+      "validator_cost_per_vehicle": {
+        "low": 0.03,
+        "central": 0.06,
+        "high": 0.15,
+        "unit": "MXN million per vehicle",
+        "source": "Ramos Arizpe 2025 ~MXN 30k per validator (elhorizonte.mx); upper range includes GPS/installation (Ensenada 2025 full kit, elvigia.net)"
+      },
+      "fare_system_admin_per_year": {
+        "low": 20,
+        "central": 50,
+        "high": 120,
+        "unit": "MXN million per year",
+        "source": "ASSUMPTION: clearinghouse/back-office for ~11,000 vehicles; not sourced"
+      }
+    }
+  },
+  "candidates": {
+    "arterial_bias": 2.5,
+    "G1": {
+      "k_districts": 36,
+      "top_pairs": 120,
+      "min_len_km": 4,
+      "max_len_km": 25,
+      "catchment_m": 600,
+      "overlap_buffer_m": 300,
+      "max_overlap": 0.5,
+      "max_corridors": 10
+    },
+    "G2": {
+      "gap_walk_min": 10,
+      "dbscan_eps_m": 400,
+      "min_cluster_pop": 2000,
+      "max_feeders": 15,
+      "target_max_headway": 10
+    },
+    "G3": {
+      "seed_walk_min": 8,
+      "marg_quantile": 0.6,
+      "dbscan_eps_m": 300,
+      "min_cluster_pop": 5000,
+      "target_max_headway": 15,
+      "min_len_m": 800,
+      "max_len_m": 4500,
+      "min_vertical_m": 50,
+      "min_detour_ratio": 1.6,
+      "station_spacing_m": 1200,
+      "max_cables": 6
+    },
+    "G4": {
+      "termini": {
+        "tijuana": [
+          -117.0225,
+          32.53
+        ],
+        "tecate": [
+          -116.631,
+          32.574
+        ]
+      },
+      "min_station_pop": 8000,
+      "min_station_spacing_m": 2500
+    },
+    "G5": {
+      "transfer_discount": 1.0
+    },
+    "_doc": "G1 catchment 600 m = generous walk to a limited-stop corridor; G2 gap threshold 10 min terrain-aware walk ~ 800 m flat; G3 rules follow ropeway practice: straight segments, 0.8-4.5 km, >=50 m vertical or >=1.6 detour; G4 termini = Tijuana rail yard (Centro) and Tecate station."
+  },
+  "superseded_rule": {
+    "corridor_overlap_share": 0.8,
+    "buffer_m": 150,
+    "source": "IMOS removed red-and-black route taxis from Blvd. Agua Caliente/Diaz Ordaz (saturation declaration Feb 2023; last 200 ordered off July 12, 2024): field dossier section 2, refs [43][44][134][135]"
+  },
+  "common_lines": {
+    "overlap_share": 0.6,
+    "buffer_m": 150,
+    "rule": "Iteration 2: one-directional coverage. Line j is a common line for i if >=60% of i's length is within 150 m of j. Boardings of i are split over {i} U S_i in proportion to frequency (Chriqui & Robillard 1975)."
+  },
+  "latent_rule": "Iteration 2: latent arterial service is imputed only on named trunk-tertiary segments inside the urban area whose midpoint is >150 m from every documented route.",
+  "appraisal": {
+    "peak_hour_share": 0.1,
+    "directional_split": 0.6,
+    "peak_to_mean_section": 1.5,
+    "peak_doc": "Standard planning factors (TCQSM 3rd ed.): peak hour ~10% of daily ridership, 60/40 directional split, peak section 1.5x line-average load. Assumptions.",
+    "tier_thresholds_pphpd": [
+      1500,
+      5000
+    ],
+    "tier_doc": "Bus service below ~60% of mixed-traffic capacity central (2,500); bus lanes up to the bus-lane central capacity (5,000); BRT above (cost_parameters capacity_*).",
+    "construction_lag_years": {
+      "bus_service": 1,
+      "bus_lane": 1,
+      "brt": 2,
+      "cable": 3,
+      "rail": 3,
+      "fare_integration": 1
+    },
+    "forecast_factor": {
+      "bus": [
+        0.6,
+        1.0,
+        1.3
+      ],
+      "cable": [
+        0.45,
+        0.8,
+        1.2
+      ],
+      "rail": [
+        0.35,
+        0.7,
+        1.1
+      ]
+    },
+    "forecast_doc": "Multiplicative ridership/benefit forecast-error factor (low, mode, high). Rail mode 0.7 and cable 0.8 reflect systematic overforecasting in Flyvbjerg, Skamris Holm & Buhl (2005, JAPA 71(2)): rail ridership overestimated by 51.4% on average; bus/road forecasts roughly unbiased with +/-20-40% spread.",
+    "budgets_mxn": [
+      1000000000.0,
+      3000000000.0,
+      6000000000.0
+    ],
+    "fleet_total": 11008,
+    "fleet_doc": "PIMUS padron: 3,559 buses/minibuses + 7,449 route taxis (field_facts TJ075 / planning F029)"
+  }
+}

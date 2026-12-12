@@ -1,0 +1,138 @@
+{
+  "beta": {
+    "transit": 0.07336264928009781,
+    "car": 0.03879558183776184
+  },
+  "model_mean_time": {
+    "transit": 43.405635972252995,
+    "car": 33.11070501073734
+  },
+  "target_mean_time": {
+    "transit": 43.40562602603749,
+    "car": 33.1084315362179
+  },
+  "k_transit_propensity": 0.6900359328639041,
+  "trips_transit_segment": 262219.42397114576,
+  "trips_car_segment": 620988.0044607285,
+  "H6a_model_bins": {
+    "<=15": 0.11753778606359747,
+    "16-30": 0.21159800103638957,
+    "31-60": 0.442841500074178,
+    "61-120": 0.21543088938075408,
+    ">120": 0.01259182344508075
+  },
+  "H6a_census_bins": {
+    "<=15": 0.10394475623258122,
+    "16-30": 0.30098690489825525,
+    "31-60": 0.42492746153552474,
+    "61-120": 0.15381495055930974,
+    ">120": 0.01632592677432902
+  },
+  "H6a_tvd": 0.0931230071911139,
+  "H6a_pass": true,
+  "boardings_per_trip_model": 0.6642855417459878,
+  "scale_to_system_boardings": 11.48180948833175,
+  "H6b_agua_caliente_model_boardings_day": 19128.857927097062,
+  "H6b_agua_caliente_aon_boardings_day": 21212.907985132155,
+  "H6b_observed": [
+    70000,
+    73000
+  ],
+  "H6b_ratio": 0.26203914968626113,
+  "H6b_pass": false,
+  "H6c_sitt_boardings_per_km": 38.22179545045743,
+  "H6c_ac_boardings_per_km": 279.3119495214556,
+  "H6c_pass": true,
+  "top_lines": [
+    {
+      "line_id": "tjx_r664_pattern_1_19",
+      "name": "Urbi Del Prado-Insurgentes-Otay",
+      "service_class": "microbus",
+      "boardings_day": 65609.65462004695
+    },
+    {
+      "line_id": "tj_tbnn5hx_catalog_pattern",
+      "name": "5 y 10 - Homex (Ke Casas) por Pinos",
+      "service_class": "route_taxi",
+      "boardings_day": 62607.13210601848
+    },
+    {
+      "line_id": "tj_tbacna_catalog_pattern",
+      "name": "El Centro - UABC Otay / Natura",
+      "service_class": "route_taxi",
+      "boardings_day": 62188.77304014152
+    },
+    {
+      "line_id": "tj_tcg5na_catalog_pattern",
+      "name": "5 y 10 - Natura",
+      "service_class": "route_taxi",
+      "boardings_day": 50923.81548018092
+    },
+    {
+      "line_id": "tj_tbacke_catalog_pattern",
+      "name": "El Centro - Delicias / Homex (Ke Casas)",
+      "service_class": "route_taxi",
+      "boardings_day": 47642.08845784194
+    },
+    {
+      "line_id": "tj_tbaomi_catalog_pattern",
+      "name": "Otay Modulos (Este) - Miramar",
+      "service_class": "route_taxi",
+      "boardings_day": 46451.645544749284
+    },
+    {
+      "line_id": "tj_anb5pn_catalog_pattern",
+      "name": "5 y 10 - Natura por Pinos",
+      "service_class": "bus",
+      "boardings_day": 46089.886539084604
+    },
+    {
+      "line_id": "tj_tbdncel_catalog_pattern",
+      "name": "El Centro - El Refugio / Laurel 2",
+      "service_class": "route_taxi",
+      "boardings_day": 42860.021733725494
+    },
+    {
+      "line_id": "tj_aunn5hx_catalog_pattern",
+      "name": "5 y 10 - Homex (Ke Casas) por Pacifico",
+      "service_class": "route_taxi",
+      "boardings_day": 38547.409073040006
+    },
+    {
+      "line_id": "tj_tbdncex_catalog_pattern",
+      "name": "El Centro - Villa Fontana (Exprés)",
+      "service_class": "route_taxi",
+      "boardings_day": 38094.02789831362
+    },
+    {
+      "line_id": "tj_tbapin_catalog_pattern",
+      "name": "Playas de Tijuana - Los Alamos / Insurgentes",
+      "service_class": "route_taxi",
+      "boardings_day": 33157.19827794465
+    },
+    {
+      "line_id": "tj_tbnn5vs_catalog_pattern",
+      "name": "5 y 10 - Valle de San Pedro",
+      "service_class": "route_taxi",
+      "boardings_day": 30696.707865605327
+    },
+    {
+      "line_id": "enruta_pattern_a249dfe0-7c4e-492d-8748-04d811dfe0d5",
+      "name": "Taxis verdes — Rosarito–5 y 10–UABC Otay / Tecnológico",
+      "service_class": "route_taxi",
+      "boardings_day": 26235.105079661676
+    },
+    {
+      "line_id": "tj_tvfb5r1_catalog_pattern",
+      "name": "Taxis verdes — Rosarito–5 y 10–UABC Otay / Tecnológico",
+      "service_class": "route_taxi",
+      "boardings_day": 26235.105079661676
+    },
+    {
+      "line_id": "tjx_r664_pattern_7_0",
+      "name": "Taxis verdes — Rosarito–5 y 10–UABC Otay / Tecnológico",
+      "service_class": "route_taxi",
+      "boardings_day": 24468.131174806244
+    }
+  ]
+}

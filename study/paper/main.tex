@@ -1,0 +1,132 @@
+\documentclass[11pt,letterpaper]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{newtxtext,newtxmath}
+\usepackage{microtype}
+\usepackage{amsmath}
+\usepackage{booktabs,tabularx,threeparttable}
+\usepackage{graphicx}
+\usepackage[font=small,labelfont=bf]{caption}
+\usepackage{enumitem}
+\usepackage{xcolor}
+\usepackage[numbers,sort&compress]{natbib}
+\usepackage[colorlinks=true,linkcolor=blue!50!black,citecolor=blue!50!black,urlcolor=blue!50!black]{hyperref}
+\usepackage[capitalise,noabbrev]{cleveref}
+\setlist{itemsep=2pt,topsep=4pt}
+\graphicspath{{../figures/}}
+\input{numbers.tex}
+% Table bodies are auto-generated; the TeX primitive input keeps rules aligned.
+\makeatletter\newcommand{\tablerows}[1]{\@@input #1 }\makeatother
+
+\title{\textbf{Informal by Design: Measuring Transit Gaps and Costing Their Remedies in Metropolitan Tijuana}\\[4pt]
+\large A bounded-supply accessibility study of a concession-based, cross-border transit system}
+\author{Tijuana Transit Gap Study\\\small Research cutoff: December 11, 2026}
+\date{}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+\noindent
+Metropolitan Tijuana (Tijuana, Playas de Rosarito and Tecate; 2.09 million residents in 2020 census tracts) moves roughly half a million transit riders each weekday on a network that has no timetable, no open route data, no fare integration and no single operator. Its riders board vans, minibuses and repurposed U.S.\ school buses that stop anywhere on request. Planning methods built for U.S.\ agencies, which assume a published General Transit Feed Specification (GTFS) schedule and an operator that controls the service, do not transfer. We assemble an open evidence base for the region: the 2020 census long-form sample for all 32 Mexican states, census tracts and blocks, 76,252 geocoded establishments, a 30-meter terrain model, a 386,000-node street graph, and every openly documented route geometry. We then propose and implement strictly algorithmic methods to (i) bound the true supply when most routes are undocumented, (ii) measure terrain-aware access and job accessibility, (iii) generate expansion candidates without hand-drawn alignments, and (iv) cost them probabilistically. Eight hypotheses were fixed before testing. We find that (1) employer staff buses, which serve about \NStaffShare{} of metro-area commuters, are hidden inside the census category ``school transport'' (national weighted $r=\NHoneR$, permutation $p<0.001$); (2) open data cover only \NComplMass{} of official bus and minibus routes and \NComplTaxi{} of route-taxi routes; (3) the average resident reaches \NAccCarSixty{} jobs within 60 minutes by car but only \NAccTransitSixtyL{}--\NAccTransitSixtyU{} by transit, and \NAccTransitGcost{} once fares paid at every transfer are counted; (4) \NHthreeSummary{} We generate \NCandTotal{} candidate projects with five algorithms and appraise each with a 10,000-draw Monte Carlo cost model. \NExecSummary{} We close with what planning here actually requires: working through the state concession authority, a data mandate before capital spending, fare integration, and treating employer transport as part of the public system.
+\end{abstract}
+
+\section{Introduction}\label{sec:intro}
+
+A planner trained in the United States who arrives in Tijuana will find almost none of the institutions that U.S.\ transit planning takes for granted. There is no transit agency that runs buses, no published schedule, no stop inventory, no GTFS feed, and no transfer policy, because no two vehicles in the system share a fare box. There is nonetheless a great deal of transit. The state mobility institute reports about 2~million paid boardings and about 500,000 distinct riders on a typical weekday \citep{imos_ridership}, carried by roughly 11,000 concessioned vehicles \citep{pimus2019}. A further 3,500 employer-contracted buses carry maquiladora workers to industrial parks \citep{wri2026}, and that fleet appears in no public route catalog.
+
+The region has been studied, mapped, and planned for repeatedly. Two structural facts make its transit situation hard to see from the outside, and hard to model with standard tools. First, supply is \emph{informal by design}. The state grants concessions for route corridors to private companies, cooperatives, and individual permit holders. They decide frequencies and vehicles, and riders hail and alight anywhere. What exists on the street is only partly written down, and nothing that is written down is published in a machine-readable form \citep{planning_context}. Second, demand is \emph{bifurcated}. A large fraction of the working population never rides the public network at all, because employers carry them on private staff buses; another large fraction drives. The public network therefore serves a population that is disproportionately poor, female, young and peripheral.
+
+This paper makes four contributions. (1) It documents, with primary data and pre-registered tests, how these features show up in official statistics, including a census measurement artifact that hides employer transport. (2) It introduces a \emph{bounded-supply} accessibility design, in which every result is computed under a documented-only lower bound and an imputed upper bound, so that conclusions do not depend on how much of the undocumented network is assumed to exist. (3) It specifies five strictly algorithmic generators of expansion candidates and a probabilistic life-cycle cost model built from Mexican cost benchmarks. (4) It translates the results into the jurisdictional and sociocultural terms in which they would actually have to be implemented.
+
+\section{What is different about transit in metropolitan Tijuana}\label{sec:context}
+
+This section is written for readers whose reference point is a U.S.\ metropolitan transit agency. Each feature below changes what a planning method must assume. Claims are drawn from two research dossiers compiled for this study from official documents, local press, academic work and rider testimony; each claim there carries a confidence tag (verified, single-source or anecdotal) \citep{field_dossier,planning_context}.
+
+\paragraph{The authority is the state, and it regulates rather than operates.} Since the 2020 \textit{Ley de Movilidad Sustentable y Transporte del Estado de Baja California}, concessions are granted by the state's Instituto de Movilidad Sustentable (IMOS), not by the City of Tijuana \citep{field_dossier}. IMOS does not run buses. Its levers are the concession itself (route, fleet, livery, fare approval), declarations of corridor saturation, and enforcement. The closest U.S.\ analogy is not a transit agency but a state public-utilities commission regulating private carriers. The city's own bus rapid transit (BRT) project, SITT, was built with federal funds, operated by a concessionaire, and is now in a legal dispute of roughly MXN~1.4~billion over its transfer to IMOS.
+
+\paragraph{Supply is concessioned, fragmented and hail-anywhere.} IMOS counts 177 concessioned bus and minibus routes run by 14 companies and about 161 route-taxi routes, totaling about 11,700 route-kilometers \citep{pducpt2025}. Vehicles range from sedans and 12-passenger vans (\emph{taxis de ruta}) through 16--30-seat minibuses (\emph{calafias}, many of them repurposed U.S.\ school buses) to conventional buses. Route identity is carried by livery color and a windshield sign, not by a number; there is no official public color map. Riders wave down vehicles anywhere on the route and ask to alight at any corner. Route taxis leave their downtown origin when full. U.S.\ readers will recognize the model from jitneys and New York's dollar vans, but here it is the dominant system rather than a niche.
+
+\paragraph{Fares are paid in cash, every time.} The legal fare has been frozen since 2017 at MXN~14 (MXN~16 on long routes), while operators charge MXN~18--22 \citep{field_dossier}. Only the state's Corredor Agua Caliente accepts cards. Because nothing is integrated, a two-vehicle trip costs two full fares; the IMOS ratio of 2~million boardings to 500,000 riders implies about two boardings per one-way trip. For a minimum-wage worker making two transfers a day, fares can exceed 20\% of daily earnings.
+
+\paragraph{Employers run a parallel transit system.} The maquiladora export-manufacturing sector employs about 220,000 people in Tijuana \citep{planning_context}. Large plants contract buses, many of them ex-U.S.\ school buses (45\% of the staff fleet; average age 13 years), to carry shift workers \citep{wri2026}. WRI México estimates these staff buses carry about 14\% of all daily trips in the city. This system is invisible to transit planning. It is not in any route catalog, and, as we show in \cref{sec:res-h1}, it is mislabeled in the census.
+
+\paragraph{The terrain is severe.} Tijuana is built across mesas and deeply incised canyons (\emph{cañones}). IMPLAN reports that 29.5\% of the urban area exceeds 35\% slope; its newest plan measures transit coverage with a 200-meter buffer rather than the conventional 400--500 meters precisely because of slopes and missing sidewalks \citep{pducpt2025}. Calafias are often the only vehicles that can climb into hillside neighborhoods.
+
+\paragraph{The border shapes everything.} About 22,000 pedestrians and 68,000 vehicle passengers cross northbound at San Ysidro every day \citep{planning_context}, and the census sample implies about \NUSWorkers{} metro residents work in the United States. Two large trunk projects, the SITT BRT and the Corredor Agua Caliente, run toward the border and downtown; the industrial east and the fast-growing southeastern housing estates are served mostly by long, slow route-taxi and minibus lines.
+
+\paragraph{Previous reform shows what works.} SITT was designed for about 124,000 daily riders and now carries a few hundred, because its trunk missed the main flows, its feeders never materialized, and incumbent concessionaires were not brought in \citep{field_dossier}. The Corredor Agua Caliente, opened in 2023, now carries 70,000--73,000 riders a day. It succeeded by buying out or relocating the incumbent red-and-black route taxis, partnering with an existing bus company, and freezing new permits on the corridor by legal declaration. Expansion that ignores incumbents fails; expansion that converts them can work.
+
+\section{Data}\label{sec:data}
+
+\Cref{tab:data} lists the sources. All are public; none required a purchase or credentials. The study area comprises the three municipalities of the Tijuana metropolitan zone. Analysis zones are the 2020 urban census tracts (AGEBs) with resident population, \NZones{} tracts with \NPop{} residents. Population is located at the centroids of \NBlocks{} census blocks.
+
+\begin{table}[ht]\centering\small
+\caption{Data sources (all accessed November--December 2026).}\label{tab:data}
+\begin{tabularx}{\linewidth}{@{}lX@{}}
+\toprule
+Source & Use \\
+\midrule
+INEGI Census 2020, AGEB and block tabulation & Population, employed residents, vehicle ownership by tract and block \\
+INEGI Census 2020 long-form microdata, 32 states (4.6 million sampled adult commuters) & Commute mode, time, industry; design-based uncertainty; national test of H1 \\
+INEGI Marco Geoestadístico 2020 & Tract and block polygons \\
+INEGI DENUE, November 2026 release & 76,252 geocoded establishments with employment-size stratum (job locations) \\
+CONAPO Urban Marginalization Index 2020 (DP2) & Tract-level marginalization \\
+OpenStreetMap (Geofabrik extract, December 11, 2026) & Street and footpath network; railway; OSM transit relations \\
+Copernicus GLO-30 DEM & Terrain-aware walking times; slope \\
+Project evidence inventory (\texttt{data/canonical.json}) & 654 statewide route records with source-attributed geometry (Pasajero, Ruta664, Tijuana en Ruta, official plans) \\
+IMPLAN PDUCPT 2025--2040; IMOS; PIMUS 2019 & Official route counts, route-km, 200 m coverage; fleet register \\
+Field dossier (193 facts) and planning dossier (152 facts) & Headways, speeds, fares, ridership, governance (confidence-tagged) \\
+Cost library (69 parameters, 92 references) & Unit costs, Mexican appraisal parameters, capacities \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+\section{Methods}\label{sec:methods}
+
+\subsection{Bounded supply}
+Because most of the network is undocumented (\cref{sec:res-h2}), no single network can be called ``the'' network. We therefore define two supply scenarios. Scenario~L (lower bound) contains only documented general-public route patterns with a source geometry. Scenario~U (upper bound) adds an imputed hail-anywhere service on every named trunk-to-tertiary arterial inside the urbanized area that has no documented route within 150~m. Scenario~U deliberately over-serves the city: its 5-minute walk coverage (\NWalkFiveU{}) exceeds the official 200-meter coverage of any single mode. Results are called \emph{robust} only when they hold under both scenarios. Restricted services (free student buses requiring registration and the women-and-children Transporte Violeta) are mapped but excluded from general accessibility.
+
+\subsection{Network model}
+The street graph has \NStreetNodes{} nodes. Walking time on each edge uses Tobler's hiking function, $v = 6\,e^{-3.5\,|s+0.05|}$~km/h, rescaled so flat-ground speed is 4.8~km/h, with grade $s$ from the 30-meter DEM evaluated separately in each direction. US-side nodes are removed. Each transit pattern becomes a chain of virtual boarding points every 250~m, snapped to the walk graph within 150~m, reflecting hail-anywhere operation; fixed-station modes (cable, rail) board only at stations. Boarding costs half the headway (capped at 30 minutes) plus a 3-minute penalty. Two weights are carried: travel time, and generalized cost, which adds each boarding's fare converted at a value of time of MXN~74 per hour \citep{cost_benchmarks}. Car travel uses OSM free-flow speeds scaled by a factor calibrated so that arterial speeds match TomTom's 2025 Tijuana peak mean of 25.5~km/h, plus 4 minutes of terminal time.
+
+\subsection{Demand model and calibration}
+Home-to-work trips follow a two-segment doubly constrained gravity model,
+\begin{equation}
+T^{s}_{ij} = A^{s}_i O^{s}_i B_j D_j \exp(-\beta_s c^{s}_{ij}), \qquad s\in\{\text{transit},\text{car}\},
+\end{equation}
+with a shared destination constraint $\sum_s\sum_i T^s_{ij}=D_j$. Origins are employed residents net of the census shares working in the United States and riding staff buses; the transit segment is allocated in proportion to households without a car and scaled to the census public-transport share (\NPublicShare{}). Destinations are DENUE job estimates (stratum midpoints; the open top stratum is set to 600 and varied in sensitivity). Each $\beta_s$ is calibrated by Hyman's method so the modeled mean trip time equals the census mean for that mode (transit \NMeanTimePublic{} min; car \NMeanTimeCar{} min). Transit trips are assigned all-or-nothing on generalized cost, with boardings on heavily overlapping lines redistributed by frequency share (the common-lines rule of \citet{chriqui1975}).
+
+\subsection{Pre-registered hypotheses}
+Hypotheses H3--H8 were fixed in a written pre-analysis plan before they were tested; H1 and H2 emerged during data exploration and are labeled as such. Tract-level regressions report OLS with HC3 errors, Moran's~$I$ of residuals, and a maximum-likelihood spatial error model as the reference estimate. Family-wise error is controlled with the Holm--Bonferroni procedure.
+
+\subsection{Candidate generation (strictly algorithmic)}
+No alignment in this study was drawn by hand. Five generators produce candidates:
+\begin{description}[style=unboxed,leftmargin=0pt]
+\item[G1, trunk corridors.] Tracts are clustered into 36 districts by population- and job-weighted $k$-means. For the 120 largest district-pair transit flows, the arterial-preferring shortest street path becomes a candidate. It is scored by the modeled trips whose two ends both lie within 600~m of it and at least 2~km apart along it, per kilometer. A greedy filter keeps at most 10 candidates whose overlap with already-selected corridors, the Corredor Agua Caliente and the SITT is below 50\%. This follows the route-generation logic of \citet{baaj1995}.
+\item[G2, coverage feeders.] Blocks more than 10 minutes' terrain-aware walk from any route under \emph{both} scenarios are robust gaps. DBSCAN (400~m) clusters them, and each cluster of at least 2,000 residents receives a feeder from its farthest populated block, through the cluster, to the nearest frequent documented service.
+\item[G3, aerial cable.] Clusters of high-walk-time blocks in the most marginalized 40\% of tracts, with at least 5,000 residents, are linked by a straight line to the nearest frequent line when the link is 0.8--4.5~km long and either climbs at least 50~m or replaces a walk at least 1.6 times longer than the straight line.
+\item[G4, rail.] The existing Tijuana--Tecate freight railway is extracted from OSM and stations are placed greedily at local maxima of population within 1~km, at least 2.5~km apart.
+\item[G5, fare integration.] Second and later boardings within a trip are free, implemented as a two-layer ``fare already paid'' graph.
+\end{description}
+Each candidate is then evaluated by rebuilding the full network under both supply scenarios and recomputing all zone-to-zone costs. The user benefit, at fixed demand, has two parts. The line-haul part is $\sum_{ij}Q_{ij}\max(G^0_{ij}-G^1_{ij},0)$, where $Q$ is scaled to 1~million daily transit trips. Pairs beyond the 150-minute search cutoff at baseline are assigned the cutoff, a lower bound on their benefit. The first-mile part credits block residents with their tract's per-capita transit trip rate times the walk-time saving to the nearest boarding point, net of the tract centroid's own saving. It captures feeders whose effect a tract-centroid model cannot see, without double counting. The equity-weighted version weights each origin by $w_i=1+m_i/\bar m$, with $m$ the CONAPO marginalization score.
+
+\subsection{Cost model and appraisal}
+Costs are drawn jointly in 10,000 Monte Carlo replicates, using common random numbers across candidates, from the 69-parameter Mexican cost library \citep{cost_benchmarks}: infrastructure per kilometer and per station, vehicle prices and useful lives, fleet size from cycle time and headway, operating cost per vehicle-km, the federal (SHCP) social discount rate (10\%, varied 6--12\%), a 20--40-year horizon, and Flyvbjerg-type optimism-bias uplifts by reference class \citep{flyvbjerg2005}. A G1 corridor's type is chosen by rule from its modeled peak-hour, peak-direction load. Below 1,500 passengers per hour per direction it is a mixed-traffic bus service; up to 5,000 it gets bus lanes and stations, like the Corredor Agua Caliente; above that it is full BRT. Benefits are valued at the IMT value of travel-time savings, mixed between supply scenarios L and U with a uniform random weight, and multiplied by a reference-class forecast-error factor. Fare integration is assessed from the public-budget perspective, because forgone fares are a transfer between riders and operators rather than a use of real resources. Portfolios maximize expected equity-weighted benefit subject to the 80th-percentile cost fitting within budgets of MXN~1, 3 and 6~billion, solved as 0--1 integer programs.
+
+\input{results.tex}
+
+\section{What planning here actually requires}\label{sec:planning}
+\input{planning.tex}
+
+\section{Limitations}\label{sec:limits}
+\input{limitations.tex}
+
+\section{Conclusion}\label{sec:conclusion}
+\input{conclusion.tex}
+
+\paragraph{Reproducibility.} All code, parameters (\texttt{study/analysis/assumptions.json}), the pre-analysis plan and the result files are in the project repository. The pipeline runs end to end with \texttt{python study/run\_all.py}. The accompanying desktop atlas (macOS, Linux, Windows) presents every layer, table and figure.
+
+\bibliographystyle{unsrtnat}
+\bibliography{refs}
+\end{document}

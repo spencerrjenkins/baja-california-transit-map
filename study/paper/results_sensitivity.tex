@@ -1,0 +1,17 @@
+Each uncertain routing parameter was moved to the low and high ends of its documented range, with all others at baseline, and accessibility was recomputed on the lower-bound network (\cref{tab:sens,fig:sens}). Mean transit access within 60 minutes ranges from \NSensAccLo{} to \NSensAccHi{} jobs. It is most sensitive to vehicle speed and headway, the two parameters assigned by service class instead of being observed route by route. The ranking conclusion holds under every variant: the car advantage stays between \NSensRatioLo- and \NSensRatioHi-fold. The bivariate equity gradient keeps its sign and significance throughout (Spearman $\rho$ from \NSensRhoLo{} to \NSensRhoHi), and the most-marginalized quintile's access stays at \NSensQLo--\NSensQHi{} of the least-marginalized quintile's. None of the qualitative findings depends on a single assumed value. The candidate appraisal carries parameter uncertainty separately, through its Monte Carlo draws.
+
+\begin{table}[ht]\centering\small
+\caption{One-at-a-time sensitivity, scenario L. Jobs reachable within 60 minutes (population-weighted mean).}\label{tab:sens}
+\begin{tabular}{@{}lrrrrr@{}}
+\toprule
+Variant & Transit & Fare-weighted & Car $\div$ transit & H3 $\rho$ & Q5 $\div$ Q1 \\
+\midrule
+\tablerows{tables/sensitivity.tex}
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{figure}[ht]\centering
+\includegraphics[width=\linewidth]{fig11_sensitivity.pdf}
+\caption{Change in mean transit job access (60 minutes) when each parameter is set to the first or second value shown. The expected-wait cap does not bind, because no modeled headway exceeds 30 minutes.}\label{fig:sens}
+\end{figure}

@@ -1,0 +1,1333 @@
+<h1 id="cost-parameter-library-for-tijuana-public-transit-expansion-appraisal-2026-prices">Cost-Parameter Library for Tijuana Public-Transit Expansion Appraisal (2026 prices)</h1>
+<p><em>Prepared December 2026. All sources accessed December 2026. Companion machine-readable file: <code>cost_parameters.json</code> (same ids, same values).</em></p>
+<h2 id="1-conventions">1. Conventions</h2>
+<table>
+<thead>
+<tr class="header">
+<th>Item</th>
+<th>Convention used</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Currency year</td>
+<td>2026 MXN. Nominal values are converted with the INEGI INPC (base 2nd half of July 2018 = 100).</td>
+</tr>
+<tr class="even">
+<td>Deflator</td>
+<td>Factor to 2026 = INPC(2026 average) / INPC(year average). INPC 2026 average = <strong>145.621</strong> (mean of Jan–Nov 2026; December not yet published; Nov 2026 = 148.176, annual inflation 3.88%) [1, 2].</td>
+</tr>
+<tr class="odd">
+<td>Taxes</td>
+<td>Capital and vehicle costs are <strong>excluding 16% IVA</strong> where the source allowed separating it. If a source quoted "con IVA", the value was divided by 1.16.</td>
+</tr>
+<tr class="even">
+<td>Exchange rate</td>
+<td><strong>18.0 MXN/USD</strong> central for 2026 (SHCP revised 2026 average estimate; H1-2026 FIX average 17.5; FIX on 30 Nov 2026 19.7268) [3, 4]. 2025 average FIX 19.1996 [5]. Historical conversions: 2013 = 12.77 and 2020 = 21.49 MXN/USD (CEFP table based on Banxico FIX; the 2020 value matches Banxico's 21.4856) [6].</td>
+</tr>
+<tr class="odd">
+<td>Derived values</td>
+<td>Arithmetic is shown inline as "a / b = c x factor = d".</td>
+</tr>
+<tr class="even">
+<td>Ranges</td>
+<td>Low / central / high are judgment-based ranges around documented observations. The basis column says which number is documented and which is an assumption.</td>
+</tr>
+</tbody>
+</table>
+<h3 id="11-inpc-annual-averages-and-conversion-factors-to-2026">1.1 INPC annual averages and conversion factors to 2026</h3>
+<p>These are means of the monthly INPC values (base 2Q-Jul-2018 = 100) [1, 2]. 2026 = Jan–Nov.</p>
+<table>
+<thead>
+<tr class="header">
+<th>Year</th>
+<th>2013</th>
+<th>2014</th>
+<th>2015</th>
+<th>2016</th>
+<th>2017</th>
+<th>2018</th>
+<th>2019</th>
+<th>2020</th>
+<th>2021</th>
+<th>2022</th>
+<th>2023</th>
+<th>2024</th>
+<th>2025</th>
+<th>2026</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>INPC avg</td>
+<td>82.036</td>
+<td>85.333</td>
+<td>87.655</td>
+<td>90.128</td>
+<td>95.573</td>
+<td>100.255</td>
+<td>103.901</td>
+<td>107.430</td>
+<td>113.542</td>
+<td>122.508</td>
+<td>129.280</td>
+<td>135.385</td>
+<td>140.542</td>
+<td>145.621</td>
+</tr>
+<tr class="even">
+<td>Factor to 2026</td>
+<td>1.7751</td>
+<td>1.7065</td>
+<td>1.6613</td>
+<td>1.6157</td>
+<td>1.5237</td>
+<td>1.4525</td>
+<td>1.4015</td>
+<td>1.3555</td>
+<td>1.2825</td>
+<td>1.1887</td>
+<td>1.1264</td>
+<td>1.0756</td>
+<td>1.0361</td>
+<td>1.0000</td>
+</tr>
+</tbody>
+</table>
+<h2 id="2-summary-of-parameters-all-ids-as-in-json">2. Summary of parameters (all ids as in JSON)</h2>
+<p>The USD column uses the same scale as the MXN unit (e.g., USD million per km) at 18.0 MXN/USD.</p>
+<table>
+<thead>
+<tr class="header">
+<th>id</th>
+<th>unit</th>
+<th>low</th>
+<th>central</th>
+<th>high</th>
+<th>USD low / central / high</th>
+<th>distribution</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><code>brt_capex_per_km</code></td>
+<td>MXN million (2026 prices, excl. IVA) per corridor-km</td>
+<td>55</td>
+<td>100</td>
+<td>160</td>
+<td>3.06 / 5.56 / 8.89</td>
+<td>lognormal</td>
+</tr>
+<tr class="even">
+<td><code>brt_busway_capex_per_km</code></td>
+<td>MXN million (2026 prices, excl. IVA) per km</td>
+<td>36</td>
+<td>66</td>
+<td>106</td>
+<td>2 / 3.67 / 5.89</td>
+<td>lognormal</td>
+</tr>
+<tr class="odd">
+<td><code>brt_station_unit_cost</code></td>
+<td>MXN million (2026 prices, excl. IVA) per station</td>
+<td>3.0</td>
+<td>6.0</td>
+<td>25.0</td>
+<td>0.167 / 0.333 / 1.39</td>
+<td>lognormal</td>
+</tr>
+<tr class="even">
+<td><code>terminal_capex</code></td>
+<td>MXN million (2026 prices, excl. IVA) per terminal</td>
+<td>40</td>
+<td>90</td>
+<td>180</td>
+<td>2.22 / 5 / 10</td>
+<td>lognormal</td>
+</tr>
+<tr class="odd">
+<td><code>brt_design_supervision_share</code></td>
+<td>fraction</td>
+<td>0.05</td>
+<td>0.072</td>
+<td>0.1</td>
+<td></td>
+<td>triangular</td>
+</tr>
+<tr class="even">
+<td><code>fare_its_capex_per_vehicle</code></td>
+<td>MXN million (2026 prices, excl. IVA) per vehicle</td>
+<td>0.8</td>
+<td>1.6</td>
+<td>3.4</td>
+<td>0.0444 / 0.0889 / 0.189</td>
+<td>triangular</td>
+</tr>
+<tr class="odd">
+<td><code>bus_lane_paint_per_km</code></td>
+<td>MXN million (2026 prices, excl. IVA) per km</td>
+<td>0.7</td>
+<td>1.5</td>
+<td>5.5</td>
+<td>0.0389 / 0.0833 / 0.306</td>
+<td>lognormal</td>
+</tr>
+<tr class="even">
+<td><code>bus_lane_enforcement_per_year</code></td>
+<td>MXN million per year (2026)</td>
+<td>20</td>
+<td>45</td>
+<td>165</td>
+<td>1.11 / 2.5 / 9.17</td>
+<td>lognormal</td>
+</tr>
+<tr class="odd">
+<td><code>shelter_unit_cost</code></td>
+<td>MXN million per shelter</td>
+<td>0.12</td>
+<td>0.21</td>
+<td>0.3</td>
+<td>0.00667 / 0.0117 / 0.0167</td>
+<td>triangular</td>
+</tr>
+<tr class="even">
+<td><code>cable_capex_per_km</code></td>
+<td>MXN million (2026 prices, excl. IVA) per km</td>
+<td>250</td>
+<td>330</td>
+<td>450</td>
+<td>13.9 / 18.3 / 25</td>
+<td>lognormal</td>
+</tr>
+<tr class="odd">
+<td><code>cable_capex_all_in_per_km</code></td>
+<td>MXN million (2026 prices, excl. IVA) per km</td>
+<td>354</td>
+<td>431</td>
+<td>590</td>
+<td>19.7 / 23.9 / 32.8</td>
+<td>lognormal</td>
+</tr>
+<tr class="even">
+<td><code>cable_capex_per_station</code></td>
+<td>MXN million (2026 prices, excl. IVA) per station</td>
+<td>100</td>
+<td>164</td>
+<td>250</td>
+<td>5.56 / 9.11 / 13.9</td>
+<td>lognormal</td>
+</tr>
+<tr class="odd">
+<td><code>cable_opex_per_km_year</code></td>
+<td>MXN million per km per year (2026)</td>
+<td>8</td>
+<td>15</td>
+<td>30</td>
+<td>0.444 / 0.833 / 1.67</td>
+<td>lognormal</td>
+</tr>
+<tr class="even">
+<td><code>rail_upgrade_capex_per_km</code></td>
+<td>MXN million (2026 prices, excl. IVA) per route-km</td>
+<td>80</td>
+<td>150</td>
+<td>300</td>
+<td>4.44 / 8.33 / 16.7</td>
+<td>lognormal</td>
+</tr>
+<tr class="odd">
+<td><code>lrt_capex_per_km</code></td>
+<td>MXN million (2026 prices, excl. IVA) per km</td>
+<td>250</td>
+<td>400</td>
+<td>600</td>
+<td>13.9 / 22.2 / 33.3</td>
+<td>lognormal</td>
+</tr>
+<tr class="even">
+<td><code>bus12m_price</code></td>
+<td>MXN million per vehicle (2026, excl. IVA)</td>
+<td>3.5</td>
+<td>5.0</td>
+<td>6.5</td>
+<td>0.194 / 0.278 / 0.361</td>
+<td>triangular</td>
+</tr>
+<tr class="odd">
+<td><code>bus18m_price</code></td>
+<td>MXN million per vehicle (2026, excl. IVA)</td>
+<td>8.5</td>
+<td>10.3</td>
+<td>12.5</td>
+<td>0.472 / 0.572 / 0.694</td>
+<td>triangular</td>
+</tr>
+<tr class="even">
+<td><code>minibus_price</code></td>
+<td>MXN million per vehicle (2026, excl. IVA)</td>
+<td>1.8</td>
+<td>2.6</td>
+<td>4.8</td>
+<td>0.1 / 0.144 / 0.267</td>
+<td>triangular</td>
+</tr>
+<tr class="odd">
+<td><code>van_price</code></td>
+<td>MXN million per vehicle (2026, excl. IVA)</td>
+<td>0.55</td>
+<td>0.72</td>
+<td>0.9</td>
+<td>0.0306 / 0.04 / 0.05</td>
+<td>triangular</td>
+</tr>
+<tr class="even">
+<td><code>ebus_price</code></td>
+<td>MXN million per vehicle (2026, excl. IVA)</td>
+<td>7.5</td>
+<td>9.0</td>
+<td>11.0</td>
+<td>0.417 / 0.5 / 0.611</td>
+<td>triangular</td>
+</tr>
+<tr class="odd">
+<td><code>ebus18m_price</code></td>
+<td>MXN million per vehicle (2026, excl. IVA)</td>
+<td>12.0</td>
+<td>13.0</td>
+<td>15.5</td>
+<td>0.667 / 0.722 / 0.861</td>
+<td>triangular</td>
+</tr>
+<tr class="even">
+<td><code>ebus_charger_per_bus</code></td>
+<td>MXN million per vehicle (2026, excl. IVA)</td>
+<td>0.8</td>
+<td>2.1</td>
+<td>3.5</td>
+<td>0.0444 / 0.117 / 0.194</td>
+<td>triangular</td>
+</tr>
+<tr class="odd">
+<td><code>life_bus_diesel_years</code></td>
+<td>years</td>
+<td>10</td>
+<td>12</td>
+<td>15</td>
+<td></td>
+<td>triangular</td>
+</tr>
+<tr class="even">
+<td><code>life_minibus_years</code></td>
+<td>years</td>
+<td>7</td>
+<td>9</td>
+<td>12</td>
+<td></td>
+<td>triangular</td>
+</tr>
+<tr class="odd">
+<td><code>life_van_years</code></td>
+<td>years</td>
+<td>5</td>
+<td>7</td>
+<td>10</td>
+<td></td>
+<td>triangular</td>
+</tr>
+<tr class="even">
+<td><code>life_ebus_years</code></td>
+<td>years</td>
+<td>12</td>
+<td>15</td>
+<td>18</td>
+<td></td>
+<td>triangular</td>
+</tr>
+<tr class="odd">
+<td><code>diesel_price_pump_per_l</code></td>
+<td>MXN per litre (Dec 2026)</td>
+<td>23.5</td>
+<td>25.76</td>
+<td>28.0</td>
+<td>1.31 / 1.43 / 1.56</td>
+<td>triangular</td>
+</tr>
+<tr class="even">
+<td><code>diesel_price_per_l</code></td>
+<td>MXN per litre (2026)</td>
+<td>20.3</td>
+<td>22.2</td>
+<td>24.1</td>
+<td>1.13 / 1.23 / 1.34</td>
+<td>triangular</td>
+</tr>
+<tr class="odd">
+<td><code>fuel_bus12m_l_per_km</code></td>
+<td>litres per km</td>
+<td>0.3</td>
+<td>0.4</td>
+<td>0.55</td>
+<td></td>
+<td>triangular</td>
+</tr>
+<tr class="even">
+<td><code>fuel_bus18m_l_per_km</code></td>
+<td>litres per km</td>
+<td>0.54</td>
+<td>0.7</td>
+<td>0.85</td>
+<td></td>
+<td>triangular</td>
+</tr>
+<tr class="odd">
+<td><code>driver_cost_per_hour</code></td>
+<td>MXN per vehicle-hour (2026)</td>
+<td>91</td>
+<td>140</td>
+<td>212</td>
+<td>5.06 / 7.78 / 11.8</td>
+<td>triangular</td>
+</tr>
+<tr class="even">
+<td><code>maintenance_bus_per_km</code></td>
+<td>MXN per vehicle-km (2026)</td>
+<td>3.5</td>
+<td>4.5</td>
+<td>6.5</td>
+<td>0.194 / 0.25 / 0.361</td>
+<td>triangular</td>
+</tr>
+<tr class="odd">
+<td><code>bus_opex_per_vkm</code></td>
+<td>MXN per vehicle-km (2026)</td>
+<td>18</td>
+<td>26</td>
+<td>38</td>
+<td>1 / 1.44 / 2.11</td>
+<td>lognormal</td>
+</tr>
+<tr class="even">
+<td><code>bus18m_opex_per_vkm</code></td>
+<td>MXN per vehicle-km (2026)</td>
+<td>26</td>
+<td>34</td>
+<td>45</td>
+<td>1.44 / 1.89 / 2.5</td>
+<td>lognormal</td>
+</tr>
+<tr class="odd">
+<td><code>minibus_opex_per_vkm</code></td>
+<td>MXN per vehicle-km (2026)</td>
+<td>13</td>
+<td>20</td>
+<td>30</td>
+<td>0.722 / 1.11 / 1.67</td>
+<td>lognormal</td>
+</tr>
+<tr class="even">
+<td><code>van_opex_per_vkm</code></td>
+<td>MXN per vehicle-km (2026)</td>
+<td>9</td>
+<td>14</td>
+<td>22</td>
+<td>0.5 / 0.778 / 1.22</td>
+<td>lognormal</td>
+</tr>
+<tr class="odd">
+<td><code>ebus_opex_per_vkm</code></td>
+<td>MXN per vehicle-km (2026)</td>
+<td>15</td>
+<td>20</td>
+<td>27</td>
+<td>0.833 / 1.11 / 1.5</td>
+<td>lognormal</td>
+</tr>
+<tr class="even">
+<td><code>bus_opex_per_vhour</code></td>
+<td>MXN per vehicle-hour (2026)</td>
+<td>270</td>
+<td>390</td>
+<td>570</td>
+<td>15 / 21.7 / 31.7</td>
+<td>lognormal</td>
+</tr>
+<tr class="odd">
+<td><code>rail_opex_per_train_km</code></td>
+<td>MXN per train-km (2026)</td>
+<td>150</td>
+<td>280</td>
+<td>450</td>
+<td>8.33 / 15.6 / 25</td>
+<td>lognormal</td>
+</tr>
+<tr class="even">
+<td><code>discount_rate</code></td>
+<td>fraction per year</td>
+<td>0.06</td>
+<td>0.1</td>
+<td>0.12</td>
+<td></td>
+<td>uniform</td>
+</tr>
+<tr class="odd">
+<td><code>horizon_years</code></td>
+<td>years</td>
+<td>20</td>
+<td>30</td>
+<td>40</td>
+<td></td>
+<td>triangular</td>
+</tr>
+<tr class="even">
+<td><code>vtts_mxn_per_hour</code></td>
+<td>MXN per person-hour (2026)</td>
+<td>60</td>
+<td>104</td>
+<td>160</td>
+<td>3.33 / 5.78 / 8.89</td>
+<td>lognormal</td>
+</tr>
+<tr class="odd">
+<td><code>vtts_work_mxn_per_hour</code></td>
+<td>MXN per person-hour (2026)</td>
+<td>99</td>
+<td>123</td>
+<td>160</td>
+<td>5.5 / 6.83 / 8.89</td>
+<td>triangular</td>
+</tr>
+<tr class="even">
+<td><code>vtts_nonwork_mxn_per_hour</code></td>
+<td>MXN per person-hour (2026)</td>
+<td>59</td>
+<td>74</td>
+<td>96</td>
+<td>3.28 / 4.11 / 5.33</td>
+<td>triangular</td>
+</tr>
+<tr class="odd">
+<td><code>optimism_bias_bus</code></td>
+<td>fraction of base estimate</td>
+<td>0.15</td>
+<td>0.32</td>
+<td>0.45</td>
+<td></td>
+<td>triangular</td>
+</tr>
+<tr class="even">
+<td><code>optimism_bias_rail</code></td>
+<td>fraction of base estimate</td>
+<td>0.4</td>
+<td>0.57</td>
+<td>0.68</td>
+<td></td>
+<td>triangular</td>
+</tr>
+<tr class="odd">
+<td><code>optimism_bias_cable</code></td>
+<td>fraction of base estimate</td>
+<td>0.2</td>
+<td>0.4</td>
+<td>0.66</td>
+<td></td>
+<td>triangular</td>
+</tr>
+<tr class="even">
+<td><code>fx_mxn_per_usd</code></td>
+<td>MXN per USD</td>
+<td>17.5</td>
+<td>18.0</td>
+<td>19.7</td>
+<td></td>
+<td>triangular</td>
+</tr>
+<tr class="odd">
+<td><code>capacity_bus_mixed</code></td>
+<td>passengers per hour per direction</td>
+<td>1500</td>
+<td>2500</td>
+<td>4000</td>
+<td></td>
+<td>triangular</td>
+</tr>
+<tr class="even">
+<td><code>capacity_bus_lane</code></td>
+<td>passengers per hour per direction</td>
+<td>3000</td>
+<td>5000</td>
+<td>7000</td>
+<td></td>
+<td>triangular</td>
+</tr>
+<tr class="odd">
+<td><code>capacity_brt</code></td>
+<td>passengers per hour per direction</td>
+<td>9000</td>
+<td>13000</td>
+<td>20000</td>
+<td></td>
+<td>triangular</td>
+</tr>
+<tr class="even">
+<td><code>capacity_cable</code></td>
+<td>passengers per hour per direction</td>
+<td>2000</td>
+<td>3000</td>
+<td>4500</td>
+<td></td>
+<td>triangular</td>
+</tr>
+<tr class="odd">
+<td><code>capacity_lrt</code></td>
+<td>passengers per hour per direction</td>
+<td>3500</td>
+<td>8000</td>
+<td>19000</td>
+<td></td>
+<td>triangular</td>
+</tr>
+<tr class="even">
+<td><code>capacity_rail_tt</code></td>
+<td>passengers per hour per direction</td>
+<td>900</td>
+<td>1600</td>
+<td>3000</td>
+<td></td>
+<td>triangular</td>
+</tr>
+<tr class="odd">
+<td><code>vehcap_bus12m</code></td>
+<td>passengers</td>
+<td>80</td>
+<td>95</td>
+<td>100</td>
+<td></td>
+<td>triangular</td>
+</tr>
+<tr class="even">
+<td><code>vehcap_bus18m</code></td>
+<td>passengers</td>
+<td>140</td>
+<td>160</td>
+<td>160</td>
+<td></td>
+<td>triangular</td>
+</tr>
+<tr class="odd">
+<td><code>vehcap_minibus</code></td>
+<td>passengers</td>
+<td>16</td>
+<td>30</td>
+<td>46</td>
+<td></td>
+<td>triangular</td>
+</tr>
+<tr class="even">
+<td><code>vehcap_van</code></td>
+<td>passengers</td>
+<td>10</td>
+<td>15</td>
+<td>19</td>
+<td></td>
+<td>triangular</td>
+</tr>
+<tr class="odd">
+<td><code>vehcap_cable_cabin</code></td>
+<td>passengers</td>
+<td>8</td>
+<td>10</td>
+<td>10</td>
+<td></td>
+<td>triangular</td>
+</tr>
+<tr class="even">
+<td><code>speed_bus_mixed</code></td>
+<td>km/h</td>
+<td>12</td>
+<td>15</td>
+<td>18</td>
+<td></td>
+<td>triangular</td>
+</tr>
+<tr class="odd">
+<td><code>speed_bus_lane</code></td>
+<td>km/h</td>
+<td>14</td>
+<td>18</td>
+<td>21</td>
+<td></td>
+<td>triangular</td>
+</tr>
+<tr class="even">
+<td><code>speed_brt</code></td>
+<td>km/h</td>
+<td>16</td>
+<td>20</td>
+<td>25</td>
+<td></td>
+<td>triangular</td>
+</tr>
+<tr class="odd">
+<td><code>speed_cable</code></td>
+<td>km/h</td>
+<td>14</td>
+<td>16</td>
+<td>18</td>
+<td></td>
+<td>triangular</td>
+</tr>
+<tr class="even">
+<td><code>speed_lrt</code></td>
+<td>km/h</td>
+<td>25</td>
+<td>30</td>
+<td>35</td>
+<td></td>
+<td>triangular</td>
+</tr>
+<tr class="odd">
+<td><code>speed_rail_tt</code></td>
+<td>km/h</td>
+<td>28</td>
+<td>36</td>
+<td>45</td>
+<td></td>
+<td>triangular</td>
+</tr>
+<tr class="even">
+<td><code>co2_bus12m_g_per_vkm</code></td>
+<td>g CO2 per vehicle-km</td>
+<td>780</td>
+<td>1100</td>
+<td>1310</td>
+<td></td>
+<td>triangular</td>
+</tr>
+<tr class="odd">
+<td><code>co2_bus18m_g_per_vkm</code></td>
+<td>g CO2 per vehicle-km</td>
+<td>1500</td>
+<td>2000</td>
+<td>2200</td>
+<td></td>
+<td>triangular</td>
+</tr>
+<tr class="even">
+<td><code>co2_ebus_g_per_vkm</code></td>
+<td>g CO2e per vehicle-km</td>
+<td>400</td>
+<td>530</td>
+<td>620</td>
+<td></td>
+<td>triangular</td>
+</tr>
+<tr class="odd">
+<td><code>nox_bus_euro6_g_per_vkm</code></td>
+<td>g per vehicle-km</td>
+<td>0.35</td>
+<td>0.38</td>
+<td>0.4</td>
+<td></td>
+<td>uniform</td>
+</tr>
+</tbody>
+</table>
+<p>The JSON file has the full basis text and source URLs for each parameter. The sections below give the evidence.</p>
+<h2 id="3-capital-costs">3. Capital costs</h2>
+<h3 id="31-brt-tijuana-sitt-ruta-troncal-the-local-anchor">3.1 BRT: Tijuana SITT (Ruta Troncal), the local anchor</h3>
+<p>The SCT <em>Memoria Documental CG-123</em>, §7.2 "Presupuesto y calendario de gasto autorizado" (p. 45), gives this authorized budget, in MXN million, excluding IVA except the total [7]:</p>
+<table>
+<thead>
+<tr class="header">
+<th>Component</th>
+<th>MXN M (nominal, ~2015–16)</th>
+<th>Share of infra</th>
+<th>Derived unit cost</th>
+<th>2026 MXN (x1.6157)</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Corredor troncal (S. Bolívar works, 4.56 km paving, lighting, signals, pre-trunks, fiber, station areas)</td>
+<td>315.63</td>
+<td>34.1%</td>
+<td>315.63 / 25 km = 12.6 per km</td>
+<td>20.4 per km</td>
+</tr>
+<tr class="even">
+<td>Pedestrian and vehicle bridges (Ojeda, Puerta México–Centro, Frontera, 8 new and 5 rehabilitated footbridges)</td>
+<td>299.12</td>
+<td>32.3%</td>
+<td>24.6 per km (corridor + bridges)</td>
+<td>39.7 per km</td>
+</tr>
+<tr class="odd">
+<td>Stations (43)</td>
+<td>128.00</td>
+<td>13.8%</td>
+<td>128 / 43 = 2.98 per station</td>
+<td>4.81 per station</td>
+</tr>
+<tr class="even">
+<td>2 terminals + yards/workshops + CCO + fiber</td>
+<td>115.50</td>
+<td>12.5%</td>
+<td>57.75 per terminal</td>
+<td>93.3 per terminal</td>
+</tr>
+<tr class="odd">
+<td>Executive design + supervision</td>
+<td>66.54</td>
+<td>7.2%</td>
+<td>—</td>
+<td>—</td>
+</tr>
+<tr class="even">
+<td><strong>Infrastructure subtotal</strong></td>
+<td><strong>924.79</strong></td>
+<td>100%</td>
+<td>924.79 / 25 km = <strong>36.99 per km</strong></td>
+<td><strong>59.8 per km (USD 3.32 M/km)</strong></td>
+</tr>
+<tr class="odd">
+<td>Rolling stock (30 Scania padrón + 120 Dina feeder buses)</td>
+<td>1,390.25</td>
+<td>—</td>
+<td>9.27 per vehicle (mixed fleet; may include more than vehicles)</td>
+<td>14.98</td>
+</tr>
+<tr class="even">
+<td>Technology and fare collection</td>
+<td>150.00</td>
+<td>—</td>
+<td>1.0 per vehicle</td>
+<td>1.62 per vehicle</td>
+</tr>
+<tr class="odd">
+<td>Total with IVA</td>
+<td>2,859.44</td>
+<td>—</td>
+<td>—</td>
+<td>—</td>
+</tr>
+</tbody>
+</table>
+<p>Notes. The corridor is 25 km with 43 stations. Banobras' press release gives 22.9 km and 45 stations [8]. The Memoria says the cost-benefit analysis (ACB) used a <strong>30-year horizon</strong> and replaced padrón buses every 12 years [7, §6.2]. Zeta (2019) reports MXN 1,200 M actually invested in infrastructure and ridership of 12,500 per day against 117,000 forecast [9]. That demand shortfall is relevant to the optimism-bias parameters.</p>
+<h3 id="32-brt-other-mexican-benchmarks">3.2 BRT: other Mexican benchmarks</h3>
+<table>
+<thead>
+<tr class="header">
+<th>Project</th>
+<th>Source figures</th>
+<th>Derivation (MXN M/km, nominal)</th>
+<th>Price yr</th>
+<th>2026 MXN M/km</th>
+<th>USD M/km</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>SITT Tijuana</td>
+<td>924.79 infra / 25 km</td>
+<td>36.99</td>
+<td>2016</td>
+<td>59.8</td>
+<td>3.32</td>
+</tr>
+<tr class="even">
+<td>BRT Mexicali Línea Exprés 1 (Fonadin fact sheet; buses provided by operators)</td>
+<td>713 total / 22.2 km</td>
+<td>32.12</td>
+<td>2016</td>
+<td>51.9</td>
+<td>2.88</td>
+</tr>
+<tr class="odd">
+<td>Ecovía Monterrey</td>
+<td>1,637.5 total (incl. buses &gt;400) / 30 km; 39 stations, 2 terminals</td>
+<td>(1,637.5 − 400) / 30 = 41.25</td>
+<td>2013</td>
+<td>73.2</td>
+<td>4.07</td>
+</tr>
+<tr class="even">
+<td>BRT La Laguna (Fonadin fp72)</td>
+<td>infrastructure 1,057 excl. IVA / 25.4 km</td>
+<td>41.61</td>
+<td>2014</td>
+<td>71.0</td>
+<td>3.95</td>
+</tr>
+<tr class="odd">
+<td>Metrobús L7 (Reforma)</td>
+<td>civil works ~1,300 / 15 km (total 2,800 incl. 90 buses at 11 M each)</td>
+<td>86.67</td>
+<td>2017</td>
+<td>132.1</td>
+<td>7.34</td>
+</tr>
+<tr class="even">
+<td>Mi Macro Periférico</td>
+<td>Stage 1 6,365 − 1,737 private buses = 4,628 / 41.5 km</td>
+<td>111.52</td>
+<td>2020</td>
+<td>151.2</td>
+<td>8.40</td>
+</tr>
+<tr class="odd">
+<td>Metrobús L5 extension</td>
+<td>2,154 infra / 18.5 km, 34 stations (+560 for 85 buses)</td>
+<td>116.43</td>
+<td>2020</td>
+<td>157.8</td>
+<td>8.77</td>
+</tr>
+</tbody>
+</table>
+<p>Sources for the rows: [10, 11, 12, 13, 14, 15, 16, 17].</p>
+<p>ITDP <em>BRT Planning Guide</em> §2.2, Table 2.2, gives Mexican BRT cost per km in 2013 USD [18]. Converted at 12.77 MXN/USD and x1.7751: Optibús León E1 2.68 → 60.7; Vivebús Chihuahua 3.86 → 87.4; Ecovía 4.27 → 96.9; Metrobús L1–4 6.22 → 140.9; Metrobús L5 6.35 → 144.0; RUTA Puebla L1 6.53 → 147.9; Mexibús L1 7.86 → 178.2; Mexibús L3 8.93 → 202.5; RUTA Puebla L2 12.43 → 281.8 (2026 MXN M/km). The ITDP world averages are USD 11.5 M/km for lower-income countries and USD 10.1 M/km for higher-income countries, both in 2013 USD.</p>
+<p><strong>Synthesis.</strong> The 7 documented infrastructure-only values have a median of 73.2 MXN M/km. All 16 observations have a median of 136.5 and an IQR of 71.6–156.2. ITDP values for the same project run higher than the documented ones (Ecovía 96.9 vs 73.2), probably because the scope differs. <strong><code>brt_capex_per_km</code> = 55 / 100 / 160.</strong> The central value is the midpoint of the two medians. Use the low value for a SITT-style corridor that reuses existing pavement. Use the high value for full-depth reconstruction (Mi Macro, Metrobús L5). The cost split follows the SITT shares above: busway 66.5%, stations 13.8%, terminals 12.5%, design 7.2%.</p>
+<p><strong>Stations.</strong> SITT works out to 4.8 MXN M (2026) per station. Mi Macro Periférico: Fonadin's 773 MXN M for stations / 42 = 18.4 (2020) x1.3555 = <strong>24.9</strong> [15]. <strong><code>brt_station_unit_cost</code> = 3 / 6 / 25.</strong></p>
+<h3 id="33-bus-lane-only-corridors-shelters-enforcement">3.3 Bus-lane-only corridors, shelters, enforcement</h3>
+<ul>
+<li><strong>Tuzobús, Pachuca (2026):</strong> 29 MXN M for 21.21 km of bollards, buoys, "kayaks" and delineators = <strong>1.37 MXN M/km</strong> [19].</li>
+<li><strong>US red-paint lane:</strong> USD 308,000 per mile, repainted every 5 years. White striping is USD 100,000 per mile plus USD 10,000 per mile per year maintenance [20]. The per-km paint figure is 308,000 / 1.609 = 191,400, x18.93 MXN/USD (2017) x1.5237 = 5.5 MXN M/km. The UCLA ITS tactical-transit-lane review gives about USD 100,000 per mile [21].</li>
+<li><strong>Enforcement:</strong> the Mexibús camera-enforcement contract (2025) is 707.485 MXN M over 52 months = 163.3 MXN M/yr, covering 38 stations on 4 lines [22].</li>
+<li><strong>Shelters:</strong> Nuevo León (Sept 2025) allocated 100 MXN M for 500 solar-lit shelters (3 models, largest 6 x 2.7 x 1.2 m), about 0.20 MXN M each, or 0.207 in 2026 MXN [23, 24].</li>
+</ul>
+<h3 id="34-fare-collection--its">3.4 Fare collection / ITS</h3>
+<p>SITT: 150 MXN M for 150 vehicles = 1.0 per vehicle (2016) → 1.6 (2026). Metrobús L7: about 100 MXN M for fare collection plus about 100 MXN M for passenger information and navigation, for 90 buses = 2.22 (2017) → 3.4 [7, 14]. La Laguna: 103 MXN M for control and fare collection (private) [11]. <strong><code>fare_its_capex_per_vehicle</code> = 0.8 / 1.6 / 3.4.</strong></p>
+<h3 id="35-aerial-cable-car-monocable-detachable-gondola">3.5 Aerial cable car (monocable detachable gondola)</h3>
+<table>
+<thead>
+<tr class="header">
+<th>Line</th>
+<th>Cost (MXN M, nominal)</th>
+<th>km</th>
+<th>Stations</th>
+<th>Price yr</th>
+<th>MXN M/km nominal</th>
+<th>2026 MXN M/km</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Mexicable L1 (Ecatepec)</td>
+<td>1,700 (est. 1,228)</td>
+<td>4.9</td>
+<td>7</td>
+<td>2016</td>
+<td>346.9</td>
+<td>560.6</td>
+</tr>
+<tr class="even">
+<td>Cablebús L1 (GAM)</td>
+<td>2,925</td>
+<td>9.2</td>
+<td>6</td>
+<td>2020</td>
+<td>317.9</td>
+<td>431.0</td>
+</tr>
+<tr class="odd">
+<td>Cablebús L2 (Iztapalapa)</td>
+<td>3,183</td>
+<td>10.6</td>
+<td>7</td>
+<td>2020</td>
+<td>300.3</td>
+<td>407.0</td>
+</tr>
+<tr class="even">
+<td>Mexicable L2</td>
+<td>2,500</td>
+<td>8.4</td>
+<td>7</td>
+<td>2022</td>
+<td>297.6</td>
+<td>353.8</td>
+</tr>
+<tr class="odd">
+<td>Cablebús L3 (Chapultepec)</td>
+<td>2,816 (contract; est. 2,264)</td>
+<td>5.42</td>
+<td>6</td>
+<td>2023</td>
+<td>519.6</td>
+<td>585.2</td>
+</tr>
+<tr class="even">
+<td>Cablebús L4 (Tlalpan)</td>
+<td>4,700</td>
+<td>11.4</td>
+<td>9</td>
+<td>2026</td>
+<td>412.3</td>
+<td>412.3</td>
+</tr>
+<tr class="odd">
+<td>Cablebús L5</td>
+<td>7,800</td>
+<td>~16</td>
+<td>12</td>
+<td>2026</td>
+<td>487.5</td>
+<td>487.5</td>
+</tr>
+<tr class="even">
+<td>Cablebús L6</td>
+<td>~4,800</td>
+<td>12.4</td>
+<td>7</td>
+<td>2026</td>
+<td>387.1</td>
+<td>387.1</td>
+</tr>
+<tr class="odd">
+<td>Puebla STC (4 lines)</td>
+<td>6,965.6</td>
+<td>13.61</td>
+<td>9</td>
+<td>2026</td>
+<td>511.8</td>
+<td>511.8</td>
+</tr>
+</tbody>
+</table>
+<p>Sources: [25, 26, 27, 28, 29, 30, 31, 32]. Some figures may include IVA: Puebla has another figure of "6,752 incl. IVA", and the CDMX sources don't say. Treat the cable values as possibly IVA-inclusive, which is conservative.</p>
+<ul>
+<li><strong>Median all-in:</strong> 431 MXN M/km (2026) = USD 23.9 M/km → <code>cable_capex_all_in_per_km</code> 354 / 431 / 590.</li>
+<li><strong>Split into line and stations:</strong> least-squares fit without intercept of 2026 total cost on (km, stations) across the 9 lines gives <strong>330.9 MXN M per km + 164.0 MXN M per station</strong> → <code>cable_capex_per_km</code> 250 / 330 / 450 and <code>cable_capex_per_station</code> 100 / 164 / 250. Check against Cablebús L2: 10.6 x 330.9 + 7 x 164.0 = 4,656 vs 4,315 actual.</li>
+<li><strong>Puebla breakdown (Nov 2026):</strong> about 5,000 MXN M electromechanical and about 1,750–1,760 MXN M civil works for 9 stations and 94 towers [32].</li>
+<li><strong>World Bank (2021), capex in 2020 USD [33]:</strong> Mexicable 97.4 / 4.8 km = 20.3 USD M/km; La Paz 831 / 30.5 = 27.2; TransMiCable 73.7 / 3.3 = 22.3; Santo Domingo L1 69.2 / 5.16 = 13.4; Cali 35 / 2.79 = 12.5. Converted (x21.49 x1.3555) that is 365–794 MXN M/km (2026).</li>
+<li><strong>O&amp;M:</strong> Cablebús L1+L2 maintenance and repair was estimated at 263.691 MXN M/yr in 2021 [34]. That is 13.3 per km per year, or 17.1 in 2026 MXN. The 2024 annual major inspection cost 100 MXN M for both lines [35]. Puebla's planned operating cost is 105 MXN M/yr / 13.61 km = 7.7 [31]. World Bank figures: TransMiCable USD 29.5 M over 5.5 years for 3.3 km = 1.63 USD M per km per year; Santo Domingo L1 USD 4.65 M per year / 5.16 km = 0.90; La Paz Red, Yellow and Green lines USD 13.7 M per year for about 10 km (2014) [33]. → <code>cable_opex_per_km_year</code> 8 / 15 / 30 MXN M.</li>
+</ul>
+<h3 id="36-rail-on-the-existing-tijuanatecate-freight-line-and-light-rail">3.6 Rail on the existing Tijuana–Tecate freight line, and light rail</h3>
+<ul>
+<li><strong>Tijuana–Tecate interurban (BCE Expressway / Citcomex concession, 2021):</strong> stage 1 is 27.41 km with 7 stations and 2 terminals (Garita San Ysidro to Ejido Maclovio Rojas). Investment 3,478 MXN M, 100% private, 45-minute trip, 30,000–40,000 passengers per day [36]. 3,478 / 27.41 = 126.9 MXN M/km (2021) x1.2825 = <strong>162.7</strong> (USD 9.0 M/km). SCT tender LPN-CITF-001-2020: 2,836 MXN M for about 27 km = 105.0 (2020) → 142.4 [37]. The concession was later contested and cancelled. In 2025 the freight concessionaire (Baja California Railroad) said the line "is not in condition" for passengers and that a separate passenger track would be needed [38]. That is the reason for the high-end value.</li>
+<li><strong>US commuter rail on freight corridors:</strong> SunRail phase 1 cost USD 357.2 M for 31.5 miles = USD 7.05 M/km, excluding USD 641 M paid to CSX for the corridor [39]. Austin MetroRail estimate: USD 3.5 M per mile = USD 2.2 M/km (2007) [40]. Transit Costs Project (2025): USD 45 M per mile for a lightly used freight line and USD 92–95 M per mile for a heavily used one [41].</li>
+<li>→ <strong><code>rail_upgrade_capex_per_km</code> = 80 / 150 / 300 MXN M</strong> (USD 4.4 / 8.3 / 16.7 M).</li>
+<li><strong>New light rail:</strong> Campeche (2025), 15.2 km at grade: 4,200 / 15.2 = 276.3 → 286 [42]. Guadalajara L4 (Dec 2025), 21 km, 8 stations: FONADIN total 11,281 (FONADIN 2,000, Jalisco 2,100, private 7,181; initial budget 9,725) / 21 = 537.2 (2024) → 578 [43, 44]. → <code>lrt_capex_per_km</code> 250 / 400 / 600.</li>
+</ul>
+<h2 id="4-vehicles">4. Vehicles</h2>
+<p>All prices are excluding IVA, in 2026 MXN M.</p>
+<table>
+<thead>
+<tr class="header">
+<th>Vehicle</th>
+<th>Evidence</th>
+<th>2026 MXN M</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>12 m diesel Euro VI (low-entry)</td>
+<td>RTP 2020, Volvo, 34 units of 12–12.5 m and 44 of 10–11 m: 4.386 per unit (Magazzine) or 4.75 + IVA (automotores-rev) [45]; RTP 2019 low-entry 4.239, regular-entry 2.985 [46]</td>
+<td>5.95–6.44 (2020); 5.94 / 4.18 (2019)</td>
+</tr>
+<tr class="even">
+<td>12 m (front-engine)</td>
+<td>Mercedes-Benz OF 1321/48 2025, 3.1 incl. IVA [47]</td>
+<td>2.67</td>
+</tr>
+<tr class="odd">
+<td>18 m articulated diesel</td>
+<td>RTP 2019 for Metrobús, Volvo: 7.363 per unit, subtotal 132.534 for 18 [48]</td>
+<td>10.3</td>
+</tr>
+<tr class="even">
+<td>Midibus 8–10 m</td>
+<td>Mercedes MBO 1421/60 2024, 2.188 (listing) [49]; Yutong 9.9 m Euro VI, RTP 2022: 693.866 / 170 = 4.08 [50]</td>
+<td>2.0–2.4; 4.2–4.85</td>
+</tr>
+<tr class="odd">
+<td>Van (Hiace)</td>
+<td>2026 list: 0.732 (Ventanas), 0.831 (12 pax), both incl. IVA [51]</td>
+<td>0.63–0.72</td>
+</tr>
+<tr class="even">
+<td>12 m e-bus or trolleybus</td>
+<td>Yutong trolleybus CDMX 7.2 (2019), 7.5 (2020) [52]</td>
+<td>10.1–10.2</td>
+</tr>
+<tr class="odd">
+<td>18 m e-bus</td>
+<td>Metrobús L3 13.0 (2022) [53]; León Optibús Yutong 18.21 m, 13.0 + IVA (Dec 2026) [54, 55]</td>
+<td>15.5; 13.0</td>
+</tr>
+<tr class="even">
+<td>E-bus charger per bus</td>
+<td>ICCT/ZEBRA 0.6 / 1.6 / 2.7 (2021) [56]</td>
+<td>0.77 / 2.05 / 3.46</td>
+</tr>
+</tbody>
+</table>
+<p>Useful life: Metrobús replaces diesel buses after 10 years; ICCT assumes 15 years for e-buses with a battery replacement in year 8 (1.9 MXN M, 2021) [56]; SITT's ACB replaced padrón buses every 12 years [7]. No Mexican source was found for midibus or van life, so those values are assumptions.</p>
+<h2 id="5-operating-costs">5. Operating costs</h2>
+<h3 id="51-inputs">5.1 Inputs</h3>
+<ul>
+<li><strong>Diesel (CNE-reported, 9 Dec 2026):</strong> Tijuana average 25.76 MXN/L; Baja California 25.86; national 26.97 [57, 58]. Excluding IVA: 25.76 / 1.16 = <strong>22.21</strong>.</li>
+<li><strong>Fuel consumption:</strong> Metrobús L4 12 m Euro V 0.59 L/km and L3 18 m 0.77 L/km (operator-reported) [56]. The CFF/C40 CDMX baseline is 0.32 L/km for 12 m and 0.54 L/km for articulated [59]. Mexican telemetry for B2 buses (19 t) averages 0.227 L/km (777 gCO2/km); a CDMX field study measured 0.41 L/km [60]. REPIC gives 0.40 L/km for 12 m [61].</li>
+<li><strong>Wages:</strong> the 2026 minimum wage in the northern border free zone (ZLFN), which includes Tijuana, is 440.87 MXN/day = 13,409.80 per month [62]. Jooble's Tijuana transit-operator salary is 181,164–221,004 MXN/yr [63]. Employer on-costs (IMSS, INFONAVIT, SAR, state payroll tax, aguinaldo, prima vacacional) add about 31–34% to gross pay [64].
+<ul>
+<li>Driver cost per vehicle-hour = gross wage x on-cost factor / productive hours per month: 14,000 x 1.30 / 200 = <strong>91</strong>; 18,000 x 1.40 / 180 = <strong>140</strong>; 24,000 x 1.50 / 170 = <strong>212</strong> MXN/h.</li>
+</ul></li>
+<li><strong>Maintenance:</strong> Metrobús preventive-maintenance contract rates (2021) are 3.4 MXN/km for 12 m diesel and 3.6 for 18 m diesel; electric 2.4–3.0. Inflated x1.2825 these are 4.4 / 4.6 and 3.1 / 3.8 [56].</li>
+</ul>
+<h3 id="52-bottom-up-cost-per-vehicle-km-2026-mxn-excluding-capital-recovery">5.2 Bottom-up cost per vehicle-km (2026 MXN, excluding capital recovery)</h3>
+<table>
+<thead>
+<tr class="header">
+<th>Item</th>
+<th>12 m diesel</th>
+<th>18 m diesel BRT</th>
+<th>Midibus</th>
+<th>12 m e-bus</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Energy</td>
+<td>0.40 x 22.21 = 8.9</td>
+<td>0.77 x 22.21 = 17.1</td>
+<td>0.25 x 22.21 = 5.6 (assumed L/km)</td>
+<td>3.34 x 1.2825 = 4.3</td>
+</tr>
+<tr class="even">
+<td>Driver</td>
+<td>140 / 15 km/h = 9.3</td>
+<td>140 / 18 = 7.8</td>
+<td>9.3</td>
+<td>9.3</td>
+</tr>
+<tr class="odd">
+<td>Maintenance</td>
+<td>4.5</td>
+<td>4.6</td>
+<td>3.0 (assumed)</td>
+<td>3.8</td>
+</tr>
+<tr class="even">
+<td>Subtotal</td>
+<td>22.7</td>
+<td>29.5</td>
+<td>17.9</td>
+<td>17.4</td>
+</tr>
+<tr class="odd">
+<td>Insurance, admin, overhead (+15%, assumption)</td>
+<td><strong>26.1</strong></td>
+<td><strong>33.9</strong></td>
+<td><strong>20.6</strong></td>
+<td><strong>20.0</strong></td>
+</tr>
+</tbody>
+</table>
+<p><strong>Cross-check, Mérida Va y Ven:</strong> the transport agency (ATY) paid operators 31 MXN per km, guaranteeing 270 km per unit per day (8,370 MXN per unit per day; 832 units). The rate had been frozen for about 4 years as of May 2026, when a reform replaced it with fixed + variable + capital components [65, 66]. 31 x 1.1887 (2022) = 36.8 MXN/km including capital recovery. Capital recovery is about 8.0 MXN/km: a 4.5 MXN M bus (2024) [67] is 4.84 in 2026 MXN; x 0.1627 (10-yr annuity at 10%) / (270 x 365 km) = 8.0. That leaves <strong>about 28.8 MXN/km excluding capital</strong>, consistent with the 26.1 bottom-up. Older Metrobús concessions paid 20.00–34.20 MXN/km (dates not shown on the transparency page) [68].</p>
+<p><strong>Rail O&amp;M.</strong> No public Mexican per-train-km figure was found. US commuter rail (2023): USD 8,265.8 M / 342.2 M vehicle revenue miles = USD 24.16 per car-mile = USD 15.0 per car-km, or about USD 30 per 2-car train-km [69]. Assume 60% of that is labor and Mexican labor costs about 20% of US labor: 30 x (0.6 x 0.2 + 0.4) = USD 15.6 = <strong>281 MXN per train-km</strong>. This is a transfer value and carries a wide range: 150 / 280 / 450.</p>
+<h2 id="6-economic-appraisal-parameters">6. Economic appraisal parameters</h2>
+<ul>
+<li><strong>Social discount rate: 10% real (confirmed).</strong> The SHCP Unidad de Inversiones set it in oficio circular 400.1.410.14.009 (13 Jan 2014, effective 16 Jan 2014), under numeral 31 of the <em>Lineamientos para la elaboración y presentación de los análisis costo y beneficio</em> (DOF 30 Dec 2013). The rate had been 12% before 2014 [70, 71]. The ASF reports a 2016 review that kept 10% [72]. A 2022 re-estimation confirmed 10% as the official rate, with Monte Carlo results of 10–11.7% [73].</li>
+<li><strong>Horizon:</strong> the SITT ACB used 30 years [7]. Puebla's Cablebús ACB used 32 years, with an IRR of 12.27% and an NPV of 1,541.49 MXN M [31]. → 20 / 30 / 40.</li>
+<li><strong>Value of travel time (IMT method, used by CEPEP/SHCP-format ACBs):</strong> hourly wage SHP = (FIP x SMGP x 7) / HTP, and non-work = 0.3 x (2 x SHP).
+<ul>
+<li>IMT <em>Notas</em> 207 (Jan–Feb 2024) [74], 2024 MXN/h: national work 92.11, non-work 55.27. <strong>Norte region (includes Baja California)</strong> work 114.20, non-work 68.52. Higher-income tiers (Norte): &gt;3 minimum wages 271.38 / 162.83; &gt;5 minimum wages 386.85 / 232.11. IMT suggests a +30% uplift for non-wage income.</li>
+<li>In 2026 MXN (x1.0756): Norte work 122.8, non-work 73.7. Weighted with the 61.8% work share used in a 2024 Chihuahua SHCP-format ACB [75]: 0.618 x 122.8 + 0.382 x 73.7 = <strong>104.1 MXN/h</strong> (USD 5.78).</li>
+<li>CEPEP's 2020 national VST was 70.07 MXN/h (= 95.0 in 2026 MXN). CEPEP recommends it only for profile-level studies and asks for a project-specific VST at feasibility level [76].</li>
+</ul></li>
+<li><strong>Optimism bias / reference class.</strong> Flyvbjerg, Glenting and Rønnest for UK DfT (2004) give capital-cost uplifts at P50 / P80 / P90 [77, 78]:
+<ul>
+<li>Roads class (includes bus-lane schemes and guided buses on wheels): 15% / 32% / 45%.</li>
+<li>Rail class (metro, light rail, guided bus on tracks, conventional rail): 40% / 57% / 68%.</li>
+<li>Fixed links: 23% / 55% at P50 / P80.</li>
+<li>Mean rail overrun is 44.7% (n = 58, s.d. 38.4) [79].</li>
+<li>UK Green Book upper bounds are 44% for standard and 66% for non-standard civil engineering [80].</li>
+<li>Mexican outturns: Ecovía +15.4%; Guadalajara L4 +16.0% (9,725 → 11,281); Cablebús L3 +24.4%; Mexicable L1 +38.4%; Metrobús L7 +86.7% (1,500 → 2,800, scope change); SITT 1,600 → 2,859 (+79%, scope change).</li>
+<li>SITT demand came in at 12,500 per day against 117,000 forecast [9]. Use a demand haircut alongside the cost uplift.</li>
+</ul></li>
+</ul>
+<h2 id="7-capacities-vehicle-sizes-and-speeds">7. Capacities, vehicle sizes and speeds</h2>
+<table>
+<thead>
+<tr class="header">
+<th>Mode</th>
+<th>Practical capacity (pphpd)</th>
+<th>Evidence</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Bus in mixed traffic</td>
+<td>1,500 / 2,500 / 4,000</td>
+<td>Derived: 30–50 buses/h x 50–80 pax. IRC:124 says one-lane station areas handle about 70 buses/h (~5,000 pphpd) [81]</td>
+</tr>
+<tr class="even">
+<td>Bus lane</td>
+<td>3,000 / 5,000 / 7,000</td>
+<td>IRC:124: 50–60 buses/h per sub-stop [81]. World Bank: 90 articulated/h x 100 = 9,000 [82]</td>
+</tr>
+<tr class="odd">
+<td>BRT, no passing lanes</td>
+<td>9,000 / 13,000 / 20,000</td>
+<td>ITDP: single lane ~13,000; 38,000 with passing lanes [83, 84]. Istanbul ~20,000 [85]. TransMilenio 41,000–45,000 [86]</td>
+</tr>
+<tr class="even">
+<td>Cable (MDG)</td>
+<td>2,000 / 3,000 / 4,500</td>
+<td>World Bank table [33]. Puebla 1,000–2,500 planned [31]</td>
+</tr>
+<tr class="odd">
+<td>LRT</td>
+<td>3,500 / 8,000 / 19,000</td>
+<td>Reported range [87]. Central is an assumption</td>
+</tr>
+<tr class="even">
+<td>Tijuana–Tecate rail</td>
+<td>900 / 1,600 / 3,000</td>
+<td>Derived from 300–400 pax trains every 15–30 min on single track</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Vehicle capacities:</strong> 12 m bus 95–100 (Metrobús L4; Volvo B8R, 35 seated) [56, 88]. 18 m bus 160 [56]. Tijuana calafia 16–30, some routes running units of 14–46. Route vans or microbuses 10–19 [89]. Cable cabin 10 [29]. Campeche rubber-tired vehicle 300 [42].</p>
+<p><strong>Commercial speeds (km/h):</strong></p>
+<ul>
+<li>Mixed traffic: Insurgentes before Metrobús ran at 14.5 [90].</li>
+<li>BRT: Metrobús system average 16.3 [91]; Metrobús L1 end-to-end 21–23 [90].</li>
+<li>Cable car: Cablebús L1 9.2 km / 33 min = 16.7; L2 15.9; L3 15.5; Mexicable 15.2.</li>
+<li>LRT: Guadalajara L4 21 km / 38 min = 33.2; Campeche 30.</li>
+<li>Tijuana–Tecate (planned): 27.41 km / 45 min = 36.5.</li>
+</ul>
+<h2 id="8-emission-factors-optional">8. Emission factors (optional)</h2>
+<table>
+<thead>
+<tr class="header">
+<th>Vehicle</th>
+<th>CO2 (g/vkm)</th>
+<th>NOx / PM2.5 (g/vkm)</th>
+<th>Source</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>12 m diesel</td>
+<td>780 / 1,100 / 1,310</td>
+<td>Euro V 5.86 / 0.08; Euro VI 0.35 / 0.02</td>
+<td>[61, 60, 56]</td>
+</tr>
+<tr class="even">
+<td>18 m diesel</td>
+<td>1,500 / 2,000 / 2,200</td>
+<td>Euro V 7.19 / 0.10; Euro VI 0.40 / 0.03</td>
+<td>[61, 56]</td>
+</tr>
+<tr class="odd">
+<td>12 m e-bus (grid)</td>
+<td>0.444 t/MWh x 1.2 kWh/km = 533</td>
+<td>0 tailpipe</td>
+<td>[92, 56]</td>
+</tr>
+</tbody>
+</table>
+<h2 id="9-caveats">9. Caveats</h2>
+<ol type="1">
+<li><strong>Fonadin pages.</strong> fonadin.gob.mx and the Metrobús transparency site did not respond during research. Their figures (Mexicali, La Laguna, Metrobús per-km payments) come from the indexed text of those pages, not from a direct read of the full sheets.</li>
+<li><strong>IVA treatment.</strong> Press figures for cable lines and light rail do not always say whether IVA is included. If they include it, the per-km values are up to 16% too high, so the error is conservative.</li>
+<li><strong>Assumptions.</strong> These values come from no source: the 15% overhead markup, midibus fuel and maintenance, van operating costs, vehicle life for midibuses and vans, the LRT central capacity, and the rail O&amp;M transfer. Each one is flagged in the JSON basis text.</li>
+<li><strong>FX for 2026.</strong> No official full-year 2026 average was available at access. The 18.0 MXN/USD value is SHCP's revised estimate, and the peso weakened to about 19.7 in late November 2026.</li>
+<li><strong>Tijuana–Tecate rail.</strong> The 2021 concession cost (162.7 MXN M/km in 2026 terms) assumed shared use of the freight track. The freight operator's 2025 statement that a separate passenger track would be needed points toward the high end.</li>
+</ol>
+<h2 id="10-bibliography-all-accessed-december-2026">10. Bibliography (all accessed December 2026)</h2>
+<ol type="1">
+<li>INEGI. Boletín INPC, November 2026 (published 9 December 2026). <a href="https://www.inegi.org.mx/contenidos/saladeprensa/boletines/2026/inpc/inpc_2q2026_12.pdf">https://www.inegi.org.mx/contenidos/saladeprensa/boletines/2026/inpc/inpc_2q2026_12.pdf</a></li>
+<li>Calcu.mx. "INPC histórico de México" (monthly series, base 2Q-Jul-2018). Accessed December 2026. <a href="https://calcu.mx/inpc/historico">https://calcu.mx/inpc/historico</a></li>
+<li>CEFP. CEFP/029/2026 (June 2026): FIX H1-2026 average and SHCP 2026 estimate. <a href="https://www.cefp.gob.mx/publicaciones/documento/2026/cefp0292026.pdf">https://www.cefp.gob.mx/publicaciones/documento/2026/cefp0292026.pdf</a></li>
+<li>El Comercio (MX). "Precio del dólar en México hoy, lunes 30 de noviembre de 2026… FIX." 30 November 2026. <a href="https://elcomercio.pe/mag/respuestas/mx/precio-del-dolar-en-mexico-hoy-lunes-30-de-noviembre-de-2026-tipo-de-cambio-usd-a-mxn-cuanto-vale-y-cotizacion-de-banxico-fix-nnda-nnrt-noticia/">https://elcomercio.pe/mag/respuestas/mx/precio-del-dolar-en-mexico-hoy-lunes-30-de-noviembre-de-2026-tipo-de-cambio-usd-a-mxn-cuanto-vale-y-cotizacion-de-banxico-fix-nnda-nnrt-noticia/</a></li>
+<li>CEFP. Reporte Económico 2.6.1, 2 January 2026 (FIX annual averages 2023–2025). <a href="https://www.cefp.gob.mx/ixDOCs/2017/261-260102.pdf">https://www.cefp.gob.mx/ixDOCs/2017/261-260102.pdf</a></li>
+<li>CEFP. "Tipo de Cambio FIX, 2010–2020" (261-200320). 2020. <a href="https://www.cefp.gob.mx/ixDOCs/2017/261-200320.pdf">https://www.cefp.gob.mx/ixDOCs/2017/261-200320.pdf</a></li>
+<li>SCT. "Memoria Documental CG-123: Establecer, junto con el gobierno estatal, un sistema de transporte articulado BRT en la ciudad de Tijuana", periodo 2012–2017. §6.2 (pp. 33–38), §7.2 budget table (p. 45), §7.3 contracts (p. 46). <a href="https://micrs.sct.gob.mx/images/DireccionesGrales/UE/Transparencia/rendicion-de-cuentas/MD/55_MD.pdf">https://micrs.sct.gob.mx/images/DireccionesGrales/UE/Transparencia/rendicion-de-cuentas/MD/55_MD.pdf</a></li>
+<li>Banobras. "Obras del SITT de Tijuana llevan 94% de avance, constata en visita el Director General de Banobras." Press release, 2016. <a href="https://www.gob.mx/banobras/prensa/obras-del-sitt-de-tijuana-llevan-94-de-avance-constata-en-visita-el-director-de-banobras?idiom=es">https://www.gob.mx/banobras/prensa/obras-del-sitt-de-tijuana-llevan-94-de-avance-constata-en-visita-el-director-de-banobras?idiom=es</a></li>
+<li>Semanario ZETA. "SITT: inconcluso, ineficaz y caro." April 2019. <a href="https://zetatijuana.com/2019/04/sitt-inconcluso-ineficaz-y-caro/">https://zetatijuana.com/2019/04/sitt-inconcluso-ineficaz-y-caro/</a></li>
+<li>FONADIN. "BRT Mexicali Línea Exprés 1" project sheet (713 MXN M; Fonadin 233 MXN M; 22.2 km; 52 stops). c. 2016. Site unreachable at access; figures from indexed text. <a href="https://www.fonadin.gob.mx/wp-content/uploads/2016/08/BRT-Mexicali-L%C3%ADnea-Expr%C3%A9s-1.pdf">https://www.fonadin.gob.mx/wp-content/uploads/2016/08/BRT-Mexicali-L%C3%ADnea-Expr%C3%A9s-1.pdf</a></li>
+<li>FONADIN. "BRT Corredor Troncal de La Laguna" (fp72) project sheet. Figures as authorized in 2014. Site unreachable at access; figures from indexed text. <a href="https://www.fonadin.gob.mx/fni2/fp72/">https://www.fonadin.gob.mx/fni2/fp72/</a></li>
+<li>Expansión. "Monterrey también construirá Metrobús." 31 March 2011. <a href="https://expansion.mx/obras/2011/03/31/monterrey-metrobus-transporte-publico">https://expansion.mx/obras/2011/03/31/monterrey-metrobus-transporte-publico</a></li>
+<li>Indicador Automotriz. "Entra en operaciones Ecovía." 2014. <a href="https://www.indicadorautomotriz.com.mx/autobuses/entra-en-operaciones-ecovia/">https://www.indicadorautomotriz.com.mx/autobuses/entra-en-operaciones-ecovia/</a></li>
+<li>Excélsior. "Línea 7 del Metrobús costó 2 mil 800 millones de pesos." 15 February 2018. <a href="https://www.excelsior.com.mx/comunidad/2018/02/15/1220552">https://www.excelsior.com.mx/comunidad/2018/02/15/1220552</a></li>
+<li>El Financiero. "Alfaro encabeza inicio de obras de Mi Macro Periférico…" 2019 (financing table: 9,401 MXN M; Fonadin 773 MXN M for stations). <a href="https://www.elfinanciero.com.mx/nacional/alfaro-encabeza-inicio-de-obras-de-mi-macro-periferico-el-proyecto-de-transporte-publico-mas-grande-del-pais/">https://www.elfinanciero.com.mx/nacional/alfaro-encabeza-inicio-de-obras-de-mi-macro-periferico-el-proyecto-de-transporte-publico-mas-grande-del-pais/</a></li>
+<li>SEMOVI CDMX. "Inicia lunes 3 de mayo operación en ampliación de L5 del Metrobús." April 2021. <a href="https://semovi.cdmx.gob.mx/comunicacion/nota/conjunto-inicia-lunes-3-de-mayo-operacion-en-ampliacion-de-l5-del-metrobus">https://semovi.cdmx.gob.mx/comunicacion/nota/conjunto-inicia-lunes-3-de-mayo-operacion-en-ampliacion-de-l5-del-metrobus</a></li>
+<li>Expansión Obras. "La ampliación de la Línea 5 del Metrobús quedará lista en noviembre." 4 September 2018. <a href="https://obras.expansion.mx/construccion/2018/09/04/la-ampliacion-de-la-linea-5-del-metrobus-quedara-lista-en-noviembre">https://obras.expansion.mx/construccion/2018/09/04/la-ampliacion-de-la-linea-5-del-metrobus-quedara-lista-en-noviembre</a></li>
+<li>ITDP. <em>BRT Planning Guide</em>, §2.2 "Costs", Tables 2.1–2.2 (2013 USD/km). <a href="https://brtguide.itdp.org/branch/master/guide/why-brt/costs">https://brtguide.itdp.org/branch/master/guide/why-brt/costs</a></li>
+<li>Quadratín Hidalgo. "Delimitar carril del Tuzobús costó 29 mdp en Pachuca." 2026. <a href="https://hidalgo.quadratin.com.mx/municipios/delimitar-carril-del-tuzobus-costo-29-mdp-en-pachuca/">https://hidalgo.quadratin.com.mx/municipios/delimitar-carril-del-tuzobus-costo-29-mdp-en-pachuca/</a></li>
+<li>"Strategies and Barriers in Effective Bus Lane Implementation and Management: Best Practices for Use in the Greater Washington, D.C. Region" (ResearchGate, 2018; cites the 2017 TPB study). <a href="https://www.researchgate.net/publication/327317583_Strategies_and_Barriers_in_Effective_Bus_Lane_Implementation_and_Management_Best_Practices_for_Use_in_the_Greater_Washington_DC_Region">https://www.researchgate.net/publication/327317583_Strategies_and_Barriers_in_Effective_Bus_Lane_Implementation_and_Management_Best_Practices_for_Use_in_the_Greater_Washington_DC_Region</a></li>
+<li>UCLA ITS. "Best Practices in Implementing Tactical Transit Lanes." 2019. <a href="https://www.its.ucla.edu/wp-content/uploads/sites/6/2019/02/Best-Practices-in-Implementing-Tactical-Transit-Lanes-1.pdf">https://www.its.ucla.edu/wp-content/uploads/sites/6/2019/02/Best-Practices-in-Implementing-Tactical-Transit-Lanes-1.pdf</a></li>
+<li>El Universal. "Habrá fotomultas para evitar invasión de carril de Mexibús." 2025. <a href="https://www.eluniversal.com.mx/metropoli/habra-fotomultas-para-evitar-invasion-de-carril-de-mexibus/">https://www.eluniversal.com.mx/metropoli/habra-fotomultas-para-evitar-invasion-de-carril-de-mexibus/</a></li>
+<li>T&amp;T. "Nuevo León incorpora 25 autobuses y anuncia 500 parabuses." September 2025. <a href="https://www.tyt.com.mx/nota/nuevo-leon-incorpora-25-autobuses-y-anuncia-500-parabuses">https://www.tyt.com.mx/nota/nuevo-leon-incorpora-25-autobuses-y-anuncia-500-parabuses</a></li>
+<li>ABC Noticias. "Costarán 200 mil pesos cada uno; avanza instalación de nuevos parabuses en NL." 18 September 2025. <a href="https://abcnoticias.mx/local/2025/9/18/costaran-200-mil-pesos-cada-uno-avanza-instalacion-de-nuevos-parabuses-en-nl-257693.html">https://abcnoticias.mx/local/2025/9/18/costaran-200-mil-pesos-cada-uno-avanza-instalacion-de-nuevos-parabuses-en-nl-257693.html</a></li>
+<li>Wikiwand/Wikipedia (es). "Mexicable" (Line 1 cost 1,228 → 1,700 MXN M). Secondary source. <a href="https://www.wikiwand.com/es/Mexicable">https://www.wikiwand.com/es/Mexicable</a></li>
+<li>Gobierno CDMX Portal Ciudadano. "Líneas 1 y 2 del Cablebús con 80% de avance en construcción." 2020. <a href="https://www.cdmx.gob.mx/portal/articulo/lineas-1-y-2-del-cablebus-con-80-de-avance-en-construccion">https://www.cdmx.gob.mx/portal/articulo/lineas-1-y-2-del-cablebus-con-80-de-avance-en-construccion</a></li>
+<li>Excélsior. "En julio serán inauguradas las líneas 1 y 2 del Cablebús." June 2021. <a href="https://www.excelsior.com.mx/comunidad/en-julio-seran-inauguradas-las-lineas-1-y-2-del-cablebus/1457330">https://www.excelsior.com.mx/comunidad/en-julio-seran-inauguradas-las-lineas-1-y-2-del-cablebus/1457330</a></li>
+<li>IMER Noticias. "Inicia operaciones Línea 2 del Mexicable; unirá al Edomex con CDMX." March 2023. <a href="https://noticias.imer.mx/blog/inicia-operaciones-linea-2-del-mexicable-unira-al-edomex-con-cdmx/">https://noticias.imer.mx/blog/inicia-operaciones-linea-2-del-mexicable-unira-al-edomex-con-cdmx/</a></li>
+<li>Expansión Obras. "Línea 3 del Cablebús: mapa, estaciones, ruta, precio, horarios." 25 September 2024. <a href="https://obras.expansion.mx/infraestructura/2024/09/25/linea-3-del-cablebus-mapa-estaciones-ruta-precio-horarios">https://obras.expansion.mx/infraestructura/2024/09/25/linea-3-del-cablebus-mapa-estaciones-ruta-precio-horarios</a></li>
+<li>Punto de Referencia. "Gobierno capitalino reporta avances en tres nuevas líneas de Cablebús; inversión supera los 17 mil mdp." 4 August 2026. <a href="https://puntodereferencia.mx/cdmx/gobierno-capitalino-reporta-avances-en-tres-nuevas-lineas-de-cablebus-inversion-supera-los-17-mil-mdp">https://puntodereferencia.mx/cdmx/gobierno-capitalino-reporta-avances-en-tres-nuevas-lineas-de-cablebus-inversion-supera-los-17-mil-mdp</a></li>
+<li>Infobae. "Cablebús en Puebla: tarifas, rutas y estaciones del nuevo sistema de transporte." 18 May 2026. <a href="https://www.infobae.com/mexico/2026/05/18/cablebus-en-puebla-tarifas-rutas-y-estaciones-del-nuevo-sistema-de-transporte/">https://www.infobae.com/mexico/2026/05/18/cablebus-en-puebla-tarifas-rutas-y-estaciones-del-nuevo-sistema-de-transporte/</a></li>
+<li>Capital Puebla. "Cerca de 5 mil millones de pesos del contrato del Cablebús van a componentes electromecánicos: Parra." 30 November 2026. <a href="https://capitalpuebla.com/2026/11/30/cerca-de-5-mil-millones-de-pesos-del-contrato-del-cablebus-van-a-componentes-electromecanicos-parra/">https://capitalpuebla.com/2026/11/30/cerca-de-5-mil-millones-de-pesos-del-contrato-del-cablebus-van-a-componentes-electromecanicos-parra/</a></li>
+<li>World Bank. <em>Urban Aerial Cable Cars as Mass Transit Systems: Case Studies, Technical Specifications and Business Models.</em> 2021. Summary table p. 12; data sheets. <a href="https://documents1.worldbank.org/curated/en/140251611326011996/txt/Urban-Aerial-Cable-Cars-as-Mass-Transit-Systems-Case-Studies-Technical-Specifications-and-Business-Models.txt">https://documents1.worldbank.org/curated/en/140251611326011996/txt/Urban-Aerial-Cable-Cars-as-Mass-Transit-Systems-Case-Studies-Technical-Specifications-and-Business-Models.txt</a></li>
+<li>El Universal. "Costará 263 mdp al año dar mantenimiento al Cablebús." 2021. <a href="https://www.eluniversal.com.mx/metropoli/costara-263-mdp-al-ano-dar-mantenimiento-al-cablebus/">https://www.eluniversal.com.mx/metropoli/costara-263-mdp-al-ano-dar-mantenimiento-al-cablebus/</a></li>
+<li>El Universal. "Mantenimiento a las 2 líneas del Cablebús cuesta 100 mdp." July 2024. <a href="https://www.eluniversal.com.mx/metropoli/mantenimiento-a-las-2-lineas-del-cablebus-cuesta-100-mdp/">https://www.eluniversal.com.mx/metropoli/mantenimiento-a-las-2-lineas-del-cablebus-cuesta-100-mdp/</a></li>
+<li>SanDiegoRed. "Tijuana-Tecate interurban train will have an investment of 3,500 million pesos." 2021. <a href="https://www.sandiegored.com/en/news/213892/TijuanaTecate-interurban-train-will-have-an-investment-of-3500-million-pesos/">https://www.sandiegored.com/en/news/213892/TijuanaTecate-interurban-train-will-have-an-investment-of-3500-million-pesos/</a></li>
+<li>Semanario ZETA. "SCT frena Tren Interurbano Tijuana-Tecate." February 2021. <a href="https://zetatijuana.com/2021/02/sct-frena-tren-interurbano-tijuana-tecate/">https://zetatijuana.com/2021/02/sct-frena-tren-interurbano-tijuana-tecate/</a></li>
+<li>El Sol de Tijuana. "Inviable el tren de pasajeros sobre vía Tijuana-Tecate, señala Baja California Railroad." 2025. <a href="https://oem.com.mx/elsoldetijuana/local/inviable-el-tren-de-pasajeros-sobre-via-tijuana-tecate-senala-baja-california-railroad-23379287">https://oem.com.mx/elsoldetijuana/local/inviable-el-tren-de-pasajeros-sobre-via-tijuana-tecate-senala-baja-california-railroad-23379287</a></li>
+<li>Business Observer. "Tied to the Tracks." 16 April 2009. <a href="https://www.businessobserverfl.com/news/2009/apr/16/tied-tracks/">https://www.businessobserverfl.com/news/2009/apr/16/tied-tracks/</a></li>
+<li>Metro Jacksonville. "Rail on a Budget: Austin's MetroRail." September 2007. <a href="https://archive.metrojacksonville.com/article/2007-sep-rail-on-a-budget-austins-metrorail/">https://archive.metrojacksonville.com/article/2007-sep-rail-on-a-budget-austins-metrorail/</a></li>
+<li>Transit Costs Project. "Momentum" (intercity rail cost report). 2025. <a href="https://transitcosts.com/momentum/">https://transitcosts.com/momentum/</a></li>
+<li>Diario de Yucatán. "Tren ligero de Campeche… $4,200 millones por 15 km." 5 July 2025. <a href="https://www.yucatan.com.mx/mexico/2025/07/05/tren-ligero-de-campeche-robo-en-despoblado-4200-millones-por-15-km.html">https://www.yucatan.com.mx/mexico/2025/07/05/tren-ligero-de-campeche-robo-en-despoblado-4200-millones-por-15-km.html</a></li>
+<li>Líder Empresarial. "Línea 4 Tlajomulco: fechas, estaciones y todo lo que debes saber" (FONADIN financing 11,281 MXN M). <a href="https://www.liderempresarial.com/linea-4-tlajomulco-fechas-estaciones-y-todo-lo-que-debes-saber/">https://www.liderempresarial.com/linea-4-tlajomulco-fechas-estaciones-y-todo-lo-que-debes-saber/</a></li>
+<li>SITEUR. "Puesta en operación de la Línea 4 del Tren Ligero conectará Tlajomulco con la metrópoli en solo 38 minutos." December 2025. <a href="https://www.siteur.gob.mx/index.php/noticias/item/puesta-en-operacion-de-la-linea-4-del-tren-ligero-conectara-tlajomulco-con-la-metropoli-en-solo-38-minutos">https://www.siteur.gob.mx/index.php/noticias/item/puesta-en-operacion-de-la-linea-4-del-tren-ligero-conectara-tlajomulco-con-la-metropoli-en-solo-38-minutos</a></li>
+<li>Revista Magazzine. "Gana Volvo Group licitación de 78 buses para RTP." 2020. <a href="https://revistamagazzine.com/autobuses/gana-volvo-group-licitacion-de-78-buses-para-rtp/">https://revistamagazzine.com/autobuses/gana-volvo-group-licitacion-de-78-buses-para-rtp/</a></li>
+<li>RTP CDMX. "Volvo gana nueva licitación de 100 autobuses." 2019. <a href="https://www.rtp.cdmx.gob.mx/comunicacion/nota/volvo-gana-nueva-licitacion-de-100-autobuses">https://www.rtp.cdmx.gob.mx/comunicacion/nota/volvo-gana-nueva-licitacion-de-100-autobuses</a></li>
+<li>Autobuses Mercedes-Benz México. "Bus Store" (price list incl. IVA). Accessed December 2026. <a href="https://autobusesmercedesbenz.com.mx/bus-store/">https://autobusesmercedesbenz.com.mx/bus-store/</a></li>
+<li>RTP CDMX. "Resuelve RTP licitación de 18 autobuses articulados." September 2019. <a href="https://rtp.cdmx.gob.mx/comunicacion/nota/resuelve-rtp-licitacion-de-18-autobuses-articulados">https://rtp.cdmx.gob.mx/comunicacion/nota/resuelve-rtp-licitacion-de-18-autobuses-articulados</a></li>
+<li>MercadoLibre México. Mercedes-Benz bus listings (MBO 1421/60 2024). Accessed December 2026. <a href="https://listado.mercadolibre.com.mx/autobuses-mercedes-benz-en-venta">https://listado.mercadolibre.com.mx/autobuses-mercedes-benz-en-venta</a></li>
+<li>Crónica. "Empresa Yutong gana licitación para la compra de 170 unidades de RTP." June 2022. <a href="https://www.cronica.com.mx/metropoli/empresa-yutong-gana-licitacion-compra-170-unidades-rtp.html">https://www.cronica.com.mx/metropoli/empresa-yutong-gana-licitacion-compra-170-unidades-rtp.html</a></li>
+<li>Autovalor.mx. "Toyota Hiace 2026 — Precio y ficha técnica en México." Accessed December 2026. <a href="https://autovalor.mx/autos/toyota/hiace">https://autovalor.mx/autos/toyota/hiace</a></li>
+<li>Forbes México. "Electromovilidad en CDMX: una carrera entre empresas chinas con una ganadora (hasta ahora)." 2022. <a href="https://forbes.com.mx/electromovilidad-en-cdmx-una-carrera-entre-empresas-chinas-con-una-ganadora-hasta-ahora/">https://forbes.com.mx/electromovilidad-en-cdmx-una-carrera-entre-empresas-chinas-con-una-ganadora-hasta-ahora/</a></li>
+<li>El Financiero. "La Línea 3 del Metrobús será totalmente eléctrica." 20 June 2022. <a href="https://www.elfinanciero.com.mx/cdmx/2022/06/20/la-linea-3-del-metrobus-sera-totalmente-electrica-asi-funcionara/?outputType=amp">https://www.elfinanciero.com.mx/cdmx/2022/06/20/la-linea-3-del-metrobus-sera-totalmente-electrica-asi-funcionara/?outputType=amp</a></li>
+<li>Transporte.mx. "León estrena 10 orugas eléctricas: los 315 millones coinciden con el presupuesto para 19." December 2026. <a href="https://transporte.mx/leon-autobuses-electricos-optibus-315-millones-19-unidades-recarga-2026/">https://transporte.mx/leon-autobuses-electricos-optibus-315-millones-19-unidades-recarga-2026/</a></li>
+<li>Pasajero7. "León incorpora diez autobuses eléctricos al Optibús con una inversión superior a 315 millones de pesos." December 2026. <a href="https://www.pasajero7.com/leon-incorpora-diez-autobuses-electricos-al-optibus-una-inversion-superior-a-315-millones-pesos/">https://www.pasajero7.com/leon-incorpora-diez-autobuses-electricos-al-optibus-una-inversion-superior-a-315-millones-pesos/</a></li>
+<li>ICCT / C40 / ZEBRA. "Estrategia de despliegue de flota eléctrica… Metrobús Líneas 3 y 4." March 2022. Table 3 (p. 17), Table 4 (pp. 18–19), Table 6 (p. 24). <a href="https://theicct.org/wp-content/uploads/2022/03/hdv-latam-estrategia-despliegue-flota-electrica-sistema-corredores-transporte-publico-ciudad-mexico-metrobus-lineas-3-y-4.pdf">https://theicct.org/wp-content/uploads/2022/03/hdv-latam-estrategia-despliegue-flota-electrica-sistema-corredores-transporte-publico-ciudad-mexico-metrobus-lineas-3-y-4.pdf</a></li>
+<li>GasolinerasMX. Tijuana station page with CNE-reported averages as of 9 December 2026. <a href="https://gasolinerasmx.mx/baja-california/municipio-de-tijuana/estacion-piru-s-a-de-c-v-3/">https://gasolinerasmx.mx/baja-california/municipio-de-tijuana/estacion-piru-s-a-de-c-v-3/</a></li>
+<li>Infobae. "Nacionales: cuál es el precio de la gasolina este 10 de diciembre." 11 December 2026. <a href="https://www.infobae.com/mexico/2026/12/11/nacionales-cual-es-el-precio-de-la-gasolina-este-10-de-diciembre/">https://www.infobae.com/mexico/2026/12/11/nacionales-cual-es-el-precio-de-la-gasolina-este-10-de-diciembre/</a></li>
+<li>C40 Cities Finance Facility. "Ciudad de México: Análisis de tecnologías alternas para buses." August 2018. <a href="https://cff-prod.s3.amazonaws.com/storage/files/PIs80IcOqzk4hFlotshZdAdQGWckCv486mx2uURJ.pdf">https://cff-prod.s3.amazonaws.com/storage/files/PIs80IcOqzk4hFlotshZdAdQGWckCv486mx2uURJ.pdf</a></li>
+<li>"Consumo energético de vehículos pesados en México." Dialnet, 2022. <a href="https://dialnet.unirioja.es/descarga/articulo/8901949.pdf">https://dialnet.unirioja.es/descarga/articulo/8901949.pdf</a></li>
+<li>REPIC. "Rendimiento real de buses híbridos y eléctricos." 2020. <a href="https://www.repic.ch/wp-content/uploads/2020/07/Spanisch.pdf">https://www.repic.ch/wp-content/uploads/2020/07/Spanisch.pdf</a></li>
+<li>CONASAMI. "Incremento a los salarios mínimos para 2026." December 2025 (DOF 9 Dec 2025). <a href="https://www.gob.mx/conasami/articulos/incremento-a-los-salarios-minimos-para-2026?idiom=es">https://www.gob.mx/conasami/articulos/incremento-a-los-salarios-minimos-para-2026?idiom=es</a></li>
+<li>Jooble. "Salario de operador transporte público en Tijuana, B.C." Accessed December 2026. <a href="https://mx.jooble.org/salary/operador-transporte-publico/Tijuana,-B.C">https://mx.jooble.org/salary/operador-transporte-publico/Tijuana,-B.C</a>.</li>
+<li>Ginia. "¿Cuánto cuesta un empleado en México? Desglose 2026." 2026. <a href="https://www.ginia.io/blog/cuanto-cuesta-empleado-mexico">https://www.ginia.io/blog/cuanto-cuesta-empleado-mexico</a></li>
+<li>Diario de Yucatán. "Millonario pago diario para sostener el Transporte Va y Ven." 4 May 2026. <a href="https://www.yucatan.com.mx/merida/2026/05/04/transporte-publico-en-yucatan-mas-cobertura-pero-el-subsidio-crecio-120-en-2025.html">https://www.yucatan.com.mx/merida/2026/05/04/transporte-publico-en-yucatan-mas-cobertura-pero-el-subsidio-crecio-120-en-2025.html</a></li>
+<li>PorEsto. "Nuevas reglas para el Va y Ven: entra en vigor el Decreto que redefine el modelo financiero…" 28 May 2026. <a href="https://www.poresto.com/yucatan/2026/5/28/nuevas-reglas-para-el-va-y-ven-entra-en-vigor-el-decreto-que-redefine-el-modelo-financiero-y-reorganiza-la-aty.html">https://www.poresto.com/yucatan/2026/5/28/nuevas-reglas-para-el-va-y-ven-entra-en-vigor-el-decreto-que-redefine-el-modelo-financiero-y-reorganiza-la-aty.html</a></li>
+<li>Diario de Yucatán. "Avanza el proyecto del Va y Ven en Progreso." 19 March 2024. <a href="https://www.yucatan.com.mx/yucatan/2024/03/19/avanza-el-proyecto-del-va-y-ven-en-progreso.html">https://www.yucatan.com.mx/yucatan/2024/03/19/avanza-el-proyecto-del-va-y-ven-en-progreso.html</a></li>
+<li>Metrobús CDMX. Transparencia, Art. 121 fracción XXIX (concession payment clauses). Site unreachable at access; figures from indexed text. <a href="http://data.metrobus.cdmx.gob.mx/transparencia/art121_XXIX_a.html">http://data.metrobus.cdmx.gob.mx/transparencia/art121_XXIX_a.html</a></li>
+<li>FTA. <em>2023 National Transit Summaries and Trends.</em> October 2024. <a href="https://www.transit.dot.gov/sites/fta.dot.gov/files/2024-10/2023%20National%20Transit%20Summaries%20and%20Trends_1.1.pdf">https://www.transit.dot.gov/sites/fta.dot.gov/files/2024-10/2023%20National%20Transit%20Summaries%20and%20Trends_1.1.pdf</a></li>
+<li>SHCP. "Lineamientos para la elaboración y presentación de los análisis costo y beneficio de los programas y proyectos de inversión." DOF, 30 December 2013, numeral 31. <a href="http://www.shcp.gob.mx/LASHCP/MarcoJuridico/ProgramasYProyectosDeInversion/Lineamientos/costo_beneficio.pdf">http://www.shcp.gob.mx/LASHCP/MarcoJuridico/ProgramasYProyectosDeInversion/Lineamientos/costo_beneficio.pdf</a></li>
+<li>DOF. Oficio 349-B-214 (22 June 2016), which cites oficio circular 400.1.410.14.009 setting the TSD at 10%. <a href="https://www.dof.gob.mx/nota_detalle.php?codigo=5442150&amp;fecha=22%2F06%2F2016">https://www.dof.gob.mx/nota_detalle.php?codigo=5442150&amp;fecha=22%2F06%2F2016</a></li>
+<li>ASF. Informe individual de auditoría 2020-0024 (Cuenta Pública 2020), Secretaría de Hacienda y Crédito Público. <a href="https://www.asf.gob.mx/Trans/Informes/IR2020c/Documentos/Auditorias/2020_0024_a.pdf">https://www.asf.gob.mx/Trans/Informes/IR2020c/Documentos/Auditorias/2020_0024_a.pdf</a></li>
+<li>SHCP / Unidad de Inversiones. "Resumen de resultados y recomendaciones de la nueva estimación de la TSD en México." 2022. <a href="https://www.gob.mx/cms/uploads/attachment/file/978695/Presentacion_Resultados_Estimacion_TSD_en_M_xico_2022.pdf">https://www.gob.mx/cms/uploads/attachment/file/978695/Presentacion_Resultados_Estimacion_TSD_en_M_xico_2022.pdf</a></li>
+<li>IMT. Cruz, Hernández &amp; Arroyo. "Estimación del valor del tiempo de los ocupantes de los vehículos que circulan por la red carretera de México, 2024." <em>Notas</em> 207, Jan–Feb 2024. <a href="https://imt.mx/resumen-boletines.html?IdArticulo=598&amp;IdBoletin=208">https://imt.mx/resumen-boletines.html?IdArticulo=598&amp;IdBoletin=208</a></li>
+<li>Gobierno de Chihuahua. Análisis costo-beneficio simplificado (rehabilitación Blvd. Lázaro Cárdenas). January 2024. <a href="https://ihacienda.chihuahua.gob.mx/tfiscal/indtfisc/acbrehabclcardenas24.pdf">https://ihacienda.chihuahua.gob.mx/tfiscal/indtfisc/acbrehabclcardenas24.pdf</a></li>
+<li>CEPEP / BANOBRAS. "Valor social del tiempo a nivel nacional en México para 2020." p. 1, Cuadro 1. <a href="https://www.gob.mx/cms/uploads/attachment/file/978682/05_VST2020.pdf">https://www.gob.mx/cms/uploads/attachment/file/978682/05_VST2020.pdf</a></li>
+<li>Flyvbjerg, B. "From Nobel Prize to Project Management: Getting Risks Right." <em>Project Management Journal</em> 2006 (PMI library); reproduces the DfT 2004 uplift table. <a href="https://www.pmi.org/learning/library/nobel-project-management-reference-class-forecasting-8068">https://www.pmi.org/learning/library/nobel-project-management-reference-class-forecasting-8068</a></li>
+<li>Flyvbjerg, B. "From Nobel Prize to Project Management: Getting Risks Right." arXiv:1302.3642. <a href="https://arxiv.org/pdf/1302.3642">https://arxiv.org/pdf/1302.3642</a></li>
+<li>Flyvbjerg, B. "Policy and Planning for Large Infrastructure Projects." World Bank Policy Research WP 3781, 2005. <a href="https://ppp.worldbank.org/sites/default/files/2022-05/wps3781.pdf">https://ppp.worldbank.org/sites/default/files/2022-05/wps3781.pdf</a></li>
+<li>De Reyck, B. et al. "Optimism Bias Study: Recommended Adjustments to Optimism Bias Uplifts." UK DfT, 2017. Table 1 (Mott MacDonald 2002). <a href="https://assets.publishing.service.gov.uk/media/5a74fbb140f0b6360e4726c2/dft-optimism-bias-study.pdf">https://assets.publishing.service.gov.uk/media/5a74fbb140f0b6360e4726c2/dft-optimism-bias-study.pdf</a></li>
+<li>Indian Roads Congress. IRC:124-2017 <em>BRT Design Guidelines for Indian Cities</em>. <a href="https://law.resource.org/pub/in/bis/irc/irc.gov.in.124.2017.pdf">https://law.resource.org/pub/in/bis/irc/irc.gov.in.124.2017.pdf</a></li>
+<li>World Bank. Working paper 81576 (transport; bus corridor capacity discussion). <a href="https://documents1.worldbank.org/curated/en/788571468153287060/pdf/815760WP0Trans00Box379836B00PUBLIC0.pdf">https://documents1.worldbank.org/curated/en/788571468153287060/pdf/815760WP0Trans00Box379836B00PUBLIC0.pdf</a></li>
+<li>ITDP Africa. "Enhancing the viability of bus rapid transit in Nairobi." <a href="https://africa.itdp.org/enhancing-the-viability-of-bus-rapid-transit-in-nairobi/">https://africa.itdp.org/enhancing-the-viability-of-bus-rapid-transit-in-nairobi/</a></li>
+<li>ITDP. <em>Bus Rapid Transit Planning Guide</em>, 2007 edition (capacity chapter). <a href="https://www.cityenergy.org.za/uploads/resource_218.pdf">https://www.cityenergy.org.za/uploads/resource_218.pdf</a></li>
+<li>ITDP. <em>BRT Planning Guide</em>, §25.3 "Station Capacity". <a href="https://brtguide.itdp.org/branch/master/guide/brt-stations/station-capacity">https://brtguide.itdp.org/branch/master/guide/brt-stations/station-capacity</a></li>
+<li>FTA. "Applicability of Bogotá's TransMilenio BRT System to the United States." 2006. <a href="https://rosap.ntl.bts.gov/view/dot/17854/dot_17854_DS1.pdf">https://rosap.ntl.bts.gov/view/dot/17854/dot_17854_DS1.pdf</a></li>
+<li>Wikipedia. "Bus rapid transit" (LRT capacity comparison). Secondary source. <a href="https://en.wikipedia.org/wiki/Bus_rapid_transit">https://en.wikipedia.org/wiki/Bus_rapid_transit</a></li>
+<li>T&amp;T. "NL integrará 1,600 nuevas unidades al servicio de transporte público en 2025." 2025. <a href="https://www.tyt.com.mx/nota/nl-integrara-1600-nuevas-unidades-al-servicio-de-transporte-publico-en-2025">https://www.tyt.com.mx/nota/nl-integrara-1600-nuevas-unidades-al-servicio-de-transporte-publico-en-2025</a></li>
+<li>IMPLAN Tijuana. <em>PIMUS Tijuana 2019–2040</em>. 30 August 2019. <a href="https://implan.tijuana.gob.mx/implan/planes-y-programas/pdf/PIMUSTJ_VT_30-08-2019.pdf">https://implan.tijuana.gob.mx/implan/planes-y-programas/pdf/PIMUSTJ_VT_30-08-2019.pdf</a></li>
+<li>IPN ESE. Thesis on Metrobús Línea 1 Indios Verdes–El Caminero. <a href="https://tesis.ipn.mx/bitstream/handle/123456789/23718/Metrobus_Linea_1_Indios_Vedes-Caminero_FINAL__.pdf?sequence=1&amp;isAllowed=y">https://tesis.ipn.mx/bitstream/handle/123456789/23718/Metrobus_Linea_1_Indios_Vedes-Caminero_FINAL__.pdf?sequence=1&amp;isAllowed=y</a></li>
+<li>Telediario. "Metrobús de CdMx cumple 17 años." 2022. <a href="https://www.telediario.mx/comunidad/metrobus-cdmx-cumple-17-anos-amlo-sheinbaum-inauguraron">https://www.telediario.mx/comunidad/metrobus-cdmx-cumple-17-anos-amlo-sheinbaum-inauguraron</a></li>
+<li>SEMARNAT. "Aviso Factor de Emisión del Sistema Eléctrico Nacional 2024." 28 February 2025. <a href="https://www.gob.mx/cms/uploads/attachment/file/981194/aviso_fesen_2024.pdf">https://www.gob.mx/cms/uploads/attachment/file/981194/aviso_fesen_2024.pdf</a></li>
+</ol>

@@ -1,5 +1,12 @@
 # Baja California passenger transport mapping
 
+> **New (December 11, 2026): Tijuana Metropolitan Transit Gap Study.** A pre-registered,
+> bounded-supply accessibility study of Tijuana, Playas de Rosarito and Tecate.
+> It covers hidden employer transport, the undocumented network, terrain, equity,
+> algorithmic expansion candidates and their Monte Carlo 30-year costs. It comes with
+> a paper for a U.S. planning audience and an offline desktop atlas for macOS, Linux
+> and Windows. Start at [study/README.md](study/README.md).
+
 The November 3 continuation corrects the Playas Ruta 2 bus/taxi mismatch, adds
 the missing ABC La Línea–Rosarito–Ensenada corridor, recovers historical Rosarito
 street itineraries and expands northern, eligible and southern services.

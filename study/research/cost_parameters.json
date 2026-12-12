@@ -1,0 +1,995 @@
+{
+  "currency_year": 2026,
+  "fx_mxn_per_usd": 18.0,
+  "notes": "All MXN values are 2026 prices (INPC annual average Jan-Nov 2026 = 145.621, base 2Q-Jul-2018=100), excluding IVA unless stated. USD at 18.0 MXN/USD. Access date of sources: December 2026.",
+  "parameters": [
+    {
+      "id": "brt_capex_per_km",
+      "description": "BRT corridor infrastructure (busway, stations, terminals, design/supervision), excluding vehicles and fare system",
+      "unit": "MXN million (2026 prices, excl. IVA) per corridor-km",
+      "low": 55,
+      "central": 100,
+      "high": 160,
+      "distribution_suggestion": "lognormal",
+      "basis": "Sixteen Mexican observations deflated to 2026 with INPC annual averages (factor to 2026 = 145.621/INPC_year): documented infrastructure-only costs SITT Tijuana 59.8, Mexicali 51.9, Ecovia 73.2, La Laguna 71.0, Metrobus L7 132.1, Mi Macro Periferico 151.2, Metrobus L5 extension 157.8 (median 73.2); ITDP 2013-USD values converted at 12.77 MXN/USD then INPC (60.7-281.8, median 144.0). All-observation median 136.5, IQR 71.6-156.2. Central 100 = midpoint between infrastructure-only median and all-source median; low = SITT/Mexicali-type light corridor; high ~ P75 (full-depth pavement reconstruction, Mi Macro/Metrobus L5).",
+      "sources": [
+        "https://micrs.sct.gob.mx/images/DireccionesGrales/UE/Transparencia/rendicion-de-cuentas/MD/55_MD.pdf",
+        "https://www.fonadin.gob.mx/wp-content/uploads/2016/08/BRT-Mexicali-L%C3%ADnea-Expr%C3%A9s-1.pdf",
+        "https://www.fonadin.gob.mx/fni2/fp72/",
+        "https://expansion.mx/obras/2011/03/31/monterrey-metrobus-transporte-publico",
+        "https://semovi.cdmx.gob.mx/comunicacion/nota/conjunto-inicia-lunes-3-de-mayo-operacion-en-ampliacion-de-l5-del-metrobus",
+        "https://www.excelsior.com.mx/comunidad/2018/02/15/1220552",
+        "https://www.elfinanciero.com.mx/nacional/alfaro-encabeza-inicio-de-obras-de-mi-macro-periferico-el-proyecto-de-transporte-publico-mas-grande-del-pais/",
+        "https://brtguide.itdp.org/branch/master/guide/why-brt/costs"
+      ]
+    },
+    {
+      "id": "brt_busway_capex_per_km",
+      "description": "BRT busway/roadworks component (pavement, signals, bridges, utilities) of brt_capex_per_km",
+      "unit": "MXN million (2026 prices, excl. IVA) per km",
+      "low": 36,
+      "central": 66,
+      "high": 106,
+      "distribution_suggestion": "lognormal",
+      "basis": "SITT budget split (Memoria Documental p.45): corridor 315.63 + bridges 299.12 = 614.75 of 924.79 MXN M infrastructure = 66.5%; applied to brt_capex_per_km low/central/high.",
+      "sources": [
+        "https://micrs.sct.gob.mx/images/DireccionesGrales/UE/Transparencia/rendicion-de-cuentas/MD/55_MD.pdf"
+      ]
+    },
+    {
+      "id": "brt_station_unit_cost",
+      "description": "BRT station (one median or curbside station, both directions) incl. platform, canopy, access",
+      "unit": "MXN million (2026 prices, excl. IVA) per station",
+      "low": 3.0,
+      "central": 6.0,
+      "high": 25.0,
+      "distribution_suggestion": "lognormal",
+      "basis": "SITT: 128 MXN M / 43 stations = 2.98 (2016) x1.6157 = 4.8; Mi Macro Periferico: Fonadin 773 MXN M for 42 stations = 18.4 (2020) x1.3555 = 24.9. Central 6 reflects SITT-type with modest upgrade.",
+      "sources": [
+        "https://micrs.sct.gob.mx/images/DireccionesGrales/UE/Transparencia/rendicion-de-cuentas/MD/55_MD.pdf",
+        "https://www.elfinanciero.com.mx/nacional/alfaro-encabeza-inicio-de-obras-de-mi-macro-periferico-el-proyecto-de-transporte-publico-mas-grande-del-pais/"
+      ]
+    },
+    {
+      "id": "terminal_capex",
+      "description": "BRT terminal / transfer hub incl. yard, workshop share and control-centre share",
+      "unit": "MXN million (2026 prices, excl. IVA) per terminal",
+      "low": 40,
+      "central": 90,
+      "high": 180,
+      "distribution_suggestion": "lognormal",
+      "basis": "SITT: 2 terminals + yards/workshops + CCO = 115.5 MXN M (2016) -> 57.75 each x1.6157 = 93.3 (2026). Low = on-street transfer hub without yard; high = 2x SITT for larger integration terminal.",
+      "sources": [
+        "https://micrs.sct.gob.mx/images/DireccionesGrales/UE/Transparencia/rendicion-de-cuentas/MD/55_MD.pdf"
+      ]
+    },
+    {
+      "id": "brt_design_supervision_share",
+      "description": "Executive design + works supervision as share of BRT infrastructure cost",
+      "unit": "fraction",
+      "low": 0.05,
+      "central": 0.072,
+      "high": 0.1,
+      "distribution_suggestion": "triangular",
+      "basis": "SITT: (43.00 + 23.54) / 924.79 = 7.2%.",
+      "sources": [
+        "https://micrs.sct.gob.mx/images/DireccionesGrales/UE/Transparencia/rendicion-de-cuentas/MD/55_MD.pdf"
+      ]
+    },
+    {
+      "id": "fare_its_capex_per_vehicle",
+      "description": "Fare collection + fleet management/ITS, system cost allocated per fleet vehicle",
+      "unit": "MXN million (2026 prices, excl. IVA) per vehicle",
+      "low": 0.8,
+      "central": 1.6,
+      "high": 3.4,
+      "distribution_suggestion": "triangular",
+      "basis": "SITT: technology & fare collection 150 MXN M for 150 vehicles = 1.0 (2016) x1.6157 = 1.6; Metrobus L7: ~100 fare + ~100 passenger-info/navigation for 90 buses = 2.22 (2017) x1.5237 = 3.4.",
+      "sources": [
+        "https://micrs.sct.gob.mx/images/DireccionesGrales/UE/Transparencia/rendicion-de-cuentas/MD/55_MD.pdf",
+        "https://www.excelsior.com.mx/comunidad/2018/02/15/1220552"
+      ]
+    },
+    {
+      "id": "bus_lane_paint_per_km",
+      "description": "Curbside/median bus-only lane by paint, signage and light separators (no reconstruction), per corridor-km (both directions)",
+      "unit": "MXN million (2026 prices, excl. IVA) per km",
+      "low": 0.7,
+      "central": 1.5,
+      "high": 5.5,
+      "distribution_suggestion": "lognormal",
+      "basis": "Tuzobus Pachuca 2026: 29 MXN M for 21.21 km of bollards/buoys/delineators = 1.37 MXN M/km. High: US full red-paint lane $308,000/mile (2017) = $191,400/km x 18.93 MXN/USD (2017) x1.5237 = 5.5. Low: paint+signs only, about half the Tuzobus figure (assumption).",
+      "sources": [
+        "https://hidalgo.quadratin.com.mx/municipios/delimitar-carril-del-tuzobus-costo-29-mdp-en-pachuca/",
+        "https://www.researchgate.net/publication/327317583_Strategies_and_Barriers_in_Effective_Bus_Lane_Implementation_and_Management_Best_Practices_for_Use_in_the_Greater_Washington_DC_Region",
+        "https://www.its.ucla.edu/wp-content/uploads/sites/6/2019/02/Best-Practices-in-Implementing-Tactical-Transit-Lanes-1.pdf"
+      ]
+    },
+    {
+      "id": "bus_lane_enforcement_per_year",
+      "description": "Automated camera enforcement for a bus-lane network (service contract)",
+      "unit": "MXN million per year (2026)",
+      "low": 20,
+      "central": 45,
+      "high": 165,
+      "distribution_suggestion": "lognormal",
+      "basis": "Mexibus (Edomex) 2025 contract: 707.485 MXN M for 52 months = 163.3 MXN M/yr covering cameras at 38 stations of 4 lines (= 4.3 MXN M per station-year). Tijuana single-corridor central scaled to ~10 camera points (assumption).",
+      "sources": [
+        "https://www.eluniversal.com.mx/metropoli/habra-fotomultas-para-evitar-invasion-de-carril-de-mexibus/"
+      ]
+    },
+    {
+      "id": "shelter_unit_cost",
+      "description": "Bus stop shelter (solar-lit, 3 models, largest 6 x 2.7 m), supplied and installed",
+      "unit": "MXN million per shelter",
+      "low": 0.12,
+      "central": 0.21,
+      "high": 0.3,
+      "distribution_suggestion": "triangular",
+      "basis": "Nuevo Leon 2025: 100 MXN M for 500 shelters = 0.20 (2025) x1.0361 = 0.207. Earlier NL contract 78.9 MXN M / 358 = 0.22. Low/high = +/- assumption for basic vs. large models.",
+      "sources": [
+        "https://www.tyt.com.mx/nota/nuevo-leon-incorpora-25-autobuses-y-anuncia-500-parabuses",
+        "https://abcnoticias.mx/local/2025/9/18/costaran-200-mil-pesos-cada-uno-avanza-instalacion-de-nuevos-parabuses-en-nl-257693.html"
+      ]
+    },
+    {
+      "id": "cable_capex_per_km",
+      "description": "Urban monocable detachable gondola (MDG): line cost per km (towers, rope, electromechanical share) when stations costed separately",
+      "unit": "MXN million (2026 prices, excl. IVA) per km",
+      "low": 250,
+      "central": 330,
+      "high": 450,
+      "distribution_suggestion": "lognormal",
+      "basis": "OLS (no intercept) of 9 Mexican lines, total cost deflated to 2026 = a*km + b*stations: a = 330.9 MXN M/km, b = 164.0 MXN M/station. Lines: Cablebus L1 2,925 (9.2 km, 6 st., 2020), L2 3,183 (10.6, 7, 2020), L3 2,816 (5.42, 6, 2023), L4 4,700 (11.4, 9, 2026), L5 7,800 (16, 12, 2026), L6 4,800 (12.4, 7, 2026), Mexicable L1 1,700 (4.9, 7, 2016), Mexicable L2 2,500 (8.4, 7, 2022), Puebla STC 6,965.6 (13.61, 9, 2026).",
+      "sources": [
+        "https://www.cdmx.gob.mx/portal/articulo/lineas-1-y-2-del-cablebus-con-80-de-avance-en-construccion",
+        "https://www.excelsior.com.mx/comunidad/en-julio-seran-inauguradas-las-lineas-1-y-2-del-cablebus/1457330",
+        "https://obras.expansion.mx/infraestructura/2024/09/25/linea-3-del-cablebus-mapa-estaciones-ruta-precio-horarios",
+        "https://puntodereferencia.mx/cdmx/gobierno-capitalino-reporta-avances-en-tres-nuevas-lineas-de-cablebus-inversion-supera-los-17-mil-mdp",
+        "https://www.infobae.com/mexico/2026/05/18/cablebus-en-puebla-tarifas-rutas-y-estaciones-del-nuevo-sistema-de-transporte/",
+        "https://noticias.imer.mx/blog/inicia-operaciones-linea-2-del-mexicable-unira-al-edomex-con-cdmx/",
+        "https://www.wikiwand.com/es/Mexicable"
+      ]
+    },
+    {
+      "id": "cable_capex_all_in_per_km",
+      "description": "Urban MDG all-in cost per km incl. stations (for screening)",
+      "unit": "MXN million (2026 prices, excl. IVA) per km",
+      "low": 354,
+      "central": 431,
+      "high": 590,
+      "distribution_suggestion": "lognormal",
+      "basis": "Median of the 9 Mexican lines in 2026 MXN = 431 MXN M/km (range 354 Mexicable L2 to 585 Cablebus L3). World Bank (2021) 2020-USD figures converted (x21.49 MXN/USD, x1.3555 INPC): Mexicable L1 591, TransMiCable 651, La Paz 794, Santo Domingo L1 391, Cali 365.",
+      "sources": [
+        "https://www.cdmx.gob.mx/portal/articulo/lineas-1-y-2-del-cablebus-con-80-de-avance-en-construccion",
+        "https://obras.expansion.mx/infraestructura/2024/09/25/linea-3-del-cablebus-mapa-estaciones-ruta-precio-horarios",
+        "https://puntodereferencia.mx/cdmx/gobierno-capitalino-reporta-avances-en-tres-nuevas-lineas-de-cablebus-inversion-supera-los-17-mil-mdp",
+        "https://www.infobae.com/mexico/2026/05/18/cablebus-en-puebla-tarifas-rutas-y-estaciones-del-nuevo-sistema-de-transporte/",
+        "https://documents1.worldbank.org/curated/en/140251611326011996/txt/Urban-Aerial-Cable-Cars-as-Mass-Transit-Systems-Case-Studies-Technical-Specifications-and-Business-Models.txt"
+      ]
+    },
+    {
+      "id": "cable_capex_per_station",
+      "description": "Cable car station (incl. drive/return or intermediate station civil + equipment share)",
+      "unit": "MXN million (2026 prices, excl. IVA) per station",
+      "low": 100,
+      "central": 164,
+      "high": 250,
+      "distribution_suggestion": "lognormal",
+      "basis": "Regression coefficient b = 164.0 (see cable_capex_per_km). Puebla STC civil works ~1,750 MXN M for 9 stations + 94 tower foundations (<=194 per station) bounds the high end.",
+      "sources": [
+        "https://puntodereferencia.mx/cdmx/gobierno-capitalino-reporta-avances-en-tres-nuevas-lineas-de-cablebus-inversion-supera-los-17-mil-mdp",
+        "https://www.infobae.com/mexico/2026/05/18/cablebus-en-puebla-tarifas-rutas-y-estaciones-del-nuevo-sistema-de-transporte/",
+        "https://capitalpuebla.com/2026/11/30/cerca-de-5-mil-millones-de-pesos-del-contrato-del-cablebus-van-a-componentes-electromecanicos-parra/"
+      ]
+    },
+    {
+      "id": "cable_opex_per_km_year",
+      "description": "Cable car O&M (maintenance, energy, staff) per line-km per year",
+      "unit": "MXN million per km per year (2026)",
+      "low": 8,
+      "central": 15,
+      "high": 30,
+      "distribution_suggestion": "lognormal",
+      "basis": "Cablebus L1+L2 (19.8 km) 2021 maintenance/repair estimate 263.7 MXN M/yr = 13.3 x1.2825 = 17.1; Puebla STC planned operating cost 105 MXN M/yr / 13.61 km = 7.7; TransMiCable Bogota US$29.5 M over 5.5 yr / 3.3 km = 1.63 US$M/km-yr (~49 MXN M); Santo Domingo L1 US$4.65 M/yr / 5.16 km = 0.90 US$M/km-yr (~26 MXN M).",
+      "sources": [
+        "https://www.eluniversal.com.mx/metropoli/costara-263-mdp-al-ano-dar-mantenimiento-al-cablebus/",
+        "https://www.eluniversal.com.mx/metropoli/mantenimiento-a-las-2-lineas-del-cablebus-cuesta-100-mdp/",
+        "https://www.infobae.com/mexico/2026/05/18/cablebus-en-puebla-tarifas-rutas-y-estaciones-del-nuevo-sistema-de-transporte/",
+        "https://documents1.worldbank.org/curated/en/140251611326011996/txt/Urban-Aerial-Cable-Cars-as-Mass-Transit-Systems-Case-Studies-Technical-Specifications-and-Business-Models.txt"
+      ]
+    },
+    {
+      "id": "rail_upgrade_capex_per_km",
+      "description": "Commuter/passenger rail on existing freight right-of-way (track rehab, signals, sidings, stations; Tijuana-Tecate type), incl. initial rolling stock",
+      "unit": "MXN million (2026 prices, excl. IVA) per route-km",
+      "low": 80,
+      "central": 150,
+      "high": 300,
+      "distribution_suggestion": "lognormal",
+      "basis": "Tijuana-Tecate stage 1 concession (2021): 3,478 MXN M / 27.41 km = 126.9 x1.2825 = 162.7; SCT tender LPN-CITF-001-2020: 2,836 / 27 km = 105.0 x1.3555 = 142.4. US analogues: SunRail ph.1 US$357.2 M / 31.5 mi = US$7.05 M/km (~127 MXN M at 18.0); Austin MetroRail est. US$3.5 M/mile = 2.2 M/km (~39 MXN M); Transit Costs Project 2025 lightly-used freight line upgrade US$45 M/mile = 28 M/km (~503 MXN M). Freight operator states passenger service would need a separate track (2025) -> high.",
+      "sources": [
+        "https://www.sandiegored.com/en/news/213892/TijuanaTecate-interurban-train-will-have-an-investment-of-3500-million-pesos/",
+        "https://zetatijuana.com/2021/02/sct-frena-tren-interurbano-tijuana-tecate/",
+        "https://oem.com.mx/elsoldetijuana/local/inviable-el-tren-de-pasajeros-sobre-via-tijuana-tecate-senala-baja-california-railroad-23379287",
+        "https://www.businessobserverfl.com/news/2009/apr/16/tied-tracks/",
+        "https://archive.metrojacksonville.com/article/2007-sep-rail-on-a-budget-austins-metrorail/",
+        "https://transitcosts.com/momentum/"
+      ]
+    },
+    {
+      "id": "lrt_capex_per_km",
+      "description": "New-build light rail / guided rail (at-grade to partly elevated)",
+      "unit": "MXN million (2026 prices, excl. IVA) per km",
+      "low": 250,
+      "central": 400,
+      "high": 600,
+      "distribution_suggestion": "lognormal",
+      "basis": "Tren Ligero Campeche (2025, at-grade, 15.2 km): 4,200/15.2 = 276.3 x1.0361 = 286; Guadalajara Linea 4 (2024-25, mostly elevated, 21 km): 11,281/21 = 537.2 x1.0756 = 578.",
+      "sources": [
+        "https://www.yucatan.com.mx/mexico/2025/07/05/tren-ligero-de-campeche-robo-en-despoblado-4200-millones-por-15-km.html",
+        "https://www.liderempresarial.com/linea-4-tlajomulco-fechas-estaciones-y-todo-lo-que-debes-saber/",
+        "https://www.siteur.gob.mx/index.php/noticias/item/puesta-en-operacion-de-la-linea-4-del-tren-ligero-conectara-tlajomulco-con-la-metropoli-en-solo-38-minutos"
+      ]
+    },
+    {
+      "id": "bus12m_price",
+      "description": "12 m diesel urban bus, Euro VI, low-entry",
+      "unit": "MXN million per vehicle (2026, excl. IVA)",
+      "low": 3.5,
+      "central": 5.0,
+      "high": 6.5,
+      "distribution_suggestion": "triangular",
+      "basis": "RTP 2020 tender: 4.386-4.75 MXN M + IVA (x1.3555 = 5.95-6.44); RTP 2019 regular-entry 2.985 (x1.4015 = 4.18), low-entry 4.239 (= 5.94); Mercedes-Benz OF 1321 2025 3.1 incl. IVA = 2.67 excl. (front-engine, low end).",
+      "sources": [
+        "https://revistamagazzine.com/autobuses/gana-volvo-group-licitacion-de-78-buses-para-rtp/",
+        "https://www.rtp.cdmx.gob.mx/comunicacion/nota/volvo-gana-nueva-licitacion-de-100-autobuses",
+        "https://autobusesmercedesbenz.com.mx/bus-store/"
+      ]
+    },
+    {
+      "id": "bus18m_price",
+      "description": "18 m articulated diesel BRT bus",
+      "unit": "MXN million per vehicle (2026, excl. IVA)",
+      "low": 8.5,
+      "central": 10.3,
+      "high": 12.5,
+      "distribution_suggestion": "triangular",
+      "basis": "RTP/Metrobus 2019: Volvo 7.363 MXN M excl. IVA x1.4015 = 10.3.",
+      "sources": [
+        "https://rtp.cdmx.gob.mx/comunicacion/nota/resuelve-rtp-licitacion-de-18-autobuses-articulados"
+      ]
+    },
+    {
+      "id": "minibus_price",
+      "description": "8-10 m midibus (calafia-type replacement), diesel",
+      "unit": "MXN million per vehicle (2026, excl. IVA)",
+      "low": 1.8,
+      "central": 2.6,
+      "high": 4.8,
+      "distribution_suggestion": "triangular",
+      "basis": "Mercedes MBO 1421/60 2024 listing 2.188 incl. IVA (= 1.89 excl., x1.0756 = 2.03); Yutong 9.9 m Euro VI low-entry RTP 2022: 693.866/170 = 4.08 x1.1887 = 4.85 (if price incl. IVA, 4.18).",
+      "sources": [
+        "https://listado.mercadolibre.com.mx/autobuses-mercedes-benz-en-venta",
+        "https://www.cronica.com.mx/metropoli/empresa-yutong-gana-licitacion-compra-170-unidades-rtp.html"
+      ]
+    },
+    {
+      "id": "van_price",
+      "description": "12-15 passenger van (taxi de ruta type), Toyota Hiace class",
+      "unit": "MXN million per vehicle (2026, excl. IVA)",
+      "low": 0.55,
+      "central": 0.72,
+      "high": 0.9,
+      "distribution_suggestion": "triangular",
+      "basis": "Toyota Hiace 2026 list: Ventanas 732,200; 12 pasajeros 831,400 MXN incl. IVA -> 0.63-0.72 excl. IVA; dealer listing 985,000 incl. IVA (0.85 excl.).",
+      "sources": [
+        "https://autovalor.mx/autos/toyota/hiace"
+      ]
+    },
+    {
+      "id": "ebus_price",
+      "description": "12 m battery-electric bus (excl. charger)",
+      "unit": "MXN million per vehicle (2026, excl. IVA)",
+      "low": 7.5,
+      "central": 9.0,
+      "high": 11.0,
+      "distribution_suggestion": "triangular",
+      "basis": "Yutong 12 m trolleybus CDMX 2019: 7.2 (x1.4015 = 10.1); 2020: 7.5 (x1.3555 = 10.2). Electric 18 m prices fell in real terms (13.5 in 2020 -> 13.0 in 2026 nominal), so 12 m central set ~0.7 x 18 m 2026 price.",
+      "sources": [
+        "https://forbes.com.mx/electromovilidad-en-cdmx-una-carrera-entre-empresas-chinas-con-una-ganadora-hasta-ahora/",
+        "https://transporte.mx/leon-autobuses-electricos-optibus-315-millones-19-unidades-recarga-2026/"
+      ]
+    },
+    {
+      "id": "ebus18m_price",
+      "description": "18 m battery-electric articulated bus (excl. charger)",
+      "unit": "MXN million per vehicle (2026, excl. IVA)",
+      "low": 12.0,
+      "central": 13.0,
+      "high": 15.5,
+      "distribution_suggestion": "triangular",
+      "basis": "Leon Optibus Dec 2026: Yutong 18.21 m, 13 MXN M + IVA; Metrobus L3 2022: 13 (x1.1887 = 15.5).",
+      "sources": [
+        "https://transporte.mx/leon-autobuses-electricos-optibus-315-millones-19-unidades-recarga-2026/",
+        "https://www.pasajero7.com/leon-incorpora-diez-autobuses-electricos-al-optibus-una-inversion-superior-a-315-millones-pesos/",
+        "https://www.elfinanciero.com.mx/cdmx/2022/06/20/la-linea-3-del-metrobus-sera-totalmente-electrica-asi-funcionara/?outputType=amp"
+      ]
+    },
+    {
+      "id": "ebus_charger_per_bus",
+      "description": "Depot charger + electrical works per e-bus",
+      "unit": "MXN million per vehicle (2026, excl. IVA)",
+      "low": 0.8,
+      "central": 2.1,
+      "high": 3.5,
+      "distribution_suggestion": "triangular",
+      "basis": "ICCT/ZEBRA Metrobus 2021: 0.6 / 1.6 / 2.7 MXN M per bus x1.2825.",
+      "sources": [
+        "https://theicct.org/wp-content/uploads/2022/03/hdv-latam-estrategia-despliegue-flota-electrica-sistema-corredores-transporte-publico-ciudad-mexico-metrobus-lineas-3-y-4.pdf"
+      ]
+    },
+    {
+      "id": "life_bus_diesel_years",
+      "description": "Useful life, 12-18 m diesel bus",
+      "unit": "years",
+      "low": 10,
+      "central": 12,
+      "high": 15,
+      "distribution_suggestion": "triangular",
+      "basis": "Metrobus renewal policy 10 yr (ICCT 2022); SITT ACB: padron buses replaced every 12 yr.",
+      "sources": [
+        "https://theicct.org/wp-content/uploads/2022/03/hdv-latam-estrategia-despliegue-flota-electrica-sistema-corredores-transporte-publico-ciudad-mexico-metrobus-lineas-3-y-4.pdf",
+        "https://micrs.sct.gob.mx/images/DireccionesGrales/UE/Transparencia/rendicion-de-cuentas/MD/55_MD.pdf"
+      ]
+    },
+    {
+      "id": "life_minibus_years",
+      "description": "Useful life, midibus",
+      "unit": "years",
+      "low": 7,
+      "central": 9,
+      "high": 12,
+      "distribution_suggestion": "triangular",
+      "basis": "Assumption bracketing diesel bus life; no Mexican source located.",
+      "sources": [
+        "https://theicct.org/wp-content/uploads/2022/03/hdv-latam-estrategia-despliegue-flota-electrica-sistema-corredores-transporte-publico-ciudad-mexico-metrobus-lineas-3-y-4.pdf"
+      ]
+    },
+    {
+      "id": "life_van_years",
+      "description": "Useful life, passenger van in route service",
+      "unit": "years",
+      "low": 5,
+      "central": 7,
+      "high": 10,
+      "distribution_suggestion": "triangular",
+      "basis": "Assumption; no Mexican source located.",
+      "sources": [
+        "https://autovalor.mx/autos/toyota/hiace"
+      ]
+    },
+    {
+      "id": "life_ebus_years",
+      "description": "Useful life, battery-electric bus (battery replaced yr 8, 1.9 MXN M 2021)",
+      "unit": "years",
+      "low": 12,
+      "central": 15,
+      "high": 18,
+      "distribution_suggestion": "triangular",
+      "basis": "ICCT/ZEBRA 2022 assumes 15 yr life, battery replacement year 8.",
+      "sources": [
+        "https://theicct.org/wp-content/uploads/2022/03/hdv-latam-estrategia-despliegue-flota-electrica-sistema-corredores-transporte-publico-ciudad-mexico-metrobus-lineas-3-y-4.pdf"
+      ]
+    },
+    {
+      "id": "diesel_price_pump_per_l",
+      "description": "Diesel retail price, Tijuana (incl. IVA and IEPS)",
+      "unit": "MXN per litre (Dec 2026)",
+      "low": 23.5,
+      "central": 25.76,
+      "high": 28.0,
+      "distribution_suggestion": "triangular",
+      "basis": "CNE-reported prices, 9 Dec 2026: Tijuana municipal average 25.76; BC 25.86; national 26.97; federal IEPS stimulus aims to keep diesel < 28-30.",
+      "sources": [
+        "https://gasolinerasmx.mx/baja-california/municipio-de-tijuana/estacion-piru-s-a-de-c-v-3/",
+        "https://www.infobae.com/mexico/2026/12/11/nacionales-cual-es-el-precio-de-la-gasolina-este-10-de-diciembre/"
+      ]
+    },
+    {
+      "id": "diesel_price_per_l",
+      "description": "Diesel price excl. 16% IVA (financial cost to VAT-registered operator)",
+      "unit": "MXN per litre (2026)",
+      "low": 20.3,
+      "central": 22.2,
+      "high": 24.1,
+      "distribution_suggestion": "triangular",
+      "basis": "25.76 / 1.16 = 22.21 (low/high = pump low/high / 1.16). For economic appraisal also strip IEPS per SHCP social-price rules.",
+      "sources": [
+        "https://gasolinerasmx.mx/baja-california/municipio-de-tijuana/estacion-piru-s-a-de-c-v-3/"
+      ]
+    },
+    {
+      "id": "fuel_bus12m_l_per_km",
+      "description": "Diesel consumption, 12 m urban bus",
+      "unit": "litres per km",
+      "low": 0.3,
+      "central": 0.4,
+      "high": 0.55,
+      "distribution_suggestion": "triangular",
+      "basis": "Metrobus L4 12 m Euro V: 0.59 DLE/km (ICCT 2022); CFF/C40 baseline 0.32 L/km; Mexican telemetry B2 buses 0.227 L/km; CDMX field 0.41 L/km; REPIC 0.40 L/km.",
+      "sources": [
+        "https://theicct.org/wp-content/uploads/2022/03/hdv-latam-estrategia-despliegue-flota-electrica-sistema-corredores-transporte-publico-ciudad-mexico-metrobus-lineas-3-y-4.pdf",
+        "https://cff-prod.s3.amazonaws.com/storage/files/PIs80IcOqzk4hFlotshZdAdQGWckCv486mx2uURJ.pdf",
+        "https://dialnet.unirioja.es/descarga/articulo/8901949.pdf",
+        "https://www.repic.ch/wp-content/uploads/2020/07/Spanisch.pdf"
+      ]
+    },
+    {
+      "id": "fuel_bus18m_l_per_km",
+      "description": "Diesel consumption, 18 m articulated",
+      "unit": "litres per km",
+      "low": 0.54,
+      "central": 0.7,
+      "high": 0.85,
+      "distribution_suggestion": "triangular",
+      "basis": "Metrobus L3 articulated: 0.77 DLE/km (ICCT 2022); CFF/C40 baseline 0.54 L/km.",
+      "sources": [
+        "https://theicct.org/wp-content/uploads/2022/03/hdv-latam-estrategia-despliegue-flota-electrica-sistema-corredores-transporte-publico-ciudad-mexico-metrobus-lineas-3-y-4.pdf",
+        "https://cff-prod.s3.amazonaws.com/storage/files/PIs80IcOqzk4hFlotshZdAdQGWckCv486mx2uURJ.pdf"
+      ]
+    },
+    {
+      "id": "driver_cost_per_hour",
+      "description": "Bus driver fully loaded employer cost per vehicle-hour (wage + IMSS/INFONAVIT/SAR, aguinaldo, vacations, payroll tax, relief)",
+      "unit": "MXN per vehicle-hour (2026)",
+      "low": 91,
+      "central": 140,
+      "high": 212,
+      "distribution_suggestion": "triangular",
+      "basis": "Gross monthly wage 14,000 / 18,000 / 24,000 MXN (ZLFN minimum 440.87/day = 13,409.80/month; Jooble Tijuana transit operator 181,164-221,004/yr) x on-cost factor 1.30 / 1.40 / 1.50 (2026 calculators: +31-34% plus relief) / productive hours 200 / 180 / 170 per month.",
+      "sources": [
+        "https://www.gob.mx/conasami/articulos/incremento-a-los-salarios-minimos-para-2026?idiom=es",
+        "https://mx.jooble.org/salary/operador-transporte-publico/Tijuana,-B.C.",
+        "https://www.ginia.io/blog/cuanto-cuesta-empleado-mexico"
+      ]
+    },
+    {
+      "id": "maintenance_bus_per_km",
+      "description": "Preventive + corrective maintenance (tires, parts, lubricants, labour), diesel bus",
+      "unit": "MXN per vehicle-km (2026)",
+      "low": 3.5,
+      "central": 4.5,
+      "high": 6.5,
+      "distribution_suggestion": "triangular",
+      "basis": "Metrobus contracts 2021: diesel 3.4 (12 m) - 3.6 (18 m) MXN/km x1.2825 = 4.4-4.6; electric 2.4-3.0 (= 3.1-3.8). High allows older Tijuana fleet.",
+      "sources": [
+        "https://theicct.org/wp-content/uploads/2022/03/hdv-latam-estrategia-despliegue-flota-electrica-sistema-corredores-transporte-publico-ciudad-mexico-metrobus-lineas-3-y-4.pdf"
+      ]
+    },
+    {
+      "id": "bus_opex_per_vkm",
+      "description": "All-in operating cost (excl. capital recovery), 12 m diesel bus in mixed traffic/bus lane",
+      "unit": "MXN per vehicle-km (2026)",
+      "low": 18,
+      "central": 26,
+      "high": 38,
+      "distribution_suggestion": "lognormal",
+      "basis": "Bottom-up central: fuel 0.40 x 22.21 = 8.9 + driver 140 / 15 km/h = 9.3 + maintenance 4.5 = 22.7, x1.15 for insurance/admin/overheads (assumption) = 26.1. Cross-check: Merida Va y Ven gross-cost contract 31 MXN/km (rate set ~2022, x1.1887 = 36.8) incl. capital recovery (~8 MXN/km: 4.84 MXN M bus, 10 yr, 10%, 270 km/day) -> ~28.8 ex-capital.",
+      "sources": [
+        "https://theicct.org/wp-content/uploads/2022/03/hdv-latam-estrategia-despliegue-flota-electrica-sistema-corredores-transporte-publico-ciudad-mexico-metrobus-lineas-3-y-4.pdf",
+        "https://www.yucatan.com.mx/merida/2026/05/04/transporte-publico-en-yucatan-mas-cobertura-pero-el-subsidio-crecio-120-en-2025.html",
+        "https://www.poresto.com/yucatan/2026/5/28/nuevas-reglas-para-el-va-y-ven-entra-en-vigor-el-decreto-que-redefine-el-modelo-financiero-y-reorganiza-la-aty.html",
+        "https://www.yucatan.com.mx/yucatan/2024/03/19/avanza-el-proyecto-del-va-y-ven-en-progreso.html",
+        "https://gasolinerasmx.mx/baja-california/municipio-de-tijuana/estacion-piru-s-a-de-c-v-3/",
+        "https://www.gob.mx/conasami/articulos/incremento-a-los-salarios-minimos-para-2026?idiom=es"
+      ]
+    },
+    {
+      "id": "bus18m_opex_per_vkm",
+      "description": "All-in operating cost (excl. capital), 18 m articulated on BRT",
+      "unit": "MXN per vehicle-km (2026)",
+      "low": 26,
+      "central": 34,
+      "high": 45,
+      "distribution_suggestion": "lognormal",
+      "basis": "Fuel 0.77 x 22.21 = 17.1 + driver 140/18 km/h = 7.8 + maintenance 4.6 = 29.5 x1.15 = 33.9. Metrobus per-km payments in older concessions 20.00-34.20 MXN/km (year not stated; 34.20 x1.7751 if 2013 = 60.7 incl. capital).",
+      "sources": [
+        "https://theicct.org/wp-content/uploads/2022/03/hdv-latam-estrategia-despliegue-flota-electrica-sistema-corredores-transporte-publico-ciudad-mexico-metrobus-lineas-3-y-4.pdf",
+        "http://data.metrobus.cdmx.gob.mx/transparencia/art121_XXIX_a.html"
+      ]
+    },
+    {
+      "id": "minibus_opex_per_vkm",
+      "description": "All-in operating cost (excl. capital), midibus",
+      "unit": "MXN per vehicle-km (2026)",
+      "low": 13,
+      "central": 20,
+      "high": 30,
+      "distribution_suggestion": "lognormal",
+      "basis": "Fuel 0.25 L/km (assumption, between B2 telemetry 0.227 and 12 m) x 22.21 = 5.6 + driver 9.3 + maintenance 3.0 (assumption) = 17.9 x1.15 = 20.6.",
+      "sources": [
+        "https://dialnet.unirioja.es/descarga/articulo/8901949.pdf",
+        "https://theicct.org/wp-content/uploads/2022/03/hdv-latam-estrategia-despliegue-flota-electrica-sistema-corredores-transporte-publico-ciudad-mexico-metrobus-lineas-3-y-4.pdf"
+      ]
+    },
+    {
+      "id": "van_opex_per_vkm",
+      "description": "All-in operating cost (excl. capital), van",
+      "unit": "MXN per vehicle-km (2026)",
+      "low": 9,
+      "central": 14,
+      "high": 22,
+      "distribution_suggestion": "lognormal",
+      "basis": "Assumption-based: fuel ~0.12 L/km x 22.2 = 2.7 + driver 9.3 (at 15 km/h) + maintenance 1.5 = 13.5 x1.05. Low reflects owner-driver.",
+      "sources": [
+        "https://autovalor.mx/autos/toyota/hiace",
+        "https://www.gob.mx/conasami/articulos/incremento-a-los-salarios-minimos-para-2026?idiom=es"
+      ]
+    },
+    {
+      "id": "ebus_opex_per_vkm",
+      "description": "All-in operating cost (excl. capital), 12 m battery-electric bus",
+      "unit": "MXN per vehicle-km (2026)",
+      "low": 15,
+      "central": 20,
+      "high": 27,
+      "distribution_suggestion": "lognormal",
+      "basis": "Energy: ICCT 2022 MXN 3.34/km (GDMTH intermedia tariff 1.59 MXN/kWh, 2021) x1.2825 = 4.3 + maintenance 3.0 x1.2825 = 3.8 + driver 9.3 = 17.4, x1.15 overheads = 20.0.",
+      "sources": [
+        "https://theicct.org/wp-content/uploads/2022/03/hdv-latam-estrategia-despliegue-flota-electrica-sistema-corredores-transporte-publico-ciudad-mexico-metrobus-lineas-3-y-4.pdf"
+      ]
+    },
+    {
+      "id": "bus_opex_per_vhour",
+      "description": "12 m diesel bus all-in operating cost per vehicle-hour",
+      "unit": "MXN per vehicle-hour (2026)",
+      "low": 270,
+      "central": 390,
+      "high": 570,
+      "distribution_suggestion": "lognormal",
+      "basis": "bus_opex_per_vkm x 15 km/h commercial speed (26 x 15 = 390).",
+      "sources": [
+        "https://theicct.org/wp-content/uploads/2022/03/hdv-latam-estrategia-despliegue-flota-electrica-sistema-corredores-transporte-publico-ciudad-mexico-metrobus-lineas-3-y-4.pdf",
+        "https://www.yucatan.com.mx/merida/2026/05/04/transporte-publico-en-yucatan-mas-cobertura-pero-el-subsidio-crecio-120-en-2025.html"
+      ]
+    },
+    {
+      "id": "rail_opex_per_train_km",
+      "description": "Commuter/regional DMU train (2-car) O&M incl. track maintenance",
+      "unit": "MXN per train-km (2026)",
+      "low": 150,
+      "central": 280,
+      "high": 450,
+      "distribution_suggestion": "lognormal",
+      "basis": "No Mexican public figure located. US commuter rail 2023: US$8,265.8 M / 342.2 M vehicle revenue miles = US$24.16 per car-mile = US$15.0 per car-km; 2-car train = US$30/train-km. Transfer to Mexico assuming 60% labour share at ~20% of US labour cost: 30 x (0.6x0.2 + 0.4) = US$15.6 = 281 MXN at 18.0.",
+      "sources": [
+        "https://www.transit.dot.gov/sites/fta.dot.gov/files/2024-10/2023%20National%20Transit%20Summaries%20and%20Trends_1.1.pdf"
+      ]
+    },
+    {
+      "id": "discount_rate",
+      "description": "SHCP social discount rate (real)",
+      "unit": "fraction per year",
+      "low": 0.06,
+      "central": 0.1,
+      "high": 0.12,
+      "distribution_suggestion": "uniform",
+      "basis": "Unidad de Inversiones oficio circular 400.1.410.14.009 (13 Jan 2014): 10% real from 16 Jan 2014, under numeral 31 of the 2013 Lineamientos; reviewed and kept in 2016 (ASF) and 2022 (re-estimate range 10-11.7%). Low 6% = sensitivity only; 12% = pre-2014 rate.",
+      "sources": [
+        "http://www.shcp.gob.mx/LASHCP/MarcoJuridico/ProgramasYProyectosDeInversion/Lineamientos/costo_beneficio.pdf",
+        "https://www.dof.gob.mx/nota_detalle.php?codigo=5442150&fecha=22%2F06%2F2016",
+        "https://www.asf.gob.mx/Trans/Informes/IR2020c/Documentos/Auditorias/2020_0024_a.pdf",
+        "https://www.gob.mx/cms/uploads/attachment/file/978695/Presentacion_Resultados_Estimacion_TSD_en_M_xico_2022.pdf"
+      ]
+    },
+    {
+      "id": "horizon_years",
+      "description": "Appraisal horizon",
+      "unit": "years",
+      "low": 20,
+      "central": 30,
+      "high": 40,
+      "distribution_suggestion": "triangular",
+      "basis": "SITT Tijuana ACB: 30-yr evaluation horizon (Memoria Documental); Puebla Cablebus ACB 32 yr; Lineamientos tie horizon to asset life.",
+      "sources": [
+        "https://micrs.sct.gob.mx/images/DireccionesGrales/UE/Transparencia/rendicion-de-cuentas/MD/55_MD.pdf",
+        "https://www.infobae.com/mexico/2026/05/18/cablebus-en-puebla-tarifas-rutas-y-estaciones-del-nuevo-sistema-de-transporte/",
+        "http://www.shcp.gob.mx/LASHCP/MarcoJuridico/ProgramasYProyectosDeInversion/Lineamientos/costo_beneficio.pdf"
+      ]
+    },
+    {
+      "id": "vtts_mxn_per_hour",
+      "description": "Value of travel time savings, weighted transit-user value, Northern Mexico",
+      "unit": "MXN per person-hour (2026)",
+      "low": 60,
+      "central": 104,
+      "high": 160,
+      "distribution_suggestion": "lognormal",
+      "basis": "IMT (2024) Norte region: work 114.20, non-work 68.52 MXN/h (2024 prices) x1.0756 = 122.8 / 73.7; weighted 61.8% work / 38.2% non-work (share used in a 2024 Chihuahua SHCP-format ACB) = 104.1. Low = national non-work 59.4; high = Norte work x1.3 (IMT-suggested uplift for non-wage income).",
+      "sources": [
+        "https://imt.mx/resumen-boletines.html?IdArticulo=598&IdBoletin=208",
+        "https://ihacienda.chihuahua.gob.mx/tfiscal/indtfisc/acbrehabclcardenas24.pdf",
+        "https://www.gob.mx/cms/uploads/attachment/file/978682/05_VST2020.pdf"
+      ]
+    },
+    {
+      "id": "vtts_work_mxn_per_hour",
+      "description": "VTTS work/commute purpose, Norte",
+      "unit": "MXN per person-hour (2026)",
+      "low": 99,
+      "central": 123,
+      "high": 160,
+      "distribution_suggestion": "triangular",
+      "basis": "IMT 2024 Norte work 114.20 x1.0756 = 122.8; low = national 92.11 x1.0756 = 99.1; high = x1.3 uplift.",
+      "sources": [
+        "https://imt.mx/resumen-boletines.html?IdArticulo=598&IdBoletin=208"
+      ]
+    },
+    {
+      "id": "vtts_nonwork_mxn_per_hour",
+      "description": "VTTS non-work purpose, Norte",
+      "unit": "MXN per person-hour (2026)",
+      "low": 59,
+      "central": 74,
+      "high": 96,
+      "distribution_suggestion": "triangular",
+      "basis": "IMT 2024 Norte non-work 68.52 x1.0756 = 73.7 (= 0.3 x 2 x hourly wage).",
+      "sources": [
+        "https://imt.mx/resumen-boletines.html?IdArticulo=598&IdBoletin=208"
+      ]
+    },
+    {
+      "id": "optimism_bias_bus",
+      "description": "Capital-cost uplift for bus/BRT/bus-lane schemes (road reference class)",
+      "unit": "fraction of base estimate",
+      "low": 0.15,
+      "central": 0.32,
+      "high": 0.45,
+      "distribution_suggestion": "triangular",
+      "basis": "Flyvbjerg/COWI for UK DfT (2004), Roads class incl. bus lane schemes and guided buses on wheels: 15% at P50, 32% at P80, 45% at P90. Mexican evidence: Ecovia +15.4% (1,637.5 -> 1,890 MXN M).",
+      "sources": [
+        "https://www.pmi.org/learning/library/nobel-project-management-reference-class-forecasting-8068",
+        "https://arxiv.org/pdf/1302.3642",
+        "https://expansion.mx/obras/2011/03/31/monterrey-metrobus-transporte-publico"
+      ]
+    },
+    {
+      "id": "optimism_bias_rail",
+      "description": "Capital-cost uplift for rail/LRT (rail reference class)",
+      "unit": "fraction of base estimate",
+      "low": 0.4,
+      "central": 0.57,
+      "high": 0.68,
+      "distribution_suggestion": "triangular",
+      "basis": "Flyvbjerg/COWI (2004) Rail class: 40% P50, 57% P80, 68% P90; mean rail overrun 44.7% (n=58, sd 38.4). Mexican: Guadalajara L4 +16.0% (9,725 -> 11,281) at construction-cost level.",
+      "sources": [
+        "https://www.pmi.org/learning/library/nobel-project-management-reference-class-forecasting-8068",
+        "https://arxiv.org/pdf/1302.3642",
+        "https://ppp.worldbank.org/sites/default/files/2022-05/wps3781.pdf",
+        "https://www.liderempresarial.com/linea-4-tlajomulco-fechas-estaciones-y-todo-lo-que-debes-saber/"
+      ]
+    },
+    {
+      "id": "optimism_bias_cable",
+      "description": "Capital-cost uplift for urban cable car (no published reference class; rail class assumed, Mexican outturns lower)",
+      "unit": "fraction of base estimate",
+      "low": 0.2,
+      "central": 0.4,
+      "high": 0.66,
+      "distribution_suggestion": "triangular",
+      "basis": "Mexican outturns: Mexicable L1 +38.4% (1,228 -> 1,700), Cablebus L3 +24.4% (2,264 -> 2,816 contract), Puebla +5.5% (6,600 -> 6,965.6, under construction). High = UK non-standard civil engineering upper bound 66%.",
+      "sources": [
+        "https://www.wikiwand.com/es/Mexicable",
+        "https://obras.expansion.mx/infraestructura/2024/09/25/linea-3-del-cablebus-mapa-estaciones-ruta-precio-horarios",
+        "https://www.infobae.com/mexico/2026/05/18/cablebus-en-puebla-tarifas-rutas-y-estaciones-del-nuevo-sistema-de-transporte/",
+        "https://assets.publishing.service.gov.uk/media/5a74fbb140f0b6360e4726c2/dft-optimism-bias-study.pdf"
+      ]
+    },
+    {
+      "id": "fx_mxn_per_usd",
+      "description": "Exchange rate, 2026 average",
+      "unit": "MXN per USD",
+      "low": 17.5,
+      "central": 18.0,
+      "high": 19.7,
+      "distribution_suggestion": "triangular",
+      "basis": "SHCP revised 2026 average estimate 18.0; FIX H1-2026 average 17.5 (CEFP 029/2026); FIX 30 Nov 2026 19.7268; 2025 average FIX 19.1996.",
+      "sources": [
+        "https://www.cefp.gob.mx/publicaciones/documento/2026/cefp0292026.pdf",
+        "https://www.cefp.gob.mx/ixDOCs/2017/261-260102.pdf",
+        "https://elcomercio.pe/mag/respuestas/mx/precio-del-dolar-en-mexico-hoy-lunes-30-de-noviembre-de-2026-tipo-de-cambio-usd-a-mxn-cuanto-vale-y-cotizacion-de-banxico-fix-nnda-nnrt-noticia/"
+      ]
+    },
+    {
+      "id": "capacity_bus_mixed",
+      "description": "Practical capacity, buses in mixed traffic (12 m, curb stops)",
+      "unit": "passengers per hour per direction",
+      "low": 1500,
+      "central": 2500,
+      "high": 4000,
+      "distribution_suggestion": "triangular",
+      "basis": "Derived: 30-50 buses/h x 50-80 pax practical load; IRC:124 notes one-lane station areas handle ~70 regular buses/h (~5,000 pphpd) as an upper bound.",
+      "sources": [
+        "https://law.resource.org/pub/in/bis/irc/irc.gov.in.124.2017.pdf"
+      ]
+    },
+    {
+      "id": "capacity_bus_lane",
+      "description": "Practical capacity, painted bus lane with single-berth stops",
+      "unit": "passengers per hour per direction",
+      "low": 3000,
+      "central": 5000,
+      "high": 7000,
+      "distribution_suggestion": "triangular",
+      "basis": "IRC:124-2017: single sub-stop limited to 50-60 buses/h; one-lane-per-direction station areas ~70 regular buses/h ~ 5,000 pphpd. World Bank: 90 articulated/h x 100 pax = 9,000.",
+      "sources": [
+        "https://law.resource.org/pub/in/bis/irc/irc.gov.in.124.2017.pdf",
+        "https://documents1.worldbank.org/curated/en/788571468153287060/pdf/815760WP0Trans00Box379836B00PUBLIC0.pdf"
+      ]
+    },
+    {
+      "id": "capacity_brt",
+      "description": "BRT single lane, multi-bay stations without passing lanes, 18 m buses",
+      "unit": "passengers per hour per direction",
+      "low": 9000,
+      "central": 13000,
+      "high": 20000,
+      "distribution_suggestion": "triangular",
+      "basis": "ITDP: single BRT lane with articulated buses ~13,000 pphpd; with passing lanes at stations 38,000; Istanbul ~20,000 without passing lanes; TransMilenio 41,000-45,000.",
+      "sources": [
+        "https://africa.itdp.org/enhancing-the-viability-of-bus-rapid-transit-in-nairobi/",
+        "https://www.cityenergy.org.za/uploads/resource_218.pdf",
+        "https://brtguide.itdp.org/branch/master/guide/brt-stations/station-capacity",
+        "https://rosap.ntl.bts.gov/view/dot/17854/dot_17854_DS1.pdf"
+      ]
+    },
+    {
+      "id": "capacity_cable",
+      "description": "Monocable detachable gondola (10-pax cabins)",
+      "unit": "passengers per hour per direction",
+      "low": 2000,
+      "central": 3000,
+      "high": 4500,
+      "distribution_suggestion": "triangular",
+      "basis": "World Bank 2021 table: Mexicable 3,000; TransMiCable 3,600; Santo Domingo L1 3,000, L2 4,500; Puebla STC planned 1,000-2,500.",
+      "sources": [
+        "https://documents1.worldbank.org/curated/en/140251611326011996/txt/Urban-Aerial-Cable-Cars-as-Mass-Transit-Systems-Case-Studies-Technical-Specifications-and-Business-Models.txt",
+        "https://www.infobae.com/mexico/2026/05/18/cablebus-en-puebla-tarifas-rutas-y-estaciones-del-nuevo-sistema-de-transporte/"
+      ]
+    },
+    {
+      "id": "capacity_lrt",
+      "description": "Light rail / guided rail line",
+      "unit": "passengers per hour per direction",
+      "low": 3500,
+      "central": 8000,
+      "high": 19000,
+      "distribution_suggestion": "triangular",
+      "basis": "Reported LRT range 3,500 (street running) to 19,000 (grade-separated); Campeche 300-pax vehicles; central = assumption for a 2-3 min headway at-grade line.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Bus_rapid_transit",
+        "https://www.yucatan.com.mx/mexico/2025/07/05/tren-ligero-de-campeche-robo-en-despoblado-4200-millones-por-15-km.html"
+      ]
+    },
+    {
+      "id": "capacity_rail_tt",
+      "description": "Tijuana-Tecate passenger rail on largely single-track freight line",
+      "unit": "passengers per hour per direction",
+      "low": 900,
+      "central": 1600,
+      "high": 3000,
+      "distribution_suggestion": "triangular",
+      "basis": "Derived: 2-3 car trains of 300-400 pax every 15-30 min (single track + sidings); tourist train certified >250 pax per trip. Planned demand 30,000-40,000/day.",
+      "sources": [
+        "https://www.sandiegored.com/en/news/213892/TijuanaTecate-interurban-train-will-have-an-investment-of-3500-million-pesos/"
+      ]
+    },
+    {
+      "id": "vehcap_bus12m",
+      "description": "Vehicle capacity, 12 m bus",
+      "unit": "passengers",
+      "low": 80,
+      "central": 95,
+      "high": 100,
+      "distribution_suggestion": "triangular",
+      "basis": "Metrobus L4 Volvo 12 m: 95; Volvo B8R (NL 2025): 100 (35 seated).",
+      "sources": [
+        "https://theicct.org/wp-content/uploads/2022/03/hdv-latam-estrategia-despliegue-flota-electrica-sistema-corredores-transporte-publico-ciudad-mexico-metrobus-lineas-3-y-4.pdf",
+        "https://www.tyt.com.mx/nota/nl-integrara-1600-nuevas-unidades-al-servicio-de-transporte-publico-en-2025"
+      ]
+    },
+    {
+      "id": "vehcap_bus18m",
+      "description": "Vehicle capacity, 18 m articulated",
+      "unit": "passengers",
+      "low": 140,
+      "central": 160,
+      "high": 160,
+      "distribution_suggestion": "triangular",
+      "basis": "Metrobus L3 Yutong 18 m: 160; Leon Yutong 18.21 m: 140-160.",
+      "sources": [
+        "https://theicct.org/wp-content/uploads/2022/03/hdv-latam-estrategia-despliegue-flota-electrica-sistema-corredores-transporte-publico-ciudad-mexico-metrobus-lineas-3-y-4.pdf",
+        "https://transporte.mx/leon-autobuses-electricos-optibus-315-millones-19-unidades-recarga-2026/"
+      ]
+    },
+    {
+      "id": "vehcap_minibus",
+      "description": "Vehicle capacity, calafia/midibus",
+      "unit": "passengers",
+      "low": 16,
+      "central": 30,
+      "high": 46,
+      "distribution_suggestion": "triangular",
+      "basis": "IMPLAN Tijuana PIMUS 2019: calafia 16-30 pax; some routes run units of 14-46.",
+      "sources": [
+        "https://implan.tijuana.gob.mx/implan/planes-y-programas/pdf/PIMUSTJ_VT_30-08-2019.pdf"
+      ]
+    },
+    {
+      "id": "vehcap_van",
+      "description": "Vehicle capacity, taxi de ruta / van",
+      "unit": "passengers",
+      "low": 10,
+      "central": 15,
+      "high": 19,
+      "distribution_suggestion": "triangular",
+      "basis": "IMPLAN: microbuses 10-19 pax; Hiace up to 15.",
+      "sources": [
+        "https://implan.tijuana.gob.mx/implan/planes-y-programas/pdf/PIMUSTJ_VT_30-08-2019.pdf",
+        "https://autovalor.mx/autos/toyota/hiace"
+      ]
+    },
+    {
+      "id": "vehcap_cable_cabin",
+      "description": "Cable car cabin capacity",
+      "unit": "passengers",
+      "low": 8,
+      "central": 10,
+      "high": 10,
+      "distribution_suggestion": "triangular",
+      "basis": "Mexicable/Cablebus cabins: 10 standing or 8 seated.",
+      "sources": [
+        "https://www.wikiwand.com/es/Mexicable",
+        "https://obras.expansion.mx/infraestructura/2024/09/25/linea-3-del-cablebus-mapa-estaciones-ruta-precio-horarios"
+      ]
+    },
+    {
+      "id": "speed_bus_mixed",
+      "description": "Commercial speed, buses in mixed traffic",
+      "unit": "km/h",
+      "low": 12,
+      "central": 15,
+      "high": 18,
+      "distribution_suggestion": "triangular",
+      "basis": "Insurgentes mixed traffic before Metrobus L1: 14.5 km/h (IPN thesis); Tijuana peak general traffic 25.5 km/h implies lower bus speed with dwell.",
+      "sources": [
+        "https://tesis.ipn.mx/bitstream/handle/123456789/23718/Metrobus_Linea_1_Indios_Vedes-Caminero_FINAL__.pdf?sequence=1&isAllowed=y"
+      ]
+    },
+    {
+      "id": "speed_bus_lane",
+      "description": "Commercial speed, painted bus lane",
+      "unit": "km/h",
+      "low": 14,
+      "central": 18,
+      "high": 21,
+      "distribution_suggestion": "triangular",
+      "basis": "Interpolated between mixed traffic and BRT (assumption).",
+      "sources": [
+        "https://tesis.ipn.mx/bitstream/handle/123456789/23718/Metrobus_Linea_1_Indios_Vedes-Caminero_FINAL__.pdf?sequence=1&isAllowed=y",
+        "https://www.telediario.mx/comunidad/metrobus-cdmx-cumple-17-anos-amlo-sheinbaum-inauguraron"
+      ]
+    },
+    {
+      "id": "speed_brt",
+      "description": "Commercial speed, BRT",
+      "unit": "km/h",
+      "low": 16,
+      "central": 20,
+      "high": 25,
+      "distribution_suggestion": "triangular",
+      "basis": "Metrobus system average 16.3 km/h; Metrobus L1 21-23 km/h end-to-end (IPN).",
+      "sources": [
+        "https://www.telediario.mx/comunidad/metrobus-cdmx-cumple-17-anos-amlo-sheinbaum-inauguraron",
+        "https://tesis.ipn.mx/bitstream/handle/123456789/23718/Metrobus_Linea_1_Indios_Vedes-Caminero_FINAL__.pdf?sequence=1&isAllowed=y"
+      ]
+    },
+    {
+      "id": "speed_cable",
+      "description": "Commercial speed incl. station dwell, MDG",
+      "unit": "km/h",
+      "low": 14,
+      "central": 16,
+      "high": 18,
+      "distribution_suggestion": "triangular",
+      "basis": "Cablebus L1 9.2 km/33 min = 16.7; L2 10.6/40 = 15.9; L3 5.42/21 = 15.5; Mexicable L1 4.8/19 = 15.2.",
+      "sources": [
+        "https://www.cdmx.gob.mx/portal/articulo/lineas-1-y-2-del-cablebus-con-80-de-avance-en-construccion",
+        "https://obras.expansion.mx/infraestructura/2024/09/25/linea-3-del-cablebus-mapa-estaciones-ruta-precio-horarios",
+        "https://documents1.worldbank.org/curated/en/140251611326011996/txt/Urban-Aerial-Cable-Cars-as-Mass-Transit-Systems-Case-Studies-Technical-Specifications-and-Business-Models.txt"
+      ]
+    },
+    {
+      "id": "speed_lrt",
+      "description": "Commercial speed, LRT",
+      "unit": "km/h",
+      "low": 25,
+      "central": 30,
+      "high": 35,
+      "distribution_suggestion": "triangular",
+      "basis": "Guadalajara L4 21 km/38 min = 33.2; Campeche 30 average.",
+      "sources": [
+        "https://www.siteur.gob.mx/index.php/noticias/item/puesta-en-operacion-de-la-linea-4-del-tren-ligero-conectara-tlajomulco-con-la-metropoli-en-solo-38-minutos",
+        "https://www.yucatan.com.mx/mexico/2025/07/05/tren-ligero-de-campeche-robo-en-despoblado-4200-millones-por-15-km.html"
+      ]
+    },
+    {
+      "id": "speed_rail_tt",
+      "description": "Commercial speed, Tijuana-Tecate commuter rail",
+      "unit": "km/h",
+      "low": 28,
+      "central": 36,
+      "high": 45,
+      "distribution_suggestion": "triangular",
+      "basis": "Planned stage 1: 27.41 km in 45 min = 36.5 km/h.",
+      "sources": [
+        "https://www.sandiegored.com/en/news/213892/TijuanaTecate-interurban-train-will-have-an-investment-of-3500-million-pesos/"
+      ]
+    },
+    {
+      "id": "co2_bus12m_g_per_vkm",
+      "description": "CO2, 12 m diesel bus",
+      "unit": "g CO2 per vehicle-km",
+      "low": 780,
+      "central": 1100,
+      "high": 1310,
+      "distribution_suggestion": "triangular",
+      "basis": "REPIC: 12 m diesel 1,310 g/km; Mexican telemetry B2 buses 777 g/km; central = 0.40 L/km x ~2.7 kg/L (assumption).",
+      "sources": [
+        "https://www.repic.ch/wp-content/uploads/2020/07/Spanisch.pdf",
+        "https://dialnet.unirioja.es/descarga/articulo/8901949.pdf"
+      ]
+    },
+    {
+      "id": "co2_bus18m_g_per_vkm",
+      "description": "CO2, 18 m diesel articulated",
+      "unit": "g CO2 per vehicle-km",
+      "low": 1500,
+      "central": 2000,
+      "high": 2200,
+      "distribution_suggestion": "triangular",
+      "basis": "REPIC: 18 m diesel 2,181 g/km.",
+      "sources": [
+        "https://www.repic.ch/wp-content/uploads/2020/07/Spanisch.pdf"
+      ]
+    },
+    {
+      "id": "co2_ebus_g_per_vkm",
+      "description": "CO2 (grid), 12 m e-bus",
+      "unit": "g CO2e per vehicle-km",
+      "low": 400,
+      "central": 530,
+      "high": 620,
+      "distribution_suggestion": "triangular",
+      "basis": "SEN grid factor 0.444 tCO2e/MWh (2024, still in use 2026) x 0.9-1.4 kWh/km (central 1.2 -> 533).",
+      "sources": [
+        "https://www.gob.mx/cms/uploads/attachment/file/981194/aviso_fesen_2024.pdf",
+        "https://theicct.org/wp-content/uploads/2022/03/hdv-latam-estrategia-despliegue-flota-electrica-sistema-corredores-transporte-publico-ciudad-mexico-metrobus-lineas-3-y-4.pdf"
+      ]
+    },
+    {
+      "id": "nox_bus_euro6_g_per_vkm",
+      "description": "NOx, Euro VI diesel bus",
+      "unit": "g per vehicle-km",
+      "low": 0.35,
+      "central": 0.38,
+      "high": 0.4,
+      "distribution_suggestion": "uniform",
+      "basis": "HBEFA 2019 via ICCT 2022: Euro VI 12 m 0.35, 18 m 0.40 (Euro V 5.86-7.19).",
+      "sources": [
+        "https://theicct.org/wp-content/uploads/2022/03/hdv-latam-estrategia-despliegue-flota-electrica-sistema-corredores-transporte-publico-ciudad-mexico-metrobus-lineas-3-y-4.pdf"
+      ]
+    }
+  ]
+}

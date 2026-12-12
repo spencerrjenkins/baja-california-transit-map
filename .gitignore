@@ -14,3 +14,16 @@ output/
 baja_california_transit_mapping_master_prompt.md
 research/expansion_core/roads_mexico.geojson
 data/canonical.json
+
+# Tijuana transit gap study
+study/data/raw/
+study/data/processed/
+study/build/*.aux
+study/paper/*.aux
+study/paper/*.log
+study/paper/*.bbl
+study/paper/*.blg
+study/paper/*.out
+study/paper/*.toc
+app/node_modules/
+app/dist/

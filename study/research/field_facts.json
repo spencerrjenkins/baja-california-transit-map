@@ -1,0 +1,2379 @@
+[
+ {
+  "id": "TJ001",
+  "topic": "fare",
+  "claim": "Official base bus fare set by Tijuana Cabildo agreement (newer units); still the legal basis in 2026",
+  "value": 14,
+  "unit": "MXN",
+  "date_of_fact": "2017-07-12",
+  "confidence": "verified",
+  "source_urls": [
+   "https://zetatijuana.com/2026/08/por-ordenes-de-la-empresa-pero-sin-permiso-azul-y-blanco-incrementa-tarifa-a-20-pesos/",
+   "https://puntonorte.info/2025/06/03/tras-7-anos-sin-aumento-calafias-suben-2-pesos-el-pasaje-es-tarifa-autorizada-desde-2018-responden/"
+  ]
+ },
+ {
+  "id": "TJ002",
+  "topic": "fare",
+  "claim": "Official bus fare for older/obsolete units (2017 agreement)",
+  "value": 12,
+  "unit": "MXN",
+  "date_of_fact": "2017-07-12",
+  "confidence": "single_source",
+  "source_urls": [
+   "https://zetatijuana.com/2026/08/por-ordenes-de-la-empresa-pero-sin-permiso-azul-y-blanco-incrementa-tarifa-a-20-pesos/"
+  ]
+ },
+ {
+  "id": "TJ003",
+  "topic": "fare",
+  "claim": "Official fare on designated long bus routes (newer units), 2017 agreement",
+  "value": 16,
+  "unit": "MXN",
+  "date_of_fact": "2017-07-12",
+  "confidence": "verified",
+  "source_urls": [
+   "https://zetatijuana.com/2026/08/por-ordenes-de-la-empresa-pero-sin-permiso-azul-y-blanco-incrementa-tarifa-a-20-pesos/"
+  ]
+ },
+ {
+  "id": "TJ004",
+  "topic": "fare",
+  "claim": "Fare actually charged by Azul y Blanco on nearly all routes from 1 Jan 2025 (unauthorized by IMOS)",
+  "value": 18,
+  "unit": "MXN",
+  "date_of_fact": "2025-01-01",
+  "confidence": "verified",
+  "source_urls": [
+   "https://zetatijuana.com/2025/01/a-la-brava-azul-y-blanco-incrementa-tarifa-de-transporte-publico-en-tijuana/",
+   "https://zetatijuana.com/2026/08/por-ordenes-de-la-empresa-pero-sin-permiso-azul-y-blanco-incrementa-tarifa-a-20-pesos/"
+  ]
+ },
+ {
+  "id": "TJ005",
+  "topic": "fare",
+  "claim": "Fare charged by Azul y Blanco from July 2026 (unauthorized; 20 drivers sanctioned)",
+  "value": 20,
+  "unit": "MXN",
+  "date_of_fact": "2026-07",
+  "confidence": "verified",
+  "source_urls": [
+   "https://zetatijuana.com/2026/08/por-ordenes-de-la-empresa-pero-sin-permiso-azul-y-blanco-incrementa-tarifa-a-20-pesos/",
+   "https://puntonorte.info/2026/11/05/mas-rutas-de-transporte-publico-en-tijuana-suben-tarifas-sin-autorizacion-denuncian-usuarios/"
+  ]
+ },
+ {
+  "id": "TJ006",
+  "topic": "fare",
+  "claim": "Altisa official authorized fare",
+  "value": 16,
+  "unit": "MXN",
+  "date_of_fact": "2026-09",
+  "confidence": "single_source",
+  "source_urls": [
+   "https://puntonorte.info/2026/09/22/altisa-sube-tarifa-de-16-a-22-pesos-imos-dice-que-no-fue-autorizado/"
+  ]
+ },
+ {
+  "id": "TJ007",
+  "topic": "fare",
+  "claim": "Altisa fare actually charged Sept 2026 (unauthorized)",
+  "value": 22,
+  "unit": "MXN",
+  "date_of_fact": "2026-09",
+  "confidence": "single_source",
+  "source_urls": [
+   "https://puntonorte.info/2026/09/22/altisa-sube-tarifa-de-16-a-22-pesos-imos-dice-que-no-fue-autorizado/",
+   "https://zetatijuana.com/2026/11/imos-contempla-estudio-tecnico-ante-posible-aumento-a-tarifas-del-transporte-publico/"
+  ]
+ },
+ {
+  "id": "TJ008",
+  "topic": "fare",
+  "claim": "Corredor Agua Caliente fare with prepaid card or StopBus QR app (official, from 1 Jan 2025)",
+  "value": 16,
+  "unit": "MXN",
+  "date_of_fact": "2025-01-01",
+  "confidence": "verified",
+  "source_urls": [
+   "https://diariotijuana.info/2025/01/inicia-esquema-de-pago-diferenciado-en-transporte-publico-de-corredor-agua-caliente",
+   "https://www.unotv.com/estados/baja-california/cuatro-rutas-de-camiones-en-tijuana-tendran-pago-electronico-con-tarjeta/"
+  ]
+ },
+ {
+  "id": "TJ009",
+  "topic": "fare",
+  "claim": "Corredor Agua Caliente cash fare (official, from 1 Jan 2025); cash still accepted mid-2026",
+  "value": 20,
+  "unit": "MXN",
+  "date_of_fact": "2025-01-01",
+  "confidence": "verified",
+  "source_urls": [
+   "https://diariotijuana.info/2025/01/inicia-esquema-de-pago-diferenciado-en-transporte-publico-de-corredor-agua-caliente",
+   "https://www.unotv.com/estados/baja-california/cuatro-rutas-de-camiones-en-tijuana-tendran-pago-electronico-con-tarjeta/"
+  ]
+ },
+ {
+  "id": "TJ010",
+  "topic": "fare",
+  "claim": "Corredor Agua Caliente reduced fare (students/seniors/disabled with preferential card)",
+  "value": 8,
+  "unit": "MXN",
+  "date_of_fact": "2025-01-01",
+  "confidence": "verified",
+  "source_urls": [
+   "https://diariotijuana.info/2025/01/inicia-esquema-de-pago-diferenciado-en-transporte-publico-de-corredor-agua-caliente"
+  ]
+ },
+ {
+  "id": "TJ011",
+  "topic": "fare",
+  "claim": "Corredor Agua Caliente fare at launch (same as red-and-black taxis it replaced)",
+  "value": 15,
+  "unit": "MXN",
+  "date_of_fact": "2023-11-08",
+  "confidence": "single_source",
+  "source_urls": [
+   "https://puntonorte.info/2023/11/08/adios-vaquero-arrancan-los-camiones-que-reemplazaran-a-los-taxis-rojos-comienza-una-nueva-historia-dice-marina/",
+   "https://jornadabc.com.mx/bajacalifornia/inician-servicio-31-unidades-de-transporte-nuevas-en-el-corredor-agua-caliente/"
+  ]
+ },
+ {
+  "id": "TJ012",
+  "topic": "fare",
+  "claim": "Agua Caliente prepaid card purchase price (includes 2 trips)",
+  "value": 50,
+  "unit": "MXN",
+  "date_of_fact": "2025",
+  "confidence": "single_source",
+  "source_urls": [
+   "https://diariotijuana.info/2025/01/inicia-esquema-de-pago-diferenciado-en-transporte-publico-de-corredor-agua-caliente"
+  ]
+ },
+ {
+  "id": "TJ013",
+  "topic": "fare",
+  "claim": "Calfia calafia fare authorized on 3 specific full-length routes (applied from June 2025)",
+  "value": 16,
+  "unit": "MXN",
+  "date_of_fact": "2025-06",
+  "confidence": "verified",
+  "source_urls": [
+   "https://puntonorte.info/2025/06/03/tras-7-anos-sin-aumento-calafias-suben-2-pesos-el-pasaje-es-tarifa-autorizada-desde-2018-responden/",
+   "https://www.elimparcial.com/tij/tijuana/2025/06/06/denuncian-aumento-no-autorizado-en-la-tarifa-oficial-y-cambios-en-la-ruta-de-las-calafias-en-tijuana/"
+  ]
+ },
+ {
+  "id": "TJ014",
+  "topic": "fare",
+  "claim": "Calfia calafia fare on other routes (held for ~9 years)",
+  "value": 14,
+  "unit": "MXN",
+  "date_of_fact": "2025-06",
+  "confidence": "single_source",
+  "source_urls": [
+   "https://puntonorte.info/2025/06/03/tras-7-anos-sin-aumento-calafias-suben-2-pesos-el-pasaje-es-tarifa-autorizada-desde-2018-responden/"
+  ]
+ },
+ {
+  "id": "TJ015",
+  "topic": "fare",
+  "claim": "Calafia 5 y 10 - Natura fare (app listing)",
+  "value": 17,
+  "unit": "MXN",
+  "date_of_fact": "2026-12",
+  "confidence": "anecdotal",
+  "source_urls": [
+   "https://tijuanaenruta.com/en/blog/tijuana-public-transit-fares"
+  ]
+ },
+ {
+  "id": "TJ016",
+  "topic": "fare",
+  "claim": "SITT trunk route fare (reduced 7 MXN)",
+  "value": 14,
+  "unit": "MXN",
+  "date_of_fact": "2026-12",
+  "confidence": "verified",
+  "source_urls": [
+   "https://tijuanaenruta.com/en/blog/tijuana-public-transit-fares",
+   "https://sitt.tijuana.gob.mx/preguntas.aspx"
+  ]
+ },
+ {
+  "id": "TJ017",
+  "topic": "fare",
+  "claim": "SITT design fare at 2016 launch",
+  "value": 9.5,
+  "unit": "MXN",
+  "date_of_fact": "2016-11",
+  "confidence": "single_source",
+  "source_urls": [
+   "https://zetatijuana.com/2016/11/incompleta-astiazaran-pondra-en-marcha-ruta-troncal/"
+  ]
+ },
+ {
+  "id": "TJ018",
+  "topic": "fare",
+  "claim": "Most common route-taxi fare in urban Tijuana (app listing)",
+  "value": 18,
+  "unit": "MXN",
+  "date_of_fact": "2026-12",
+  "confidence": "anecdotal",
+  "source_urls": [
+   "https://tijuanaenruta.com/en/blog/tijuana-public-transit-fares"
+  ]
+ },
+ {
+  "id": "TJ019",
+  "topic": "fare",
+  "claim": "Lowest urban route-taxi fare listed (La Cienega - Zona Centro)",
+  "value": 14,
+  "unit": "MXN",
+  "date_of_fact": "2026-12",
+  "confidence": "anecdotal",
+  "source_urls": [
+   "https://tijuanaenruta.com/en/blog/tijuana-public-transit-fares"
+  ]
+ },
+ {
+  "id": "TJ020",
+  "topic": "fare",
+  "claim": "Highest urban route-taxi fare listed (Zona Centro - Villa del Sol)",
+  "value": 21,
+  "unit": "MXN",
+  "date_of_fact": "2026-12",
+  "confidence": "anecdotal",
+  "source_urls": [
+   "https://tijuanaenruta.com/en/blog/tijuana-public-transit-fares"
+  ]
+ },
+ {
+  "id": "TJ021",
+  "topic": "fare",
+  "claim": "Green route taxi Rosarito - 5 y 10 - UABC (highest metro taxi fare)",
+  "value": 24,
+  "unit": "MXN",
+  "date_of_fact": "2026-12",
+  "confidence": "anecdotal",
+  "source_urls": [
+   "https://tijuanaenruta.com/en/blog/tijuana-public-transit-fares"
+  ]
+ },
+ {
+  "id": "TJ022",
+  "topic": "fare",
+  "claim": "Orange-and-white route taxi Rosarito - downtown Tijuana",
+  "value": 22,
+  "unit": "MXN",
+  "date_of_fact": "2026-12",
+  "confidence": "anecdotal",
+  "source_urls": [
+   "https://tijuanaenruta.com/en/blog/tijuana-public-transit-fares"
+  ]
+ },
+ {
+  "id": "TJ023",
+  "topic": "fare",
+  "claim": "Santa Fe - Playas de Rosarito route taxi (white/yellow), local trip, official",
+  "value": 15,
+  "unit": "MXN",
+  "date_of_fact": "2026-04-25",
+  "confidence": "single_source",
+  "source_urls": [
+   "https://www.elimparcial.com/tij/tijuana/2026/04/25/imos-pondra-en-marcha-dos-rutas-de-transporte-para-santa-fe/"
+  ]
+ },
+ {
+  "id": "TJ024",
+  "topic": "fare",
+  "claim": "Santa Fe - Playas de Rosarito route taxi, intermunicipal trip, official",
+  "value": 17.5,
+  "unit": "MXN",
+  "date_of_fact": "2026-04-25",
+  "confidence": "single_source",
+  "source_urls": [
+   "https://www.elimparcial.com/tij/tijuana/2026/04/25/imos-pondra-en-marcha-dos-rutas-de-transporte-para-santa-fe/"
+  ]
+ },
+ {
+  "id": "TJ025",
+  "topic": "fare",
+  "claim": "Santa Fe - Playas de Tijuana bus (blue/white), official",
+  "value": 14,
+  "unit": "MXN",
+  "date_of_fact": "2026-04-25",
+  "confidence": "single_source",
+  "source_urls": [
+   "https://www.elimparcial.com/tij/tijuana/2026/04/25/imos-pondra-en-marcha-dos-rutas-de-transporte-para-santa-fe/"
+  ]
+ },
+ {
+  "id": "TJ026",
+  "topic": "fare",
+  "claim": "Centro - Rosarito white/yellow taxi night fare (24h service)",
+  "value": 30,
+  "unit": "MXN",
+  "date_of_fact": "2026",
+  "confidence": "anecdotal",
+  "source_urls": [
+   "https://pasajeroapp.com/rutas/TBACR1"
+  ]
+ },
+ {
+  "id": "TJ027",
+  "topic": "fare",
+  "claim": "Lomas Verdes - Centro route taxi official full fare (17/22 charged without authorization Oct 2026; local official 14)",
+  "value": 19,
+  "unit": "MXN",
+  "date_of_fact": "2026-10",
+  "confidence": "single_source",
+  "source_urls": [
+   "https://www.elimparcial.com/tij/tijuana/2026/10/21/suben-3-pesos-tarifa-de-taxis-lomas-verdes-centro-sin-autorizacion-del-imos/"
+  ]
+ },
+ {
+  "id": "TJ028",
+  "topic": "fare",
+  "claim": "Suburbaja Tijuana Centro - Tecate bus fare (reduced 20)",
+  "value": 40,
+  "unit": "MXN",
+  "date_of_fact": "2026-12",
+  "confidence": "single_source",
+  "source_urls": [
+   "https://tijuanaenruta.com/en/blog/tijuana-public-transit-fares",
+   "https://tijuanaenruta.com/en/transit/suburbaja"
+  ]
+ },
+ {
+  "id": "TJ029",
+  "topic": "fare",
+  "claim": "Villas del Campo - Tecate authorized fare (20 charged Apr 2026 then reversed)",
+  "value": 16,
+  "unit": "MXN",
+  "date_of_fact": "2026-04",
+  "confidence": "single_source",
+  "source_urls": [
+   "https://www.afntijuana.info/informacion_general/176069_acusan_aumento_en_tarifa_de_transporte_villas_del_campo_tecate"
+  ]
+ },
+ {
+  "id": "TJ030",
+  "topic": "fare",
+  "claim": "Transporte Violeta fare (women and children under 12)",
+  "value": 0,
+  "unit": "MXN",
+  "date_of_fact": "2026",
+  "confidence": "verified",
+  "source_urls": [
+   "https://www.bajacalifornia.gob.mx/Documentos/imos/Ruta%20Transporte%20Violeta.pdf",
+   "https://www.elimparcial.com/tij/tijuana/2026/03/12/ruta-violeta-moviliza-mas-de-5-millones-de-personas-al-ano-en-tijuana/"
+  ]
+ },
+ {
+  "id": "TJ031",
+  "topic": "fare",
+  "claim": "Statutory discount for students (school days), retirees/pensioners and people with disabilities",
+  "value": 50,
+  "unit": "percent of fare",
+  "date_of_fact": "2026",
+  "confidence": "verified",
+  "source_urls": [
+   "https://www.ensenadanoticias.com/tijuana/2026/07/19/imos-condiciona-tarifa-preferencial-a-estudiantes-durante-vacaciones-escolares/",
+   "https://ndtnoticiasdetijuana.com/chofer-niega-descuento-a-estudiante/",
+   "https://sitt.tijuana.gob.mx/preguntas.aspx"
+  ]
+ },
+ {
+  "id": "TJ032",
+  "topic": "fare",
+  "claim": "Fare increase transport operators say they need (rejected by IMOS as starting point)",
+  "value": 30,
+  "unit": "percent",
+  "date_of_fact": "2026-11-19",
+  "confidence": "single_source",
+  "source_urls": [
+   "https://zetatijuana.com/2026/11/imos-contempla-estudio-tecnico-ante-posible-aumento-a-tarifas-del-transporte-publico/"
+  ]
+ },
+ {
+  "id": "TJ033",
+  "topic": "fare",
+  "claim": "Fare complaints received by IMOS in 2026 (to mid-Nov); ~242 attended",
+  "value": 400,
+  "unit": "complaints",
+  "date_of_fact": "2026-11-19",
+  "confidence": "single_source",
+  "source_urls": [
+   "https://zetatijuana.com/2026/11/imos-contempla-estudio-tecnico-ante-posible-aumento-a-tarifas-del-transporte-publico/"
+  ]
+ },
+ {
+  "id": "TJ034",
+  "topic": "fare",
+  "claim": "Unauthorized-fare complaints in Tijuana in 2025 (to June); 159 sanctions",
+  "value": 363,
+  "unit": "complaints",
+  "date_of_fact": "2025-06",
+  "confidence": "single_source",
+  "source_urls": [
+   "https://zetatijuana.com/2025/06/363-quejas-por-incremento-no-autorizado-de-tarifa-en-transporte-publico-solo-159-sanciones-en-2025/"
+  ]
+ },
+ {
+  "id": "TJ035",
+  "topic": "fare",
+  "claim": "Drivers fined for overcharging in Tijuana metro in ~2 months (Sept-Nov 2026)",
+  "value": 200,
+  "unit": "drivers",
+  "date_of_fact": "2026-11-20",
+  "confidence": "single_source",
+  "source_urls": [
+   "https://puntonorte.info/2026/11/20/van-casi-200-choferes-multados-en-dos-meses-por-cobrar-mas-de-la-tarifa-autorizada-por-imos/"
+  ]
+ },
+ {
+  "id": "TJ036",
+  "topic": "fare",
+  "claim": "Taxi Dorados fixed fare Garita de Otay to Centro",
+  "value": 360,
+  "unit": "MXN",
+  "date_of_fact": "undated",
+  "confidence": "single_source",
+  "source_urls": [
+   "https://www.taxisdorados.com/"
+  ]
+ },
+ {
+  "id": "TJ037",
+  "topic": "fare",
+  "claim": "Proposed (unconfirmed) app-taximeter flag fall for taxis libres; plus 3.50/km and 1/min",
+  "value": 15,
+  "unit": "MXN",
+  "date_of_fact": "2021-05-15",
+  "confidence": "single_source",
+  "source_urls": [
+   "https://www.elimparcial.com/tij/tijuana/2021/05/15/listos-taximetros-para-operar-en-tijuana/"
+  ]
+ },
+ {
+  "id": "TJ038",
+  "topic": "fare",
+  "claim": "Planned Tijuana-Tecate commuter train target fare (project cancelled)",
+  "value": 20,
+  "unit": "MXN",
+  "date_of_fact": "2020-12",
+  "confidence": "single_source",
+  "source_urls": [
+   "https://zetatijuana.com/2020/12/citcocomex-group-gana-licitacion-para-tren-interurbano-tijuana-tecate/"
+  ]
+ },
+ {
+  "id": "TJ039",
+  "topic": "ridership",
+  "claim": "Paid public-transport boardings per weekday in Tijuana (IMOS)",
+  "value": 2000000,
+  "unit": "boardings/day",
+  "date_of_fact": "2026-02",
+  "confidence": "single_source",
+  "source_urls": [
+   "https://el-mexicano.com.mx/Noticia/Tijuana/90190/Afectados-200-mil-pasajeros-del-transporte-p%C3%BAblico-en-Tijuana-por-retiro-de-unidades"
+  ]
+ },
+ {
+  "id": "TJ040",
+  "topic": "ridership",
+  "claim": "Unique public-transport riders per weekday in Tijuana (IMOS)",
+  "value": 500000,
+  "unit": "persons/day",
+  "date_of_fact": "2026-02",
+  "confidence": "single_source",
+  "source_urls": [
+   "https://el-mexicano.com.mx/Noticia/Tijuana/90190/Afectados-200-mil-pasajeros-del-transporte-p%C3%BAblico-en-Tijuana-por-retiro-de-unidades"
+  ]
+ },
+ {
+  "id": "TJ041",
+  "topic": "ridership",
+  "claim": "Weekend ridership reduction vs weekday",
+  "value": 60,
+  "unit": "percent",
+  "date_of_fact": "2026-02",
+  "confidence": "single_source",
+  "source_urls": [
+   "https://el-mexicano.com.mx/Noticia/Tijuana/90190/Afectados-200-mil-pasajeros-del-transporte-p%C3%BAblico-en-Tijuana-por-retiro-de-unidades"
+  ]
+ },
+ {
+  "id": "TJ042",
+  "topic": "ridership",
+  "claim": "Total daily trips, all modes, Tijuana metro area (WRI Mexico)",
+  "value": 2600000,
+  "unit": "trips/day",
+  "date_of_fact": "2026-09-24",
+  "confidence": "single_source",
+  "source_urls": [
+   "https://es.wri.org/noticias/baja-california-wri-mexico-y-nadbank-presentan-diagnostico-y-priorizan-acciones-para"
+  ]
+ },
+ {
+  "id": "TJ043",
+  "topic": "ridership",
+  "claim": "Worker-shuttle (transporte de personal) trips per day, Tijuana",
+  "value": 370000,
+  "unit": "trips/day",
+  "date_of_fact": "2026-09-24",
+  "confidence": "verified",
+  "source_urls": [
+   "https://es.wri.org/noticias/baja-california-wri-mexico-y-nadbank-presentan-diagnostico-y-priorizan-acciones-para",
+   "https://www.uniradioinforma.com/gobierno/promueve-baja-california-modelo-transporte-moderno-sostenible-fuerza-laboral-industria-maquiladora-n905318",
+   "https://www.pasajero7.com/mexico-necesita-integrar-el-transporte-de-personal-a-su-politica-de-movilidad/"
+  ]
+ },
+ {
+  "id": "TJ044",
+  "topic": "ridership",
+  "claim": "People using worker shuttles daily in Tijuana (governor)",
+  "value": 250000,
+  "unit": "persons/day",
+  "date_of_fact": "2026-09-24",
+  "confidence": "verified",
+  "source_urls": [
+   "https://www.uniradioinforma.com/gobierno/promueve-baja-california-modelo-transporte-moderno-sostenible-fuerza-laboral-industria-maquiladora-n905318",
+   "https://es.wri.org/noticias/baja-california-wri-mexico-y-nadbank-presentan-diagnostico-y-priorizan-acciones-para"
+  ]
+ },
+ {
+  "id": "TJ045",
+  "topic": "ridership",
+  "claim": "Corredor Agua Caliente daily users (design capacity 60,000)",
+  "value": 73000,
+  "unit": "riders/day",
+  "date_of_fact": "2025-11-24",
+  "confidence": "verified",
+  "source_urls": [
+   "https://zetatijuana.com/2025/11/pese-aumento-de-usuarios-imos-no-introducira-mas-unidades-de-transporte-a-ruta-agua-caliente/",
+   "https://zetatijuana.com/2024/10/corredor-agua-caliente-insuficiente-y-enganoso/"
+  ]
+ },
+ {
+  "id": "TJ046",
+  "topic": "ridership",
+  "claim": "Corredor Agua Caliente design demand",
+  "value": 60000,
+  "unit": "riders/day",
+  "date_of_fact": "2025-11-24",
+  "confidence": "single_source",
+  "source_urls": [
+   "https://zetatijuana.com/2025/11/pese-aumento-de-usuarios-imos-no-introducira-mas-unidades-de-transporte-a-ruta-agua-caliente/"
+  ]
+ },
+ {
+  "id": "TJ047",
+  "topic": "ridership",
+  "claim": "Corredor Agua Caliente peak-day riders (Xolos match days), upper bound",
+  "value": 90000,
+  "unit": "riders/day",
+  "date_of_fact": "2025-11-24",
+  "confidence": "single_source",
+  "source_urls": [
+   "https://zetatijuana.com/2025/11/pese-aumento-de-usuarios-imos-no-introducira-mas-unidades-de-transporte-a-ruta-agua-caliente/"
+  ]
+ },
+ {
+  "id": "TJ048",
+  "topic": "ridership",
+  "claim": "Transporte Violeta women riders per day in Tijuana",
+  "value": 14000,
+  "unit": "riders/day",
+  "date_of_fact": "2025-09",
+  "confidence": "single_source",
+  "source_urls": [
+   "https://www.elimparcial.com/tij/tijuana/2025/09/05/mujeres-de-uabc-itt-y-en-general-seran-beneficiadas-por-ampliacion-de-la-ruta-violeta/"
+  ]
+ },
+ {
+  "id": "TJ049",
+  "topic": "ridership",
+  "claim": "Transporte Violeta annual riders on Agua Caliente corridor",
+  "value": 5100000,
+  "unit": "riders/year",
+  "date_of_fact": "2026-03-12",
+  "confidence": "single_source",
+  "source_urls": [
+   "https://www.elimparcial.com/tij/tijuana/2026/03/12/ruta-violeta-moviliza-mas-de-5-millones-de-personas-al-ano-en-tijuana/"
+  ]
+ },
+ {
+  "id": "TJ050",
+  "topic": "ridership",
+  "claim": "Transporte Violeta statewide free boardings in 2025 (more than)",
+  "value": 10000000,
+  "unit": "boardings/year",
+  "date_of_fact": "2026-02-21",
+  "confidence": "single_source",
+  "source_urls": [
+   "https://www.elimparcial.com/mxl/mexicali/2026/02/21/impulsa-gobernadora-marina-del-pilar-programas-y-nuevas-rutas-de-transporte-para-mejorar-la-movilidad-en-baja-california/",
+   "https://www.elimparcial.com/tij/tijuana/2026/03/12/ruta-violeta-moviliza-mas-de-5-millones-de-personas-al-ano-en-tijuana/"
+  ]
+ },
+ {
+  "id": "TJ051",
+  "topic": "ridership",
+  "claim": "SITT trunk route daily riders per IMOS director",
+  "value": 400,
+  "unit": "riders/day",
+  "date_of_fact": "2026-12-01",
+  "confidence": "single_source",
+  "source_urls": [
+   "https://siempreenlanoticia.com/sitt-apenas-mueve-a-400-personas-y-se-ha-convertido-en-un-lastre-imos/"
+  ]
+ },
+ {
+  "id": "TJ052",
+  "topic": "ridership",
+  "claim": "SITT daily riders per municipal legal risk assessment",
+  "value": 164,
+  "unit": "riders/day",
+  "date_of_fact": "2026-10-27",
+  "confidence": "single_source",
+  "source_urls": [
+   "https://jornadabc.com.mx/bajacalifornia/tijuana-se-da-por-derrotada-en-litigio-con-el-sitt-tendra-que-pagar-mil-400-mdp"
+  ]
+ },
+ {
+  "id": "TJ053",
+  "topic": "ridership",
+  "claim": "SITT projected daily riders at 2016 launch",
+  "value": 124000,
+  "unit": "riders/day",
+  "date_of_fact": "2016-11",
+  "confidence": "verified",
+  "source_urls": [
+   "https://zetatijuana.com/2016/11/incompleta-astiazaran-pondra-en-marcha-ruta-troncal/",
+   "https://micrs.sct.gob.mx/images/DireccionesGrales/UE/Transparencia/rendicion-de-cuentas/MD/55_MD.pdf"
+  ]
+ },
+ {
+  "id": "TJ054",
+  "topic": "ridership",
+  "claim": "Riders per day carried by ~150 red calafias in Sanchez Taboada area (Camino Verde, Zapata, Reforma routes)",
+  "value": 50000,
+  "unit": "riders/day",
+  "date_of_fact": "2026-10-24",
+  "confidence": "single_source",
+  "source_urls": [
+   "https://www.elimparcial.com/tij/tijuana/2026/10/24/reprueban-tijuanenses-la-calidad-de-las-calles-de-la-ciudad/"
+  ]
+ },
+ {
+  "id": "TJ055",
+  "topic": "ridership",
+  "claim": "Agua Caliente corridor beneficiary population per saturation declaration",
+  "value": 241000,
+  "unit": "persons",
+  "date_of_fact": "2023-02-24",
+  "confidence": "single_source",
+  "source_urls": [
+   "https://www.elimparcial.com/tij/tijuana/2023/02/27/busca-imos-sustituir-a-taxis-rojos-con-autobuses/",
+   "https://zetatijuana.com/wp-content/uploads/2023/02/Periodico-10-CXXX-2023224-SECCIAN-II.pdf"
+  ]
+ },
+ {
+  "id": "TJ056",
+  "topic": "mode_share",
+  "claim": "Car share of trips, EOD 2017 (IMPLAN)",
+  "value": 48.33,
+  "unit": "percent",
+  "date_of_fact": "2017",
+  "confidence": "verified",
+  "source_urls": [
+   "https://implan.tijuana.gob.mx/implan/planes-y-programas/pdf/PIMUSTJ_VT_30-08-2019.pdf"
+  ]
+ },
+ {
+  "id": "TJ057",
+  "topic": "mode_share",
+  "claim": "Public transport share of trips, EOD 2017",
+  "value": 24.26,
+  "unit": "percent",
+  "date_of_fact": "2017",
+  "confidence": "verified",
+  "source_urls": [
+   "https://implan.tijuana.gob.mx/implan/planes-y-programas/pdf/PIMUSTJ_VT_30-08-2019.pdf"
+  ]
+ },
+ {
+  "id": "TJ058",
+  "topic": "mode_share",
+  "claim": "Walking share of trips, EOD 2017",
+  "value": 23.93,
+  "unit": "percent",
+  "date_of_fact": "2017",
+  "confidence": "verified",
+  "source_urls": [
+   "https://implan.tijuana.gob.mx/implan/planes-y-programas/pdf/PIMUSTJ_VT_30-08-2019.pdf"
+  ]
+ },
+ {
+  "id": "TJ059",
+  "topic": "mode_share",
+  "claim": "Bus share of trips (PIMUS)",
+  "value": 9.96,
+  "unit": "percent",
+  "date_of_fact": "2017",
+  "confidence": "single_source",
+  "source_urls": [
+   "https://implan.tijuana.gob.mx/implan/planes-y-programas/pdf/PIMUSTJ_VT_30-08-2019.pdf"
+  ]
+ },
+ {
+  "id": "TJ060",
+  "topic": "mode_share",
+  "claim": "Microbus share of trips (PIMUS)",
+  "value": 2.15,
+  "unit": "percent",
+  "date_of_fact": "2017",
+  "confidence": "single_source",
+  "source_urls": [
+   "https://implan.tijuana.gob.mx/implan/planes-y-programas/pdf/PIMUSTJ_VT_30-08-2019.pdf"
+  ]
+ },
+ {
+  "id": "TJ061",
+  "topic": "mode_share",
+  "claim": "Route-taxi share of trips (PIMUS)",
+  "value": 12.23,
+  "unit": "percent",
+  "date_of_fact": "2017",
+  "confidence": "single_source",
+  "source_urls": [
+   "https://implan.tijuana.gob.mx/implan/planes-y-programas/pdf/PIMUSTJ_VT_30-08-2019.pdf"
+  ]
+ },
+ {
+  "id": "TJ062",
+  "topic": "mode_share",
+  "claim": "Public transport share of commute to work, Tijuana (Census 2020, multi-response)",
+  "value": 30.95,
+  "unit": "percent",
+  "date_of_fact": "2020",
+  "confidence": "verified",
+  "source_urls": [
+   "https://www.bajacalifornia.gob.mx/Documentos/coplade/planeacion/programas/Programa%20Sectorial%20de%20Movilidad%20Sustentable.pdf"
+  ]
+ },
+ {
+  "id": "TJ063",
+  "topic": "mode_share",
+  "claim": "Car share of commute to work, Tijuana (Census 2020)",
+  "value": 58.11,
+  "unit": "percent",
+  "date_of_fact": "2020",
+  "confidence": "verified",
+  "source_urls": [
+   "https://www.bajacalifornia.gob.mx/Documentos/coplade/planeacion/programas/Programa%20Sectorial%20de%20Movilidad%20Sustentable.pdf"
+  ]
+ },
+ {
+  "id": "TJ064",
+  "topic": "mode_share",
+  "claim": "Public transport share of trips to school, Tijuana (Census 2020)",
+  "value": 27.4,
+  "unit": "percent",
+  "date_of_fact": "2020",
+  "confidence": "verified",
+  "source_urls": [
+   "https://www.bajacalifornia.gob.mx/Documentos/coplade/planeacion/programas/Programa%20Sectorial%20de%20Movilidad%20Sustentable.pdf"
+  ]
+ },
+ {
+  "id": "TJ065",
+  "topic": "mode_share",
+  "claim": "Walking share of trips to school, Tijuana (Census 2020)",
+  "value": 43.23,
+  "unit": "percent",
+  "date_of_fact": "2020",
+  "confidence": "verified",
+  "source_urls": [
+   "https://www.bajacalifornia.gob.mx/Documentos/coplade/planeacion/programas/Programa%20Sectorial%20de%20Movilidad%20Sustentable.pdf"
+  ]
+ },
+ {
+  "id": "TJ066",
+  "topic": "mode_share",
+  "claim": "Worker shuttles share of all trips in Tijuana (WRI)",
+  "value": 14,
+  "unit": "percent",
+  "date_of_fact": "2026-09-24",
+  "confidence": "verified",
+  "source_urls": [
+   "https://es.wri.org/noticias/baja-california-wri-mexico-y-nadbank-presentan-diagnostico-y-priorizan-acciones-para",
+   "https://www.uniradioinforma.com/gobierno/promueve-baja-california-modelo-transporte-moderno-sostenible-fuerza-laboral-industria-maquiladora-n905318"
+  ]
+ },
+ {
+  "id": "TJ067",
+  "topic": "mode_share",
+  "claim": "Usual mode taxi/route bus, metropolitan plan 2023-2037 survey",
+  "value": 43.61,
+  "unit": "percent of respondents",
+  "date_of_fact": "2023",
+  "confidence": "single_source",
+  "source_urls": [
+   "https://bctneus.mx/Noticia/BC/35043/dos-horas-para-llegar-al-trabajo-la-otra-cara-del-dia-mundial-sin-auto-en-tijuana"
+  ]
+ },
+ {
+  "id": "TJ068",
+  "topic": "mode_share",
+  "claim": "Usual mode taxi libre or ride-hail app, metropolitan plan survey",
+  "value": 12.48,
+  "unit": "percent of respondents",
+  "date_of_fact": "2023",
+  "confidence": "single_source",
+  "source_urls": [
+   "https://bctneus.mx/Noticia/BC/35043/dos-horas-para-llegar-al-trabajo-la-otra-cara-del-dia-mundial-sin-auto-en-tijuana"
+  ]
+ },
+ {
+  "id": "TJ069",
+  "topic": "mode_share",
+  "claim": "Public transport users as share of commuters (IMCO, census-based)",
+  "value": 28,
+  "unit": "percent",
+  "date_of_fact": "2026-10",
+  "confidence": "single_source",
+  "source_urls": [
+   "https://imco.org.mx/wp-content/uploads/2026/10/Investigacion_Costo-del-trafico-2026.pdf",
+   "https://www.uniradiobaja.com/sociedad/el-trafico-le-cuesta-baja-california-9-mil-559-millones-pesos-ano-tijuana-cuarto-lugar-nacional-n909622"
+  ]
+ },
+ {
+  "id": "TJ070",
+  "topic": "fleet",
+  "claim": "Registered route-taxi vehicles in Tijuana (IMOS)",
+  "value": 2861,
+  "unit": "vehicles",
+  "date_of_fact": "2023",
+  "confidence": "single_source",
+  "source_urls": [
+   "https://zetatijuana.com/2023/12/cuatro-horas-en-transporte-publico-pierden-usuarios-en-tijuana/"
+  ]
+ },
+ {
+  "id": "TJ071",
+  "topic": "fleet",
+  "claim": "Estimated urban route vans (Urvan type) in metro area (IMOS director estimate)",
+  "value": 4000,
+  "unit": "vehicles",
+  "date_of_fact": "2024-03",
+  "confidence": "single_source",
+  "source_urls": [
+   "https://www.elimparcial.com/tij/tijuana/2024/03/31/obras-sin-finalizar-y-rezago-de-unidades-separan-mejoria-de-transporte-publico/"
+  ]
+ },
+ {
+  "id": "TJ072",
+  "topic": "fleet",
+  "claim": "Estimated total public transport units in Tijuana metro incl. shuttles, buses, route taxis (IMOS)",
+  "value": 12000,
+  "unit": "vehicles",
+  "date_of_fact": "2024-03",
+  "confidence": "single_source",
+  "source_urls": [
+   "https://www.elimparcial.com/tij/tijuana/2024/03/31/obras-sin-finalizar-y-rezago-de-unidades-separan-mejoria-de-transporte-publico/"
+  ]
+ },
+ {
+  "id": "TJ073",
+  "topic": "fleet",
+  "claim": "Registered taxis libres in Tijuana",
+  "value": 5199,
+  "unit": "vehicles",
+  "date_of_fact": "2023",
+  "confidence": "single_source",
+  "source_urls": [
+   "https://zetatijuana.com/2023/12/cuatro-horas-en-transporte-publico-pierden-usuarios-en-tijuana/"
+  ]
+ },
+ {
+  "id": "TJ074",
+  "topic": "fleet",
+  "claim": "Taxi-libre permits issued metro-wide (IMOS estimate)",
+  "value": 7000,
+  "unit": "permits",
+  "date_of_fact": "2024-03",
+  "confidence": "single_source",
+  "source_urls": [
+   "https://www.elimparcial.com/tij/tijuana/2024/03/31/obras-sin-finalizar-y-rezago-de-unidades-separan-mejoria-de-transporte-publico/"
+  ]
+ },
+ {
+  "id": "TJ075",
+  "topic": "fleet",
+  "claim": "Public-transport units (PIMUS padron): 3,559 minibuses/buses + 7,449 taxis with route/fixed fare",
+  "value": 11008,
+  "unit": "vehicles",
+  "date_of_fact": "2019",
+  "confidence": "single_source",
+  "source_urls": [
+   "https://implan.tijuana.gob.mx/implan/planes-y-programas/pdf/PIMUSTJ_VT_30-08-2019.pdf"
+  ]
+ },
+ {
+  "id": "TJ076",
+  "topic": "fleet",
+  "claim": "Units actually operating per municipal transport office (of 16,689 permits): taxis 7,870, buses 3,714, personnel 1,721",
+  "value": 13305,
+  "unit": "vehicles",
+  "date_of_fact": "2018-08-30",
+  "confidence": "single_source",
+  "source_urls": [
+   "http://www.pasajero7.com/transportistas-tijuana-tendran-renovar-sus-unidades/"
+  ]
+ },
+ {
+  "id": "TJ077",
+  "topic": "fleet",
+  "claim": "Concessioned mass-transit routes in Tijuana (14 companies/associations)",
+  "value": 108,
+  "unit": "routes",
+  "date_of_fact": "2019",
+  "confidence": "verified",
+  "source_urls": [
+   "https://implan.tijuana.gob.mx/implan/planes-y-programas/pdf/PIMUSTJ_VT_30-08-2019.pdf",
+   "https://zetatijuana.com/2023/12/cuatro-horas-en-transporte-publico-pierden-usuarios-en-tijuana/"
+  ]
+ },
+ {
+  "id": "TJ078",
+  "topic": "fleet",
+  "claim": "Public transport routes in Tijuana per IMOS fact sheet",
+  "value": 128,
+  "unit": "routes",
+  "date_of_fact": "2023",
+  "confidence": "single_source",
+  "source_urls": [
+   "https://zetatijuana.com/2023/12/cuatro-horas-en-transporte-publico-pierden-usuarios-en-tijuana/"
+  ]
+ },
+ {
+  "id": "TJ079",
+  "topic": "fleet",
+  "claim": "Mass-transit route network length inside Tijuana municipality",
+  "value": 5394.96,
+  "unit": "route-km",
+  "date_of_fact": "2022",
+  "confidence": "single_source",
+  "source_urls": [
+   "https://www.bajacalifornia.gob.mx/Documentos/coplade/planeacion/programas/Programa%20Sectorial%20de%20Movilidad%20Sustentable.pdf"
+  ]
+ },
+ {
+  "id": "TJ080",
+  "topic": "fleet",
+  "claim": "Route-taxi route network length inside Tijuana municipality (95% of state total)",
+  "value": 5358,
+  "unit": "route-km",
+  "date_of_fact": "2022",
+  "confidence": "single_source",
+  "source_urls": [
+   "https://www.bajacalifornia.gob.mx/Documentos/coplade/planeacion/programas/Programa%20Sectorial%20de%20Movilidad%20Sustentable.pdf"
+  ]
+ },
+ {
+  "id": "TJ081",
+  "topic": "fleet",
+  "claim": "Corredor Agua Caliente black buses in service",
+  "value": 76,
+  "unit": "buses",
+  "date_of_fact": "2025-11-24",
+  "confidence": "verified",
+  "source_urls": [
+   "https://zetatijuana.com/2025/11/pese-aumento-de-usuarios-imos-no-introducira-mas-unidades-de-transporte-a-ruta-agua-caliente/",
+   "https://zetatijuana.com/2024/10/corredor-agua-caliente-insuficiente-y-enganoso/"
+  ]
+ },
+ {
+  "id": "TJ082",
+  "topic": "fleet",
+  "claim": "Transporte Violeta units in Tijuana (incl. Agua Caliente and Natura)",
+  "value": 21,
+  "unit": "buses",
+  "date_of_fact": "2025-09",
+  "confidence": "verified",
+  "source_urls": [
+   "https://www.elimparcial.com/tij/tijuana/2025/09/05/mujeres-de-uabc-itt-y-en-general-seran-beneficiadas-por-ampliacion-de-la-ruta-violeta/",
+   "https://zetatijuana.com/2025/11/pese-aumento-de-usuarios-imos-no-introducira-mas-unidades-de-transporte-a-ruta-agua-caliente/"
+  ]
+ },
+ {
+  "id": "TJ083",
+  "topic": "fleet",
+  "claim": "Transporte Violeta units statewide on 10 routes",
+  "value": 47,
+  "unit": "buses",
+  "date_of_fact": "2026-02-21",
+  "confidence": "verified",
+  "source_urls": [
+   "https://www.elimparcial.com/mxl/mexicali/2026/02/21/impulsa-gobernadora-marina-del-pilar-programas-y-nuevas-rutas-de-transporte-para-mejorar-la-movilidad-en-baja-california/",
+   "https://www.elimparcial.com/tij/tijuana/2026/03/12/ruta-violeta-moviliza-mas-de-5-millones-de-personas-al-ano-en-tijuana/"
+  ]
+ },
+ {
+  "id": "TJ084",
+  "topic": "fleet",
+  "claim": "Agua Caliente corridor planned buses (100 pax each) per saturation declaration",
+  "value": 100,
+  "unit": "buses",
+  "date_of_fact": "2023-02-24",
+  "confidence": "single_source",
+  "source_urls": [
+   "https://www.elimparcial.com/tij/tijuana/2023/02/27/busca-imos-sustituir-a-taxis-rojos-con-autobuses/"
+  ]
+ },
+ {
+  "id": "TJ085",
+  "topic": "fleet",
+  "claim": "Agua Caliente new bus unit cost (upper bound; range 7-8 million)",
+  "value": 8000000,
+  "unit": "MXN per bus",
+  "date_of_fact": "2025-11-24",
+  "confidence": "single_source",
+  "source_urls": [
+   "https://zetatijuana.com/2025/11/pese-aumento-de-usuarios-imos-no-introducira-mas-unidades-de-transporte-a-ruta-agua-caliente/"
+  ]
+ },
+ {
+  "id": "TJ086",
+  "topic": "fleet",
+  "claim": "SITT units circulating",
+  "value": 8,
+  "unit": "buses",
+  "date_of_fact": "2026-09-17",
+  "confidence": "single_source",
+  "source_urls": [
+   "https://www.uniradiobaja.com/sociedad/video-ayuntamiento-tijuana-inicia-proceso-transferir-operacion-sitt-gobierno-baja-california-n904540"
+  ]
+ },
+ {
+  "id": "TJ087",
+  "topic": "fleet",
+  "claim": "SITT units circulating (earlier reports)",
+  "value": 2,
+  "unit": "buses",
+  "date_of_fact": "2024-10",
+  "confidence": "verified",
+  "source_urls": [
+   "https://zetatijuana.com/2024/10/corredor-agua-caliente-insuficiente-y-enganoso/",
+   "https://es.wikipedia.org/wiki/Sistema_Integral_de_Transporte_de_Tijuana"
+  ]
+ },
+ {
+  "id": "TJ088",
+  "topic": "fleet",
+  "claim": "SITT planned articulated buses (plus 100 feeders)",
+  "value": 45,
+  "unit": "buses",
+  "date_of_fact": "2016-11",
+  "confidence": "verified",
+  "source_urls": [
+   "https://zetatijuana.com/2016/11/incompleta-astiazaran-pondra-en-marcha-ruta-troncal/",
+   "https://micrs.sct.gob.mx/images/DireccionesGrales/UE/Transparencia/rendicion-de-cuentas/MD/55_MD.pdf"
+  ]
+ },
+ {
+  "id": "TJ089",
+  "topic": "fleet",
+  "claim": "Red-and-black route taxis among three groups on Blvd Diaz Ordaz/Agua Caliente before corridor",
+  "value": 900,
+  "unit": "vehicles",
+  "date_of_fact": "2022-08",
+  "confidence": "single_source",
+  "source_urls": [
+   "https://esquina32.info/2022/08/taxis-rojo-y-negro-seran-retirados-del-bulevar-piden-claridad-en-el-proyecto/"
+  ]
+ },
+ {
+  "id": "TJ090",
+  "topic": "fleet",
+  "claim": "Worker-shuttle vehicles registered with IMOS (4,132 authorized)",
+  "value": 3527,
+  "unit": "vehicles",
+  "date_of_fact": "2026-09-24",
+  "confidence": "verified",
+  "source_urls": [
+   "https://es.wri.org/noticias/baja-california-wri-mexico-y-nadbank-presentan-diagnostico-y-priorizan-acciones-para",
+   "https://www.pasajero7.com/mexico-necesita-integrar-el-transporte-de-personal-a-su-politica-de-movilidad/"
+  ]
+ },
+ {
+  "id": "TJ091",
+  "topic": "fleet",
+  "claim": "Worker-shuttle units statewide urban (sectoral program), typical 44-pax buses",
+  "value": 3283,
+  "unit": "vehicles",
+  "date_of_fact": "2022",
+  "confidence": "single_source",
+  "source_urls": [
+   "https://www.bajacalifornia.gob.mx/Documentos/coplade/planeacion/programas/Programa%20Sectorial%20de%20Movilidad%20Sustentable.pdf"
+  ]
+ },
+ {
+  "id": "TJ092",
+  "topic": "fleet",
+  "claim": "Worker-shuttle vehicles under 23 concessions (2019)",
+  "value": 2411,
+  "unit": "vehicles",
+  "date_of_fact": "2019",
+  "confidence": "single_source",
+  "source_urls": [
+   "https://www.eluniversal.com.mx/nacion/maquiladoras-trasnacionales-ahorran-costa-de-vidas-mexicanas/"
+  ]
+ },
+ {
+  "id": "TJ093",
+  "topic": "fleet",
+  "claim": "Ride-hail (Uber+DiDi) vehicles in Baja California (of ~70,000 transport vehicles), more than",
+  "value": 30000,
+  "unit": "vehicles",
+  "date_of_fact": "2026-07",
+  "confidence": "single_source",
+  "source_urls": [
+   "https://www.uniradioinforma.com/sociedad/raiteros-tijuana-son-como-operan-advierte-imos-ciudadania-n894787"
+  ]
+ },
+ {
+  "id": "TJ094",
+  "topic": "fleet",
+  "claim": "Active platform drivers in BC at end of 2025 (20,395 had applied for badge)",
+  "value": 30300,
+  "unit": "drivers",
+  "date_of_fact": "2025-12-31",
+  "confidence": "single_source",
+  "source_urls": [
+   "https://www.elimparcial.com/mexico/2026/01/01/hasta-60-mil-pesos-de-multa-a-conductores-de-uber-y-didi-que-operen-sin-registro-una-sancion-que-busca-frenar-el-transporte-pirata-y-obligar-a-miles-de-choferes-a-regularizarse-ante-la-autoridad/"
+  ]
+ },
+ {
+  "id": "TJ095",
+  "topic": "fleet",
+  "claim": "Route taxis replaced 2:1 by Sprinter vans in 2-por-1 pilot, Tijuana and Rosarito (50 Urvans -> 25 Sprinters)",
+  "value": 25,
+  "unit": "vehicles",
+  "date_of_fact": "2025-05-19",
+  "confidence": "single_source",
+  "source_urls": [
+   "https://www.tijuanaenlinea.com/a-bc/2025/05/19/sustituyen-50-taxis-por-25-sprinters-para-mejorar-traslados-en-tijuana-y-rosarito/"
+  ]
+ },
+ {
+  "id": "TJ096",
+  "topic": "fleet",
+  "claim": "Colonias without public transport (of 853; 186 partial, 625 covered)",
+  "value": 42,
+  "unit": "colonias",
+  "date_of_fact": "2019",
+  "confidence": "verified",
+  "source_urls": [
+   "https://implan.tijuana.gob.mx/implan/planes-y-programas/pdf/PIMUSTJ_VT_30-08-2019.pdf",
+   "https://zetatijuana.com/2023/12/cuatro-horas-en-transporte-publico-pierden-usuarios-en-tijuana/"
+  ]
+ },
+ {
+  "id": "TJ097",
+  "topic": "vehicle",
+  "claim": "Share of all public-transport units older than 10 years",
+  "value": 67,
+  "unit": "percent",
+  "date_of_fact": "2018-08-30",
+  "confidence": "single_source",
+  "source_urls": [
+   "http://www.pasajero7.com/transportistas-tijuana-tendran-renovar-sus-unidades/"
+  ]
+ },
+ {
+  "id": "TJ098",
+  "topic": "vehicle",
+  "claim": "Worker-shuttle fleet average age",
+  "value": 13,
+  "unit": "years",
+  "date_of_fact": "2026-09-24",
+  "confidence": "verified",
+  "source_urls": [
+   "https://es.wri.org/noticias/baja-california-wri-mexico-y-nadbank-presentan-diagnostico-y-priorizan-acciones-para",
+   "https://www.pasajero7.com/mexico-necesita-integrar-el-transporte-de-personal-a-su-politica-de-movilidad/"
+  ]
+ },
+ {
+  "id": "TJ099",
+  "topic": "vehicle",
+  "claim": "Worker-shuttle fleet share older than 15 years",
+  "value": 42,
+  "unit": "percent",
+  "date_of_fact": "2026-09-24",
+  "confidence": "verified",
+  "source_urls": [
+   "https://es.wri.org/noticias/baja-california-wri-mexico-y-nadbank-presentan-diagnostico-y-priorizan-acciones-para",
+   "https://www.pasajero7.com/mexico-necesita-integrar-el-transporte-de-personal-a-su-politica-de-movilidad/"
+  ]
+ },
+ {
+  "id": "TJ100",
+  "topic": "vehicle",
+  "claim": "Worker-shuttle fleet share diesel",
+  "value": 84.1,
+  "unit": "percent",
+  "date_of_fact": "2026-09-24",
+  "confidence": "verified",
+  "source_urls": [
+   "https://es.wri.org/noticias/baja-california-wri-mexico-y-nadbank-presentan-diagnostico-y-priorizan-acciones-para",
+   "https://www.pasajero7.com/mexico-necesita-integrar-el-transporte-de-personal-a-su-politica-de-movilidad/"
+  ]
+ },
+ {
+  "id": "TJ101",
+  "topic": "vehicle",
+  "claim": "Worker-shuttle fleet share converted (ex-US) school buses",
+  "value": 45,
+  "unit": "percent",
+  "date_of_fact": "2026-09-24",
+  "confidence": "verified",
+  "source_urls": [
+   "https://es.wri.org/noticias/baja-california-wri-mexico-y-nadbank-presentan-diagnostico-y-priorizan-acciones-para",
+   "https://www.pasajero7.com/mexico-necesita-integrar-el-transporte-de-personal-a-su-politica-de-movilidad/"
+  ]
+ },
+ {
+  "id": "TJ102",
+  "topic": "vehicle",
+  "claim": "Maximum age of vehicle when substituted/activated under municipal regulation",
+  "value": 7,
+  "unit": "years",
+  "date_of_fact": "2020-04-03",
+  "confidence": "single_source",
+  "source_urls": [
+   "https://www.tijuana.gob.mx/normatividad/documentos/Reglamentos/RM_TransportePublico_TJ-BC_03042020.pdf"
+  ]
+ },
+ {
+  "id": "TJ103",
+  "topic": "vehicle",
+  "claim": "Maximum age of ride-hail vehicle to register",
+  "value": 6,
+  "unit": "years",
+  "date_of_fact": "2025-03",
+  "confidence": "single_source",
+  "source_urls": [
+   "https://www.elimparcial.com/mexico/2026/01/01/hasta-60-mil-pesos-de-multa-a-conductores-de-uber-y-didi-que-operen-sin-registro-una-sancion-que-busca-frenar-el-transporte-pirata-y-obligar-a-miles-de-choferes-a-regularizarse-ante-la-autoridad/"
+  ]
+ },
+ {
+  "id": "TJ104",
+  "topic": "capacity",
+  "claim": "Route taxi capacity, upper bound (range 5-12)",
+  "value": 12,
+  "unit": "passengers",
+  "date_of_fact": "2019",
+  "confidence": "single_source",
+  "source_urls": [
+   "https://implan.tijuana.gob.mx/implan/planes-y-programas/pdf/PIMUSTJ_VT_30-08-2019.pdf"
+  ]
+ },
+ {
+  "id": "TJ105",
+  "topic": "capacity",
+  "claim": "Calafia capacity, upper bound (range 16-30)",
+  "value": 30,
+  "unit": "passengers",
+  "date_of_fact": "2019",
+  "confidence": "single_source",
+  "source_urls": [
+   "https://implan.tijuana.gob.mx/implan/planes-y-programas/pdf/PIMUSTJ_VT_30-08-2019.pdf"
+  ]
+ },
+ {
+  "id": "TJ106",
+  "topic": "capacity",
+  "claim": "Microbus capacity, upper bound typical (range 10-19)",
+  "value": 19,
+  "unit": "passengers",
+  "date_of_fact": "2019",
+  "confidence": "single_source",
+  "source_urls": [
+   "https://implan.tijuana.gob.mx/implan/planes-y-programas/pdf/PIMUSTJ_VT_30-08-2019.pdf"
+  ]
+ },
+ {
+  "id": "TJ107",
+  "topic": "capacity",
+  "claim": "Conventional bus capacity, upper bound (range 16-46)",
+  "value": 46,
+  "unit": "passengers",
+  "date_of_fact": "2019",
+  "confidence": "single_source",
+  "source_urls": [
+   "https://implan.tijuana.gob.mx/implan/planes-y-programas/pdf/PIMUSTJ_VT_30-08-2019.pdf"
+  ]
+ },
+ {
+  "id": "TJ108",
+  "topic": "capacity",
+  "claim": "Agua Caliente corridor bus capacity",
+  "value": 100,
+  "unit": "passengers",
+  "date_of_fact": "2023-02",
+  "confidence": "verified",
+  "source_urls": [
+   "https://www.elimparcial.com/tij/tijuana/2023/02/27/busca-imos-sustituir-a-taxis-rojos-con-autobuses/",
+   "https://puntonorte.info/2023/11/08/adios-vaquero-arrancan-los-camiones-que-reemplazaran-a-los-taxis-rojos-comienza-una-nueva-historia-dice-marina/"
+  ]
+ },
+ {
+  "id": "TJ109",
+  "topic": "capacity",
+  "claim": "Worker-shuttle bus typical capacity",
+  "value": 44,
+  "unit": "passengers",
+  "date_of_fact": "2022",
+  "confidence": "single_source",
+  "source_urls": [
+   "https://www.bajacalifornia.gob.mx/Documentos/coplade/planeacion/programas/Programa%20Sectorial%20de%20Movilidad%20Sustentable.pdf"
+  ]
+ },
+ {
+  "id": "TJ110",
+  "topic": "headway",
+  "claim": "Transporte Violeta Tijuana route 1 headway (16 units, 22 km)",
+  "value": 10,
+  "unit": "minutes",
+  "date_of_fact": "undated (c.2022-24)",
+  "confidence": "single_source",
+  "source_urls": [
+   "https://www.bajacalifornia.gob.mx/Documentos/imos/Ruta%20Transporte%20Violeta.pdf"
+  ]
+ },
+ {
+  "id": "TJ111",
+  "topic": "headway",
+  "claim": "Transporte Violeta Tijuana route 2 headway, upper bound (15-20; 6 units, 26.7 km)",
+  "value": 20,
+  "unit": "minutes",
+  "date_of_fact": "undated",
+  "confidence": "single_source",
+  "source_urls": [
+   "https://www.bajacalifornia.gob.mx/Documentos/imos/Ruta%20Transporte%20Violeta.pdf"
+  ]
+ },
+ {
+  "id": "TJ112",
+  "topic": "headway",
+  "claim": "Transporte Violeta Rosarito headway, upper bound (15-20; 8 units, 26 km)",
+  "value": 20,
+  "unit": "minutes",
+  "date_of_fact": "undated",
+  "confidence": "single_source",
+  "source_urls": [
+   "https://www.bajacalifornia.gob.mx/Documentos/imos/Ruta%20Transporte%20Violeta.pdf"
+  ]
+ },
+ {
+  "id": "TJ113",
+  "topic": "headway",
+  "claim": "Transporte Violeta Tecate headway (6 units, 31 km)",
+  "value": 20,
+  "unit": "minutes",
+  "date_of_fact": "undated",
+  "confidence": "single_source",
+  "source_urls": [
+   "https://www.bajacalifornia.gob.mx/Documentos/imos/Ruta%20Transporte%20Violeta.pdf"
+  ]
+ },
+ {
+  "id": "TJ114",
+  "topic": "headway",
+  "claim": "Observed max wait for Violeta bus on Agua Caliente",
+  "value": 40,
+  "unit": "minutes",
+  "date_of_fact": "2024-10-21",
+  "confidence": "single_source",
+  "source_urls": [
+   "https://zetatijuana.com/2024/10/corredor-agua-caliente-insuficiente-y-enganoso/"
+  ]
+ },
+ {
+  "id": "TJ115",
+  "topic": "headway",
+  "claim": "Agua Caliente corridor planned peak headway (off-peak up to 20)",
+  "value": 5,
+  "unit": "minutes",
+  "date_of_fact": "2022-2023",
+  "confidence": "single_source",
+  "source_urls": [
+   "https://zetatijuana.com/2024/10/corredor-agua-caliente-insuficiente-y-enganoso/"
+  ]
+ },
+ {
+  "id": "TJ116",
+  "topic": "headway",
+  "claim": "Observed midday max wait, Agua Caliente black buses",
+  "value": 20,
+  "unit": "minutes",
+  "date_of_fact": "2024-10-21",
+  "confidence": "anecdotal",
+  "source_urls": [
+   "https://zetatijuana.com/2024/10/corredor-agua-caliente-insuficiente-y-enganoso/"
+  ]
+ },
+ {
+  "id": "TJ117",
+  "topic": "headway",
+  "claim": "SITT trunk route headway, upper bound (25-40)",
+  "value": 40,
+  "unit": "minutes",
+  "date_of_fact": "2025",
+  "confidence": "single_source",
+  "source_urls": [
+   "https://es.wikipedia.org/wiki/Sistema_Integral_de_Transporte_de_Tijuana"
+  ]
+ },
+ {
+  "id": "TJ118",
+  "topic": "headway",
+  "claim": "Relocated red-and-black taxi routes Zona Este initial headway, upper bound (15-20)",
+  "value": 20,
+  "unit": "minutes",
+  "date_of_fact": "2024-06",
+  "confidence": "single_source",
+  "source_urls": [
+   "https://www.elimparcial.com/tij/tijuana/2024/06/18/taxis-rojo-y-negro-inician-nuevas-rutas-en-la-zona-este-de-tijuana/",
+   "https://www.debate.com.mx/bajacalifornia/Tijuana-tiene-nuevas-rutas-de-taxis-Rojo-y-Negro-estos-son-los-horarios-y-colonias-por-las-que-circulara-el-transporte-20240626-0016.html"
+  ]
+ },
+ {
+  "id": "TJ119",
+  "topic": "headway",
+  "claim": "Valle de las Palmas - Centro bus (24 de Febrero) headway",
+  "value": 15,
+  "unit": "minutes",
+  "date_of_fact": "2025",
+  "confidence": "anecdotal",
+  "source_urls": [
+   "https://moovitapp.com/index/es-419/transporte_p%C3%BAblico-line-VALLE_DE_LAS_PALMAS_CENTRO-Tijuana-6103-1936105-32904207-0"
+  ]
+ },
+ {
+  "id": "TJ120",
+  "topic": "headway",
+  "claim": "Suburbaja Tijuana-Tecate approximate headway",
+  "value": 60,
+  "unit": "minutes",
+  "date_of_fact": "2026",
+  "confidence": "anecdotal",
+  "source_urls": [
+   "https://www.pasajeroapp.com/rutas/AGACT"
+  ]
+ },
+ {
+  "id": "TJ121",
+  "topic": "headway",
+  "claim": "Typical wait at route-taxi origin until vehicle fills (good conditions, under)",
+  "value": 15,
+  "unit": "minutes",
+  "date_of_fact": "2024",
+  "confidence": "anecdotal",
+  "source_urls": [
+   "https://wheretheroadforks.com/taking-taxis-and-using-uber-in-tijuana/"
+  ]
+ },
+ {
+  "id": "TJ122",
+  "topic": "headway",
+  "claim": "Reported peak-evening queue wait at downtown taxi stands for east/south routes",
+  "value": 120,
+  "unit": "minutes",
+  "date_of_fact": "2024-10-21",
+  "confidence": "anecdotal",
+  "source_urls": [
+   "https://zetatijuana.com/2024/10/corredor-agua-caliente-insuficiente-y-enganoso/",
+   "https://zetatijuana.com/2023/12/cuatro-horas-en-transporte-publico-pierden-usuarios-en-tijuana/"
+  ]
+ },
+ {
+  "id": "TJ123",
+  "topic": "hours",
+  "claim": "Transporte Violeta Tijuana service start (ends 20:00)",
+  "value": 5.5,
+  "unit": "hour of day",
+  "date_of_fact": "undated",
+  "confidence": "single_source",
+  "source_urls": [
+   "https://www.bajacalifornia.gob.mx/Documentos/imos/Ruta%20Transporte%20Violeta.pdf"
+  ]
+ },
+ {
+  "id": "TJ124",
+  "topic": "hours",
+  "claim": "Transporte Violeta Tijuana service end",
+  "value": 20,
+  "unit": "hour of day",
+  "date_of_fact": "undated",
+  "confidence": "single_source",
+  "source_urls": [
+   "https://www.bajacalifornia.gob.mx/Documentos/imos/Ruta%20Transporte%20Violeta.pdf"
+  ]
+ },
+ {
+  "id": "TJ125",
+  "topic": "hours",
+  "claim": "Typical general public transport service window end (05:00-20:00 with exceptions)",
+  "value": 20,
+  "unit": "hour of day",
+  "date_of_fact": "2026",
+  "confidence": "anecdotal",
+  "source_urls": [
+   "https://pasajeroapp.com/nuevos-usuarios"
+  ]
+ },
+ {
+  "id": "TJ126",
+  "topic": "hours",
+  "claim": "Red-and-black Zona Este routes service start (04:00-22:00)",
+  "value": 4,
+  "unit": "hour of day",
+  "date_of_fact": "2024-06",
+  "confidence": "single_source",
+  "source_urls": [
+   "https://www.debate.com.mx/bajacalifornia/Tijuana-tiene-nuevas-rutas-de-taxis-Rojo-y-Negro-estos-son-los-horarios-y-colonias-por-las-que-circulara-el-transporte-20240626-0016.html"
+  ]
+ },
+ {
+  "id": "TJ127",
+  "topic": "hours",
+  "claim": "Red-and-black Zona Este routes service end",
+  "value": 22,
+  "unit": "hour of day",
+  "date_of_fact": "2024-06",
+  "confidence": "single_source",
+  "source_urls": [
+   "https://www.debate.com.mx/bajacalifornia/Tijuana-tiene-nuevas-rutas-de-taxis-Rojo-y-Negro-estos-son-los-horarios-y-colonias-por-las-que-circulara-el-transporte-20240626-0016.html"
+  ]
+ },
+ {
+  "id": "TJ128",
+  "topic": "hours",
+  "claim": "Suburbaja weekday service start (05:00-21:00)",
+  "value": 5,
+  "unit": "hour of day",
+  "date_of_fact": "2026",
+  "confidence": "single_source",
+  "source_urls": [
+   "https://tijuanaenruta.com/en/transit/suburbaja"
+  ]
+ },
+ {
+  "id": "TJ129",
+  "topic": "hours",
+  "claim": "Suburbaja weekday service end",
+  "value": 21,
+  "unit": "hour of day",
+  "date_of_fact": "2026",
+  "confidence": "single_source",
+  "source_urls": [
+   "https://tijuanaenruta.com/en/transit/suburbaja"
+  ]
+ },
+ {
+  "id": "TJ130",
+  "topic": "hours",
+  "claim": "Valle de las Palmas - Centro weekday last trip (~23:55; first 05:00)",
+  "value": 23.92,
+  "unit": "hour of day",
+  "date_of_fact": "2025",
+  "confidence": "anecdotal",
+  "source_urls": [
+   "https://moovitapp.com/index/es-419/transporte_p%C3%BAblico-line-VALLE_DE_LAS_PALMAS_CENTRO-Tijuana-6103-1936105-32904207-0"
+  ]
+ },
+ {
+  "id": "TJ131",
+  "topic": "hours",
+  "claim": "Santa Fe - UABC/ITT temporary route service end (04:00-22:00; 18 buses)",
+  "value": 22,
+  "unit": "hour of day",
+  "date_of_fact": "2026-09-15",
+  "confidence": "single_source",
+  "source_urls": [
+   "https://ndtnoticiasdetijuana.com/ruta-santa-fe-uabc-tecnologico-tijuana/",
+   "https://alfredoalvarez.mx/habilita-imos-ruta-temporal-directa-de-santa-fe-a-uabc-y-tecnologico-de-tijuana/"
+  ]
+ },
+ {
+  "id": "TJ132",
+  "topic": "hours",
+  "claim": "Last service hour during Feb 22 2026 violence-related withdrawal (service 15:00-19:00)",
+  "value": 19,
+  "unit": "hour of day",
+  "date_of_fact": "2026-02-22",
+  "confidence": "verified",
+  "source_urls": [
+   "https://www.elimparcial.com/tij/tijuana/2026/02/23/imos-reanuda-transporte-publico-y-de-personal-en-baja-california-ultimo-servicio-hasta-las-1900-horas/",
+   "https://el-mexicano.com.mx/Noticia/Tijuana/90190/Afectados-200-mil-pasajeros-del-transporte-p%C3%BAblico-en-Tijuana-por-retiro-de-unidades"
+  ]
+ },
+ {
+  "id": "TJ133",
+  "topic": "hours",
+  "claim": "PedWest/El Chaparral northbound pedestrian hours end (06:00-14:00)",
+  "value": 14,
+  "unit": "hour of day",
+  "date_of_fact": "2026-02-28",
+  "confidence": "single_source",
+  "source_urls": [
+   "https://www.infobae.com/mexico/2026/02/28/garitas-de-tijuana-como-esta-la-linea-este-28-de-febrero/"
+  ]
+ },
+ {
+  "id": "TJ134",
+  "topic": "travel_time",
+  "claim": "Average one-way travel time for routes linking periphery to attractors (PIMUS)",
+  "value": 120,
+  "unit": "minutes",
+  "date_of_fact": "2019",
+  "confidence": "single_source",
+  "source_urls": [
+   "https://implan.tijuana.gob.mx/implan/planes-y-programas/pdf/PIMUSTJ_VT_30-08-2019.pdf"
+  ]
+ },
+ {
+  "id": "TJ135",
+  "topic": "travel_time",
+  "claim": "Average public-transport commute to work (IMCO 2026)",
+  "value": 39.2,
+  "unit": "minutes",
+  "date_of_fact": "2026-10",
+  "confidence": "single_source",
+  "source_urls": [
+   "https://imco.org.mx/wp-content/uploads/2026/10/Investigacion_Costo-del-trafico-2026.pdf",
+   "https://www.uniradiobaja.com/sociedad/el-trafico-le-cuesta-baja-california-9-mil-559-millones-pesos-ano-tijuana-cuarto-lugar-nacional-n909622"
+  ]
+ },
+ {
+  "id": "TJ136",
+  "topic": "travel_time",
+  "claim": "Average car commute to work (IMCO 2026)",
+  "value": 36.1,
+  "unit": "minutes",
+  "date_of_fact": "2026-10",
+  "confidence": "single_source",
+  "source_urls": [
+   "https://imco.org.mx/wp-content/uploads/2026/10/Investigacion_Costo-del-trafico-2026.pdf",
+   "https://www.uniradiobaja.com/sociedad/el-trafico-le-cuesta-baja-california-9-mil-559-millones-pesos-ano-tijuana-cuarto-lugar-nacional-n909622"
+  ]
+ },
+ {
+  "id": "TJ137",
+  "topic": "travel_time",
+  "claim": "Average public-transport trip to school (IMCO 2026)",
+  "value": 28.5,
+  "unit": "minutes",
+  "date_of_fact": "2026-10",
+  "confidence": "single_source",
+  "source_urls": [
+   "https://imco.org.mx/wp-content/uploads/2026/10/Investigacion_Costo-del-trafico-2026.pdf"
+  ]
+ },
+ {
+  "id": "TJ138",
+  "topic": "travel_time",
+  "claim": "Annual hours lost to congestion by public-transport users (car users 108)",
+  "value": 124,
+  "unit": "hours/year",
+  "date_of_fact": "2026-10",
+  "confidence": "single_source",
+  "source_urls": [
+   "https://imco.org.mx/wp-content/uploads/2026/10/Investigacion_Costo-del-trafico-2026.pdf",
+   "https://www.uniradiobaja.com/sociedad/el-trafico-le-cuesta-baja-california-9-mil-559-millones-pesos-ano-tijuana-cuarto-lugar-nacional-n909622"
+  ]
+ },
+ {
+  "id": "TJ139",
+  "topic": "travel_time",
+  "claim": "Average bus trip time 2017",
+  "value": 30.77,
+  "unit": "minutes",
+  "date_of_fact": "2017",
+  "confidence": "single_source",
+  "source_urls": [
+   "https://zetatijuana.com/2023/12/cuatro-horas-en-transporte-publico-pierden-usuarios-en-tijuana/"
+  ]
+ },
+ {
+  "id": "TJ140",
+  "topic": "travel_time",
+  "claim": "Average minibus trip time 2017",
+  "value": 75,
+  "unit": "minutes",
+  "date_of_fact": "2017",
+  "confidence": "single_source",
+  "source_urls": [
+   "https://zetatijuana.com/2023/12/cuatro-horas-en-transporte-publico-pierden-usuarios-en-tijuana/"
+  ]
+ },
+ {
+  "id": "TJ141",
+  "topic": "travel_time",
+  "claim": "Average worker-shuttle trip time 2017",
+  "value": 40,
+  "unit": "minutes",
+  "date_of_fact": "2017",
+  "confidence": "single_source",
+  "source_urls": [
+   "https://zetatijuana.com/2023/12/cuatro-horas-en-transporte-publico-pierden-usuarios-en-tijuana/"
+  ]
+ },
+ {
+  "id": "TJ142",
+  "topic": "travel_time",
+  "claim": "Average route-taxi trip time 2017",
+  "value": 35.72,
+  "unit": "minutes",
+  "date_of_fact": "2017",
+  "confidence": "single_source",
+  "source_urls": [
+   "https://zetatijuana.com/2023/12/cuatro-horas-en-transporte-publico-pierden-usuarios-en-tijuana/"
+  ]
+ },
+ {
+  "id": "TJ143",
+  "topic": "travel_time",
+  "claim": "Valle de las Palmas - Centro bus end-to-end time (74 stops)",
+  "value": 100,
+  "unit": "minutes",
+  "date_of_fact": "2025",
+  "confidence": "anecdotal",
+  "source_urls": [
+   "https://moovitapp.com/index/es-419/transporte_p%C3%BAblico-line-VALLE_DE_LAS_PALMAS_CENTRO-Tijuana-6103-1936105-32904207-0"
+  ]
+ },
+ {
+  "id": "TJ144",
+  "topic": "travel_time",
+  "claim": "UABC Valle de las Palmas student daily commute (more than)",
+  "value": 120,
+  "unit": "minutes/day",
+  "date_of_fact": "2025-09-06",
+  "confidence": "anecdotal",
+  "source_urls": [
+   "https://bajanews.mx/Cali-Baja/46499/Transporte-Violeta-amplia-rutas-en-Tijuana-pero-estudiantes-de-Valle-de-las-Palmas-siguen-olvidadas"
+  ]
+ },
+ {
+  "id": "TJ145",
+  "topic": "travel_time",
+  "claim": "Agua Caliente corridor Centro - Bit Center",
+  "value": 30,
+  "unit": "minutes",
+  "date_of_fact": "2024-10-21",
+  "confidence": "single_source",
+  "source_urls": [
+   "https://zetatijuana.com/2024/10/corredor-agua-caliente-insuficiente-y-enganoso/"
+  ]
+ },
+ {
+  "id": "TJ146",
+  "topic": "travel_time",
+  "claim": "Agua Caliente corridor full route Centro - Parque Esperanto (16-17 km), more than",
+  "value": 60,
+  "unit": "minutes",
+  "date_of_fact": "2024-10-21",
+  "confidence": "single_source",
+  "source_urls": [
+   "https://zetatijuana.com/2024/10/corredor-agua-caliente-insuficiente-y-enganoso/"
+  ]
+ },
+ {
+  "id": "TJ147",
+  "topic": "travel_time",
+  "claim": "Agua Caliente express route A time saving (4 stops vs ~40), up to",
+  "value": 20,
+  "unit": "minutes",
+  "date_of_fact": "2025-11",
+  "confidence": "single_source",
+  "source_urls": [
+   "https://puntonorte.info/2025/11/06/abriran-ruta-expres-para-camiones-del-corredor-agua-caliente/"
+  ]
+ },
+ {
+  "id": "TJ148",
+  "topic": "travel_time",
+  "claim": "Cedros (Santa Fe) - La Postal/UABC Otay direct route trip (Aug 2026)",
+  "value": 80,
+  "unit": "minutes",
+  "date_of_fact": "2026-09-22",
+  "confidence": "anecdotal",
+  "source_urls": [
+   "https://bctneus.mx/Noticia/BC/35043/dos-horas-para-llegar-al-trabajo-la-otra-cara-del-dia-mundial-sin-auto-en-tijuana"
+  ]
+ },
+ {
+  "id": "TJ149",
+  "topic": "travel_time",
+  "claim": "Reported daily door-to-door commute for some workers (2 h each way)",
+  "value": 240,
+  "unit": "minutes/day",
+  "date_of_fact": "2023-12-25",
+  "confidence": "anecdotal",
+  "source_urls": [
+   "https://zetatijuana.com/2023/12/cuatro-horas-en-transporte-publico-pierden-usuarios-en-tijuana/",
+   "https://bctneus.mx/Noticia/BC/35043/dos-horas-para-llegar-al-trabajo-la-otra-cara-del-dia-mundial-sin-auto-en-tijuana"
+  ]
+ },
+ {
+  "id": "TJ150",
+  "topic": "travel_time",
+  "claim": "Suburbaja Tijuana-Tecate trip time (~54 km)",
+  "value": 60,
+  "unit": "minutes",
+  "date_of_fact": "2026",
+  "confidence": "anecdotal",
+  "source_urls": [
+   "https://tijuanaenruta.com/en/transit/suburbaja",
+   "https://www.pasajeroapp.com/rutas/AGACT"
+  ]
+ },
+ {
+  "id": "TJ151",
+  "topic": "speed",
+  "claim": "Average peak-hour traffic speed Tijuana (TomTom 2025)",
+  "value": 25.5,
+  "unit": "km/h",
+  "date_of_fact": "2025",
+  "confidence": "single_source",
+  "source_urls": [
+   "https://bctneus.mx/Noticia/BC/35043/dos-horas-para-llegar-al-trabajo-la-otra-cara-del-dia-mundial-sin-auto-en-tijuana"
+  ]
+ },
+ {
+  "id": "TJ152",
+  "topic": "speed",
+  "claim": "Tijuana congestion level (TomTom 2025)",
+  "value": 47.4,
+  "unit": "percent",
+  "date_of_fact": "2025",
+  "confidence": "single_source",
+  "source_urls": [
+   "https://bctneus.mx/Noticia/BC/35043/dos-horas-para-llegar-al-trabajo-la-otra-cara-del-dia-mundial-sin-auto-en-tijuana"
+  ]
+ },
+ {
+  "id": "TJ153",
+  "topic": "speed",
+  "claim": "PIMUS: average public-transport vehicle run ~25 km in 50 min (implied speed)",
+  "value": 30,
+  "unit": "km/h",
+  "date_of_fact": "2019",
+  "confidence": "single_source",
+  "source_urls": [
+   "https://implan.tijuana.gob.mx/implan/planes-y-programas/pdf/PIMUSTJ_VT_30-08-2019.pdf"
+  ]
+ },
+ {
+  "id": "TJ154",
+  "topic": "speed",
+  "claim": "Implied Agua Caliente corridor commercial speed (16-17 km in >60 min), upper bound",
+  "value": 16,
+  "unit": "km/h",
+  "date_of_fact": "2024-10",
+  "confidence": "single_source",
+  "source_urls": [
+   "https://zetatijuana.com/2024/10/corredor-agua-caliente-insuficiente-y-enganoso/"
+  ]
+ },
+ {
+  "id": "TJ155",
+  "topic": "speed",
+  "claim": "SITT design average speed (max 50)",
+  "value": 40,
+  "unit": "km/h",
+  "date_of_fact": "2016",
+  "confidence": "anecdotal",
+  "source_urls": [
+   "https://es.wikipedia.org/wiki/Sistema_Integral_de_Transporte_de_Tijuana"
+  ]
+ },
+ {
+  "id": "TJ156",
+  "topic": "infrastructure",
+  "claim": "SITT trunk route length as announced at launch",
+  "value": 35,
+  "unit": "km",
+  "date_of_fact": "2016-11",
+  "confidence": "single_source",
+  "source_urls": [
+   "https://zetatijuana.com/2016/11/incompleta-astiazaran-pondra-en-marcha-ruta-troncal/"
+  ]
+ },
+ {
+  "id": "TJ157",
+  "topic": "infrastructure",
+  "claim": "SITT exclusive-lane length (PIMUS)",
+  "value": 19.6,
+  "unit": "km",
+  "date_of_fact": "2019",
+  "confidence": "single_source",
+  "source_urls": [
+   "https://implan.tijuana.gob.mx/implan/planes-y-programas/pdf/PIMUSTJ_VT_30-08-2019.pdf"
+  ]
+ },
+ {
+  "id": "TJ158",
+  "topic": "infrastructure",
+  "claim": "SITT trunk corridor length (2026 reporting)",
+  "value": 22.9,
+  "unit": "km",
+  "date_of_fact": "2026-09",
+  "confidence": "single_source",
+  "source_urls": [
+   "https://www.tijuanaenlinea.com/gestion-publica/2026/09/15/traslado-del-sitt-al-imos-perfila-reordenamiento-del-transporte-en-tijuana/"
+  ]
+ },
+ {
+  "id": "TJ159",
+  "topic": "infrastructure",
+  "claim": "SITT stations (sources give 43-51)",
+  "value": 45,
+  "unit": "stations",
+  "date_of_fact": "2019",
+  "confidence": "single_source",
+  "source_urls": [
+   "https://implan.tijuana.gob.mx/implan/planes-y-programas/pdf/PIMUSTJ_VT_30-08-2019.pdf",
+   "https://www.tijuanaenlinea.com/gestion-publica/2026/09/15/traslado-del-sitt-al-imos-perfila-reordenamiento-del-transporte-en-tijuana/"
+  ]
+ },
+ {
+  "id": "TJ160",
+  "topic": "infrastructure",
+  "claim": "SITT operator claim being settled by city (max 50% payable over 120 months)",
+  "value": 1378836952,
+  "unit": "MXN",
+  "date_of_fact": "2026-10-27",
+  "confidence": "verified",
+  "source_urls": [
+   "https://jornadabc.com.mx/bajacalifornia/tijuana-se-da-por-derrotada-en-litigio-con-el-sitt-tendra-que-pagar-mil-400-mdp",
+   "https://www.tijuanaenlinea.com/gestion-publica/2026/09/15/traslado-del-sitt-al-imos-perfila-reordenamiento-del-transporte-en-tijuana/"
+  ]
+ },
+ {
+  "id": "TJ161",
+  "topic": "infrastructure",
+  "claim": "Agua Caliente corridor length per saturation declaration",
+  "value": 17.085,
+  "unit": "km",
+  "date_of_fact": "2023-02-24",
+  "confidence": "single_source",
+  "source_urls": [
+   "https://www.elimparcial.com/tij/tijuana/2023/02/27/busca-imos-sustituir-a-taxis-rojos-con-autobuses/"
+  ]
+ },
+ {
+  "id": "TJ162",
+  "topic": "infrastructure",
+  "claim": "Agua Caliente corridor stops (planned ~75 both directions; ~40 per direction, every ~400-500 m)",
+  "value": 75,
+  "unit": "stops",
+  "date_of_fact": "2023-2024",
+  "confidence": "single_source",
+  "source_urls": [
+   "https://zetatijuana.com/2024/10/corredor-agua-caliente-insuficiente-y-enganoso/"
+  ]
+ },
+ {
+  "id": "TJ163",
+  "topic": "infrastructure",
+  "claim": "Agua Caliente corridor feeder routes planned (not yet operating; 40 Verde y Crema buses)",
+  "value": 19,
+  "unit": "routes",
+  "date_of_fact": "2025-11-24",
+  "confidence": "single_source",
+  "source_urls": [
+   "https://zetatijuana.com/2025/11/pese-aumento-de-usuarios-imos-no-introducira-mas-unidades-de-transporte-a-ruta-agua-caliente/"
+  ]
+ },
+ {
+  "id": "TJ164",
+  "topic": "infrastructure",
+  "claim": "Saturation freeze on new/renewed permits on Agua Caliente corridor",
+  "value": 5,
+  "unit": "years",
+  "date_of_fact": "2023-02-25",
+  "confidence": "verified",
+  "source_urls": [
+   "https://www.elimparcial.com/tij/tijuana/2023/02/27/busca-imos-sustituir-a-taxis-rojos-con-autobuses/",
+   "https://zetatijuana.com/2023/02/publican-declaratoria-de-saturacion-ya-no-habra-nuevos-taxis-rojos-en-tijuana/"
+  ]
+ },
+ {
+  "id": "TJ165",
+  "topic": "infrastructure",
+  "claim": "Otay Mesa East POE earliest phased (northbound) opening target",
+  "value": 2027,
+  "unit": "year",
+  "date_of_fact": "2025-09",
+  "confidence": "verified",
+  "source_urls": [
+   "https://www.sandag.org/news/news-release-otay-mesa-east-federal-grant-approval-2025-04-09",
+   "https://www.ktsm.com/news/national-news/after-two-years-in-limbo-the-1-3-billion-otay-mesa-east-port-of-entry-back-on-track/"
+  ]
+ },
+ {
+  "id": "TJ166",
+  "topic": "infrastructure",
+  "claim": "CBX cumulative passengers since Dec 2015 (more than)",
+  "value": 25000000,
+  "unit": "passengers",
+  "date_of_fact": "2025-12",
+  "confidence": "single_source",
+  "source_urls": [
+   "https://www.borderreport.com/news/cross-border-xpress-takes-over-25-million-travelers-across-border-in-1st-decade/"
+  ]
+ },
+ {
+  "id": "TJ167",
+  "topic": "infrastructure",
+  "claim": "San Ysidro northbound pedestrians per day (GSA, undated)",
+  "value": 20000,
+  "unit": "persons/day",
+  "date_of_fact": "undated",
+  "confidence": "single_source",
+  "source_urls": [
+   "https://www.gsa.gov/about-us/gsa-regions/region-9-pacific-rim/land-ports-of-entry/san-ysidro-land-port-of-entry"
+  ]
+ },
+ {
+  "id": "TJ168",
+  "topic": "infrastructure",
+  "claim": "San Ysidro northbound vehicles per day (GSA, undated; BTS-based estimates ~40-42k)",
+  "value": 70000,
+  "unit": "vehicles/day",
+  "date_of_fact": "undated",
+  "confidence": "single_source",
+  "source_urls": [
+   "https://www.gsa.gov/about-us/gsa-regions/region-9-pacific-rim/land-ports-of-entry/san-ysidro-land-port-of-entry"
+  ]
+ },
+ {
+  "id": "TJ169",
+  "topic": "infrastructure",
+  "claim": "Tijuana-Tecate commuter train projected riders (cancelled project)",
+  "value": 30000,
+  "unit": "passengers/day",
+  "date_of_fact": "2020-12",
+  "confidence": "single_source",
+  "source_urls": [
+   "https://zetatijuana.com/2020/12/citcocomex-group-gana-licitacion-para-tren-interurbano-tijuana-tecate/"
+  ]
+ },
+ {
+  "id": "TJ170",
+  "topic": "infrastructure",
+  "claim": "Tijuana-Tecate tourist train round trip length",
+  "value": 92,
+  "unit": "km",
+  "date_of_fact": "2024-2025",
+  "confidence": "single_source",
+  "source_urls": [
+   "https://zetatijuana.com/2025/10/por-fallas-mecanicas-tren-turistico-tijuana-tecate-deja-varados-a-pasajeros/",
+   "https://oem.com.mx/elsoldetijuana/local/inviable-el-tren-de-pasajeros-sobre-via-tijuana-tecate-senala-baja-california-railroad-23379287"
+  ]
+ },
+ {
+  "id": "TJ171",
+  "topic": "infrastructure",
+  "claim": "Population served by new Santa Fe routes (Apr 2026)",
+  "value": 51444,
+  "unit": "persons",
+  "date_of_fact": "2026-04-25",
+  "confidence": "single_source",
+  "source_urls": [
+   "https://www.elimparcial.com/tij/tijuana/2026/04/25/imos-pondra-en-marcha-dos-rutas-de-transporte-para-santa-fe/"
+  ]
+ },
+ {
+  "id": "TJ172",
+  "topic": "governance",
+  "claim": "Ley de Movilidad Sustentable y Transporte del Estado de BC published (POE No.17, Decree 55); transfers public transport to state IMOS",
+  "value": null,
+  "unit": null,
+  "date_of_fact": "2020-03-27",
+  "confidence": "verified",
+  "source_urls": [
+   "http://legismex.mty.itesm.mx/estados/ley-bcn/BC-L-MovilidadSustTransporte2025_10.pdf",
+   "https://vlex.com.mx/vid/ley-movilidad-sustentable-transporte-852383777"
+  ]
+ },
+ {
+  "id": "TJ173",
+  "topic": "governance",
+  "claim": "Date from which Tijuana municipality lost power to inspect/sanction/permit transport (IMOS letter IMOS/267/2020)",
+  "value": null,
+  "unit": null,
+  "date_of_fact": "2020-11-30",
+  "confidence": "single_source",
+  "source_urls": [
+   "https://noticiasdetijuana.com/2020/11/30/sin-facultad-el-municipio-para-sancionar-al-transporte-en-todas-sus-modalidades-%E2%94%82/",
+   "https://el-mexicano.com.mx/Noticia/Estatal/1087/Cuesti%C3%B3n-de-d%C3%ADas-para-que-el-Instituto-de-Movilidad-controle,-supervise-y-maneje-el-orden-del-transporte-publico"
+  ]
+ },
+ {
+  "id": "TJ174",
+  "topic": "governance",
+  "claim": "Municipal transport office staff reduced from 170 to under 30 during transfer to IMOS",
+  "value": 30,
+  "unit": "staff",
+  "date_of_fact": "2020",
+  "confidence": "single_source",
+  "source_urls": [
+   "https://el-mexicano.com.mx/Noticia/Estatal/1087/Cuesti%C3%B3n-de-d%C3%ADas-para-que-el-Instituto-de-Movilidad-controle,-supervise-y-maneje-el-orden-del-transporte-publico"
+  ]
+ },
+ {
+  "id": "TJ175",
+  "topic": "governance",
+  "claim": "Agua Caliente saturation declaration published in POE No.10 Tomo CXXX",
+  "value": null,
+  "unit": null,
+  "date_of_fact": "2023-02-24",
+  "confidence": "verified",
+  "source_urls": [
+   "https://zetatijuana.com/wp-content/uploads/2023/02/Periodico-10-CXXX-2023224-SECCIAN-II.pdf",
+   "https://zetatijuana.com/2023/02/publican-declaratoria-de-saturacion-ya-no-habra-nuevos-taxis-rojos-en-tijuana/"
+  ]
+ },
+ {
+  "id": "TJ176",
+  "topic": "governance",
+  "claim": "Maximum IMOS fine for raiteros/unregistered platform drivers",
+  "value": 60000,
+  "unit": "MXN",
+  "date_of_fact": "2026",
+  "confidence": "verified",
+  "source_urls": [
+   "https://www.uniradioinforma.com/sociedad/raiteros-tijuana-son-como-operan-advierte-imos-ciudadania-n894787",
+   "https://www.elimparcial.com/mexico/2026/01/01/hasta-60-mil-pesos-de-multa-a-conductores-de-uber-y-didi-que-operen-sin-registro-una-sancion-que-busca-frenar-el-transporte-pirata-y-obligar-a-miles-de-choferes-a-regularizarse-ante-la-autoridad/"
+  ]
+ },
+ {
+  "id": "TJ177",
+  "topic": "governance",
+  "claim": "Fine imposed on driver who refused student discount",
+  "value": 11700,
+  "unit": "MXN",
+  "date_of_fact": "2026",
+  "confidence": "single_source",
+  "source_urls": [
+   "https://ndtnoticiasdetijuana.com/chofer-niega-descuento-a-estudiante/"
+  ]
+ },
+ {
+  "id": "TJ178",
+  "topic": "governance",
+  "claim": "Maquiladoras fined by IMOS for hiring unlicensed shuttle operators (fine up to 5,000 UMA)",
+  "value": 2,
+  "unit": "companies",
+  "date_of_fact": "2025-10-23",
+  "confidence": "single_source",
+  "source_urls": [
+   "https://www.elimparcial.com/tij/tijuana/2025/10/23/multan-maquilas-por-contratar-transporte-irregular-de-personal/"
+  ]
+ },
+ {
+  "id": "TJ179",
+  "topic": "governance",
+  "claim": "Ride-hail platforms authorized in BC (Uber, DiDi); inDrive not authorized",
+  "value": 2,
+  "unit": "platforms",
+  "date_of_fact": "2026-07",
+  "confidence": "verified",
+  "source_urls": [
+   "https://www.uniradioinforma.com/sociedad/raiteros-tijuana-son-como-operan-advierte-imos-ciudadania-n894787",
+   "https://www.elimparcial.com/mexico/2026/01/01/hasta-60-mil-pesos-de-multa-a-conductores-de-uber-y-didi-que-operen-sin-registro-una-sancion-que-busca-frenar-el-transporte-pirata-y-obligar-a-miles-de-choferes-a-regularizarse-ante-la-autoridad/"
+  ]
+ },
+ {
+  "id": "TJ180",
+  "topic": "safety",
+  "claim": "Crimes against transport workers in Tijuana per month, upper bound (range 5-10)",
+  "value": 10,
+  "unit": "incidents/month",
+  "date_of_fact": "2025-05-01",
+  "confidence": "single_source",
+  "source_urls": [
+   "https://www.elimparcial.com/tij/tijuana/2025/05/01/registran-de-5-a-10-actos-delictivos-al-mes-en-contra-de-transportistas/"
+  ]
+ },
+ {
+  "id": "TJ181",
+  "topic": "safety",
+  "claim": "CTM estimate of robberies of drivers in prior year",
+  "value": 2000,
+  "unit": "robberies/year",
+  "date_of_fact": "2025-02-17",
+  "confidence": "anecdotal",
+  "source_urls": [
+   "https://www.elimparcial.com/tij/tijuana/2025/02/17/tras-intento-de-asalto-transportistas-pediran-ser-incluidos-en-mesas-de-seguridad-de-bc/"
+  ]
+ },
+ {
+  "id": "TJ182",
+  "topic": "safety",
+  "claim": "Assaults on app drivers in BC 2025 to May 2026 (UNTA, at least)",
+  "value": 189,
+  "unit": "assaults",
+  "date_of_fact": "2026-06",
+  "confidence": "single_source",
+  "source_urls": [
+   "https://zetatijuana.com/2026/06/choferes-de-aplicacion-alertan-crisis-de-seguridad-ante-asaltos-y-homicidios-en-tijuana/"
+  ]
+ },
+ {
+  "id": "TJ183",
+  "topic": "safety",
+  "claim": "Women in Tijuana who felt fear of sexual abuse on public transport (IMMUJER)",
+  "value": 57,
+  "unit": "percent",
+  "date_of_fact": "c.2022",
+  "confidence": "single_source",
+  "source_urls": [
+   "https://www.bajacalifornia.gob.mx/Documentos/coplade/planeacion/programas/Programa%20Sectorial%20de%20Movilidad%20Sustentable.pdf"
+  ]
+ },
+ {
+  "id": "TJ184",
+  "topic": "safety",
+  "claim": "Women who usually travel alone on public transport (IMMUJER)",
+  "value": 71,
+  "unit": "percent",
+  "date_of_fact": "c.2022",
+  "confidence": "single_source",
+  "source_urls": [
+   "https://www.bajacalifornia.gob.mx/Documentos/coplade/planeacion/programas/Programa%20Sectorial%20de%20Movilidad%20Sustentable.pdf"
+  ]
+ },
+ {
+  "id": "TJ185",
+  "topic": "safety",
+  "claim": "Women in Tijuana reporting harassment (ENSU, Dec 2025; 19% Dec 2024)",
+  "value": 25,
+  "unit": "percent",
+  "date_of_fact": "2025-12",
+  "confidence": "single_source",
+  "source_urls": [
+   "https://www.elimparcial.com/tij/tijuana/2026/01/25/sufre-25-de-mujeres-acoso-en-tijuana/"
+  ]
+ },
+ {
+  "id": "TJ186",
+  "topic": "ux",
+  "claim": "Riders affected when IMOS withdrew all public transport after El Mencho killing (Sunday)",
+  "value": 200000,
+  "unit": "riders",
+  "date_of_fact": "2026-02-22",
+  "confidence": "verified",
+  "source_urls": [
+   "https://el-mexicano.com.mx/Noticia/Tijuana/90190/Afectados-200-mil-pasajeros-del-transporte-p%C3%BAblico-en-Tijuana-por-retiro-de-unidades",
+   "https://zetatijuana.com/2026/02/pese-a-indicaciones-de-imos-tijuanenses-reportan-falta-de-transporte/"
+  ]
+ },
+ {
+  "id": "TJ187",
+  "topic": "ux",
+  "claim": "Halloween 2026 service suspension hour (units reduced from 19:00)",
+  "value": 22,
+  "unit": "hour of day",
+  "date_of_fact": "2026-10-31",
+  "confidence": "single_source",
+  "source_urls": [
+   "https://www.elimparcial.com/tij/tijuana/2026/10/29/transporte-publico-en-tijuana-dejara-de-circular-mas-temprano-por-halloween/"
+  ]
+ },
+ {
+  "id": "TJ188",
+  "topic": "ux",
+  "claim": "Share of maquila workers wages spent on transport (official citing unnamed studies)",
+  "value": 30,
+  "unit": "percent",
+  "date_of_fact": "2023-12-25",
+  "confidence": "single_source",
+  "source_urls": [
+   "https://zetatijuana.com/2023/12/cuatro-horas-en-transporte-publico-pierden-usuarios-en-tijuana/"
+  ]
+ },
+ {
+  "id": "TJ189",
+  "topic": "ux",
+  "claim": "Reported max daily transport spend Centro - La Morita commuter",
+  "value": 68,
+  "unit": "MXN/day",
+  "date_of_fact": "2024-10-21",
+  "confidence": "anecdotal",
+  "source_urls": [
+   "https://zetatijuana.com/2024/10/corredor-agua-caliente-insuficiente-y-enganoso/"
+  ]
+ },
+ {
+  "id": "TJ190",
+  "topic": "ux",
+  "claim": "Survey respondents saying commute time is too long",
+  "value": 40.15,
+  "unit": "percent",
+  "date_of_fact": "2023",
+  "confidence": "single_source",
+  "source_urls": [
+   "https://bctneus.mx/Noticia/BC/35043/dos-horas-para-llegar-al-trabajo-la-otra-cara-del-dia-mundial-sin-auto-en-tijuana"
+  ]
+ },
+ {
+  "id": "TJ191",
+  "topic": "ux",
+  "claim": "Payment method on almost all routes: cash to driver; electronic only on Agua Caliente corridor",
+  "value": null,
+  "unit": null,
+  "date_of_fact": "2026",
+  "confidence": "verified",
+  "source_urls": [
+   "https://tijuanaenruta.com/en/blog/tijuana-public-transit-fares",
+   "https://www.unotv.com/estados/baja-california/cuatro-rutas-de-camiones-en-tijuana-tendran-pago-electronico-con-tarjeta/"
+  ]
+ },
+ {
+  "id": "TJ192",
+  "topic": "ux",
+  "claim": "Riders signal stop by calling Bajan / En la esquina; hail anywhere by waving; pay on alighting on taxis/calafias",
+  "value": null,
+  "unit": null,
+  "date_of_fact": "2026",
+  "confidence": "anecdotal",
+  "source_urls": [
+   "https://pasajeroapp.com/nuevos-usuarios",
+   "https://wheretheroadforks.com/taking-taxis-and-using-uber-in-tijuana/",
+   "https://conexionmigrante.com/2024-/10-/13/como-moverse-en-tijuana/"
+  ]
+ },
+ {
+  "id": "TJ193",
+  "topic": "ux",
+  "claim": "Route taxis identified by color scheme + windshield sign; no official route map or public route guide",
+  "value": null,
+  "unit": null,
+  "date_of_fact": "2019-2026",
+  "confidence": "verified",
+  "source_urls": [
+   "https://implan.tijuana.gob.mx/implan/planes-y-programas/pdf/PIMUSTJ_VT_30-08-2019.pdf",
+   "https://es.wikivoyage.org/wiki/Tijuana",
+   "https://conexionmigrante.com/2024-/10-/13/como-moverse-en-tijuana/",
+   "https://tijuanaenruta.com/es/blog/como-moverte-en-tijuana-sin-carro"
+  ]
+ }
+]

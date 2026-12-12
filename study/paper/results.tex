@@ -1,0 +1,78 @@
+\section{Results}\label{sec:results}
+
+\Cref{tab:hyp} summarizes all hypothesis tests; the subsections that follow give the detail.
+
+\begin{table}[ht]\centering\small
+\caption{Hypotheses and verdicts. H1--H2 are exploratory; H3--H8 were registered before testing. Holm-adjusted $p$-values for the pre-registered family.}\label{tab:hyp}
+\begin{tabularx}{\linewidth}{@{}lXl@{}}
+\toprule
+& Hypothesis and key statistic & Verdict \\
+\midrule
+H1 & Census ``school transport'' (code 07) measures employer staff buses: weighted $r=\NHoneR$ with manufacturing share across \NHoneN{} municipalities; within-state slope \NHoneFE{} (95\% CI \NHoneFECI) & Supported (expl.) \\
+H2 & Open data cover well under half the official network: \NComplKmMass{} / \NComplKmTaxi{} of official route-km & Supported (expl.) \\
+H3 & Transit access declines with marginalization, net of distance: spatial-error coefficient \NHthreeSEM{} (SE \NHthreeSEMse), Holm $p=\NHthreeHolm$ & Not supported \\
+H4 & Car advantage rises with marginalization, net of distance: coefficient \NHfourSEM{} (SE \NHfourSEMse), Holm $p=\NHfourHolm$ & Not supported \\
+H5 & Slope lengthens access walks beyond distance: OR \NHfiveOR{} per +10 slope points (95\% CI \NHfiveCI) & Supported \\
+H6 & Model reproduces observed patterns: (a) TVD \NHsixTVD{} \checkmark; (b) Agua Caliente ratio \NHsixRatio{} $\times$; (c) SITT $<$ corridor \checkmark & Partly supported \\
+H7 & Fare integration more cost-effective than the median infrastructure project: $P=\NHsevenP$ (threshold 0.80) & \NHsevenVerdictCap \\
+H8 & Robust coverage gaps lie farther from downtown: +\NHeightDiff{} km, permutation $p<0.001$ & Supported \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+\subsection{Employer transport is hidden in the census (H1)}\label{sec:res-h1}
+The 2020 census asks commuters how they travel to work. In metropolitan Tijuana, \NStaffShare{} (95\% CI \NStaffShareCI) of adult commuters answer \emph{transporte escolar}, ``school transport'' (code 07). Almost as many answer bus, combi or route taxi (\NBusShare). This is implausible as literal school transport for adults. Nationally, \NHoneManufCodeSeven{} of adult code-07 commuters work in manufacturing, against \NHoneManufAll{} of all commuters, a concentration ratio of \NHoneConc{}. Across \NHoneN{} municipalities with at least 200 sampled commuters, the code-07 share rises with the manufacturing share (\cref{fig:h1}; Spearman $\rho=\NHoneRho$; survey-weighted $r=\NHoneR$, permutation $p<0.001$; weighted least-squares slope \NHoneSlope, 95\% CI \NHoneSlopeCI, $R^2=\NHoneRtwo$). The relation holds within states (state fixed effects: slope \NHoneFE, CI \NHoneFECI), so it is not a border-state artifact. Tijuana ranks \NHoneRank{} of \NHoneLarge{} large municipalities. Juárez and Saltillo, two other export-manufacturing cities, rank higher; Monterrey, Guadalajara and central Mexico City are near zero.
+
+The implication for planning is direct. About one in five Tijuana commuters rides a private employer bus that is absent from every route catalog, every origin--destination survey we could find, and every published accessibility analysis. Any transit plan that uses census mode share as ``public transport demand'' misses them. Any model that assigns these workers to the public network overstates its load on the industrial corridors.
+
+\begin{figure}[t]\centering
+\includegraphics[width=0.82\linewidth]{fig03_h1_staff_transport.pdf}
+\caption{Share of adult commuters reporting ``school transport'' versus share employed in manufacturing, Mexican municipalities with at least 200 sampled commuters. Source: INEGI Census 2020 long-form microdata, all 32 states.}\label{fig:h1}
+\end{figure}
+
+\subsection{The documented network and the bounded-supply design (H2)}\label{sec:res-h2}
+The open evidence inventory documents \NDocMass{} of the 177 official bus and minibus routes in Tijuana (\NComplMass) and \NDocTaxi{} of the 161 route-taxi routes (\NComplTaxi); by route-km the shares are \NComplKmMass{} and \NComplKmTaxi{} (\cref{fig:completeness}). Reproducing IMPLAN's 200-meter coverage measure on the documented network gives \NCovDocTaxi{} of residents near a route taxi, against the official \NCovOffTaxi{}, and \NCovDocMicro{} near a microbus, against \NCovOffMicro{}. Because the shortfall is this large, the two supply bounds frame every subsequent result. Within 5 minutes' walk of some line are \NWalkFiveL{} of residents under scenario~L and \NWalkFiveU{} under scenario~U.
+
+\begin{figure}[t]\centering
+\includegraphics[width=\linewidth]{fig02_completeness.pdf}
+\caption{Documented versus official network, Tijuana municipality. Official counts: IMOS via IMPLAN PDUCPT 2025--2040. Coverage: share of residents (2020 census blocks) within 200 m of a route.}\label{fig:completeness}
+\end{figure}
+
+\subsection{Accessibility, equity and the periphery (H3, H4, H8)}\label{sec:res-access}
+Within 60 minutes the average resident reaches \NAccCarSixty{} jobs by car and \NAccTransitSixtyL{}--\NAccTransitSixtyU{} by transit, a car advantage of \NAccRatio-fold (\cref{fig:access}). Counting each boarding's fare as time cuts transit access to \NAccTransitGcost{} jobs. The two supply bounds differ by less than 1\% at the 60-minute threshold. The imputed arterial service mostly shortens first-mile walks and adds little to reach, so the access results are robust to the undocumented network.
+
+Transit access is lower in more marginalized tracts (Spearman $\rho=\NHthreeRho$ under both bounds), and the most-marginalized quintile reaches \NQfiveAcc{} jobs against \NQoneAcc{} for the least-marginalized, \NQgap{} fewer (\cref{fig:equity}). The most-marginalized quintile also has the highest share of households without a car (\NNoCarQfive{}, against \NNoCarQone{}). Ordinary least squares with distance to downtown gives a significant marginalization coefficient (\NHthreeOLS, $p=\NHthreeOLSp$), but its residuals are strongly spatially autocorrelated (Moran's $I=\NHthreeMoran$). In the pre-registered spatial error model ($\lambda=\NHthreeLambda$), the marginalization coefficient falls to \NHthreeSEM{} (SE \NHthreeSEMse; Holm $p=\NHthreeHolm$), while distance to downtown remains strongly negative. H3 is therefore not supported as stated. H4, the car-advantage version, follows the same pattern (spatial-error coefficient \NHfourSEM, Holm $p=\NHfourHolm$). The substantive reading is that marginalized households in Tijuana are disadvantaged by transit mostly because of \emph{where} they live, in the peripheral housing estates and canyon settlements, and not by a separate effect of marginalization within a given location. The policy lever is spatial: frequent service to the periphery.
+
+H8 confirms the spatial pattern for coverage. \NHeightGapPop{} residents (\NHeightGapShare) live more than 10 minutes' walk from any route under \emph{both} supply bounds. These robust gaps lie on average \NHeightDiff{}~km farther from downtown than the average resident ($p<0.001$, 10,000 permutations). By municipality, \NHeightTijuana{} are in Tijuana, \NHeightTecate{} in Tecate and \NHeightRosarito{} in Playas de Rosarito; Tecate's share is far above its 4\% of metro population.
+
+\begin{figure}[t]\centering
+\includegraphics[width=\linewidth]{fig04_access_maps.pdf}
+\caption{Left: jobs reachable within 60 minutes by transit (scenario U). Right: ratio of car to transit job access. Census tracts, 2020.}\label{fig:access}
+\end{figure}
+
+\begin{figure}[t]\centering
+\includegraphics[width=0.8\linewidth]{fig05_equity.pdf}
+\caption{Jobs reachable within 60 minutes by marginalization quintile (CONAPO 2020; Q5 = most marginalized), population-weighted.}\label{fig:equity}
+\end{figure}
+
+\subsection{Terrain (H5)}\label{sec:res-h5}
+Slope adds a barrier that distance alone does not capture. Among \NHfiveN{} populated blocks within 400~m straight-line of a documented route, each additional 10 percentage points of local slope multiplies the odds that the walk to the route exceeds 5 minutes by \NHfiveOR{} (95\% CI \NHfiveCI; logistic regression controlling for straight-line distance, errors clustered by tract). Overall, \NHfiveLate{} of residents within 400~m of a route still walk more than 5 minutes; on slopes of 0--5\% the share is \NHfiveFlat, on slopes above 30\% it is \NHfiveSteep{} (\cref{fig:terrain}). A U.S.-style 400-meter (quarter-mile) catchment overstates coverage in the canyons, which is why IMPLAN uses 200~m.
+
+\begin{figure}[t]\centering
+\includegraphics[width=0.7\linewidth]{fig06_terrain.pdf}
+\caption{Share of residents within 400~m straight-line of a route whose terrain-aware walk exceeds 5 minutes, by local slope.}\label{fig:terrain}
+\end{figure}
+
+\subsection{Model validation (H6)}\label{sec:res-validation}
+The calibrated gravity model ($\beta_{\text{transit}}=\NBetaTransit$, $\beta_{\text{car}}=\NBetaCar$ per minute) reproduces the census distribution of public-transport commute times (total-variation distance \NHsixTVD{} < 0.10; \cref{fig:validation}) and the collapse of SITT relative to the Corredor Agua Caliente (\NHsixSITT{} versus \NHsixACkm{} modeled boardings per route-km). It does not reproduce Agua Caliente's absolute ridership. The model gives \NHsixAC{} boardings per day against 70,000--73,000 observed, a ratio of \NHsixRatio{}, outside the pre-registered factor of 2. \texttt{MODEL\_ITERATIONS.md} records two rounds of evidence-based corrections, each justified by external facts and not by the validation target: retiring the route-taxi alignment the corridor replaced, a frequency-share common-lines rule, and removing double counting in the imputed supply. Together they moved the estimate from about 1,600 to \NHsixAC{}. We stopped there instead of tuning the corridor's speed without evidence. The remaining gap has identifiable structural causes. The model covers work trips only, while the corridor serves the city's commercial, medical and border spine. And with each fare counted as time, the generalized-cost assignment produces \NBoardPerTrip{} boardings per modeled trip, against about two observed. Consequently, \emph{absolute ridership forecasts in this study are not validated}. They are used only to choose a corridor's type (bus, bus lane or BRT). Benefits come from changes in generalized cost across the whole trip matrix, which H6a does validate.
+
+\begin{figure}[t]\centering
+\includegraphics[width=0.7\linewidth]{fig10_validation.pdf}
+\caption{Commute-time distribution for public-transport commuters: census versus model.}\label{fig:validation}
+\end{figure}
+
+\subsection{Expansion candidates and their costs (H7)}\label{sec:res-appraisal}
+\input{results_appraisal.tex}
+
+\subsection{Sensitivity}\label{sec:res-sensitivity}
+\input{results_sensitivity.tex}

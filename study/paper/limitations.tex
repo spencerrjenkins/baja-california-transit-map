@@ -1,0 +1,10 @@
+\begin{itemize}
+\item \textbf{Undocumented supply.} The bounded-supply design limits but does not remove this problem. Scenario~U imputes service only on named arterials without a documented route. Real routes also run on unnamed local streets, so Scenario~U may still under-serve some hillside areas, and its assumed 10-minute headway may over-serve others.
+\item \textbf{Work trips only.} The demand model covers home-to-work trips, about half of transit trips. School, shopping, health-care and border trips are not modeled; this is the main reason modeled corridor loads are lower than observed counts (\cref{sec:res-validation}). Benefits are therefore conservative for transit overall but may be distributed differently from the full travel market.
+\item \textbf{Assignment.} All-or-nothing assignment on generalized cost, with a frequency-share split on overlapping lines, ignores crowding and capacity. On saturated corridors it may misallocate riders between parallel lines.
+\item \textbf{Frequencies and speeds.} Headways and speeds are assigned by service class from field reports, not observed per route. One-at-a-time sensitivity tests (\cref{sec:res-sensitivity}) bound their effect on the headline results.
+\item \textbf{Job locations.} DENUE gives employment-size ranges, not counts, and the top range is open-ended. Home-based and informal work (a large share of employment in Mexico) is under-represented.
+\item \textbf{Costs.} Unit costs come from Mexican and international benchmarks, not engineering estimates for specific sites. Land acquisition, concession buyouts and utility relocation are covered only through optimism-bias uplifts.
+\item \textbf{Census measurement.} The H1 finding is an interpretation of a published category. We cannot see which individual code-07 commuters ride staff buses; we show that the category behaves like staff transport in every test available.
+\item \textbf{Exploratory hypotheses.} H1 and H2 were formed after looking at the data; their $p$-values should be read as descriptive. H3--H8 were registered before testing.
+\end{itemize}

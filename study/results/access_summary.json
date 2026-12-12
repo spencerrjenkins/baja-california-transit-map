@@ -1,0 +1,35 @@
+{
+  "scenarios": {
+    "L": {
+      "lines": 276,
+      "graph_nodes": 404541,
+      "seconds": 93.82321500778198
+    },
+    "U": {
+      "lines": 642,
+      "graph_nodes": 406258,
+      "seconds": 80.60945200920105
+    }
+  },
+  "jobs_L_time_30_popweighted_mean": 27627.801560334345,
+  "jobs_L_time_45_popweighted_mean": 97365.93393392532,
+  "jobs_L_time_60_popweighted_mean": 216290.20986463493,
+  "jobs_L_gcost_30_popweighted_mean": 12307.451429358249,
+  "jobs_L_gcost_45_popweighted_mean": 36370.026145257965,
+  "jobs_L_gcost_60_popweighted_mean": 93663.8820036594,
+  "jobs_U_time_30_popweighted_mean": 27700.26760551596,
+  "jobs_U_time_45_popweighted_mean": 97608.45666075255,
+  "jobs_U_time_60_popweighted_mean": 216671.57892630677,
+  "jobs_U_gcost_30_popweighted_mean": 12307.451429358249,
+  "jobs_U_gcost_45_popweighted_mean": 36374.76397528594,
+  "jobs_U_gcost_60_popweighted_mean": 93664.77030846676,
+  "jobs_car_30_popweighted_mean": 266989.5055079764,
+  "jobs_car_45_popweighted_mean": 548136.3956690156,
+  "jobs_car_60_popweighted_mean": 699608.3160212527,
+  "pop_share_walk_le_5min_L": 0.5273960692139383,
+  "pop_share_walk_le_10min_L": 0.8150218323921996,
+  "pop_share_walk_le_15min_L": 0.9136827471551008,
+  "pop_share_walk_le_5min_U": 0.7507600729975826,
+  "pop_share_walk_le_10min_U": 0.9519257412025491,
+  "pop_share_walk_le_15min_U": 0.982132790628792
+}

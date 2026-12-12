@@ -1,0 +1,26 @@
+# Python 3.11. Install with: python -m venv .venv && .venv/bin/pip install -r study/requirements.txt
+numpy==2.4.6
+scipy==1.17.1
+pandas==3.1.2
+pyarrow==26.0.1
+shapely==2.2.0
+pyproj==3.7.2
+geopandas==1.2.1
+pyogrio==0.13.0
+rasterio==1.4.4
+osmium==4.4.0
+networkx==3.6.1
+numba==0.68.1
+scikit-learn==1.9.1
+statsmodels==0.15.0
+libpysal==4.14.1
+esda==2.9.0
+spreg==1.9.0
+mapclassify==2.10.0
+PuLP==3.3.2
+matplotlib==3.11.2
+openpyxl==3.1.5
+requests==2.34.2
+beautifulsoup4==4.15.0
+lxml==6.2.1
+pypdf==7.3.1

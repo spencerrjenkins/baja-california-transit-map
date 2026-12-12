@@ -1,0 +1,57 @@
+{
+  "name": "tijuana-transit-atlas",
+  "productName": "Tijuana Transit Atlas",
+  "version": "1.0.0",
+  "description": "Integrated atlas of the Tijuana metropolitan transit network, its gaps, the data behind them and algorithmically generated expansion options with expected costs.",
+  "main": "main.js",
+  "author": "Tijuana Transit Gap Study",
+  "license": "MIT",
+  "scripts": {
+    "start": "electron .",
+    "dist:mac": "electron-builder --mac zip",
+    "dist:linux": "electron-builder --linux AppImage",
+    "dist:win": "electron-builder --win zip",
+    "dist:all": "electron-builder --mac zip --linux AppImage --win zip"
+  },
+  "build": {
+    "appId": "org.transitgap.tijuana",
+    "files": [
+      "main.js",
+      "preload.js",
+      "web/**/*"
+    ],
+    "mac": {
+      "category": "public.app-category.education",
+      "target": [
+        "zip"
+      ],
+      "identity": null
+    },
+    "linux": {
+      "target": [
+        "AppImage"
+      ],
+      "category": "Education"
+    },
+    "win": {
+      "target": [
+        "zip"
+      ],
+      "signAndEditExecutable": false
+    },
+    "directories": {
+      "output": "dist"
+    },
+    "asarUnpack": [
+      "web/paper.pdf"
+    ]
+  },
+  "devDependencies": {
+    "electron": "^45.7.0",
+    "electron-builder": "^26.18.0"
+  },
+  "dependencies": {
+    "chart.js": "^4.6.3",
+    "maplibre-gl": "^4.7.1"
+  }
+}
