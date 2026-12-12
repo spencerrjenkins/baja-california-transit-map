@@ -10,7 +10,19 @@
     "cost_p80": 975545337.149194,
     "eqbenefit_sum": 1870742183.8275032,
     "p_positive": 0.9857,
-    "status": "Optimal"
+    "status": "Optimal",
+    "interaction_ratio": 1.0231355211483593,
+    "eqbenefit_joint": 1914022779.1845722,
+    "joint_minutes_day": {
+      "L": 405201.57737879205,
+      "L_d_jobs60": 3187.341981485014,
+      "L_d_jobs60_q5": 4871.7170174790745,
+      "L_pop_improved": 557404.0,
+      "U": 374520.68360918993,
+      "U_d_jobs60": 3186.460629478921,
+      "U_d_jobs60_q5": 4871.7170174790745,
+      "U_pop_improved": 554642.0
+    }
   },
   "3000000000": {
     "budget": 3000000000.0,
@@ -28,7 +40,19 @@
     "cost_p80": 2908477349.0967793,
     "eqbenefit_sum": 10162982335.934269,
     "p_positive": 0.9998,
-    "status": "Optimal"
+    "status": "Optimal",
+    "interaction_ratio": 0.9851254683430346,
+    "eqbenefit_joint": 10011812733.449234,
+    "joint_minutes_day": {
+      "L": 2066067.317612579,
+      "L_d_jobs60": 3645.4918139340975,
+      "L_d_jobs60_q5": 5433.7041805145245,
+      "L_pop_improved": 694406.0,
+      "U": 2012003.1392569433,
+      "U_d_jobs60": 3644.501259560251,
+      "U_d_jobs60_q5": 5433.00130016002,
+      "U_pop_improved": 694406.0
+    }
   },
   "6000000000": {
     "budget": 6000000000.0,
@@ -56,6 +80,18 @@
     "cost_p80": 5824816930.154527,
     "eqbenefit_sum": 12136714068.14736,
     "p_positive": 0.989,
-    "status": "Optimal"
+    "status": "Optimal",
+    "interaction_ratio": 0.9748246370124913,
+    "eqbenefit_joint": 11831167886.006147,
+    "joint_minutes_day": {
+      "L": 2448145.5373463263,
+      "L_d_jobs60": 5176.8584057299595,
+      "L_d_jobs60_q5": 6100.714114044806,
+      "L_pop_improved": 1253631.0,
+      "U": 2370779.6980475383,
+      "U_d_jobs60": 5169.418221335502,
+      "U_d_jobs60_q5": 6099.833076378632,
+      "U_pop_improved": 1245203.0
+    }
   }
 }

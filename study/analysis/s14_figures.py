@@ -221,12 +221,29 @@ def fig_appraisal():
     for k, (c, lab) in kinds.items():
         s = a[a.kind == k]
         ax.scatter(s.cost_p50 / 1e6, s.eqbenefit_p50 / 1e6, s=40, color=c, edgecolor="white", linewidth=1, label=lab, zorder=3)
-        for _, r in s.iterrows():
-            ax.annotate(r.id, (r.cost_p50 / 1e6, r.eqbenefit_p50 / 1e6), xytext=(3, 3), textcoords="offset points", fontsize=6)
+    # Label corridors, cable, rail and the feeders that pass (the rest are in
+    # the candidate table), nudging labels apart in display space.
+    lo = min(a.cost_p50.min(), a.eqbenefit_p50[a.eqbenefit_p50 > 0].min()) / 1e6 * 0.5
+    hi = max(a.cost_p50.max(), a.eqbenefit_p50.max()) / 1e6 * 2
+    ax.set_xscale("log"); ax.set_yscale("log"); ax.set_xlim(lo, hi); ax.set_ylim(lo, hi)
+    fig.canvas.draw()
+    placed = []
+    lab_rows = a[(a.kind != "feeder") | (a.eqbcr_p50 > 1)].sort_values("eqbenefit_p50", ascending=False)
+    for _, r in lab_rows.iterrows():
+        x, y = ax.transData.transform((r.cost_p50 / 1e6, r.eqbenefit_p50 / 1e6))
+        dy = 2
+        while any(abs(x - px) < 40 and abs(y + dy * 2.08 - py) < 16 for px, py in placed):
+            dy -= 8
+        placed.append((x, y + dy * 2.08))   # points -> pixels at 150 dpi
+        ax.annotate(r.id, (r.cost_p50 / 1e6, r.eqbenefit_p50 / 1e6), xytext=(5, dy), textcoords="offset points", fontsize=6,
+                    arrowprops=dict(arrowstyle="-", color=AXIS, lw=0.5) if dy < -6 else None)
     lo = min(a.cost_p50.min(), a.eqbenefit_p50[a.eqbenefit_p50 > 0].min()) / 1e6 * 0.5
     hi = max(a.cost_p50.max(), a.eqbenefit_p50.max()) / 1e6 * 2
     ax.plot([lo, hi], [lo, hi], color=INK2, lw=1, ls="--", label="Benefit = cost")
     ax.set_xscale("log"); ax.set_yscale("log")
+    fmt_ = mpl.ticker.FuncFormatter(lambda v, _: f"{v:,.0f}" if v >= 1 else f"{v:g}")
+    ax.xaxis.set_major_formatter(fmt_); ax.yaxis.set_major_formatter(fmt_)
+    ax.grid(True, which="major", axis="both")
     ax.set_xlabel("Median 30-year cost, MXN million (log)")
     ax.set_ylabel("Median equity-weighted benefit, MXN million (log)")
     ax.legend(fontsize=7)
@@ -239,6 +256,7 @@ def fig_appraisal():
     ax.hlines(y, a.cost_p5 / 1e6, a.cost_p95 / 1e6, color=cols, lw=2)
     ax.scatter(a.cost_p50 / 1e6, y, color=cols, s=18, zorder=3)
     ax.set_yticks(y, a.id, fontsize=7); ax.set_xscale("log")
+    ax.xaxis.set_major_formatter(mpl.ticker.FuncFormatter(lambda v, _: f"{v:,.0f}"))
     ax.set_xlabel("30-year present-value cost, MXN million (median and 90% interval, log)")
     save(fig, "fig09_cost_intervals")
 

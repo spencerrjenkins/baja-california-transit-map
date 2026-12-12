@@ -5,7 +5,8 @@
 > It covers hidden employer transport, the undocumented network, terrain, equity,
 > algorithmic expansion candidates and their Monte Carlo 30-year costs. It comes with
 > a paper for a U.S. planning audience and an offline desktop atlas for macOS, Linux
-> and Windows. Start at [study/README.md](study/README.md).
+> and Windows. Start at [study/README.md](study/README.md), or open the
+> [live web atlas](https://spencerrjenkins.github.io/baja-california-transit-map/).
 
 The November 3 continuation corrects the Playas Ruta 2 bus/taxi mismatch, adds
 the missing ABC La Línea–Rosarito–Ensenada corridor, recovers historical Rosarito

@@ -157,7 +157,7 @@
         { label: 'Transit, scenario L', data: E.L, backgroundColor: S(1), ...barOpts() },
         { label: 'Transit, scenario U', data: E.U, backgroundColor: S(3), ...barOpts() }] },
       options: { plugins: { legend: { position: 'bottom' }, tooltip: { callbacks: { label: (c) => c.dataset.label + ': ' + fmt(c.parsed.y) + ' jobs' } } },
-        scales: { y: { title: { display: true, text: 'Jobs within 60 min by transit' }, ticks: { callback: v => fmt(v / 1000) + 'k' } }, x: { grid: { display: false } } } }
+        scales: { y: { beginAtZero: true, title: { display: true, text: 'Jobs within 60 min by transit' }, ticks: { callback: v => fmt(v / 1000) + 'k' } }, x: { grid: { display: false } } } }
     });
   }
 
@@ -179,7 +179,7 @@
       <span class="k">Expected 30-year cost (P80 used for budgeting)</span><span>${mxn(p.cost_mean)} (P80 ${mxn(p.cost_p80)}) · ${usd(p.cost_mean)}</span>
       <span class="k">Equity-weighted benefit, sum of stand-alone</span><span>${mxn(p.eqbenefit_sum)}</span>
       <span class="k">Equity-weighted benefit, evaluated jointly</span><span>${p.eqbenefit_joint != null ? mxn(p.eqbenefit_joint) + ' (interaction ' + pct(p.eqbenefit_joint / p.eqbenefit_sum - 1) + ')' : 'not evaluated'}</span>
-      <span class="k">Probability portfolio benefit &gt; cost</span><span>${pct(p.p_positive, 0)}</span></div>` +
+      <span class="k">Probability portfolio benefit &gt; cost</span><span>${p.p_positive > 0.999 ? 'more than 99.9%' : pct(p.p_positive, 0)}</span></div>` +
       table(rows, [['id', 'ID'], ['label', 'Project'], ['tier', 'Type'], ['cost_p50', 'Cost (median)', 'num', 'mxn'], ['eqbcr_p50', 'Eq.-wtd. BCR', 'num', 2], ['boardings', 'Boardings/day', 'num']]);
   }
   function renderCandTable() {
@@ -262,7 +262,7 @@
     map = new maplibregl.Map({
       container: 'map', attributionControl: false,
       style: { version: 8, sources: {}, layers: [{ id: 'bg', type: 'background', paint: { 'background-color': css('--water') } }] },
-      bounds: A.map.bounds, fitBoundsOptions: { padding: 20 }, maxZoom: 17,
+      bounds: A.map.bounds, fitBoundsOptions: { padding: 20 }, maxZoom: 17, maxBounds: A.map.max_bounds || undefined,
     });
     map.addControl(new maplibregl.NavigationControl({ showCompass: false }), 'top-right');
     map.addControl(new maplibregl.ScaleControl({ unit: 'imperial' }), 'bottom-left');
@@ -284,7 +284,7 @@
       OVERLAYS.forEach(o => {
         const vis = o.default ? 'visible' : 'none';
         if (o.type === 'line') map.addLayer({ id: 'o-' + o.key, type: 'line', source: o.source, filter: o.filter || ['all'], layout: { visibility: vis, 'line-cap': 'round' },
-          paint: { 'line-color': S(o.color_slot), 'line-width': ['interpolate', ['linear'], ['zoom'], 9, 3, 14, 7], 'line-opacity': 0.95, ...(o.dash ? { 'line-dasharray': o.dash } : {}) } });
+          paint: { 'line-color': S(o.color_slot), 'line-width': ['interpolate', ['linear'], ['zoom'], 9, 3.2, 14, 8], 'line-opacity': 0.95, ...(o.dash ? { 'line-dasharray': o.dash } : {}) } });
         else map.addLayer({ id: 'o-' + o.key, type: 'circle', source: o.source, filter: o.filter || ['all'], layout: { visibility: vis },
           paint: { 'circle-color': S(o.color_slot), 'circle-radius': o.radius || ['interpolate', ['linear'], ['zoom'], 9, 2.5, 14, 6], 'circle-stroke-color': css('--surface'), 'circle-stroke-width': 1, 'circle-opacity': 0.9 } });
       });
@@ -298,7 +298,7 @@
       <span class="swatch" style="border-top-color:var(--s${rc.color_slot});border-top-style:${rc.dash ? 'dashed' : 'solid'}"></span>${esc(rc.label)} <span class="src">(${rc.n})</span></label>`).join('') +
       `<label><input type="checkbox" data-layer="latent"><span class="swatch" style="border-top-color:var(--ink-2);border-top-style:dotted"></span>Imputed arterial service (scenario U)</label>`;
     $('#overlayToggles').innerHTML = OVERLAYS.map(o => `<label><input type="checkbox" data-layer="o-${o.key}" ${o.default ? 'checked' : ''}>
-      <span class="swatch ${o.type === 'line' ? '' : 'dot'}" style="${o.type === 'line' ? `border-top-color:var(--s${o.color_slot})` : `background:var(--s${o.color_slot})`}"></span>${esc(o.label)}</label>`).join('');
+      <span class="swatch ${o.type === 'line' ? '' : 'dot'}" style="${o.type === 'line' ? `border-top-color:var(--s${o.color_slot});border-top-width:3px;border-top-style:${o.dash ? (o.dash[0] < 1 ? 'dotted' : 'dashed') : 'solid'}` : `background:var(--s${o.color_slot})`}"></span>${esc(o.label)}</label>`).join('');
     $$('.toggles input').forEach(inp => inp.addEventListener('change', () => { if (map.getLayer(inp.dataset.layer)) map.setLayoutProperty(inp.dataset.layer, 'visibility', inp.checked ? 'visible' : 'none'); }));
   }
   function setZoneVar(key) {

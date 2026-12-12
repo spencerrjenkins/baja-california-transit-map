@@ -21,6 +21,8 @@ TIER = {"bus_service": "Frequent bus", "bus_lane": "Bus lanes", "brt": "Full BRT
 
 
 def pct(x, d=1):
+    if x > 0.999 and d == 0:
+        return "more than 99.9\\%"
     return f"{100 * x:.{d}f}\\%"
 
 
@@ -180,7 +182,10 @@ def main() -> None:
     M["NBetaTransit"] = f"{d['beta']['transit']:.3f}"
     M["NBetaCar"] = f"{d['beta']['car']:.3f}"
     M["NBoardPerTrip"] = f"{d['boardings_per_trip_model']:.2f}"
-    M["NHsevenP"] = f"{h7['P_fare_CE_gt_median_infra']:.2f}"
+    M["NHsevenP"] = f"{h7['P_fare_CE_gt_median_infra']:.3f}"
+    mm = h7.get("post_hoc_money_metric", {})
+    M["NFareMoneyCE"] = f"{mm.get('ce_eq_hours_per_mxn_million', float('nan')):,.0f}"
+    M["NFareWbar"] = f"{mm.get('rider_weighted_equity_weight', float('nan')):.2f}"
     M["NHsevenShareBeaten"] = pct(h7["share_infra_beaten_p50"], 0)
     M["NHsevenVerdict"] = "supported" if h7["supported"] else "not supported"
     M["NHsevenVerdictCap"] = "Supported" if h7["supported"] else "Not supported"
@@ -195,7 +200,13 @@ def main() -> None:
     M["NFareCostUSD"] = f"{fare['cost_p50'] / fx / 1e6:,.0f}"
     M["NFareTransfer"] = mxn(fare["fiscal_transfer_p50"]) if fare.get("fiscal_transfer_p50") else "--"
     M["NFareCE"] = f"{fare['ce_p50']:,.0f}"
-    M["NInfraCEmed"] = f"{np.median([r['ce_p50'] for r in infra]):,.0f}"
+    M["NInfraCEmed"] = f"{h7['median_infra_ce_p50']:,.0f}"
+    A_ = json.loads((STUDY / "analysis" / "assumptions.json").read_text())
+    V_ = A_["validation"]
+    annual = (V_["system_boardings_per_day"] - V_["daily_transit_trips"]) * A_["cost_model"]["annual_equiv_days"] * A_["service_classes"]["microbus"]["fare_mxn"]
+    M["NFareAnnual"] = mxn(annual)
+    M["NFareAnnualUSD"] = f"{annual / fx / 1e6:,.0f}"
+    M["NFareResource"] = mxn(fare["capital_p50"] + fare["operating_p50"])
     M["NFareBenefit"] = mxn(fare["eqbenefit_p50"])
     M["NFareDjobs"] = num(fare["d_jobs60"])
     M["NFX"] = f"{fx:.1f}"
@@ -218,8 +229,39 @@ def main() -> None:
         M["NRailP"] = pct(rail["p_bcr_gt1"], 0)
         M["NRailBoard"] = num(rail.get("boardings_day") or 0)
     p3 = port["3000000000"]
-    M["NExecSummary"] = (f"Free transfers between all routes have a {pct(h7['P_fare_CE_gt_median_infra'], 0)} probability of being more cost-effective than the median infrastructure project, "
-                         f"and a MXN~3~billion (about US\\${3e9 / fx / 1e6:,.0f}~million) 30-year program selects {len(p3['ids'])} projects with a {pct(p3['p_positive'], 0)} probability that equity-weighted benefits exceed costs.")
+    g = byid[best["id"]]
+    M["NBestCost"] = mxn(g["cost_p50"])
+    M["NBestCostUSD"] = f"{g['cost_p50'] / fx / 1e6:,.0f}"
+    M["NBestBCR"] = f"{g['bcr_p50']:.1f}"
+    M["NBestP"] = pct(g["p_bcr_gt1"], 0)
+    M["NBestKm"] = f"{g['length_km']:.1f}"
+    M["NBestBoard"] = num(g["boardings_day"])
+    M["NBestDjobsQfive"] = num(g["d_jobs60_q5"])
+    M["NBestPopImproved"] = k(g["pop_improved"])
+    feeders = [r for r in infra if r["kind"] == "feeder"]
+    good_f = [r for r in feeders if r["eqbcr_p50"] > 1]
+    M["NFeedGood"] = str(len(good_f))
+    M["NFeedCostLo"] = f"{min(r['cost_p50'] for r in good_f) / 1e6:,.0f}" if good_f else "--"
+    M["NFeedCostHi"] = f"{max(r['cost_p50'] for r in good_f) / 1e6:,.0f}" if good_f else "--"
+    long_f = [r for r in feeders if r["length_km"] > 10]
+    M["NFeedLongN"] = str(len(long_f))
+    M["NFeedLongMaxEq"] = f"{max(r['eqbcr_p50'] for r in long_f):.2f}" if long_f else "--"
+    cab = [r for r in infra if r["kind"] == "cable"]
+    M["NCableCostLo"] = mxn(min(r["cost_p50"] for r in cab)) if cab else "--"
+    M["NCableCostHi"] = mxn(max(r["cost_p50"] for r in cab)) if cab else "--"
+    M["NCableMaxEq"] = f"{max(r['eqbcr_p50'] for r in cab):.2f}" if cab else "--"
+    six = port["6000000000"]
+    below = [i for i in six["ids"] if byid[i]["eqbcr_p50"] < 1]
+    M["NPortSixBelowN"] = str(len(below))
+    M["NPortSixBelowIds"] = ", ".join(below)
+    M["NPortThreeEqBen"] = mxn(p3["eqbenefit_joint"])
+    M["NPortThreeEqBenUSD"] = f"{p3['eqbenefit_joint'] / fx / 1e6:,.0f}"
+    ADJ = {"bus_lane": "bus-lane", "brt": "BRT", "bus_service": "frequent-bus"}
+    M["NExecSummary"] = (f"The strongest project, a {g['length_km']:.1f}~km {ADJ.get(g['tier'], '')} corridor from {labels[g['id']]['from']} to {labels[g['id']]['to']}, "
+                         f"has a median equity-weighted benefit--cost ratio of {g['eqbcr_p50']:.1f}. A MXN~3~billion (about US\\${3e9 / fx / 1e6:,.0f}~million) "
+                         f"30-year program selects {len(p3['ids'])} bus and minibus projects with a {pct(p3['p_positive'], 0)} probability that equity-weighted benefits exceed costs, "
+                         "while aerial cable and Tijuana--Tecate commuter rail fail decisively. Free transfers fail the pre-registered public-budget cost-effectiveness test, "
+                         "a result we trace to the model's under-representation of multi-leg trips.")
     if sens:
         s_ = sens["summary"]
         M["NSensAccLo"] = k(s_["jobs60_transit_range"][0])
@@ -238,15 +280,17 @@ def main() -> None:
 
     # ---------------- tables
     rows = []
-    f2 = lambda x: "--" if x is None else f"{x:.2f}"
-    p0 = lambda x: "--" if x is None else f"{100 * x:.0f}"
+    bad = lambda x: x is None or (isinstance(x, float) and not np.isfinite(x))
+    f2 = lambda x: "--" if bad(x) else f"{x:.2f}"
+    p0 = lambda x: "--" if bad(x) else f"{100 * x:.0f}"
     for r in sorted(appr, key=lambda r: (r["kind"] != "fare_integration", -(r["eqbcr_p50"] or 0))):
         lab = tex_escape(labels.get(r["id"], {}).get("label", r["id"]))
-        if len(lab) > 58:
-            lab = lab[:56] + "…"
-        rows.append(f"{r['id']} & {lab} & {TIER.get(r['tier'], r['tier'])} & {r['length_km']:.1f} & {r['cost_p50'] / 1e6:,.0f} & "
+        typ = "Minibus feeder" if r["kind"] == "feeder" else TIER.get(r["tier"], r["tier"])
+        km = "--" if r["kind"] == "fare_integration" else f"{r['length_km']:.1f}"
+        brd = "--" if r["kind"] in ("feeder", "fare_integration") or bad(r.get("boardings_day")) else f"{r['boardings_day']:,.0f}"
+        rows.append(f"{r['id']} & {lab} & {typ} & {km} & {r['cost_p50'] / 1e6:,.0f} & "
                     f"{r['cost_p5'] / 1e6:,.0f}--{r['cost_p95'] / 1e6:,.0f} & {f2(r['bcr_p50'])} & {f2(r['eqbcr_p50'])} & {p0(r['p_bcr_gt1'])} & "
-                    f"{(r.get('boardings_day') or 0):,.0f} & {'Y' if r['robust_sign'] else 'N'} \\\\")
+                    f"{brd} & {'Y' if r['robust_sign'] else 'N'} \\\\")
     (TAB / "candidates.tex").write_text("\n".join(rows) + "\n", encoding="utf-8")
 
     rows = []

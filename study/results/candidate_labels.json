@@ -1,0 +1,239 @@
+{
+  "G1-01": {
+    "label": "Avenida Vía Rápida Poniente corridor: Otay Centenario – Las Palmeras",
+    "from": "Otay Centenario",
+    "to": "Las Palmeras",
+    "streets": [
+      "Avenida Vía Rápida Poniente",
+      "Calle Benito Juárez"
+    ]
+  },
+  "G1-02": {
+    "label": "Corredor 2000 Tijuana-Rosarito corridor: Natura Sección Bosques – Casa Grande",
+    "from": "Natura Sección Bosques",
+    "to": "Casa Grande",
+    "streets": [
+      "Corredor 2000 Tijuana-Rosarito",
+      "Boulevard García"
+    ]
+  },
+  "G1-03": {
+    "label": "Boulevard Las Torres corridor: Casa Grande – General Mariano Matamoros Sección Norte",
+    "from": "Casa Grande",
+    "to": "General Mariano Matamoros Sección Norte",
+    "streets": [
+      "Boulevard Las Torres",
+      "Calle Ruta Mariano Matamoros"
+    ]
+  },
+  "G1-04": {
+    "label": "Corredor 2000 Tijuana-Rosarito corridor: Real de San Francisco – Otay Plaza",
+    "from": "Real de San Francisco",
+    "to": "Otay Plaza",
+    "streets": [
+      "Corredor 2000 Tijuana-Rosarito",
+      "Autopista Tijuana-Mexicali"
+    ]
+  },
+  "G1-05": {
+    "label": "Boulevard Casablanca corridor: El Laurel – Loma Dorada",
+    "from": "El Laurel",
+    "to": "Loma Dorada",
+    "streets": [
+      "Boulevard Casablanca",
+      "Corredor 2000 Tijuana-Rosarito"
+    ]
+  },
+  "G1-06": {
+    "label": "Corredor 2000 Tijuana-Rosarito corridor: Poblado Matamoros III Fracción V – Casa Grande",
+    "from": "Poblado Matamoros III Fracción V",
+    "to": "Casa Grande",
+    "streets": [
+      "Corredor 2000 Tijuana-Rosarito",
+      "Avenida Las Fuentes"
+    ]
+  },
+  "G1-07": {
+    "label": "Calle Ruta Mariano Matamoros corridor: Loma Dorada – Casa Grande",
+    "from": "Loma Dorada",
+    "to": "Casa Grande",
+    "streets": [
+      "Calle Ruta Mariano Matamoros",
+      "Calle Ruta Independencia"
+    ]
+  },
+  "G1-08": {
+    "label": "Boulevard Licenciado Héctor Terán Terán corridor: Otay Plaza – Casa Grande",
+    "from": "Otay Plaza",
+    "to": "Casa Grande",
+    "streets": [
+      "Boulevard Licenciado Héctor Terán Terán",
+      "Calle Ruta Mariano Matamoros"
+    ]
+  },
+  "G1-09": {
+    "label": "Boulevard Gustavo Díaz Ordaz corridor: Jardines de Agua Caliente – Hacienda las Delicias II",
+    "from": "Jardines de Agua Caliente",
+    "to": "Hacienda las Delicias II",
+    "streets": [
+      "Boulevard Gustavo Díaz Ordaz",
+      "Boulevard Garcia"
+    ]
+  },
+  "G1-10": {
+    "label": "Carretera Mexicali - Tijuana corridor: Valle de las Palmas – Maclovio Rojas Márquez",
+    "from": "Valle de las Palmas",
+    "to": "Maclovio Rojas Márquez",
+    "streets": [
+      "Carretera Mexicali - Tijuana",
+      "Boulevard Calafia"
+    ]
+  },
+  "G2-01": {
+    "label": "Feeder from Vista Encantada to Cumbres II (via De la Colina)",
+    "from": "Vista Encantada",
+    "to": "Cumbres II",
+    "streets": [
+      "De la Colina",
+      "Calle De Las Rocas"
+    ]
+  },
+  "G2-02": {
+    "label": "Feeder from Llamas Amaya to Aguaje de la Tuna Primera Sección (via Calle 5 de Febrero)",
+    "from": "Llamas Amaya",
+    "to": "Aguaje de la Tuna Primera Sección",
+    "streets": [
+      "Calle 5 de Febrero",
+      "Avenida de los Insurgentes"
+    ]
+  },
+  "G2-03": {
+    "label": "Feeder from Matamoros Sección Planicie to Altiplano (via Calle Árbol)",
+    "from": "Matamoros Sección Planicie",
+    "to": "Altiplano",
+    "streets": [
+      "Calle Árbol",
+      "Calle Zempoala"
+    ]
+  },
+  "G2-04": {
+    "label": "Feeder from Granjas Amparo Sánchez to Sánchez Taboada II (via Calle Centenario)",
+    "from": "Granjas Amparo Sánchez",
+    "to": "Sánchez Taboada II",
+    "streets": [
+      "Calle Centenario",
+      "Cementerio"
+    ]
+  },
+  "G2-05": {
+    "label": "Feeder from Luis Donaldo Colosio to Cañada Verde (via Libramiento de Tecate (Cuota))",
+    "from": "Luis Donaldo Colosio",
+    "to": "Cañada Verde",
+    "streets": [
+      "Libramiento de Tecate (Cuota)",
+      "Carretera Mexicali - Tijuana"
+    ]
+  },
+  "G2-06": {
+    "label": "Feeder from Pedregal de Santa Julia Tercera Sección to Nueva Aurora (via Calle Cañon de las Carretas)",
+    "from": "Pedregal de Santa Julia Tercera Sección",
+    "to": "Nueva Aurora",
+    "streets": [
+      "Calle Cañon de las Carretas",
+      "Calle las Palmas"
+    ]
+  },
+  "G2-07": {
+    "label": "Feeder from Villa Residencial Santa Fe to Verona Residencial",
+    "from": "Villa Residencial Santa Fe",
+    "to": "Verona Residencial",
+    "streets": []
+  },
+  "G2-08": {
+    "label": "Feeder from Valle del Rubí to Cañón de la Pedrera (via Avenida Cerro de la Silla)",
+    "from": "Valle del Rubí",
+    "to": "Cañón de la Pedrera",
+    "streets": [
+      "Avenida Cerro de la Silla",
+      "Avenida del Sauzal"
+    ]
+  },
+  "G2-09": {
+    "label": "Feeder from Villa Residencial Santa Fe Tercera Sección to Villa Residencial Santa Fe Segunda Sección (via Boulevard Santa Fe)",
+    "from": "Villa Residencial Santa Fe Tercera Sección",
+    "to": "Villa Residencial Santa Fe Segunda Sección",
+    "streets": [
+      "Boulevard Santa Fe",
+      "Privada Viana"
+    ]
+  },
+  "G2-10": {
+    "label": "Feeder from Casa Grande to Submetropoli Tijuana (via Hacienda la Encantada)",
+    "from": "Casa Grande",
+    "to": "Submetropoli Tijuana",
+    "streets": [
+      "Hacienda la Encantada",
+      "Calle El Florido"
+    ]
+  },
+  "G2-11": {
+    "label": "Feeder from Tijuana Progreso to Ojo de Agua (via Calle Xv Ayuntamiento)",
+    "from": "Tijuana Progreso",
+    "to": "Ojo de Agua",
+    "streets": [
+      "Calle Xv Ayuntamiento",
+      "Calle H. X Ayuntamiento"
+    ]
+  },
+  "G2-12": {
+    "label": "Feeder from outskirts of Felipe Angeles to Cañada Verde (via Carretera La Rumorosa - Tecate (Cuota))",
+    "from": "outskirts of Felipe Angeles",
+    "to": "Cañada Verde",
+    "streets": [
+      "Carretera La Rumorosa - Tecate (Cuota)",
+      "Libramiento de Tecate (Cuota)"
+    ]
+  },
+  "G2-13": {
+    "label": "Feeder from Hacienda Tecate to Cañada Verde (via Libramiento de Tecate (Cuota))",
+    "from": "Hacienda Tecate",
+    "to": "Cañada Verde",
+    "streets": [
+      "Libramiento de Tecate (Cuota)",
+      "Carretera Mexicali - Tijuana"
+    ]
+  },
+  "G3-01": {
+    "label": "Aerial cable Submetropoli Tijuana – Mariano Matamoros",
+    "from": "Submetropoli Tijuana",
+    "to": "Mariano Matamoros",
+    "streets": [
+      "Calle Vía Láctea Sur",
+      "Calle Álamo"
+    ]
+  },
+  "G3-02": {
+    "label": "Aerial cable Altiplano – Rancho el Encinal",
+    "from": "Altiplano",
+    "to": "Rancho el Encinal",
+    "streets": [
+      "Calle Calandria",
+      "Corredor 2000 Tijuana-Rosarito"
+    ]
+  },
+  "G4-01": {
+    "label": "Tijuana–Tecate commuter rail on the existing freight line",
+    "from": "Libertad",
+    "to": "La Viñita",
+    "streets": [
+      "Boulevard Federico Benítez López",
+      "Calle Vías De Monterrey"
+    ]
+  },
+  "G5-01": {
+    "label": "Fare integration: free transfers between all routes",
+    "from": null,
+    "to": null,
+    "streets": []
+  }
+}

@@ -38,6 +38,7 @@ def _title(s: str) -> str:
     s = re.sub(r"\s+", " ", str(s)).strip().title()
     for a, b in ((" De ", " de "), (" Del ", " del "), (" La ", " la "), (" Las ", " las "), (" Los ", " los "), (" Y ", " y "), (" El ", " el ")):
         s = s.replace(a, b)
+    s = re.sub(r"\b(Ii|Iii|Iv|Vi|Vii|Viii|Ix|Xi|Xii)\b", lambda m: m.group(1).upper(), s)
     return s
 
 
@@ -53,9 +54,10 @@ def candidate_labels() -> dict:
 
     def place(x, y):
         d, i = dtree.query([x, y], k=25)
+        if not (d < 1500).any():
+            # no settlement nearby: name the nearest one, marked as rural outskirts
+            return "outskirts of " + _title(names[i[0]]) if d[0] < 8000 else "rural area"
         i = i[d < 1500]
-        if not len(i):
-            return None
         return _title(Counter(names[i]).most_common(1)[0][0])
 
     G = np.load(PROC / "street_graph.npz")
@@ -169,14 +171,17 @@ def main() -> None:
         {"v": f"{H8['gap_pop'] / 1000:.0f}k", "l": "Residents >10 min walk from any route (both bounds)"},
     ]
     best3 = port[str(int(3e9))]
+    best = max((r for r in appr if r["kind"] != "fare_integration"), key=lambda r: r["eqbcr_p50"])
+    p3_txt = "more than 99.9" if best3["p_positive"] > 0.999 else f"{100 * best3['p_positive']:.0f}"
     findings = [
         f"<b>Employer buses are hidden in the census.</b> {100 * e('share_school_transport'):.1f}% of metro commuters report “school transport” (code 07). Nationally, the share tracks manufacturing employment across {h1['municipal_n']:,} municipalities (weighted r = {h1['weighted_pearson_r']:.2f}, permutation p &lt; 0.001); in Tijuana 86% of these riders work in manufacturing. It is staff transport for maquiladoras, not schoolchildren.",
         f"<b>Most of the network is undocumented.</b> Only {supply['tijuana_documented_mass_routes']} of {supply['official_mass_routes']} official bus/minibus routes and {supply['tijuana_documented_taxi_routes']} of {supply['official_taxi_routes']} route-taxi routes have any open geometry; documented route-km cover {100 * supply['route_km_completeness_mass']:.0f}% and {100 * supply['route_km_completeness_taxi']:.0f}% of the official totals. There is no GTFS feed. All results are therefore bounded (scenario L = documented only; U = plus imputed arterial service).",
         f"<b>Transit reaches a third as many jobs as a car.</b> Within 60 minutes the average resident reaches {car / 1000:,.0f}k jobs by car but {tL / 1000:,.0f}k–{tU / 1000:,.0f}k by transit, and only {gL / 1000:,.0f}k once every fare is counted as time — the cost of having no fare integration.",
         f"<b>Disadvantage runs through the periphery.</b> The most-marginalized fifth of residents reach {100 * (1 - q5 / q1):.0f}% fewer jobs by transit than the least-marginalized fifth, but after controlling for distance from downtown and spatial autocorrelation, marginalization adds no significant effect (pre-registered H3/H4 not supported). Robust coverage gaps lie {H8['diff_km']:.1f} km farther out than the average resident (p &lt; 0.001).",
         f"<b>Slope is a barrier even near routes.</b> Among residents within 400 m of a route, each +10 points of slope multiplies the odds of a walk over 5 minutes by {H5['odds_ratio_per_10pct_slope']:.2f} (95% CI {H5['or_ci95'][0]:.2f}–{H5['or_ci95'][1]:.2f}).",
-        f"<b>Fare integration is the most cost-effective single measure.</b> Probability that free transfers beat the median infrastructure project on cost-effectiveness: {100 * h7['P_fare_CE_gt_median_infra']:.0f}%.",
-        f"<b>A MXN 3 billion program</b> (30-year present value, P80 budgeting) funds {len(best3['ids'])} algorithmically generated projects with a {100 * best3['p_positive']:.0f}% probability that equity-weighted benefits exceed costs.",
+        f"<b>One corridor dominates the options.</b> {best['id']} ({labels[best['id']]['label']}) has a median equity-weighted benefit–cost ratio of {best['eqbcr_p50']:.1f} at a median 30-year cost of {fmt_mxn(best['cost_p50'])}; small minibus feeders into hillside gaps cost tens of millions of pesos and also pass. Aerial cable and Tijuana–Tecate rail fail decisively.",
+        f"<b>A MXN 3 billion program</b> (30-year present value, P80 budgeting) funds {len(best3['ids'])} algorithmically generated bus and minibus projects with {p3_txt}% probability that equity-weighted benefits exceed costs; larger budgets mostly buy projects with ratios below 1.",
+        f"<b>Free transfers fail the pre-registered public-budget test</b> (P = {h7['P_fare_CE_gt_median_infra']:.3f}): compensating operators for ~300 million transfer fares a year is expensive, and the model under-counts transfers. As a transfer to the poorest riders they remain strongly progressive; a capped transfer discount should be piloted.",
     ]
     ms = [("Car, van or pickup", "share_car"), ("Bus, combi, route taxi", "share_bus_combi_colectivo"), ("Walk", "share_walk"),
           ("“School transport” (employer buses)", "share_school_transport"), ("Taxi (street + app)", "share_taxi_total"),
@@ -231,16 +236,16 @@ def main() -> None:
          "summary": f"Across {h1['municipal_n']:,} municipalities, the code-07 share rises with manufacturing employment (WLS slope {h1['wls_slope']:.2f}, 95% CI {h1['wls_slope_ci95'][0]:.2f}–{h1['wls_slope_ci95'][1]:.2f}; within-state slope {h1['fe_slope']:.2f}). Tijuana ranks {h1['tijuana_rank_among_large']} of {h1['large_municipalities']} large municipalities ({100 * h1['tijuana_code07']:.1f}%)."},
         {"id": "H2", "title": "Open data cover well under half the official network (exploratory)", "verdict": "Supported (exploratory)",
          "summary": f"Route-km completeness {100 * supply['route_km_completeness_mass']:.0f}% (bus/minibus) and {100 * supply['route_km_completeness_taxi']:.0f}% (route taxi)."},
-        {"id": "H3", "title": "Transit access falls with marginalization", "verdict": v_(holm["H3_L"] < 0.05 and h3["sem_coef"]["marg"] < 0, h3["spearman_p"] < 0.05),
+        {"id": "H3", "title": "Transit access falls with marginalization", "verdict": v_(holm["H3_L"] < 0.05 and h3["sem_coef"]["marg"] < 0),
          "summary": f"Bivariate Spearman ρ = {h3['spearman_rho']:.2f} (p &lt; 0.001), and Q5 reaches {100 * (1 - q5 / q1):.0f}% fewer jobs than Q1. In the pre-registered spatial error model with distance to downtown, the marginalization coefficient is {h3['sem_coef']['marg']:.2f} (Holm p = {holm['H3_L']:.2f}); residual Moran's I in OLS = {h3['moran_I_resid']:.2f}. The gradient is explained by peripheral location."},
-        {"id": "H4", "title": "Car advantage grows with marginalization", "verdict": v_(holm["H4_L"] < 0.05 and h4["sem_coef"]["marg"] > 0, h4["spearman_p"] < 0.05),
-         "summary": f"Spearman ρ = {h4['spearman_rho']:.2f} (p &lt; 0.001); spatial error model coefficient {h4['sem_coef']['marg']:.2f} (Holm p = {holm['H4_L']:.2f}). Results identical under scenario U."},
+        {"id": "H4", "title": "Car advantage grows with marginalization", "verdict": v_(holm["H4_L"] < 0.05 and h4["sem_coef"]["marg"] > 0),
+         "summary": f"The bivariate association is positive (Spearman ρ = {h4['spearman_rho']:.2f}, p &lt; 0.001), but in the pre-registered spatial error model with distance to downtown the coefficient is {h4['sem_coef']['marg']:.2f} (Holm p = {holm['H4_L']:.2f}). Results identical under scenario U."},
         {"id": "H5", "title": "Slope lengthens access walks beyond distance", "verdict": v_(holm["H5"] < 0.05 and H5["odds_ratio_per_10pct_slope"] > 1),
          "summary": f"Odds ratio {H5['odds_ratio_per_10pct_slope']:.2f} per +10 points of slope (95% CI {H5['or_ci95'][0]:.2f}–{H5['or_ci95'][1]:.2f}), controlling for straight-line distance; {H5['n_blocks']:,} blocks, tract-clustered errors. {100 * H5['share_pop_in_buffer_but_walk_gt5']:.0f}% of residents within 400 m of a route still walk more than 5 minutes."},
         {"id": "H6", "title": "Model reproduces observed patterns", "verdict": "Mixed",
          "summary": "Commute-time distribution and SITT-vs-corridor ordering are reproduced; Corredor Agua Caliente ridership is under-predicted by about a factor of four (work trips only; see Methods → Model iterations). Ridership forecasts are used only to choose corridor type."},
         {"id": "H7", "title": "Fare integration beats the median infrastructure project", "verdict": "Supported" if h7["supported"] else "Not supported",
-         "summary": f"P(cost-effectiveness of free transfers > median infrastructure project) = {h7['P_fare_CE_gt_median_infra']:.2f} across 10,000 draws (threshold 0.80)."},
+         "summary": f"P(cost-effectiveness of free transfers > median infrastructure project) = {h7['P_fare_CE_gt_median_infra']:.3f} across 10,000 draws (threshold 0.80). Public cost is dominated by compensating ~300 M forgone transfer fares a year, while the model under-represents transfers (H6). A post hoc money-metric bound (not the registered test) puts free transfers at {h7['post_hoc_money_metric']['ce_eq_hours_per_mxn_million']:,.0f} equity-weighted hours per MXN million vs {h7['median_infra_ce_p50']:,.0f} for the median project."},
         {"id": "H8", "title": "Robust gaps are peripheral", "verdict": v_(holm["H8"] < 0.05 and H8["diff_km"] > 0),
          "summary": f"{H8['gap_pop']:,.0f} residents ({100 * H8['gap_pop_share']:.1f}%) are more than 10 minutes' walk from any route under both bounds; they live {H8['diff_km']:.1f} km farther from downtown than the average resident (permutation p &lt; 0.001). Tecate holds {H8['gap_pop_by_municipality'].get('003', 0):,.0f} of them."},
     ]
@@ -266,9 +271,9 @@ def main() -> None:
         h = r["hist"]
         ed = np.array(h["edges"])
         cands.append({"id": cid, "label": labels.get(cid, {}).get("label", cid), "kind": r["kind"], "kind_label": KIND_LABEL[r["kind"]],
-                      "tier": TIER_LABEL.get(r["tier"], r["tier"]), "length_km": r["length_km"], "cost_p50": r["cost_p50"],
+                      "tier": "Minibus feeder" if r["kind"] == "feeder" else TIER_LABEL.get(r["tier"], r["tier"]), "length_km": r["length_km"], "cost_p50": r["cost_p50"],
                       "cost_range": f"{fmt_mxn(r['cost_p5'])} – {fmt_mxn(r['cost_p95'])}", "bcr_p50": r["bcr_p50"], "eqbcr_p50": r["eqbcr_p50"],
-                      "p_bcr_gt1": r["p_bcr_gt1"], "boardings": r.get("boardings_day"), "d_jobs60": r["d_jobs60"], "robust": "Yes" if r["robust_sign"] else "No",
+                      "p_bcr_gt1": r["p_bcr_gt1"], "boardings": None if r["kind"] in ("feeder", "fare_integration") else r.get("boardings_day"), "d_jobs60": r["d_jobs60"], "robust": "Yes" if r["robust_sign"] else "No",
                       "eqbenefit_p50": r["eqbenefit_p50"], "hist": {"centers": ((ed[:-1] + ed[1:]) / 2).tolist(), "counts": h["counts"]},
                       "detail": {**r["detail"], "Present value at P80": fmt_mxn(r["cost_p80"]), "US$ (median)": f"US${r['cost_p50'] / fx / 1e6:,.0f} M"}})
     portfolios = {k: {kk: p.get(kk) for kk in ("ids", "cost_mean", "cost_p80", "eqbenefit_sum", "eqbenefit_joint", "p_positive")} for k, p in port.items()}
@@ -292,10 +297,11 @@ def main() -> None:
         r_["n"] = int(rc.get(r_["key"], 0))
     overlays = [
         {"key": "gaps", "label": "Robust coverage gaps (>10 min walk, both bounds)", "type": "circle", "source": "gaps", "color_slot": 8, "default": True},
-        {"key": "c_corr", "label": "Candidate trunk corridors (G1)", "type": "line", "source": "candidates", "filter": ["==", ["get", "kind"], "corridor"], "color_slot": 7, "default": False},
-        {"key": "c_feed", "label": "Candidate feeders (G2)", "type": "line", "source": "candidates", "filter": ["==", ["get", "kind"], "feeder"], "color_slot": 2, "default": False, "dash": [2, 1]},
-        {"key": "c_cable", "label": "Candidate aerial cable (G3)", "type": "line", "source": "candidates", "filter": ["==", ["get", "kind"], "cable"], "color_slot": 5, "default": False},
-        {"key": "c_rail", "label": "Candidate commuter rail (G4)", "type": "line", "source": "candidates", "filter": ["==", ["get", "kind"], "rail"], "color_slot": 6, "default": False, "dash": [3, 1.5]},
+        # Candidates: neutral ink (slot 0) so they never share a hue with a route class; type by line pattern.
+        {"key": "c_corr", "label": "Candidate trunk corridors (G1), solid", "type": "line", "source": "candidates", "filter": ["==", ["get", "kind"], "corridor"], "color_slot": 0, "default": False},
+        {"key": "c_feed", "label": "Candidate feeders (G2), dashed", "type": "line", "source": "candidates", "filter": ["==", ["get", "kind"], "feeder"], "color_slot": 0, "default": False, "dash": [2, 1]},
+        {"key": "c_cable", "label": "Candidate aerial cable (G3), dotted", "type": "line", "source": "candidates", "filter": ["==", ["get", "kind"], "cable"], "color_slot": 0, "default": False, "dash": [0.5, 1]},
+        {"key": "c_rail", "label": "Candidate commuter rail (G4), long dash", "type": "line", "source": "candidates", "filter": ["==", ["get", "kind"], "rail"], "color_slot": 0, "default": False, "dash": [4, 1.5]},
         {"key": "employers", "label": "Large employers (DENUE, 251+ staff)", "type": "circle", "source": "employers", "color_slot": 4, "default": False},
         {"key": "ports", "label": "Border ports of entry", "type": "circle", "source": "ports", "color_slot": 3, "default": True, "radius": 7},
     ]
@@ -312,7 +318,11 @@ def main() -> None:
         {"key": "dens", "label": "Population density (per km²)", "fmt": "int", "breaks": zb["dens"], "lo_label": "low", "hi_label": "high", "note": "Census 2020"},
         {"key": "jobsdens", "label": "Job density (per km²)", "fmt": "int", "breaks": zb["jobsdens"], "lo_label": "low", "hi_label": "high", "note": "DENUE 11/2026 stratum midpoints"},
     ]
-    mapcfg = {"bounds": meta_l["bounds"], "route_classes": route_classes, "overlays": overlays, "zone_vars": [z for z in zone_vars if z["key"] in zb]}
+    zb_ = gpd.read_file(PROC / "zones.gpkg", layer="ageb")
+    zb_ = zb_[(zb_.POBTOT.fillna(0) >= 500) & (zb_.CVEGEO.str[2:5] == "004")].to_crs("EPSG:4326").total_bounds
+    view = [[float(zb_[0]) - 0.01, float(zb_[1]) - 0.01], [float(zb_[2]) + 0.01, float(zb_[3]) + 0.01]]
+    from config import BBOX
+    mapcfg = {"bounds": view, "max_bounds": [[BBOX[0], BBOX[1]], [BBOX[2], BBOX[3]]], "route_classes": route_classes, "overlays": overlays, "zone_vars": [z for z in zone_vars if z["key"] in zb]}
 
     # ---------------- prose pages
     field = {"title": "On the ground", "lede": "What riding transit in metropolitan Tijuana is actually like — vehicles, fares, routes, safety and governance — compiled from official documents, local press, academic work and rider testimony. Each claim carries a confidence tag: [V] verified in two or more independent sources, [S] single source, [A] anecdotal or word of mouth.",

@@ -11,7 +11,7 @@
     "dist:mac": "electron-builder --mac zip",
     "dist:linux": "electron-builder --linux AppImage",
     "dist:win": "electron-builder --win zip",
-    "dist:all": "electron-builder --mac zip --linux AppImage --win zip"
+    "dist:all": "electron-builder --mac zip --linux AppImage --win zip --x64 --arm64"
   },
   "build": {
     "appId": "org.transitgap.tijuana",
